@@ -37,6 +37,7 @@ const NOTICIAS = (function () {
   }
   return lista;
 })();
+const ANUNCIOS = window.GM_ANUNCIOS || {};
 const IMG_PLACEHOLDER =
   "data:image/svg+xml;charset=utf-8," + encodeURIComponent(
     "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 90'>" +
@@ -241,7 +242,8 @@ function renderHome() {
   /* coluna principal: últimas + blocos por editoria */
   const ultimas = NOTICIAS.slice(5, 11);
   let colEsq = secaoHTML("Últimas Notícias", "") +
-    `<div class="cards">${ultimas.map(cardHTML).join("")}</div>`;
+    `<div class="cards">${ultimas.map(cardHTML).join("")}</div>` +
+    bannerHTML("meio", "BANNER 1500×250");
 
   EDITORIAS.forEach(e => {
     const lista = porEditoria(e).slice(0, 3);
@@ -249,12 +251,25 @@ function renderHome() {
     colEsq += secaoHTML(e, linkEditoria(e)) +
       `<div class="cards">${lista.map(cardHTML).join("")}</div>`;
   });
+  colEsq += bannerHTML("inferior", "BANNER 1500×250");
 
-  const conteudo = hero + `<div class="grade">
+  const conteudo = hero + bannerHTML("superior", "BANNER 1500×250") + `<div class="grade">
       <div>${colEsq}</div>
       <aside class="sidebar">${sidebarHTML()}</aside>
     </div>`;
   alvo.innerHTML = conteudo;
+}
+
+/* ------------------------------ publicidade ----------------------- */
+function bannerHTML(slot, rotulo) {
+  const a = ANUNCIOS[slot] || {};
+  if (a.ativo !== false && a.imagem) {
+    const im = `<img class="pub-img" src="${esc(a.imagem)}" alt="Publicidade" loading="lazy">`;
+    return `<div class="publicidade">${a.link
+      ? `<a href="${esc(a.link)}" target="_blank" rel="noopener sponsored">${im}</a>` : im}</div>`;
+  }
+  return `<div class="publicidade vazio"><div class="pub-ph">` +
+    `<b>PUBLICIDADE</b><span>${esc(rotulo || "BANNER")}</span></div></div>`;
 }
 
 function sidebarHTML() {
@@ -268,7 +283,7 @@ function sidebarHTML() {
         </ol>
       </div>
     </div>
-    <div class="anuncio">Espaço publicitário<br>Anuncie no ${GM_CONFIG.nome} ${GM_CONFIG.nome_uf}</div>
+    ${bannerHTML("lateral", "BANNER 300×250")}
     <div class="widget envie">
       <h3>Envie seu conteúdo</h3>
       <div class="bloco"><span class="rot">Por WhatsApp</span>
@@ -305,7 +320,7 @@ function renderEditoria() {
     ? `<div class="lista">${lista.map(itemListaHTML).join("")}</div>`
     : `<div class="aviso">Nenhuma notícia encontrada.</div>`;
 
-  alvo.innerHTML = `
+  alvo.innerHTML = bannerHTML("superior", "BANNER 1500×250") + `
     <div class="cabecalho-editoria"><h1>${esc(titulo)}</h1><p>${esc(desc)}</p></div>
     <div class="grade">
       <div>${corpo}</div>
@@ -329,7 +344,7 @@ function renderNoticia() {
   const tags = (n.tags || []).map(t =>
     `<a href="editoria.html?busca=${encodeURIComponent(t)}">#${esc(t)}</a>`).join("");
 
-  alvo.innerHTML = `<div class="grade">
+  alvo.innerHTML = bannerHTML("superior", "BANNER 1500×250") + `<div class="grade">
     <div>
       <article class="artigo">
         <a class="voltar" href="${linkEditoria(n.editoria)}">← ${esc(n.editoria)}</a>
