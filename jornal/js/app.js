@@ -284,6 +284,28 @@ function bannerHTML(slot, rotulo) {
     `<b>PUBLICIDADE</b><span>${esc(rotulo || "BANNER")}</span></div></div>`;
 }
 
+function newsletterHTML() {
+  const nlEmail = GM_CONFIG.newsletter_email || GM_CONFIG.email;
+  const volta = (typeof location !== "undefined" && location.origin)
+    ? location.origin + location.pathname + "?assinado=1" : "";
+  return `
+    <div class="widget newsletter">
+      <h3>📰 Newsletter</h3>
+      <div class="conteudo">
+        <p class="nl-txt">Receba as principais notícias do dia direto no seu e-mail.</p>
+        <form class="nl-form" action="https://formsubmit.co/${esc(nlEmail)}" method="POST">
+          <input type="hidden" name="_subject" value="Nova inscrição na newsletter — ${esc(GM_CONFIG.nome)} ${esc(GM_CONFIG.nome_uf)}">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_template" value="table">
+          ${volta ? `<input type="hidden" name="_next" value="${esc(volta)}">` : ""}
+          <input type="email" name="email" required placeholder="Seu melhor e-mail" aria-label="Seu e-mail">
+          <button type="submit">Assinar</button>
+          <span class="nl-nota">Sem spam. Cancele quando quiser.</span>
+        </form>
+      </div>
+    </div>`;
+}
+
 function sidebarHTML() {
   const maisLidas = [...NOTICIAS].sort(() => Math.random() - 0.5).slice(0, 6);
   return `
@@ -295,6 +317,7 @@ function sidebarHTML() {
         </ol>
       </div>
     </div>
+    ${newsletterHTML()}
     ${bannerHTML("lateral", "BANNER 300×250")}
     <div class="widget envie">
       <h3>Envie seu conteúdo</h3>
@@ -426,4 +449,13 @@ document.addEventListener("DOMContentLoaded", () => {
   else if (p === "noticia") renderNoticia();
   // re-render chrome caso a editoria ativa tenha sido definida ao montar a página
   renderChrome();
+  // confirmação de inscrição na newsletter (volta do FormSubmit com ?assinado=1)
+  if (param("assinado") === "1") {
+    const aviso = document.createElement("div");
+    aviso.className = "nl-toast";
+    aviso.innerHTML = "✅ Inscrição recebida! Obrigado por assinar a newsletter.";
+    document.body.appendChild(aviso);
+    setTimeout(() => aviso.classList.add("mostra"), 50);
+    setTimeout(() => aviso.remove(), 6000);
+  }
 });

@@ -7,7 +7,8 @@ window.GM_CONFIG = {
   "tagline": "NOTÍCIAS O DIA TODO",
   "telefone": "(32) 99827-0797",
   "whatsapp": "5532998270797",
-  "email": "faleconosco@gazetaminas.org.br",
+  "email": "diretorgazetaminasrj@gmail.com",
+  "newsletter_email": "diretorgazetaminasrj@gmail.com",
   "horario": "Seg - Sex: 9:00 - 18:00",
   "cidade": "Minas Gerais / Rio de Janeiro",
   "redes": {

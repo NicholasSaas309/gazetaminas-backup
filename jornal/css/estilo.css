@@ -188,6 +188,21 @@ main{padding:26px 0 40px}
 .anuncio{background:var(--fundo-2);border:1px dashed var(--linha);border-radius:10px;
   text-align:center;color:var(--cinza);font-size:12px;padding:40px 10px;margin-bottom:24px}
 
+/* ---------- Newsletter ---------- */
+.newsletter .nl-txt{font-size:13.5px;color:var(--cinza);margin:0 0 12px;line-height:1.5}
+.nl-form{display:flex;flex-direction:column;gap:9px}
+.nl-form input[type=email]{width:100%;padding:11px 13px;border:1px solid var(--linha);
+  border-radius:8px;font-size:14px;color:var(--tinta);background:var(--fundo)}
+.nl-form input[type=email]:focus{outline:0;border-color:var(--marinho)}
+.nl-form button{background:var(--vermelho);color:#fff;border:0;border-radius:8px;
+  padding:11px;font-weight:700;font-size:14.5px;cursor:pointer;transition:.15s}
+.nl-form button:hover{background:var(--vermelho-2)}
+.nl-form .nl-nota{font-size:11px;color:var(--cinza);text-align:center}
+.nl-toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(30px);
+  background:var(--marinho);color:#fff;padding:13px 20px;border-radius:10px;font-size:14px;
+  box-shadow:0 10px 30px rgba(0,0,0,.3);opacity:0;transition:.25s;z-index:999;max-width:92vw}
+.nl-toast.mostra{opacity:1;transform:translateX(-50%) translateY(0)}
+
 /* ---------- Publicidade ---------- */
 .publicidade{margin:26px 0;display:flex;justify-content:center}
 .publicidade .pub-img{max-width:100%;height:auto;border-radius:10px;display:block}
