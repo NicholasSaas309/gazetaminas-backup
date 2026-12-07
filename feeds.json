@@ -1,0 +1,20 @@
+{
+  "_comentario": "Fontes de noticias do GAZETA MINAS. Cada editoria aponta para um feed RSS. Fonte: Agencia Brasil / EBC (licenca Creative Commons - reproducao permitida com credito). Para adicionar/trocar fontes, edite a lista abaixo e rode 'atualizar.bat'.",
+  "base_rss": "https://agenciabrasil.ebc.com.br/rss/",
+  "credito_fonte": "Agencia Brasil / EBC",
+  "max_por_editoria": 12,
+  "baixar_imagens": true,
+  "editorias": [
+    { "nome": "Política",         "feed": "https://agenciabrasil.ebc.com.br/rss/politica/feed.xml" },
+    { "nome": "Economia",         "feed": "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml" },
+    { "nome": "Justiça",          "feed": "https://agenciabrasil.ebc.com.br/rss/justica/feed.xml" },
+    { "nome": "Internacional",    "feed": "https://agenciabrasil.ebc.com.br/rss/internacional/feed.xml" },
+    { "nome": "Saúde",            "feed": "https://agenciabrasil.ebc.com.br/rss/saude/feed.xml" },
+    { "nome": "Educação",         "feed": "https://agenciabrasil.ebc.com.br/rss/educacao/feed.xml" },
+    { "nome": "Meio Ambiente",    "feed": "https://agenciabrasil.ebc.com.br/rss/meio-ambiente/feed.xml" },
+    { "nome": "Direitos Humanos", "feed": "https://agenciabrasil.ebc.com.br/rss/direitos-humanos/feed.xml" },
+    { "nome": "Cultura",          "feed": "https://agenciabrasil.ebc.com.br/rss/cultura/feed.xml" },
+    { "nome": "Esporte",          "feed": "https://agenciabrasil.ebc.com.br/rss/esportes/feed.xml" },
+    { "nome": "Geral",            "feed": "https://agenciabrasil.ebc.com.br/rss/geral/feed.xml" }
+  ]
+}

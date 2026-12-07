@@ -1,0 +1,11 @@
+# Nao enviar ao deploy do Vercel (continuam no GitHub, mas fora do site publicado):
+# copia estatica do WordPress antigo (pesada e desnecessaria no ar)
+copia/
+127.0.0.1_8081/
+gazetaminas.org.br/
+
+# scripts/ferramentas que rodam na sua maquina, nao no site
+atualizar.py
+atualizar.bat
+servir.bat
+agendar.ps1
