@@ -20,6 +20,7 @@ import html
 import hashlib
 import datetime
 import urllib.request
+import urllib.parse
 from email.utils import parsedate_to_datetime
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
@@ -42,8 +43,13 @@ def log(msg):
     print(msg, flush=True)
 
 
+def url_segura(url):
+    """Percent-encode caracteres nao-ASCII (ex.: aspas curvas) na URL."""
+    return urllib.parse.quote(url, safe=":/?#[]@!$&'()*+,;=%~")
+
+
 def baixar(url, timeout=25):
-    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    req = urllib.request.Request(url_segura(url), headers={"User-Agent": UA})
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return r.read()
 
@@ -112,6 +118,34 @@ def extensao_img(url):
     return "." + m.group(1).lower() if m else ".jpg"
 
 
+def extrai_imagem(bloco):
+    """Acha a imagem de destaque em varios formatos de RSS."""
+    # 1. EBC (Agencia Brasil)
+    m = re.search(r"<imagem-destaque[^>]*>(.*?)</imagem-destaque>", bloco, re.S | re.I)
+    if m and m.group(1).strip():
+        return limpa_texto(m.group(1))
+    # 2. media:content / media:thumbnail
+    m = re.search(r'<media:(?:content|thumbnail)[^>]*\burl=["\']([^"\']+)["\']', bloco, re.I)
+    if m:
+        return html.unescape(m.group(1))
+    # 3. enclosure (apenas imagens)
+    for e in re.finditer(r"<enclosure\b[^>]*>", bloco, re.I):
+        tag = e.group(0)
+        url = re.search(r'url=["\']([^"\']+)["\']', tag, re.I)
+        if not url:
+            continue
+        tipo = re.search(r'type=["\']([^"\']+)["\']', tag, re.I)
+        if (tipo and tipo.group(1).lower().startswith("image")) or \
+           re.search(r"\.(jpe?g|png|webp|gif)", url.group(1), re.I):
+            return html.unescape(url.group(1))
+    # 4. primeiro <img> dentro do conteudo/descricao
+    corpo = html.unescape(pega("content:encoded", bloco) or pega("description", bloco))
+    m = re.search(r'<img[^>]*\bsrc=["\']([^"\']+)["\']', corpo, re.I)
+    if m:
+        return m.group(1)
+    return ""
+
+
 def baixar_imagem(url, nome_base):
     if not url:
         return ""
@@ -138,7 +172,7 @@ def itens_do_feed(xml):
     return re.findall(r"<item>(.*?)</item>", xml, re.S | re.I)
 
 
-def processa_item(bloco, editoria, baixar_imgs):
+def processa_item(bloco, editoria, fonte, baixar_imgs):
     link = limpa_texto(pega("link", bloco))
     if not link:
         return None
@@ -147,15 +181,16 @@ def processa_item(bloco, editoria, baixar_imgs):
         return None
 
     ident = slug(link)
-    img_url = limpa_texto(pega("imagem-destaque", bloco)) or ""
-    corpo = sanitiza_corpo(pega("description", bloco))
+    img_url = extrai_imagem(bloco)
+    # corpo: prefere o conteudo completo (content:encoded); senao, a descricao
+    corpo = sanitiza_corpo(pega("content:encoded", bloco) or pega("description", bloco))
     # resumo = corpo limpo (sem tags), primeiras ~240 letras
     resumo = re.sub(r"<[^>]+>", "", corpo)
     resumo = re.sub(r"^\s*Logo Ag.ncia Brasil\s*", "", resumo)
     resumo = re.sub(r"\s+", " ", resumo).strip()
     if len(resumo) > 240:
         resumo = resumo[:240].rsplit(" ", 1)[0] + "..."
-    autor = limpa_texto(pega("dc:creator", bloco)) or "Redação"
+    autor = limpa_texto(pega("dc:creator", bloco)) or fonte or "Redação"
 
     data_raw = limpa_texto(pega("pubDate", bloco))
     try:
@@ -184,6 +219,7 @@ def processa_item(bloco, editoria, baixar_imgs):
         "data_iso": data_iso,
         "_ordem": ordem,
         "editoria": editoria,
+        "fonte": fonte,
         "fonte_url": link,
         "tags": tags,
     }
@@ -194,15 +230,23 @@ def main():
     cfg = json.load(open(os.path.join(AQUI, "feeds.json"), encoding="utf-8"))
     max_ed = int(cfg.get("max_por_editoria", 12))
     baixar_imgs = bool(cfg.get("baixar_imagens", True))
+    # aceita a chave nova ("fontes") ou a antiga ("editorias")
+    lista_fontes = cfg.get("fontes") or cfg.get("editorias") or []
 
     vistos = set()
     noticias = []
-    editorias = []
+    editorias = []          # editorias unicas, na ordem de aparicao
+    fontes = []             # creditos unicos
 
-    for ed in cfg["editorias"]:
-        nome, url = ed["nome"], ed["feed"]
-        editorias.append(nome)
-        log("-> %s" % nome)
+    for src in lista_fontes:
+        nome = src["nome"]
+        url = src["feed"]
+        fonte = src.get("fonte", cfg.get("credito_fonte", "Redação"))
+        if nome not in editorias:
+            editorias.append(nome)
+        if fonte not in fontes:
+            fontes.append(fonte)
+        log("-> %s (%s)" % (nome, fonte))
         try:
             xml = texto(url)
         except Exception as e:
@@ -212,7 +256,7 @@ def main():
         for bloco in itens_do_feed(xml):
             if contados >= max_ed:
                 break
-            item = processa_item(bloco, nome, baixar_imgs)
+            item = processa_item(bloco, nome, fonte, baixar_imgs)
             if not item or item["id"] in vistos:
                 continue
             vistos.add(item["id"])
@@ -226,7 +270,8 @@ def main():
 
     pacote = {
         "titulo_site": "GAZETA MINAS",
-        "credito_fonte": cfg.get("credito_fonte", "Agência Brasil / EBC"),
+        "fontes": fontes,
+        "credito_fonte": " • ".join(fontes),
         "atualizado_em": datetime.datetime.now().astimezone().isoformat(),
         "editorias": editorias,
         "noticias": noticias,

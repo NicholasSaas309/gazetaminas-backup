@@ -1,8 +1,14 @@
 // Gerado automaticamente por atualizar.py - NAO editar a mao.
 window.GM_DADOS = {
  "titulo_site": "GAZETA MINAS",
- "credito_fonte": "Agencia Brasil / EBC",
- "atualizado_em": "2026-12-06T21:21:08.804376-03:00",
+ "fontes": [
+  "Agência Brasil",
+  "ONU News",
+  "Agência Pública",
+  "Brasil de Fato"
+ ],
+ "credito_fonte": "Agência Brasil • ONU News • Agência Pública • Brasil de Fato",
+ "atualizado_em": "2026-12-06T22:20:26.210131-03:00",
  "editorias": [
   "Política",
   "Economia",
@@ -18,6 +24,26 @@ window.GM_DADOS = {
  ],
  "noticias": [
   {
+   "id": "fifa-apresenta-mascote-da-copa-do-mundo-feminina-de-2027-no-brasil",
+   "titulo": "Fifa apresenta a mascote da Copa do Mundo Feminina de 2027 no Brasil",
+   "resumo": "A Fifa apresentou ao público neste domingo (6) a mascote oficial da Copa do Mundo Feminina de 2027 no Brasil, a primeira da América do Sul. O nome dela é Zanara, uma arara colorida nativa da Mata Atlântica. A personagem foi apresentada...",
+   "corpo_html": "<p>A Fifa apresentou ao público neste domingo (6) a mascote oficial da Copa do Mundo Feminina de 2027 no Brasil, a primeira da América do Sul. O nome dela é Zanara, uma arara colorida nativa da Mata Atlântica. A personagem foi apresentada pela Rainha Marta, na CCXP, a tradicional convenção brasileira de cultura Pop, em São Paulo. Zanara também entrou em campo e fez graça no Estádio Mané Garrincha, antes da <a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/palmeiras-derrota-gremio-e-fatura-pentacampeonato-na-copa-do-brasil\" target=\"_blank\" rel=\"noopener nofollow\"><strong>final da Copa do Brasil.</strong></a></p>\n\n<p>“Zanara personifica a alegria, a energia e a paixão que tornam o Brasil tão especial, e eu não poderia estar mais feliz em apresentá-la ao mundo. Ela é a embaixadora perfeita para um torneio que vai ser épico\", projetou a meia-atacante brasileira, que defende atualmente o Orlando Pride (Estados Unidos).</p>\n\n<blockquote>\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/copa-feminina-2027-tem-450-mil-ingressos-sao-vendidos-no-1o-dia\" target=\"_blank\" rel=\"noopener nofollow\">Copa Feminina 2027 tem 450 mil ingressos vendidos no primeiro dia .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/palmeiras-derrota-gremio-e-fatura-pentacampeonato-na-copa-do-brasil\" target=\"_blank\" rel=\"noopener nofollow\">Palmeiras derrota Grêmio e fatura pentacampeonato na Copa do Brasil.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/selecao-feminina-sofre-virada-do-japao-em-ultimo-compromisso-do-ano\" target=\"_blank\" rel=\"noopener nofollow\">Seleção feminina sofre virada do Japão em último compromisso do ano .</a></li></ul>Introducing Zanara™! ⭐ The Official Mascot of the #FIFAWWC 2027! 🙌 #GoEpic https://t.co/y7zACZXTgV</p>\n— FIFA Women's World Cup (@FIFAWWC) <a href=\"https://x.com/FIFAWWC/status/2129655969470615984?ref_src=twsrc%5Etfw\" target=\"_blank\" rel=\"noopener nofollow\">December 6, 2026</a></blockquote>\n\n<p>Segundo a entidade que regula o futebol profissional, a arara foi escolhida como mascote por figurar entre os animais mais emblemáticos do país.</p>\n\n<p>“Com seu espírito alegre, tipicamente brasileiro, ela nos ajudará a divulgar uma mensagem que está no centro da competição: o futebol pertence a todas as meninas e a todos os meninos. E, em 2027, vamos celebrar isso de uma maneira verdadeiramente única e colorida\", frisou Gianni Infantino, presidente da Fifa.</p>\n\n<p>A partir de hoje, Zanara poderá ser vista em eventos físicos e também em ambientes virtuais, antes e depois da Copa do Mundo. A mascote também será personagem de jogos a serem lançados pela Fifa no Roblox. Na próxima sexta-feira (11), ela comparecerá ao sorteio dos grupos da primeira fase do Mundial, no Museu de Arte Moderna (MAM), no Rio de Janeiro. Além do Brasil, com vaga assegurada por ser o país-sede, a competição reunirá outras 31 seleções a partir de 24 de junho do ano que vem, dia da abertura da competição no Maracanã. </p>\n\n<p>Ao todo 28 equipes já estão classificadas. Sete delas carimbaram o passaporte na última rodada da repescagem das Eliminatórias da Europa, no sábado (5): Holanda, Inglaterra, Irlanda, Islândia, Itália, Noruega e Suécia. As últimas três vagas serão disputadas por seis seleções na repescagem intercontinental, entre 23 de fevereiro e 6 de março de 2027. Seguem na luta por vaga África do Sul, Áustria, El Salvador, Gana, Haiti e Venezuela.</p>",
+   "imagem": "dados/imagens/fifa-apresenta-mascote-da-copa-do-mundo-feminina-de-2027-no-brasil.png",
+   "autor": "Agência Brasil",
+   "data_iso": "2026-12-06T21:22:00-03:00",
+   "editoria": "Esporte",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/fifa-apresenta-mascote-da-copa-do-mundo-feminina-de-2027-no-brasil",
+   "tags": [
+    "Esportes",
+    "mascite",
+    "Copa do Mundo Feminina 2027",
+    "Marta",
+    "Fifa",
+    "Arara"
+   ]
+  },
+  {
    "id": "palmeiras-derrota-gremio-e-fatura-pentacampeonato-na-copa-do-brasil",
    "titulo": "Palmeiras derrota Grêmio e fatura pentacampeonato na Copa do Brasil",
    "resumo": "O Palmeiras conquistou o pentacampeonato da Copa do Brasil neste domingo (6), após vencer o Grêmio por 2 a 1, diante de 67 mil torcedores que lotaram o Estádio Mané Garrincha, em Brasília, na primeira final única da história do torneio. O...",
@@ -26,6 +52,7 @@ window.GM_DADOS = {
    "autor": "Agência Brasil",
    "data_iso": "2026-12-06T19:40:00-03:00",
    "editoria": "Esporte",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/palmeiras-derrota-gremio-e-fatura-pentacampeonato-na-copa-do-brasil",
    "tags": [
     "Esportes",
@@ -45,6 +72,7 @@ window.GM_DADOS = {
    "autor": "Guilherme Jeronymo - Repórter da Agência Brasil",
    "data_iso": "2026-12-06T18:02:00-03:00",
    "editoria": "Meio Ambiente",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-discute-neste-domingo-acoes-contra-queimadas",
    "tags": [
     "queimadas",
@@ -63,6 +91,7 @@ window.GM_DADOS = {
    "autor": "EBC",
    "data_iso": "2026-12-06T18:00:00-03:00",
    "editoria": "Cultura",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/faixa-infantil-tv-brasil-animada-tera-conteudos-ineditos",
    "tags": [
     "TV Brasil",
@@ -79,6 +108,7 @@ window.GM_DADOS = {
    "autor": "Wellton Máximo – Repórter da Agência Brasil",
    "data_iso": "2026-12-06T17:42:00-03:00",
    "editoria": "Meio Ambiente",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/bb-alcanca-resultado-historico-em-avaliacao-socioambiental",
    "tags": [
     "Banco do Brasil",
@@ -97,11 +127,32 @@ window.GM_DADOS = {
    "autor": "Alexander Cornwell, Nidal al-Mughrabi e Eman Abouhassira - Repórteres da Reuters*",
    "data_iso": "2026-12-06T17:04:00-03:00",
    "editoria": "Internacional",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/exercito-israelense-mata-lider-da-ala-armada-do-hamas-em-gaza",
    "tags": [
     "Gaza",
     "Israel",
     "Benjamin Netanyahu"
+   ]
+  },
+  {
+   "id": "lula-descarta-cortes-na-saude-e-educacao-e-celebra-proibicao-das-bets-em-live",
+   "titulo": "Lula descarta cortes em saúde e educação e celebra proibição das bets em live",
+   "resumo": "O presidente Luiz Inácio Lula da Silva participou de uma live de 1h30 com o deputado federal André Janones (Rede-MG), neste domingo (6), e comentou sobre ajuste fiscal, apostas on-line e política internacional. Durante a entrevista, Lula...",
+   "corpo_html": "O presidente Luiz Inácio Lula da Silva participou de uma live de 1h30 com o deputado federal André Janones (Rede-MG), neste domingo (6), e comentou sobre ajuste fiscal, apostas on-line e política internacional. Durante a entrevista, Lula garantiu que não fará cortes nas áreas da saúde e da educação e que não haverá mudanças nos […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/06/lula-descarta-cortes-na-saude-e-educacao-e-celebra-proibicao-das-bets-em-live/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-06T20:02:27+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/06/lula-descarta-cortes-na-saude-e-educacao-e-celebra-proibicao-das-bets-em-live/",
+   "tags": [
+    "Brasil",
+    "ajuste fiscal",
+    "américa latina",
+    "apostas online",
+    "Benefícios sociais",
+    "Brasil e consumo"
    ]
   },
   {
@@ -113,6 +164,7 @@ window.GM_DADOS = {
    "autor": "Phil Stewart e Matt Spetalnick - Repórteres da Reuters*",
    "data_iso": "2026-12-06T16:39:00-03:00",
    "editoria": "Internacional",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/eua-exercito-fuzila-nidal-hasan-autor-de-tiroteio-em-base-militar",
    "tags": [
     "EUA",
@@ -129,6 +181,7 @@ window.GM_DADOS = {
    "autor": "Iara Balduino - Repórter da Agência Brasil",
    "data_iso": "2026-12-06T15:24:00-03:00",
    "editoria": "Política",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-brasil-nunca-esteve-tao-preparado-para-enfrentar-el-nino",
    "tags": [
     "Lula",
@@ -146,6 +199,7 @@ window.GM_DADOS = {
    "autor": "Guilherme Jeronymo - Repórter da Agência Brasil",
    "data_iso": "2026-12-06T15:10:00-03:00",
    "editoria": "Esporte",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/final-da-copa-do-brasil-em-brasilia-tera-teste-para-acoes-antidrone",
    "tags": [
     "Esportes",
@@ -164,12 +218,33 @@ window.GM_DADOS = {
    "autor": "Andreia Verdélio – Repórter da Agência Brasil",
    "data_iso": "2026-12-06T14:50:00-03:00",
    "editoria": "Justiça",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-forma-maioria-favor-da-lei-da-dosimetria",
    "tags": [
     "stf",
     "Lei da Dosimetria",
     "Jair Bolsonaro",
     "8 de janeiro"
+   ]
+  },
+  {
+   "id": "contra-xenofobia-e-pelo-direito-ao-voto-marcha-reune-imigrantes-e-refugiados-em-sao-paulo",
+   "titulo": "Contra xenofobia e pelo direito ao voto, marcha reúne imigrantes e refugiados em São Paulo",
+   "resumo": "Com o lema “Migrar e lutar é resistir: contra a xenofobia e pelo voto imigrante”, ocorre, neste domingo (6), em São Paulo, a 18ª edição da Marcha dos Imigrantes e Refugiados. Neste ano, a manifestação coloca no centro do debate público a...",
+   "corpo_html": "Com o lema “Migrar e lutar é resistir: contra a xenofobia e pelo voto imigrante”, ocorre, neste domingo (6), em São Paulo, a 18ª edição da Marcha dos Imigrantes e Refugiados. Neste ano, a manifestação coloca no centro do debate público a reivindicação pelo direito de votar e ser votado no Brasil. Apesar de residirem […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/06/contra-xenofobia-e-pelo-direito-ao-voto-marcha-reune-imigrantes-e-refugiados-em-sao-paulo/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Gabriela Peres",
+   "data_iso": "2026-12-06T17:38:09+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/06/contra-xenofobia-e-pelo-direito-ao-voto-marcha-reune-imigrantes-e-refugiados-em-sao-paulo/",
+   "tags": [
+    "Direitos",
+    "acesso a direitos",
+    "acesso a serviços",
+    "ações contra racismo",
+    "avenida paulista",
+    "combate à xenofobia"
    ]
   },
   {
@@ -181,6 +256,7 @@ window.GM_DADOS = {
    "autor": "Iara Balduino - Repórter da Agência Brasil",
    "data_iso": "2026-12-06T14:27:00-03:00",
    "editoria": "Política",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/com-foco-na-economia-lula-diz-que-fara-deste-o-melhor-mandato",
    "tags": [
     "Lula",
@@ -192,6 +268,26 @@ window.GM_DADOS = {
    ]
   },
   {
+   "id": "lei-da-dosimetria-stf-forma-maioria-para-reduzir-penas-de-condenados-pelo-8-de-janeiro",
+   "titulo": "Lei da Dosimetria: STF forma maioria para reduzir penas de condenados pelo 8 de Janeiro",
+   "resumo": "O Supremo Tribunal Federal (STF) formou maioria para validar a Lei da Dosimetria, que reduz as penas de condenados pelos ataques de 8 de janeiro de 2023 e pela trama golpista. A decisão beneficiará o ex-presidente Jair Bolsonaro. O...",
+   "corpo_html": "O Supremo Tribunal Federal (STF) formou maioria para validar a Lei da Dosimetria, que reduz as penas de condenados pelos ataques de 8 de janeiro de 2023 e pela trama golpista. A decisão beneficiará o ex-presidente Jair Bolsonaro. O julgamento está sendo realizado em sessão virtual, iniciada às 11h de sexta-feira (4), e prossegue até […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/06/lei-da-dosimetria-stf-forma-maioria-para-reduzir-penas-de-condenados-pelo-8-de-janeiro/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-06T17:26:09+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/06/lei-da-dosimetria-stf-forma-maioria-para-reduzir-penas-de-condenados-pelo-8-de-janeiro/",
+   "tags": [
+    "abatimento de dias da pena",
+    "abolição do Estado Democrático de Direito",
+    "Ações Diretas de Inconstitucionalidade",
+    "alexandre de moraes",
+    "andré mendonça",
+    "ataques de 8 de janeiro de 2023"
+   ]
+  },
+  {
    "id": "lula-diz-que-brasil-trabalha-para-zerar-apostas-line",
    "titulo": "Lula diz que Brasil trabalha para zerar apostas on-line",
    "resumo": "O presidente Luiz Inácio Lula da Silva afirmou neste domingo (6) que o governo vai zerar as apostas on-line no Brasil, as chamadas bets. Segundo ele, a polícia federal tem trabalhado para impedir novos sites de apostas que surgiram após a...",
@@ -200,6 +296,7 @@ window.GM_DADOS = {
    "autor": "Iara Balduino - Repórter da Agência Brasil",
    "data_iso": "2026-12-06T13:51:00-03:00",
    "editoria": "Política",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-brasil-trabalha-para-zerar-apostas-line",
    "tags": [
     "Lula",
@@ -207,6 +304,26 @@ window.GM_DADOS = {
     "Live",
     "economia",
     "André Janones"
+   ]
+  },
+  {
+   "id": "imigrantes-detidos-pelo-ice-fazem-greve-de-fome-em-oito-centros-dos-eua",
+   "titulo": "Imigrantes detidos pelo ICE fazem greve de fome em oito centros dos EUA",
+   "resumo": "Centenas de imigrantes presos em pelo menos oito centros de detenção de cinco estados estadunidenses iniciaram greve de fome entre o final de novembro e o início de dezembro de 2026. Esta é a segunda greve em centros de detenção do Serviço...",
+   "corpo_html": "Centenas de imigrantes presos em pelo menos oito centros de detenção de cinco estados estadunidenses iniciaram greve de fome entre o final de novembro e o início de dezembro de 2026. Esta é a segunda greve em centros de detenção do Serviço de Imigração e Alfândega (ICE) dos Estados Unidos. O objetivo é protestar contra […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/06/imigrantes-detidos-pelo-ice-fazem-greve-de-fome-em-oito-centros-dos-eua/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-06T16:50:00+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/06/imigrantes-detidos-pelo-ice-fazem-greve-de-fome-em-oito-centros-dos-eua/",
+   "tags": [
+    "Internacional",
+    "abusos por funcionários",
+    "advertências do ICE",
+    "assistência médica",
+    "ativistas",
+    "avaliação médica"
    ]
   },
   {
@@ -218,6 +335,7 @@ window.GM_DADOS = {
    "autor": "EBC",
    "data_iso": "2026-12-06T13:01:00-03:00",
    "editoria": "Cultura",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/recordar-tv-resgata-apresentacao-historica-de-belchior",
    "tags": [
     "EBC",
@@ -235,6 +353,7 @@ window.GM_DADOS = {
    "autor": "Agência Brasil",
    "data_iso": "2026-12-06T12:19:00-03:00",
    "editoria": "Geral",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/aposta-do-ceara-leva-premio-da-mega-sena-veja-dezenas-sorteadas",
    "tags": [
     "undefined"
@@ -249,6 +368,7 @@ window.GM_DADOS = {
    "autor": "Guilherme Jeronymo - Repórter da Agência Brasil",
    "data_iso": "2026-12-06T12:11:00-03:00",
    "editoria": "Política",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/sete-municipios-tem-eleicoes-suplementares-neste-domingo",
    "tags": [
     "eleições suplementares",
@@ -256,6 +376,26 @@ window.GM_DADOS = {
     "Vice-Prefeito",
     "Câmara Municipal",
     "Justiça Eleitoral"
+   ]
+  },
+  {
+   "id": "mural-de-os-gemeos-em-homenagem-a-memoria-ferroviaria-e-apagado-por-concessionaria-em-sao-",
+   "titulo": "Mural de ‘Os Gêmeos’, em homenagem à memória ferroviária, é apagado por concessionária em São Paulo",
+   "resumo": "Na última semana, um mural de 22 anos assinado pela dupla de artistas Os Gêmeos, formada pelos irmãos Otávio e Gustavo Pandolfo, foi apagado da Estação Lapa, na Linha 7-Rubi, na zona oeste de São Paulo. O grafite foi uma homenagem aos 150...",
+   "corpo_html": "Na última semana, um mural de 22 anos assinado pela dupla de artistas Os Gêmeos, formada pelos irmãos Otávio e Gustavo Pandolfo, foi apagado da Estação Lapa, na Linha 7-Rubi, na zona oeste de São Paulo. O grafite foi uma homenagem aos 150 anos da primeira ferrovia brasileira, inaugurada pelo Barão de Mauá em 30 […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/06/mural-de-os-gemeos-em-homenagem-a-memoria-ferroviaria-e-apagado-por-concessionaria-em-sao-paulo/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-06T15:02:50+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/06/mural-de-os-gemeos-em-homenagem-a-memoria-ferroviaria-e-apagado-por-concessionaria-em-sao-paulo/",
+   "tags": [
+    "Cultura",
+    "150 anos da primeira ferrovia brasileira",
+    "450 anos da cidade de São Paulo",
+    "Alê Youssef",
+    "arte contemporânea",
+    "arte e memória histórica"
    ]
   },
   {
@@ -267,6 +407,7 @@ window.GM_DADOS = {
    "autor": "EBC",
    "data_iso": "2026-12-06T11:59:00-03:00",
    "editoria": "Esporte",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/gremio-x-palmeiras-radio-nacional-transmite-final-da-copa-do-brasil",
    "tags": [
     "Esportes",
@@ -285,6 +426,7 @@ window.GM_DADOS = {
    "autor": "Ana Beatriz Oliveira*",
    "data_iso": "2026-12-06T11:33:00-03:00",
    "editoria": "Educação",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/estudantes-usam-tecnologia-para-enfrentar-problemas-locais",
    "tags": [
     "IA",
@@ -304,12 +446,33 @@ window.GM_DADOS = {
    "autor": "Isabela Vieira - Repórter da Agência Brasil",
    "data_iso": "2026-12-06T10:24:00-03:00",
    "editoria": "Direitos Humanos",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/pesquisadores-propoem-instituto-de-pesquisa-sobre-populacao-negra",
    "tags": [
     "População Negra",
     "Igualdade Racial",
     "Racismo",
     "Consciência Negra"
+   ]
+  },
+  {
+   "id": "jair-bolsonaro-recebe-alta-hospitalar-apos-16-dias-internado-e-retorna-a-prisao-domiciliar",
+   "titulo": "Jair Bolsonaro recebe alta hospitalar após 16 dias internado e retorna à prisão domiciliar",
+   "resumo": "O ex-presidente Jair Bolsonaro recebeu alta nesse sábado (5) após ficar 16 dias internado no Hospital DF Star, em Brasília. Ele tratava uma obstrução intestinal e uma pneumonia. Em nota, o hospital informou que o tratamento seguirá com...",
+   "corpo_html": "O ex-presidente Jair Bolsonaro recebeu alta nesse sábado (5) após ficar 16 dias internado no Hospital DF Star, em Brasília. Ele tratava uma obstrução intestinal e uma pneumonia. Em nota, o hospital informou que o tratamento seguirá com acompanhamento domiciliar da equipe médica assistente. Bolsonaro foi levado ao hospital após sentir fortes dores abdominais em […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/06/jair-bolsonaro-recebe-alta-hospitalar-apos-16-dias-internado-e-retorna-a-prisao-domiciliar/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-06T13:14:37+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/06/jair-bolsonaro-recebe-alta-hospitalar-apos-16-dias-internado-e-retorna-a-prisao-domiciliar/",
+   "tags": [
+    "27 anos de prisão",
+    "acompanhamento domiciliar",
+    "alta hospitalar",
+    "brasilia",
+    "cirurgias de Bolsonaro",
+    "complicações intestinais"
    ]
   },
   {
@@ -321,6 +484,7 @@ window.GM_DADOS = {
    "autor": "Manuela Castro – TV Brasil",
    "data_iso": "2026-12-06T09:41:00-03:00",
    "editoria": "Economia",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/no-peru-porto-de-chancay-conecta-regiao-com-mercado-asiatico",
    "tags": [
     "Ferrovia Transoceânica",
@@ -339,6 +503,7 @@ window.GM_DADOS = {
    "autor": "Manuela Castro – TV Brasil",
    "data_iso": "2026-12-06T09:26:00-03:00",
    "editoria": "Economia",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/produtores-de-ro-apostam-que-ferrovia-vai-impulsionar-exportacoes",
    "tags": [
     "Ferrovia Transoceânica",
@@ -357,6 +522,7 @@ window.GM_DADOS = {
    "autor": "Fabíola Sinimbú – Repórter da Agência Brasil",
    "data_iso": "2026-12-06T08:56:00-03:00",
    "editoria": "Meio Ambiente",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/conheca-os-caminhos-para-politica-climatica-depois-da-cop31",
    "tags": [
     "COP31",
@@ -364,6 +530,45 @@ window.GM_DADOS = {
     "mapa do caminho",
     "Justiça Climática",
     "multilateralismo"
+   ]
+  },
+  {
+   "id": "queimadas-na-amazonia-saltaram-apos-2o-turno-das-eleicoes-aponta-promotora-de-santarem-pa",
+   "titulo": "Queimadas na Amazônia saltaram após 2º turno das eleições, aponta promotora de Santarém (PA)",
+   "resumo": "Natural de Santarém (PA), a promotora de Justiça do Ministério Público do Estado do Pará Lilian Regina Furtado Braga vê, ao longo dos anos, uma mudança na forma como o fogo é usado na região e atribui a questões econômicas — como o avanço...",
+   "corpo_html": "Natural de Santarém (PA), a promotora de Justiça do Ministério Público do Estado do Pará Lilian Regina Furtado Braga vê, ao longo dos anos, uma mudança na forma como o fogo é usado na região e atribui a questões econômicas — como o avanço da monocultura de grãos — e também políticas o aumento das […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/06/queimadas-na-amazonia-saltaram-apos-2o-turno-das-eleicoes-aponta-promotora-de-santarem-pa/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Luís Indriunas",
+   "data_iso": "2026-12-06T10:00:00+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/06/queimadas-na-amazonia-saltaram-apos-2o-turno-das-eleicoes-aponta-promotora-de-santarem-pa/",
+   "tags": [
+    "Socioambiental",
+    "agricultura familiar",
+    "alter do chão",
+    "amazônia brasileira",
+    "Amazônia Legal",
+    "ameaças à floresta"
+   ]
+  },
+  {
+   "id": "politica-sintetica-impactos-da-ia-na-producao-de-conteudos-politicos",
+   "titulo": "O que é política sintética? — com Isabela Kalil",
+   "resumo": "A cada ano, a inteligência artificial tem transformado a maneira de fazer política. Nas eleições de 2026, a tecnologia foi usada para criar vídeos e imagens de candidatos em situações que nunca aconteceram, mas também para aproximar...",
+   "corpo_html": "<p>A cada ano, a inteligência artificial tem transformado a maneira de fazer política. Nas eleições de 2026, a tecnologia foi usada para criar vídeos e imagens de candidatos em situações que nunca aconteceram, mas também para aproximar campanhas e eleitores, produzir memes e personalizar mensagens para diferentes públicos. Uma mudança que, para a entrevistada do Pauta Pública desta semana, representa uma nova forma de fazer política, a política sintética.</p>\n\n<p>Isabela Kalil, que é antropóloga e coordenadora do Observatório da Extrema Direita, fala sobre seu livro <em>Política sintética: como a inteligência artificial transforma os políticos, as eleições e a democracia?</em></p>\n\n<p>“O sintético é tudo aquilo que é produzido pela inteligência artificial, que não necessariamente é falso, mas é a junção de diferentes elementos, uma recomposição”, afirma. Na conversa com Andrea Dip, Kalil explica como a inteligência artificial e as Big Techs estão transformando as campanhas eleitorais, a comunicação política e a própria disputa pela realidade. “[A IA] altera questões linguísticas, a nossa percepção do tempo, do espaço e das relações. E ela vai alterar elementos fundamentais da experiência política, desde afetos até questões mais técnicas. Isso é algo novo”, acrescenta.</p>\n\n\t\t\t\n\t\t\t\t\n\t\t\t\n\t\tIsabela Kalil é antropóloga e coordenadora do Observatório da Extrema Direita\n\n<p>Leia os principais pontos da conversa e ouça o podcast completo abaixo.</p>\n\n\t\n\n\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t<a href=\"#_\" target=\"_blank\" rel=\"noopener nofollow\">\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t<i></i>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t<i></i>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\n\t\t\t\t\n\t\t\n\t\t\t\t\t\t\t\t\tEP 245\n\t\t\t\t\t\t\t\t\t\t\tO que é Política Sintética? — com Isabela Kalil\t\t\t\t\t\t\t\n\t\t\n\t\t\t<p>\n\t\t\t\t\n\t\t\t\t\t4 de dezembro de 2026\n\t\t\t\t\t·\n\t\t\t\t\n\t\t\t\tA antropóloga Isabela Kalil discute os impactos da IA na produção e circulação de conteúdos políticos</p>\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t<a href=\"#_\" target=\"_blank\" rel=\"noopener nofollow\">\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t<i></i>\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t<i></i>\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t0:00\n\t\t\t\t\t\t\t\t\t\t-:–\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t<a href=\"#_\" target=\"_blank\" rel=\"noopener nofollow\"><i></i>15</a>\n\t\t\t\t\t\t\t\t\t\t\t<a href=\"#_\" target=\"_blank\" rel=\"noopener nofollow\"><i></i>15</a>\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t<a href=\"#_\" target=\"_blank\" rel=\"noopener nofollow\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t<i></i>\n\t\t\t\t\t\t\t\t\t\t\t\t\t<i></i>\n\t\t\t\t\t\t\t\t\t\t\t\t\t<i></i>\n\t\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t<a href=\"https://apublica.org/wp-content/uploads/2026/12/AUDIO-FINAL-KALIL-POLITICA-SINTETICA.mp3\" target=\"_blank\" rel=\"noopener nofollow\"><i></i></a>\n\t\t\t\t\t\t\t\t\t\t\t<a href=\"https://apublica.org/podcast/2026/12/podcast-pauta-publica/o-que-e-politica-sintetica-com-isabela-kalil/\" target=\"_blank\" rel=\"noopener nofollow\"><i></i></a>\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\n\t\t\t\t\t<a href=\"https://apublica.org/podcast/2023/02/podcast-pauta-publica/\" target=\"_blank\" rel=\"noopener nofollow\">Veja mais episódios desta série</a>\n\t\t\t\t\n\t\n\t\n\n<p><strong>Qual é o conceito explorado no seu livro, recém-lançado,</strong> <strong><em>Política Sintética</em>? Do que que você tá falando quando você apresenta esse conceito?</strong></p>\n\n<p><em>Política Sintética</em> fala, entre outras coisas, do conceito de inteligência artificial. O sintético é tudo aquilo que é produzido pela inteligência artificial, que não necessariamente é falso, mas é a junção de diferentes elementos, uma recomposição. Quando escrevi <em>Política Sintética</em>, eu tentava tratar de um conjunto mais amplo de modificações, no digital e também fora do digital, na política.</p>\n\n<p>A inteligência artificial é central, mas vale destacar que, quando falo aqui de inteligência artificial, uma coisa que ficou muito marcada no uso político são as chamadas <em>deepfakes</em>, que é quando se coloca o rosto de outra pessoa ou se simula algo que a pessoa não está fazendo, como se estivesse. Em resumo, a política sintética é a defesa de um conceito pelo qual a inteligência artificial, junto com outras mudanças, tem transformado a política e a maneira como fazemos política.</p>\n\n<p>Isso inclui, por exemplo, a atuação das Big Techs na forma como se faz a comunicação política, como entregar o conteúdo de determinado candidato e não entregar o de outro. Ou seja, as plataformas antes eram o lugar em que as coisas aconteciam, o terreno onde isso se dava. Hoje, as Big Techs são atores políticos privilegiados. Enfim, chamo de política sintética um conjunto amplo de modificações; dentre elas, a inteligência artificial está no centro, porque se relaciona basicamente com todas essas mudanças.</p>\n\n<p><strong>Já que entramos no tópico das últimas eleições, pode exemplificar a política sintética com os resultados da última eleição no Brasil?</strong></p>\n\n<p>Na virada do primeiro para o segundo turno, olhando para a campanha do Lula, tivemos uma mudança. No primeiro turno, a campanha foi mais institucionalizada, mais centralizada na campanha oficial; ou seja, o que vimos basicamente foi a campanha oficial. Do primeiro para o segundo turno, houve uma mudança importante, que estamos vendo não só no Brasil, mas que está sendo copiada no mundo inteiro: a descentralização da campanha oficial.</p>\n\n<p>Por exemplo, o grupo de WhatsApp de apoio ao Lula formado pelo Janones é algo descentralizado. Depois, claro, acabou ficando muito próximo da campanha, mas foi uma iniciativa que não partiu do centro da campanha formal. Passamos a ter a atuação dos apoiadores, dos eleitores produzindo conteúdo ativamente, participando da campanha de forma muito ativa, diferente daquele modelo em que havia uma campanha oficial que produzia conteúdos, e as pessoas os consumiam, os conteúdos chegavam às pessoas.</p>\n\n<p>O que vimos foram produtores. Ou seja, os eleitores passaram a produzir a campanha. A extrema direita já vinha fazendo isso havia mais de dez anos, mas hoje há uma diferença. Há, por exemplo, uma coisa que vimos na campanha e que ajuda a entender o uso da inteligência artificial e como ela foi importante. Vou dar dois exemplos.</p>\n\n<p>O primeiro é que o Lula gravou um vídeo. Durante a campanha, vimos que ele começou a fazer vídeo selfie, algo que não fazia, mas gravou um vídeo em que saudava as diferentes cidades, as diferentes comunidades. Ele dizia, então, “aqui, vocês, Rio de Janeiro”. O que aconteceu? Como há a possibilidade de usar inteligência artificial para mudar a voz, esse vídeo foi customizado para cada cidade. Diferentes eleitores receberam um vídeo em que o Lula se referia àquela comunidade e dizia: “Olá, você de…”, seguido do nome daquela cidade. Isso só foi possível com o uso de inteligência artificial. O Brasil tem mais de 5.500 municípios, seria impossível o Lula gravar quase 6 mil vídeos, cada um com o nome de uma cidade. Mas isso faz muita diferença, porque torna o candidato próximo do eleitor.</p>\n\n<p>Essa proximidade tem a ver, por exemplo, com o uso da selfie, em que o celular está na mão e se sente próximo, mas também com essa personalização. Outro uso da inteligência artificial foi, principalmente, nessa campanha, a enorme importância dos fandoms: grupos de fãs da Madonna, da Lady Gaga, enfim, de divas pop. Vimos, por exemplo, vídeos feitos por inteligência artificial que não tinham intenção de enganar, porque todo mundo sabe que, se é uma reprodução com IA de um videoclipe da Taylor Swift e o Lula está dançando no lugar dela, não é o Lula dançando.</p>\n\n<p>Isso produz um tipo de comunicação muito próxima. Tratamos muito a inteligência artificial no sentido de enganar, de um político fazer algo que não fez, mas existe esse uso lúdico, de brincadeira, rotulado como inteligência artificial, e todo mundo sabe que o Lula não dança daquele jeito, que parece não dar piruetas; mesmo assim, acaba funcionando. Esses são dois exemplos.</p>\n\n<p>Poderia dar um terceiro, rápido: fazer cards. Hoje é possível simplesmente pedir que se faça um carrossel com diferentes cards, e os cards são muito mais interessantes do que apenas escrever diretamente. Esses usos, acho, ajudaram a campanha a ser customizada, algo que já observamos na extrema direita há muito tempo: a segmentação de campanha.</p>\n\n<p>Assim, quem é fã da Taylor Swift terá todo um universo para esses fãs e todo um tipo de comunicação muito próximo também do entretenimento, da brincadeira, do lúdico. Isso justamente num momento em que a própria Meta admitia ter feito entregas muito díspares de conteúdo do Flávio Bolsonaro e do Lula. O Flávio Bolsonaro teve muito mais alcance; chamaram isso de falha técnica, mas, mesmo dentro da inteligência artificial da Meta, dava para gerar conteúdo para o Flávio, não para o Lula. Ou seja, esse uso ajudou a driblar essa disparidade de entrega da própria Meta.</p>\n\n<p><strong>O livro indica que a inteligência artificial não pode ser vista só como uma ferramenta de campanha, mas como uma reorganizadora da própria realidade política. Pode explicar esse pensamento?</strong></p>\n\n<p>Após a popularização da IA, começamos a tratar a questão do fake – e com toda razão. Temos uma legislação eleitoral muito importante e, se não vimos isso como um problema maior nesta eleição, é porque temos uma regulação que se antecipou muito. Na convenção do Flávio Bolsonaro, por exemplo, quando aparece no telão o Jair Bolsonaro sintético, dizendo que não era o Bolsonaro, mas que estava ali representando o Bolsonaro e que o Flávio era o escolhido dele. Naquela época, chegamos a discutir, e acho que foi uma discussão corretíssima do ponto de vista jurídico, se o Flávio poderia, inclusive, ter a candidatura cassada. </p>\n\n<p>Tivemos alguns outros acontecimentos pontuais enquanto eu escrevia o livro, mas, como a Justiça Eleitoral é muito rígida, e corretamente, não houve, por exemplo, exploração absurda do Jair sintético. Até porque o Jair teria de se explicar: se ele fez e sabia do vídeo, ele teria problemas, porque não poderia ter feito. Já se a campanha fez sem ele saber, também teriam um problema, porque se atribui uma fala a um terceiro sem que ele concorde com isso.</p>\n\n<p>Além disso, é importante pensar que o uso da inteligência artificial não é mais aquele em que se entra numa caixa de texto, por exemplo, a do ChatGPT, e se faz um prompt, perguntando: “Chat, quero que você gere uma imagem assim”. Não é mais só esse uso. Estamos usando inteligência artificial sem saber. Em determinadas coisas do cotidiano, a inteligência artificial já atravessa tudo o que fazemos, mesmo quando não percebemos.</p>\n\n<p>Por isso, no livro, embora eu fale sobre esse uso político, há uma parte que é a história da inteligência artificial, e dou um exemplo sobre aplicativos de relacionamento. Hoje a inteligência artificial está sendo usada, às vezes sem que saibamos, até para ajudar na pré-seleção de potenciais parceiros românticos. Isso, sem contar o caso de pessoas que literalmente se relacionam afetivamente com um agente de IA. A inteligência artificial está adentrando as plataformas. É o caso da Meta, por exemplo: tem um serviço de mensageria, o WhatsApp, e <a href=\"https://www.estadao.com.br/tecmundo/inteligencia-artificial/maioria-usa-ia-no-whatsapp-para-solicitacoes-envolvendo-contatos-e-clientes-aponta-estudo/?srsltid=AYCX9vKztKOFX4nhmn-kAte5SWlfTHJt4_sXRtv0KRJg6t8BzLHCzioJ\" target=\"_blank\" rel=\"noopener nofollow\">dentro do WhatsApp</a>, uma inteligência artificial.</p>\n\n<p>A inteligência artificial está, cada vez mais, entrando na nossa vida, atravessando-a, sem que necessariamente se faça uma escolha e se entre no chat. Isso acontece, por exemplo, quando vamos escrever um texto na nuvem: por mais que o texto seja autoral e só a pessoa esteja digitando, a inteligência artificial está lá dando sugestões e aprendendo com a escrita.</p>\n\n<p>Há outra coisa que tem acontecido nas plataformas, e acho que ajuda a entender o lugar do Brasil nesta virada promissora, vamos chamar assim. Tivemos, por exemplo, as midterms nos Estados Unidos, com o que estão chamando de onda azul, em referência ao Partido Democrata. Nesse processo, vemos muitos eleitores nos Estados Unidos agradecendo ao Brasil: “Vocês mostraram como se faz”, em referência à virada; ou posts como “Vocês estão orgulhosos de nós, Brasil?”, pois tivemos, de fato, uma virada importante nos Estados Unidos, que faz frente ao trumpismo e o enfraquece muito. E por que temos isso?</p>\n\n<p>Porque, nas plataformas, havia um problema de tradução. Já temos em teste, em diferentes plataformas, a possibilidade de pegar um vídeo gravado, por exemplo, em inglês e, na timeline, no feed, ele aparecer na língua da pessoa, em português. Isso é muito importante, porque significa que pessoas nos Estados Unidos puderam ver e compartilhar conteúdos produzidos por brasileiros, em português, e tiveram acesso a esse conteúdo. </p>\n\n<p>Outra coisa: ela altera questões linguísticas, altera a nossa percepção do tempo, do espaço e das relações. A inteligência artificial vai alterar elementos fundamentais da experiência política, desde afetos até questões mais técnicas.Isso é algo novo.<br><br>Às vezes o usuário vê no feed, por exemplo, um vídeo de um eleitor nos Estados Unidos dizendo que apoia o Brasil, ou algo assim, e não se dá conta de que a tradução daquele vídeo foi feita por inteligência artificial; e, vice-versa, quem produz um vídeo nem sabe que ele vai ser traduzido para outras línguas. O que temos, nesse caso, é a possibilidade de uma espécie de internacionalização dessas lutas progressistas, que responde também a uma internacionalização de tendências autoritárias.</p>\n\n<p>É muito interessante olhar para isso, porque, no final das contas, é o que a extrema direita está fazendo. A extrema direita se tornou global, faz cúpulas conservadoras locais ou globais, como a CPAC [Conferência de Ação Política Conservadora, na sigla em inglês] entre outras, e vai se articulando em torno de lideranças transnacionais. O que vemos agora é o uso da tecnologia para fazer frente a esse processo e na tentativa de também globalizar essas lutas. Para terminar: coletei uma postagem que dizia “essa é a minha deputada”, com uma imagem da Erika Hilton, e acrescentava: “mas eu moro nos Estados Unidos”. A inteligência artificial ajuda também nesse sentido.</p>\n\n<p><strong>No livro, você menciona também como a IA pode congelar ou manipular a imagem de líderes políticos no tempo. Você pode explicar sobre como esse uso simbólico da tecnologia afeta a percepção do eleitor sobre quem realmente também lidera um projeto político? Acho que a gente está nesse momento também de muita personificação na política.</strong></p>\n\n<p>Quando fui escrever sobre essa questão do tempo, eu coletava um material que continua facilmente disponível: <a href=\"https://www.youtube.com/@BabyNewsNetworkYT/shorts\" target=\"_blank\" rel=\"noopener nofollow\">vídeos do Trump bebê,</a> como se fosse uma criança, um bebê de colo. O que acontecia? Começou a chamar a minha atenção o surgimento dessa produção de vários vídeos do Trump criança ou bebê. Percebi que esses vídeos tinham o seguinte objetivo: muitas vezes, um político, no caso principalmente o Trump, dizia coisas extremamente violentas em um discurso altamente autoritário, mas, como a imagem de quem anunciava era a de um bebê, era fofinho, bonitinho; isso era uma maneira de suavizar essa violência, esse autoritarismo.</p>\n\n<p>Comecei a perceber, então, que víamos discursos muito perigosos, discursos contra a vida de determinados grupos, determinadas pessoas, numa performance doce, delicada, de bebê. Não é manipulação, exatamente, porque, de novo, ninguém acredita que o bebê Trump está falando. Mas isso estava sendo utilizado, do ponto de vista da mobilização de sentidos e cognitivo, como uma forma de normalizar e suavizar certos discursos que deveriam ser inaceitáveis no debate público, ainda mais na política institucional.</p>\n\n<p>No caso do Bolsonaro, dava para ver, por exemplo, vídeos de um Bolsonaro fofinho, criança, dizendo coisas extremamente violentas. E, nesse caso, há um problema: o Bolsonaro, como liderança política, está impossibilitado de falar, não sabemos qual é o estado de saúde dele, quanto envelheceu, não sabemos como ele está hoje, e o uso da inteligência artificial, especificamente no caso do Bolsonaro adulto, o congela no tempo. Ele pode ficar doente, pode estar debilitado, pode envelhecer muito, e ainda assim conseguimos ter uma imagem gerada do período em que foi presidente.</p>\n\n<p>Nesse caso, se olharmos para a campanha do Lula, temos um político que vai envelhecendo, o que é parte do processo da vida, e outro que não envelhece, não fica doente, tem uma imagem congelada no tempo. Há algo desigual em ter de um lado uma pessoa real, e, de outro, uma pessoa que pode ter a imagem congelada, inclusive de um período anterior. É possível, por exemplo, congelar a imagem do Bolsonaro até antes de ele ser um político conhecido. A inteligência artificial ajuda a criar e a manipular, digamos, o tempo das coisas.</p>",
+   "imagem": "dados/imagens/politica-sintetica-impactos-da-ia-na-producao-de-conteudos-politicos.jpg",
+   "autor": "Andrea DiP",
+   "data_iso": "2026-12-06T07:00:00+00:00",
+   "editoria": "Geral",
+   "fonte": "Agência Pública",
+   "fonte_url": "https://apublica.org/2026/12/politica-sintetica-impactos-da-ia-na-producao-de-conteudos-politicos/",
+   "tags": [
+    "Português",
+    "Inteligência Artificial",
+    "política",
+    "redes sociais",
+    "tecnologia"
    ]
   },
   {
@@ -375,6 +580,7 @@ window.GM_DADOS = {
    "autor": "Agência Brasil",
    "data_iso": "2026-12-05T20:54:00-03:00",
    "editoria": "Geral",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/jair-bolsonaro-recebe-alta-apos-16-dias-internado-em-brasilia",
    "tags": [
     "Jair Bolsonaro",
@@ -391,6 +597,7 @@ window.GM_DADOS = {
    "autor": "Agência Brasil",
    "data_iso": "2026-12-05T20:33:00-03:00",
    "editoria": "Esporte",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/com-robert-scheidt-brasil-vai-quartas-do-mundial-de-vela-no-rj",
    "tags": [
     "Esportes",
@@ -410,6 +617,7 @@ window.GM_DADOS = {
    "autor": "Agência Brasil",
    "data_iso": "2026-12-05T19:05:00-03:00",
    "editoria": "Política",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-retira-lesao-no-braco-e-passa-por-cirurgia-nas-palpebras-em-sp",
    "tags": [
     "Lula",
@@ -425,6 +633,7 @@ window.GM_DADOS = {
    "autor": "Fabíola Sinimbú - Repórter da Agência Brasil",
    "data_iso": "2026-12-05T18:47:00-03:00",
    "editoria": "Meio Ambiente",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/stf-governo-do-amazonas-contesta-responsabilidade-por-crise-de-fumaca",
    "tags": [
     "emergência ambiental",
@@ -444,6 +653,7 @@ window.GM_DADOS = {
    "autor": "Ana Cristina Campos - Repórter da Agência Brasil",
    "data_iso": "2026-12-05T18:19:00-03:00",
    "editoria": "Cultura",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/shows-na-central-do-brasil-iniciam-comemoracao-do-trem-do-samba",
    "tags": [
     "Trem do Samba",
@@ -461,11 +671,72 @@ window.GM_DADOS = {
    "autor": "Daniella Almeida - Repórter da Agência Brasil",
    "data_iso": "2026-12-05T18:05:00-03:00",
    "editoria": "Meio Ambiente",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/santarem-registra-434-casos-de-intoxicacao-por-fumaca-em-2026",
    "tags": [
     "Santarém",
     "Emergência Ambiental",
     "Incêndios Florestais"
+   ]
+  },
+  {
+   "id": "auditores-do-trabalho-cobram-convocacao-de-aprovados-para-recomposicao-de-quadro-e-fiscali",
+   "titulo": "Auditores do trabalho cobram convocação de aprovados para recomposição de quadro e fiscalização do fim da escala 6×1",
+   "resumo": "Auditores-fiscais do trabalho e aprovados no cadastro reserva do último concurso para a carreira cobram do governo federal a recomposição do quadro da Inspeção do Trabalho. A reivindicação cresce às vésperas da entrada em vigor das novas...",
+   "corpo_html": "Auditores-fiscais do trabalho e aprovados no cadastro reserva do último concurso para a carreira cobram do governo federal a recomposição do quadro da Inspeção do Trabalho. A reivindicação cresce às vésperas da entrada em vigor das novas regras de jornada que acabam com a escala 6×1, no próximo dia 16. “Para que as novas regras […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/05/auditores-do-trabalho-cobram-convocacao-de-aprovados-para-recomposicao-de-quadro-e-fiscalizacao-do-fim-da-escala-6x1/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Rodrigo Chagas",
+   "data_iso": "2026-12-05T21:03:33+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/05/auditores-do-trabalho-cobram-convocacao-de-aprovados-para-recomposicao-de-quadro-e-fiscalizacao-do-fim-da-escala-6x1/",
+   "tags": [
+    "Trabalho",
+    "13 de agosto de 2027",
+    "Anafitra",
+    "auditor fiscal do trabalho",
+    "Auditores do trabalho",
+    "aumento da demanda por fiscalização"
+   ]
+  },
+  {
+   "id": "esporte-e-organizacao-popular-marcam-debate-sobre-resistencia-das-mulheres-em-festa-que-ce",
+   "titulo": "Esporte e organização popular marcam debate sobre resistência das mulheres em festa que celebra 115 anos de Marighella",
+   "resumo": "A celebração dos 115 anos de nascimento do dirigente revolucionário baiano Carlos Marighella dedica espaço central ao debate sobre autodefesa e resistência de gênero neste sábado (5), no Espaço Cultural Elza Soares, na região central da...",
+   "corpo_html": "A celebração dos 115 anos de nascimento do dirigente revolucionário baiano Carlos Marighella dedica espaço central ao debate sobre autodefesa e resistência de gênero neste sábado (5), no Espaço Cultural Elza Soares, na região central da capital paulista. Entre os principais destaques da terceira edição da Festa Marighella, a mesa “Mulheres na luta” articula a […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/05/esporte-e-organizacao-popular-marcam-debate-sobre-resistencia-das-mulheres-em-festa-que-celebra-115-anos-de-marighella/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-05T20:52:27+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/05/esporte-e-organizacao-popular-marcam-debate-sobre-resistencia-das-mulheres-em-festa-que-celebra-115-anos-de-marighella/",
+   "tags": [
+    "Cultura",
+    "Adiamento",
+    "Aston Villa",
+    "ataque de cães",
+    "AVC",
+    "Bournemouth"
+   ]
+  },
+  {
+   "id": "emocionante-historica-e-simbolica-diz-diretor-sobre-exibicao-de-documentario-do-bdf-no-cin",
+   "titulo": "‘Emocionante, histórica e simbólica’, diz diretor sobre exibição de documentário do BdF no cinema São Luiz, no Recife",
+   "resumo": "O diretor Afonso Bezerra definiu como “emocionante, histórica e simbólica” a exibição do documentário “Mãos que Educam, Mãos que Alimentam”, do Brasil de Fato, neste sábado (5), no Cinema São Luiz, no Recife (PE). A sessão gratuita reuniu...",
+   "corpo_html": "O diretor Afonso Bezerra definiu como “emocionante, histórica e simbólica” a exibição do documentário “Mãos que Educam, Mãos que Alimentam”, do Brasil de Fato, neste sábado (5), no Cinema São Luiz, no Recife (PE). A sessão gratuita reuniu educandos, educadores e movimentos populares que participaram da jornada de alfabetização popular retratada no filme. Inaugurado em […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/05/emocionante-historica-e-simbolica-diz-diretor-sobre-exibicao-de-documentario-do-bdf-no-cinema-sao-luiz-no-recife/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Vinicius Sobreira",
+   "data_iso": "2026-12-05T20:27:00+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/05/emocionante-historica-e-simbolica-diz-diretor-sobre-exibicao-de-documentario-do-bdf-no-cinema-sao-luiz-no-recife/",
+   "tags": [
+    "Educação",
+    "alfabetização de adultos",
+    "Alfabetização de Jovens e Adultos",
+    "alfabetização popular",
+    "brasil de fato",
+    "campanha Mãos Solidárias"
    ]
   },
   {
@@ -477,6 +748,7 @@ window.GM_DADOS = {
    "autor": "Fabíola Sinimbú - Repórter da Agência Brasil",
    "data_iso": "2026-12-05T17:00:00-03:00",
    "editoria": "Cultura",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/arte-de-mundano-reivindica-regularizacao-da-profissao-de-brigadista",
    "tags": [
     "brigadistas",
@@ -494,6 +766,7 @@ window.GM_DADOS = {
    "autor": "Agência Brasil",
    "data_iso": "2026-12-05T16:55:00-03:00",
    "editoria": "Esporte",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/selecao-feminina-sofre-virada-do-japao-em-ultimo-compromisso-do-ano",
    "tags": [
     "Esportes",
@@ -505,6 +778,41 @@ window.GM_DADOS = {
    ]
   },
   {
+   "id": "a-apromac-convoca-seus-associados-para-assembleia-geral-ordinaria-no-dia-15-de-dezembro-de",
+   "titulo": "A Apromac convoca seus associados para assembleia geral ordinária no dia 15 de dezembro de 2026",
+   "resumo": "Edital 91 O presidente da Associação dos Produtores Rurais do Matão do Cedro – APROMAC, com sua Sede situada ao Bairro Matão do Cedro, município de São Jerônimo da Serra, em cumprimento às disposições legais e estatutárias conforme rege o...",
+   "corpo_html": "Edital 91 O presidente da Associação dos Produtores Rurais do Matão do Cedro – APROMAC, com sua Sede situada ao Bairro Matão do Cedro, município de São Jerônimo da Serra, em cumprimento às disposições legais e estatutárias conforme rege o Art. 12º de seu estatuto, convoca aos seus associados para se reunirem em ASSEMBLEIA GERAL […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/05/a-apromac-convoca-seus-associados-para-assembleia-geral-ordinaria-no-dia-15-de-dezembro-de-2026/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-05T19:33:00+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/05/a-apromac-convoca-seus-associados-para-assembleia-geral-ordinaria-no-dia-15-de-dezembro-de-2026/",
+   "tags": [
+    "Geral",
+    "15 de Dezembro de 2026",
+    "Anúncio Legal",
+    "Apromac",
+    "Artigo 12º",
+    "Artigo 13º"
+   ]
+  },
+  {
+   "id": "diante-de-super-el-nino-blocos-de-sp-cobram-protocolo-climatico-no-carnaval-com-agua-gratu",
+   "titulo": "Diante de Super El Niño, blocos de SP cobram protocolo climático no Carnaval com água gratuita e proteção a trabalhadores",
+   "resumo": "Diante da previsão meteorológica de ocorrência de um episódio de Super El Niño durante o verão, uma articulação formada por mais de 40 blocos de rua, coletivos culturais e entidades socioambientais protocolou, nesta sexta-feira (4), uma...",
+   "corpo_html": "Diante da previsão meteorológica de ocorrência de um episódio de Super El Niño durante o verão, uma articulação formada por mais de 40 blocos de rua, coletivos culturais e entidades socioambientais protocolou, nesta sexta-feira (4), uma carta na prefeitura de São Paulo cobrando a formulação de um protocolo climático para o Carnaval de 2027. O […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/05/diante-de-super-el-nino-blocos-de-sp-cobram-protocolo-climatico-no-carnaval-com-agua-gratuita-e-protecao-a-trabalhadores/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-05T19:00:00+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/05/diante-de-super-el-nino-blocos-de-sp-cobram-protocolo-climatico-no-carnaval-com-agua-gratuita-e-protecao-a-trabalhadores/",
+   "tags": [
+    "Crise Climática"
+   ]
+  },
+  {
    "id": "moraes-pede-vista-em-julgamento-sobre-escola-civico-militar",
    "titulo": "Moraes pede vista em julgamento sobre escolas cívico-militares em SP",
    "resumo": "O julgamento da Ação Direta de Inconstitucionalidade 7662, que questiona no Supremo Tribunal Federal (STF) a Lei 1.398/2024, de criação do Programa Escola-Cívico Militar no estado de São Paulo, foi suspenso após o pedido de vista do...",
@@ -513,6 +821,7 @@ window.GM_DADOS = {
    "autor": "Fabíola Sinimbú – Repórter da Agência Brasil",
    "data_iso": "2026-12-05T15:27:00-03:00",
    "editoria": "Justiça",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-pede-vista-em-julgamento-sobre-escola-civico-militar",
    "tags": [
     "escola cívico-militar",
@@ -529,6 +838,7 @@ window.GM_DADOS = {
    "autor": "Ana Cristina Campos – Repórter da Agência Brasil",
    "data_iso": "2026-12-05T15:10:00-03:00",
    "editoria": "Meio Ambiente",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/tempestades-atingem-sudeste-centro-oeste-e-sul-neste-fim-de-semana",
    "tags": [
     "Inmet",
@@ -547,6 +857,7 @@ window.GM_DADOS = {
    "autor": "Daniella Almeida – Repórter da Agência Brasil",
    "data_iso": "2026-12-05T14:34:00-03:00",
    "editoria": "Saúde",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sus-mais-medicos-especialistas-supera-meta-e-chega-2036-contratos",
    "tags": [
     "Mais Médicos Especialistas",
@@ -563,6 +874,7 @@ window.GM_DADOS = {
    "autor": "Alexandre Lins - Repórter da Rádio Cultura FM de Belém",
    "data_iso": "2026-12-05T14:08:00-03:00",
    "editoria": "Meio Ambiente",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/atlas-mapeia-manguezais-do-para-e-orienta-preservacao-ambiental",
    "tags": [
     "Mangues",
@@ -580,6 +892,7 @@ window.GM_DADOS = {
    "autor": "Fabíola Sinimbú – Repórter da Agência Brasil",
    "data_iso": "2026-12-05T12:24:00-03:00",
    "editoria": "Meio Ambiente",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/edital-oferece-bolsas-de-ate-r-14-mil-para-pesquisadores-da-caatinga",
    "tags": [
     "caatinga",
@@ -596,6 +909,7 @@ window.GM_DADOS = {
    "autor": "Daniella Almeida - Repórter da Agência Brasil",
    "data_iso": "2026-12-05T12:17:00-03:00",
    "editoria": "Justiça",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/seguindo-relator-nunes-marques-vota-favor-da-lei-da-dosimetria",
    "tags": [
     "Lei da Dosimetria",
@@ -613,6 +927,7 @@ window.GM_DADOS = {
    "autor": "Guilherme Jerônymo - Repórter da Agência Brasil",
    "data_iso": "2026-12-05T12:15:00-03:00",
    "editoria": "Meio Ambiente",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/mpsp-estabelece-recomendacoes-ambientais-para-data-centers-ate-janeiro",
    "tags": [
     "Data centers",
@@ -628,6 +943,7 @@ window.GM_DADOS = {
    "autor": "Daniella Almeida - Repórter da Agência Brasil",
    "data_iso": "2026-12-05T11:32:00-03:00",
    "editoria": "Educação",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/politicas-integradas-sao-fundamentais-para-formar-gestores-escolares",
    "tags": [
     "Instituto Unibanco",
@@ -645,6 +961,7 @@ window.GM_DADOS = {
    "autor": "Agência Brasil",
    "data_iso": "2026-12-05T11:30:00-03:00",
    "editoria": "Justiça",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/responsaveis-por-contratos-de-decoracao-de-natal-em-sp-sao-afastados",
    "tags": [
     "Decoração de Natal",
@@ -663,6 +980,7 @@ window.GM_DADOS = {
    "autor": "Luiz Cláudio Ferreira – Repórter da Agência Brasil",
    "data_iso": "2026-12-05T10:55:00-03:00",
    "editoria": "Direitos Humanos",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/familias-de-16-vitimas-da-ditadura-recebem-certidao-corrigida-no-df",
    "tags": [
     "Ditadura Militar",
@@ -679,6 +997,7 @@ window.GM_DADOS = {
    "autor": "EBC",
    "data_iso": "2026-12-05T10:24:00-03:00",
    "editoria": "Cultura",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-transmite-ao-vivo-31a-edicao-do-trem-do-samba-neste-sabado",
    "tags": [
     "TV Brasil",
@@ -695,6 +1014,7 @@ window.GM_DADOS = {
    "autor": "Douglas Corrêa – Repórter da Agência Brasil",
    "data_iso": "2026-12-05T10:12:00-03:00",
    "editoria": "Justiça",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/operacao-no-rio-mira-lavagem-de-dinheiro-pelo-comando-vermelho",
    "tags": [
     "crime organizado",
@@ -713,6 +1033,7 @@ window.GM_DADOS = {
    "autor": "Manuela Castro – Repórter da TV Brasil",
    "data_iso": "2026-12-05T09:57:00-03:00",
    "editoria": "Economia",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/berco-da-futura-transoceanica-ilheus-ja-sente-impactos-do-projeto",
    "tags": [
     "Ferrovia Transoceânica",
@@ -731,6 +1052,7 @@ window.GM_DADOS = {
    "autor": "Douglas Corrêa – Repórter da Agência Brasil",
    "data_iso": "2026-12-05T09:34:00-03:00",
    "editoria": "Meio Ambiente",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/parque-nacional-da-tijuca-planta-especies-nativas-no-dia-do-voluntario",
    "tags": [
     "Parque Nacional da Tijuca",
@@ -747,6 +1069,7 @@ window.GM_DADOS = {
    "autor": "Manuela Castro – Repórter da TV Brasil",
    "data_iso": "2026-12-05T09:32:00-03:00",
    "editoria": "Economia",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/do-peru-bahia-ferrovia-transoceanica-podera-fortalecer-exportacoes",
    "tags": [
     "Ferrovia Transoceânica",
@@ -757,6 +1080,19 @@ window.GM_DADOS = {
    ]
   },
   {
+   "id": "1855094",
+   "titulo": "Divisões no Conselho de Segurança impedem ação, diz Guterres no Catar",
+   "resumo": "Líder da ONU realiza última viagem oficial à região; em Doha, ele recebeu o Prêmio do Fórum de Doha 2026 das mãos do Emir do Catar, Sheikh Tamim bin Hamad Al Thani; Conselho ainda não decidiu quem recomendar para chefiar organização.",
+   "corpo_html": "Líder da ONU realiza última viagem oficial à região; em Doha, ele recebeu o Prêmio do Fórum de Doha 2026 das mãos do Emir do Catar, Sheikh Tamim bin Hamad Al Thani; Conselho ainda não decidiu quem recomendar para chefiar organização.",
+   "imagem": "dados/imagens/1855094.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-05T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855094",
+   "tags": []
+  },
+  {
    "id": "operacoes-na-baixada-santista-deixaram-trauma-duradouro-diz-estudo",
    "titulo": "Operações na Baixada Santista deixaram trauma duradouro, diz estudo",
    "resumo": "Moradores e trabalhadores dos serviços essenciais de comunidades da Baixada Santista (SP) ainda são afetados pelas operações policiais Escudo e Verão, realizadas entre 2023 e 2025. A conclusão é feita a partir do relatório Impactos das...",
@@ -765,6 +1101,7 @@ window.GM_DADOS = {
    "autor": "Guilherme Jeronymo - Repórter da Agência Brasil",
    "data_iso": "2026-12-05T08:43:00-03:00",
    "editoria": "Direitos Humanos",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/operacoes-na-baixada-santista-deixaram-trauma-duradouro-diz-estudo",
    "tags": [
     "Violência Policial",
@@ -782,6 +1119,7 @@ window.GM_DADOS = {
    "autor": "EBC",
    "data_iso": "2026-12-05T08:03:00-03:00",
    "editoria": "Esporte",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/tv-brasil-transmite-internacional-x-vasco-pela-copinha-f-petrobras",
    "tags": [
     "Esportes",
@@ -796,10 +1134,11 @@ window.GM_DADOS = {
    "titulo": "Vigilante é morto por PM após ser rendido por homem armado em SP",
    "resumo": "Um vigilante de uma empresa na capital paulista foi morto por um policial militar (PM) na última quarta-feira (4), após o trabalhador ter sido rendido por um homem armado. O vigilante pode ter sido confundido com o assaltante pelo PM....",
    "corpo_html": "<p>Um vigilante de uma empresa na capital paulista foi morto por um policial militar (PM) na última quarta-feira (4), após o trabalhador ter sido rendido por um homem armado. O vigilante pode ter sido confundido com o assaltante pelo PM.</p>\n\n<p>Segundo o boletim de ocorrência, a Polícia Militar foi acionada para verificar uma denúncia de tentativa de roubo a uma empresa na Vila Maria, na zona norte de São Paulo. Um policial entrou no imóvel, viu dois homens na guarita, para onde o funcionário foi levado após ser rendido por um homem armado. </p>\n\n<p>Ainda de acordo o boletim de ocorrência, o policial afirmou que deu \"ordens verbais\" antes de atirar, ao ver uma arma de fogo apontada em sua direção. O vigilante de 51 anos morreu no local.</p>\n\n<p>O suspeito, de 38 anos, também foi atingido, socorrido e preso em flagrante – ele foi indiciado por tentativa de roubo e corrupção de menores e permanece internado sob escolta policial.</p>\n\n<p>Segundo a Secretaria de Segurança Pública do Estado de São Paulo (SSP-SP), duas armas encontradas na guarita e o fuzil do policial foram apreendidos para perícia. Um carro furtado, usado no crime, também foi apreendido.</p>\n\n<p>Foram abertos inquéritos policiais pelo Departamento de Homicídios e de Proteção à Pessoa (DHPP) da Polícia Civil e pela Polícia Militar para apurar as circunstâncias do caso. </p>\n\n<p>O Comando da PM instalou uma Comissão de Mitigação de Riscos para avaliação técnica do caso e acompanhamento dos policiais que participaram do atendimento à ocorrência.</p>",
-   "imagem": "",
+   "imagem": "https://agenciabrasil.ebc.com.br/ebc.png?id=1711406&o=rss",
    "autor": "Bruno Bocchini - Repórter da Agência Brasil",
    "data_iso": "2026-12-04T20:58:00-03:00",
    "editoria": "Geral",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/vigilante-e-morto-por-pm-apos-ser-rendido-por-homem-armado",
    "tags": [
     "PM",
@@ -816,6 +1155,7 @@ window.GM_DADOS = {
    "autor": "Marcelo Brandão - Repórter da Agência Brasil",
    "data_iso": "2026-12-04T20:51:00-03:00",
    "editoria": "Política",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-e-orsi-se-encontram-no-uruguai-nova-ponte-deve-sair-do-papel",
    "tags": [
     "Lula",
@@ -833,6 +1173,7 @@ window.GM_DADOS = {
    "autor": "Douglas Corrêa - Repórter da Agência Brasil",
    "data_iso": "2026-12-04T20:30:00-03:00",
    "editoria": "Justiça",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mp-aciona-academicos-de-niteroi-por-discriminacao-religiosa-em-desfile",
    "tags": [
     "Ministério Público do Rio de Janeiro",
@@ -851,6 +1192,7 @@ window.GM_DADOS = {
    "autor": "Marcelo Brandão – Repórter da Agência Brasil",
    "data_iso": "2026-12-04T20:06:00-03:00",
    "editoria": "Política",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/tse-aprova-contas-da-campanha-eleitoral-da-chapa-de-lula-e-alckmin",
    "tags": [
     "TSE",
@@ -868,6 +1210,7 @@ window.GM_DADOS = {
    "autor": "Bruno Bocchini - Repórter da Agência Brasil",
    "data_iso": "2026-12-04T19:56:00-03:00",
    "editoria": "Economia",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/apos-proibicao-das-bets-97-dos-apostadores-pararam-ou-reduziram-jogo",
    "tags": [
     "bets",
@@ -884,6 +1227,7 @@ window.GM_DADOS = {
    "autor": "Wellton Máximo – Repórter da Agência Brasil*",
    "data_iso": "2026-12-04T19:43:00-03:00",
    "editoria": "Economia",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-fecha-acima-de-r-570-e-sobe-35-na-semana",
    "tags": [
     "dólar",
@@ -901,6 +1245,7 @@ window.GM_DADOS = {
    "autor": "Douglas Corrêa - Repórter da Agência Brasil",
    "data_iso": "2026-12-04T19:27:00-03:00",
    "editoria": "Saúde",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-de-janeiro-registra-segunda-morte-por-mpox",
    "tags": [
     "mpox",
@@ -917,6 +1262,7 @@ window.GM_DADOS = {
    "autor": "Marcelo Brandão - Repórter da Agência Brasil",
    "data_iso": "2026-12-04T19:05:00-03:00",
    "editoria": "Política",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/brasil-e-bolivia-querem-abrir-rotas-para-escoamento-de-producao",
    "tags": [
     "Lula",
@@ -935,6 +1281,7 @@ window.GM_DADOS = {
    "autor": "Wellton Máximo – Repórter da Agência Brasil",
    "data_iso": "2026-12-04T18:49:00-03:00",
    "editoria": "Economia",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/b3-e-fazenda-iniciam-estudos-para-mercado-regulado-de-carbono",
    "tags": [
     "B3",
@@ -951,6 +1298,7 @@ window.GM_DADOS = {
    "autor": "Marcelo Brandão - Repórter da Agência Brasil",
    "data_iso": "2026-12-04T18:26:00-03:00",
    "editoria": "Política",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-recebe-premio-no-uruguai-e-fala-em-derrotar-extrema-direita",
    "tags": [
     "Lula",
@@ -968,6 +1316,7 @@ window.GM_DADOS = {
    "autor": "Daniella Almeida – Repórter da Agência Brasil",
    "data_iso": "2026-12-04T17:56:00-03:00",
    "editoria": "Cultura",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/planalto-confirma-roger-waters-na-cerimonia-de-posse-de-lula",
    "tags": [
     "Roger Waters",
@@ -983,6 +1332,7 @@ window.GM_DADOS = {
    "autor": "Douglas Corrêa - Repórter da Agência Brasil",
    "data_iso": "2026-12-04T17:47:00-03:00",
    "editoria": "Justiça",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/governo-do-rio-compra-mil-fuzis-israelenses-para-pm",
    "tags": [
     "Fuzis",
@@ -999,6 +1349,7 @@ window.GM_DADOS = {
    "autor": "Iara Balduino - Repórter da Agência Brasil",
    "data_iso": "2026-12-04T17:28:00-03:00",
    "editoria": "Direitos Humanos",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/ministerio-das-mulheres-lanca-guia-contra-misoginia-nas-redes-sociais",
    "tags": [
     "Ministério das Mulheres",
@@ -1018,6 +1369,7 @@ window.GM_DADOS = {
    "autor": "Wellton Máximo – Repórter da Agência Brasil",
    "data_iso": "2026-12-04T17:20:00-03:00",
    "editoria": "Economia",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/balanca-comercial-tem-segundo-maior-superavit-para-meses-de-novembro",
    "tags": [
     "balança comercial",
@@ -1034,6 +1386,7 @@ window.GM_DADOS = {
    "autor": "Pedro Peduzzi – Repórter da Agência Brasil",
    "data_iso": "2026-12-04T17:17:00-03:00",
    "editoria": "Política",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/resolucao-preve-etapas-para-criar-plano-nacional-de-minerais-criticos",
    "tags": [
     "minerais críticos",
@@ -1050,6 +1403,7 @@ window.GM_DADOS = {
    "autor": "Iara Balduino - Repórter da Agência Brasil",
    "data_iso": "2026-12-04T16:41:00-03:00",
    "editoria": "Direitos Humanos",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/comissao-anistia-reconhece-perseguicao-populacao-lgbtqia-na-ditadura",
    "tags": [
     "Comissão de Anistia Ditadura Militar",
@@ -1066,6 +1420,7 @@ window.GM_DADOS = {
    "autor": "Lucas Pordeus León - Repórter da Agência Brasil",
    "data_iso": "2026-12-04T16:14:00-03:00",
    "editoria": "Justiça",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-vota-favor-da-lei-da-dosimetria-e-placar-esta-4-0-no-stf",
    "tags": [
     "stf",
@@ -1084,6 +1439,7 @@ window.GM_DADOS = {
    "autor": "Flávia Albuquerque – repórter da Agência Brasil",
    "data_iso": "2026-12-04T16:05:00-03:00",
    "editoria": "Saúde",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-registra-1871-casos-de-covid-19-desde-o-inicio-do-ano",
    "tags": [
     "covid-19",
@@ -1102,6 +1458,7 @@ window.GM_DADOS = {
    "autor": "Paula Laboissière – Repórter da Agência Brasil",
    "data_iso": "2026-12-04T15:50:00-03:00",
    "editoria": "Economia",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fim-da-escala-6x1-governo-publica-regras-para-jornadas-especiais",
    "tags": [
     "fim da escala 6x1",
@@ -1118,6 +1475,7 @@ window.GM_DADOS = {
    "autor": "Marcelo Brandão - Repórter da Agência Brasil",
    "data_iso": "2026-12-04T15:16:00-03:00",
    "editoria": "Internacional",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-e-presidente-do-paraguai-dao-prioridade-acordo-de-itaipu",
    "tags": [
     "Lula",
@@ -1137,6 +1495,7 @@ window.GM_DADOS = {
    "autor": "Pedro Peduzzi - Repórter da Agência Brasil",
    "data_iso": "2026-12-04T15:15:00-03:00",
    "editoria": "Geral",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/abin-ve-disputa-por-ia-e-terras-raras-como-desafio-para-o-brasil",
    "tags": [
     "Abin",
@@ -1156,6 +1515,7 @@ window.GM_DADOS = {
    "autor": "Guilherme Jeronymo - Repórter da Agência Brasil",
    "data_iso": "2026-12-04T13:40:00-03:00",
    "editoria": "Geral",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/comite-gestor-da-internet-no-brasil-regular-redes-sociais-e-urgente",
    "tags": [
     "redes sociais",
@@ -1172,6 +1532,7 @@ window.GM_DADOS = {
    "autor": "Lucas Pordeus León - Repórter da Agência Brasil",
    "data_iso": "2026-12-04T11:20:00-03:00",
    "editoria": "Justiça",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/entidades-veem-risco-democracia-em-julgamento-da-lei-da-dosimetria",
    "tags": [
     "Lei da Dosimetria",
@@ -1190,6 +1551,7 @@ window.GM_DADOS = {
    "autor": "Ana Cristina Campos - Repórter da Agência Brasil",
    "data_iso": "2026-12-04T10:47:00-03:00",
    "editoria": "Economia",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-pobreza-atinge-menor-valor-da-serie-historica",
    "tags": [
     "Pobreza",
@@ -1207,6 +1569,7 @@ window.GM_DADOS = {
    "autor": "Pedro Peduzzi - Repórter da Agência Brasil",
    "data_iso": "2026-12-04T10:11:00-03:00",
    "editoria": "Justiça",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/estudo-mostra-avancos-da-influencia-do-crime-organizado-na-amazonia",
    "tags": [
     "Amazônia",
@@ -1224,6 +1587,7 @@ window.GM_DADOS = {
    "autor": "Ana Cristina Campos – Repórter da Agência Brasil",
    "data_iso": "2026-12-04T10:01:00-03:00",
    "editoria": "Geral",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/em-dez-anos-brasil-se-tornou-mais-feminino-urbano-e-envelhecido",
    "tags": [
     "IBGE",
@@ -1241,6 +1605,7 @@ window.GM_DADOS = {
    "autor": "Agência Brasil",
    "data_iso": "2026-12-04T09:41:00-03:00",
    "editoria": "Geral",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/sp-mp-faz-operacoes-contra-lavagem-de-dinheiro-e-empresas-de-fachada",
    "tags": [
     "Ministério Público",
@@ -1260,6 +1625,7 @@ window.GM_DADOS = {
    "autor": "Paula Laboissière - Repórter da Agência Brasil",
    "data_iso": "2026-12-04T09:16:00-03:00",
    "editoria": "Saúde",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/em-meio-queimadas-saude-entrega-fabrica-de-oxigenio-em-manaus",
    "tags": [
     "Amazonas",
@@ -1270,6 +1636,97 @@ window.GM_DADOS = {
    ]
   },
   {
+   "id": "1855086",
+   "titulo": "ONU pede liberação de ajuda em Gaza para salvar vítimas de inundações",
+   "resumo": "Fortes tempestades que assolam a área desde quarta-feira alagaram e danificaram milhares de abrigos onde vivem famílias deslocadas pela guerra; líder da ONU pede que Israel libere entrada de tendas e maquinário para proteger as pessoas da...",
+   "corpo_html": "Fortes tempestades que assolam a área desde quarta-feira alagaram e danificaram milhares de abrigos onde vivem famílias deslocadas pela guerra; líder da ONU pede que Israel libere entrada de tendas e maquinário para proteger as pessoas da tragédia.&nbsp;",
+   "imagem": "dados/imagens/1855086.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-04T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855086",
+   "tags": []
+  },
+  {
+   "id": "1855083",
+   "titulo": "FAO busca US$ 2,99 bilhões para tirar 80 milhões de pessoas da fome em 2027",
+   "resumo": "Apelo lançado nesta sexta-feira cobre 54 países e territórios, 29 deles concentram as prioridades mais urgentes; número de pessoas com insegurança alimentar aguda mais que dobrou na última década, mas financiamento caiu 59% entre 2022 e...",
+   "corpo_html": "Apelo lançado nesta sexta-feira cobre 54 países e territórios, 29 deles concentram as prioridades mais urgentes; número de pessoas com insegurança alimentar aguda mais que dobrou na última década, mas financiamento caiu 59% entre 2022 e 2025.",
+   "imagem": "dados/imagens/1855083.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-04T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855083",
+   "tags": []
+  },
+  {
+   "id": "1855081",
+   "titulo": "Na ONU, Comitê contra a Tortura recomenda a Angola aperfeiçoamento legislativo",
+   "resumo": "Peritos independentes* pedem reforço de salvaguardas policiais, investigações livres, responsabilização e capacitação em direitos humanos; medidas incluem rever uso de equipamentos de controle de multidões e proibir meios indiscriminados.",
+   "corpo_html": "Peritos independentes* pedem reforço de salvaguardas policiais, investigações livres, responsabilização e capacitação em direitos humanos; medidas incluem rever uso de equipamentos de controle de multidões e proibir meios indiscriminados.",
+   "imagem": "dados/imagens/1855081.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-04T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855081",
+   "tags": []
+  },
+  {
+   "id": "1855077",
+   "titulo": "Relatório da ONU diz que cura para aumento da solidão pode estar na natureza",
+   "resumo": "Documento sobre desenvolvimento humano aborda riscos da desconexão social, em contexto de crescente digitalização e modos de vida mais individualizados; entre 2014 e 2019, a solidão esteve associada a cerca de 871 mil mortes anuais;...",
+   "corpo_html": "Documento sobre desenvolvimento humano aborda riscos da desconexão social, em contexto de crescente digitalização e modos de vida mais individualizados; entre 2014 e 2019, a solidão esteve associada a cerca de 871 mil mortes anuais; pesquisas mostram que harmonia com natureza reduz sentimento de tristeza e isolamento.",
+   "imagem": "dados/imagens/1855077.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-04T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855077",
+   "tags": []
+  },
+  {
+   "id": "1855079",
+   "titulo": "Avanço do sarampo nas Américas exige vacinação urgente, alerta Opas",
+   "resumo": "Persistência da doença na região ameaça perda de status de eliminação como nos EUA, México e Bolívia; Brasil monitora casos importados e cadeias ativas; vacinar com duas doses até a meta de 95% e manter vigilância rápida freiam surtos.",
+   "corpo_html": "Persistência da doença na região ameaça perda de status de eliminação como nos EUA, México e Bolívia; Brasil monitora casos importados e cadeias ativas; vacinar com duas doses até a meta de 95% e manter vigilância rápida freiam surtos.",
+   "imagem": "dados/imagens/1855079.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-04T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855079",
+   "tags": []
+  },
+  {
+   "id": "1855075",
+   "titulo": "ONU ressalta exemplo do Brasil pelo lado humano da Operação Acolhida",
+   "resumo": "Por trás de mais de 3 milhões de acolhimentos e 163 mil interiorizações em sete anos, a resposta humanitária é feita de recomeços e dignidade; chefe da ONU Brasil enfatiza cuidado com crianças e povos indígenas em Boa Vista e Pacaraima.",
+   "corpo_html": "Por trás de mais de 3 milhões de acolhimentos e 163 mil interiorizações em sete anos, a resposta humanitária é feita de recomeços e dignidade; chefe da ONU Brasil enfatiza cuidado com crianças e povos indígenas em Boa Vista e Pacaraima.",
+   "imagem": "dados/imagens/1855075.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-04T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855075",
+   "tags": []
+  },
+  {
+   "id": "1855068",
+   "titulo": "Moçambique: Governo prepara novo plano estratégico para impulsionar pequenos agricultores",
+   "resumo": "País busca virada no campo após queda histórica no orçamento agrícola.&nbsp; Análise da FAO indica que verba direta para o setor caiu de 6,2% para 3,1% entre 2009 e 2024.",
+   "corpo_html": "País busca virada no campo após queda histórica no orçamento agrícola.&nbsp; Análise da FAO indica que verba direta para o setor caiu de 6,2% para 3,1% entre 2009 e 2024.",
+   "imagem": "dados/imagens/1855068.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-04T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855068",
+   "tags": []
+  },
+  {
    "id": "tv-brasil-transmite-ferroviaria-x-sao-paulo-pela-copinha-f-petrobras",
    "titulo": "TV Brasil transmite Ferroviária x São Paulo pela Copinha F Petrobras",
    "resumo": "A TV Brasil transmite ao vivo, nesta sexta-feira (4), o duelo entre Ferroviária e São Paulo, válido pelas quartas de final da Copa São Paulo de Futebol Júnior Feminino, a Copinha F Petrobras. A disputa será no Estádio Dr. Oswaldo Teixeira...",
@@ -1278,6 +1735,7 @@ window.GM_DADOS = {
    "autor": "TV Brasil",
    "data_iso": "2026-12-04T08:23:00-03:00",
    "editoria": "Esporte",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/tv-brasil-transmite-ferroviaria-x-sao-paulo-pela-copinha-f-petrobras",
    "tags": [
     "Esportes",
@@ -1285,6 +1743,26 @@ window.GM_DADOS = {
     "TV Brasil",
     "ferroviária",
     "São Paulo"
+   ]
+  },
+  {
+   "id": "o-que-e-politica-sintetica-com-isabela-kalil",
+   "titulo": "O que é Política Sintética? — com Isabela Kalil",
+   "resumo": "“Sintético é tudo aquilo produzido pela IA e que não necessariamente é falso”. É a partir deste conceito que a antropóloga Isabela Kalil desenvolve seu livro Política sintética: como a inteligência artificial transforma os políticos, as...",
+   "corpo_html": "<p>“Sintético é tudo aquilo produzido pela IA e que não necessariamente é falso”. É a partir deste conceito que a antropóloga Isabela Kalil desenvolve seu livro <em>Política sintética: como a <a href=\"https://apublica.org/podcast/2026/09/podcast-pauta-publica/ia-no-centro-da-nova-disputa-global-acelerar-ou-regulamentar-com-veronyka-travahacker-gimenes/\" target=\"_blank\" rel=\"noopener nofollow\">inteligência artificial</a> transforma os políticos, as eleições e a democracia?</em></p>\n\n<p>Convidada novamente ao Pauta Pública, Kalil analisa como a tecnologia foi usada nas eleições de 2026 para produzir memes e personalizar mensagens políticas, no Brasil e nos EUA. Na conversa com Andrea Dip, ela explica como a inteligência artificial e as <a href=\"https://oglobo.globo.com/economia/tecnologia/noticia/2026/12/03/apple-google-e-amazon-se-unem-a-governo-dos-eua-em-apelo-por-mudar-criptografia-diante-de-riscos-da-ia.ghtml\" target=\"_blank\" rel=\"noopener nofollow\">Big Techs</a> estão transformando as campanhas eleitorais, a comunicação e a própria disputa pela realidade.</p>",
+   "imagem": "dados/imagens/o-que-e-politica-sintetica-com-isabela-kalil.png",
+   "autor": "Andrea DiP",
+   "data_iso": "2026-12-04T11:00:00+00:00",
+   "editoria": "Geral",
+   "fonte": "Agência Pública",
+   "fonte_url": "https://apublica.org/podcast/2026/12/podcast-pauta-publica/o-que-e-politica-sintetica-com-isabela-kalil/",
+   "tags": [
+    "Português",
+    "Estados Unidos",
+    "Inteligência Artificial",
+    "internet",
+    "política",
+    "redes sociais"
    ]
   },
   {
@@ -1296,6 +1774,7 @@ window.GM_DADOS = {
    "autor": "Daniella Almeida - Repórter da Agência Brasil",
    "data_iso": "2026-12-04T07:42:00-03:00",
    "editoria": "Educação",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/enamed-2026-resultados-individuais-serao-divulgados-nesta-sexta",
    "tags": [
     "Enamed 2026",
@@ -1314,6 +1793,7 @@ window.GM_DADOS = {
    "autor": "Luiz Claudio Ferreira - Repórter da Agência Brasil",
    "data_iso": "2026-12-04T07:28:00-03:00",
    "editoria": "Educação",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/professores-fazem-ato-em-brasilia-contra-reducao-de-disciplinas",
    "tags": [
     "Professores",
@@ -1332,9 +1812,29 @@ window.GM_DADOS = {
    "autor": "Douglas Corrêa - Repórter da Agência Brasil",
    "data_iso": "2026-12-04T06:45:00-03:00",
    "editoria": "Geral",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/cigarro-apreendido-pela-receita-federal-vai-virar-fertilizante",
    "tags": [
     "undefined"
+   ]
+  },
+  {
+   "id": "vai-perturbar-em-outro-lugar-o-perrengue-de-viver-nas-ruas-do-df",
+   "titulo": "“Vai perturbar em outro lugar”: o desafio prático e político de viver nas ruas de Brasília",
+   "resumo": "“Com o desemprego você não consegue pagar o aluguel, quando não consegue pagar aluguel você é despejado e quando é despejado, para onde eu vou?”, questiona Wagner Ribeiro, 64, com um forte sotaque carioca e acompanhado de vários cachorros...",
+   "corpo_html": "<p>“Com o desemprego você não consegue pagar o aluguel, quando não consegue pagar aluguel você é despejado e quando é despejado, para onde eu vou?”, questiona Wagner Ribeiro, 64, com um forte sotaque carioca e acompanhado de vários cachorros vira-lata, os quais chama de “companheiros”. Desempregado durante a pandemia da COVID-19, ele desde então é uma das mais de 3 mil pessoas que sentem na pele os desafios impostos às pessoas em situação de rua na capital do Brasil.</p>\n\n<p>Nascido no Rio de Janeiro e criado em Brasília desde os 8 anos, Wagner se considera mais brasiliense que carioca, e com a morte dos familiares mais próximos, não pretende voltar a morar no Rio. No entanto, ele faz parte do público-alvo da “Operação Retorno” promovida pelo Governo do Distrito Federal (GDF), que arca com passagens para que pessoas em situação de rua retornem para suas cidades de origem. “A política fica a favor dos mais fortes, infelizmente. A passagem [da Retorno] é só de ida, ‘Tchau, vai embora, vai perturbar em outro lugar’, eu não gosto desse tipo de política”, resume. Segundo o 2.º Censo Distrital, 65% das pessoas em situação de rua são de outros estados, 32,5% são do Distrito Federal e 2,5% são de outros países.</p>\n\n<p>Durante a campanha em busca da reeleição, a governadora Celina Leão publicou ao menos 11 vídeos sobre políticas voltadas às pessoas em situação de rua, apenas entre agosto e outubro. “Nós oferecemos acolhimento e até internação involuntária para as pessoas que estão em surto. As nossas equipes limpam as áreas e devolvem os espaços para os moradores”, disse Leão. Desde que tomou posse em 30 de março, a governadora vem promovendo ações em relação à população em situação de rua, a exemplo da Lei nº 7.923 de 17 de julho de 2026 – que, entre outros pontos, prevê internação involuntária.</p>\n\n<blockquote> <a href=\"https://www.instagram.com/reel/DckI_9tsAaC/?utm_source=ig_embed&amp;utm_campaign=loading\" target=\"_blank\" rel=\"noopener nofollow\">       View this post on Instagram            </a></blockquote>\n\n<p>Além disso, a gestão alterou a sede do Centro de Referência Especializado para População em Situação de Rua (Centro POP), que por anos funcionava na Asa Sul e se tornou o principal recurso público de acolhimento e assistência – já tendo atendido 50% dessa população ao menos uma vez. O Centro Pop era alvo de reclamação de moradores da Asa Sul e acabou sendo deslocado para o Setor de Garagens Norte, a 7 km de distância, contra as recomendações de órgãos de direitos humanos.</p>\n\n\t\t\t\n\t\t\t\t\n\t\t\t\n\t\tO Distrito Federal tem dois Centros Pop em funcionamento, sendo um em Brasília e um em Taguatinga\n\n<strong>Acesso dificultado</strong>\n\n<p>A mudança do Centro Pop de Brasília ocorreu a 10 dias do segundo turno das eleições de 2026. Conselhos e entidades se posicionaram contra a alteração, e até mesmo um órgão de dentro do Governo Distrital, o Conselho de Assistência Social, publicou <a href=\"https://www.sinj.df.gov.br/sinj/BaixarArquivoDiario.aspx?id_file=e6e03129-e6f5-3a1c-a048-38901673356e\" target=\"_blank\" rel=\"noopener nofollow\">resolução</a> contrária à medida: “Os problemas relacionados à população em situação de rua são complexos, e não serão resolvidos com a relocalização do equipamento”, diz o documento.</p>\n\n<p>Para o recém-eleito deputado federal pelo Distrito Federal e ainda deputado distrital Fábio Félix (Psol), a transferência do Centro POP para uma região mais afastada prejudica “necessariamente o acesso da população em situação de rua aos serviços de acolhimento”. “Essa população sempre fica na área central das cidades. Você pode ter até fazer um questionamento da localização, se está em área residencial, pois isso é um questionamento legítimo da população. O que não dá é isolar o Centro POP para deslocar as pessoas para outro local”, avaliou Félix, assistente social por formação.</p>\n\n<p>Wagner Ribeiro era um dos cidadãos atendidos no Centro Pop, ao qual diz frequentar há seis anos, até o mês de abril, quando a mudança se deu. “O meu sonho é um dia ver o Centro POP de Brasília federalizado, como o Bolsa Família é federalizado. Ao meu ver é muito mais bacana o Governo Federal administrar porque, tirando alguns servidores que são competentes, eu acho que o GDF não tá administrando o Centro POP legal”, reclama.</p>\n\n<p>Atualmente, o GDF conta com duas unidades do Centro Pop, sendo uma em Brasília e uma em Taguatinga.</p>\n\n\t\t\t\n\t\t\t\t\n\t\t\t\n\t\tO Distrito Federal tem dois Centros Pop em funcionamento, sendo um em Brasília e um em Taguatinga\n\n<p><strong>Contra a vontade</strong></p>\n\n<p>Até o momento, três internações involuntárias ocorreram no Distrito Federal com base na Lei nº 7.923/26, segundo informações obtidas pela <strong>Agência Pública</strong> via Lei de Acesso à Informação (LAI). O dispositivo legal virou realidade após tramitar em regime de urgência na Câmara Legislativa do Distrito Federal e ser aprovado por 14 votos a 6 – à época, a proposta ficou conhecida popularmente como “PL da Carrocinha Humana”. </p>\n\n<p>Para quem vive a realidade das ruas de Brasília, a preocupação com a internação involuntária é um fato. Rômulo da Silva, 49, é gaúcho, e está em situação de rua há mais de dez anos. Ele não sabia da aprovação da lei, e esboçou receio com o possível <em>modus operandi</em> da internação: “Isso é perigosíssimo. Eu não entro em surto nem nada, mas vai que eu tenho algum problema com alguém importante, daí que a polícia vem e fala ‘Ah, ele é aposentado, ele é doido, interna ele, ele surtou, gritou’ e aí quem é que vai dizer que não?”, questionou. </p>\n\n<p>Patrícia Alves, 53, que também experimenta os desafios da rua, acredita que políticas de internação deveriam ser esclarecidas: “Se for pra abrigo, eu não quero ir. Para mim, a demanda é a seguinte: a polícia deveria ir atrás de quem rouba e faz coisa errada, nós que não roubamos somos maltratados injustamente. Quem não deve nada tá sendo abordado”, reclama. “Sabe o que eu queria? Uma vida feliz, entendeu? Porque isso para mim não é vida.”</p>\n\n<p>Além da preocupação com a prática da internação, outro questionamento levantado pelas organizações que trabalham com essa população é o uso do dinheiro público para tratar um sintoma de algo que é mais complexo. Para a psicóloga e responsável pelo projeto “Café com Escuta”, Márcia Caldas, o GDF poderia pensar em outras estratégias para investir no cuidado com as pessoas em situação de rua que não a internação involuntária. “Por que não se aplica esse recurso para aumentar os CAPS, os Centros de Referência, Centros de Cultura? Fazer isso dá trabalho, mas é menos custo a longo prazo”, defende.</p>\n\n<p>Joana Bazílio, que já viveu a realidade das ruas durante 10 anos, é coordenadora do Movimento Nacional da População em Situação de Rua (MNPR) de Brasília e vê com preocupação a internação involuntária, tendo em vista a estrutura da Saúde no Distrito Federal. “Essa lei nada mais é do que uma maquiagem em cima da verdadeira realidade da população de rua. Ela fortalece um estigma de que as pessoas em situação de rua são todas dependentes químicas e sobrecarrega o sistema de saúde do DF, que já está sobrecarregado, redirecionando as políticas públicas para um retrocesso total”, opina Bazílio.</p>\n\n\t\t\t\n\t\t\t\t\n\t\t\t\n\t\tCoordenadora do MNPR, Joana Bazílio critica políticas adotadas pelo GDF em relação a pessoas em situação de rua e afirma que elas reforçam estigma contra essa população\n\n<p>A Defensoria Pública da União (DPU) e o Ministério Público Federal (MPF) publicaram juntos uma nota técnica pedindo mais debate sobre o projeto quando ele ainda estava em tramitação na CLDF. A proposta não é a única no Brasil a prever a internação involuntária, incluída também nas leis federais n.º <a href=\"https://www.planalto.gov.br/ccivil_03/leis/leis_2001/l10216.htm\" target=\"_blank\" rel=\"noopener nofollow\">10.216/01</a> e n.º <a href=\"https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13840.htm\" target=\"_blank\" rel=\"noopener nofollow\">13.840/19</a>. As medidas, contudo, têm diferenças, pois a lei aprovada no Distrito Federal cria uma modalidade própria de internação involuntária, sem as garantias de amparo previstas nas demais legislações.</p>\n\n<p>A <strong>Pública</strong> procurou o Governo do Distrito Federal para esclarecer questões sobre sua política de assistência social. Segundo a assessoria da Secretaria de Saúde do Distrito Federal, os pacientes internados involuntariamente podem ficar até 90 dias sob os cuidados das unidades voltadas à saúde mental. A Secretaria também disse que “permanece empenhada no aprimoramento dos fluxos assistenciais, na ampliação do acesso aos serviços e na promoção de uma assistência integral, humanizada e territorializada, em consonância com os princípios e diretrizes do Sistema Único de Saúde (SUS)”.</p>\n\n<p>A Secretaria de Desenvolvimento Social também foi procurada por e-mail, mas, até o momento, não respondeu. Em caso de manifestação, este espaço será atualizado.</p>\n\n\t\t\t\n\t\t\t\t\n\t\t\t\n\t\tPrincipal atrativo para população que vem de outros estados ao DF é a busca por trabalho, aponta Censo Distrital\n\n<strong>Higienização em debate</strong>\n\n<p>A Lei nº 7.923/26 é vista com receio por parte dos trabalhadores da assistência social do Distrito Federal, segundo o presidente do Sindicato dos Servidores e Empregados da Assistência Social e Cultural do GDF (Sindsasc), Calyton Avelar. “Os servidores demonstraram muito receio com a implementação dessa política [de internação involuntária], inclusive de obrigar os próprios servidores a cumprirem esse papel – o que, na visão de alguns, acaba sendo um papel higienista”, avalia Avelar.</p>\n\n<p>Segundo o 2.º Censo Distrital, a procura por trabalho é o principal mobilizador para a vinda das pessoas ao Distrito Federal, sendo a motivação de 42,2% dos participantes da pesquisa. De acordo com a presidente da “ONG da Rua”, Anna Sant’Anna, durante as atividades promovidas junto à população em vulnerabilidade, esse é o desejo expressado por aqueles que vêm de outros estados, não o de retorno. “A maioria das pessoas que a gente auxilia vieram para cá com esse objetivo de melhorar a vida, não de voltar para onde eles estavam”, falou.</p>\n\n<p>Um membro do Conselho Nacional de Direitos Humanos (CNDH) ouvido sob reserva pela <strong>Pública</strong> afirma que as passagens emitidas pela Operação Retorno podem ajudar em alguns casos, mas, para ele, é também uma forma de higienismo. “O problema, na verdade, está na utilização disso como estratégia de uma política única, ou quase única, porque passagens para retirar a pessoa do local significa fundamentalmente uma ação de higienismo”, comentou.</p>\n\n<p>Outro dado do 2.º Censo que ajuda a entender a relação do Governo com a população em situação de rua é sobre como ela vê os serviços de acolhimento. Mais de 40% das pessoas que utilizam ou utilizaram o serviço relataram que veem algum problema no sistema, como a dificuldade de relacionamento (29,8%); falta de infraestrutura do prédio (24,1%); e falta de liberdade (23,4%).</p>\n\n<p>Rômulo da Silva divide um incômodo adquirido após usar todos os serviços do GDF: a identificação de uma suposta barreira entre quem precisa da assistência e quem está alí para proporcioná-la. “Nunca eles fazem parecer que é legítimo. Sempre fazem parecer que é um favor que estão fazendo para nós, então é isso que eu sempre repito, para você ganhar o seu direito, você tem que se comportar bem e ‘eles’ têm que gostar de você”, lamenta.</p>\n\n<p>De acordo com o deputado Fábio Félix, o GDF precisa tomar medidas para que a população em situação de rua seja acolhida com dignidade nesses espaços. “Você consegue devolver a pessoa para a sociedade com dignidade, se você tem uma série de políticas públicas funcionando e eu colocaria essas três: abordagem de rua, funcionamento exemplar dos nossos CAPS e a política de redução de danos como prioridade”, defende.</p>",
+   "imagem": "dados/imagens/vai-perturbar-em-outro-lugar-o-perrengue-de-viver-nas-ruas-do-df.jpg",
+   "autor": "Cecília Melo",
+   "data_iso": "2026-12-04T07:00:00+00:00",
+   "editoria": "Geral",
+   "fonte": "Agência Pública",
+   "fonte_url": "https://apublica.org/2026/12/vai-perturbar-em-outro-lugar-o-perrengue-de-viver-nas-ruas-do-df/",
+   "tags": [
+    "Português",
+    "desigualdade",
+    "desigualdade social",
+    "pobreza",
+    "política"
    ]
   },
   {
@@ -1346,6 +1846,7 @@ window.GM_DADOS = {
    "autor": "Agência Brasil",
    "data_iso": "2026-12-03T21:42:00-03:00",
    "editoria": "Geral",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-sena-acumula-para-r-130-milhoes-confira-os-numeros-sorteados",
    "tags": [
     "Mega-Sena",
@@ -1362,6 +1863,7 @@ window.GM_DADOS = {
    "autor": "Douglas Corrêa - Repórter da Agência Brasil",
    "data_iso": "2026-12-03T21:25:00-03:00",
    "editoria": "Geral",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/professor-andre-aires-espancado-no-rio-deixa-cti-apos-18-dias",
    "tags": [
     "André Aires",
@@ -1378,6 +1880,7 @@ window.GM_DADOS = {
    "autor": "Pedro Rafael Vilela - Repórter da Agência Brasil",
    "data_iso": "2026-12-03T21:07:00-03:00",
    "editoria": "Direitos Humanos",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/pr-cimi-denuncia-violencia-policial-contra-indigenas-em-reintegracao",
    "tags": [
     "Cimi",
@@ -1394,6 +1897,7 @@ window.GM_DADOS = {
    "autor": "Luiz Cláudio Ferreira - Repórter da Agência Brasil",
    "data_iso": "2026-12-03T20:59:00-03:00",
    "editoria": "Direitos Humanos",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/governo-cita-desafios-mas-ve-conquistas-para-pessoas-com-deficiencia",
    "tags": [
     "Dia da Pessoa Com Deficiência",
@@ -1409,6 +1913,7 @@ window.GM_DADOS = {
    "autor": "EBC",
    "data_iso": "2026-12-03T20:23:00-03:00",
    "editoria": "Cultura",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/encontro-da-rede-nacional-de-comunicacao-publica-pauta-futuro-do-setor",
    "tags": [
     "EBC",
@@ -1426,6 +1931,7 @@ window.GM_DADOS = {
    "autor": "Agência Brasil",
    "data_iso": "2026-12-03T19:35:00-03:00",
    "editoria": "Esporte",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/brasil-conhece-adversarios-no-mundial-de-volei-masculino-de-2027",
    "tags": [
     "Esportes",
@@ -1445,6 +1951,7 @@ window.GM_DADOS = {
    "autor": "Douglas Corrêa - Repórter da Agência Brasil",
    "data_iso": "2026-12-03T19:04:00-03:00",
    "editoria": "Saúde",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/casos-graves-de-covid-19-aumentam-em-dez-estados-e-no-df-diz-fiocruz",
    "tags": [
     "Fiocruz",
@@ -1461,6 +1968,7 @@ window.GM_DADOS = {
    "autor": "Agência Brasil",
    "data_iso": "2026-12-03T17:11:00-03:00",
    "editoria": "Cultura",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/conceicao-evaristo-especial-multimidia-celebra-80-anos-da-escritora",
    "tags": [
     "Conceição Evaristo",
@@ -1477,6 +1985,7 @@ window.GM_DADOS = {
    "autor": "Agência Brasil",
    "data_iso": "2026-12-03T17:07:00-03:00",
    "editoria": "Esporte",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/brasil-bate-marrocos-e-enfrentara-italia-nas-quartas-do-mundial-sub-17",
    "tags": [
     "Esportes",
@@ -1488,6 +1997,25 @@ window.GM_DADOS = {
    ]
   },
   {
+   "id": "mobilizacao-por-jurista-negra-no-stf-se-intensifica-e-visa-2027",
+   "titulo": "Mobilização por jurista negra no STF se intensifica após Lula deixar indicação para 2027",
+   "resumo": "A decisão do presidente Lula de indicar um nome para a vaga de Luís Roberto Barroso no Supremo Tribunal Federal (STF) só em 2027, não desanimou o movimento que defende a escolha de uma jurista negra para ingressar na Corte. Pelo contrário....",
+   "corpo_html": "<p>A decisão do presidente Lula de indicar um nome para a vaga de Luís Roberto Barroso no Supremo Tribunal Federal (STF) só em 2027, não desanimou o movimento que defende a escolha de uma jurista negra para ingressar na Corte. Pelo contrário.</p>\n\n<p>Maria Clara Delmonte, gestora pública e coordenadora de campanhas do Bonde, organização da sociedade civil com foco em formação política, acredita que o adiamento da decisão mostra que a disputa ainda está acontecendo.</p>\n\n<p>“Alcolumbre e seus aliados do Senado, de um lado, tentam emplacar um nome, mas o fato do [Lula] não ter cedido a essa pressão só prova o quanto a campanha por mulheres no STF está estremecendo o núcleo de poder. E [está] colocando dúvidas na cabeça dele”, avalia.</p>\n\n<p>“Do nosso lado, vamos seguir firmes nessa disputa, seja esse ano ou no ano que vem”, complementa. O Bonde é uma das diversas entidades, entre elas Instituto de Defesa da População Negra (IDPN), Mulheres Negras Decidem (MND), Instituto Juristas Negras (IJN) e Coalizão Negra por Direitos, que defendem a nomeação de mulher negra para a Suprema Corte.</p>\n\n\t\t\t\n\t\t\t\t\n\t\t\t\n\t\tMaria Clara Delmonte é coordenadora do Bonde, que lançou petição em defesa da indicação de uma mulher negra ao STF\n\n<p>A <a href=\"https://mulheresnostf.bonde.org/\" target=\"_blank\" rel=\"noopener nofollow\">petição Mulheres no STF</a> mantida pelo Bonde sobre o tema já conta com mais de 157 mil assinaturas. Para Delmonte, a pressão da sociedade civil faz parte de um cabo de guerra: “se a gente não pressionar do lado de cá, a gente simplesmente perde por W.O., porque ele [o presidente] vai ser pressionado do lado de lá. Mas a nossa pressão é uma que transborda as assinaturas do site.”</p>\n\n<p>Mesmo com o adiamento, o movimento é esperançoso para Fani Santos, coordenadora de Comunicação do IDPN. “Se esse nome não sair ainda esse ano, nós vamos continuar. Ainda que a gente saiba que possa, talvez, não interferir na indicação, o que estamos fazendo hoje é história. Daqui a 40 anos, essa mobilização vai ser falada, porque até lá, com certeza, vamos ter duas, ou três, ou até mais, juristas negras dentro do Supremo Tribunal Federal.”</p>\n\n<p>Lula sinalizou que a indicação  para a vaga no STF poderia ficar para 2027 na última quarta-feira, 2 de novembro. Nas últimas semanas, a disputa envolveu conversas com senadores e ministros do STF. Davi Alcolumbre, presidente do Senado, chegou a insistir no nome do ex-senador Rodrigo Pacheco (PSB/MG), que foi nomeado ministro do Tribunal de Contas da União (TCU) em setembro.</p>\n\n\t\t\t\n\t\t\t\t\n\t\t\t\n\t\tPara a coordenadora do Instituto de Defesa da População Negra (IDPN), Fani Santos, a campanha por uma ministra negra no STF já é histórica\n\n<p>O presidente não aceitou alegando que abriria mão do nome de Jorge Messias, atual Advogado-Geral da União, se Alcolumbre também desistisse da indicação de Pacheco. Segundo apuração da jornalista Andréia Sadi, entre os cotados, <a href=\"https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/30/stf-salomao-ney-bello.ghtml\" target=\"_blank\" rel=\"noopener nofollow\">dois nomes</a> se fortaleceram: do ministro Luis Felipe Salomão, presidente do Superior Tribunal de Justiça (STJ) e de Ney Bello, desembargador do Tribunal Regional Federal da 1ª Região (TRF-1). Dois homens brancos.</p>\n\n<p>Uma preocupação do governo é que depois de um indicado de Lula, o advogado-Geral da União, Jorge Messias, não ter sido aprovado em sabatina pelo Senado Federal, o impasse se repita. Para a advogada Monique Damas, diretora executiva do Instituto Juristas Negras (IJN), a indicação de uma mulher negra ao STF não corre esse risco.</p>\n\n<p>“Negaram o nome indicado pelo presidente para o Supremo Tribunal Federal em 2025. Hoje, se essa indicação acontecer, esse nome não será negado. Nós não vamos permitir. Se a gente tiver a indicação dessa mulher, a gente vai até o fim”, afirma Damas.</p>\n\n<p>As organizações que abraçaram a campanha ressaltam que, em 135 anos de existência, o STF não teve nenhuma mulher negra como ministra. Além disso, Lula poderá indicar 4 pessoas para o STF devido às aposentadorias de atuais ministros, o que aumenta a pressão pela primeira ministra negra.</p>\n\n\t\t\t\n\t\t\t\t\n\t\t\t\n\t\tAdvogada Monique Damas, diretora do IJN, defende a presença de uma mulher negra, nordestina e baiana no STF\n\n<p>Desde o começo da campanha, várias juristas negras tiveram suas trajetórias ressaltadas pelas entidades para mostrar que várias mulheres negras estão preparadas para assumir a vaga no STF. Livia Sant’anna Vaz, Edilene Lobo, Lívia Casseres, Karen Luise Batista, Soraia Da Rosa Mendes e Sheila de Carvalho são algumas das mulheres recorrentemente indicadas.</p>\n\n<strong>Uma demanda com história no movimento negro</strong>\n\n<p>A reivindicação por mais representatividade negra nas instâncias de poder incluindo o STF não é recente. Há 50 anos, em 1976, o ex-senador, escritor, dramaturgo, professor universitário e um dos intelectuais mais importantes do país, Abdias do Nascimento (1914-2011) já recomendava ao Estado brasileiro mais juristas negros.</p>\n\n<p>No livro “O genocídio do povo brasileiro”, Abdias do Nascimento recomenda “que o governo Brasileiro estimule e encoraje a formação e o desenvolvimento de uma liderança política negra, representando os interesses específicos da população afro-brasileira no Senado Federal, na Câmara dos Deputados, nas Assembleias Legislativas Estaduais e nas Câmaras Municipais; que o dito governo nomeie negros para os cargos de juizes estaduais e federais, inclusive para o Supremo Tribunal Federal, Superior Tribunal Eleitoral, Superior Tribunal Militar, Superior Tribunal do Trabalho e o Tribunal Federal de Recursos”.</p>\n\n<p>O artigo foi escrito quando Nascimento estava autoexilado na Nigéria, devido à ditadura militar. Após retornar ao Brasil,  se tornou fundador do PDT, deputado federal e senador. Como parlamentar, apresentou projeto de lei para a criação de cotas raciais no serviço público e nas empresas privadas, sendo 20% para homens negros e 20% para mulheres negras.</p>\n\n<p>Em julho 2022, o Instituto Juristas Negras lançou o primeiro abaixo-assinado para pressionar o presidente Lula a indicar, se fosse eleito, uma jurista negra para o STF.</p>\n\n<p>“Ele não estava no poder, a gente já estava falando [sobre a nomeação de uma ministra negra no STF]. A gente foi para a rua para pedir voto para ele” lembra Monique Damas. A. Para a advogada, que discutiu o tema na <a href=\"https://www.youtube.com/live/_A0G4ZDWfFM?si=pA6os2zd8DmwygAp\" target=\"_blank\" rel=\"noopener nofollow\">live “Quase Terça”</a>, da <strong>Agência Pública</strong>, na última segunda-feira, 30 de novembro, com as aposentadorias do ex-ministro Ricardo Lewandowski e da ex-ministra Rosa Weber em 2023, o objetivo pareceu cada vez mais tangível.</p>\n\n<p>Damas salienta que Abdias do Nascimento e Sueli Carneiro foram inspirações para o abaixo-assinado em 2022, que chegou a mais de 50 mil assinaturas.</p>\n\n<p>Em 2026, a repercussão é diferente. Maria Clara Delmonte, do Bonde, pontua que “em 2023 foram 50 mil [assinaturas no abaixo-assinado reivindicando uma ministra negra no Supremo], em meses de campanha. Agora, foram 150 mil [assinaturas] em três semanas [coletando assinaturas]. Podemos chamar de uma campanha de pressão, usando o modelo de petição, a ser entregue ao presidente Lula”.</p>\n\n<p>Delmonte acredita que as cotas abriram portas para o acesso à universidade, mas agora as pessoas diplomadas devem conseguir se tornar profissionais plenas, juristas e, por quê não ministras do STF? Mesmo que uma ministra negra seja nomeada, “não é dado que uma mulher negra ali vai tomar [decisões que eu concordo], não é sobre isso, mas é essa disputa do lugar. Se as decisões vão ser questionadas ou não, que se tenha espaço [para questionamento]. Ao ter uma única mulher no STF hoje, a gente sequer tem espaço para questionar as decisões dela. Eu quero poder questionar as decisões de uma mulher negra no STF e eu não posso, porque elas não existe”, alega.</p>\n\n<strong>2023: Enraizamento da campanha</strong>\n\n<p>Após Lula assumir a presidência pela terceira vez, ele recebe, em 8 de março de 2023, um manifesto. “A partir do momento que tem o manifesto, a gente faz uma convocação. E as instituições compram essa briga. E depois se juntam à campanha o MND, o IDPN, estudantes, a Coalizão Negra por Direitos e outros. Quando a coalizão compra essa briga, a gente ganha um pouco mais de força”, conta Damas.</p>\n\n<p>O foco da campanha foi demonstrar que a falta de ministras negras não era por falta de competência. A candidata recomendada pelo IJN, Lívia Sant’anna Vaz, foi colocada em listas com três, cinco, oito, dez outras mulheres.</p>\n\n<p>“A partir das articulações, cada organização pensava no seu nome e aí foram chegando as listas. A gente não desaprova uma outra mulher negra, bem pelo contrário, a gente quer as mulheres negras no espaço de poder. Mas, se a gente puder pedir, a gente vai pedir uma mulher negra, nordestina e baiana”, argumenta Damas.</p>\n\n<p>Em setembro de 2023, o IDPN lançou o curta de dois minutos e meio <a href=\"https://www.youtube.com/watch?v=IJh9asv61zU&amp;feature=youtu.be\" target=\"_blank\" rel=\"noopener nofollow\">#Ministranegra Todo Mundo tem um Sonho.</a> O filme alcançou mais de 3 mil visualizações no YouTube e repercutiu na imprensa local e internacional. “Todas as nossas conquistas até hoje, foram primeiras sonhadas para que a gente tivesse esses direitos que temos hoje. [Por isso] a gente vai falar [sobre a campanha] também de uma forma artística”, explica a coordenadora Fani Santos.</p>\n\n<p>No mesmo ano, o Instituto –  fundado em 2020 por dois advogados para oferecer atendimento jurídico à população negra das comunidades do Rio de Janeiro –  inaugura o mural Ministra Negra do artista Airá Ocrespo no bairro carioca da Lapa, que se torna um símbolo da campanha.</p>\n\n<p>Até março de 2027, o IDPN, o Movimento Mulheres Negras Decidem e a Coalizão Negra por Direitos realizam a exposição “Ministra Negra no STF”, que reúne a história de mobilização da campanha no Shopping Venâncio, em Brasília.</p>\n\n\t\t\t\n\t\t\t\t\n\t\t\t\n\t\tObra “Ministra Negra”, de Airá Ocrespo, no Theatro Municipal do Rio de Janeiro\n\n<strong>2025: indicação de Jorge Messias e reagrupamento</strong>\n\n<p>Mesmo com os esforços do movimento, o advogado-geral da União, Jorge Messias, um homem branco, é indicado para a vaga no STF no dia 20 de novembro de 2025, dia da Consciência Negra. Para Fani Santos, foi uma derrota, mas ela ressalta que a campanha teve um papel importante: levar informação para a população e disputar o retrato do poder, frequentemente representado por homens brancos. “Antes as pessoas não sabiam o que significa o Supremo Tribunal Federal, o que esse poder faz para a sociedade brasileira. Hoje elas sabem por conta da campanha”, ressalta.</p>\n\n<p>Pouco tempo depois, por influência de Davi Alcolumbre, a indicação foi reprovada pelo Senado.</p>\n\n<p>Para Monique Damas, esse momento deixou claro que “quem tem a capacidade técnica de colocar lá [no STF] pessoas com a cara do povo, não tem vontade política para isso”. Ela alega que a campanha foi usada politicamente, mas teve suas demandas invisibilizadas depois da posse.</p>\n\n<p>“O pré-requisito está lá na Constituição: ter um saber jurídico, ter idade mínima e assim por diante. Mas o que se percebe é que, como [a indicada pelo IJN] não está dentro desse círculo de vínculo do presidente, fica um pouco mais difícil a gente conseguir indicar”, avalia. Segundo a advogada, as cartas e ofícios protocolados pelo IJN pedindo uma reunião com o Presidente não deram resultado: “A gente não foi recebida. Só o nosso instituto pediu mais de dez vezes.”</p>\n\n<p>Coordenadora do Bonde, Maria Clara Delmonte ressalta a importância das mobilizações nas ruas e nas redes sociais para que a pressão continue. “A gente acaba tendo dificuldade de romper com as chamadas bolhas do algoritmo [nas redes sociais]. Por isso, o casamento entre as ações de rua e de redes é muito importante. Uma ação de rua que transborde nos jornais, também tem condição de engajar nas redes. A gente quer, independente da quantidade de assinaturas recolhidas, apresentar essa demanda para o presidente Lula antes dessa indicação sair”, afirma. Segundo Delmonte, a meta do Bonde é alcançar um milhão de assinaturas.</p>\n\n<p>Iniciativa do IDPN, a <a href=\"https://institutodpn.org/presidentes-juristas-negras-existem/\" target=\"_blank\" rel=\"noopener nofollow\">Plataforma</a> “Presidentes: Juristas Negras Existem” busca medir o impacto do tema nos discursos daqueles que têm o poder e a influência para garantir a nomeação de uma jurista negra ao STF.  . O site reúne dados sobre menções às “mulheres negras” no discurso dos presidentes da República, do Senado, da Câmara dos Deputados e do próprio Supremo. Além disso, conta com modelos de posts para redes sociais e de e-mail para pressionar parlamentares.</p>\n\n<p>Ao monitorar e facilitar pedidos não só para o presidente da República, mas para o Senado e a Câmara, reconhece sua influência na indicação e aprovação para a vaga.</p>",
+   "imagem": "dados/imagens/mobilizacao-por-jurista-negra-no-stf-se-intensifica-e-visa-2027.png",
+   "autor": "Ariel Giagio",
+   "data_iso": "2026-12-03T18:41:22+00:00",
+   "editoria": "Geral",
+   "fonte": "Agência Pública",
+   "fonte_url": "https://apublica.org/2026/12/mobilizacao-por-jurista-negra-no-stf-se-intensifica-e-visa-2027/",
+   "tags": [
+    "Português",
+    "diversidade",
+    "Governo Lula",
+    "política",
+    "STF"
+   ]
+  },
+  {
    "id": "santarem-tem-nova-ubs-para-fortalecer-assistencia-em-meio-queimadas",
    "titulo": "Santarém tem nova UBS para fortalecer assistência em meio a queimadas",
    "resumo": "O ministro da Saúde, Alexandre Padilha, inaugurou nesta quinta-feira (3) em Santarém (PA) a Unidade Básica de Saúde (UBS) Ipanema/Cambuquira. A proposta é ampliar a assistência à população diante dos impactos das queimadas e da exposição à...",
@@ -1496,6 +2024,7 @@ window.GM_DADOS = {
    "autor": "Paula Laboissière – Repórter da Agência Brasil",
    "data_iso": "2026-12-03T15:31:00-03:00",
    "editoria": "Saúde",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/santarem-tem-nova-ubs-para-fortalecer-assistencia-em-meio-queimadas",
    "tags": [
     "Emergência Ambiental",
@@ -1513,6 +2042,7 @@ window.GM_DADOS = {
    "autor": "Marcelo Brandão* – Repórter da Agência Brasil",
    "data_iso": "2026-12-03T15:26:00-03:00",
    "editoria": "Internacional",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-embarca-para-montevideu-nesta-tarde-para-69a-cupula-do-mercosul",
    "tags": [
     "Lula",
@@ -1530,6 +2060,7 @@ window.GM_DADOS = {
    "autor": "Daniella Almeida - Repórter da Agência Brasil",
    "data_iso": "2026-12-03T15:23:00-03:00",
    "editoria": "Educação",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/selo-alfabetizacao-abre-prazo-para-recurso-contra-nota-preliminar",
    "tags": [
     "Selo Alfabetização",
@@ -1546,6 +2077,7 @@ window.GM_DADOS = {
    "autor": "Ana Beatriz Oliveira* - Estagiária da Agência Brasil",
    "data_iso": "2026-12-03T13:12:00-03:00",
    "editoria": "Educação",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/mec-lanca-curso-de-educacao-digital-para-alunos-da-ensino-basico",
    "tags": [
     "MEC",
@@ -1564,6 +2096,7 @@ window.GM_DADOS = {
    "autor": "Iara Balduino - Repórter da Agência Brasil",
    "data_iso": "2026-12-03T13:06:00-03:00",
    "editoria": "Cultura",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ritual-indigena-yaokwa-e-declarado-patrimonio-da-humanidade",
    "tags": [
     "Ritual Yaokwa",
@@ -1571,6 +2104,26 @@ window.GM_DADOS = {
     "Mato Grosso",
     "patrimônio cultural",
     "Unesco"
+   ]
+  },
+  {
+   "id": "requiem-para-um-rio-amazonico",
+   "titulo": "Réquiem para um rio amazônico",
+   "resumo": "Quer receber os textos desta coluna em primeira mão no seu e-mail? Assine a newsletter Ligando os pontos, enviada toda quinta-feira. Para receber as próximas edições, inscreva-se aqui. Na Amazônia, morreu o rio Bacajá. Alguém vai velar por...",
+   "corpo_html": "<blockquote>\n<p><em>Quer receber os textos desta coluna em primeira mão no seu e-mail? Assine a newsletter Ligando os pontos, enviada toda quinta-feira. Para receber as próximas edições, <a href=\"https://newsletter-ligando-os-pontos.gr-site.com/\" target=\"_blank\" rel=\"noopener nofollow\">inscreva-se aqui</a>.</em></p>\n</blockquote>\n\n<p>Na Amazônia, morreu o rio Bacajá. Alguém vai velar por ele? Já sabemos quem o matou? Não sabemos, mas desconfiamos. Foi a imprudência de sucessivos governos e seus megalomaníacos projetos de “desenvolvimento”. Junto a isso, a corrida pelo ouro, o desmatamento desenfreado. A floresta e os seus rios são vítimas do mercado que pressiona com suas “cotações internacionais”. Os garimpos invadem as terras indígenas, contaminando as águas. As matas ciliares continuam a cair.</p>\n\n<p>Alguém já escreveu o obituário do Bacajá, este afluente do grande rio Xingu?  Aqui, nesta coluna, uma pequena tentativa de alertar ao que está acontecendo em uma das bacias mais importantes do país. Muita gente já sente a falta do Bacajá, de sua água, de seus peixes. Até pouco tempo, ele era vigoroso. Cheio de vida, generoso: dele brotava a vida. Hoje, ribeirinhos e indígenas estão sem água e sem alimento.</p>\n\n<p>A morte do Bacajá parece ter sido dolorosa. Sujo e poluído, ele foi sufocado. Morreu por falta de oxigênio. O aspecto de seu cadáver é repugnante: verde e gosmento. Peixes mortos espalham-se por suas margens. As autoridades e os cientistas são categóricos: não se aproximem do Bacajá! Tomar sua água, jamais. Está contaminada. Uma faixa, do leito eutrofizado, inicialmente com 30 km, foi se alargando, até chegar no Xingu.</p>\n\n<p>Em uma declaração ao repórter Guilherme Guerreiro, do site Sumaúma, o biólogo e pesquisador Dilailson de Souza, do Laboratório de Ecologia da Universidade Federal do Pará (UFPA), que está fazendo os testes da qualidade da água no Bacajá, <a href=\"https://sumauma.com/a-volta-grande-do-xingu-esta-morrendo-de-sede-e-o-governo-lula-fracassa-em-impedir-o-ecocidio/\" target=\"_blank\" rel=\"noopener nofollow\">ilustrou o que significa</a> este processo de decomposição. “O rio está dizendo: ‘Eu estou doente. Por esses termos a que estou submetido, de remoção da mata ciliar, de dinâmica do uso e ocupação do solo, e principalmente de redução da vazão’”.</p>\n\n<p>Demorou um mês inteirinho para a chamada grande imprensa reconhecer a triste morte do Bacajá. Após a denúncia em 24 de outubro por indígenas Xikrin na Volta Grande do Xingu, uma <a href=\"https://infoamazonia.org/2026/11/06/rio-bacaja-fica-verde-e-tem-trecho-de-30-km-contaminado-por-bacterias-que-ameacam-comunidades-no-xingu/\" target=\"_blank\" rel=\"noopener nofollow\">primeira reportagem de Kevin Damásio</a>, da InfoAmazonia, revelou um laudo apontando a situação crítica. Isso foi publicado em 6 de novembro. A imprensa paraense também passou a apontar o problema. Mas só agora, no último sábado, a crise ganhou destaque na imprensa nacional, com uma curta reportagem no Jornal Nacional.</p>\n\n<p>Talvez seja algum resquício da esperança cristã de que, como Lázaro, reviverá o Bacajá. Não é impossível, mas bastará o milagre das chuvas? Os pesquisadores não querem apontar os culpados, falam em causas difusas; uma mistura de El Niño com mudanças climáticas e o impacto das “ações antrópicas”.</p>\n\n<p>Por ações antrópicas entendamos destruição, devastação. Essa tem sido a sina da bacia do Xingu dos últimos anos. É o preço das escolhas feitas pelas administrações de Lula e Dilma Rousseff, quando levaram adiante a construção da hidrelétrica de Belo Monte. Cientistas, organizações da sociedade civil e principalmente os habitantes da Volta Grande do Xingu avisaram que barrar o rio levaria a um desastre de grandes proporções. E este desastre chegou.</p>\n\n<strong>Crônica de uma morte anunciada</strong>\n\n<p>Belo Monte e as transformações nesta região do Pará elevaram o desmatamento e as queimadas. A terra sem a sua floresta foi tomada por pastos e lavouras de grãos. Mais sedimentos, mais nutrientes e mais fertilizantes jogados na água sufocam a vida. Em um ano de Super El Niño, as consequências se tornaram piores.</p>\n\n<p>Na reportagem do Jornal Nacional, um bom espaço foi dedicado às explicações dadas por um representante da empresa Norte Energia, concessionária da hidrelétrica de Belo Monte. Como parte da obra, a água da bacia do Xingu foi desviada para alimentar as turbinas. O representante negava qualquer relação entre as operações da empresa e a morte do Bacajá. Mas o Ministério Público Federal pede mais ações por parte da empresa, que já foi obrigada pela Justiça a prover água potável para as populações ribeirinhas.</p>\n\n<p>Além disso, já passou mais de um ano desde que o Ibama requereu à empresa gestora de Belo Monte que apresente um novo regime de vazão para a bacia do Xingu. A Norte Energia contestou a medida na Justiça, e não obteve vitória. E mesmo com um prazo estendido pelo Ibama para cumprir com requerimento, não apresenta respostas. Em setembro, a empresa foi multada em R$ 35 milhões por dano ambiental grave.</p>\n\n<p>A crônica da morte anunciada do Bacajá infelizmente não é um caso isolado no Brasil. Ao longo de décadas, grandes projetos hidrelétricos foram feitos sem respeitar as populações ribeirinhas e muito menos as outras formas de vida que dependem dos rios livres e saudáveis.</p>\n\n<p>O argumento de que precisamos de conforto e energia barata não pode ofuscar os danos que estão sendo vistos agora, apenas poucos anos depois do início das operações de Belo Monte. Durante todo o processo de licenciamento ambiental da hidrelétrica, alertou-se de que a gestão sobre o fluxo da água não levava em conta as mínimas condições de sobrevivência do rio Xingu e seus afluentes.</p>\n\n<p>Discutiu-se exatamente a necessidade de vazões ecológicas, ou seja, quantidades de água correndo no rio que mantenham a biodiversidade e que possam garantir a segurança alimentar e o acesso à água de indígenas e ribeirinhos.</p>\n\n<p>Nada disso foi respeitado. A morte do Bacajá, verde, fétido, está aí para nos mostrar que este crime ambiental não deveria ficar impune.</p>\n\n<strong>Saiba mais</strong>\n\n<p>A foto que está no topo desta coluna é de Luis Ushirobira, amigo, fotógrafo baseado em Belém, que em recentes andanças pela Amazônia, foi um dos primeiros a flagrar a massiva eutrofização do Bacajá. Aqui seguem mais imagens feitas por ele, que contam com contundência o que está passando na bacia do Xingu:</p>",
+   "imagem": "dados/imagens/requiem-para-um-rio-amazonico.webp",
+   "autor": "Gustavo Faleiros",
+   "data_iso": "2026-12-03T15:00:00+00:00",
+   "editoria": "Geral",
+   "fonte": "Agência Pública",
+   "fonte_url": "https://apublica.org/2026/12/requiem-para-um-rio-amazonico/",
+   "tags": [
+    "Português",
+    "Amazônia",
+    "El Niño",
+    "meio ambiente",
+    "povos indígenas",
+    "Xingu"
    ]
   },
   {
@@ -1582,6 +2135,7 @@ window.GM_DADOS = {
    "autor": "Paula Laboissière – Repórter da Agência Brasil",
    "data_iso": "2026-12-03T11:58:00-03:00",
    "editoria": "Saúde",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mutirao-gratuito-para-identificar-cancer-de-pele-ocorre-neste-sabado",
    "tags": [
     "câncer de pele",
@@ -1598,6 +2152,7 @@ window.GM_DADOS = {
    "autor": "Agência Brasil",
    "data_iso": "2026-12-03T09:02:00-03:00",
    "editoria": "Direitos Humanos",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/brasil-tera-semana-nacional-de-educacao-cidada",
    "tags": [
     "Cidadania",
@@ -1605,6 +2160,58 @@ window.GM_DADOS = {
     "Governo Federal",
     "Diário Oficial da União"
    ]
+  },
+  {
+   "id": "1855072",
+   "titulo": "El Niño mais forte já registrado vai disseminar calor extremo pelo mundo, diz ONU",
+   "resumo": "Fenômeno climático está prestes a atingir pico e a tornar 2027 um dos anos mais quentes da história; aquecimento sem precedentes das águas do Pacífico Tropical pode persistir até maio; várias regiões serão afetadas com chuvas intensas...",
+   "corpo_html": "Fenômeno climático está prestes a atingir pico e a tornar 2027 um dos anos mais quentes da história; aquecimento sem precedentes das águas do Pacífico Tropical pode persistir até maio; várias regiões serão afetadas com chuvas intensas enquanto outras sofrerão com seca extrema.&nbsp;",
+   "imagem": "dados/imagens/1855072.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-03T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855072",
+   "tags": []
+  },
+  {
+   "id": "1855069",
+   "titulo": "Sudão: Ataque de drone atinge alojamento humanitário em Nyala e deixa feridos",
+   "resumo": "ONU levou auxílio com equipes de ONGs parceiras após ofensiva; chefe humanitária alerta que setor deve ser protegido assim como os civis e funcionários; nação africana está em guerra desde abril de 2023.",
+   "corpo_html": "ONU levou auxílio com equipes de ONGs parceiras após ofensiva; chefe humanitária alerta que setor deve ser protegido assim como os civis e funcionários; nação africana está em guerra desde abril de 2023.",
+   "imagem": "dados/imagens/1855069.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-03T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855069",
+   "tags": []
+  },
+  {
+   "id": "1855057",
+   "titulo": "Nas redes sociais, portuguesa combate os preconceitos sobre a deficiência",
+   "resumo": "Inflamação na medula mudou a vida de Catarina Oliveira, que passou a deslocar-se em cadeira de rodas. No Dia Internacional das Pessoas com Deficiência, ativista alerta para o capacitismo e distância entre os direitos reconhecidos e a...",
+   "corpo_html": "Inflamação na medula mudou a vida de Catarina Oliveira, que passou a deslocar-se em cadeira de rodas. No Dia Internacional das Pessoas com Deficiência, ativista alerta para o capacitismo e distância entre os direitos reconhecidos e a inclusão efetiva.",
+   "imagem": "dados/imagens/1855057.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-03T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855057",
+   "tags": []
+  },
+  {
+   "id": "1855064",
+   "titulo": "Obra da Unesco sobre IA na educação ganha versão gratuita em português",
+   "resumo": "Digital Learning Week Brasil colocou a inteligência artificial e o acesso à tecnologia no centro do debate educacional; evento teve transmissão digital gratuita e publicação aberta para ampliar alcance em língua portuguesa.",
+   "corpo_html": "Digital Learning Week Brasil colocou a inteligência artificial e o acesso à tecnologia no centro do debate educacional; evento teve transmissão digital gratuita e publicação aberta para ampliar alcance em língua portuguesa.",
+   "imagem": "dados/imagens/1855064.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-03T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855064",
+   "tags": []
   },
   {
    "id": "cremerj-cancela-registro-de-organizacao-social-por-falta-de-pagamento",
@@ -1615,6 +2222,7 @@ window.GM_DADOS = {
    "autor": "Douglas Corrêa - Repórter da Agência Brasil",
    "data_iso": "2026-12-03T08:28:00-03:00",
    "editoria": "Saúde",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/cremerj-cancela-registro-de-organizacao-social-por-falta-de-pagamento",
    "tags": [
     "Cremerj",
@@ -1633,6 +2241,7 @@ window.GM_DADOS = {
    "autor": "Lucas Pordeus León - Repórter da Agência Brasil",
    "data_iso": "2026-12-03T07:48:00-03:00",
    "editoria": "Direitos Humanos",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/jovem-internado-critica-pec-da-maioridade-e-cita-abandono-em-periferia",
    "tags": [
     "redução da maioridade penal",
@@ -1643,22 +2252,42 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "inter-e-rebaixado-e-botafogo-cai-pela-4-vez",
-   "titulo": "Brasileirão: Inter é rebaixado e Botafogo cai pela quarta vez",
-   "resumo": "A última rodada do Campeonato Brasileiro decretou o rebaixamento de Botafogo e Internacional à Série B. O Glorioso foi derrotado pelo Santos na Vila Belmiro, por 4 a 0, em duelo transmitido ao vivo pela Rádio Nacional, e acabou...",
-   "corpo_html": "<p>A última rodada do Campeonato Brasileiro decretou o rebaixamento de Botafogo e Internacional à Série B. O Glorioso foi derrotado pelo Santos na Vila Belmiro, por 4 a 0, em duelo transmitido ao vivo pela Rádio Nacional, e acabou ultrapassado pelo Grêmio, que superou o Mirassol na Arena por 1 a 0. Já o Colorado, no Mineirão, perdeu do Cruzeiro por 3 a 2.</p>\n\n<p>O triunfo em Porto Alegre levou o Tricolor aos 44 pontos, finalizando o Brasileirão na 15ª posição, duas a frente da zona de rebaixamento (Z-4), que reúne as quatro piores campanhas da competição. O Botafogo, com 43 pontos, desceu para 17º lugar, no Z-4.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/bicampeao-mundial-pelo-sao-paulo-palhinha-morre-em-acidente-de-carro\" target=\"_blank\" rel=\"noopener nofollow\">Bicampeão mundial pelo São Paulo, Palhinha morre em acidente de carro.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/copa-feminina-2027-tem-450-mil-ingressos-sao-vendidos-no-1o-dia\" target=\"_blank\" rel=\"noopener nofollow\">Copa Feminina 2027 tem 450 mil ingressos vendidos no primeiro dia .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/brasil-derrota-mexico-e-assegura-vaga-no-mundial-de-basquete-de-2027\" target=\"_blank\" rel=\"noopener nofollow\">Brasil derrota México e assegura vaga no Mundial de Basquete de 2027.</a></li></ul>O Inter, com 42 pontos, acabou em 18º lugar, igualmente rebaixado. Apesar do revés, o Mirassol também se manteve na Série A com os mesmos 44 pontos do Grêmio, mas ficando na 16ª colocação.</p>\n\n<p><strong>O Glorioso e o Colorado se unem a Remo e Chapecoense, que já estavam rebaixados, na Série B de 2027. Para o lugar deles, subiram Novorizontino, Juventude, Vila Nova e Fortaleza.</strong></p>\n\n<p>O Botafogo, que jogou a Série B pela última vez em 2021, teve confirmado o quarto rebaixamento da história, apenas dois anos após a temporada mágica dos títulos da Libertadores e do Brasileirão depois de quase três décadas.</p>\n\n<p>De lá para cá, o Alvinegro disputou a Copa do Mundo de Clubes da Federação Internacional de Futebol (Fifa), nos Estados Unidos, e chegou a superar o Paris Saint-Germain (França), campeão europeu.</p>\n\n<p>O Inter, por sua vez, repete o filme de 2016, quando sofreu seu primeiro descenso. Para piorar, viu o arquirrival Grêmio não apenas se salvar da queda como, por estar na final da Copa do Brasil, assegurar vaga à Libertadores. O Tricolor decide o título neste domingo (6), às 16h (horário de Brasília), na Arena Mané Garrincha, em Brasília, diante do Palmeiras.</p>\n\n<p><strong>E o Grêmio ainda vai direto para a fase de grupos, já que o Verdão é o atual campeão do torneio sul-americano. </strong></p>\n\n<p>Se fosse rebaixado, o time gaúcho teria ficado sem classificação. A Confederação Sul-Americana de Futebol (Conmebol) decidiu que para jogar a principal competição do continente, o clube deva estar na primeira divisão de seu país.</p>\n\n<p>Além dos concorrentes diretos na luta contra o rebaixamento, quem também lamentou a permanência do Tricolor foi o Red Bull Bragantino, que herdaria a vaga gremista à Libertadores em caso de queda.</p>\n\n<p><strong>O Massa Bruta acabou o Brasileirão na oitava posição, com 53 pontos, após vencer o Fluminense por 2 a 0 no Estádio Cícero de Souza Marques, em Bragança Paulista (SP). O time carioca, com 63 pontos, ficou em quarto.</strong></p>\n\nNoite movimentada\n\n<p>Na Arena do Grêmio, a equipe da casa chegou ao gol salvador aos 22 minutos do segundo tempo, em cabeçada do zagueiro Gustavo Martins.</p>\n\n<p>Como esse resultado, considerando os demais placares da rodada, beneficiava os dois times, o ritmo da partida caiu significativamente, com trocas de passes até o apito final, celebrado pelas duas torcidas.</p>\n\n<p>No Mineirão, o atacante Alerrandro, aos 23 minutos do primeiro tempo, colocou o Inter à frente. Na segunda etapa, aos 14, o lateral Gabriel Rojas empatou. Aos 22, o artilheiro Kaio Jorge virou o placar - coincidentemente, no mesmo instante que o Grêmio balançou as redes em Porto Alegre, o que causou festa dupla na Arena.</p>\n\n<p>O Colorado igualou aos 31 minutos com Johan Carbonero, mas o Cruzeiro definiu o marcador com nos acréscimos, com o também atacante Wesley. A Raposa concluiu a participação no Brasileirão deste ano com 72 pontos, na terceira posição e com vaga direta à fase de grupos da Libertadores.</p>\n\n<p>Já em Santos (SP), os anfitriões contaram com o atacante Everton Cebolinha inspirado para abrir 3 a 0 no primeiro tempo. Na etapa final, o meia Benjamin Rollheiser deu números finais à partida.</p>\n\n<p>Com 56 pontos, o Peixe assegurou o sétimo lugar, garantindo-se no grupo dos clubes que vão à Libertadores, que reuniu as sete melhores campanhas (G-7). O Alvinegro Praiano disputará a etapa preliminar do torneio continental.</p>\n\n<p>O Bahia, por sua vez, vai diretamente à fase de grupos devido à vitória por 2 a 1 sobre o Atlético-MG na Fonte Nova, em Salvador. O atacante Antonio Sanabria e o zagueiro Kanu marcaram para o Esquadrão de Aço, que ultrapassou o Athletico-PR e garantiu o quinto lugar, com 60 pontos. O Galo, que balançou as redes com o lateral Renan Lodi, terminou em décimo, com 52 pontos.</p>\n\n<p>Os baianos se beneficiaram do tropeço do Athletico-PR, que empatou por 1 a 1 com o São Paulo na Arena da Baixada, em Curitiba. O atacante Kerwin Vargas marcou para os anfitriões, que vão à Libertadores, mas tendo que jogar a fase preliminar. O zagueiro Gastón Benavídez, contra, anotou o gol do Tricolor paulista, 11º colocado com 49 pontos.</p>\n\nOutros resultados\n\n<p>Flamengo 0x0 Chapecoense<br>\nVasco 3x0 Vitória<br>\nPalmeiras 1x1 Coritiba<br>\nRemo 0x3 Corinthians</p>\n\nResumo do Brasileirão\n\n<p>Libertadores (fase de grupos): Flamengo (campeão), Palmeiras, Cruzeiro, Fluminense, Bahia e Grêmio (finalista Copa do Brasil)<br>\nLibertadores (fase preliminar): Athletico-PR e Santos<br>\nCopa Sul-Americana: Red Bull Bragantino, Vasco, Atlético-MG, São Paulo, Corinthians e Coritiba<br>\nRebaixados: Botafogo, Internacional, Remo e Chapecoense</p>",
-   "imagem": "dados/imagens/inter-e-rebaixado-e-botafogo-cai-pela-4-vez.jpg",
-   "autor": "Lincoln Chaves - Repórter da EBC - São Paulo",
-   "data_iso": "2026-12-03T00:24:00-03:00",
-   "editoria": "Esporte",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/inter-e-rebaixado-e-botafogo-cai-pela-4-vez",
+   "id": "dias-de-terror-fogo-fumaca-e-seca-castigam-a-amazonia",
+   "titulo": "Dias de terror: fogo, fumaça e seca castigam a Amazônia",
+   "resumo": "Nos últimos dias, voltaram a circular nas redes imagens da floresta em chamas e de cidades da região norte cobertas de fumaça. A comoção, no entanto, ainda é desproporcional ao tamanho da calamidade em estados como Pará, Amapá e Maranhão....",
+   "corpo_html": "<p>Nos últimos dias, voltaram a circular nas redes imagens da floresta em chamas e de cidades da região norte cobertas de fumaça. A comoção, no entanto, ainda é desproporcional ao tamanho da calamidade em estados como Pará, Amapá e Maranhão. Em mais um ano de El Niño, os eventos extremos no sul e sudeste, embora graves, monopolizam o noticiário, enquanto a floresta e a população amazônica gritam por socorro. E para além dos incêndios, uma forte seca castiga a região.</p>\n\n<p>O <strong>Bom dia, fim do mundo</strong> dessa semana traz os números e as questões políticas que atravessam a tragédia, mas também histórias de pessoas que estão vivendo esse momento. A bancada conta com a participação especial de Muximba da Silva, jornalista amapaense, participante do Programa de Trainee da <strong>Agência Pública</strong> e autor da reportagem “‘Essas queimadas destroem os sonhos da gente’: O Amapá sob incêndios e o El Niño”. Ouça agora.</p>\n\n<p>Para ler a reportagem de Muximba da Silva, acesse <a href=\"https://apublica.org/2026/11/amapa-os-efeitos-do-el-nino-nas-queimadas-no-estado/\" target=\"_blank\" rel=\"noopener nofollow\">aqui.</a></p>\n\n<blockquote>\n<p><strong>E MAIS:</strong></p>\n\n<p>Na Trombeta, suposições sobre a boa forma de Lula. E no quadro “Se é pra falar de economia…”, Clara Marinho fala sobre o peso dos recursos hídricos.</p>\n</blockquote>",
+   "imagem": "dados/imagens/dias-de-terror-fogo-fumaca-e-seca-castigam-a-amazonia.png",
+   "autor": "Isabel Seta",
+   "data_iso": "2026-12-03T09:00:00+00:00",
+   "editoria": "Geral",
+   "fonte": "Agência Pública",
+   "fonte_url": "https://apublica.org/podcast/2026/12/bom-dia-fim-do-mundo/dias-de-terror-fogo-fumaca-e-seca-castigam-a-amazonia/",
    "tags": [
-    "Esportes",
-    "Botafogo",
-    "internacional",
-    "campeonato brasileiro",
-    "Grêmio",
-    "mirassol"
+    "Português",
+    "Amazônia",
+    "El Niño",
+    "meio ambiente",
+    "seca"
+   ]
+  },
+  {
+   "id": "deutsche-bank-os-pagamentos-a-industria-do-sexo-na-colombia",
+   "titulo": "Deutsche Bank: os pagamentos à indústria do sexo na Colômbia",
+   "resumo": "Vazamento mostra escândalos de um dos maiores bancos do mundo. A Pública é o único parceiro no Brasil. Leia o especial Inside Deutsche Bank aqui. Vazamento mostra escândalos de um dos maiores bancos do mundo. A Pública é o único parceiro...",
+   "corpo_html": "<blockquote>\n\n<p>Vazamento mostra escândalos de um dos maiores bancos do mundo. A<strong> Pública</strong> é o único parceiro no Brasil. Leia o especial <strong>Inside Deutsche Bank</strong> <a href=\"https://apublica.org/especial/inside-deutsche-bank-vazamento-revela-escandalos-financeiros/\" target=\"_blank\" rel=\"noopener nofollow\">aqui.</a></p>\n\n</blockquote>\n\n<blockquote>\n<p>Vazamento mostra escândalos de um dos maiores bancos do mundo. A<strong> Pública</strong> é o único parceiro no Brasil. Leia o especial <strong>Inside Deutsche Bank</strong> <a href=\"https://apublica.org/especial/inside-deutsche-bank-vazamento-revela-escandalos-financeiros/\" target=\"_blank\" rel=\"noopener nofollow\">aqui.</a></p>\n</blockquote>\n\n<p>Quando os advogados americanos Lee Wolosky e Dawn Smalls começaram a monitorar a conduta do Deutsche Bank (DB), em 2020, <a href=\"https://apublica.org/2026/11/deutsche-bank-movimentou-mais-de-us-580-milhoes-para-epstein/\" target=\"_blank\" rel=\"noopener nofollow\">as lições do caso Epstein</a> ainda eram recentes. O Departamento de Serviços Financeiros de Nova York havia multado o banco por intermediar transações financeiras do predador sexual Jeffrey Epstein, e os auditores externos acompanhavam as melhorias implementadas pelos executivos do DB.</p>\n\n<p>Os advogados tinham a missão de verificar se o banco alemão havia adotado medidas para evitar encobrir abusos. Mas o que encontraram foi justamente o contrário: “Assim como no caso Epstein, os funcionários do banco inicialmente demonstraram pouco interesse na possibilidade de que estivesse ocorrendo tráfico e exploração de pessoas adultas”.</p>\n\n<p>Eles se referiam especificamente a uma investigação interna conduzida pelo banco — batizada de Projeto Cali — sobre transações destinadas à Colômbia nas quais o Deutsche Bank atuou como correspondente bancário, ou seja, como intermediário em operações internacionais. A instituição deveria reforçar seus controles nessa função, mas as conclusões da própria investigação revelaram a falta de supervisão interna.</p>\n\n<p>O chamado Projeto Cali surgiu após uma determinação do regulador financeiro alemão, o Bafin, que buscava identificar os países onde o Deutsche Bank intermediava mais da metade do mercado de operações de correspondentes bancários em euros ou dólares. O DB detinha entre 60% e 80% do mercado de transferências em euros na Colômbia. Foram então analisadas as operações realizadas em 2019: 171 mil transações destinadas a nove bancos colombianos, que somaram mais de 20 bilhões de euros.</p>\n\n<p>Os sinais de alerta foram acionados quando se constatou que, naquele ano, haviam sido emitidos menos de dez relatórios de operações suspeitas (SARs, na sigla em inglês) nos Estados Unidos e nenhum na Alemanha durante o período, apesar de o próprio banco classificar a Colômbia como um país de alto risco devido ao narcotráfico. Segundo um relatório de 2018 do Grupo de Ação Financeira da América Latina (Gafilat), 5,4% do PIB colombiano tinha origem na lavagem de dinheiro proveniente da exportação de cocaína.</p>\n\n<p>Após essa primeira constatação, somente a partir da análise de uma amostra de 4.800 operações destinadas à Colômbia (do total de 171 mil) foram emitidos 230 relatórios de operações suspeitas (SARs).</p>\n\n<p>Os documentos sobre o Projeto Cali foram obtidos no vazamento de mais de 15 milhões de documentos do banco alemão, que integram uma investigação internacional liderada pela Barracuda Media e coordenada pelo Centro Latino-Americano de Jornalismo Investigativo (CLIP) na região.</p>\n\n<p>Os arquivos mostram que as operações suspeitas que não haviam sido comunicadas às autoridades na época despertaram o receio de que ocultassem crimes graves: “O Projeto Cali evidencia deficiências nos controles do banco e em sua sensibilidade aos riscos, incluindo a possibilidade de tráfico de pessoas e exploração”, afirma um relatório dos auditores.</p>\n\n<p>As operações identificadas pelos investigadores internos do banco incluíam centenas de transferências para mulheres colombianas ligadas ao setor de entretenimento adulto. Para os auditores, essas remessas demonstravam que o banco não havia aprendido as lições do caso Epstein e remetiam às conclusões do Departamento de Serviços Financeiros de Nova York, que afirmou que “ao longo do relacionamento [entre Epstein e o DB], pouquíssimas transações problemáticas foram questionadas e, quando isso aconteceu, geralmente foram autorizadas sem explicações satisfatórias”.</p>\n\n\t\t\t\n\t\t\t\t\n\t\t\t\n\t\tCapa do relatório final dos auditores externos do Deutsche Bank em Nova Iorque.\n\n<p>Diante do grande volume de operações que não haviam suscitado alertas, o banco procurou, em sua investigação interna, identificar padrões de transações que pudessem ocultar atividades ilícitas. Entre eles, transferências de pequenos valores destinadas às mulheres colombianas ou recursos que passavam por paraísos fiscais, além de movimentações elevadas em comparação com o fluxo habitual de uma conta.</p>\n\n<p>Como resultado, o Projeto Cali identificou 41 pessoas e empresas que despertavam interesse devido a operações suspeitas. Por fim, o Deutsche Bank impediu que muitas realizassem qualquer tipo de transação por meio de suas contas correspondentes.</p>\n\n<p>Em resposta aos questionamentos da reportagem, o Deutsche Bank definiu o Projeto Cali como “uma revisão histórica que levou à adoção de medidas corretivas específicas e a uma reavaliação mais ampla dos riscos de crimes financeiros em todo o portfólio de correspondentes bancários do Deutsche Bank”.</p>\n\n<p>Sobre sua atuação como correspondente bancário, a instituição acrescentou: “Na última década, o Deutsche Bank reduziu substancialmente seu perfil de risco nesse negócio, inclusive encerrando relações com clientes e países de alto risco. Ao mesmo tempo, o banco fortaleceu significativamente seus controles e conhecimentos especializados em crimes financeiros.”</p>\n\n<strong>A rota do entretenimento adulto</strong>\n\n<p>Um tipo de operação que ajuda a explicar a analogia com o caso Epstein foi a identificação de transferências para mulheres colombianas, em valores relativamente pequenos. Tanto os relatórios internos quanto os dos auditores externos descrevem as atividades dessas mulheres com o eufemismo “entretenimento adulto” e alertam para os riscos de permitir que os pagamentos fossem realizados sem acionar mecanismos de alerta:</p>\n\n<p>“Os pagamentos identificados pelo Projeto Cali foram destinados a um grande número de clientes pessoas físicas de bancos colombianos, provenientes de pelo menos uma empresa que atua no setor de entretenimento adulto, o que pode ser um indício de tráfico ou exploração de mulheres de qualquer idade”, explica o relatório dos auditores, de setembro de 2020, que faz duras críticas à atuação do banco em relação às transações na Colômbia.</p>\n\n\t\t\t\n\t\t\t\t\n\t\t\t\n\t\tRelatório interno do Deutsche Bank explicando a inclusão da Shoshoro entre as entidades suspeitas\n\n<p>A Shoshoro N.V. é uma das empresas que correspondem à descrição dos monitores e que aparece nos documentos do banco. Com sede em Curaçao, a empresa opera a plataforma XLoveCam, que transmite vídeos de modelos de webcam: mulheres que realizam performances de conotação sexual diante de uma câmera, com transmissão ao vivo.</p>\n\n\t\t\t\n\t\t\t\t\n\t\t\t\n\t\tA Shoshoro é a empresa por trás da plataforma de modelos de webcam XLoveCam.\n\n<p>A Colômbia é hoje um dos países com o maior número de modelos de webcam do mundo. Mauricio Rubiano, coordenador nacional da Federação Nacional de Comércio Eletrônico para Adultos (Fenalweb), estima que o setor movimente cerca de 700 milhões de dólares por ano. Além das plataformas e das modelos, a atividade econômica também envolve estúdios locais, que atuam como intermediários entre ambos e fornecem infraestrutura para as transmissões.</p>\n\n<p>O setor emprega cerca de 150 mil mulheres na Colômbia. Mas, como suspeitaram os auditores do banco, as condições da atividade expunham o DB a riscos reputacionais e regulatórios.</p>\n\n<p>Em 2024, a Human Rights Watch (HRW) publicou um estudo sobre as condições de trabalho de muitas modelos de webcam na Colômbia, revelando abusos trabalhistas e sexuais, além da ausência de condições sanitárias mínimas (ventilação inadequada, presença de fluidos corporais, falta de produtos de limpeza etc.). O estudo também confirmou um dos temores dos auditores do banco: menores de idade exercendo a atividade.</p>\n\n<p>A HRW entrevistou mulheres que começaram a trabalhar como modelos de webcam, ainda menores de idade. “Quando comecei, duas de nós éramos menores e usávamos documentos falsos. A plataforma descobriu dois anos depois, e nossas contas [registradas em nome de outras pessoas] foram bloqueadas”, diz um dos depoimentos.</p>\n\n<p>Embora a Shoshoro tenha sido utilizada pelo Deutsche Bank, em razão do volume de suas transações, do tipo de negócio e do perfil das destinatárias dos recursos, não há provas no material vazado de que a empresa tenha sido responsável por qualquer forma de exploração, tráfico de pessoas ou utilização de menores de idade. A Shoshoro foi procurada pela reportagem, mas não se manifestou.</p>\n\n<p>As operações identificadas apontam que a Shoshoro enviou mais de 1 milhão de dólares à Colômbia em 2019. O valor contrasta com as reclamações frequentes de modelos e estúdios colombianos de que o sistema financeiro local cria obstáculos às transações do setor, a ponto de, às vezes, impedi-los de abrir contas bancárias. No entanto, quase todas as transferências identificadas pelo Projeto Cali — incluindo as da Shoshoro — foram realizadas para bancos colombianos. O Bancolombia, maior banco do país, foi o que mais recebeu transferências.</p>\n\n<p>“O Bancolombia está sujeito às suas obrigações legais relativas a sigilo bancário, confidencialidade e proteção de informações. Consequentemente, não pode se manifestar sobre a existência ou o conteúdo de comunicações de operações suspeitas, sobre relacionamentos ou circunstâncias específicas de seus clientes, nem sobre qualquer informação protegida por deveres de sigilo ou confidencialidade”, respondeu o banco.</p>\n\n<p>Em outubro de 2026, também foram encaminhadas perguntas a outras oito instituições financeiras que são clientes do Deutsche Bank na Colômbia. Apenas quatro responderam (duas delas foram incorporadas por outras instituições após 2019). Em geral, não responderam a perguntas específicas, alegaram que não poderiam comentar informações sobre clientes em razão das normas de sigilo bancário — às quais, de fato, estão sujeitas — e detalharam seus protocolos de conformidade regulatória e prevenção à lavagem de dinheiro.</p>\n\n<p>A exceção foi o banco Itaú Colômbia (antigo Itaú Corpbanca), que se manifestou sobre a DEK-CO, uma das plataformas de pagamento eletrônico identificadas pelo Projeto Cali por realizar transferências para a Colômbia: “Antes mesmo de qualquer consulta do Deutsche Bank, as operações envolvendo essa plataforma de pagamentos já haviam sido identificadas por em nosso processo de monitoramento e submetidas integralmente aos procedimentos de prevenção à lavagem de dinheiro, incluindo o encerramento das contas”.</p>\n\n<p>Além disso, o Itaú confirmou as restrições do setor bancário em relação ao segmento de modelos de webcam: “O Itaú Colômbia não opera com este segmento nem com o de entretenimento adulto. Essas atividades não fazem parte de nosso mercado-alvo e estão totalmente excluídas de nossas operações”.</p>\n\n<p>O relatório dos auditores americanos demonstra preocupação com o fato de o Deutsche Bank não ter implementado controles provisórios em suas interações com os bancos colombianos para prevenir ou identificar transações suspeitas. O documento observa que esse é “outro paralelo com o caso Epstein”. Em outro trecho, porém, destaca a colaboração do Deutsche Bank com os bancos colombianos, após o Projeto Cali, para adequá-los às regulamentações locais destinadas a combater o tráfico de pessoas, como as restrições à realização de transações internacionais por menores de idade.</p>\n\n<p>No caso da Shoshoro, um dos documentos internos do banco informa que, após o Projeto Cali, o Bancolombia incluiu a empresa em seu filtro de monitoramento de transações. Não está claro, porém, se todas as operações suspeitas foram comunicadas pelo Deutsche Bank a todos os bancos colombianos.</p>\n\n<p>A reportagem enviou dois questionários detalhados ao Deutsche Bank pedindo comentários sobre os achados. Sobre o Projeto Cali, o banco respondeu de maneira genérica. A respeito da forma como as operações suspeitas foram comunicadas, afirmou que “as decisões sobre o envio de comunicações de atividades suspeitas são regidas pelas exigências legais e de confidencialidade específicas de cada jurisdição. Por isso, não podemos comentar relatórios, transações, entidades ou contrapartes individuais”.</p>\n\n<p>Não se pode descartar que algumas operações tenham sido comunicadas às autoridades colombianas no momento oportuno, mas essas informações são confidenciais. O envio de SARs protege os bancos de possíveis sanções e também preserva sua reputação caso algum escândalo venha à tona. Segundo uma fonte da Unidade de Informação e Análise Financeira (UIAF) da Colômbia que pediu para não ser identificada, o órgão recebe cerca de 3 mil relatórios do tipo por mês. Depois de receber uma comunicação, a UIAF identifica padrões suspeitos e, caso os encontre, encaminha as informações à Procuradoria-Geral da Colômbia.</p>\n\n<p>Como explica um ex-funcionário do setor de <em>compliance</em> de um banco local, na Colômbia a chamada prática de <em>pitufeo</em>, ou fragmentação de grandes quantias em pequenas transações, costuma ser um sinal de alerta de lavagem de dinheiro. Os bancos colombianos podem perder suas contas no exterior ou sofrer sanções caso não identifiquem essas operações. Os milhares de pagamentos de pequenas quantias às mulheres podem ter sido interpretados como <em>pitufeo</em> e comunicados às autoridades ou simplesmente bloqueados por estarem relacionados ao negócio das modelos de webcam.</p>\n\n<strong>Relações perigosas</strong>\n\n<p>A análise dos documentos internos do banco revela que outras operações questionadas em razão da origem das transações também estavam ligadas ao setor de modelos de webcam. É o caso da DEK-CO UK Limited, plataforma eletrônica de transferência de recursos. Com sede em Londres até abril de 2024, quando encerrou suas operações após restrições impostas pela Financial Conduct Authority (FCA), a DEK-CO pertence ao russo-americano Anton Postolnikov.</p>\n\n<p>Postolnikov também é um dos proprietários do Paxum Bank, uma instituição financeira que atua em operações ligadas ao comércio sexual on-line. Na Colômbia, o banco é um dos principais patrocinadores de um dos eventos voltados a estúdios de modelos de webcam.</p>\n\n<p><a href=\"https://www.icij.org/inside-icij/2024/05/adult-webcam-platform-paid-2-6m-into-controversial-influencer-tristan-tates-bank-account-leaked-documents-show/?utm_source=chatgpt.com\" target=\"_blank\" rel=\"noopener nofollow\">Segundo uma investigação do ICIJ</a>, o Paxum foi utilizado nas atividades de webcam adulto dos irmãos Andrew e Tristan Tate. Atualmente detidos na Flórida, à espera de extradição para o Reino Unido, os irmãos foram acusados, entre outros crimes, de tráfico de pessoas e de obrigar modelos a realizar atos sexuais diante das câmeras. Eles negam as acusações.</p>\n\n\t\t\t\n\t\t\t\t\n\t\t\t\n\t\tDocumento interno da DB detalha os “sinais de alerta” e alertas emitidos pelas características da DEK-CO e suas operações quando o Projeto Cali teve início\n\n<p>Postolnikov, por sua vez, foi investigado nos EUA após conceder um empréstimo de 8 milhões de dólares para salvar a Trump Media. Havia suspeitas de que ele tivesse utilizado informações privilegiadas da empresa, mas nenhuma acusação foi apresentada contra ele.</p>\n\n<p>Na investigação do Projeto Cali, funcionários do DB descobriram que, ao longo de seis meses de 2019, a DEK-CO realizou 2.158 transações, no valor total de 8,4 milhões de euros, originadas no banco alemão Wirecard Bank e processadas pelo Deutsche Bank na condição de correspondente bancário.</p>\n\n<p>Na primeira fase da investigação do Projeto Cali, o DB identificou que 99,5% das transferências tinham como justificativa para a origem dos recursos a expressão “fundos próprios”. Isso despertou suspeitas, pois os investigadores consideraram que as transações poderiam estar beneficiando cartéis de drogas colombianos. As suspeitas de possíveis vínculos com o narcotráfico aumentaram, entre outros fatores, porque a DEK-CO havia ampliado seus ativos em 445% em apenas um ano.</p>\n\n<p>Outro relatório interno identifica uma das destinatárias desses recursos: a colombiana Ivonne Puentes, que recebeu 38 pagamentos, totalizando mais de 400 mil de dólares. Nos registros oficiais de Villavicencio — cidade com cerca de 500 mil habitantes no leste da Colômbia —, Puentes aparece como proprietária dos estúdios de modelos de webcam Ladiesroom.</p>\n\n<p>Procurada pela reportagem, a empresária explicou que já não é proprietária da Ladiesroom e, por isso, não tem acesso aos registros antigos nem pode verificar os valores. Embora não conheça a DEK-CO, relatou que algumas das plataformas com as quais trabalhava utilizavam o Paxum — que tem o mesmo proprietário da DEK-CO — para pagar as modelos. </p>\n\n<p>A reportagem enviou perguntas detalhadas à DEK-CO e a Postolnikov, que foram respondidas de maneira genérica por um advogado. Ele explicou que, devido às normas de proteção de dados, não poderia responder a perguntas específicas. Porém, afirmou que seu cliente nunca soubera que o Deutsche Bank havia realizado uma investigação interna.</p>\n\n<strong>A única empresa de Cali</strong>\n\n<p>A Skayenz SAS é uma das empresas cujas operações foram restringidas pelo Deutsche Bank após a investigação interna do Projeto Cali. É a única identificada no material vazado que efetivamente tem sede na cidade colombiana de Cali. Segundo um relatório dos auditores, embora tenha registrado receita de apenas 169 mil dólares em 2019, a empresa recebeu 11 transferências que somaram 29 milhões de dólares naquele ano. Além disso, de acordo com os registros da Câmara de Comércio de Cali, a empresa havia sido constituída apenas em outubro daquele ano.</p>\n\n<p>Oficialmente, sua atividade econômica é descrita como “serviços tecnológicos, de administração de redes e publicidade”, mas sua constituição revela uma ligação com uma empresa relacionada ao setor de modelos de webcam. No comprovante de registro da Skayenz SAS, consta que o procedimento foi realizado pela TWL Group International SAS, parte do conglomerado de Juan Carlos Rivera, falecido proprietário da rede de estúdios de modelos de webcam AJ Studios e da empresa que presta serviços de suporte a esses estúdios, a The Webcam Lab (TWL).</p>\n\n<p>Héctor Patiño, que aparece como único proprietário da Skayenz no momento de sua constituição, negou que a empresa tenha tido qualquer vínculo societário com a TWL ou que atuasse no setor de modelos de webcam. Ele explicou que a Skayenz foi criada como uma fintech que intermediava pagamentos para pessoas sem acesso a serviços bancários, o que poderia incluir modelos de webcam, entre outros públicos.</p>",
+   "imagem": "dados/imagens/deutsche-bank-os-pagamentos-a-industria-do-sexo-na-colombia.webp",
+   "autor": "Francisca Skoknic",
+   "data_iso": "2026-12-03T07:00:00+00:00",
+   "editoria": "Geral",
+   "fonte": "Agência Pública",
+   "fonte_url": "https://apublica.org/2026/12/deutsche-bank-os-pagamentos-a-industria-do-sexo-na-colombia/",
+   "tags": [
+    "Português",
+    "corrupção",
+    "Inside Deutsche Bank",
+    "Jeffrey Epstein",
+    "Justiça",
+    "política"
    ]
   },
   {
@@ -1670,6 +2299,7 @@ window.GM_DADOS = {
    "autor": "Guilherme Jeronymo - Repórter da Agência Brasil",
    "data_iso": "2026-12-02T21:31:00-03:00",
    "editoria": "Direitos Humanos",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/brasil-e-franca-anunciam-parceria-contra-trafico-de-pessoas",
    "tags": [
     "Tráfico de Pessoas",
@@ -1686,6 +2316,7 @@ window.GM_DADOS = {
    "autor": "Isabela Vieira - Repórter da Agência Brasil",
    "data_iso": "2026-12-02T20:01:00-03:00",
    "editoria": "Cultura",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/e-coisa-de-orixa-diz-leci-brandao-sobre-carreira-e-vida-na-politica",
    "tags": [
     "Leci Brandão",
@@ -1702,6 +2333,7 @@ window.GM_DADOS = {
    "autor": "Agência Brasil",
    "data_iso": "2026-12-02T19:29:00-03:00",
    "editoria": "Saúde",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/vacinacao-contra-hpv-e-ampliada-para-maiores-de-45-com-hiv",
    "tags": [
     "HIV",
@@ -1718,6 +2350,7 @@ window.GM_DADOS = {
    "autor": "Ana Beatriz Oliveira*",
    "data_iso": "2026-12-02T16:02:00-03:00",
    "editoria": "Educação",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/ia-riscos-ligados-privacidade-lideram-preocupacoes-de-brasileiros",
    "tags": [
     "inteligência artificial",
@@ -1725,6 +2358,44 @@ window.GM_DADOS = {
     "pesquisa",
     "Brasileiros",
     "Preocupações"
+   ]
+  },
+  {
+   "id": "vox-derrota-da-esquerda-na-espanha-foi-causada-por-medo-desinformacao-e-acao-da-direita-tr",
+   "titulo": "Derrota da esquerda na Espanha foi causada por medo, desinformação e direita transnacional",
+   "resumo": "A retomada da extrema direita ao governo espanhol, cinco décadas depois de Franco, foi construída com medo, desinformação e com o apoio de uma rede transnacional. No domingo, 29 de novembro, a Espanha deu uma guinada à extrema direita após...",
+   "corpo_html": "<p>A retomada da extrema direita ao governo espanhol, cinco décadas depois de Franco, foi construída com medo, desinformação e com o apoio de uma rede transnacional.</p>\n\n<p>No domingo, 29 de novembro, a Espanha deu uma guinada à extrema direita após quase uma década de governos liderados por Pedro Sanches que defendiam pautas progressistas como investimento em energia renovável, ampliação dos direitos das mulheres, políticas favoráveis à imigração e a defesa pública da causa Palestina.</p>\n\n<p>O Partido Popular (PP), de Alberto Núñez Feijóo, venceu as eleições e ficou com 132 das 350 cadeiras do Congresso. Mas quem ganhou de fato foi o Vox, partido de extrema direita de Santiago Abascal: foram de 33 para 52 deputados. Somados, os dois partidos chegam a 186 cadeiras (contando duas cadeiras mais de um partido associado). São dez a mais que as 176 que configuram a maioria absoluta no parlamento.</p>\n\n<p>Segundo noticiou a imprensa local, nos arredores da sede do PP e da sede do Vox houve comemoração e festa, com música e palavras de ordem como: “Eu sou espanhol, espanhol” ou “Espanha é cristã, não é muçulmana”.</p>\n\n<p>Se PP e Vox fecharem acordo para governar juntos, a extrema direita vai participar do governo central espanhol pela primeira vez desde o fim da ditadura de Francisco Franco (1939-1975). O PSOE de Pedro Sánchez ficou em segundo lugar, com 28,9% e 116 deputados. Perdeu cinco cadeiras em relação à eleição anterior. À esquerda do PSOE, a queda foi ainda pior: a Frente Amplio ficou com 10 cadeiras.</p>\n\n<p>E o recado veio do voto popular. O comparecimento às urnas foi de 79,5%, o maior desde 1982. O voto não é obrigatório por lá.</p>\n\n<p>Sánchez, que governava desde 2018, reconheceu a derrota e no dia seguinte deixou o comando do PSOE. “Desde hoje sou um militante a mais”, disse.</p>\n\n<p>Cientistas políticos apontam que ele foi afetado pelo descontentamento social com o alto custo de vida. Mas, para o jornalista espanhol Miquel Ramos, com quem conversei para esta coluna, a derrota tem a ver com uma campanha permanente da extrema direita, que o PP adotou. Um fenômeno que tem acontecido em todo o mundo, quando os partidos de direita, mirando o crescimento dos extremismos, radicalizam seus discursos.</p>\n\n<p>“A direita utilizou a mesma retórica e a mesma desinformação que a extrema direita para derrubar esse governo e, finalmente, conseguiu”, explica Miquel.</p>\n\n<p>Segundo ele, essa campanha teve combustível de fora: “Toda a extrema direita internacional tem apoiado essa mudança na Espanha, também devido à posição geopolítica que a Espanha tem desempenhado e ainda por um grande investimento de todas as plataformas digitais nas mãos de, digamos, empresários de extrema direita”.</p>\n\n<p>A narrativa que circulou, conta, era a de que havia na Espanha “uma invasão migratória e islâmica” e de que “a civilização ocidental estava em perigo, porque a Espanha é a porta de entrada do Ocidente”.</p>\n\n<p>Miquel lembra ainda que as pautas antigênero também vêm sendo trabalhadas há tempos pela extrema direita espanhola. “Esse é o artifício do medo que ela utiliza repetidamente, juntamente com um antifeminismo acentuado”, diz, classificando a campanha como “muito brutal” contra os avanços em igualdade para mulheres e pessoas LGBTQIA+.</p>\n\n<p>Ao contrário de outros países europeus, a direita espanhola nunca levantou um cordão sanitário contra a extrema direita. Desde que o Vox entrou em ascensão, em 2018 (o partido foi fundado em 2013, em uma dissidência do PP e passou a ter peso na formação do governo local de Andaluzia já em 2018), o PP fez pactos com o partido e o incluiu em governos regionais. Hoje os dois já governam juntos em quatro regiões.</p>\n\n<p>O novo Congresso toma posse em 23 de dezembro, e a posse de Feijóo pode acontecer já no início de janeiro. A negociação não deve ser simples. Feijóo prefere que o Vox apoie o governo de fora, sem ministérios, mas Abascal quer cargos e diz que “são muitas as fórmulas possíveis”.</p>\n\n<p>Feijóo prometeu cortar impostos e endurecer a política migratória. O Vox defende a “prioridade nacional” para espanhóis em moradia e serviços públicos, a deportação de estrangeiros condenados por crimes e é contra o casamento entre pessoas do mesmo sexo.</p>\n\n<p>Um alívio pode vir, segundo Miquel, do fato que as instituições nacionais e europeias devem limitar parte deste programa. Ainda assim, ele prevê a possibilidade de “muitos cortes na área social, em matéria de direitos”, com o aborto, a eutanásia, as políticas LGBTQIA+ e de igualdade e a migração na mira. Ele também espera que o novo governo culpe a “herança” de Sánchez para justificar “ajustes econômicos e sociais muito duros para a classe trabalhadora” e implementar “uma agenda profundamente neoliberal, profundamente reacionária, profundamente contrária aos direitos”.</p>\n\n<p>A política externa também deve mudar. Até agora, a Espanha mantinha distância de genocídio que Israel está cometendo em Gaza. O governo Sánchez tinha reconhecido o Estado da Palestina.</p>\n\n<p>Mas PP e Vox “são aliados de Israel, de Donald Trump e da extrema direita”, explica Miquel.</p>\n\n<p>Na noite da eleição, o chanceler israelense, Gideon Sa’ar, felicitou Feijóo e Abascal e disse esperar “reconstruir as relações Israel-Espanha”. Dos EUA, Eduardo Bolsonaro <a href=\"https://www.instagram.com/reels/DgaAue6x8bu/\" target=\"_blank\" rel=\"noopener nofollow\">comemorou</a> no seu Instagram o resultado obtido pelo Vox. Há 5 anos, Santiago Abascal esteve no Brasil para <a href=\"https://brasil.elpais.com/internacional/2021-12-11/com-visita-ao-brasil-direita-espanhola-leva-sua-batalha-para-a-america-latina.html\" target=\"_blank\" rel=\"noopener nofollow\">participar</a> do Congresso Brasil Profundo, evento de direita produzido por Eduardo Bolsonaro. </p>\n\n<p>A líder francesa de extrema direita, Marine Le Pen disse que o resultado “confirma que uma onda patriota atravessa a Europa”. A primeira-ministra italiana, também de direita, Giorgia Meloni chamou Feijóo e Abascal de “amigos”. Alice Weidel, líder da AfD alemã, comemorou. Matteo Salvini e Viktor Orbán, figurinhas carimbadas da internacional extremista, também.</p>\n\n<p>São alianças transnacionais que já vêm de tempos. Abascal preside o Patriotas pela Europa, grupo que reúne no Parlamento Europeu o Fidesz de Orbán, o Reagrupamento Nacional de Le Pen, a Lega de Salvini, o Vlaams Belang belga e o Chega português. Por meio da Fundação Disenso, criada em 2020 e abastecida com milhões de euros do partido, o Vox mantém o Foro Madrid, que reúne a direita radical latino-americana. A fundação aproximou o partido do presidente argentino Javier Milei e do chileno José Antonio Kast quando os dois ainda eram figuras pequenas, e também abriu portas no movimento MAGA, em Washington.</p>\n\n<p>A gente <a href=\"https://apublica.org/2021/08/wikileaks-aponta-que-grupo-antidireitos-europeu-tem-mais-de-200-socios-brasileiros/\" target=\"_blank\" rel=\"noopener nofollow\">já investigou</a> um outro tentáculo do Vox na <strong>Agência Pública</strong>, a partir de um vazamento do Wikileaks. A Hazte Oír é uma organização ultraconservadora anti direitos fundada em 2001 pelo advogado ultracatólico Ignacio Arsuaga, amigo de longa data de Abascal. Em 2013, ela criou a CitizenGO, seu braço internacional de petições on-line e lobby. Quando o Vox foi apresentado à imprensa, em janeiro de 2014, a coletiva aconteceu na sede da Hazte Oír. Em 2021, a <strong>Pública</strong> analisou o vazamento “A Rede da Intolerância” e encontrou mais de 200 brasileiros entre os sócios das organizações, entre eles servidores públicos, ex-candidatos, empresários, médicos, juristas e nomes ligados à desinformação no Brasil.</p>\n\n<p>O pesquisador Neil Datta, do Fórum Parlamentar Europeu para os Direitos Sexuais e Reprodutivos, <a href=\"https://apublica.org/2021/08/de-grupos-religiosos-a-oligarcas-russos-quem-financia-os-ultraconservadores-antidireitos/\" target=\"_blank\" rel=\"noopener nofollow\">explicou à época</a> que os primeiros financiadores dessa rede anti direitos incluíam bilionários espanhóis, oligarcas russos e um político italiano condenado por receber propina do Azerbaijão. “Quando você financia a CitizenGO, você indiretamente apoia o Vox, porque eles compartilham as mesmas ideias”, disse Neil.</p>\n\n<p>Pesquisadores viam a Espanha como um dos últimos bastiões progressistas da Europa. E os resultados causam preocupação porque abrem um ciclo de eleições que passa pela presidencial francesa de abril de 2027 e pelas votações na Itália e na Polônia.</p>\n\n<p>Miquel conclui que a esquerda espanhola “ficou bastante abalada” e precisa se reformular para sobreviver, a começar pelas eleições regionais e municipais de maio.</p>\n\n<p>“Temo que isso se estenda por anos; que teremos alguns anos de políticas de cortes e políticas abertamente neofascistas”, diz. “E a esquerda precisa propor uma alternativa confiável e inspiradora.”</p>",
+   "imagem": "dados/imagens/vox-derrota-da-esquerda-na-espanha-foi-causada-por-medo-desinformacao-e-acao-da-direita-tr.png",
+   "autor": "Andrea DiP",
+   "data_iso": "2026-12-02T19:00:00+00:00",
+   "editoria": "Geral",
+   "fonte": "Agência Pública",
+   "fonte_url": "https://apublica.org/2026/12/vox-derrota-da-esquerda-na-espanha-foi-causada-por-medo-desinformacao-e-acao-da-direita-transnacional/",
+   "tags": [
+    "Português",
+    "extrema direita",
+    "gênero",
+    "LGBTQIA+",
+    "política"
+   ]
+  },
+  {
+   "id": "master-e-inss-empresas-sob-investigacao-da-pf-fecham-acordo-de-ate-r-75-milhoes-por-ano",
+   "titulo": "Master e INSS: Empresas sob investigação da PF fecham acordo de até R$ 7,5 milhões por ano",
+   "resumo": "Um acordo de “arrendamento operacional” de um helicóptero une dois grupos citados em investigações da Polícia Federal (PF) sobre fraudes do Banco Master e no Instituto Nacional do Seguro Social (INSS). Autorizado pela Agência Nacional de...",
+   "corpo_html": "<p>Um acordo de “arrendamento operacional” de um helicóptero une dois grupos citados em investigações da Polícia Federal (PF) sobre fraudes do Banco Master e no Instituto Nacional do Seguro Social (INSS). Autorizado pela Agência Nacional de Aviação Civil (Anac) no último dia 6 de outubro, o acordo foi firmado entre a Ambipar Flyone, segmento operacional do grupo Ambipar, relacionado a operações com fundos ligados ao Master, e a Jet Line Locações e Serviços Aéreos S/A, empresa ligada ao advogado Willer Tomaz, alvo no caso INSS destacado pelo ministro do Supremo Tribunal Federal (STF) André Mendonça ao autorizar busca e apreensão em endereços ligados a Tomaz, no âmbito da Operação Sem Desconto.</p>\n\n<p>A Ambipar teve o registro suspenso pela Comissão de Valores Mobiliário (CVM), que fiscaliza e regula o mercado de capitais no Brasil, “devido ao descumprimento, há mais de 12 meses, da obrigação de prestar informações” à autarquia, no último dia 23 de novembro. <a href=\"https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/cvm-suspende-registro-de-cinco-companhias-abertas\" target=\"_blank\" rel=\"noopener nofollow\">Segundo a CVM</a>, a suspensão “não exime as companhias, seus controladores e administradores da responsabilidade decorrente das eventuais infrações cometidas anteriormente.”</p>\n\n<p>Segundo a documentação obtida com exclusividade pela <strong>Agência Pública</strong>, o acordo estabelece “um pacote mínimo mensal garantido de 50 (cinquenta) horas de voo, correspondente ao valor de R$ 625 mil mensais, devido integralmente pelo arrendatário [Ambipar] independentemente da utilização efetiva da aeronave”. O acordo valerá por doze meses e, se cumprido até o final, fará com que a Ambipar pague ao menos R$ 7,5 milhões à empresa ligada ao <a href=\"https://www25.senado.leg.br/web/atividade/notas-taquigraficas/-/notas/r/10054\" target=\"_blank\" rel=\"noopener nofollow\">“amigo” de Flávio Bolsonaro (PL)</a>.</p>\n\n<p>O arrendamento operacional do helicóptero Helibras, <a href=\"https://apublica.org/wp-content/uploads/2026/12/PDF_Master-e-INSS-Empresas-sob-investigacao-da-PF-fecham-acordo-de-ate-R-75-milhoes-por-ano.pdf\" target=\"_blank\" rel=\"noopener nofollow\">modelo AS 350 B2 e de matrícula PR-YPI</a>, foi protocolado na Anac em 16 de setembro, duas semanas antes do 1.º turno das eleições. A cronologia dos fatos mostra que o negócio foi firmado cerca de um mês após a sede da Jet Line ser alvo da PF no caso do INSS.</p>\n\n<p>À <strong>Pública</strong>, a despachante operacional responsável por protocolar o arrendamento da aeronave junto à ANAC, Vilcleia Rocha, disse que foi procurada por uma funcionária da companhia Direção Táxi Aéreo para oficializar o acordo junto às autoridades. “Trabalho há muitos anos nessa área e por isso as empresas acabam me recomendando. Não conhecia a empresa, nem quem me procurou da empresa, só passei o que seria necessário para fazer o protocolo na Anac e o valor do meu serviço, que me privo de falar aqui. Em geral as pessoas só me contratam, eu não fico perguntando muitos detalhes para fazer os registros”, explicou.</p>\n\n<p>A aeronave arrendada havia sido comprada em março de 2024, por R$ 7,6 milhões. Em maio do mesmo ano, a Jet Line adquiriu outra firma do setor, <a href=\"https://altivojets.com/pt-br/operadores/direcao-taxi-aereo/\" target=\"_blank\" rel=\"noopener nofollow\">a Direção Táxi Aéreo</a>, que, de acordo com a Receita Federal, está habilitada a realizar transporte aéreo de passageiros não-regular; de carga e serviços de reservas; manutenção e reparação de aeronaves; e comércio atacadista de outras máquinas. Jet Line e Direção Táxi Aéreo têm o mesmo hangar de Brasília como sede oficial e em julho de 2024 firmaram acordo concedendo o uso do helicóptero PR-YPI para a Direção Táxi Aéreo por R$ 2,5 mil por mês.</p>\n\n<p>Como <a href=\"https://apublica.org/2026/10/empresa-ligada-a-willer-tomaz-foi-administrada-por-diretor-da-policia-civil-do-df/\" target=\"_blank\" rel=\"noopener nofollow\">revelado</a> pela <strong>Pública</strong>, a Direção Táxi Aéreo foi administrada por um ex-diretor da Polícia Civil do Distrito Federal (PCDF) em um período no qual ele ainda atuava no setor público, apesar da legislação proibir a prática. A empresa também usou dos serviços do escritório de contabilidade Voga, de Alexandre Caetano dos Reis, sócio do lobista Antônio Carlos Camilo Antunes (o “Careca do INSS”) e irmão da administradora do escritório de advocacia de Flávio Bolsonaro, Letícia Caetano dos Reis.</p>\n\n<strong>No radar da PF</strong>\n\n<p>A PF suspeita que “pessoas e empresas associadas” ao advogado “estariam vinculadas a pagamentos, saldos, imóveis, aeronaves, pilotos e operadores financeiros” relacionados às fraudes no INSS. Em decisão de agosto deste ano, no âmbito da Operação Sem Desconto, o ministro do Supremo Tribunal Federal (STF) André Mendonça destacou o nome da Jet Line ao permitir uma busca e apreensão em endereços ligados ao advogado em Brasília (DF).</p>\n\n<p>Mendonça avaliou como “pertinente” a operação para localizar “elementos relacionados a aeronaves, pilotos, hangares e eventual disponibilização de numerário”, entre outras evidências. A Jet Line é <a href=\"https://apublica.org/2026/10/empresa-ligada-a-willer-tomaz-foi-administrada-por-diretor-da-policia-civil-do-df/\" target=\"_blank\" rel=\"noopener nofollow\">controlada pela esposa de Willer Tomaz, Flávia Oliveira Corrêa</a>, e pela irmã dele, Christine Tomaz de Souza, segundo registros da Receita Federal e o hangar que abriga a empresa foi um dos alvos da PF.</p>\n\n<p>Na ocasião, após uma denúncia anônima, a polícia encontrou <a href=\"https://g1.globo.com/politica/noticia/2026/10/21/pf-diz-que-encontrou-sala-secreta-com-maquina-de-contar-dinheiro-no-hangar-de-willer-tomaz-veja-imagens.ghtml\" target=\"_blank\" rel=\"noopener nofollow\">uma sala oculta</a> com estantes vazias e uma máquina contadora de dinheiro na sede da companhia, no hangar nº 36 do Aeroporto Internacional de Brasília. As investigações já localizaram evidências de que o próprio Willer Tomaz assumiu sua condição de “sócio ou acionista” de uma série de empresas, entre as quais a Jet Line Locações e Serviços Aéreos.</p>\n\n\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\n\n<p>A Jet Line e a Direção Táxi Aéreo foram procuradas pela <strong>Pública</strong>, mas não responderam diretamente aos questionamentos da reportagem.</p>\n\n<p>Willer Tomaz, por sua vez, disse que “não integra a administração” da Jet Line e que a sala oculta na sede da empresa “já estava instalada no hangar quando ele foi alugado”. “Não existe ‘sala secreta’. Existe uma sala cofre”, afirmou o advogado, por meio de nota. Além disso, informou que “a Jet Line é uma empresa regular de aviação” e que “seus contratos são firmados pela sua administração em condições de mercado”. Confira a <a href=\"https://apublica.org/wp-content/uploads/2026/12/PDF2_Master-e-INSS-Empresas-sob-investigacao-da-PF-fecham-acordo-de-ate-R-75-milhoes-por-ano.pdf\" target=\"_blank\" rel=\"noopener nofollow\">íntegra da resposta</a>.</p>\n\n<p>Tanto no caso INSS, quanto na apuração sobre <a href=\"https://apublica.org/2026/10/bet-blaze-funcionou-em-endereco-de-empresas-ligadas-a-willer-tomaz-investigado-pela-pf/\" target=\"_blank\" rel=\"noopener nofollow\">o envolvimento do advogado com <em>bets</em> esportivas</a>, o papel da Jet Line ganha destaque nas investigações. Análises da PF sobre fluxos financeiros relacionados a Willer Tomaz, seus familiares e empresas relacionadas a eles identificaram que a Jet Line seria um dos canais de “saída” financeira do grupo de companhias ligadas ao advogado e seu núcleo mais próximo.</p>\n\n\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\n\n<p>A <strong>Pública</strong> apurou que a Jet Line possui ao menos quatro aeronaves, sendo dois jatos e dois helicópteros, e que a Direção Táxi Aéreo segue autorizada a operar o helicóptero PR-YPI, arrendado para a Ambipar Flyone.</p>\n\n<strong>Ambipar, o Master e helicópteros para dar e vender</strong>\n\n<p>Documentos consultados pela <strong>Pública</strong> mostram rastros de operações financeiras ligadas ao Master que levam ao nome da Ambipar. Entre os materiais apreendidos durante as investigações sobre a tentativa de compra do antigo banco de Daniel Vorcaro pelo Banco Regional de Brasília (BRB), a PF relatou ter encontrado “um manuscrito” do ex-CEO do Master Augusto Ferreira Lima que menciona especificamente a Ambipar e supostas operações a serem realizadas no mercado financeiro. Para a PF, tratam-se de “anotações estratégicas sobre operações financeiras, estruturas societárias, fundos de investimento, carteiras de crédito, aumentos de capital e potenciais fontes de captação de recursos.”</p>\n\n\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\n\n<p>Para a PF, a anotação que cita o grupo levava a ativos que seriam “negociados em operações bilionárias” por meio de fundos ligados ao Banco Master. “As referências encontradas reforçam os indícios de integração operacional entre as associações utilizadas na originação dos créditos, as estruturas empresariais controladas ou vinculadas a Augusto Ferreira Lima”. No último dia 28 de novembro, <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/pf-prende-investigado-em-11a-fase-da-operacao-compliance-zero\" target=\"_blank\" rel=\"noopener nofollow\">Augusto Lima foi preso pela PF</a> após o descumprimento de determinações judiciais, durante a 11ª fase da operação Compliance Zero, que apura fraudes e irregularidades relacionadas ao banco Master.</p>\n\n<p>Em 2025, a CVM já havia arquivado um <a href=\"https://conteudo.cvm.gov.br/decisoes/2025/20250624_R1/20250624_D3287.html\" target=\"_blank\" rel=\"noopener nofollow\">processo</a> sobre compras e revendas de ações da Ambipar, com envolvimento de fundos então ligados ao Master, numa “atuação conjunta” para que ocorresse “a valorização das ações” da Ambipar. O processo foi arquivado logo após uma troca na presidência da CVM em julho de 2025, com um voto decisivo do presidente interino que assumiu o cargo na ocasião, Otto Lobo. O voto foi validado apesar da Procuradoria Federal Especializada (PFE) junto à autarquia ter se manifestado contra, segundo <a href=\"https://conteudo.cvm.gov.br/decisoes/2025/20250729_R1/20250729_D3287.html\" target=\"_blank\" rel=\"noopener nofollow\">registros do Colegiado da CVM</a>.</p>\n\n<p>O grupo Ambipar atualmente passa por um processo de recuperação judicial iniciado em <a href=\"https://g1.globo.com/economia/noticia/2025/10/21/ambipar-pede-recuperacao-judicial-no-brasil-e-nos-eua.ghtml\" target=\"_blank\" rel=\"noopener nofollow\">outubro de 2025</a>. A companhia alega ter encontrado suspeitas de irregularidades em operações financeiras (chamadas de “<em>swap</em>”) de sua antiga diretoria financeira.</p>\n\n<p>A companhia que arrendou um helicóptero da Jet Line já possui a sexta maior frota de helicópteros do Brasil, com 20 veículos próprios, segundo dados da <a href=\"https://web.archive.org/web/20261110205236/https://altivojets.com/pt-br/aeronaves/helicopteros/\" target=\"_blank\" rel=\"noopener nofollow\">Altivo Jets</a>, que atua na <a href=\"https://altivojets.com/pt-br/sobre-nos/\" target=\"_blank\" rel=\"noopener nofollow\">intermediação de voos particulares no país</a>.</p>\n\n<p>Procurado para esclarecer as questões referentes ao Master, à CVM e ao acordo com a empresa ligada a Willer Tomaz, o Grupo Ambipar disse que “não comentará o assunto”. Em caso de manifestação, este espaço será atualizado.</p>",
+   "imagem": "dados/imagens/master-e-inss-empresas-sob-investigacao-da-pf-fecham-acordo-de-ate-r-75-milhoes-por-ano.png",
+   "autor": "Caio de Freitas",
+   "data_iso": "2026-12-02T15:18:38+00:00",
+   "editoria": "Geral",
+   "fonte": "Agência Pública",
+   "fonte_url": "https://apublica.org/2026/12/master-e-inss-empresas-sob-investigacao-da-pf-fecham-acordo-de-ate-r-75-milhoes-por-ano/",
+   "tags": [
+    "Português",
+    "Banco Master",
+    "Daniel Vorcaro",
+    "INSS",
+    "Polícia Federal"
    ]
   },
   {
@@ -1736,12 +2407,32 @@ window.GM_DADOS = {
    "autor": "Joshua McElwee - Repórter da Reuters*",
    "data_iso": "2026-12-02T10:18:00-03:00",
    "editoria": "Internacional",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/papa-leao-critica-ataques-racistas-contra-igrejas-palestinas",
    "tags": [
     "Papa Leão XIV",
     "ataques racistas",
     "igrejas palestinas",
     "Críticas"
+   ]
+  },
+  {
+   "id": "se-pensar-vou-ficar-louco-agricultores-gauchos-acumulam-perdas-por-conta-do-el-nino",
+   "titulo": "‘Se pensar, vou ficar louco’: agricultores gaúchos acumulam perdas por conta do El Niño",
+   "resumo": "Na madrugada de 18 de agosto, o agricultor Marcos Schiller, de 50 anos, acordou com o barulho do granizo. “A barulheira era muito forte, mas nem assim imaginava que ia deixar tanto dano”. No dia seguinte, viu o estrago. A tempestade e o...",
+   "corpo_html": "<p>Na madrugada de 18 de agosto, o agricultor Marcos Schiller, de 50 anos, acordou com o barulho do granizo. “A barulheira era muito forte, mas nem assim imaginava que ia deixar tanto dano”. No dia seguinte, viu o estrago. A tempestade e o vento atingiram cerca de 70% do seu pomar. Nos 40 dias seguintes, o sol apareceu em apenas oito dias, e o excesso de chuva fez os pessegueiros abortarem flores e frutos. Quando viu as árvores retorcidas e rachadas, “foi um desespero total”.</p>\n\n<p>No interior de Pelotas, no Rio Grande do Sul, Schiller cultiva pêssego há 28 anos. A família colheu 550 toneladas no ano passado. Neste, a safra não deve chegar a dez toneladas, uma perda de 98%. “Não sobrou pêssego nem pra gente comer”. Ele estima que o prejuízo passe de R$ 1 milhão em valores brutos. “Estou tentando não pensar muito. Se eu pensar, vou ficar louco.”</p>\n\n<p>Havia três anos que Schiller não contratava seguro para o pomar. Com os juros, o custo chegava a quase 18% por safra. Além disso, as regras do Proagro, programa federal que cobre o financiamento da lavoura quando o produtor perde a safra por eventos climáticos, não aceitam as áreas arrendadas em que ele cultiva. “Perda sempre tem, todo ano. Mas nunca tínhamos perdido tudo”. O auxílio prometido pelo governo estadual aos produtores da região, segundo ele, ainda não chegou. “As promessas são grandes, mas até agora nada.”</p>\n\n<em>‘Nunca tínhamos perdido tudo’, diz Schiller sobre sua plantação de pessegueiros destruídos pelo granizo</em>\n\n<p>Os prejuízos de Schiller não são um caso isolado. A Associação Riograndense de Empreendimentos de Assistência Técnica e Extensão Rural (Emater/RS) estima perda de até 80% nas plantações de pêssegos na região de Pelotas, que responde por 95% da produção do fruto em calda no país por meio de 565 produtores. “Essas perdas ainda podem ser maiores”, diz o engenheiro agrônomo Rodrigo Prestes, chefe do escritório municipal da Emater/RS na cidade. O órgão estima <a href=\"https://comprerural.com/temporal-deixa-r-426-milhoes-em-prejuizos-para-produtores-rurais-no-sul-do-rs/\" target=\"_blank\" rel=\"noopener nofollow\">R$ 42,6 milhões em prejuízos</a> causados pelos temporais em dez municípios da região, mais da metade deles nos pomares de pêssego. </p>\n\n<p>O El Niño de 2026 é o episódio mais recente de uma sequência de eventos extremos – agravados pela emergência climática. Nos últimos seis anos, o Rio Grande do Sul enfrentou quatro estiagens severas, <a href=\"https://estado.rs.gov.br/upload/arquivos/202603/2026-03-11-govrs-mapa-irrigac-a-o-plano-rs-v2.pdf\" target=\"_blank\" rel=\"noopener nofollow\">segundo o Ministério da Agricultura</a>, que considera o estado o mais atingido por desastres naturais nas últimas três décadas. O único ano sem seca no período, 2024, foi o da maior enchente da história gaúcha. Neste ano, só os temporais da segunda metade de julho atingiram mais de 30 mil propriedades rurais e <a href=\"https://www.band.com.br/agro/temporal-e-tornados-causam-prejuizos-em-mais-de-30-mil-propriedades-no-rs\" target=\"_blank\" rel=\"noopener nofollow\">destruíram quase 150 mil toneladas de alimentos</a>, segundo o governo do estado.</p>\n\n<p>O governo federal classificou o El Niño deste ano como muito forte, com chuvas acima da média no Sul do país e secas severas no Norte – que ampliam as queimadas criminosas na Amazônia, como as que estão <a href=\"https://apublica.org/2026/11/amapa-os-efeitos-do-el-nino-nas-queimadas-no-estado/\" target=\"_blank\" rel=\"noopener nofollow\">destruindo parte do Amapá</a>. O Rio Grande do Sul é uma das regiões do Brasil mais sensíveis ao fenômeno, <a href=\"https://portal.inmet.gov.br/noticias/el-ni%C3%B1o-o-que-esperar-e-como-isso-pode-afetar-o-rio-grande-do-sul\" target=\"_blank\" rel=\"noopener nofollow\">segundo o Instituto Nacional de Meteorologia (Inmet)</a>. </p>\n\n<p>Mas o El Niño não atinge todos da mesma forma. Os mais vulneráveis são os pequenos produtores de hortaliças, legumes e frutas, segundo o agrônomo e economista Paulo Waquil, professor do Departamento de Economia e Relações Internacionais da Universidade Federal do Rio Grande do Sul. Essas lavouras costumam ocupar áreas pequenas, perto de rios e arroios, e têm ciclo curto, por isso o excesso de chuva e a falta de sol aparecem rápido na produção. “O setor da agricultura familiar é o mais afetado. E duplamente, porque não costuma haver seguro para esses pequenos produtores”, diz o pesquisador.</p>\n\n\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t<em>Nos últimos meses, cidades gaúchas foram afetadas por granizo, tempestades e inundações</em>\n\n<strong>Impacto na conta do hortifrúti</strong>\n\n<p>O prejuízo não fica somente com os produtores – consumidores também já vêem o impacto no bolso. A alimentação no domicílio teve alta de 2,02% em novembro em relação ao mês anterior, <a href=\"https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48751-noticiaipca15novembro\" target=\"_blank\" rel=\"noopener nofollow\">segundo o INPC-15</a>, calculado pelo IBGE. Contribuíram para esse resultado os aumentos do tomate (38,92%), da cebola (17,43%), das carnes (3,65%) e do arroz (3,38%).</p>\n\n<p>O impacto pode ser ainda maior nos próximos meses. Um <a href=\"https://g1.globo.com/economia/agronegocios/noticia/2026/08/23/el-nino-pode-encarecer-alimentos-em-ate-20percent-economistas-preveem-impacto-na-inflacao.ghtml\" target=\"_blank\" rel=\"noopener nofollow\">estudo do Rabobank</a> estima que, com um El Niño forte, os alimentos <em>in natura</em> podem ficar até 19,9% mais caros no Brasil. O pico dos preços pode vir até seis meses depois do choque climático.</p>\n\n<p>O campeão de aumento, o tomate, é majoritariamente produzido em Goiás, São Paulo, Minas Gerais e Paraná, <a href=\"https://www.confea.org.br/node/233843\" target=\"_blank\" rel=\"noopener nofollow\">de acordo o IBGE</a>. Segundo Waquil, foi justamente nessas regiões que o El Niño se concentrou: o excesso de chuva e a falta de sol no Sul, no Sudeste e em Goiás prejudicaram o crescimento e a floração das plantas.</p>\n\n<p>“Ao contrário de outros itens da feira, o tomate não tem substituto. Se o preço da abobrinha subir, vou comprar berinjela. Se o preço da alface subir, vou comprar outra hortaliça”, diz o professor. “Mas o tomate é o carro-chefe do hortifrúti.” O preço alto, no entanto, não significa lucro para quem planta. “Os produtores não estão lucrando muito, porque as perdas têm sido enormes”.</p>\n\n\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t<em>El Niño impacta no bolso: tomate teve alta de 39% em novembro por conta do excesso de chuvas nos estados produtores</em>\n\n<p>A inflação dos alimentos só não foi tão alta em novembro porque os grãos que formam a base da comida brasileira, como arroz, feijão e trigo, têm preço definido no mercado internacional. A Emater/RS <a href=\"https://estado.rs.gov.br/upload/arquivos/202609/informatico-conjunutral-1935-03set26.pdf\" target=\"_blank\" rel=\"noopener nofollow\">projeta crescimento de 8,64% na safra de verão de grãos</a>, como soja e milho.</p>\n\n<p>“Na produção de grãos, a chuva escoa e não afeta negativamente o solo”, explica Waquil. Segundo ele, o que mais castiga essas lavouras é a seca, como a de 2025. Isso também limita o que chega ao bolso de quem planta. Mesmo com os prejuízos do El Niño, “os produtores não conseguem compensar aumentando o preço dos produtos, porque ele é determinado pelo mercado global”, diz.</p>\n\n<strong>Lagartas em agosto, umidade excessiva em novembro</strong>\n\n<p>No assentamento Apolônio de Carvalho, do Movimento dos Trabalhadores Rurais Sem Terra (MST), em Eldorado do Sul, Laoni de Melo Severgnini, de 61 anos, planta hortaliças orgânicas em um hectare e meio e arroz em outros dez. Metalúrgico aposentado, voltou à terra pela reforma agrária há dez anos e trabalha no lote com a esposa.</p>\n\n<p>O El Niño afetou os pequenos agricultores o assentamento de outra forma. Em agosto, quando deveria fazer frio, uma onda de calor intenso tomou conta da região por duas semanas. “O inverno é essencial para matar a praga”, explica o agricultor. “Sem o frio, as lagartas tomaram conta da horta.” Ele perdeu de 600 a 700 pés de couve, além de parte da sua plantação de cenoura e beterraba – um prejuízo estimado em R$ 20 mil, quase metade do que tira em um ano bom. Como a maioria dos produtores de hortaliças, ele também não conta com nenhum tipo de seguro na sua plantação.</p>\n\n<p>Esta não foi a primeira vez em que o clima levou parte da produção da família Severgnini. Eldorado do Sul, na região metropolitana de Porto Alegre, foi um dos municípios mais atingidos pela enchente de 2024, com <a href=\"https://www.jornaldocomercio.com/jornal-cidades/2025/05/1200737-eldorado-do-sul-permanece-com-cenario-de-calamidade.html\" target=\"_blank\" rel=\"noopener nofollow\">mais de 80% dos domicílios alcançados pela água</a>. Considerado o maior desastre climático da história gaúcha, a enchente de abril e maio daquele ano atingiu cerca de 90% do estado e deixou mais de 170 mortos. O rio Guaíba chegou a 5,35 metros, o maior nível já registrado, e o aeroporto de Porto Alegre ficou fechado por meses.</p>\n\n\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t<em>Enchente de 2024 deixou mais de 170 mortos no Rio Grande do Sul</em>\n\n<p>Segundo o <a href=\"https://www.worldweatherattribution.org/climate-change-made-the-floods-in-southern-brazil-twice-as-likely\" target=\"_blank\" rel=\"noopener nofollow\">World Weather Attribution</a>, rede internacional de cientistas, chuvas como aquelas são esperadas uma vez a cada 100 a 250 anos, e o aquecimento global dobrou a chance de que aconteçam. O El Niño as tornou ainda mais intensas. Naquele ano, a família Severgnini perdeu quatro hectares de milho. “A gente achava que essa história de mudanças climáticas era coisa de maluco, mas hoje temos que nos adaptar na medida do possível”, relata o agricultor. “Como é que a gente se prepara para um El Niño desses?”</p>\n\n<p>Também em Agudo, numa propriedade a 70 metros do rio Jacuí, Jarbas Kolling cultiva morango em estufas com a esposa há seis anos. Em 2024, perdeu duas estufas para o vento e, na enchente de maio, viu um barranco soterrar a terceira, com 3 mil pés. “Foi perda total. Não sobrou nada”, lembra. Neste ano, o problema é outro: a umidade e a falta de sol apodrecem a flor e o fruto.</p>\n\n<p>A família, que vive do plantio de morango, da produção de mel e do turismo rural, viu suas três frentes de renda afetadas pelas fortes chuvas. “Ano de chuva para nós é muito complicado, porque sobra muita água, o solo fica muito úmido, desestabiliza tudo”, explica o agricultor. Para compensar os prejuízos e o encarecimento do adubo importado, Kolling teve que aumentar em R$ 5 o preço do quilo do morango.</p>\n\n\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\n\n\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\n<em>Excesso de chuvas e pouco sol apodrecem flores e frutos do morango</em>\n\n<strong>Zucco vai extinguir secretaria voltada à agricultura familiar</strong>\n\n<p>Após os temporais de julho, o governo de Eduardo Leite (PSD) destinou R$ 1 milhão à Defesa Civil para atender moradias destelhadas, mas sem prever auxílio específico à produção, <a href=\"https://www.band.com.br/agro/temporal-e-tornados-causam-prejuizos-em-mais-de-30-mil-propriedades-no-rs\" target=\"_blank\" rel=\"noopener nofollow\">segundo a Band</a>. O governo estadual afirma ter investido mais <a href=\"https://estado.rs.gov.br/com-investimentos-de-mais-de-r-15-bilhoes-governo-do-estado-amplia-capacidade-de-resposta-a-eventos-climaticos\" target=\"_blank\" rel=\"noopener nofollow\">de R$ 15 bilhões</a> em reconstrução e resiliência desde 2024 por meio do Fundo do Plano Rio Grande (Funrigs) e regulamentou o Prepara RS–El Niño, programa de preparação para eventos extremos. </p>\n\n<p>A partir de janeiro, a estrutura de atendimento ao pequeno agricultor passará por mudanças. Em 27 de outubro, o governador eleito, Luciano Zucco (PL), <a href=\"https://www.brasildefato.com.br/2026/10/27/zucco-anuncia-secretarios-com-executivo-do-agronegocio-general-e-fusao-de-pastas-no-rs/\" target=\"_blank\" rel=\"noopener nofollow\">anunciou a extinção da Secretaria de Desenvolvimento Rural (SDR)</a>, responsável pelas políticas voltadas à agricultura familiar. Suas funções serão absorvidas pela nova Secretaria da Agricultura e Desenvolvimento Rural, que será comandada por Paulo Herrmann, ex-presidente da John Deere, multinacional americana fabricante de máquinas agrícolas no Brasil. É a SDR que conduz a <a href=\"https://www.estado.rs.gov.br/governo-conclui-inscricoes-da-operacao-terra-forte-com-mais-de-52-mil-adesoes\" target=\"_blank\" rel=\"noopener nofollow\">Operação Terra Forte</a>, programa de recuperação do solo e de promoção da resiliência climática com investimento inicial de R$ 300 milhões do fundo de reconstrução do estado.</p>\n\n\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t<em>O governador eleito Luciano Zucco anunciou que vai extinguir a secretaria que cuida da agricultura familiar</em>\n\n<p>A SDR disse à <strong>Pública</strong> que, das três etapas do programa, com previsão de atendimento a 15 mil famílias, a primeira já entregou 4.916 dos 5 mil cartões prometidos, cada um com até R$ 30 mil para recuperar o solo e a produção. Na segunda, a liberação do dinheiro depende de aprovação do comitê do Funrigs, presidido pelo governador. A secretaria não respondeu se o programa continuará a partir de 2027.</p>\n\n<p>A extinção da secretaria, anunciada por Zucco, que toma posse em janeiro do ano que vem, preocupa agricultores e especialistas. “Não é o fato de existir uma ou duas secretarias, e sim de dar a devida atenção para esses programas direcionados para a agricultura familiar”, diz Waquil, que vê a mudança com receio. “A Secretaria da Agricultura sempre trabalhou com produtos, como soja, trigo, milho e leite. Já a SDR trabalha com a pessoa do agricultor. Eu não sei se ele [Paulo Herrmann] entende as demandas da agricultura familiar”, conclui.</p>\n\n<p>Rosana Wittke, que planta tabaco no interior de Agudo, região central do estado, também recebeu a notícia com preocupação. Com a tempestade de granizo do dia 4 de novembro, ela perdeu a maior parte da plantação. Dos 60 mil pés, entre 40 mil e 45 mil estavam praticamente perdidos – um prejuízo estimado em R$ 150 mil. </p>\n\n<p>“Tem várias famílias que vivem da agricultura familiar. Não é todo mundo que tem grandes plantações. O pequeno produtor vai acabar sofrendo com isso”. Para complementar a renda, ela faz e vende cucas e pães. “Tenho receio pelo futuro dos meus filhos. Quero que eles estudem e se formem, porque isso aqui não é vida”, lamenta a agricultora. </p>\n\n<p>Ela diz que o  sistema mutualista da Associação dos Fumicultores do Brasil (Afubra) deve pagar a ela entre R$ 30 mil e R$ 35 mil de indenização, o suficiente para quitar com a empresa de tabaco os insumos da safra, como adubo e salitre. Ainda assim, metade da sua dívida continuará. O Rio Grande do Sul é o <a href=\"https://revistacultivar.com.br/noticias/cerimonia-de-abertura-da-colheita-do-tabaco-sera-dia-6-de-novembro\" target=\"_blank\" rel=\"noopener nofollow\">maior produtor de tabaco do Brasil</a>.</p>\n\n\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t<em>Pés de tabaco de</em> <em>Rosana Wittke destruídos após tempestade de granizo</em>\n\n<p>No assentamento em Eldorado do Sul, a preocupação de Severgnini vai além da própria horta. As verduras que cultiva são destinadas à prefeitura e à Companhia Nacional de Abastecimento (Conab), que as distribuem a famílias em situação de vulnerabilidade e cozinhas solidárias. Para ele, cada lavoura perdida significa também menos comida na mesa de quem depende dessas doações.</p>\n\n<p>Na tentativa de reduzir os prejuízos, Severgnini foi selecionado para receber cerca de R$ 30 mil da Operação Terra Forte, programa conduzido justamente pela secretaria que será extinta por Zucco. O agricultor, porém, sabe que nenhum investimento é capaz de proteger a produção de todos os eventos climáticos. “Como é que a gente vai impedir uma pedra de granizo? Não tem como”, diz. “Se continuar assim, como é que vamos alimentar esse povo da cidade?”</p>\n\n<p>Questionada pela <strong>Pública</strong>, a Secretaria Desenvolvimento Rural não falou sobre nenhum auxílio aos produtores de pêssego ou tabaco. O governador eleito Luciano Zucco também foi procurado por meio de seu gabinete na Câmara dos Deputados, mas não respondeu até a publicação desta matéria. O espaço segue aberto.</p>\n\n<strong>Seguro vem encolhendo</strong>\n\n<p>Em um cenário de eventos extremos, o seguro deveria ser a principal proteção do agricultor. Mas um evento climático atinge muitos produtores ao mesmo tempo, e as seguradoras cobram caro para assumir o risco. Para tornar a apólice acessível, o governo federal paga parte do valor por meio do Programa de Subvenção ao Seguro Rural (PSR). Porém, esse apoio vem encolhendo. Entre 2024 e 2025, a <a href=\"https://brasil61.com/n/seguro-rural-fecha-2025-com-3-2-milhoes-de-hectares-segurados-pior-desempenho-em-10-anos-bras2615601\" target=\"_blank\" rel=\"noopener nofollow\">área segurada no país caiu para menos da metade</a>. Em 2026, o governo <a href=\"https://www.cnnbrasil.com.br/agro/governo-bloqueia-metade-do-valor-do-seguro-rural-em-2026/\" target=\"_blank\" rel=\"noopener nofollow\">federal bloqueou R$ 461,7 milhões do orçamento do programa</a>, quase a metade do total. O bloqueio <a href=\"https://www.brasilagro.com.br/conteudo/produtores-podem-ficar-sem-subvencao-no-pico-do-plantio-diz-ministerio.html\" target=\"_blank\" rel=\"noopener nofollow\">seguia em vigor em setembro</a>, quando os boletins meteorológicos já alertavam para o super El Niño. </p>\n\n<p>O Ministério da Agricultura e Pecuária (Mapa) disse à <strong>Pública</strong> que, até agora, só R$ 166,4 milhões foram liberados para execução. Para frutas, foram destinados R$ 5 milhões. As hortaliças dividem outros R$ 5 milhões com café e cana-de-açúcar. O tabaco não está entre as culturas que podem receber subvenção. O ministério afirmou que negocia com a área econômica do governo o desbloqueio dos recursos e que mantém um grupo de trabalho para acompanhar o El Niño. O Ministério do Desenvolvimento Agrário foi procurado, mas não se manifestou.</p>\n\n\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t<em>Enquanto o Sul sofre com tempestades, o Norte agoniza com queimadas e fumaça, como a que domina Manaus</em>\n\n<p>Segundo Waquil, os cortes começaram no governo Bolsonaro e continuaram no governo Lula. “A maioria dos agricultores hoje nem está fazendo seguro”, diz. Quem contrata costuma ser produtor de grãos. No hortifrúti, quando há cobertura, ela vale só para o granizo.</p>\n\n<p>Às perdas no campo somam-se custos mais altos. As guerras na Ucrânia e no Oriente Médio encareceram fertilizantes, petróleo e frete, e, segundo Waquil, o preço pago ao produtor não acompanhou a alta. Há ainda a dívida. Para plantar, muitos agricultores tomam crédito no banco e pagam com a colheita. Quando a safra quebra, a conta fica para o ano seguinte, somada ao novo financiamento.</p>\n\n<p>No Rio Grande do Sul, <a href=\"https://agfeed.com.br/economia/credito-rural-recua-26-em-um-ano-e-acende-alerta-para-safra-2026-2027-pib-e-inflacao-avalia-farsul\" target=\"_blank\" rel=\"noopener nofollow\">41% da carteira de crédito rural estava em atraso ou havia sido prorrogada ou renegociada em julho</a>, quase o dobro da média nacional, segundo a Federação da Agricultura do Estado do Rio Grande do Sul (Farsul), com base em dados do Banco Central. Para o professor, o problema não é resultado deste ano, mas de uma década de perdas. “É uma situação acumulada ao longo do tempo”, lamenta.</p>",
+   "imagem": "dados/imagens/se-pensar-vou-ficar-louco-agricultores-gauchos-acumulam-perdas-por-conta-do-el-nino.jpg",
+   "autor": "Augusta Lunardi",
+   "data_iso": "2026-12-02T11:00:00+00:00",
+   "editoria": "Geral",
+   "fonte": "Agência Pública",
+   "fonte_url": "https://apublica.org/2026/12/se-pensar-vou-ficar-louco-agricultores-gauchos-acumulam-perdas-por-conta-do-el-nino/",
+   "tags": [
+    "Português",
+    "agricultura",
+    "El Niño",
+    "meio ambiente",
+    "Mudanças Climáticas"
    ]
   },
   {
@@ -1753,6 +2444,7 @@ window.GM_DADOS = {
    "autor": "Paula Laboissière – Repórter da Agência Brasil",
    "data_iso": "2026-12-01T13:49:00-03:00",
    "editoria": "Saúde",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/taxa-de-aids-cai-na-maioria-dos-estados-brasileiros",
    "tags": [
     "AIDS",
@@ -1770,6 +2462,7 @@ window.GM_DADOS = {
    "autor": "Lucas Pordeus León – Repórter da Agência Brasil",
    "data_iso": "2026-12-01T13:22:00-03:00",
    "editoria": "Internacional",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/idh-global-em-2025-teve-pior-desempenho-excluidos-os-anos-de-pandemia",
    "tags": [
     "IDH",
@@ -1787,6 +2480,7 @@ window.GM_DADOS = {
    "autor": "Lucas Pordeus León - Repórter da Agência Brasil",
    "data_iso": "2026-12-01T11:04:00-03:00",
    "editoria": "Internacional",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-sobe-duas-posicoes-no-ranking-do-idh",
    "tags": [
     "IDH",
@@ -1805,6 +2499,7 @@ window.GM_DADOS = {
    "autor": "Daniella Almeida - repórter da Agência Brasil",
    "data_iso": "2026-11-30T18:49:00-03:00",
    "editoria": "Educação",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/opmbr-2026-premiara-professores-de-matematica-com-viagem-xangai",
    "tags": [
     "matemática",
@@ -1822,6 +2517,7 @@ window.GM_DADOS = {
    "autor": "Agência Brasil",
    "data_iso": "2026-11-30T14:10:00-03:00",
    "editoria": "Educação",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/mais-de-9-milhoes-de-estudantes-negros-estao-em-escolas-sem-saneamento",
    "tags": [
     "saneamento básico",
@@ -1839,6 +2535,7 @@ window.GM_DADOS = {
    "autor": "Juliette Jabkhiro e Gabriel Stargardter - Repórteres da Reuters*",
    "data_iso": "2026-11-30T13:52:00-03:00",
    "editoria": "Internacional",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/corte-de-apelacao-de-paris-mantem-condenacao-de-sarkozy",
    "tags": [
     "Nicolas Sarkozy",
@@ -1857,6 +2554,7 @@ window.GM_DADOS = {
    "autor": "Daniella Almeida - repórter da Agência Brasil",
    "data_iso": "2026-11-30T13:49:00-03:00",
    "editoria": "Educação",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/fies-convoca-lista-de-espera-para-vagas-remanescentes-ate-esta-segunda",
    "tags": [
     "Fies",
@@ -1876,6 +2574,7 @@ window.GM_DADOS = {
    "autor": "Paula Laboissière – Repórter da Agência Brasil",
    "data_iso": "2026-11-30T12:26:00-03:00",
    "editoria": "Internacional",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/lula-parabeniza-alberto-nunez-jeijoo-apos-vitoria-da-direita-espanhola",
    "tags": [
     "Espanha",
@@ -1891,10 +2590,11 @@ window.GM_DADOS = {
    "titulo": "Alerta de tsunami no Alasca é suspenso após forte terremoto",
    "resumo": "Autoridades norte-americanas suspenderam um alerta de tsunami para as áreas costeiras das Ilhas Aleutas, no Alasca, depois que um terremoto de magnitude 7,5 atingiu a região próxima ao arquipélago no final desse domingo (29). O terremoto...",
    "corpo_html": "<p>Autoridades norte-americanas suspenderam um alerta de tsunami para as áreas costeiras das Ilhas Aleutas, no Alasca, depois que um terremoto de magnitude 7,5 atingiu a região próxima ao arquipélago no final desse domingo (29).</p>\n\n<p><strong>O terremoto não representou ameaça de tsunami para outras costas do Pacífico nos Estados Unidos ou no Canadá, de acordo com o Sistema de Alerta de Tsunami dos EUA.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/terremoto-de-magnitude-68-graus-atinge-o-peru\" target=\"_blank\" rel=\"noopener nofollow\">Terremoto de magnitude 6,8 graus atinge o Peru .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/terremoto-de-magnitude-56-atinge-colombia\" target=\"_blank\" rel=\"noopener nofollow\">Terremoto de magnitude 5,6 atinge a Colômbia.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-10/terremoto-no-tibete-deixa-pelo-menos-16-pessoas-mortas\" target=\"_blank\" rel=\"noopener nofollow\">Terremoto no Tibete deixa pelo menos 16 pessoas mortas.</a></li></ul>O alerta, que havia sido emitido anteriormente para partes das Ilhas Aleutas, incluindo as Ilhas Pribilof, foi posteriormente rebaixado e, em seguida, suspenso.</p>\n\n<p><strong>Após o alerta, o Centro Alemão de Pesquisa em Geociências relatou novos terremotos de magnitude 7,2 e 6,2 na área das Ilhas Aleutas.</strong></p>\n\n<p><strong>O Alasca está entre as regiões mais propensas a terremotos do mundo, situado ao longo do Anel de Fogo do Pacífico, uma zona sismicamente ativa onde os movimentos das placas tectônicas frequentemente provocam terremotos.</strong></p>\n\n<p>O alerta inicial de tsunami indicou que as coordenadas do terremoto estavam em águas abertas, a oeste da Ilha Kiska, nas Ilhas Aleutas ocidentais do Alasca, no Oceano Pacífico Norte, próximo ao Mar de Bering.</p>\n\n<p><em><strong>*É proibida a reprodução deste conteúdo.</strong></em></p>",
-   "imagem": "",
+   "imagem": "dados/imagens/alerta-de-tsunami-no-alasca-e-suspenso-apos-forte-terremoto.jpg",
    "autor": "Ananya Palyekar e Shivani Tanna - Repórteres da Reuters*",
    "data_iso": "2026-11-30T10:58:00-03:00",
    "editoria": "Internacional",
+   "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/alerta-de-tsunami-no-alasca-e-suspenso-apos-forte-terremoto",
    "tags": [
     "Alasca",

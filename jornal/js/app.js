@@ -28,8 +28,12 @@ const NOTICIAS = DADOS.noticias || [];
 const EDITORIAS = DADOS.editorias || [];
 const IMG_PLACEHOLDER =
   "data:image/svg+xml;charset=utf-8," + encodeURIComponent(
-    "<svg xmlns='http://www.w3.org/2000/svg' width='16' height='9'>" +
-    "<rect width='16' height='9' fill='#e3e7ed'/></svg>");
+    "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 90'>" +
+    "<rect width='160' height='90' fill='#0A2A4F'/>" +
+    "<text x='80' y='43' fill='#ffffff' font-family='Georgia,serif' font-size='16' " +
+    "font-weight='bold' text-anchor='middle'>GAZETA</text>" +
+    "<text x='80' y='61' fill='#D62828' font-family='Georgia,serif' font-size='16' " +
+    "font-weight='bold' text-anchor='middle'>MINAS</text></svg>");
 
 const MESES = ["jan","fev","mar","abr","mai","jun","jul","ago","set","out","nov","dez"];
 const MESES_LONG = ["janeiro","fevereiro","março","abril","maio","junho","julho",
@@ -158,7 +162,7 @@ function renderChrome() {
       </div>
       <div class="base">
         <span>© ${new Date().getFullYear()} ${GM_CONFIG.nome} ${GM_CONFIG.nome_uf}. Todos os direitos reservados.</span>
-        <span>Conteúdo: ${esc(DADOS.credito_fonte || "")} (CC BY) • Atualizado em ${dataCurta(DADOS.atualizado_em)}</span>
+        <span>Fontes: ${esc((DADOS.fontes || []).join(" • ") || DADOS.credito_fonte || "")} • Atualizado em ${dataCurta(DADOS.atualizado_em)}</span>
       </div>
     </div>`;
   }
@@ -326,12 +330,13 @@ function renderNoticia() {
         </div>
         <figure>
           <img src="${esc(img(n))}" alt="${esc(n.titulo)}" onerror="this.style.display='none'">
-          <figcaption>Foto: ${esc(DADOS.credito_fonte || "")}</figcaption>
+          <figcaption>Foto: ${esc(n.fonte || DADOS.credito_fonte || "")}</figcaption>
         </figure>
         <div class="texto">${n.corpo_html || ("<p>" + esc(n.resumo) + "</p>")}</div>
         ${tags ? `<div class="tags">${tags}</div>` : ""}
         <div class="fonte-box">
-          Reproduzido de <b>${esc(DADOS.credito_fonte || "")}</b> sob licença Creative Commons (CC BY).
+          Reproduzido de <b>${esc(n.fonte || DADOS.credito_fonte || "")}</b>
+          sob licença de uso livre com crédito (Creative Commons / conteúdo público).
           <a href="${esc(n.fonte_url)}" target="_blank" rel="noopener">Ler no site da fonte →</a>
         </div>
       </article>

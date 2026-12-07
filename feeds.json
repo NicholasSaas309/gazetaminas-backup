@@ -1,20 +1,22 @@
 {
-  "_comentario": "Fontes de noticias do GAZETA MINAS. Cada editoria aponta para um feed RSS. Fonte: Agencia Brasil / EBC (licenca Creative Commons - reproducao permitida com credito). Para adicionar/trocar fontes, edite a lista abaixo e rode 'atualizar.bat'.",
-  "base_rss": "https://agenciabrasil.ebc.com.br/rss/",
-  "credito_fonte": "Agencia Brasil / EBC",
+  "_comentario": "Fontes de noticias do GAZETA MINAS. Todas gratuitas e com reproducao permitida mediante credito (Creative Commons ou conteudo publico). Cada entrada: 'nome' = editoria onde entra; 'fonte' = credito exibido; 'feed' = endereco RSS. Pode haver varias fontes para a mesma editoria. Edite e rode 'atualizar.bat'.",
   "max_por_editoria": 12,
   "baixar_imagens": true,
-  "editorias": [
-    { "nome": "Política",         "feed": "https://agenciabrasil.ebc.com.br/rss/politica/feed.xml" },
-    { "nome": "Economia",         "feed": "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml" },
-    { "nome": "Justiça",          "feed": "https://agenciabrasil.ebc.com.br/rss/justica/feed.xml" },
-    { "nome": "Internacional",    "feed": "https://agenciabrasil.ebc.com.br/rss/internacional/feed.xml" },
-    { "nome": "Saúde",            "feed": "https://agenciabrasil.ebc.com.br/rss/saude/feed.xml" },
-    { "nome": "Educação",         "feed": "https://agenciabrasil.ebc.com.br/rss/educacao/feed.xml" },
-    { "nome": "Meio Ambiente",    "feed": "https://agenciabrasil.ebc.com.br/rss/meio-ambiente/feed.xml" },
-    { "nome": "Direitos Humanos", "feed": "https://agenciabrasil.ebc.com.br/rss/direitos-humanos/feed.xml" },
-    { "nome": "Cultura",          "feed": "https://agenciabrasil.ebc.com.br/rss/cultura/feed.xml" },
-    { "nome": "Esporte",          "feed": "https://agenciabrasil.ebc.com.br/rss/esportes/feed.xml" },
-    { "nome": "Geral",            "feed": "https://agenciabrasil.ebc.com.br/rss/geral/feed.xml" }
+  "fontes": [
+    { "nome": "Política",         "fonte": "Agência Brasil",   "feed": "https://agenciabrasil.ebc.com.br/rss/politica/feed.xml" },
+    { "nome": "Economia",         "fonte": "Agência Brasil",   "feed": "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml" },
+    { "nome": "Justiça",          "fonte": "Agência Brasil",   "feed": "https://agenciabrasil.ebc.com.br/rss/justica/feed.xml" },
+    { "nome": "Internacional",    "fonte": "Agência Brasil",   "feed": "https://agenciabrasil.ebc.com.br/rss/internacional/feed.xml" },
+    { "nome": "Saúde",            "fonte": "Agência Brasil",   "feed": "https://agenciabrasil.ebc.com.br/rss/saude/feed.xml" },
+    { "nome": "Educação",         "fonte": "Agência Brasil",   "feed": "https://agenciabrasil.ebc.com.br/rss/educacao/feed.xml" },
+    { "nome": "Meio Ambiente",    "fonte": "Agência Brasil",   "feed": "https://agenciabrasil.ebc.com.br/rss/meio-ambiente/feed.xml" },
+    { "nome": "Direitos Humanos", "fonte": "Agência Brasil",   "feed": "https://agenciabrasil.ebc.com.br/rss/direitos-humanos/feed.xml" },
+    { "nome": "Cultura",          "fonte": "Agência Brasil",   "feed": "https://agenciabrasil.ebc.com.br/rss/cultura/feed.xml" },
+    { "nome": "Esporte",          "fonte": "Agência Brasil",   "feed": "https://agenciabrasil.ebc.com.br/rss/esportes/feed.xml" },
+    { "nome": "Geral",            "fonte": "Agência Brasil",   "feed": "https://agenciabrasil.ebc.com.br/rss/geral/feed.xml" },
+
+    { "nome": "Internacional",    "fonte": "ONU News",         "feed": "https://news.un.org/feed/subscribe/pt/news/all/rss.xml" },
+    { "nome": "Geral",            "fonte": "Agência Pública",  "feed": "https://apublica.org/feed/" },
+    { "nome": "Política",         "fonte": "Brasil de Fato",   "feed": "https://www.brasildefato.com.br/feed" }
   ]
 }

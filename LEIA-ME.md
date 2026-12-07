@@ -1,9 +1,14 @@
 # GAZETA MINAS — jornal digital
 
 Site de notícias próprio, leve e sem WordPress. As notícias são buscadas
-automaticamente de feeds públicos (Agência Brasil / EBC, licença Creative
-Commons — reprodução permitida com crédito) e o site exibe tudo direto no
-navegador.
+automaticamente de feeds gratuitos (reprodução permitida com crédito) e o site
+exibe tudo direto no navegador.
+
+**Fontes gratuitas usadas** (edite em `feeds.json`):
+- **Agência Brasil / EBC** — 11 editorias (Creative Commons CC BY)
+- **ONU News** (português) — Internacional (conteúdo da ONU, uso livre com crédito)
+- **Agência Pública** — reportagens (CC BY-ND)
+- **Brasil de Fato** — política/geral (CC BY-SA)
 
 ## Como ver o site
 
@@ -15,15 +20,21 @@ site publicado.
 
 ## Como atualizar as notícias
 
-- **Manual:** dê um duplo-clique em `atualizar.bat` (ou rode `python atualizar.py`).
-- **Automático:** rode uma vez
+- **No ar, 100% automático (recomendado):** o GitHub Action
+  `.github/workflows/atualizar-noticias.yml` roda o coletor **de hora em hora**
+  sozinho, commita as notícias novas e isso dispara o redeploy no Vercel — sem
+  precisar do seu PC ligado. Também dá para rodar na hora pelo botão
+  **Run workflow** na aba *Actions* do GitHub. Para mudar a frequência, edite a
+  linha `cron` do arquivo.
+- **No seu PC, manual:** duplo-clique em `atualizar.bat` (ou `python atualizar.py`).
+- **No seu PC, agendado:** rode uma vez
   `powershell -ExecutionPolicy Bypass -File agendar.ps1`
-  e o Windows passa a atualizar sozinho a cada 2 horas.
-  Para mudar o intervalo: `... agendar.ps1 -IntervaloHoras 1`.
-  Para desativar: `... agendar.ps1 -Remover`.
+  e o Windows atualiza sozinho a cada 2 horas
+  (`-IntervaloHoras 1` muda o intervalo; `-Remover` desativa).
 
-> Requer **Python 3** instalado (https://www.python.org/downloads/).
-> Marque "Add Python to PATH" na instalação. Nenhuma biblioteca extra é necessária.
+> O script e os atalhos do Windows exigem **Python 3**
+> (https://www.python.org/downloads/, marque "Add Python to PATH"). O GitHub
+> Action instala o Python sozinho. Nenhuma biblioteca extra é necessária.
 
 ## Estrutura
 
