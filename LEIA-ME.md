@@ -46,13 +46,11 @@ GAZETA MINAS/
 │  ├─ noticia.html        ← página da notícia
 │  ├─ css/estilo.css      ← estilo (cores base em :root)
 │  ├─ js/app.js           ← motor do site
-│  ├─ painel/             ← PAINEL de administração (/painel/)
 │  └─ dados/
 │     ├─ noticias.js      ← conteúdo gerado (não editar à mão)
 │     ├─ config.js        ← identidade/cores (editável pelo painel)
 │     ├─ overrides.js     ← moderação: ocultar/destacar (editável pelo painel)
 │     └─ imagens/         ← imagens baixadas
-├─ api/                   ← backend do painel (funções Vercel: login/save/...)
 ├─ feeds.json             ← fontes de notícias (edite para trocar/adicionar)
 ├─ atualizar.py           ← coletor de notícias
 ├─ atualizar.bat          ← atalho para atualizar
@@ -60,38 +58,18 @@ GAZETA MINAS/
 └─ agendar.ps1            ← agendamento automático no Windows
 ```
 
-## Painel de administração (`/painel/`)
+## Painel de administração (repositório separado)
 
-Acesse em `https://<seu-site>/painel/` e entre com **usuário e senha**.
-É o centro de controle do sistema — **não tem editor de notícia à mão**, porque as
-notícias são automáticas. Ele tem:
+O painel de admin agora vive em um **repositório e domínio próprios**:
+**`gazetaminas-admin`** (https://github.com/NicholasSaas309/gazetaminas-admin).
 
-- **Painel (Dashboard):** status — última coleta, total de notícias, contagem por
-  editoria e por fonte, e a última execução automática.
-- **Fontes (feeds):** adicionar, editar, ativar/desativar e remover as fontes de RSS.
-- **Identidade & Cores:** nome, contatos, redes, texto do rodapé e paleta de cores.
-- **Atualização & Moderação:** botão "Atualizar agora" e destacar/ocultar notícias.
+Ele edita este repositório do site (`gazetaminas-backup`) pela API do GitHub e dispara a
+coleta automática. O login é por **usuário e senha** e os segredos ficam nas variáveis de
+ambiente do projeto do painel no Vercel. Veja o `README.md` daquele repositório para a
+configuração (variáveis, domínio).
 
-O login/senha é verificado por um pequeno **backend** (funções em `api/`, rodam no
-Vercel). Os segredos ficam em **variáveis de ambiente** do Vercel — nunca no código:
-
-| Variável | Obrigatória | O que é |
-|---|---|---|
-| `ADMIN_PASSWORD` | ✅ | senha do painel |
-| `GITHUB_TOKEN` | ✅ | fine-grained PAT (só este repo) com *Contents: RW* e *Actions: RW* |
-| `ADMIN_USER` | — | usuário (padrão `admin`) |
-| `SESSION_SECRET` | — | chave aleatória p/ assinar a sessão (recomendado) |
-| `GITHUB_OWNER`/`GITHUB_REPO`/`GITHUB_BRANCH` | — | padrão `NicholasSaas309`/`gazetaminas-backup`/`main` |
-
-Onde configurar: **Vercel → projeto → Settings → Environment Variables** (depois
-*Redeploy*). O `GITHUB_TOKEN` você gera em GitHub → *Settings → Developer settings →
-Fine-grained tokens* e cola só no Vercel — você nunca mais mexe nele; no painel usa só
-login e senha.
-
-> O token do GitHub fica **no servidor** (variável secreta), não no navegador nem no
-> código. A sessão do painel expira em 12h. Como o painel só funciona com o backend do
-> Vercel, ele **não** opera abrindo o arquivo local direto — use o site publicado
-> (ou `vercel dev`).
+> Os arquivos que o painel altera continuam aqui: `jornal/dados/config.js` (identidade/
+> cores), `jornal/dados/overrides.js` (moderação) e `feeds.json` (fontes).
 
 ## Personalizar (sem o painel)
 
