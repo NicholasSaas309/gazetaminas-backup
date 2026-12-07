@@ -85,11 +85,14 @@ function hojeExtenso() {
 function porEditoria(e) { return NOTICIAS.filter(n => n.editoria === e); }
 
 /* -------------------------- chrome (topo/rodapé) ------------------ */
-function logoHTML(classe = "") {
-  return `<a class="logo ${classe}" href="index.html" aria-label="${GM_CONFIG.nome} ${GM_CONFIG.nome_uf}">
-    <span class="marca">${GM_CONFIG.nome}&nbsp;<span class="uf">${GM_CONFIG.nome_uf}</span></span>
+function logoHTML(classe = "", forcarTexto = false) {
+  const conteudo = (!forcarTexto && GM_CONFIG.logo)
+    ? `<img class="logo-img" src="${esc(GM_CONFIG.logo)}" alt="${esc(GM_CONFIG.nome)} ${esc(GM_CONFIG.nome_uf)}">`
+    : `<span class="marca">${GM_CONFIG.nome}&nbsp;<span class="uf">${GM_CONFIG.nome_uf}</span></span>
     <span class="regua"></span>
-    <span class="tagline">${GM_CONFIG.tagline}</span>
+    <span class="tagline">${GM_CONFIG.tagline}</span>`;
+  return `<a class="logo ${classe}${(!forcarTexto && GM_CONFIG.logo) ? ' logo-imagem' : ''}" href="index.html" aria-label="${GM_CONFIG.nome} ${GM_CONFIG.nome_uf}">
+    ${conteudo}
   </a>`;
 }
 
@@ -133,7 +136,7 @@ function renderChrome() {
       .concat(EDITORIAS.map(e =>
         `<li><a href="${linkEditoria(e)}"${e === atAtiva ? ' class="ativo"' : ''}>${esc(e)}</a></li>`));
     nav.innerHTML = `<div class="container">
-        ${logoHTML("logo-nav oculto")}
+        ${logoHTML("logo-nav oculto", true)}
         <button class="nav-toggle" aria-label="Menu" onclick="GM.menu()">☰</button>
         <ul class="nav-lista" id="nav-lista">${itens.join("")}</ul>
       </div>`;
@@ -158,7 +161,7 @@ function renderChrome() {
     rod.innerHTML = `<div class="container">
       <div class="grid">
         <div>
-          ${logoHTML()}
+          ${logoHTML("", true)}
           <p class="sobre">${esc(GM_CONFIG.sobre)}</p>
         </div>
         <div><h4>Editorias</h4>${colEd}</div>

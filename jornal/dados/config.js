@@ -3,6 +3,7 @@
 window.GM_CONFIG = {
   "nome": "GAZETA",
   "nome_uf": "MINAS",
+  "logo": "img/logo.png",
   "tagline": "NOTÍCIAS O DIA TODO",
   "telefone": "(32) 99827-0797",
   "whatsapp": "5532998270797",

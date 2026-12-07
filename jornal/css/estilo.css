@@ -55,6 +55,15 @@ img{max-width:100%;display:block}
 .logo .regua{height:4px;width:100%;background:var(--vermelho);border-radius:2px}
 .logo .tagline{font-size:11.5px;letter-spacing:3px;text-transform:uppercase;
   color:var(--cinza)}
+/* logo em imagem (topo) */
+.logo-imagem{display:block}
+.logo .logo-img{display:block;width:clamp(230px,38vw,420px);height:auto}
+/* logo-texto na barra de navegação fixa (fundo escuro) */
+.nav .logo-nav .marca{color:#fff;font-size:clamp(18px,2.6vw,24px)}
+.nav .logo-nav .marca .uf{color:var(--vermelho)}
+.nav .logo-nav{padding:6px 0}
+.nav .logo-nav .regua{display:none}
+.nav .logo-nav .tagline{display:none}
 .mast-dir{display:flex;align-items:center;gap:14px}
 .busca{display:flex;align-items:center;border:1px solid var(--linha);border-radius:999px;
   padding:7px 14px;background:var(--fundo-2);min-width:230px}
