@@ -2,30 +2,41 @@
    GAZETA MINAS - motor do site (lê os dados de dados/noticias.js)
    ========================================================================== */
 
-/* >>> EDITE AQUI seus dados de contato, redes e textos institucionais <<< */
-const GM_CONFIG = {
-  nome: "GAZETA",
-  nome_uf: "MINAS",
-  tagline: "NOTÍCIAS O DIA TODO",
-  telefone: "(32) 99827-0797",
-  whatsapp: "5532998270797",
-  email: "faleconosco@gazetaminas.org.br",
-  horario: "Seg - Sex: 9h às 18h",
+/* Identidade: vem de dados/config.js (window.GM_CONFIG). Padrões de reserva abaixo. */
+const CONFIG_PADRAO = {
+  nome: "GAZETA", nome_uf: "MINAS", tagline: "NOTÍCIAS O DIA TODO",
+  telefone: "(32) 99827-0797", whatsapp: "5532998270797",
+  email: "faleconosco@gazetaminas.org.br", horario: "Seg - Sex: 9h às 18h",
   cidade: "Minas Gerais / Rio de Janeiro",
-  redes: {
-    facebook: "#",
-    instagram: "#",
-    youtube: "#",
-    twitter: "#"
-  },
+  redes: { facebook: "#", instagram: "#", youtube: "#", twitter: "#" },
   sobre: "Jornal independente com notícias atualizadas o dia todo sobre política, " +
-         "economia, saúde, esporte e muito mais."
+         "economia, saúde, esporte e muito mais.",
+  paleta: { marinho: "#0A2A4F", marinho2: "#0E365F", vermelho: "#D62828", vermelho2: "#b11f1f" }
 };
+const _cfg = window.GM_CONFIG || {};
+const GM_CONFIG = Object.assign({}, CONFIG_PADRAO, _cfg, {
+  redes: Object.assign({}, CONFIG_PADRAO.redes, _cfg.redes || {}),
+  paleta: Object.assign({}, CONFIG_PADRAO.paleta, _cfg.paleta || {})
+});
 
 /* ------------------------------------------------------------------ */
 const DADOS = (window.GM_DADOS || { editorias: [], noticias: [], atualizado_em: "" });
-const NOTICIAS = DADOS.noticias || [];
 const EDITORIAS = DADOS.editorias || [];
+const OVERRIDES = window.GM_OVERRIDES || { ocultar: [], destacar: [] };
+
+/* Aplica moderação: remove ocultas e empurra destacadas para o topo. */
+const NOTICIAS = (function () {
+  const ocultos = new Set(OVERRIDES.ocultar || []);
+  let lista = (DADOS.noticias || []).filter(n => !ocultos.has(n.id));
+  const dest = (OVERRIDES.destacar || []).filter(id => !ocultos.has(id));
+  if (dest.length) {
+    const setD = new Set(dest);
+    const mapa = new Map(lista.map(n => [n.id, n]));
+    const topo = dest.map(id => mapa.get(id)).filter(Boolean);
+    lista = topo.concat(lista.filter(n => !setD.has(n.id)));
+  }
+  return lista;
+})();
 const IMG_PLACEHOLDER =
   "data:image/svg+xml;charset=utf-8," + encodeURIComponent(
     "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 90'>" +
@@ -368,8 +379,19 @@ const GM = {
 };
 window.GM = GM;
 
+/* ------------------------------ paleta ---------------------------- */
+function aplicarPaleta(p) {
+  if (!p) return;
+  const r = document.documentElement.style;
+  if (p.marinho)  r.setProperty("--marinho", p.marinho);
+  if (p.marinho2) r.setProperty("--marinho-2", p.marinho2);
+  if (p.vermelho)  r.setProperty("--vermelho", p.vermelho);
+  if (p.vermelho2) r.setProperty("--vermelho-2", p.vermelho2);
+}
+
 /* ------------------------------ boot ------------------------------ */
 document.addEventListener("DOMContentLoaded", () => {
+  aplicarPaleta(GM_CONFIG.paleta);
   renderChrome();
   const p = document.body.dataset.pagina;
   if (p === "home") renderHome();

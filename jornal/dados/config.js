@@ -1,0 +1,25 @@
+// Identidade do GAZETA MINAS. Editável pelo Painel (seção "Identidade & Cores")
+// ou à mão. É lido pelo site (js/app.js).
+window.GM_CONFIG = {
+  "nome": "GAZETA",
+  "nome_uf": "MINAS",
+  "tagline": "NOTÍCIAS O DIA TODO",
+  "telefone": "(32) 99827-0797",
+  "whatsapp": "5532998270797",
+  "email": "faleconosco@gazetaminas.org.br",
+  "horario": "Seg - Sex: 9h às 18h",
+  "cidade": "Minas Gerais / Rio de Janeiro",
+  "redes": {
+    "facebook": "#",
+    "instagram": "#",
+    "youtube": "#",
+    "twitter": "#"
+  },
+  "sobre": "Jornal independente com notícias atualizadas o dia todo sobre política, economia, saúde, esporte e muito mais.",
+  "paleta": {
+    "marinho": "#0A2A4F",
+    "marinho2": "#0E365F",
+    "vermelho": "#D62828",
+    "vermelho2": "#b11f1f"
+  }
+};

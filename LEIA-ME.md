@@ -44,10 +44,13 @@ GAZETA MINAS/
 │  ├─ index.html          ← capa
 │  ├─ editoria.html       ← lista por editoria e busca
 │  ├─ noticia.html        ← página da notícia
-│  ├─ css/estilo.css      ← identidade visual (cores em :root)
-│  ├─ js/app.js           ← motor do site + seus contatos (GM_CONFIG)
+│  ├─ css/estilo.css      ← estilo (cores base em :root)
+│  ├─ js/app.js           ← motor do site
+│  ├─ painel/             ← PAINEL de administração (/painel/)
 │  └─ dados/
 │     ├─ noticias.js      ← conteúdo gerado (não editar à mão)
+│     ├─ config.js        ← identidade/cores (editável pelo painel)
+│     ├─ overrides.js     ← moderação: ocultar/destacar (editável pelo painel)
 │     └─ imagens/         ← imagens baixadas
 ├─ feeds.json             ← fontes de notícias (edite para trocar/adicionar)
 ├─ atualizar.py           ← coletor de notícias
@@ -56,13 +59,37 @@ GAZETA MINAS/
 └─ agendar.ps1            ← agendamento automático no Windows
 ```
 
-## Personalizar
+## Painel de administração (`/painel/`)
 
-- **Cores / identidade:** edite as variáveis no topo de `jornal/css/estilo.css`
-  (`--marinho`, `--vermelho`, etc.).
-- **Nome, contatos, redes sociais, texto do rodapé:** edite `GM_CONFIG`
-  no topo de `jornal/js/app.js`.
-- **Fontes de notícias / editorias:** edite `feeds.json` e rode `atualizar.bat`.
+Acesse em `https://<seu-site>/painel/` (ou `http://localhost:8000/painel/` local).
+É o centro de controle do sistema — **não tem editor de notícia à mão**, porque as
+notícias são automáticas. Ele tem:
+
+- **Painel (Dashboard):** status — última coleta, total de notícias, contagem por
+  editoria e por fonte, e a última execução automática.
+- **Fontes (feeds):** adicionar, editar, ativar/desativar e remover as fontes de RSS.
+- **Identidade & Cores:** nome, contatos, redes, texto do rodapé e paleta de cores.
+- **Atualização & Moderação:** botão "Atualizar agora" e destacar/ocultar notícias.
+
+O painel salva as mudanças **direto no GitHub** (e o Vercel republica). Para isso ele
+pede um **token** na primeira vez:
+
+1. GitHub → *Settings → Developer settings → Personal access tokens →
+   **Fine-grained tokens** → Generate new token*.
+2. **Repository access:** só o repositório `gazetaminas-backup`.
+3. **Permissions:** *Contents* = **Read and write** e *Actions* = **Read and write**.
+4. Defina uma **expiração** e gere. Copie o token e cole na tela de acesso do painel.
+
+> O token fica **só no seu navegador** (localStorage), nunca é versionado. A página do
+> painel é pública, mas **sem o token ninguém faz nada**. Trate o token como senha:
+> use expiração e revogue se vazar.
+
+## Personalizar (sem o painel)
+
+- **Identidade / cores:** edite `jornal/dados/config.js` (nome, contatos, redes, `paleta`).
+- **Moderação:** edite `jornal/dados/overrides.js` (`ocultar` / `destacar` por id).
+- **Fontes / editorias:** edite `feeds.json` (use `"ativo": false` para pausar uma fonte)
+  e rode `atualizar.bat`.
 
 ## Publicar na internet
 

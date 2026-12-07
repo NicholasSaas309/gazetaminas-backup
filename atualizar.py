@@ -239,6 +239,9 @@ def main():
     fontes = []             # creditos unicos
 
     for src in lista_fontes:
+        if src.get("ativo", True) is False:
+            log("-> %s (%s) [desativada, pulando]" % (src.get("nome"), src.get("fonte", "")))
+            continue
         nome = src["nome"]
         url = src["feed"]
         fonte = src.get("fonte", cfg.get("credito_fonte", "Redação"))
