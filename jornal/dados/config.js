@@ -10,6 +10,7 @@ window.GM_CONFIG = {
   "email": "diretorgazetaminasrj@gmail.com",
   "newsletter_email": "diretorgazetaminasrj@gmail.com",
   "contador": "https://gazetaminas-admin.vercel.app/api/hit",
+  "tv_news": "https://tv-gazeta-news.vercel.app",
   "horario": "Seg - Sex: 9:00 - 18:00",
   "cidade": "Minas Gerais / Rio de Janeiro",
   "redes": {

@@ -124,9 +124,14 @@ function renderChrome() {
 
   /* masthead */
   const mast = qs("#masthead");
+  const icoTv = `<svg class="tv-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="m7 3 5 4 5-4"/></svg>`;
+  const btnTv = GM_CONFIG.tv_news
+    ? `<a class="btn-tv" href="${esc(GM_CONFIG.tv_news)}" target="_blank" rel="noopener" title="TV Gazeta News">${icoTv}<span>TV Gazeta News</span></a>`
+    : "";
   if (mast) mast.innerHTML = `<div class="container">
       ${logoHTML()}
       <div class="mast-dir">
+        ${btnTv}
         <form class="busca" onsubmit="return GM.buscar(event)">
           <input type="search" id="campo-busca" placeholder="Buscar notícias..."
                  aria-label="Buscar" value="${esc(param('busca'))}">
