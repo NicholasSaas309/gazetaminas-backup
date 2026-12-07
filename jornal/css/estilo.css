@@ -209,8 +209,20 @@ main{padding:26px 0 40px}
 .nl-toast.mostra{opacity:1;transform:translateX(-50%) translateY(0)}
 
 /* ---------- Publicidade ---------- */
-.publicidade{margin:26px 0;display:flex;justify-content:center}
+.publicidade{margin:26px 0;display:flex;flex-direction:column;align-items:center}
 .publicidade .pub-img{max-width:100%;height:auto;border-radius:10px;display:block}
+/* vídeo de publicidade */
+.pub-video{position:relative;display:inline-block;max-width:100%;line-height:0}
+.pub-video .pub-media{max-width:100%;height:auto;border-radius:10px;display:block}
+.pub-mute{position:absolute;right:10px;bottom:10px;width:40px;height:40px;border:0;border-radius:50%;
+  background:rgba(0,0,0,.6);color:#fff;font-size:17px;cursor:pointer;display:flex;align-items:center;
+  justify-content:center;line-height:1;z-index:2;transition:.15s}
+.pub-mute:hover{background:rgba(0,0,0,.85)}
+/* legenda (texto abaixo da publicidade) */
+.pub-legenda{margin-top:8px;font-size:13px;color:var(--cinza);text-align:center;line-height:1.4;max-width:900px}
+/* anúncio só de texto */
+.pub-texto{background:var(--fundo-2);border:1px solid var(--linha);border-radius:10px;
+  padding:22px 20px;text-align:center;color:var(--tinta);font-weight:600;font-size:15px;max-width:900px}
 .publicidade.vazio .pub-ph{width:100%;max-width:1200px;min-height:120px;background:#2b2b2b;
   color:#fff;border-radius:10px;display:flex;flex-direction:column;align-items:center;
   justify-content:center;gap:6px}

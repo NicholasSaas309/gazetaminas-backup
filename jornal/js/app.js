@@ -278,11 +278,29 @@ function renderHome() {
 /* ------------------------------ publicidade ----------------------- */
 function bannerHTML(slot, rotulo) {
   const a = ANUNCIOS[slot] || {};
-  if (a.ativo !== false && a.imagem) {
-    const im = `<img class="pub-img" src="${esc(a.imagem)}" alt="Publicidade" loading="lazy">`;
-    return `<div class="publicidade">${a.link
-      ? `<a href="${esc(a.link)}" target="_blank" rel="noopener sponsored">${im}</a>` : im}</div>`;
+  const ativo = a.ativo !== false;
+  const legenda = a.legenda ? `<div class="pub-legenda">${esc(a.legenda)}</div>` : "";
+  const comLink = (html) => a.link
+    ? `<a href="${esc(a.link)}" target="_blank" rel="noopener sponsored">${html}</a>` : html;
+
+  // 1) vídeo: loop, mudo por padrão, com botão de mutar/desmutar
+  if (ativo && a.video) {
+    const v = `<video class="pub-media" src="${esc(a.video)}" autoplay loop muted playsinline
+                 preload="metadata"></video>`;
+    const box = `<div class="pub-video">${comLink(v)}` +
+      `<button class="pub-mute" type="button" onclick="return GM.mute(this)" aria-label="Ativar som">🔇</button></div>`;
+    return `<div class="publicidade">${box}${legenda}</div>`;
   }
+  // 2) imagem
+  if (ativo && a.imagem) {
+    const im = `<img class="pub-img" src="${esc(a.imagem)}" alt="Publicidade" loading="lazy">`;
+    return `<div class="publicidade">${comLink(im)}${legenda}</div>`;
+  }
+  // 3) só texto (sem mídia): usa a legenda como anúncio
+  if (ativo && a.legenda) {
+    return `<div class="publicidade">${comLink(`<div class="pub-texto">${esc(a.legenda)}</div>`)}</div>`;
+  }
+  // 4) vazio: selo
   return `<div class="publicidade vazio"><div class="pub-ph">` +
     `<b>PUBLICIDADE</b><span>${esc(rotulo || "BANNER")}</span></div></div>`;
 }
@@ -428,7 +446,16 @@ const GM = {
     if (v) location.href = "editoria.html?busca=" + encodeURIComponent(v);
     return false;
   },
-  menu() { qs("#nav-lista").classList.toggle("aberto"); }
+  menu() { qs("#nav-lista").classList.toggle("aberto"); },
+  mute(btn) {
+    const v = btn.parentElement.querySelector("video");
+    if (!v) return false;
+    v.muted = !v.muted;
+    if (!v.muted) { v.play && v.play().catch(() => {}); }
+    btn.textContent = v.muted ? "🔇" : "🔊";
+    btn.setAttribute("aria-label", v.muted ? "Ativar som" : "Mutar");
+    return false;
+  }
 };
 window.GM = GM;
 
