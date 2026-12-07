@@ -429,6 +429,22 @@ const GM = {
 };
 window.GM = GM;
 
+/* ------------------------------ contador de visitas --------------- */
+// Avisa o painel (backend) que houve uma visita. Conta no máx. 1x a cada 30 min
+// por navegador (aproxima "visitas", não recarregamentos). À prova de falha.
+function registrarVisita() {
+  try {
+    const url = GM_CONFIG.contador;
+    if (!url || typeof localStorage === "undefined") return;
+    const agora = Date.now();
+    const ult = +(localStorage.getItem("gm_visita") || 0);
+    if (agora - ult < 30 * 60 * 1000) return;
+    localStorage.setItem("gm_visita", String(agora));
+    if (navigator.sendBeacon) navigator.sendBeacon(url);
+    else fetch(url, { method: "POST", keepalive: true, mode: "no-cors" });
+  } catch (e) { /* silencioso */ }
+}
+
 /* ------------------------------ paleta ---------------------------- */
 function aplicarPaleta(p) {
   if (!p) return;
@@ -449,6 +465,7 @@ document.addEventListener("DOMContentLoaded", () => {
   else if (p === "noticia") renderNoticia();
   // re-render chrome caso a editoria ativa tenha sido definida ao montar a página
   renderChrome();
+  registrarVisita();
   // confirmação de inscrição na newsletter (volta do FormSubmit com ?assinado=1)
   if (param("assinado") === "1") {
     const aviso = document.createElement("div");
