@@ -117,9 +117,9 @@ function renderChrome() {
         <span>${icoHora} ${GM_CONFIG.horario}</span>
       </div>
       <div class="tb-redes">
-        <a href="${GM_CONFIG.redes.facebook}" title="Facebook" aria-label="Facebook">${icoFb}</a>
-        <a href="${GM_CONFIG.redes.twitter || '#'}" title="Twitter" aria-label="Twitter">${icoTw}</a>
-        <a href="${GM_CONFIG.redes.instagram}" title="Instagram" aria-label="Instagram">${icoIg}</a>
+        <a href="${GM_CONFIG.redes.facebook}" title="Facebook" aria-label="Facebook" target="_blank" rel="noopener">${icoFb}</a>
+        <a href="${GM_CONFIG.redes.twitter || '#'}" title="Twitter" aria-label="Twitter" target="_blank" rel="noopener">${icoTw}</a>
+        <a href="${GM_CONFIG.redes.instagram}" title="Instagram" aria-label="Instagram" target="_blank" rel="noopener">${icoIg}</a>
       </div>
     </div>`;
   }

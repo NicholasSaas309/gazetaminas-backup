@@ -13,8 +13,8 @@ window.GM_CONFIG = {
   "horario": "Seg - Sex: 9:00 - 18:00",
   "cidade": "Minas Gerais / Rio de Janeiro",
   "redes": {
-    "facebook": "#",
-    "instagram": "#",
+    "facebook": "https://www.facebook.com/gazetaminasrj?locale=pt_BR",
+    "instagram": "https://www.instagram.com/gazetaminasrj/",
     "youtube": "#",
     "twitter": "#"
   },
