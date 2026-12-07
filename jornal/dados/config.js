@@ -8,7 +8,7 @@ window.GM_CONFIG = {
   "telefone": "(32) 99827-0797",
   "whatsapp": "5532998270797",
   "email": "faleconosco@gazetaminas.org.br",
-  "horario": "Seg - Sex: 9h às 18h",
+  "horario": "Seg - Sex: 9:00 - 18:00",
   "cidade": "Minas Gerais / Rio de Janeiro",
   "redes": {
     "facebook": "#",

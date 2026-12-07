@@ -102,18 +102,27 @@ function renderChrome() {
 
   /* topbar */
   const topbar = qs("#topbar");
-  if (topbar) topbar.innerHTML = `<div class="container">
+  if (topbar) {
+    const telFmt = "+55 " + String(GM_CONFIG.telefone || "").replace(/[()]/g, "").trim();
+    const icoTel = `<svg class="tb-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.4 0 .8-.3 1l-2.2 2.2z"/></svg>`;
+    const icoMail = `<svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>`;
+    const icoHora = `<svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>`;
+    const icoFb = `<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.3l.4-2.9h-2.7V9.2c0-.8.2-1.4 1.4-1.4h1.5V5.2c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.1H8.2V14h2.3v7h3z"/></svg>`;
+    const icoTw = `<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 5.9c-.7.3-1.5.5-2.3.6.8-.5 1.4-1.3 1.7-2.2-.8.5-1.6.8-2.5 1a3.9 3.9 0 0 0-6.7 3.6A11 11 0 0 1 4 4.9a3.9 3.9 0 0 0 1.2 5.2c-.6 0-1.2-.2-1.7-.5v.1c0 1.9 1.3 3.5 3.1 3.8-.6.2-1.2.2-1.8.1a3.9 3.9 0 0 0 3.6 2.7A7.8 7.8 0 0 1 2 18.1a11 11 0 0 0 6 1.8c7.2 0 11.1-6 11.1-11.1v-.5c.8-.6 1.4-1.3 1.9-2.1z"/></svg>`;
+    const icoIg = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>`;
+    topbar.innerHTML = `<div class="container">
       <div class="tb-info">
-        <span class="tb-data">📅 ${hojeExtenso()}</span>
-        <span>📞 ${GM_CONFIG.telefone}</span>
-        <span>✉️ <a href="mailto:${GM_CONFIG.email}">${GM_CONFIG.email}</a></span>
+        <span><a href="tel:+${GM_CONFIG.whatsapp}">${icoTel} ${telFmt}</a></span>
+        <span><a href="mailto:${GM_CONFIG.email}">${icoMail} ${GM_CONFIG.email}</a></span>
+        <span>${icoHora} ${GM_CONFIG.horario}</span>
       </div>
       <div class="tb-redes">
-        <a href="${GM_CONFIG.redes.facebook}" title="Facebook">Facebook</a>
-        <a href="${GM_CONFIG.redes.instagram}" title="Instagram">Instagram</a>
-        <a href="${GM_CONFIG.redes.youtube}" title="YouTube">YouTube</a>
+        <a href="${GM_CONFIG.redes.facebook}" title="Facebook" aria-label="Facebook">${icoFb}</a>
+        <a href="${GM_CONFIG.redes.twitter || '#'}" title="Twitter" aria-label="Twitter">${icoTw}</a>
+        <a href="${GM_CONFIG.redes.instagram}" title="Instagram" aria-label="Instagram">${icoIg}</a>
       </div>
     </div>`;
+  }
 
   /* masthead */
   const mast = qs("#masthead");
