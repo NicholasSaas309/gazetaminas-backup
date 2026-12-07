@@ -133,7 +133,7 @@ main{padding:26px 0 40px}
 
 /* ---------- Título de seção ---------- */
 .secao{margin:34px 0 18px;display:flex;align-items:center;gap:14px}
-.secao h2{font-family:var(--serif);font-size:24px;margin:0;color:var(--marinho);
+.secao h2{font-family:var(--serif);font-size:clamp(19px,4.6vw,24px);margin:0;color:var(--marinho);
   display:inline-flex;align-items:center}
 .secao h2::before{content:"";width:6px;height:24px;background:var(--vermelho);
   margin-right:12px;border-radius:2px}
@@ -227,7 +227,7 @@ main{padding:26px 0 40px}
 .voltar{display:inline-flex;align-items:center;gap:6px;font-weight:700;color:var(--vermelho);
   margin-bottom:18px;font-size:14px}
 .cabecalho-editoria{margin:4px 0 22px;border-bottom:3px solid var(--vermelho);padding-bottom:10px}
-.cabecalho-editoria h1{font-family:var(--serif);color:var(--marinho);margin:0;font-size:32px}
+.cabecalho-editoria h1{font-family:var(--serif);color:var(--marinho);margin:0;font-size:clamp(22px,5.5vw,32px)}
 .cabecalho-editoria p{margin:6px 0 0;color:var(--cinza);font-size:14px}
 
 /* ---------- Rodapé ---------- */
@@ -256,7 +256,51 @@ main{padding:26px 0 40px}
   .nav-toggle{display:block;margin-left:auto}
   .nav-lista{display:none;width:100%;flex-direction:column;padding-bottom:8px}
   .nav-lista.aberto{display:flex}
-  .nav-lista a{padding:11px 6px;border-bottom:1px solid var(--marinho-2)}
+  .nav-lista a{padding:13px 6px;border-bottom:1px solid var(--marinho-2)}
   .nav-lista a.ativo::after{display:none}
   .busca{min-width:0;flex:1}
+}
+
+/* ==========================================================================
+   RESPONSIVO — tablet e celular (ajustes finos)
+   ========================================================================== */
+/* nunca deixa palavra longa (e-mail/URL) estourar a largura da tela */
+.topbar,.card,.lista-item,.artigo,.widget,.ticker-track{overflow-wrap:break-word;word-break:break-word}
+
+@media(max-width:760px){
+  .container{padding:0 14px}
+  main{padding:18px 0 30px}
+  .secao{margin:26px 0 14px}
+  /* topbar: centralizada e compacta */
+  .topbar{font-size:12px}
+  .topbar .container{justify-content:center;text-align:center;gap:5px 16px;
+    min-height:0;padding-top:7px;padding-bottom:7px}
+  .topbar .tb-info{justify-content:center;gap:5px 16px}
+  .topbar .tb-redes{width:100%;justify-content:center;margin-top:3px}
+  /* masthead: logo centralizada; busca ocupa a linha toda */
+  .masthead .container{justify-content:center;text-align:center;gap:14px;
+    padding-top:14px;padding-bottom:14px}
+  .logo{align-items:center}
+  .logo .logo-img{width:min(78vw,300px)}
+  .mast-dir{width:100%}
+  .busca{width:100%;min-width:0}
+}
+
+@media(max-width:600px){
+  /* esconde o horário no topo p/ não poluir telas pequenas */
+  .topbar .tb-info span:last-child{display:none}
+}
+
+@media(max-width:520px){
+  .hero-principal{min-height:230px}
+  .hero-principal .texto{padding:18px}
+  .hero-mini{grid-template-columns:84px 1fr}
+  .hero-mini img{width:84px;height:62px}
+  .card .titulo{font-size:17px}
+  .artigo .texto{font-size:16.5px;line-height:1.7}
+  .artigo .artigo-meta{gap:8px 12px}
+  .rodape .container{padding:30px 14px 22px}
+  /* alvos de toque mais confortáveis */
+  .topbar .tb-redes a{width:32px;height:32px}
+  .nav-toggle{padding:12px 14px}
 }
