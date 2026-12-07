@@ -37,18 +37,10 @@ function telaLogin(erro) {
       <div class="login-logo"><span>GAZETA</span><b>MINAS</b></div>
       <div class="login-sub">Painel de administração</div>
       ${erro ? `<div class="alerta erro">${esc(erro)}</div>` : ""}
-      <label>Token de acesso do GitHub</label>
-      <input id="in-token" type="password" placeholder="github_pat_..." autocomplete="off" required>
-      <div class="login-ajuda">
-        Use um <b>fine-grained token</b> limitado a este repositório, com permissões
-        <b>Contents: Read&Write</b> e <b>Actions: Read&Write</b>. Ele fica salvo só neste navegador.
-      </div>
-      <details class="login-adv">
-        <summary>Repositório (avançado)</summary>
-        <label>Dono</label><input id="in-owner" value="${esc(GH.owner)}">
-        <label>Repositório</label><input id="in-repo" value="${esc(GH.repo)}">
-        <label>Branch</label><input id="in-branch" value="${esc(GH.branch)}">
-      </details>
+      <label>Usuário</label>
+      <input id="in-user" type="text" autocomplete="username" required>
+      <label>Senha</label>
+      <input id="in-senha" type="password" autocomplete="current-password" required>
       <button class="btn-primary" type="submit">Entrar</button>
     </form>
   </div>`;
@@ -57,16 +49,13 @@ function telaLogin(erro) {
 async function entrar(ev) {
   ev.preventDefault();
   const btn = $(".login-card button");
-  btn.disabled = true; btn.textContent = "Verificando...";
+  btn.disabled = true; btn.textContent = "Entrando...";
   try {
-    GH.salvarRepo($("#in-owner").value, $("#in-repo").value, $("#in-branch").value);
-    GH.salvarToken($("#in-token").value);
-    const nome = await GH.validar();
+    await GH.login($("#in-user").value, $("#in-senha").value);
     mostrarApp();
-    toast("Conectado a " + nome);
+    toast("Bem-vindo!");
   } catch (e) {
-    GH.sair();
-    telaLogin("Falhou: " + e.message + ". Confira o token e as permissões.");
+    telaLogin(e.message);
   }
   return false;
 }
@@ -97,7 +86,7 @@ function mostrarApp() {
       <header class="topo">
         <div id="titulo-secao"></div>
         <div class="topo-dir">
-          <span class="repo-chip">${esc(GH.owner)}/${esc(GH.repo)}</span>
+          <span class="repo-chip">Administração</span>
           <button class="btn-ghost" onclick="sair()">Sair</button>
         </div>
       </header>
@@ -178,14 +167,14 @@ async function viewDashboard() {
 }
 
 /* =============================== FONTES =============================== */
-let FEEDS_OBJ = null, FEEDS_SHA = null;
+let FEEDS_OBJ = null;
 
 async function viewFontes() {
   const alvo = $("#conteudo");
   alvo.innerHTML = carregando("Lendo feeds.json...");
   try {
-    const { texto, sha } = await GH.lerArquivo("feeds.json");
-    FEEDS_OBJ = JSON.parse(texto); FEEDS_SHA = sha;
+    const { texto } = await GH.lerArquivo("feeds.json");
+    FEEDS_OBJ = JSON.parse(texto);
     renderFontes();
   } catch (e) {
     alvo.innerHTML = `<div class="alerta erro">${esc(e.message)}</div>`;
@@ -256,8 +245,7 @@ async function salvarFontes(tambemAtualizar) {
   const texto = JSON.stringify(FEEDS_OBJ, null, 2) + "\n";
   try {
     toast("Salvando feeds.json...");
-    const r = await GH.gravarArquivo("feeds.json", texto, "Painel: atualiza fontes (feeds.json)", FEEDS_SHA);
-    FEEDS_SHA = r.content.sha;
+    await GH.gravarArquivo("feeds.json", texto, "Painel: atualiza fontes (feeds.json)");
     if (tambemAtualizar) { await GH.atualizarAgora(); toast("Salvo. Coleta disparada!"); }
     else toast("Fontes salvas. O site será republicado.");
   } catch (e) { toast("Erro: " + e.message, true); }
@@ -265,15 +253,15 @@ async function salvarFontes(tambemAtualizar) {
 window.salvarFontes = salvarFontes;
 
 /* =============================== IDENTIDADE =========================== */
-let CFG_OBJ = null, CFG_SHA = null;
+let CFG_OBJ = null;
 const CAMINHO_CFG = "jornal/dados/config.js";
 
 async function viewIdentidade() {
   const alvo = $("#conteudo");
   alvo.innerHTML = carregando("Lendo config.js...");
   try {
-    const { texto, sha } = await GH.lerArquivo(CAMINHO_CFG);
-    CFG_OBJ = objDeJs(texto); CFG_SHA = sha;
+    const { texto } = await GH.lerArquivo(CAMINHO_CFG);
+    CFG_OBJ = objDeJs(texto);
     const c = CFG_OBJ, r = c.redes || {}, p = c.paleta || {};
     const campo = (id, rot, val) =>
       `<label>${rot}</label><input id="cf-${id}" value="${esc(val)}">`;
@@ -347,15 +335,14 @@ async function salvarIdentidade() {
     "window.GM_CONFIG = " + JSON.stringify(CFG_OBJ, null, 2) + ";\n";
   try {
     toast("Salvando identidade...");
-    const r = await GH.gravarArquivo(CAMINHO_CFG, texto, "Painel: atualiza identidade/cores", CFG_SHA);
-    CFG_SHA = r.content.sha;
+    await GH.gravarArquivo(CAMINHO_CFG, texto, "Painel: atualiza identidade/cores");
     toast("Identidade salva. O site será republicado.");
   } catch (e) { toast("Erro: " + e.message, true); }
 }
 window.salvarIdentidade = salvarIdentidade;
 
 /* =========================== ATUALIZAÇÃO & MODERAÇÃO =================== */
-let OVR_OBJ = null, OVR_SHA = null;
+let OVR_OBJ = null;
 const CAMINHO_OVR = "jornal/dados/overrides.js";
 
 async function viewAtualizacao() {
@@ -367,9 +354,9 @@ async function viewAtualizacao() {
   try {
     noticias = (await lerNoticias()).noticias || [];
     const f = await GH.lerArquivo(CAMINHO_OVR);
-    OVR_OBJ = objDeJs(f.texto); OVR_SHA = f.sha;
+    OVR_OBJ = objDeJs(f.texto);
     ovr = OVR_OBJ;
-  } catch (e) { OVR_OBJ = ovr; OVR_SHA = null; }
+  } catch (e) { OVR_OBJ = ovr; }
 
   const runHtml = run
     ? `<b>${esc(run.conclusion || run.status)}</b> — ${dataBR(run.run_started_at || run.created_at)}
@@ -430,8 +417,7 @@ async function salvarModeracao() {
     "window.GM_OVERRIDES = " + JSON.stringify(obj, null, 2) + ";\n";
   try {
     toast("Salvando moderação...");
-    const r = await GH.gravarArquivo(CAMINHO_OVR, texto, "Painel: atualiza moderação", OVR_SHA);
-    OVR_SHA = r.content.sha;
+    await GH.gravarArquivo(CAMINHO_OVR, texto, "Painel: atualiza moderação");
     toast("Moderação salva. O site será republicado.");
   } catch (e) { toast("Erro: " + e.message, true); }
 }
@@ -439,7 +425,7 @@ window.salvarModeracao = salvarModeracao;
 
 /* =============================== BOOT ================================= */
 document.addEventListener("DOMContentLoaded", async () => {
-  if (!GH.temToken()) { telaLogin(); return; }
-  try { await GH.validar(); mostrarApp(); }
-  catch (e) { telaLogin("Sessão expirada ou token inválido."); }
+  if (!GH.temSessao()) { telaLogin(); return; }
+  try { await GH.validarSessao(); mostrarApp(); }
+  catch (e) { telaLogin("Sessão expirada. Entre de novo."); }
 });

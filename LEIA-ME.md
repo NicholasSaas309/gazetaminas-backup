@@ -52,6 +52,7 @@ GAZETA MINAS/
 │     ├─ config.js        ← identidade/cores (editável pelo painel)
 │     ├─ overrides.js     ← moderação: ocultar/destacar (editável pelo painel)
 │     └─ imagens/         ← imagens baixadas
+├─ api/                   ← backend do painel (funções Vercel: login/save/...)
 ├─ feeds.json             ← fontes de notícias (edite para trocar/adicionar)
 ├─ atualizar.py           ← coletor de notícias
 ├─ atualizar.bat          ← atalho para atualizar
@@ -61,7 +62,7 @@ GAZETA MINAS/
 
 ## Painel de administração (`/painel/`)
 
-Acesse em `https://<seu-site>/painel/` (ou `http://localhost:8000/painel/` local).
+Acesse em `https://<seu-site>/painel/` e entre com **usuário e senha**.
 É o centro de controle do sistema — **não tem editor de notícia à mão**, porque as
 notícias são automáticas. Ele tem:
 
@@ -71,18 +72,26 @@ notícias são automáticas. Ele tem:
 - **Identidade & Cores:** nome, contatos, redes, texto do rodapé e paleta de cores.
 - **Atualização & Moderação:** botão "Atualizar agora" e destacar/ocultar notícias.
 
-O painel salva as mudanças **direto no GitHub** (e o Vercel republica). Para isso ele
-pede um **token** na primeira vez:
+O login/senha é verificado por um pequeno **backend** (funções em `api/`, rodam no
+Vercel). Os segredos ficam em **variáveis de ambiente** do Vercel — nunca no código:
 
-1. GitHub → *Settings → Developer settings → Personal access tokens →
-   **Fine-grained tokens** → Generate new token*.
-2. **Repository access:** só o repositório `gazetaminas-backup`.
-3. **Permissions:** *Contents* = **Read and write** e *Actions* = **Read and write**.
-4. Defina uma **expiração** e gere. Copie o token e cole na tela de acesso do painel.
+| Variável | Obrigatória | O que é |
+|---|---|---|
+| `ADMIN_PASSWORD` | ✅ | senha do painel |
+| `GITHUB_TOKEN` | ✅ | fine-grained PAT (só este repo) com *Contents: RW* e *Actions: RW* |
+| `ADMIN_USER` | — | usuário (padrão `admin`) |
+| `SESSION_SECRET` | — | chave aleatória p/ assinar a sessão (recomendado) |
+| `GITHUB_OWNER`/`GITHUB_REPO`/`GITHUB_BRANCH` | — | padrão `NicholasSaas309`/`gazetaminas-backup`/`main` |
 
-> O token fica **só no seu navegador** (localStorage), nunca é versionado. A página do
-> painel é pública, mas **sem o token ninguém faz nada**. Trate o token como senha:
-> use expiração e revogue se vazar.
+Onde configurar: **Vercel → projeto → Settings → Environment Variables** (depois
+*Redeploy*). O `GITHUB_TOKEN` você gera em GitHub → *Settings → Developer settings →
+Fine-grained tokens* e cola só no Vercel — você nunca mais mexe nele; no painel usa só
+login e senha.
+
+> O token do GitHub fica **no servidor** (variável secreta), não no navegador nem no
+> código. A sessão do painel expira em 12h. Como o painel só funciona com o backend do
+> Vercel, ele **não** opera abrindo o arquivo local direto — use o site publicado
+> (ou `vercel dev`).
 
 ## Personalizar (sem o painel)
 
