@@ -8,7 +8,7 @@ window.GM_DADOS = {
   "Brasil de Fato"
  ],
  "credito_fonte": "Agência Brasil • ONU News • Agência Pública • Brasil de Fato",
- "atualizado_em": "2026-12-08T00:06:46.657279+00:00",
+ "atualizado_em": "2026-12-08T11:24:48.232638+00:00",
  "editorias": [
   "Política",
   "Economia",
@@ -23,6 +23,238 @@ window.GM_DADOS = {
   "Geral"
  ],
  "noticias": [
+  {
+   "id": "rio-suspeito-de-matar-professor-e-lutador-de-jiu-jitsu-se-apresenta",
+   "titulo": "Rio: suspeito da morte de professor e lutador de jiu-jítsu se entrega",
+   "resumo": "O suspeito da morte do lutador de jiu-jítsu e professor de Educação Física Diego Henrique Fontes de Souza Silva apresentou-se à Polícia Civil de Niterói nessa segunda-feira (7). Diego foi morto no último sábado (5), no bairro Engenho do...",
+   "corpo_html": "<p><strong>O suspeito da morte do lutador de jiu-jítsu e professor de Educação Física Diego Henrique Fontes de Souza Silva apresentou-se à Polícia Civil de Niterói nessa segunda-feira (7). </strong></p>\n\n<p>Diego foi morto no último sábado (5), no bairro Engenho do Mato, em Niterói, região metropolitana do Rio. Ao perceber o avanço das investigações, André Luis Ferreira da Costa apresentou-se à polícia.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/policia-civil-prende-lider-de-milicia-no-rio-de-janeiro\" target=\"_blank\" rel=\"noopener nofollow\">Polícia Civil prende líder de milícia no Rio de Janeiro.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-11/policia-do-rio-prende-mais-dois-envolvidos-em-agressoes-professor\" target=\"_blank\" rel=\"noopener nofollow\">Polícia do Rio prende mais dois envolvidos em agressões a professor.</a></li></ul>De acordo com as investigações, o crime teria sido motivado por ciúmes. A vítima desconfiava de um possível relacionamento amoroso entre sua companheira e o autor, do crime, André Luis, que lecionavam na mesma instituição de ensino.</p>\n\n<p>No dia do crime, Diego foi até a residência de André Luis para questioná-lo sobre mensagens trocadas com sua mulher.</p>\n\n<p>Durante a conversa ocorreu um desentendimento entre os dois e André, de posse de um revólver, atirou em Diego, que morreu na hora. André fugiu. Desde o dia do crime, policiais civis tentavam localizar o autor dos disparos.</p>\n\n<p>Nessa segunda-feira (7), André Luis, já sabendo que estava sendo procurado, apresentou-se à delegacia, quando teve a prisão preventiva decretada pela Justiça, a pedido da Polícia Civil.</p>",
+   "imagem": "dados/imagens/rio-suspeito-de-matar-professor-e-lutador-de-jiu-jitsu-se-apresenta.jpg",
+   "autor": "Douglas Corrêa - Repórter da Agência Brasil",
+   "data_iso": "2026-12-08T07:39:00-03:00",
+   "editoria": "Geral",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/rio-suspeito-de-matar-professor-e-lutador-de-jiu-jitsu-se-apresenta",
+   "tags": [
+    "Rio de Janeiro",
+    "Niterói",
+    "Jiu-jitsu",
+    "morte"
+   ]
+  },
+  {
+   "id": "filme-reflete-sobre-violencia-estatal-no-brasil",
+   "titulo": "Filme reflete sobre violência estatal no Brasil",
+   "resumo": "Luta e memória são temas que atravessam a história de três mulheres em diferentes épocas e circunstâncias. Elas são as personagens do filme Sobre Memória e Esquecimento, de Ricardo Martensen, que estreia na quinta-feira (10) nos cinemas...",
+   "corpo_html": "<p><strong>Luta e memória são temas que atravessam a história de três mulheres em diferentes épocas e circunstâncias. Elas são as personagens do filme <a href=\"https://www.youtube.com/watch?v=X9TQPvgLxt0\" target=\"_blank\" rel=\"noopener nofollow\"><em>Sobre Memória e Esquecimento</em></a>, de Ricardo Martensen, que estreia na quinta-feira (10) nos cinemas comerciais do país.<br>\n </strong><br>\nO longa-metragem acompanha Zodja Pereira e Vilma Tereza Padilha, duas mulheres que perderam os pais durante a <a href=\"https://agenciabrasil.ebc.com.br/tags/ditadura-militar\" target=\"_blank\" rel=\"noopener nofollow\">ditadura militar </a>e que agora lutam por reconhecimento e reparação.</p>\n\n<p>Zodja é filha de Hiram de Lima Pereira, jornalista, ator, deputado federal e dirigente do Partido Comunista Brasileiro (PCB) e que desapareceu em 15 de janeiro de 1975.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/ditadura-caminhos-da-reportagem-mostra-esforcos-para-manter-arquivos\" target=\"_blank\" rel=\"noopener nofollow\">Ditadura: Caminhos da Reportagem mostra esforços para manter arquivos.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/familias-de-16-vitimas-da-ditadura-recebem-certidao-corrigida-no-df\" target=\"_blank\" rel=\"noopener nofollow\">Famílias de 16 vítimas da ditadura recebem certidão corrigida no DF.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2015-05/maes-de-maio-ato-lembra-assassinatos-de-mais-de-500-pessoas-em-sao\" target=\"_blank\" rel=\"noopener nofollow\">Mães de Maio: ato lembra assassinatos de mais de 500 pessoas em São Paulo.</a></li></ul>Vilma tinha 11 anos quando o pai, José Padilha Aguilar, caminhoneiro, saiu de casa para comprar peças para o veículo em 1972 e nunca voltou. </p>\n\n<p>As duas buscam respostas nas ossadas da Vala de Perus, um buraco clandestino aberto na ditadura militar e descoberto em setembro de 1990. O local reunia 1.049 sacos com ossadas humanas sem identificação. </p>\n\nMães de Maio\n\n<p>No documentário, as histórias de Zodja e Vilma se encontram com a de Débora Maria da Silva, mãe que transformou a dor individual em luta coletiva.</p>\n\n<p><strong>O filho de Débora, Edson, foi uma das centenas de vítimas dos crimes de maio de 2006, quando uma reação violenta de policiais e grupos de extermínio a ataques do Primeiro Comando da Capital (PCC) causou a morte de 564 pessoas. A partir de sua experiência, Débora fundou o grupo <a href=\"https://agenciabrasil.ebc.com.br/tags/maes-de-maio\" target=\"_blank\" rel=\"noopener nofollow\">Mães de Maio</a>.</strong></p>\n\n<p>Ao aproximar as histórias, o diretor premiado Ricardo Mertensen faz um retrato da violência de Estado e reflete sobre como diferentes gerações ainda se encontram na luta por reconhecimento, justiça e direito.</p>\n\n<p><em>Sobre Memória e Esquecimento</em> teve sua estreia internacional em novembro, na sessão Frontlight do IDFA, em Amsterdã, um dos mais importantes festivais dedicados ao cinema documental. </p>",
+   "imagem": "dados/imagens/filme-reflete-sobre-violencia-estatal-no-brasil.jpg",
+   "autor": "Iara Balduino - Repórter da Agência Brasil",
+   "data_iso": "2026-12-08T07:14:00-03:00",
+   "editoria": "Cultura",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/filme-reflete-sobre-violencia-estatal-no-brasil",
+   "tags": [
+    "Ditadura Militar",
+    "Mães de Maio",
+    "estado"
+   ]
+  },
+  {
+   "id": "apos-privatizacao-queixas-contra-a-sabesp-disparam-247-e-empresa-vai-ao-topo-de-reclamacoe",
+   "titulo": "Após privatização, queixas contra a Sabesp disparam 247% e empresa se aproxima do topo de reclamações em SP",
+   "resumo": "A privatização da Companhia de Saneamento Básico do Estado de São Paulo (Sabesp), concluída em julho de 2024 pela gestão do governador Tarcísio de Freitas (Republicanos), provocou uma disparada sem precedentes nas queixas de consumidores...",
+   "corpo_html": "A privatização da Companhia de Saneamento Básico do Estado de São Paulo (Sabesp), concluída em julho de 2024 pela gestão do governador Tarcísio de Freitas (Republicanos), provocou uma disparada sem precedentes nas queixas de consumidores em todo o território paulista. Levantamentos oficiais dos órgãos de defesa do consumidor, da agência reguladora estadual e de plataformas […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/08/apos-privatizacao-queixas-contra-a-sabesp-disparam-247-e-empresa-vai-ao-topo-de-reclamacoes-em-sp/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Kaique Dalapola",
+   "data_iso": "2026-12-08T09:00:00+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/08/apos-privatizacao-queixas-contra-a-sabesp-disparam-247-e-empresa-vai-ao-topo-de-reclamacoes-em-sp/",
+   "tags": [
+    "Geral",
+    "aumento de multas trabalhistas",
+    "aumento de queixas",
+    "aumento de reclamações",
+    "aumento de reclamações em 2026",
+    "aumento de tarifas"
+   ]
+  },
+  {
+   "id": "impeachment-stf-pedidos-repetem-textos-que-circulam-ha-uma-decada",
+   "titulo": "Pedidos de impeachment contra ministros do STF repetem textos que circulam há uma década",
+   "resumo": "Textos prontos, argumentos genéricos e acusações que, em alguns casos, não têm relação direta entre os fatos e a conduta atribuída ao ministro. Dos 135 pedidos de impeachment contra integrantes do Supremo Tribunal Federal (STF) que seguem...",
+   "corpo_html": "<p>Textos prontos, argumentos genéricos e acusações que, em alguns casos, não têm relação direta entre os fatos e a conduta atribuída ao ministro. Dos 135 pedidos de impeachment contra integrantes do Supremo Tribunal Federal (STF) que seguem aguardando decisão no Senado, quase metade deles, 60 (44%), reaproveitam trechos de outras solicitações, segundo levantamento inédito feito pela <strong>Agência Pública</strong>.</p>\n\n<p>Em 18 desses 60, o texto repetido vem de pedidos assinados por outras pessoas; nos demais, o autor ou seu advogado reaproveitaram um texto que já tinha usado para o novo pedido.</p>\n\n<p>Parte dessas formulações circula desde 2016 e foi incorporada a petições assinadas por diferentes autores, entre cidadãos, advogados e parlamentares.</p>\n\n<p>Embora os episódios citados mudem de um pedido para outro, algumas acusações permanecem: ministros teriam agido com parcialidade ou negligenciado os deveres do cargo. Com frequência, as petições recorrem aos itens 2 e 4 do artigo 39 da <a href=\"https://www2.camara.leg.br/legin/fed/lei/1950-1959/lei-1079-10-abril-1950-363423-normaatualizada-pl.html\" target=\"_blank\" rel=\"noopener nofollow\">Lei n.º 1.079/1950</a>, que tratam, respectivamente, do ministro que julga uma causa em que é suspeito e daquele que é “patentemente desidioso” no cumprimento dos deveres do cargo.</p>\n\nMetodologia\n<p>O levantamento da <strong>Pública</strong> examinou 205 pedidos de impeachment contra ministros do <a href=\"https://apublica.org/2026/12/stf-julga-lei-da-dosimetria-em-meio-a-alertas-sobre-influencia-politica/\" target=\"_blank\" rel=\"noopener nofollow\">STF</a> apresentados ao Senado entre abril de 2016 e 30 de setembro de 2026. A pesquisa usou dados abertos do Senado, consultados em 14 de outubro.</p>\n\n<p>Para identificar textos reaproveitados, um programa de computador comparou os pedidos entre si, dois a dois, em 20.910 comparações. Em 545 delas, encontrou trechos possivelmente reaproveitados. A reportagem conferiu nos documentos originais as 88 comparações com indícios mais fortes e descartou trechos que apenas reproduziam leis ou decisões judiciais. Como as demais comparações não foram lidas, os casos confirmados representam um mínimo, tanto entre os pedidos sem decisão quanto no conjunto pesquisado. Veja <a href=\"https://github.com/thayslavor/stf-impeachment-reuso-de-texto\" target=\"_blank\" rel=\"noopener nofollow\">aqui</a> o código usado na apuração.</p>\n\n<strong>PL lidera entre parlamentares que assinam pedidos reaproveitados</strong>\n\n<p>Segundo o levantamento da Pública, 31 dos 81 senadores que vão compor a casa a partir de fevereiro de 2027 assinam pelo menos um dos 135 pedidos que seguem sem decisão no Senado.</p>\n\n<p>Assinar essas ações é uma forma de “produzir uma narrativa, um aceno para apoiadores”, é como analisa o cientista político e pesquisador do Instituto Nacional de Ciência e Tecnologia em Democracia Digital (INCT.DD), Eduardo Grizenti. Ele pondera que é difícil medir o retorno eleitoral, mas avalia que a estratégia se explica pela posição da opinião pública em relação ao Judiciário, sobretudo pelo antagonismo de apoiadores da extrema-direita ao ministro Alexandre de Moraes. “A insistência em protocolar pedidos de impedimentos me parece mais uma estratégia discursiva, embora através de um instrumento institucional”, diz.</p>\n\n<p>O Partido Liberal (PL) é a sigla com mais parlamentares que assinam pedidos de impeachment de ministros do STF com trechos reaproveitados. Entre os 41 deputados e senadores que ainda exercem mandato e aparecem nesse grupo, 18 são filiados à legenda. Dos 13 eleitos para a próxima legislatura, nove também são do partido. A presença se repete no Senado: dos 22 senadores com mandato em 2027 que assinam pedidos com reaproveitamento textual identificado, 11 são do PL.</p>\n\n<p>Um exemplo é o <a href=\"https://www25.senado.leg.br/web/atividade/materias/-/materia/166991\" target=\"_blank\" rel=\"noopener nofollow\">pedido</a> assinado em agosto de 2024 pelo deputado Bibo Nunes (PL-RS) contra Moraes, ainda sem decisão no Senado. A peça combina trechos das duas petições detalhadas mais adiante: a de 2016 contra Dias Toffoli e a de 2020 contra Moraes. Bibo Nunes foi reeleito deputado federal em outubro.</p>\n\n<p>Dos parlamentares do PL que mais assinam pedidos parados com texto reaproveitado, o campeão é o senador Magno Malta (PL-ES), com seis.</p>\n\n<p>A força da bancada também pesa na disputa pelo comando da Casa. O partido deve iniciar a próxima legislatura com 29 das 81 cadeiras do Senado. Em outubro, o presidente nacional da sigla, Valdemar Costa Neto, indicou o senador Rogério Marinho (PL-RN) como nome do partido para a presidência do Senado em 2027. A legenda formalizou a candidatura de Marinho na quarta-feira, 4 de novembro. A eleição está prevista para fevereiro de 2027, e o atual presidente, Davi Alcolumbre (União Brasil-AP), também articula a permanência no cargo.</p>\n\n<strong>Presidência do Senado será chave para avanço das ações contra STF</strong>\n\n<p>A Constituição dá ao Senado a competência exclusiva para processar e julgar ministros do STF por crimes de responsabilidade. O primeiro filtro, porém, fica com o presidente da casa, que analisa os pedidos sem prazo para decidir e sem que a análise passe a outro órgão se ele não se manifestar. Na prática, as denúncias podem ficar paradas indefinidamente. É o que mostram os 135 pedidos que seguem sem decisão hoje no Senado, os mais antigos foram protocolados em março de 2021 e, mais de cinco anos depois, continuam sem resposta.</p>\n\n<p>Essa prerrogativa é o ponto central do <a href=\"https://www25.senado.leg.br/web/atividade/materias/-/materia/175817\" target=\"_blank\" rel=\"noopener nofollow\">Projeto de Resolução do Senado (PRS) 54/2026</a>, apresentado por Marinho. A proposta fixa o prazo de 30 dias úteis para que o presidente da Casa receba ou rejeite a denúncia, e a rejeição precisa ser fundamentada. Se o prazo passar sem despacho, a decisão vai para a Mesa Diretora, que tem outros 30 dias úteis. Se a Mesa também não decidir, a assinatura de 49 senadores, três quintos da Casa, basta para que a denúncia seja considerada recebida.</p>\n\n<p>Marinho, porém, não integra o grupo de signatários de pedidos com reaproveitamento textual nesta análise. Ele assina um <a href=\"https://www25.senado.leg.br/web/atividade/materias/-/materia/160145\" target=\"_blank\" rel=\"noopener nofollow\">pedido</a> contra o ministro aposentado Luís Roberto Barroso, em julho de 2023 e ainda sem despacho, no qual a comparação não identificou reaproveitamento de texto.</p>\n\n<p>O debate ocorre sob uma decisão do próprio Supremo. Desde dezembro de 2025, uma liminar do ministro Gilmar Mendes exige o voto de 54 senadores, dois terços da Casa, para admitir uma denúncia contra integrante da Corte e proíbe acusações baseadas apenas no conteúdo de decisões judiciais. A decisão ainda aguarda o referendo do plenário do STF.</p>\n\n<p>Diante deste cenário, Grizenti projeta que para 2027, o que vai pesar é menos o número de signatários e mais quem irá ocupar a Presidência do Senado. “Ter vários senadores que escreveram pedidos de impeachment de ministros do STF por si só não afeta o balanço institucional entre esses dois poderes”, afirma. Ele lembra, porém, que mesmo sem chegar ao afastamento de um ministro, “apenas a abertura do processo já paralisaria vários outros processos”. Com a reeleição de Lula, avalia, o PL perde margem de manobra e tende a usar a pauta do impeachment mais para construir narrativas do que para abrir uma disputa com o Supremo.</p>\n\n<p>O ritmo dos protocolos de impeachment tende a seguir episódios de maior visibilidade na cena política. Entre 2016 e 2024, o volume anual manteve-se em patamares moderados, com elevações pontuais em 2019 (21 pedidos) e em 2021 (26 registros), momentos em que a abertura do inquérito das fake news e a prisão do então deputado Daniel Silveira passaram a constar na argumentação das peças.</p>\n\n<p>A série histórica, contudo, aponta para uma aceleração no biênio mais recente. Foram 31 representações em 2025, ano em que surgiram menções à repercussão de sanções estrangeiras direcionadas a Alexandre de Moraes, e um ápice de 49 pedidos até setembro de 2026, período acompanhado por citações a desdobramentos ligados ao Banco Master. A curva sugere que, embora a base jurídica das petições preserve formulações padronizadas, fatos de grande repercussão pública funcionam como um estímulo para impulsionar novas iniciativas no Senado.</p>\n\n<p>A nova Mesa Diretora do Senado será eleita em fevereiro de 2027. Até lá, o projeto de Marinho aguarda despacho, a liminar de Gilmar Mendes espera o julgamento do plenário do STF e os 135 pedidos seguem sem decisão.</p>\n\n<strong>Uma década de circulação de textos</strong>\n\n<p>O registro mais antigo de reaproveitamento de textos em pedidos de impeachment contra ministros do Supremo identificado pela reportagem data de abril de 2016. Ele foi <a href=\"https://www25.senado.leg.br/web/atividade/materias/-/materia/126230\" target=\"_blank\" rel=\"noopener nofollow\">apresentado</a> pelo advogado Marco Vinícius Pereira de Carvalho contra o ministro Dias Toffoli.</p>\n\n<p>Formulações dessa petição inicial reaparecem em outras 20 representações protocoladas até dez anos depois, dirigidas a dez ministros diferentes e ao tribunal como um todo. Em 16 delas, as assinaturas partem de novos signatários, entre deputados, senadores, cidadãos e uma entidade associativa. Do conjunto desses 20 procedimentos, 11 continuam sem decisão formal no Senado.</p>\n\n<p>A repetição não se limita a fórmulas genéricas de contestação ao tribunal. Em um dos casos identificados pelo levantamento, parágrafos inteiros da representação de 2016 contra Toffoli reaparecem, quatro anos depois, em um <a href=\"https://www25.senado.leg.br/web/atividade/materias/-/materia/142160\" target=\"_blank\" rel=\"noopener nofollow\">pedido</a> contra o ministro Alexandre de Moraes, subscrito pelos então deputados federais Bia Kicis, Carlos Jordy, Filipe Barros e Júnio Amaral, todos filiados à época ao PSL. O pedido de 2016 acusava Toffoli de suspeição por ter julgado processos do Banco Mercantil do Brasil, do qual era devedor. O de 2020 contestava a condução, por Moraes, do inquérito das fake news, aberto pelo próprio STF em 2019. Embora o ministro e os fatos fossem outros, a estrutura central da argumentação permaneceu a mesma.</p>\n\n<p>Entre as formulações genéricas presentes na peça de 2016, destaca-se um parágrafo que qualifica o pedido de impeachment como “algo salutar para o fortalecimento do Poder Judiciário” e sustenta que a denúncia causaria “enorme constrangimento” aos colegas do ministro acusado. O trecho não individualiza condutas nem apresenta fatos concretos; em várias versões posteriores, a única alteração foi a substituição do nome da autoridade alvo do impeachment.</p>\n\n<p>A linha do tempo abaixo acompanha um desses trechos ao longo dos pedidos.</p>\n\n<p>As passagens “reaproveitadas” trazem também uma interpretação particular sobre o papel do Senado perante o Judiciário. Um dos trechos sustenta a necessidade de a Casa exercer “efetivo controle político” sobre a Corte, antecipando que a medida poderia ser uma interferência entre Poderes independentes.</p>\n\n<p>Outra passagem apela à vergonha nacional e apresenta a destituição de ministros do Supremo como a única via para “limparmos o Brasil”, formulação que se repete praticamente intacta em pelo menos sete pedidos entre 2016 e 2021. No parágrafo que se segue ao do “controle político”, porém, houve uma adaptação: a menção original a processos do Banco Mercantil do Brasil relatados por Toffoli deu lugar a uma referência ampla às condutas previstas no artigo 39 da Lei do Impeachment.</p>\n\n<p>A reconstituição dos documentos revela como políticos hoje eleitos já atuaram em pedidos de impeachment antes de chegarem ao Congresso. Em 2018, Carvalho assinou uma <a href=\"https://www25.senado.leg.br/web/atividade/materias/-/materia/133950\" target=\"_blank\" rel=\"noopener nofollow\">petição conjunta</a> contra o ministro Dias Toffoli com Bia Kicis e Caroline De Toni, que à época atuavam na advocacia privada. Elas foram eleitas para o Senado em 2026. Dois anos depois, trechos dessas formulações reapareceram no pedido contra Moraes encabeçado por Kicis, já no mandato de deputada federal. Passagens dessa peça de 2020, por sua vez, acabaram sendo reproduzidas em outras seis representações posteriores subscritas por diferentes autores.</p>\n\n<p>Os deputados federais Bia Kicis (PL-DF), Caroline De Toni (PL-SC), Carlos Jordy (PL-RJ), Filipe Barros (PL-PR) e Júnio Amaral (PL-MG) na segunda-feira (9), foram procurados pela <strong>Pública</strong> com perguntas sobre a elaboração dos pedidos e a origem dos trechos repetidos. Mas até a publicação desta reportagem, nenhum deles respondeu. </p>\n\n<strong>Quando a crítica à decisão vira acusação contra o ministro</strong>\n\n<p>Nas petições que circulam de mão em mão, dois termos técnicos da Lei do Impeachment (<a href=\"https://www2.camara.leg.br/legin/fed/lei/1950-1959/lei-1079-10-abril-1950-363423-normaatualizada-pl.html\" target=\"_blank\" rel=\"noopener nofollow\">Lei nº 1.079/1950</a>) aparecem de forma recorrente: a suspeição (quando o magistrado teria interesse próprio ou lado na causa) e a desídia (quando ele é acusado de agir com negligência grave no cumprimento dos deveres do cargo). Os episódios mudam de um pedido para outro, mas essas duas acusações se mantêm.</p>\n\n<p>Para Fernanda Lage, docente da Faculdade de Direito da Universidade de Brasília (UnB) e pesquisadora associada ao Instituto Nacional de Ciência e Tecnologia em Democracia Digital (INCT.DD), a questão é saber quando o descontentamento com um julgamento passa a ser tratado como crime de responsabilidade. Acusar um magistrado de parcialidade exige fatos e provas concretas; apontar negligência exige demonstrar descuido evidente com os deveres do cargo. Nenhum dos dois conceitos se confunde com o descontentamento com um voto de um ministro na Corte. “O dado interessante da reportagem é justamente a aparente permanência da acusação diante da alteração dos fatos”, afirma a especialista.</p>\n\n<p>Quando a mesma categoria jurídica é usada para situações diferentes, diz Lage, é preciso investigar se ela ainda aponta uma conduta prevista em lei ou se virou instrumento genérico de deslegitimação. Isso não significa que o tribunal deva estar protegido de cobranças, o Supremo precisa estar sujeito ao escrutínio da sociedade, à transparência e a mecanismos formais de controle. Mas fiscalizar atos concretos é diferente de tentar enquadrar um magistrado pelo mérito do seu julgamento. “A independência judicial é uma garantia institucional da sociedade, e não um privilégio pessoal dos ministros”, ressalta.</p>\n\n<p>O levantamento também mostra que a distribuição dessas iniciativas não é homogênea: os ministros associados aos episódios de maior tensão institucional são alvo de mais pedidos.</p>\n\n<p>Essa concentração recai com especial intensidade sobre o ministro Alexandre de Moraes, alvo de 55% dos pedidos de impeachment parados no Senado. Relator dos inquéritos que levaram à prisão de Jair Bolsonaro e outros condenados pela tentativa de golpe de Estado, Moraes é apontado em 74 dos 135 pedidos em aberto na Casa, e figura como o único denunciado em 67 deles. Entre os pedidos parados que têm texto reaproveitado, Moraes é alvo de pouco mais da metade (31 de 60), muito à frente de qualquer outro ministro.</p>\n\n<p>Para Grizenti, a concentração reflete a polarização em torno do ministro. Moraes passou a ser tratado como inimigo por líderes e apoiadores da extrema-direita desde o inquérito das fake news, e como ídolo por parte da esquerda depois do 8 de janeiro de 2023. Com o caso Banco Master, diz Grizenti, essa lógica chegou a outros integrantes da Corte, como André Mendonça, visto como herói por um lado e vilão pelo outro. “Se antes um grupo tinha o seu vilão na Corte e outro grupo o seu herói na figura de um mesmo ministro, agora a radicalização política adentra ainda a corte”.</p>\n\n<p>A distância de Moraes para os demais integrantes da Corte é grande. O ministro aposentado Luís Roberto Barroso aparece em segundo lugar, com 20 petições, seguido por Dias Toffoli e Gilmar Mendes, com 16 cada. Nomes recém-chegados, como Flávio Dino, já são alvo de pedidos — ele é citado em 9.</p>\n\n<p>“Quando encontramos argumentos praticamente idênticos sendo utilizados durante uma década por cidadãos, advogados e parlamentares, podemos estar diante da formação de um repertório compartilhado de contestação ao Supremo”, analisa a professora da UnB.</p>\n\n<p>Já Grizenti vê também uma razão prática para a repetição. Segundo ele, os argumentos jurídicos se repetem porque a intenção é produzir os pedidos de forma mais rápida, e o objetivo maior é criar o fato político de que “existem x pedidos de impeachment parados” e, assim, pressionar o presidente do Senado.</p>\n\n<p>O acúmulo de pedidos sem desfecho também pesa sobre o tribunal. Lage descreve o excesso de petições, somado à demora do Senado em analisá-las, como uma “anomalia institucional”: “o propósito é fazer com que o magistrado tenha medo de decidir de forma livre de pressões externas”.</p>",
+   "imagem": "dados/imagens/impeachment-stf-pedidos-repetem-textos-que-circulam-ha-uma-decada.jpg",
+   "autor": "Thays Lavor",
+   "data_iso": "2026-12-08T07:00:00+00:00",
+   "editoria": "Geral",
+   "fonte": "Agência Pública",
+   "fonte_url": "https://apublica.org/2026/12/impeachment-stf-pedidos-repetem-textos-que-circulam-ha-uma-decada/",
+   "tags": [
+    "Português",
+    "Alexandre de Moraes",
+    "impeachment",
+    "Justiça",
+    "política",
+    "STF"
+   ]
+  },
+  {
+   "id": "declaracao-de-zelenky-mostra-prestigio-de-lula-mas-brasil-nao-tem-muito-o-que-contribuir-d",
+   "titulo": "‘Declaração de Zelenky mostra prestígio de Lula, mas Brasil não tem muito o que contribuir’, diz analista geopolítico",
+   "resumo": "O presidente da Ucrânia, Volodymyr Zelensky, disse que aceitaria se reunir com o presidente da Rússia, Vladimir Putin, caso o presidente brasileiro, Luiz Inácio Lula da Silva (PT), organizasse esse encontro. A declaração foi dada em...",
+   "corpo_html": "O presidente da Ucrânia, Volodymyr Zelensky, disse que aceitaria se reunir com o presidente da Rússia, Vladimir Putin, caso o presidente brasileiro, Luiz Inácio Lula da Silva (PT), organizasse esse encontro. A declaração foi dada em entrevista ao Fantástico, da Rede Globo, neste domingo (6). O analista geopolítico Marco Fernandes, correspondente do Brasil de Fato […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/07/declaracao-de-zelenky-mostra-prestigio-de-lula-mas-brasil-nao-tem-muito-o-que-contribuir-diz-analista-geopolitico/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Larissa Bohrer",
+   "data_iso": "2026-12-08T01:05:10+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/07/declaracao-de-zelenky-mostra-prestigio-de-lula-mas-brasil-nao-tem-muito-o-que-contribuir-diz-analista-geopolitico/",
+   "tags": [
+    "Internacional",
+    "análise internacional",
+    "análise política",
+    "apoio internacional",
+    "ataques russos",
+    "brasil"
+   ]
+  },
+  {
+   "id": "privatizacoes-e-cortes-de-nunes-agravam-efeitos-da-emergencia-climatica-em-sp-afirma-silvi",
+   "titulo": "Privatizações e cortes de Nunes agravam efeitos da emergência climática em SP, afirma Silvia Ferraro",
+   "resumo": "A forte ventania que atingiu algumas regiões do estado de São Paulo desde o final do domingo (6) deixou mais de 760 mil imóveis sem luz na capital paulista e Região Metropolitana. Segundo a própria Enel, em Ribeirão Pires, por exemplo, a...",
+   "corpo_html": "A forte ventania que atingiu algumas regiões do estado de São Paulo desde o final do domingo (6) deixou mais de 760 mil imóveis sem luz na capital paulista e Região Metropolitana. Segundo a própria Enel, em Ribeirão Pires, por exemplo, a cidade inteira ficou sem energia. Em entrevista ao Conexão BdF, da Rádio Brasil […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/07/privatizacoes-e-cortes-de-nunes-agravam-efeitos-da-emergencia-climatica-em-sp-afirma-silvia-ferraro/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Larissa Bohrer",
+   "data_iso": "2026-12-08T00:54:40+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/07/privatizacoes-e-cortes-de-nunes-agravam-efeitos-da-emergencia-climatica-em-sp-afirma-silvia-ferraro/",
+   "tags": [
+    "Rádio Brasil de Fato",
+    "760 mil imóveis sem luz",
+    "adaptação climática",
+    "bem-estar da população",
+    "chuva em dezembro",
+    "clima extremo"
+   ]
+  },
+  {
+   "id": "com-103-mil-tendas-alagadas-por-temporal-onu-alerta-para-risco-de-mortes-por-hipotermia-em",
+   "titulo": "Com 103 mil tendas alagadas por temporal, ONU alerta para risco de mortes por hipotermia em Gaza",
+   "resumo": "Chuvas torrenciais e ventos fortes atingiram a Faixa de Gaza na última semana e inundaram cerca de 103,6 mil tendas usadas como abrigo por palestinos deslocados pela ofensiva israelense. Mais de 220 mil pessoas foram afetadas, segundo...",
+   "corpo_html": "Chuvas torrenciais e ventos fortes atingiram a Faixa de Gaza na última semana e inundaram cerca de 103,6 mil tendas usadas como abrigo por palestinos deslocados pela ofensiva israelense. Mais de 220 mil pessoas foram afetadas, segundo autoridades locais citadas pela agência Reuters nesta segunda-feira (7). Mais de mil locais de acolhimento de deslocados foram […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/07/com-103-mil-tendas-alagadas-por-temporal-onu-alerta-para-risco-de-mortes-por-hipotermia-em-gaza/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-08T00:47:28+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/07/com-103-mil-tendas-alagadas-por-temporal-onu-alerta-para-risco-de-mortes-por-hipotermia-em-gaza/",
+   "tags": [
+    "Internacional",
+    "ajuda humanitária",
+    "crise humanitária",
+    "faixa de gaza",
+    "israel",
+    "palestina"
+   ]
+  },
+  {
+   "id": "com-taxacao-de-bancos-e-big-techs-lula-cumpre-compromisso-de-preservar-salario-minimo-e-sa",
+   "titulo": "Com taxação de bancos e big techs, Lula cumpre compromisso de preservar salário mínimo e saúde, avalia cientista político",
+   "resumo": "A segunda etapa do ajuste fiscal foi apresentada pelo governo federal nesta segunda-feira (7), e entre as medidas estão o corte de 30% nas emendas parlamentares em caso de crescimento da dívida pública, o aumento da tributação sobre o...",
+   "corpo_html": "A segunda etapa do ajuste fiscal foi apresentada pelo governo federal nesta segunda-feira (7), e entre as medidas estão o corte de 30% nas emendas parlamentares em caso de crescimento da dívida pública, o aumento da tributação sobre o lucro dos bancos e a criação de uma contribuição sobre as grandes empresas de tecnologia, as […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/07/com-taxacao-de-bancos-e-big-techs-lula-cumpre-compromisso-de-preservar-salario-minimo-e-saude-avalia-cientista-politico/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Larissa Bohrer",
+   "data_iso": "2026-12-08T00:35:10+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/07/com-taxacao-de-bancos-e-big-techs-lula-cumpre-compromisso-de-preservar-salario-minimo-e-saude-avalia-cientista-politico/",
+   "tags": [
+    "Rádio Brasil de Fato",
+    "ajuste fiscal",
+    "análise política",
+    "aumento receita",
+    "Banco Central independente",
+    "big techs"
+   ]
+  },
+  {
+   "id": "custo-de-vida-e-xenofobia-fazem-com-que-alianca-da-direita-e-extrema-direita-prospere-na-e",
+   "titulo": "Custo de vida e xenofobia fazem com que aliança da direita e extrema direita prospere na Espanha",
+   "resumo": "Ana Carolina Marson aponta que custo de vida e xenofobia foram determinantes para escolha dos eleitores espanhóis Fonte",
+   "corpo_html": "Ana Carolina Marson aponta que custo de vida e xenofobia foram determinantes para escolha dos eleitores espanhóis\n<p><a href=\"https://www.brasildefato.com.br/podcast/brasil-de-fato-entrevista/2026/12/07/custo-de-vida-e-xenofobia-fazem-com-que-alianca-da-direita-e-extrema-direita-prospere-na-espanha/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "BdF Entrevista",
+   "data_iso": "2026-12-08T00:24:12+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/podcast/brasil-de-fato-entrevista/2026/12/07/custo-de-vida-e-xenofobia-fazem-com-que-alianca-da-direita-e-extrema-direita-prospere-na-espanha/",
+   "tags": [
+    "Alberto Feijóo",
+    "aliança PP-Vox",
+    "Ana Carolina Marson",
+    "análise política Espanha",
+    "austeridade fiscal Vox",
+    "chefe de Estado Espanha"
+   ]
+  },
+  {
+   "id": "casaroes-onde-viveram-portinari-e-barao-de-maua-desabam-no-rio",
+   "titulo": "Casarões onde viveram Portinari e Barão de Mauá desabam no Rio",
+   "resumo": "Dois casarões históricos desabaram no Rio de Janeiro. O mais recente ocorreu na madrugada deste domingo (6). O casarão onde morou o pintor Cândido Portinari desabou parcialmente na rua Cosme Velho, na zona sul da cidade. O primeiro...",
+   "corpo_html": "<p><strong>Dois casarões históricos desabaram no Rio de Janeiro. O mais recente ocorreu na madrugada deste domingo (6). O casarão onde morou o pintor Cândido Portinari desabou parcialmente na rua Cosme Velho, na zona sul da cidade. O primeiro desabamento foi da casa onde morou o Barão de Mauá, em Santa Teresa, região central da cidade, ocorrido na última sexta-feira (4).</strong></p>\n\n<p>A Defesa Civil interditou o imóvel onde viveu Portinari após o desabamento parcial. O local já havia sido desapropriado o casarão e será incluído em um leilão pelo programa Reviver Patrimônio, da prefeitura do Rio. No Casarão do Barão, equipes da defesa civil municipal e da Secretaria Municipal de Conservação vistoriaram a estrutura e isolaram o entorno. A fachada e os fundos ficaram de pé.</p>\n\n<p>Entre 1943 e 1950, Portinari viveu no casarão que funcionava como ateliê do pintor e onde produziu mais de mil obras, entre elas, as telas da série <em>Retirantes</em> e o painel <em>Tiradentes</em>. O terreno conta com um ateliê-galpão projetado pelo arquiteto Oscar Niemeyer e recebeu visitas de Carlos Drummond de Andrade, Jorge Amado, Graciliano Ramos e Vinicius de Moraes.</p>\n\n<p>Conhecida como Casarão do Barão, na rua Paschoal Carlos Magno, o imóvel onde morou o Barão de Mauá, considerado um dos maiores empresários, banqueiros, industriais e políticos do Brasil Imperial e reconhecido como pioneiro da modernização econômica e industrial do país no século XIX.  também foi habitado pela pintora Djanira, que o transformou em ponto de encontro de artistas e intelectuais e na Pensão Mauá. O imóvel já estava desocupado há vários anos e foi colocado à venda por R$ 5 milhões. Devido ao estado de conservação, não aparecerem interessados na compra.</p>\n\n<p>Em nota, a prefeitura do Rio informou que desapropriou 18 imóveis como parte da recuperação do patrimônio histórico da cidade. Desse total, 11 estão localizados na Rua do Teatro e no entorno do Largo de São Francisco de Paula, na região central da cidade.  Outros sete imóveis serão leiloados.<br>\n<br>\nA nota diz ainda que “a prefeitura do Rio seguirá avaliando imóveis em processo de degradação na cidade para identificar aqueles que poderão ser desapropriados no futuro”.</p>",
+   "imagem": "https://agenciabrasil.ebc.com.br/ebc.png?id=1711575&o=rss",
+   "autor": "Douglas Corrêa - Repórter da Agência Brasil",
+   "data_iso": "2026-12-07T21:23:00-03:00",
+   "editoria": "Cultura",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/casaroes-onde-viveram-portinari-e-barao-de-maua-desabam-no-rio",
+   "tags": [
+    "Casarões",
+    "Desabamento",
+    "Rio de Janeiro"
+   ]
+  },
+  {
+   "id": "sem-internet-e-sem-luz-comunidades-indigenas-sofrem-com-racismo-ambiental-diz-lideranca-da",
+   "titulo": "Sem internet e sem luz, comunidades indígenas sofrem com ‘racismo ambiental’, diz liderança da Coiab",
+   "resumo": "A falta de infraestrutura de comunicação e de energia elétrica nas aldeias é fruto da ausência de políticas públicas e do racismo ambiental. A avaliação é de Auricélia Arapiun, liderança indígena do Baixo Tapajós (PA) que compõe a...",
+   "corpo_html": "A falta de infraestrutura de comunicação e de energia elétrica nas aldeias é fruto da ausência de políticas públicas e do racismo ambiental. A avaliação é de Auricélia Arapiun, liderança indígena do Baixo Tapajós (PA) que compõe a Coordenação das Organizações Indígenas da Amazônia Brasileira (Coiab), ao comentar ao Brasil de Fato o levantamento do […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/07/sem-internet-e-sem-luz-comunidades-indigenas-sofrem-com-racismo-ambiental-diz-lideranca-da-coiab/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Pietra Alcântara",
+   "data_iso": "2026-12-08T00:12:34+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/07/sem-internet-e-sem-luz-comunidades-indigenas-sofrem-com-racismo-ambiental-diz-lideranca-da-coiab/",
+   "tags": [
+    "Socioambiental",
+    "amazônia",
+    "censo 2022",
+    "energia elétrica",
+    "exclusão digital",
+    "ibge"
+   ]
+  },
+  {
+   "id": "ministro-de-lula-alexandre-padilha-visita-cuba-para-ampliar-cooperacao-na-area-da-saude",
+   "titulo": "Ministro de Lula, Alexandre Padilha visita Cuba para ampliar cooperação na área da saúde",
+   "resumo": "Ministro brasileiro expressou solidariedade a Cuba e participou de doação de medicamentos para pacientes com câncer Fonte",
+   "corpo_html": "Ministro brasileiro expressou solidariedade a Cuba e participou de doação de medicamentos para pacientes com câncer\n<p><a href=\"https://www.brasildefato.com.br/2026/12/07/ministro-de-lula-alexandre-padilha-visita-cuba-para-ampliar-cooperacao-na-area-da-saude/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Gabriel Vera Lopes",
+   "data_iso": "2026-12-07T23:58:55+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/07/ministro-de-lula-alexandre-padilha-visita-cuba-para-ampliar-cooperacao-na-area-da-saude/",
+   "tags": [
+    "Internacional",
+    "acordos bilaterais",
+    "cooperação bilateral",
+    "cooperação em áreas sociais",
+    "cooperação em saúde",
+    "cooperação internacional"
+   ]
+  },
   {
    "id": "pix-bate-recorde-e-supera-330-milhoes-de-transacoes-em-um-dia",
    "titulo": "Pix bate recorde e supera 330 milhões de transações em um dia",
@@ -200,39 +432,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "as-ruas-podem-ser-algo-mais-que-uma-imensa-onda-vermelha",
-   "titulo": "As ruas podem ser algo mais que uma imensa onda vermelha?",
-   "resumo": "No segundo turno das eleições deste ano, milhões de pessoas protagonizaram um movimento que já está marcado como uma das maiores e mais decisivas mobilizações de massa do nosso país. Os jargões do “poder das ruas” e da “voz do povo” foram...",
-   "corpo_html": "No segundo turno das eleições deste ano, milhões de pessoas protagonizaram um movimento que já está marcado como uma das maiores e mais decisivas mobilizações de massa do nosso país.  Os jargões do “poder das ruas” e da “voz do povo” foram expressados na prática, por todo o Brasil, em um processo que desencadeou feitos […]\n<p><a href=\"https://www.brasildefato.com.br/colunista/editorial-bdfmg/2026/12/07/as-ruas-podem-ser-algo-mais-que-uma-imensa-onda-vermelha/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Editorial BdF MG",
-   "data_iso": "2026-12-07T22:11:45+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/colunista/editorial-bdfmg/2026/12/07/as-ruas-podem-ser-algo-mais-que-uma-imensa-onda-vermelha/",
-   "tags": []
-  },
-  {
-   "id": "salario-minimo-escapa-de-novo-plano-de-ajuste-e-deve-continuar-subindo-acima-da-inflacao",
-   "titulo": "Salário mínimo escapa de novo plano de ajuste e deve continuar subindo acima da inflação",
-   "resumo": "Salário mínimo escapa de novo plano de ajuste e deve continuar subindo acima da inflação Fonte",
-   "corpo_html": "Salário mínimo escapa de novo plano de ajuste e deve continuar subindo acima da inflação\n<p><a href=\"https://www.brasildefato.com.br/2026/12/07/salario-minimo-escapa-de-novo-plano-de-ajuste-e-deve-continuar-subindo-acima-da-inflacao/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Pietra Alcântara",
-   "data_iso": "2026-12-07T22:04:43+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/07/salario-minimo-escapa-de-novo-plano-de-ajuste-e-deve-continuar-subindo-acima-da-inflacao/",
-   "tags": [
-    "Economia",
-    "ajuste fiscal",
-    "ajuste fiscal 2026",
-    "aposentadorias",
-    "arcabouço fiscal",
-    "Benefício de Prestação Continuada"
-   ]
-  },
-  {
    "id": "negros-sao-maioria-no-servico-publico-mas-ainda-ganham-menos",
    "titulo": "Negros são maioria no serviço público, mas ainda ganham menos",
    "resumo": "As pessoas pretas e pardas formam a maioria da sociedade brasileira (55,5%), mas apresentam menores índices de escolaridade, salários e acesso ao emprego formal. Mesmo no serviço público, a lógica de discriminação persiste: os negros...",
@@ -249,114 +448,6 @@ window.GM_DADOS = {
     "serviço público",
     "antirracismo",
     "mercado de trabalho"
-   ]
-  },
-  {
-   "id": "reuniao-de-movimentos-populares-no-uruguai-marca-reorganizacao-das-forcas-progressistas-di",
-   "titulo": "Reunião de movimentos populares no Uruguai marca ‘reorganização das forças progressistas’, diz analista internacional",
-   "resumo": "Movimentos populares e centrais sindicais da América Latina e do Caribe se reuniram em Montevidéu (Uruguai), entre os dias 2 e 3 de dezembro, no Encontro Internacional “Povos das Américas por Paz, Democracia, Soberania e Integração”. O...",
-   "corpo_html": "Movimentos populares e centrais sindicais da América Latina e do Caribe se reuniram em Montevidéu (Uruguai), entre os dias 2 e 3 de dezembro, no Encontro Internacional “Povos das Américas por Paz, Democracia, Soberania e Integração”. O evento acontece simultaneamente à 69ª Cúpula do Mercosul, marcada por discursos em defesa da integração latino-americana, também realizada […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/07/reuniao-de-movimentos-populares-no-uruguai-marca-reorganizacao-das-forcas-progressistas-diz-analista-internacional/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Larissa Bohrer",
-   "data_iso": "2026-12-07T21:55:03+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/07/reuniao-de-movimentos-populares-no-uruguai-marca-reorganizacao-das-forcas-progressistas-diz-analista-internacional/",
-   "tags": [
-    "Rádio Brasil de Fato",
-    "agenda progressista",
-    "Aliança governante",
-    "américa latina",
-    "América Latina e Caribe",
-    "Ana prestes"
-   ]
-  },
-  {
-   "id": "a-educacao-e-os-destinos-improvaveis",
-   "titulo": "A educação e os destinos improváveis",
-   "resumo": "Por Luciano Mendes O saudoso Neidson Rodrigues dizia que a angústia do sujeito moderno deriva da descoberta de que seu destino não está inscrito nas entranhas da galinha ou nas estrelas. Desideratum… o destino pode ser desejado… e...",
-   "corpo_html": "Por Luciano Mendes O saudoso Neidson Rodrigues dizia que a angústia do sujeito moderno deriva da descoberta de que seu destino não está inscrito nas entranhas da galinha ou nas estrelas. Desideratum… o destino pode ser desejado… e construído. Ou não…  Há, sem dúvida, destinos que se realizam. Mas “o mais importante e bonito, do […]\n<p><a href=\"https://www.brasildefato.com.br/colunista/cidade-das-letras-literatura-e-educacao/2026/12/07/a-educacao-e-os-destinos-improvaveis/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Cidade das Letras: literatura e educação",
-   "data_iso": "2026-12-07T21:51:39+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/colunista/cidade-das-letras-literatura-e-educacao/2026/12/07/a-educacao-e-os-destinos-improvaveis/",
-   "tags": []
-  },
-  {
-   "id": "se-os-dados-sao-o-novo-petroleo-treinar-ia-e-refinar",
-   "titulo": "Se os dados são o novo petróleo, treinar IA é refinar?",
-   "resumo": "Há algo de curioso na maneira como a indústria da inteligência artificial generativa procura justificar a utilização de obras protegidas por direitos autorais no treinamento de seus modelos. Um dos argumentos recorrentes consiste em...",
-   "corpo_html": "Há algo de curioso na maneira como a indústria da inteligência artificial generativa procura justificar a utilização de obras protegidas por direitos autorais no treinamento de seus modelos. Um dos argumentos recorrentes consiste em afirmar que as obras, ao serem submetidas ao processo de tokenização, deixam de existir em sua forma original e passam a […]\n<p><a href=\"https://www.brasildefato.com.br/colunista/andre-lfernandes/2026/12/07/se-os-dados-sao-o-novo-petroleo-treinar-ia-e-refinar/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "André Lucas Fernandes",
-   "data_iso": "2026-12-07T21:50:29+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/colunista/andre-lfernandes/2026/12/07/se-os-dados-sao-o-novo-petroleo-treinar-ia-e-refinar/",
-   "tags": [
-    "arte e tecnologia",
-    "Chat GPT",
-    "direitos autorais",
-    "inteligência artificial",
-    "royalties"
-   ]
-  },
-  {
-   "id": "reducao-de-penas-por-8-de-janeiro-enfraquece-punicao-historica-a-golpistas-alerta-cientist",
-   "titulo": "Redução de penas por 8 de janeiro enfraquece punição histórica a golpistas, alerta cientista política",
-   "resumo": "Com o voto do ministro Flávio Dino neste domingo (6), o Supremo Tribunal Federal (STF) formou maioria para validar a Lei da Dosimetria, abrindo caminho para a redução da pena do ex-presidente Jair Bolsonaro (PL) e de outros condenados pela...",
-   "corpo_html": "Com o voto do ministro Flávio Dino neste domingo (6), o Supremo Tribunal Federal (STF) formou maioria para validar a Lei da Dosimetria, abrindo caminho para a redução da pena do ex-presidente Jair Bolsonaro (PL) e de outros condenados pela tentativa de golpe de 8 de janeiro de 2023. O julgamento começou na última sexta-feira […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/07/reducao-de-penas-por-8-de-janeiro-enfraquece-punicao-historica-a-golpistas-alerta-cientista-politica/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Larissa Bohrer",
-   "data_iso": "2026-12-07T21:46:57+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/07/reducao-de-penas-por-8-de-janeiro-enfraquece-punicao-historica-a-golpistas-alerta-cientista-politica/",
-   "tags": [
-    "Rádio Brasil de Fato",
-    "1964",
-    "8 de janeiro",
-    "alexandre de moraes",
-    "análise política",
-    "audiência pública"
-   ]
-  },
-  {
-   "id": "cimi-denuncia-ataque-com-trator-a-retomada-mbya-guarani-em-arambare-rs",
-   "titulo": "Cimi denuncia ataque com trator em retomada Mbya Guarani em Arambaré (RS)",
-   "resumo": "Um trator derrubou ao menos uma casa na retomada Mbya Guarani da Terra Indígena de Águas Brancas, em Arambaré, no Rio Grande do Sul, na manhã de domingo (6). Em nota divulgada nesta segunda-feira (7), o Conselho Indigenista Missionário...",
-   "corpo_html": "Um trator derrubou ao menos uma casa na retomada Mbya Guarani da Terra Indígena de Águas Brancas, em Arambaré, no Rio Grande do Sul, na manhã de domingo (6). Em nota divulgada nesta segunda-feira (7), o Conselho Indigenista Missionário (Cimi Sul) atribuiu o ataque a produtores que cultivam arroz na área e descreveu a ação […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/07/cimi-denuncia-ataque-com-trator-a-retomada-mbya-guarani-em-arambare-rs/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-07T21:43:45+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/07/cimi-denuncia-ataque-com-trator-a-retomada-mbya-guarani-em-arambare-rs/",
-   "tags": [
-    "Direitos",
-    "acampamento indígena",
-    "Aline Ramos Francisco",
-    "Arambaré",
-    "ataque com trator",
-    "cacique Sandro Benites"
-   ]
-  },
-  {
-   "id": "professores-e-estudantes-questionam-mudancas-na-matriz-curricular-da-rede-publica-do-df",
-   "titulo": "Professores e estudantes questionam mudanças na matriz curricular da rede pública do DF",
-   "resumo": "A proposta da Secretaria de Educação do Distrito Federal (SEEDF) de alterar as matrizes curriculares da rede pública de ensino para 2027 foi alvo de críticas durante audiência pública realizada nesta segunda-feira (7), na Câmara...",
-   "corpo_html": "A proposta da Secretaria de Educação do Distrito Federal (SEEDF) de alterar as matrizes curriculares da rede pública de ensino para 2027 foi alvo de críticas durante audiência pública realizada nesta segunda-feira (7), na Câmara Legislativa do Distrito Federal (CLDF). Professores, estudantes, representantes sindicais e pesquisadores questionaram a redução da carga horária de disciplinas como […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/07/professores-e-estudantes-questionam-mudancas-na-matriz-curricular-da-rede-publica-do-df/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Kennedy Cruz",
-   "data_iso": "2026-12-07T21:36:49+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/07/professores-e-estudantes-questionam-mudancas-na-matriz-curricular-da-rede-publica-do-df/",
-   "tags": [
-    "Educação",
-    "distrito federal"
    ]
   },
   {
@@ -496,8 +587,8 @@ window.GM_DADOS = {
   {
    "id": "pacote-fiscal-preve-aperto-em-limite-de-gastos-e-tributos-bancos",
    "titulo": "Pacote fiscal prevê aperto em limite de gastos e tributos a bancos",
-   "resumo": "A nova etapa do pacote de ajuste fiscal, anunciada nesta segunda-feira (7), terá medidas para conter despesas, aumentar a arrecadação e ampliar os investimentos públicos. O plano está sendo anunciado pelo ministro do Planejamento e...",
-   "corpo_html": "<p><strong>A nova etapa do pacote de ajuste fiscal, anunciada nesta segunda-feira (7), terá medidas para conter despesas, aumentar a arrecadação e ampliar os investimentos públicos. </strong>O plano está sendo anunciado pelo ministro do Planejamento e Orçamento, Bruno Moretti, o ministro da Fazenda, Dario Durigan, e o líder do Governo na Câmara, Paulo Pimenta (PT-RS). O futuro ministro da Fazenda, Luiz Carlos Trabuco, acompanha o anúncio.</p>\n\n<p><strong>Com economia estimada em R$ 78,4 bilhões em 2027 e R$ 297,8 bilhões até 2030, o pacote tem propostas como:</strong></p>\n\n<ul>\n\t<li><strong>o corte de 30% nas emendas parlamentares e nos fundos Partidário e Eleitoral, </strong></li>\n\t<li><strong>o aumento de impostos para bancos e produtores rurais, </strong></li>\n\t<li><strong>a cobrança da Contribuição de Intervenção no Domínio Econômico (Cide) para<em> big techs,</em></strong></li>\n\t<li><strong>a criação de um limite para o crescimento dos gastos públicos quando a dívida estiver em alta.</strong></li>\n</ul>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/durigan-dividira-com-trabuco-decisoes-sobre-nova-pec-fiscal\" target=\"_blank\" rel=\"noopener nofollow\">Durigan dividirá com Trabuco decisões sobre nova PEC fiscal.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-defende-parceria-entre-poderes-na-conducao-da-economia-do-pais\" target=\"_blank\" rel=\"noopener nofollow\">Trabuco defende parceria entre poderes na condução da economia do país.</a></li></ul>Ao todo, <strong>estão previstos uma proposta de emenda à Constituição (PEC), um projeto de lei e um decreto.</strong></p>\n\n<p>As medidas do lado da receita, se aprovadas integralmente pelo Congresso, devem resultar em arrecadação adicional de R$ 22 bilhões em 2027 e de R$ 93,1 bilhões até 2030.</p>\n\nPrincipais medidas\n\n<p>Entre as propostas previstas no pacote estão:</p>\n\n<ul>\n\t<li>Limite de gastos: crescimento real (acima da inflação) das despesas limitado a 1,8% ao ano quando a dívida pública de dois anos antes estiver em trajetória de alta, com o acionamento de uma série de gatilhos sobre outros gastos;</li>\n\t<li>Emendas parlamentares: redução de 30% dos recursos destinados aos parlamentares;</li>\n\t<li>Bancos: aumento da alíquota da Contribuição Social sobre o Lucro Líquido (CSLL) de 20% para 25%;</li>\n\t<li>Agronegócio: cobrança de Imposto de Renda mínimo de 10% para produtores rurais com renda anual superior a R$ 600 mil;</li>\n\t<li>Big techs: extensão da Cide para <em>big techs;</em></li>\n\t<li>Benefícios sociais: fiscalização mais rigorosa para identificar pagamentos indevidos;</li>\n\t<li>Supersalários: vencimentos de todos os agentes públicos disponíveis para consulta pela população, por determinação constitucional;</li>\n\t<li>Previdência: mecanismos para controlar o crescimento das despesas previdenciárias;</li>\n\t<li>Custeio administrativo: redução de 30% definida na Lei de Diretrizes Orçamentárias (LDO), com exceção de gastos com saúde e educação.</li>\n</ul>\n\nTrava para despesas\n\n<p><strong>Uma das principais medidas será a criação de um mecanismo para limitar o crescimento dos gastos públicos caso a dívida pública avance em relação ao Produto Interno Bruto (PIB) dois anos antes.</strong></p>\n\n<p>A proposta prevê que, nessas circunstâncias, as despesas sujeitas ao limite do arcabouço fiscal tenham crescimento real abaixo de 1,8% ao ano, ou seja, menos de 1,8% acima da inflação. Para 2027, será levada em conta a dívida pública bruta de 2025.</p>\n\n<p>Atualmente, o arcabouço fiscal, aprovado em 2023, estabelece que as despesas primárias podem crescer entre 0,6% e 2,5% ao ano em termos reais, conforme o comportamento da arrecadação e o cumprimento das metas fiscais.</p>\n\n<p>A dívida bruta do governo geral chegou a 83,7% do PIB em outubro, segundo dados do Banco Central. O indicador representa uma elevação de aproximadamente 12,5 pontos percentuais em relação a janeiro de 2023, quando Lula iniciou o atual mandato.</p>\n\nImpostos maiores\n\n<p>Pelo lado da arrecadação, <strong>o pacote prevê aumento da tributação sobre bancos e produtores rurais de maior renda.</strong></p>\n\n<p>No setor financeiro, a proposta é elevar de 20% para 25% a alíquota da Contribuição Social sobre o Lucro Líquido (CSLL).</p>\n\n<p>No agronegócio, o pacote prevê a cobrança de uma alíquota mínima de 10% de Imposto de Renda da Pessoa Física (IRPF) para produtores rurais com rendimento anual superior a R$ 600 mil. Além disso, as <em>big techs</em> passarão a pagar a Cide, num total de R$ 7 bilhões em 2027.</p>\n\n<p>As propostas de aumento de receita integrarão um projeto de lei, enquanto outras medidas de contenção de despesas serão incluídas em uma PEC. Um decreto a ser editado pelo Palácio do Planalto instituirá a tributação de títulos incentivados (títulos privados para estimular investimentos em infraestrutura).</p>\n\nCorte de emendas\n\n<p><strong>A redução de 30% nos recursos destinados às emendas parlamentares e aos fundos Partidário e Eleitoral está entre as principais medidas de contenção de despesas.</strong> A proposta deve enfrentar resistência no Congresso Nacional.</p>\n\n<p>A primeira versão do relatório do Projeto de Lei Orçamentária Anual (Ploa) prevê R$ 57,5 bilhões para emendas parlamentares, valor que representa aumento de 15% em relação ao previsto para este ano.</p>\n\n<p>O pacote também deve contemplar:</p>\n\n<ul>\n\t<li>Revisão de despesas administrativas;</li>\n\t<li>Medidas para limitar precatórios, com instâncias de conformidade, conciliação e encontro de contas antes da inclusão no Orçamento;</li>\n\t<li>Canalização de recursos do Fundeb para o Programa Nacional de Alimentação Escolar (Pnae), o Programa Nacional de Transporte Escolar Rural  e matrículas em tempo integral.</li>\n</ul>\n\nPrevidência e benefícios\n\n<p><strong>As despesas previdenciárias também estão entre os alvos das medidas de controle fiscal.</strong> A proposta prevê mecanismos para estabelecer metas de contenção do crescimento desses gastos, que poderão ser acionados conforme a evolução da dívida pública.</p>\n\n<p><strong>O governo, porém, indicou que não pretende alterar as regras de concessão ou reduzir os valores das aposentadorias e pensões do Instituto Nacional do Seguro Social (INSS) e do Benefício de Prestação Continuada (BPC)</strong>.</p>\n\n<p>A estratégia deve concentrar esforços na fiscalização para identificar pagamentos irregulares e evitar fraudes.</p>\n\n<p>O BPC garante um salário mínimo mensal a idosos e pessoas com deficiência de baixa renda que atendam aos critérios legais, sem exigência de contribuição ao INSS.</p>\n\n<p>As discussões também envolvem a possibilidade de revisão das regras de aposentadoria dos militares, tema que ainda está em negociação política.</p>\n\nInvestimentos públicos\n\n<p>Além de buscar o equilíbrio das contas públicas, <strong>o governo pretende destinar parte da economia obtida com o pacote para ampliar os investimentos em obras e projetos de infraestrutura.</strong></p>\n\n<p>A intenção é preservar recursos para empreendimentos considerados estratégicos, incluindo os vinculados ao Novo Programa de Aceleração do Crescimento (PAC).</p>\n\n<p>O governo estima elevar a taxa de investimento da economia, atualmente em 16,8% do PIB, para aproximadamente 21%.</p>\n\n<p>Para 2027, o projeto de Orçamento encaminhado ao Congresso prevê R$ 61,5 bilhões para o Novo PAC. As empresas estatais, por sua vez, devem destinar R$ 95 bilhões ao programa.</p>\n\n<p>A estratégia é combinar recursos públicos, financiamentos e investimentos privados para manter a execução dos projetos mesmo diante das restrições orçamentárias.</p>\n\nObras paralisadas\n\n<p>Outro desafio do governo é retomar e concluir empreendimentos que tiveram a execução interrompida.</p>\n\n<p>Segundo levantamento do Tribunal de Contas da União (TCU), havia 4.215 obras paralisadas em abril de 2026, com R$ 8 bilhões em recursos federais já aplicados.</p>\n\n<p>A prioridade do governo, informou a equipe econômica, é assegurar a continuidade e a conclusão dos empreendimentos em andamento.</p>\n\nAnúncio do pacote\n\n<p>As medidas estão sendo apresentadas em entrevista coletiva com integrantes da equipe econômica e o futuro ministro da Fazenda, Luiz Carlos Trabuco.</p>\n\n<p>No fim da manhã, os ministros Dario Durigan e Bruno Moretti reuniram-se com os presidentes da Câmara, Hugo Motta, e do Senado, Davi Alcolumbre, para apresentar a redação final das propostas.</p>\n\n<p>A expectativa do governo é encaminhar parte das medidas por meio de uma PEC, de autoria do senador Jaques Wagner (PT-BA), com provável relatoria do senador Camilo Santana (PT-CE). </p>\n\n<p>O objetivo é viabilizar a aprovação das medidas ainda neste ano, em meio às negociações com o Congresso Nacional.</p>",
+   "resumo": "A nova etapa do pacote de ajuste fiscal, anunciada nesta segunda-feira (7), terá medidas para conter despesas, aumentar a arrecadação e ampliar os investimentos públicos. O plano foi anunciado pelo ministro do Planejamento e Orçamento,...",
+   "corpo_html": "<p><strong>A nova etapa do pacote de ajuste fiscal, anunciada nesta segunda-feira (7), terá medidas para conter despesas, aumentar a arrecadação e ampliar os investimentos públicos. </strong>O plano foi anunciado pelo ministro do Planejamento e Orçamento, Bruno Moretti, o ministro da Fazenda, Dario Durigan, e o líder do Governo na Câmara, Paulo Pimenta (PT-RS). O futuro ministro da Fazenda, Luiz Carlos Trabuco, acompanhou o anúncio.</p>\n\n<p><strong>Com economia estimada em R$ 78,4 bilhões em 2027 e R$ 297,8 bilhões até 2030, o pacote tem propostas como:</strong></p>\n\n<ul>\n\t<li><strong>o corte de 30% nas emendas parlamentares e nos fundos Partidário e Eleitoral, </strong></li>\n\t<li><strong>o aumento de impostos para bancos e produtores rurais, </strong></li>\n\t<li><strong>a cobrança da Contribuição de Intervenção no Domínio Econômico (Cide) para<em> big techs,</em></strong></li>\n\t<li><strong>a criação de um limite para o crescimento dos gastos públicos quando a dívida estiver em alta.</strong></li>\n</ul>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/durigan-dividira-com-trabuco-decisoes-sobre-nova-pec-fiscal\" target=\"_blank\" rel=\"noopener nofollow\">Durigan dividirá com Trabuco decisões sobre nova PEC fiscal.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-defende-parceria-entre-poderes-na-conducao-da-economia-do-pais\" target=\"_blank\" rel=\"noopener nofollow\">Trabuco defende parceria entre poderes na condução da economia do país.</a></li></ul>Ao todo, <strong>estão previstos uma proposta de emenda à Constituição (PEC), um projeto de lei e um decreto.</strong></p>\n\n<p>As medidas do lado da receita, se aprovadas integralmente pelo Congresso, devem resultar em arrecadação adicional de R$ 22 bilhões em 2027 e de R$ 93,1 bilhões até 2030.</p>\n\nPrincipais medidas\n\n<p>Entre as propostas previstas no pacote estão:</p>\n\n<ul>\n\t<li>Limite de gastos: crescimento real (acima da inflação) das despesas limitado a 1,8% ao ano quando a dívida pública de dois anos antes estiver em trajetória de alta, com o acionamento de uma série de gatilhos sobre outros gastos;</li>\n\t<li>Emendas parlamentares: redução de 30% dos recursos destinados aos parlamentares;</li>\n\t<li>Bancos: aumento da alíquota da Contribuição Social sobre o Lucro Líquido (CSLL) de 20% para 25%;</li>\n\t<li>Agronegócio: cobrança de Imposto de Renda mínimo de 10% para produtores rurais com renda anual superior a R$ 600 mil;</li>\n\t<li>Big techs: extensão da Cide para <em>big techs;</em></li>\n\t<li>Benefícios sociais: fiscalização mais rigorosa para identificar pagamentos indevidos;</li>\n\t<li>Supersalários: vencimentos de todos os agentes públicos disponíveis para consulta pela população, por determinação constitucional;</li>\n\t<li>Previdência: mecanismos para controlar o crescimento das despesas previdenciárias;</li>\n\t<li>Custeio administrativo: redução de 30% definida na Lei de Diretrizes Orçamentárias (LDO), com exceção de gastos com saúde e educação.</li>\n</ul>\n\nTrava para despesas\n\n<p><strong>Uma das principais medidas será a criação de um mecanismo para limitar o crescimento dos gastos públicos caso a dívida pública avance em relação ao Produto Interno Bruto (PIB) dois anos antes.</strong></p>\n\n<p>A proposta prevê que, nessas circunstâncias, as despesas sujeitas ao limite do arcabouço fiscal tenham crescimento real abaixo de 1,8% ao ano, ou seja, menos de 1,8% acima da inflação. Para 2027, será levada em conta a dívida pública bruta de 2025.</p>\n\n<p>Atualmente, o arcabouço fiscal, aprovado em 2023, estabelece que as despesas primárias podem crescer entre 0,6% e 2,5% ao ano em termos reais, conforme o comportamento da arrecadação e o cumprimento das metas fiscais.</p>\n\n<p>A dívida bruta do governo geral chegou a 83,7% do PIB em outubro, segundo dados do Banco Central. O indicador representa uma elevação de aproximadamente 12,5 pontos percentuais em relação a janeiro de 2023, quando Lula iniciou o atual mandato.</p>\n\nImpostos maiores\n\n<p>Pelo lado da arrecadação, <strong>o pacote prevê aumento da tributação sobre bancos e produtores rurais de maior renda.</strong></p>\n\n<p>No setor financeiro, a proposta é elevar de 20% para 25% a alíquota da Contribuição Social sobre o Lucro Líquido (CSLL).</p>\n\n<p>No agronegócio, o pacote prevê a cobrança de uma alíquota mínima de 10% de Imposto de Renda da Pessoa Física (IRPF) para produtores rurais com rendimento anual superior a R$ 600 mil. Além disso, as <em>big techs</em> passarão a pagar a Cide, num total de R$ 7 bilhões em 2027.</p>\n\n<p>As propostas de aumento de receita integrarão um projeto de lei, enquanto outras medidas de contenção de despesas serão incluídas em uma PEC. Um decreto a ser editado pelo Palácio do Planalto instituirá a tributação de títulos incentivados (títulos privados para estimular investimentos em infraestrutura).</p>\n\nCorte de emendas\n\n<p><strong>A redução de 30% nos recursos destinados às emendas parlamentares e aos fundos Partidário e Eleitoral está entre as principais medidas de contenção de despesas.</strong> A proposta deve enfrentar resistência no Congresso Nacional.</p>\n\n<p>A primeira versão do relatório do Projeto de Lei Orçamentária Anual (Ploa) prevê R$ 57,5 bilhões para emendas parlamentares, valor que representa aumento de 15% em relação ao previsto para este ano.</p>\n\n<p>O pacote também deve contemplar:</p>\n\n<ul>\n\t<li>Revisão de despesas administrativas;</li>\n\t<li>Medidas para limitar precatórios, com instâncias de conformidade, conciliação e encontro de contas antes da inclusão no Orçamento;</li>\n\t<li>Canalização de recursos do Fundeb para o Programa Nacional de Alimentação Escolar (Pnae), o Programa Nacional de Transporte Escolar Rural  e matrículas em tempo integral.</li>\n</ul>\n\nPrevidência e benefícios\n\n<p><strong>As despesas previdenciárias também estão entre os alvos das medidas de controle fiscal.</strong> A proposta prevê mecanismos para estabelecer metas de contenção do crescimento desses gastos, que poderão ser acionados conforme a evolução da dívida pública.</p>\n\n<p><strong>O governo, porém, indicou que não pretende alterar as regras de concessão ou reduzir os valores das aposentadorias e pensões do Instituto Nacional do Seguro Social (INSS) e do Benefício de Prestação Continuada (BPC)</strong>.</p>\n\n<p>A estratégia deve concentrar esforços na fiscalização para identificar pagamentos irregulares e evitar fraudes.</p>\n\n<p>O BPC garante um salário mínimo mensal a idosos e pessoas com deficiência de baixa renda que atendam aos critérios legais, sem exigência de contribuição ao INSS.</p>\n\n<p>As discussões também envolvem a possibilidade de revisão das regras de aposentadoria dos militares, tema que ainda está em negociação política.</p>\n\nInvestimentos públicos\n\n<p>Além de buscar o equilíbrio das contas públicas, <strong>o governo pretende destinar parte da economia obtida com o pacote para ampliar os investimentos em obras e projetos de infraestrutura.</strong></p>\n\n<p>A intenção é preservar recursos para empreendimentos considerados estratégicos, incluindo os vinculados ao Novo Programa de Aceleração do Crescimento (PAC).</p>\n\n<p>O governo estima elevar a taxa de investimento da economia, atualmente em 16,8% do PIB, para aproximadamente 21%.</p>\n\n<p>Para 2027, o projeto de Orçamento encaminhado ao Congresso prevê R$ 61,5 bilhões para o Novo PAC. As empresas estatais, por sua vez, devem destinar R$ 95 bilhões ao programa.</p>\n\n<p>A estratégia é combinar recursos públicos, financiamentos e investimentos privados para manter a execução dos projetos mesmo diante das restrições orçamentárias.</p>\n\nObras paralisadas\n\n<p>Outro desafio do governo é retomar e concluir empreendimentos que tiveram a execução interrompida.</p>\n\n<p>Segundo levantamento do Tribunal de Contas da União (TCU), havia 4.215 obras paralisadas em abril de 2026, com R$ 8 bilhões em recursos federais já aplicados.</p>\n\n<p>A prioridade do governo, informou a equipe econômica, é assegurar a continuidade e a conclusão dos empreendimentos em andamento.</p>\n\nAnúncio do pacote\n\n<p>As medidas estão sendo apresentadas em entrevista coletiva com integrantes da equipe econômica e o futuro ministro da Fazenda, Luiz Carlos Trabuco.</p>\n\n<p>No fim da manhã, os ministros Dario Durigan e Bruno Moretti reuniram-se com os presidentes da Câmara, Hugo Motta, e do Senado, Davi Alcolumbre, para apresentar a redação final das propostas.</p>\n\n<p>A expectativa do governo é encaminhar parte das medidas por meio de uma PEC, de autoria do senador Jaques Wagner (PT-BA), com provável relatoria do senador Camilo Santana (PT-CE). </p>\n\n<p>O objetivo é viabilizar a aprovação das medidas ainda neste ano, em meio às negociações com o Congresso Nacional.</p>",
    "imagem": "dados/imagens/pacote-fiscal-preve-aperto-em-limite-de-gastos-e-tributos-bancos.jpg",
    "autor": "Wellton Máximo - Repórter da Agência Brasil",
    "data_iso": "2026-12-07T16:40:00-03:00",
@@ -505,8 +596,8 @@ window.GM_DADOS = {
    "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-preve-aperto-em-limite-de-gastos-e-tributos-bancos",
    "tags": [
-    "Pacote fiscal",
-    "gastos públicos",
+    "Pacote Fiscal",
+    "Gastos Públicos",
     "Ministério da Fazenda",
     "Dario Durigan",
     "Ministério do Planejamento e Orçamento",
@@ -765,6 +856,32 @@ window.GM_DADOS = {
     "caneta emagrecedora",
     "semaglutida"
    ]
+  },
+  {
+   "id": "1855102",
+   "titulo": "ONU pede US$ 37 bilhões para ajuda humanitária em 2027",
+   "resumo": "Organização quer prestar assistência a 148 milhões de pessoas 13 milhões a mais do que a meta de 2026; recursos serão usados para salvar vidas em zonas de guerra, emergências climáticas e epidemias; principais focos de ajuda são Território...",
+   "corpo_html": "Organização quer prestar assistência a 148 milhões de pessoas 13 milhões a mais do que a meta de 2026; recursos serão usados para salvar vidas em zonas de guerra, emergências climáticas e epidemias; principais focos de ajuda são Território Palestino Ocupado, Sudão, Síria e Ucrânia.&nbsp;",
+   "imagem": "dados/imagens/1855102.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-07T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855102",
+   "tags": []
+  },
+  {
+   "id": "1855100",
+   "titulo": "RD Congo: investigadores da ONU pedem proteção imediata a civis após piora da violência",
+   "resumo": "Milhares de deslocados e relatos de ataques deliberados contra a população marcam avanço dos combates no leste; Comissão quer fim do recrutamento de crianças e da violência sexual, além do implemento dos Acordos de Washington.",
+   "corpo_html": "Milhares de deslocados e relatos de ataques deliberados contra a população marcam avanço dos combates no leste; Comissão quer fim do recrutamento de crianças e da violência sexual, além do implemento dos Acordos de Washington.",
+   "imagem": "dados/imagens/1855100.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-07T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855100",
+   "tags": []
   },
   {
    "id": "1855097",
@@ -1571,23 +1688,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "tv-brasil-transmite-ao-vivo-31a-edicao-do-trem-do-samba-neste-sabado",
-   "titulo": "TV Brasil transmite ao vivo 31ª edição do Trem do Samba neste sábado",
-   "resumo": "Para celebrar o Dia Nacional do Samba, comemorado em 2 de dezembro, a TV Brasil acompanha ao vivo neste sábado (5), a partir das 18h, as principais atrações do Trem do Samba. O tradicional evento da agenda cultural carioca chega à 31ª...",
-   "corpo_html": "<p><strong>Para celebrar o Dia Nacional do Samba, comemorado em 2 de dezembro, a TV Brasil acompanha ao vivo neste sábado (5), a partir das 18h, as principais atrações do Trem do Samba. O tradicional evento da agenda cultural carioca chega à 31ª edição.</strong></p>\n\n<p>Apresentada por Bia Aparecida, a programação temática traz <em>flashes</em> já às 18h, com o anfitrião Marquinhos de Oswaldo Cruz no comando da festa diretamente de um dos vagões. Logo depois, começa a transmissão dos <em>shows </em>no bairro de Oswaldo Cruz, zona norte do Rio de Janeiro, às 19h, no YouTube da emissora e, às 21h, na telinha.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/e-coisa-de-orixa-diz-leci-brandao-sobre-carreira-e-vida-na-politica\" target=\"_blank\" rel=\"noopener nofollow\">\"É coisa de orixá\", diz Leci Brandão sobre carreira e vida política .</a></li></ul><strong>O trem parte da Central do Brasil rumo à estação de Oswaldo Cruz, reunindo as velhas guardas de cinco grandes escolas de samba: Império Serrano, Mangueira, Portela, Salgueiro e Vila Isabel. Outras três composições seguem o trajeto embaladas pelas principais rodas de samba da cidade.</strong></p>\n\n<p><strong>No destino final, a celebração se espalha por Oswaldo Cruz com 20 rodas de samba e três palcos montados para diversas manifestações artísticas.</strong> Direto do palco Paulo da Portela, a cobertura da <strong>TV Brasil</strong> acompanha os <em>shows</em> de Leci Brandão, Neguinho da Beija Flor e Marquinhos de Oswaldo Cruz. Também participam da festa na Praça Paulo da Portela o grupo Jongo da Serrinha, o músico Kiko Horta e as velhas guardas do Império Serrano, da Mangueira e da Portela.</p>\n\nSobre o Trem do Samba\n\n<p>Idealizado por Marquinhos de Oswaldo Cruz, o Trem do Samba completa 31 anos em 2026. Com a iniciativa, o anfitrião busca resgatar a história, além de valorizar personalidades que marcaram época como Candeia, Tia Doca, Monarco e Manacéia. A festa é inspirada na viagem de trem que Paulo da Portela e outros bambas faziam no início do século 20 para fugir da repressão da polícia ao gênero musical.</p>\n\n<p>Como manda a tradição, os sambistas se reúnem na Central do Brasil e partem rumo à zona norte da capital no trem das 18h04, acompanhados da Velha Guarda de diversas escolas de samba da Cidade Maravilhosa. Com intervalos de 20 minutos, mais dois trens seguem para a viagem, com as principais rodas de samba do Rio tocando em seus vagões. Após a chegada a Oswaldo Cruz, os artistas se apresentam em três palcos em diferentes locais do bairro.</p>\n\nAo vivo e <em>on demand</em>\n\n<p>Acompanhe a programação da <strong>TV Brasil</strong> pelo canal aberto, TV por assinatura e parabólica. Sintonize: <a href=\"https://tvbrasil.ebc.com.br/comosintonizar\" target=\"_blank\" rel=\"noopener nofollow\">https://tvbrasil.ebc.com.br/comosintonizar</a>.</p>\n\n<p>Seus programas favoritos estão no TV Brasil Play, pelo <em>site</em> <a href=\"http://tvbrasilplay.com.br\" target=\"_blank\" rel=\"noopener nofollow\">http://tvbrasilplay.com.br</a> ou por aplicativo no <em>smartphone</em>. O app pode ser baixado gratuitamente e está disponível para Android e iOS. Assista também pela WebTV: <a href=\"https://tvbrasil.ebc.com.br/webtv\" target=\"_blank\" rel=\"noopener nofollow\">https://tvbrasil.ebc.com.br/webtv</a>.</p>\n\n<p><strong>Serviço</strong></p>\n\n<p>Flashes do Trem do Samba – sábado (5), a partir das 18h, na <strong>TV Brasil</strong><br>\nTrem do Samba – sábado (5), a partir das 19h, no YouTube da <strong>TV Brasil</strong><br>\nTrem do Samba – sábado (5), ao vivo, a partir das 21h, na <strong>TV Brasil</strong></p>\n\nTV Brasil na internet e nas redes sociais\n\n<p>Site – <a href=\"https://tvbrasil.ebc.com.br\" target=\"_blank\" rel=\"noopener nofollow\">https://tvbrasil.ebc.com.br</a><br>\nFacebook – <a href=\"https://www.facebook.com/tvbrasil\" target=\"_blank\" rel=\"noopener nofollow\">https://www.facebook.com/tvbrasil</a><br>\nInstagram – <a href=\"https://www.instagram.com/tvbrasil\" target=\"_blank\" rel=\"noopener nofollow\">https://www.instagram.com/tvbrasil</a><br>\nYouTube – <a href=\"https://www.youtube.com/tvbrasil\" target=\"_blank\" rel=\"noopener nofollow\">https://www.youtube.com/tvbrasil</a><br>\nX – <a href=\"https://x.com/TVBrasil\" target=\"_blank\" rel=\"noopener nofollow\">https://x.com/TVBrasil</a><br>\nTikTok – <a href=\"https://www.tiktok.com/@tvbrasil\" target=\"_blank\" rel=\"noopener nofollow\">https://www.tiktok.com/@tvbrasil</a><br>\nTV Brasil Play - <a href=\"http://tvbrasilplay.com.br\" target=\"_blank\" rel=\"noopener nofollow\">http://tvbrasilplay.com.br</a></p>",
-   "imagem": "dados/imagens/tv-brasil-transmite-ao-vivo-31a-edicao-do-trem-do-samba-neste-sabado.jpg",
-   "autor": "EBC",
-   "data_iso": "2026-12-05T10:24:00-03:00",
-   "editoria": "Cultura",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-transmite-ao-vivo-31a-edicao-do-trem-do-samba-neste-sabado",
-   "tags": [
-    "TV Brasil",
-    "samba",
-    "Dia nacional do Samba"
-   ]
-  },
-  {
    "id": "operacao-no-rio-mira-lavagem-de-dinheiro-pelo-comando-vermelho",
    "titulo": "Operação no Rio mira lavagem de dinheiro pelo Comando Vermelho",
    "resumo": "Policiais da Delegacia de Combate às Organizações Criminosas e à Lavagem de Dinheiro (DCOC-LD) realizaram, nesta sexta-feira (4), a Operação Véu de Ouro, contra uma organização criminosa investigada por lavar dinheiro do tráfico de drogas....",
@@ -1780,22 +1880,6 @@ window.GM_DADOS = {
     "Uruguai",
     "Mercosul",
     "Pepe Mujica"
-   ]
-  },
-  {
-   "id": "planalto-confirma-roger-waters-na-cerimonia-de-posse-de-lula",
-   "titulo": "Planalto confirma Roger Waters na cerimônia de posse de Lula",
-   "resumo": "O governo brasileiro confirmou a participação do músico e cantor Roger Waters como uma das atrações culturais da cerimônia de posse do quarto mandato do presidente Luiz Inácio Lula da Silva, que ocorrerá em 5 de janeiro de 2027, em...",
-   "corpo_html": "<p><strong>O governo brasileiro confirmou a participação do músico e cantor Roger Waters como uma das atrações culturais da cerimônia de posse do quarto mandato do presidente Luiz Inácio Lula da Silva</strong>, que ocorrerá em 5 de janeiro de 2027, em Brasília.</p>\n\n<p>Roger Waters é cofundador da banda de <em>rock</em> inglesa Pink Floyd, que começou a fazer sucesso nos anos 1970.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2023-10/roger-waters-recebe-medalha-pedro-ernesto-na-camara-do-rio\" target=\"_blank\" rel=\"noopener nofollow\">Roger Waters recebe Medalha Pedro Ernesto na Câmara do Rio.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2023-10/em-entrevista-tv-brasil-roger-waters-defende-dialogo-pela-paz\" target=\"_blank\" rel=\"noopener nofollow\">Em entrevista à TV Brasil, Roger Waters defende diálogo pela paz.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2023-10/lula-e-roger-waters-conversam-sobre-politica-e-musica-em-brasilia\" target=\"_blank\" rel=\"noopener nofollow\">Lula e Roger Waters conversam sobre política e música em Brasília.</a></li></ul>Em nota à imprensa, <strong>a coordenação de posse presidencial informou que, logo após a vitória de Lula no segundo turno, realizado em outubro, a equipe do artista britânico procurou o governo para participar da cerimônia. </strong></p>\n\n<blockquote>\n<p>“Desde então, foram necessárias algumas semanas de tratativas e trâmites para viabilizar e alinhar a presença de Roger Waters e de sua equipe na cerimônia. Após esse processo, a participação está oficialmente confirmada”, diz o comunicado.</p>\n</blockquote>\n\n<p>O Palácio do Planalto também anunciou que estão sendo realizadas mais negociações para viabilizar a presença de outros artistas nacionais, tais como as cantoras Liniker, Daniela Mercury e Teresa Cristina, além de Jão, Diogo Nogueira e Fresno. </p>\n\nRoger Waters\n\n<!-- scald=355467:medio_4colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=355467 -->\nRoger Waters recebe de Monica Benicio a Medalha Pedro Ernesto - <strong>Flavio Marroso/ CMRJ</strong><!--END copyright=355467-->\n\n<p>O ex-Pink Floyd é conhecido pelo ativismo político em seus <em>shows</em>, quando se posiciona na defensa dos direitos humanos, faz críticas sociais, denuncia guerras, o neofascismo, desigualdades sociais e violações contra o povo palestino. </p>\n\n<p>Na turnê de 2023 no Brasil, o artista, que já veio ao Brasil em outras ocasiões, chegou a exibir avisos nos telões, antes do espetáculo, em que pedia aos fãs incomodados com suas posições políticas que se retirassem para o bar.</p>\n\n<p>Naquele ano, Waters <a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2023-10/lula-e-roger-waters-conversam-sobre-politica-e-musica-em-brasilia\" target=\"_blank\" rel=\"noopener nofollow\">foi recebido no Palácio do Planalto</a> pelo presidente Lula da Silva e conversaram sobre música e política. Lula chegou a falar sobre a importância de um artista com a influência e o alcance de Roger Waters expressar suas convicções políticas.</p>\n\n<!-- scald=354683:medio_4colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=354683 -->\nRoger Waters e Leandro Demori - <strong>Foto:</strong> <strong>Joédson Alves/Agência Brasil</strong><!--END copyright=354683-->\n\n<p>No mesmo mês, o ativista recebeu a Medalha Pedro Ernesto da Câmara Municipal do Rio de Janeiro, principal honraria concedida pela casa legislativa. A iniciativa foi da, então, vereadora Monica Benicio (PSOL-RJ), viúva da ex-vereadora Marielle Franco, assassinada em 2018.</p>\n\n<p>O guitarrista também esteve nos estúdios da <strong>TV Brasil</strong>, em Brasília, onde <a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2023-10/em-entrevista-tv-brasil-roger-waters-defende-dialogo-pela-paz\" target=\"_blank\" rel=\"noopener nofollow\">foi entrevistado pelo jornalista</a> Leandro Demori, no programa da emissora <em>Dando a Real com Demori</em>. Na ocasião, o Waters defendeu que artistas devem usar suas vozes para falar contra as guerras.</p>",
-   "imagem": "dados/imagens/planalto-confirma-roger-waters-na-cerimonia-de-posse-de-lula.jpg",
-   "autor": "Daniella Almeida – Repórter da Agência Brasil",
-   "data_iso": "2026-12-04T17:56:00-03:00",
-   "editoria": "Cultura",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/planalto-confirma-roger-waters-na-cerimonia-de-posse-de-lula",
-   "tags": [
-    "Roger Waters",
-    "posse presidencial"
    ]
   },
   {
@@ -2094,32 +2178,6 @@ window.GM_DADOS = {
    "tags": []
   },
   {
-   "id": "1855079",
-   "titulo": "Avanço do sarampo nas Américas exige vacinação urgente, alerta Opas",
-   "resumo": "Persistência da doença na região ameaça perda de status de eliminação como nos EUA, México e Bolívia; Brasil monitora casos importados e cadeias ativas; vacinar com duas doses até a meta de 95% e manter vigilância rápida freiam surtos.",
-   "corpo_html": "Persistência da doença na região ameaça perda de status de eliminação como nos EUA, México e Bolívia; Brasil monitora casos importados e cadeias ativas; vacinar com duas doses até a meta de 95% e manter vigilância rápida freiam surtos.",
-   "imagem": "dados/imagens/1855079.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-04T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855079",
-   "tags": []
-  },
-  {
-   "id": "1855075",
-   "titulo": "ONU ressalta exemplo do Brasil pelo lado humano da Operação Acolhida",
-   "resumo": "Por trás de mais de 3 milhões de acolhimentos e 163 mil interiorizações em sete anos, a resposta humanitária é feita de recomeços e dignidade; chefe da ONU Brasil enfatiza cuidado com crianças e povos indígenas em Boa Vista e Pacaraima.",
-   "corpo_html": "Por trás de mais de 3 milhões de acolhimentos e 163 mil interiorizações em sete anos, a resposta humanitária é feita de recomeços e dignidade; chefe da ONU Brasil enfatiza cuidado com crianças e povos indígenas em Boa Vista e Pacaraima.",
-   "imagem": "dados/imagens/1855075.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-04T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855075",
-   "tags": []
-  },
-  {
    "id": "tv-brasil-transmite-ferroviaria-x-sao-paulo-pela-copinha-f-petrobras",
    "titulo": "TV Brasil transmite Ferroviária x São Paulo pela Copinha F Petrobras",
    "resumo": "A TV Brasil transmite ao vivo, nesta sexta-feira (4), o duelo entre Ferroviária e São Paulo, válido pelas quartas de final da Copa São Paulo de Futebol Júnior Feminino, a Copinha F Petrobras. A disputa será no Estádio Dr. Oswaldo Teixeira...",
@@ -2245,23 +2303,6 @@ window.GM_DADOS = {
     "Mega-Sena",
     "loterias",
     "Caixa"
-   ]
-  },
-  {
-   "id": "professor-andre-aires-espancado-no-rio-deixa-cti-apos-18-dias",
-   "titulo": "Professor André Aires, espancado no Rio, deixa a CTI após 18 dias",
-   "resumo": "O professor, ator e escritor André Luís Oliveira, conhecido como André Aires, deixou nesta quinta-feira (3), o Centro de Tratamento Intensivo (CTI) do Hospital Miguel Couto, na Gávea, zona sul do Rio e já está na enfermaria. Ele ficou...",
-   "corpo_html": "<p><strong>O professor, ator e escritor André Luís Oliveira, conhecido como André Aires, deixou nesta quinta-feira (3), o Centro de Tratamento Intensivo (CTI) do Hospital Miguel Couto, na Gávea, zona sul do Rio e já está na enfermaria. </strong></p>\n\n<p>Ele ficou internado em estado grave por 18 dias no CTI com traumatismo craniano, perfuração no pulmão, fraturas no rosto, uma costela quebrada e várias escoriações pelo corpo.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-11/manifestantes-reunem-se-na-lapa-para-cobrar-justica-por-andre-aires\" target=\"_blank\" rel=\"noopener nofollow\">Manifestantes reúnem-se na Lapa para cobrar justiça por André Aires.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/acusado-de-espancar-professor-andre-aires-no-centro-do-rio-vira-reu\" target=\"_blank\" rel=\"noopener nofollow\">Acusado de espancar professor André Aires no centro do Rio vira réu.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-11/policia-do-rio-prende-mais-dois-envolvidos-em-agressoes-professor\" target=\"_blank\" rel=\"noopener nofollow\">Polícia do Rio prende mais dois envolvidos em agressões a professor.</a></li></ul><strong>André <a href=\"http://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-11/manifestantes-reunem-se-na-lapa-para-cobrar-justica-por-andre-aires\" target=\"_blank\" rel=\"noopener nofollow\">foi espancado no dia 15 de novembro</a>, quando passeava com o namorado e os cachorros.</strong> Ao ver um homem gritando e arrastando uma mulher pela rua, acionou a Polícia Militar.</p>\n\n<p>A patrulha esteve no local por alguns minutos e foi embora. Com a saída da polícia, começou o espancamento. Os bombeiros foram acionados e levaram o professor André Aires para o Hospital Miguel Couto em estado grave, onde ficou em coma induzido e precisou ser submetido a uma traqueostomia.</p>\n\n<p><strong>Após investigações, a <a href=\"http://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-11/policia-do-rio-prende-mais-dois-envolvidos-em-agressoes-professor\" target=\"_blank\" rel=\"noopener nofollow\">polícia prendeu dois homens</a> acusados da tentativa de homicídio</strong>: Victor Hugo de Araújo Palmeira e Jair Estevam (conhecido como “Careca”). Os dois tiveram a prisão preventiva decretada pela Justiça. Careca é investigado também por tentativa de latrocínio em uma agressão anterior na mesma sequência.</p>\n\n<p>A terceira pessoa presa em 26 de novembro é Kaylane Vitória Venceslau, companheira de Victor Hugo, investigada por tentativa de homicídio qualificado, injúria racial por homofobia e autuada por tráfico de drogas.</p>",
-   "imagem": "dados/imagens/professor-andre-aires-espancado-no-rio-deixa-cti-apos-18-dias.jpg",
-   "autor": "Douglas Corrêa - Repórter da Agência Brasil",
-   "data_iso": "2026-12-03T21:25:00-03:00",
-   "editoria": "Geral",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/professor-andre-aires-espancado-no-rio-deixa-cti-apos-18-dias",
-   "tags": [
-    "André Aires",
-    "violência",
-    "homofobia"
    ]
   },
   {
@@ -2392,26 +2433,6 @@ window.GM_DADOS = {
     "Educação básica",
     "Acampamídia",
     "plataforma Avamec"
-   ]
-  },
-  {
-   "id": "requiem-para-um-rio-amazonico",
-   "titulo": "Réquiem para um rio amazônico",
-   "resumo": "Quer receber os textos desta coluna em primeira mão no seu e-mail? Assine a newsletter Ligando os pontos, enviada toda quinta-feira. Para receber as próximas edições, inscreva-se aqui. Na Amazônia, morreu o rio Bacajá. Alguém vai velar por...",
-   "corpo_html": "<blockquote>\n<p><em>Quer receber os textos desta coluna em primeira mão no seu e-mail? Assine a newsletter Ligando os pontos, enviada toda quinta-feira. Para receber as próximas edições, <a href=\"https://newsletter-ligando-os-pontos.gr-site.com/\" target=\"_blank\" rel=\"noopener nofollow\">inscreva-se aqui</a>.</em></p>\n</blockquote>\n\n<p>Na Amazônia, morreu o rio Bacajá. Alguém vai velar por ele? Já sabemos quem o matou? Não sabemos, mas desconfiamos. Foi a imprudência de sucessivos governos e seus megalomaníacos projetos de “desenvolvimento”. Junto a isso, a corrida pelo ouro, o desmatamento desenfreado. A floresta e os seus rios são vítimas do mercado que pressiona com suas “cotações internacionais”. Os garimpos invadem as terras indígenas, contaminando as águas. As matas ciliares continuam a cair.</p>\n\n<p>Alguém já escreveu o obituário do Bacajá, este afluente do grande rio Xingu?  Aqui, nesta coluna, uma pequena tentativa de alertar ao que está acontecendo em uma das bacias mais importantes do país. Muita gente já sente a falta do Bacajá, de sua água, de seus peixes. Até pouco tempo, ele era vigoroso. Cheio de vida, generoso: dele brotava a vida. Hoje, ribeirinhos e indígenas estão sem água e sem alimento.</p>\n\n<p>A morte do Bacajá parece ter sido dolorosa. Sujo e poluído, ele foi sufocado. Morreu por falta de oxigênio. O aspecto de seu cadáver é repugnante: verde e gosmento. Peixes mortos espalham-se por suas margens. As autoridades e os cientistas são categóricos: não se aproximem do Bacajá! Tomar sua água, jamais. Está contaminada. Uma faixa, do leito eutrofizado, inicialmente com 30 km, foi se alargando, até chegar no Xingu.</p>\n\n<p>Em uma declaração ao repórter Guilherme Guerreiro, do site Sumaúma, o biólogo e pesquisador Dilailson de Souza, do Laboratório de Ecologia da Universidade Federal do Pará (UFPA), que está fazendo os testes da qualidade da água no Bacajá, <a href=\"https://sumauma.com/a-volta-grande-do-xingu-esta-morrendo-de-sede-e-o-governo-lula-fracassa-em-impedir-o-ecocidio/\" target=\"_blank\" rel=\"noopener nofollow\">ilustrou o que significa</a> este processo de decomposição. “O rio está dizendo: ‘Eu estou doente. Por esses termos a que estou submetido, de remoção da mata ciliar, de dinâmica do uso e ocupação do solo, e principalmente de redução da vazão’”.</p>\n\n<p>Demorou um mês inteirinho para a chamada grande imprensa reconhecer a triste morte do Bacajá. Após a denúncia em 24 de outubro por indígenas Xikrin na Volta Grande do Xingu, uma <a href=\"https://infoamazonia.org/2026/11/06/rio-bacaja-fica-verde-e-tem-trecho-de-30-km-contaminado-por-bacterias-que-ameacam-comunidades-no-xingu/\" target=\"_blank\" rel=\"noopener nofollow\">primeira reportagem de Kevin Damásio</a>, da InfoAmazonia, revelou um laudo apontando a situação crítica. Isso foi publicado em 6 de novembro. A imprensa paraense também passou a apontar o problema. Mas só agora, no último sábado, a crise ganhou destaque na imprensa nacional, com uma curta reportagem no Jornal Nacional.</p>\n\n<p>Talvez seja algum resquício da esperança cristã de que, como Lázaro, reviverá o Bacajá. Não é impossível, mas bastará o milagre das chuvas? Os pesquisadores não querem apontar os culpados, falam em causas difusas; uma mistura de El Niño com mudanças climáticas e o impacto das “ações antrópicas”.</p>\n\n<p>Por ações antrópicas entendamos destruição, devastação. Essa tem sido a sina da bacia do Xingu dos últimos anos. É o preço das escolhas feitas pelas administrações de Lula e Dilma Rousseff, quando levaram adiante a construção da hidrelétrica de Belo Monte. Cientistas, organizações da sociedade civil e principalmente os habitantes da Volta Grande do Xingu avisaram que barrar o rio levaria a um desastre de grandes proporções. E este desastre chegou.</p>\n\n<strong>Crônica de uma morte anunciada</strong>\n\n<p>Belo Monte e as transformações nesta região do Pará elevaram o desmatamento e as queimadas. A terra sem a sua floresta foi tomada por pastos e lavouras de grãos. Mais sedimentos, mais nutrientes e mais fertilizantes jogados na água sufocam a vida. Em um ano de Super El Niño, as consequências se tornaram piores.</p>\n\n<p>Na reportagem do Jornal Nacional, um bom espaço foi dedicado às explicações dadas por um representante da empresa Norte Energia, concessionária da hidrelétrica de Belo Monte. Como parte da obra, a água da bacia do Xingu foi desviada para alimentar as turbinas. O representante negava qualquer relação entre as operações da empresa e a morte do Bacajá. Mas o Ministério Público Federal pede mais ações por parte da empresa, que já foi obrigada pela Justiça a prover água potável para as populações ribeirinhas.</p>\n\n<p>Além disso, já passou mais de um ano desde que o Ibama requereu à empresa gestora de Belo Monte que apresente um novo regime de vazão para a bacia do Xingu. A Norte Energia contestou a medida na Justiça, e não obteve vitória. E mesmo com um prazo estendido pelo Ibama para cumprir com requerimento, não apresenta respostas. Em setembro, a empresa foi multada em R$ 35 milhões por dano ambiental grave.</p>\n\n<p>A crônica da morte anunciada do Bacajá infelizmente não é um caso isolado no Brasil. Ao longo de décadas, grandes projetos hidrelétricos foram feitos sem respeitar as populações ribeirinhas e muito menos as outras formas de vida que dependem dos rios livres e saudáveis.</p>\n\n<p>O argumento de que precisamos de conforto e energia barata não pode ofuscar os danos que estão sendo vistos agora, apenas poucos anos depois do início das operações de Belo Monte. Durante todo o processo de licenciamento ambiental da hidrelétrica, alertou-se de que a gestão sobre o fluxo da água não levava em conta as mínimas condições de sobrevivência do rio Xingu e seus afluentes.</p>\n\n<p>Discutiu-se exatamente a necessidade de vazões ecológicas, ou seja, quantidades de água correndo no rio que mantenham a biodiversidade e que possam garantir a segurança alimentar e o acesso à água de indígenas e ribeirinhos.</p>\n\n<p>Nada disso foi respeitado. A morte do Bacajá, verde, fétido, está aí para nos mostrar que este crime ambiental não deveria ficar impune.</p>\n\n<strong>Saiba mais</strong>\n\n<p>A foto que está no topo desta coluna é de Luis Ushirobira, amigo, fotógrafo baseado em Belém, que em recentes andanças pela Amazônia, foi um dos primeiros a flagrar a massiva eutrofização do Bacajá. Aqui seguem mais imagens feitas por ele, que contam com contundência o que está passando na bacia do Xingu:</p>",
-   "imagem": "dados/imagens/requiem-para-um-rio-amazonico.webp",
-   "autor": "Gustavo Faleiros",
-   "data_iso": "2026-12-03T15:00:00+00:00",
-   "editoria": "Geral",
-   "fonte": "Agência Pública",
-   "fonte_url": "https://apublica.org/2026/12/requiem-para-um-rio-amazonico/",
-   "tags": [
-    "Português",
-    "Amazônia",
-    "El Niño",
-    "meio ambiente",
-    "povos indígenas",
-    "Xingu"
    ]
   },
   {
