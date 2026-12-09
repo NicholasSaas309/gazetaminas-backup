@@ -8,7 +8,7 @@ window.GM_DADOS = {
   "Brasil de Fato"
  ],
  "credito_fonte": "Agência Brasil • ONU News • Agência Pública • Brasil de Fato",
- "atualizado_em": "2026-12-08T22:40:55.758065+00:00",
+ "atualizado_em": "2026-12-09T07:15:36.884491+00:00",
  "editorias": [
   "Política",
   "Economia",
@@ -23,6 +23,300 @@ window.GM_DADOS = {
   "Geral"
  ],
  "noticias": [
+  {
+   "id": "pacote-fiscal-camara-aprova-urgencia-para-pl-que-taxa-big-techs",
+   "titulo": "Pacote fiscal: Câmara aprova urgência para PL que taxa big techs",
+   "resumo": "O plenário da Câmara dos Deputados aprovou, nesta terça-feira (8), o regime de urgência do projeto de lei (PL) 6155/2026, que traz medidas de parte do novo pacote fiscal do governo federal, apresentado um dia antes. Foram 318 votos...",
+   "corpo_html": "<p><strong>O plenário da Câmara dos Deputados aprovou, nesta terça-feira (8), o regime de urgência do projeto de lei (PL) 6155/2026, que traz medidas de parte do <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-preve-aperto-em-limite-de-gastos-e-tributos-bancos\" target=\"_blank\" rel=\"noopener nofollow\">novo pacote fiscal do governo federal</a>, apresentado um dia antes. Foram 318 votos favoráveis e 153 contrários.</strong></p>\n\n<p>O pedido de urgência foi apresentado pelo líder do governo na Casa, deputado Paulo Pimenta (PT-RS). O regime de urgência dispensa prazos de análise e a necessidade de a medida tramitar em comissões da Câmara e, com isso, ela já pode ser votada em plenário, o que deve ocorrer nesta quarta-feira (9).</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-r-572-com-reacao-pacote-fiscal\" target=\"_blank\" rel=\"noopener nofollow\">Dólar sobe a R$ 5,72 com reação ao pacote fiscal.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-preve-fundo-para-investimentos-com-economia-de-recursos\" target=\"_blank\" rel=\"noopener nofollow\">Pacote fiscal prevê fundo para investimentos com economia de recursos.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-preve-aperto-em-limite-de-gastos-e-tributos-bancos\" target=\"_blank\" rel=\"noopener nofollow\">Pacote fiscal prevê aperto em limite de gastos e tributos a bancos.</a></li></ul><strong>O pacote fiscal prevê a tributação das grandes plataformas digitais, as chamadas big techs, aumento da contribuição sobre o lucro dos bancos e mudanças na tributação de pessoas físicas com rendimentos acima de R$ 600 mil por ano provenientes da atividade rural. </strong></p>\n\n<p>No caso das empresas de tecnologia, a proposta do governo cria a Contribuição de Intervenção no Domínio Econômico sobre Serviços Digitais (Cide-Digital), com alíquota de 5% sobre a receita bruta obtida no Brasil em determinadas atividades digitais. Se aprovada, a contribuição alcançaria receitas provenientes de publicidade digital, exploração econômica de dados de usuários e intermediação digital de bens, serviços e conteúdos. A taxação incidiria sobre aquelas empresas com faturamento global acima de R$ bilhões por ano.</p>\n\n<p>\"Estamos falando de empresas que faturam mais de R$ 3 bilhões. Estamos falando das grandes plataformas, que detêm um percentual enorme do comércio e dos serviços no Brasil, e que não pagam. E que tem esse debate no mundo inteiro\", argumentou Pimenta.</p>\n\n<p>No caso dos bancos, o texto prevê aumento da alíquota da Contribuição Social sobre o Lucro Líquido (CSLL) de 20% para 25%. No agronegócio, o texto institui uma cobrança de Imposto de Renda mínimo de 10% para produtores rurais com renda anual superior a R$ 600 mil. Ao todo, de acordo com projeções do governo, as medidas devem ter impacto fiscal de R$ 18 bilhões com novas receitas em 2027.</p>\n\n<p>\"Esse projeto não pode ter polêmica na sociedade, porque ele, de fato, taxa o andar de cima, que hoje não paga. Vai tributar banco, vai tributar pessoa física do agro que ganha mais de R$ 600 mil por ano e vai tributar quem ganha e não paga, que são as big techs\", defendeu Jandira Feghali (PCdoB-RJ).</p>\n\n<p>Do lado da oposição, a proposta foi bastante criticada por Pedro Lupion (Republicanos-PR), que não concorda com as novas tributações.</p>\n\n<p>\"Não estamos falando aqui de ajuste fiscal, porque não há nenhum tipo de ajuste. Isso é mais um tarifaço no bolso daquele que produz, daquele que gera emprego e renda\", reclamou. \"O mesmo governo que diz que precisa incentivar investimento quer tributar investimento\", acrescentou, ao comentar.</p>\n\n<p><strong>De acordo com o presidente da Câmara, Hugo Motta (Republicanos-PB), o objetivo de aprovar as medidas de ajuste ainda este ano é garantir o início de 2027 com perspectiva de queda dos juros, controle da cotação do dólar e aumento dos investimentos</strong>.</p>\n\n<p>\"Entendemos que as medidas, em que parte inicia a tramitação pelo Senado e outra parte pela Câmara, terão total prioridade na pauta, para que o trabalho do Congresso possa se dar de maneira responsável, comprometida e compromissada com o futuro do Brasil, e para que a sinalização a ser dada neste momento seja a melhor possível, para termos um ambiente de tranquilidade do ponto de vista econômico\", afirmou.</p>\n\n<p>O relator do PL 6155/2026 na Casa é o deputado Claudio Cajado (PP-BA)</p>\n\nDiferentes medidas\n\n<p>A nova etapa do pacote de ajuste fiscal anunciada pelo governo federal também envolve medidas para conter despesas e ampliar os investimentos públicos. O plano foi anunciado pelo ministro do Planejamento e Orçamento, Bruno Moretti, o ministro da Fazenda, Dario Durigan. O futuro ministro da Fazenda, Luiz Carlos Trabuco, acompanhou o anúncio.</p>\n\n<p>Com economia estimada em R$ 78,4 bilhões em 2027 e R$ 297,8 bilhões até 2030, o plano inclui o corte de 30% nas emendas parlamentares e nos fundos Partidário e Eleitoral, a criação de um limite para o crescimento dos gastos públicos quando a dívida estiver em alta.</p>\n\n<p>Além do projeto de lei que tramita na Câmara, uma Proposta de Emenda Constitucional (PEC) também começou a tramitar no Senado nesta terça, onde deverá ser votada rapidamente.</p>\n\n<p>Uma terceira medida consistirá na edição de um decreto presidencial para <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-prepara-cobranca-de-iof-sobre-titulos-isentos-como-lci-e-lca\" target=\"_blank\" rel=\"noopener nofollow\">instituir a cobrança de Imposto sobre Operações Financeiras (IOF) sobre aplicações em Letras do Crédito Imobiliário (LCI) e Letras de Crédito do Agronegócio (LCA) e outros títulos de crédito incentivados</a>.</p>",
+   "imagem": "dados/imagens/pacote-fiscal-camara-aprova-urgencia-para-pl-que-taxa-big-techs.jpg",
+   "autor": "Pedro Rafael Vilela - Repórter da Agência Brasil",
+   "data_iso": "2026-12-08T22:09:00-03:00",
+   "editoria": "Política",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/pacote-fiscal-camara-aprova-urgencia-para-pl-que-taxa-big-techs",
+   "tags": [
+    "Pacote fiscal",
+    "Câmara dos Deputados",
+    "regime de urgência"
+   ]
+  },
+  {
+   "id": "com-29-editoras-independentes-feira-do-livro-periferico-comeca-nesta-quinta-10-no-sesc-con",
+   "titulo": "Com 29 editoras independentes, Feira do Livro Periférico começa nesta quinta (10) no Sesc Consolação",
+   "resumo": "A Feira do Livro Periférico 2026 começa nesta quinta-feira (10) no Sesc Consolação, na região central de São Paulo. Com a participação de 29 editoras, o evento busca dar visibilidade à produção literária das periferias e aproximar leitores...",
+   "corpo_html": "A Feira do Livro Periférico 2026 começa nesta quinta-feira (10) no Sesc Consolação, na região central de São Paulo. Com a participação de 29 editoras, o evento busca dar visibilidade à produção literária das periferias e aproximar leitores de autores e editoras independentes. Todas as atividades são gratuitas. Realizada pela Câmara Periférica do Livro e […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/08/com-29-editoras-independentes-feira-do-livro-periferico-comeca-nesta-quinta-10-no-sesc-consolacao/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Pietra Alcântara",
+   "data_iso": "2026-12-09T00:47:01+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/08/com-29-editoras-independentes-feira-do-livro-periferico-comeca-nesta-quinta-10-no-sesc-consolacao/",
+   "tags": [
+    "Cultura",
+    "cultura",
+    "editoras independentes",
+    "Feira do Livro Periférico",
+    "literatura",
+    "literatura negra"
+   ]
+  },
+  {
+   "id": "comunicacao-popular-exige-debate-politico-comum-e-ocupacao-de-todas-as-plataformas-defende",
+   "titulo": "Comunicação popular exige debate político comum e ocupação de todas as plataformas, defende Nina Fideles",
+   "resumo": "A integração da comunicação popular passa pelo aprofundamento do debate político e por um entendimento comum sobre a comunicação e o jornalismo que se produz. A defesa foi feita pela diretora-executiva do Brasil de Fato, Nina Fideles,...",
+   "corpo_html": "A integração da comunicação popular passa pelo aprofundamento do debate político e por um entendimento comum sobre a comunicação e o jornalismo que se produz. A defesa foi feita pela diretora-executiva do Brasil de Fato, Nina Fideles, nesta terça-feira (8), no 3º Seminário Internacional de Comunicação para a Integração, promovido pelo Centro de Estudos da […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/08/comunicacao-popular-exige-debate-politico-comum-e-ocupacao-de-todas-as-plataformas-defende-nina-fideles/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Pietra Alcântara",
+   "data_iso": "2026-12-09T00:37:09+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/08/comunicacao-popular-exige-debate-politico-comum-e-ocupacao-de-todas-as-plataformas-defende-nina-fideles/",
+   "tags": [
+    "alba movimentos",
+    "américa latina",
+    "articulação internacional",
+    "brasil de fato",
+    "CGI.br",
+    "comunicação para a integração"
+   ]
+  },
+  {
+   "id": "mega-sena-acumula-para-r-7-milhoes-confira-os-numeros-sorteados",
+   "titulo": "Mega-Sena acumula para R$ 7 milhões; confira os números sorteados",
+   "resumo": "Nenhum apostador acertou as seis dezenas do Concurso 3.096 da Mega-Sena, realizado nesta terça-feira (8). O prêmio acumulou e está estimado em R$ 7 milhões para o próximo sorteio. Os números sorteados foram: 28 - 30 - 36 - 44 - 53 - 59 15...",
+   "corpo_html": "<p>Nenhum apostador acertou as seis dezenas do Concurso 3.096 da Mega-Sena, realizado nesta terça-feira (8). <strong>O prêmio acumulou e está estimado em R$ 7 milhões para o próximo sorteio.</strong></p>\n\n<p><strong>Os números sorteados foram: 28 - 30 - 36 - 44 - 53 - 59</strong></p>\n\n<ul>\n\t<li>15 apostas acertaram cinco dezenas e irão receber R$ 50.698,15 cada</li>\n\t<li>1.350 apostas acertaram quatro dezenas e irão receber R$ 804,73 cada</li>\n</ul>\n\nApostas\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/mega-da-virada-caixa-anuncia-que-premio-deve-superar-r-1-bilhao\" target=\"_blank\" rel=\"noopener nofollow\">Mega da Virada: Caixa anuncia que prêmio deve superar R$ 1 bilhão.</a></li></ul><strong>Para o próximo concurso, as apostas podem ser feitas até às 20h de quinta-feira (10)</strong> <strong>em qualquer lotérica do país ou <a href=\"https://loterias.caixa.gov.br/Paginas/Mega-Sena.aspx\" target=\"_blank\" rel=\"noopener nofollow\">pela internet, no site</a> ou aplicativo da Caixa.</strong></p>\n\n<p>A aposta simples, com seis dezenas, custa R$ 6.</p>",
+   "imagem": "dados/imagens/mega-sena-acumula-para-r-7-milhoes-confira-os-numeros-sorteados.jpg",
+   "autor": "Agência Brasil",
+   "data_iso": "2026-12-08T21:32:00-03:00",
+   "editoria": "Geral",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-sena-acumula-para-r-7-milhoes-confira-os-numeros-sorteados",
+   "tags": [
+    "Mega-Sena",
+    "loterias",
+    "Caixa"
+   ]
+  },
+  {
+   "id": "reducao-da-maioridade-penal-nao-diminui-criminalidade-e-antecipa-entrada-em-faccoes-alerta",
+   "titulo": "Redução da maioridade penal não diminui criminalidade e antecipa entrada em facções, alerta professor da USP",
+   "resumo": "A redução da maioridade penal de 18 para 16 anos para todos os tipos de crime foi aprovada por uma comissão especial que analisa a Proposta de Emenda à Constituição (PEC) nesta terça-feira (8). A bancada do PT e outros partidos de esquerda...",
+   "corpo_html": "A redução da maioridade penal de 18 para 16 anos para todos os tipos de crime foi aprovada por uma comissão especial que analisa a Proposta de Emenda à Constituição (PEC) nesta terça-feira (8). A bancada do PT e outros partidos de esquerda tentaram adiar a votação da proposta, mas não conseguiram. Segundo a Sociedade […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/08/reducao-da-maioridade-penal-nao-diminui-criminalidade-e-antecipa-entrada-em-faccoes-alerta-professor-da-usp/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Larissa Bohrer",
+   "data_iso": "2026-12-09T00:25:16+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/08/reducao-da-maioridade-penal-nao-diminui-criminalidade-e-antecipa-entrada-em-faccoes-alerta-professor-da-usp/",
+   "tags": [
+    "Rádio Brasil de Fato",
+    "análise de políticas públicas",
+    "brasil",
+    "câmeras de segurança",
+    "conexão bdf",
+    "crime"
+   ]
+  },
+  {
+   "id": "pacto-pos-holocausto-acabou-hoje-diz-diretor-da-fundacao-rosa-luxemburgo-sobre-vitoria-da-",
+   "titulo": "‘Pacto pós-Holocausto acabou hoje’, diz diretor da Fundação Rosa Luxemburgo sobre vitória da AfD na Alemanha",
+   "resumo": "Andreas Behn lembra que alemães descumpriram a promessa após holocausto de não permitir mais extrema direita no poder Fonte",
+   "corpo_html": "Andreas Behn lembra que alemães descumpriram a promessa após holocausto de não permitir mais extrema direita no poder\n<p><a href=\"https://www.brasildefato.com.br/2026/12/08/pacto-pos-holocausto-acabou-hoje-diz-diretor-da-fundacao-rosa-luxemburgo-sobre-vitoria-da-afd-na-alemanha/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Larissa Bohrer",
+   "data_iso": "2026-12-09T00:15:06+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/08/pacto-pos-holocausto-acabou-hoje-diz-diretor-da-fundacao-rosa-luxemburgo-sobre-vitoria-da-afd-na-alemanha/",
+   "tags": [
+    "Rádio Brasil de Fato",
+    "alternativa para a alemanha",
+    "Andreas Behn",
+    "cdn e afd",
+    "chanceler friedrich merz",
+    "crise política alemã"
+   ]
+  },
+  {
+   "id": "entenda-o-que-muda-com-pec-que-reduz-maioridade-penal",
+   "titulo": "Entenda o que muda com a PEC que reduz a maioridade penal",
+   "resumo": "Aprovada por ampla maioria em uma comissão especial da Câmara dos Deputados, nesta terça-feira (8), a Proposta de Emenda Constitucional (PEC) que reduz a maioridade penal no país para 16 anos está pronta para ser votada em plenário, o que...",
+   "corpo_html": "<p>Aprovada por ampla maioria em uma comissão especial da Câmara dos Deputados, nesta terça-feira (8), a Proposta de Emenda Constitucional (PEC) que reduz a maioridade penal no país para 16 anos está pronta para ser votada em plenário, o que pode ocorre ainda essa semana.</p>\n\n<p><strong>Após quase quatro horas de debates, ao final da sessão o deputado Mendonça Filho (União-PE), relator do texto, disse que a votação já pode ocorrer nesta quarta-feira (9). </strong>A inclusão na pauta do plenário, no entanto, depende do presidente da Casa, Hugo Motta (Republicanos-PB).</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/comissao-aprova-reducao-da-maioridade-penal-para-16-anos\" target=\"_blank\" rel=\"noopener nofollow\">Comissão aprova redução da maioridade penal para 16 anos.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/boulos-defende-orcamento-participativo-nacional-partir-de-2027\" target=\"_blank\" rel=\"noopener nofollow\">Boulos defende orçamento participativo nacional a partir de 2027.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-do-df-propoe-federalizacao-ou-privatizacao-do-brb\" target=\"_blank\" rel=\"noopener nofollow\">Governo do DF propõe federalização ou privatização do BRB .</a></li></ul>A PEC da maioridade penal aprovada na comissão é um projeto substitutivo (alternativo) de Mendonça Filho, que consolida ao menos três propostas similares que já tramitavam há anos na Câmara dos Deputados. <strong>O texto propõe alterar o Artigo 228 da Constituição Federal, reduzindo a idade penal para todos os tipos de crimes, mas em condições diferenciadas para jovens de 16 e 17 anos.</strong></p>\n\n<p><strong>Pela proposta, esse grupo etário deverá cumprir pena em estabelecimentos prisionais separados daqueles destinados aos adultos, com tratamento menos gravoso na aplicação e execução da pena. </strong></p>\n\n<p>Caso a PEC seja aprovada, esses parâmetros deverão ser definidos em uma lei própria a ser votada pelo Congresso Nacional em até 180 dias (seis meses). Enquanto a lei não for aprovada, continuam valendo as regras atuais da maioridade penal a partir dos 18 anos, e as medidas socioeducativas previstas no Estatuto da Criança e do Adolescente (ECA) para jovens de 16 e 17 anos. Apesar da pena poder ser inferior para adolescentes com menos de 18 anos, os critérios de reincidência e de prescrição penal serão os mesmos aplicados para os adultos.</p>\n\n<p><strong>Segundo Mendonça, esses parâmetros de tratamento menos gravoso, inscritos na emenda constitucional, poderão ser um redutor de pena para adolescentes entre 16 e 17 anos ou mesmo um teto no tempo de condenação para essa faixa etária, com um máximo de 15 anos em regime fechado, em alusão a experiência de outros países.</strong></p>\n\n<p>\"O relatório é consistente e vai na direção correta. Sintoniza com as melhores práticas do mundo\", defendeu o relator. Segundo ele, das 20 nações mais desenvolvidas do mundo, 19 praticam direito penal juvenil abaixo dos 18 anos, como Japão, França, Alemanha e Estados Unidos (EUA).</p>\n\n<p><strong>Os estabelecimentos prisionais especiais para adolescentes de 16 e 17 anos poderão ser disponibilizados a partir de adaptações de unidades já existentes do sistema socioeducativo, de acordo com o relator. </strong></p>\n\n<p><strong>A União, os estados e o Distrito Federal também poderão aproveitar órgãos, pessoal e infraestrutura hoje destinados ao atendimento socioeducativo, mediante alteração de competências, reafetação de bens e cessão de servidores.</strong></p>\n\nTramitação\n\n<p>Por ser uma mudança constitucional, o quórum de aprovação exigido é de três quintos dos membros de cada Casa, em dois turnos de votação, o que equivale a pelo menos 308 votos favoráveis na Câmara dos Deputados (do total de 513 deputados).</p>\n\n<p>Se passar na Câmara, o texto será analisado pelos senadores. Um acordo com o presidente do Senado, Davi Alcolumbre (União-AP), retirou de pauta [https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/alcolumbre-retira-maioridade-penal-da-pauta-e-vai-aguardar-camara] uma outra PEC que tramitava na Casa, sobre o mesmo assunto, para aguardar a decisão da Câmara.</p>\n\n<p>Bandeira histórica de partidos de oposição e setores conservadores, a redução da maioridade penal enfrenta resistência em partidos de esquerda e em entidades de defesa de direitos de crianças e adolescentes.</p>\n\nDebate\n\n<p>Durante a sessão desta terça, parlamentares da federação PT-PCdoB-PV e da federação PSOL-Rede tentaram obstruir os trabalhos, com requerimentos pelo adiamento da votação. Todos foram negados pelos integrantes do colegiado, formado, em sua maioria, por parlamentares de centro e de direita, incluindo os mais conservadores.</p>\n\n<p>\"O Estatuto da Criança e do Adolescente foi uma conquista civilizacional brasileira. Dar um passo atrás nesse estatuto é muito grave. Eu sei que nós vivemos um drama no que se refere à segurança pública. A gente deveria controlar armas e munições, perseguir o dinheiro que sustenta o crime organizado, avançar em perícia independente para a elucidação de homicídios\", afirmou a deputada Talíria Petrone (PSOL-RJ).</p>\n\n<p>Já o deputado Alencar Santana (PT-SP) criticou o que chamou de \"debate hipócrita\" em torno do tema. \"Os mesmos que querem o rigor contra os adolescentes e as crianças são os que querem passar a mão na cabeça dos golpistas de 8 de janeiro. Para eles, querem anistia; para o adolescente, querem encarceramento\", disse. Santana também rebateu o fato de os defensores da redução usarem a aprovação popular ao tema como pretexto para aprovar a medida. \"Vamos então acabar com as emendas parlamentares, a sociedade também é favorável\", ironizou.</p>\n\n<p>O deputado Da Vitória argumentou que a proposta é necessária para criar mais um fator de segurança. \"É uma decisão [sua] se você vai ser bandido ou não vai. O que não podemos é deixar de criar uma regra, um fator inibitório, para as pessoas não cometerem crime\", disse.</p>",
+   "imagem": "dados/imagens/entenda-o-que-muda-com-pec-que-reduz-maioridade-penal.jpg",
+   "autor": "Pedro Rafael Vilela - Repórter da Agência Brasil",
+   "data_iso": "2026-12-08T20:57:00-03:00",
+   "editoria": "Política",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/entenda-o-que-muda-com-pec-que-reduz-maioridade-penal",
+   "tags": [
+    "Maioridade Penal",
+    "Mendonça Filho"
+   ]
+  },
+  {
+   "id": "governo-conclui-portal-unico-para-simplificar-comercio-exterior",
+   "titulo": "Governo conclui Portal Único para simplificar comércio exterior",
+   "resumo": "Após 12 anos de implementação, o governo federal realizou nesta terça-feira (8), em Brasília, a entrega oficial do Portal Único de Comércio Exterior, plataforma digital criada para simplificar os procedimentos de importação e exportação no...",
+   "corpo_html": "<p><strong>Após 12 anos de implementação, o governo federal realizou nesta terça-feira (8), em Brasília, a entrega oficial do Portal Único de Comércio Exterior, plataforma digital criada para simplificar os procedimentos de importação e exportação no Brasil. </strong></p>\n\n<p>A ferramenta integra sistemas e informações de 18 órgãos públicos, com o objetivo de reduzir a burocracia, diminuir custos e agilizar operações comerciais.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/brasil-simplifica-exportacao-de-cosmeticos-para-america-latina\" target=\"_blank\" rel=\"noopener nofollow\">Brasil simplifica exportação de cosméticos para América Latina.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-08/durigan-defende-que-brasil-deve-ampliar-comercio-exterior\" target=\"_blank\" rel=\"noopener nofollow\">Durigan defende que Brasil deve ampliar comércio exterior.</a></li></ul>Coordenada pelo Ministério do Desenvolvimento, Indústria, Comércio e Serviços (Mdic) e pela Receita Federal, a iniciativa é resultado de uma parceria com a Confederação Nacional da Indústria (CNI) e o setor privado. Segundo o governo, a modernização deve proporcionar uma economia estimada em R$ 40 bilhões por ano.</p>\n\n<p>A cerimônia contou com a participação do vice-presidente da República, Geraldo Alckmin, do ministro do Desenvolvimento, Indústria, Comércio e Serviços, Márcio Elias Rosa, e do ministro da Agricultura, André de Paula, além de representantes de instituições parceiras.</p>\n\nMenos burocracia\n\n<p>O <a href=\"https://portalunico.siscomex.gov.br/portal/\" target=\"_blank\" rel=\"noopener nofollow\">Portal Único reúne, em um ambiente digital</a>, procedimentos antes realizados em diferentes sistemas e órgãos públicos. A proposta é evitar a repetição de informações, reduzir documentos e tornar mais rápido o processo de liberação de mercadorias.</p>\n\n<p>Entre os resultados alcançados, o governo destaca:</p>\n\n<ul>\n\t<li>Queda no prazo médio de importação de 17 para 6,8 dias;</li>\n\t<li>Queda no prazo médio de exportação de 13 para 4,5 dias;</li>\n\t<li>Redução de 75% no volume mensal de licenças e autorizações;</li>\n\t<li>Diminuição de 70% dos documentos exigidos;</li>\n\t<li>Redução de 60% dos campos de preenchimento;</li>\n\t<li>Queda de 80% no tempo de liberação do Controle de Carga e Trânsito (CCT) Aéreo.</li>\n</ul>\n\n<p>No Instituto Nacional de Metrologia, Qualidade e Tecnologia (Inmetro), a aprovação de licenças caiu de 11 para quatro dias. No transporte aéreo, a liberação de cargas passou de quatro dias para um. Na Agência Nacional de Vigilância Sanitária (Anvisa), acabou o prazo de 48 horas de espera entre o pagamento da taxa e o início da análise.</p>\n\nAmbiente de negócios\n\n<p>Durante a cerimônia, Alckmin ressaltou a importância de eliminar exigências desnecessárias para melhorar o ambiente de negócios.</p>\n\n<blockquote>\n<p>“É fácil criar exigência, mas tirar exigência sem tirar o mérito, é persistência e política pública, é extremamente necessário. Temos que ter um esforço permanente de desburocratizar e reduzir custos”, afirmou o vice-presidente.</p>\n</blockquote>\n\nExpectativas\n\n<p><strong>Segundo o Mdic, a expectativa é reduzir para cinco dias o prazo médio das importações ao longo de 2027.</strong></p>\n\n<p>Cada dia a menos tem peso na economia. O Mdic estima que um dia a mais de espera custa cerca de R$ 28,7 bilhões por ano ao comércio exterior brasileiro. Dados do ministério mostram que, em 2025, o país tinha 60.115 empresas importadoras e 29.818 exportadoras.</p>\n\nImplementação gradual\n\n<p>O programa foi lançado em abril de 2014 e passou por diferentes etapas de implementação. As operações de exportação começaram a migrar para a plataforma em 2017, com conclusão em 2018. A integração dos procedimentos de importação iniciou-se em 2018 e foi concluída em 2026, após uma revisão mais ampla dos processos e sistemas.</p>\n\n<p>Para o ministro Márcio Elias Rosa, a entrega representa um avanço na modernização econômica do país.</p>\n\n<blockquote>\n<p>“O Brasil se moderniza. A plataforma facilita o comércio. Demoramos para chegar neste momento, mas o mais valioso é que nós chegamos”, declarou.</p>\n</blockquote>\n\n<p>O ministro também destacou os resultados do comércio exterior brasileiro em 2026, com recordes na corrente de comércio, no superávit e nas exportações.</p>\n\nMais competitividade\n\n<p>Márcio Elias Rosa relacionou os avanços à ampliação dos acordos comerciais firmados pelo Brasil. Segundo ele, o acordo entre Mercosul e União Europeia já representa crescimento de 28,7% nas exportações brasileiras, enquanto o acordo com Singapura, em vigor desde agosto, contribuiu para uma alta de 10,4%.</p>\n\n<p>O ministro destacou ainda que a parcela do comércio brasileiro coberta por preferências tarifárias passou de aproximadamente 12% para 31%.</p>\n\n<p>Alckmin também ressaltou a importância de ampliar o acesso da indústria nacional aos mercados internacionais. Segundo ele, a exportação é fundamental para setores como o aeronáutico, que depende da presença em mercados estrangeiros para sustentar sua produção.</p>\n\n<p>A expectativa do governo é que a integração dos sistemas, a redução de exigências administrativas e a maior previsibilidade das operações tornem o Brasil mais competitivo no comércio internacional, facilitando a atuação de empresas exportadoras e importadoras.</p>",
+   "imagem": "dados/imagens/governo-conclui-portal-unico-para-simplificar-comercio-exterior.jpg",
+   "autor": "Wellton Máximo – Repórter da Agência Brasil",
+   "data_iso": "2026-12-08T20:56:00-03:00",
+   "editoria": "Economia",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-conclui-portal-unico-para-simplificar-comercio-exterior",
+   "tags": [
+    "Comércio Exterior",
+    "Portal Único de Comércio Exterior",
+    "MDIC"
+   ]
+  },
+  {
+   "id": "terceiro-mundo-como-a-historia-dos-paises-nao-alinhados-na-guerra-fria-se-conecta-a-atuali",
+   "titulo": "Terceiro Mundo: como a história dos países não alinhados na Guerra Fria se conecta à atualidade",
+   "resumo": "Durante a Guerra Fria, existia um grupo de países que não queria se alinhar automaticamente nem ao Ocidente capitalista, nem ao socialismo soviético. Eles ficaram conhecidos como “não alinhados”. Quem conhece essa história de perto é a...",
+   "corpo_html": "Durante a Guerra Fria, existia um grupo de países que não queria se alinhar automaticamente nem ao Ocidente capitalista, nem ao socialismo soviético. Eles ficaram conhecidos como “não alinhados”. Quem conhece essa história de perto é a jornalista, historiadora e professora da Universidade Federal do Rio de Janeiro (UFRJ) Beatriz Bissio, que participou da criação […]\n<p><a href=\"https://www.brasildefato.com.br/podcast/brasil-de-fato-entrevista/2026/12/08/terceiro-mundo-como-a-historia-dos-paises-nao-alinhados-na-guerra-fria-se-conecta-a-atualidade/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "BdF Entrevista",
+   "data_iso": "2026-12-08T23:49:34+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/podcast/brasil-de-fato-entrevista/2026/12/08/terceiro-mundo-como-a-historia-dos-paises-nao-alinhados-na-guerra-fria-se-conecta-a-atualidade/",
+   "tags": [
+    "áfrica",
+    "américa latina",
+    "asia",
+    "Bandung",
+    "Beatriz Bissio",
+    "Brasil no Brics"
+   ]
+  },
+  {
+   "id": "receita-federal-apreende-r-40-milhoes-em-perfumes-falsificados-no-rio",
+   "titulo": "Receita Federal apreende R$ 40 milhões em perfumes falsificados no Rio",
+   "resumo": "A Receita Federal apreendeu nesta terça-feira (8), no Porto do Rio de Janeiro, uma carga de aproximadamente 285 mil perfumes falsificados da marca árabe Lattafa. A mercadoria estava acondicionada em três contêineres provenientes da China,...",
+   "corpo_html": "<p><strong>A Receita Federal apreendeu nesta terça-feira (8), no Porto do Rio de Janeiro, uma carga de aproximadamente 285 mil perfumes falsificados da marca árabe Lattafa. A mercadoria estava acondicionada em três contêineres provenientes da China, com peso estimado em 81 toneladas.</strong></p>\n\n<p>De acordo com a Receita, o valor da carga foi estimado em cerca de R$ 40 milhões. A inautenticidade dos produtos foi confirmada pelo representante da marca, que providenciará o respectivo laudo técnico.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/cigarro-apreendido-pela-receita-federal-vai-virar-fertilizante\" target=\"_blank\" rel=\"noopener nofollow\">Cigarros apreendidos pela Receita Federal vão virar fertilizante .</a></li></ul>\"A Receita Federal mantém atuação permanente no combate ao contrabando, ao descaminho, à pirataria e às demais práticas ilícitas que afetam a economia nacional. A apreensão contribui para a proteção da propriedade intelectual, da livre concorrência e dos consumidores, além de impedir a comercialização de produtos de origem irregular no mercado brasileiro\", disse a Receita. </p>",
+   "imagem": "dados/imagens/receita-federal-apreende-r-40-milhoes-em-perfumes-falsificados-no-rio.jpg",
+   "autor": "Douglas Corrêa - Repórter da Agência Brasil",
+   "data_iso": "2026-12-08T20:43:00-03:00",
+   "editoria": "Economia",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-federal-apreende-r-40-milhoes-em-perfumes-falsificados-no-rio",
+   "tags": [
+    "Rio de Janeiro",
+    "Receita Federal"
+   ]
+  },
+  {
+   "id": "maioria-das-mulheres-ja-sofreu-assedio-ou-violencia-no-trabalho",
+   "titulo": "Maioria das mulheres já sofreu assédio ou violência no trabalho",
+   "resumo": "Mais da metade das brasileiras (55%) afirma já ter sofrido discriminação, constrangimento, violência ou assédio no trabalho pelo fato de ser mulher, e em metade dos casos (50%) o agressor não sofreu punição. Os dados são da pesquisa...",
+   "corpo_html": "<p><strong>Mais da metade das brasileiras (55%) afirma já ter sofrido discriminação, constrangimento, violência ou assédio no trabalho pelo fato de ser mulher, e em metade dos casos (50%) o agressor não sofreu punição. </strong>Os dados são da pesquisa Violência e assédio contra as mulheres no trabalho, lançada nesta segunda-feira (7) pelos institutos Patrícia Galvão e GMR – Inteligência de Mercado, com apoio do Ministério das Mulheres.</p>\n\n<p><strong>A pesquisa mostra ainda que três em cada quatro (75%) conhecem alguma mulher que passou por pelo menos uma dessas situações.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/mapa-interativo-mostra-cidades-com-maior-segregacao-racial-no-pais\" target=\"_blank\" rel=\"noopener nofollow\">Mapa interativo mostra cidades com maior segregação racial no país.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/negros-sao-maioria-no-servico-publico-mas-ainda-ganham-menos\" target=\"_blank\" rel=\"noopener nofollow\">Negros são maioria no serviço público, mas ainda ganham menos.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/homens-atacam-ocupacao-de-mulheres-em-sp-e-agridem-integrantes\" target=\"_blank\" rel=\"noopener nofollow\">Homens atacam ocupação de mulheres em SP e agridem integrantes.</a></li></ul>O levantamento entrevistou 1,2 mil mulheres maiores de 18 anos, entre os dias 13 e 29 de abril de 2026, nas 27 unidades da federação. Segundo o Instituto Patrícia Galvão,<strong> a análise apontou desafios para o reconhecimento de determinadas práticas como formas de assédio.</strong></p>\n\n<blockquote>\n<p>“Quando questionadas espontaneamente sobre o que consideram assédio no trabalho, as mulheres mencionam principalmente situações relacionadas a comentários sobre o corpo, agressões sexuais, cantadas, ameaças e humilhações”, divulgou a entidade.</p>\n</blockquote>\n\n<p><strong>O instituto constatou que situações de práticas abusivas de gestão, como sobrecarga de trabalho, desvalorização profissional, silenciamento e humilhação, desigualdade salarial estrutural, julgamento moral e diversas formas de discriminação, aparecem com menor frequência nas respostas espontâneas.</strong></p>\n\n<p><strong>Quando apresentadas a essa lista de situações de violência mais ampla e detalhada, 88% das entrevistadas disseram já ter vivenciado pelo menos uma delas no trabalho. </strong>Dessas, metade (50%) contou que o agressor não sofreu punição e 5% relatou a demissão dele. Além disso, 22% destas vítimas deixaram voluntariamente a empresa em decorrência do ocorrido e 8% foram demitidas.</p>\n\n<p>“O ambiente de trabalho deveria ser um espaço de realização profissional, e não de sobrevivência emocional. Esta pesquisa revela como a violência e o assédio contra as mulheres ainda permeiam, muitas vezes de forma silenciosa, os ambientes de trabalho em todo o país, comprometendo trajetórias profissionais, afastando talentos e perpetuando desigualdades”, avaliou Vera Vieira, diretora executiva do Instituto Patrícia Galvão, em nota.</p>\n\n<p><strong>Vera destaca que não se pode mais tratar situações que evidenciam um problema estrutural como casos isolados.</strong></p>\n\n<blockquote>\n<p>“Transformar essa realidade é uma responsabilidade compartilhada entre empresas, poder público e sociedade civil e exige compromissos concretos, como a ratificação da Convenção 190 da OIT pelo Brasil”, mencionou.</p>\n</blockquote>\n\n<p><strong>Adotada pela OIT em 2019, a Convenção 190 reconhece o direito de todas as pessoas a um mundo do trabalho livre de violência e assédio, incluindo a violência e o assédio baseados em gênero.</strong></p>\n\nSituações de violência\n\n<p><strong>As experiências mais relatadas pelas entrevistadas sãosobrecarga e acúmulo de funções (57%), desconsideração de opiniões no trabalho (51%), insinuações, cantadas e assédio verbal (51%), comentários invasivos sobre o corpo (50%) e supervisão excessiva (49%).</strong></p>\n\n<p><strong>Humilhações públicas (43%), xingamentos e gritos (42%), invasão ou deboche da vida privada (42%), desigualdade salarial (41%) e a imposição de prazos e tarefas impossíveis de serem cumpridos (40%) também estão entre as situações vivenciadas pelas mulheres.</strong></p>\n\n<p>Uma em cada cinco entrevistadas (20%) relatou ter sofrido agressão ou abuso sexual no trabalho. O mesmo percentual afirmou ter vivenciado situações de discriminação étnicoracial e 9% relataram ter sofrido violência e agressão física.</p>\n\nDenúncias\n\n<p>Após sofrerem situações de violência ou constrangimento no trabalho, as mulheres recorrem principalmente às próprias redes pessoais de apoio, segundo a pesquisa. Entre as entrevistadas que passaram por alguma das situações apresentadas, 38% buscaram familiares ou amigos e 32% recorreram a colegas de trabalho.</p>\n\n<p><strong>Os canais institucionais foram menos mencionados, sendo que 24% recorreram ao superior hierárquico, 18% ao setor de recursos humanos e 13% aos canais de <em>compliance</em>, enquanto apenas 4% mencionaram ter denunciado à polícia.</strong></p>\n\n<p>Entre os motivos apontados pelas mulheres que não levaram o caso ao superior, ao RH ou à polícia estão a minimização da gravidade do ocorrido (24%), o fato de o agressor ocupar uma posição de poder hierárquico (20%), a vergonha (18%), experiências anteriores de impunidade na empresa (17%) e o medo de demissão (15%).</p>\n\n<p>Ainda que algumas mulheres tenham denunciado o agressor à empresa, a responsabilização não foi garantida. Entre as entrevistadas que responderam sobre a reação da empresa, 53% disseram que foram ouvidas, mas o agressor não foi punido. Em 45% dos relatos, houve punição.</p>\n\nConsequências\n\n<p>A análise mostra que as consequências das situações de violência e constrangimento ultrapassam o momento em que ocorrem. Das mulheres que vivenciaram alguma das situações investigadas na pesquisa, 53% relatam ter se sentido ofendidas, 49% tristes e 46% mencionam sentimentos de humilhação e vergonha.</p>\n\n<p>A perda de motivação para trabalhar foi mencionada por 31% das entrevistadas desse grupo, seguida pela perda de confiança profissional (26%) e pela desconfiança em relação ao coletivo de trabalho (25%).</p>\n\n<p>Além disso, 16% relataram queda no desempenho profissional, 15% passaram a sentir medo no ambiente de trabalho e 13% buscaram apoio psicológico. Enquanto a demissão do agressor é mencionada por apenas 5%, a saída voluntária da empresa é relatada por 22% das mulheres que vivenciaram as situações investigadas.</p>",
+   "imagem": "dados/imagens/maioria-das-mulheres-ja-sofreu-assedio-ou-violencia-no-trabalho.jpg",
+   "autor": "Camila Boehm - Repórter da Agência Brasil",
+   "data_iso": "2026-12-08T20:37:00-03:00",
+   "editoria": "Direitos Humanos",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/maioria-das-mulheres-ja-sofreu-assedio-ou-violencia-no-trabalho",
+   "tags": [
+    "violência no trabalho",
+    "Violência de Gênero",
+    "Instituto Patrícia Galvão",
+    "Instituto GMR"
+   ]
+  },
+  {
+   "id": "em-encontro-com-diaz-canel-padilha-anuncia-cooperacao-cientifica-entre-brasil-e-cuba-para-",
+   "titulo": "Em encontro com Díaz-Canel, Padilha anuncia cooperação científica entre Brasil e Cuba para vacinas, testes e medicamentos",
+   "resumo": "Díaz-Canel e Padilha destacaram os laços de solidariedade e os projetos conjuntos em pesquisa, vacinas e medicamentos Fonte",
+   "corpo_html": "Díaz-Canel e Padilha destacaram os laços de solidariedade e os projetos conjuntos em pesquisa, vacinas e medicamentos\n<p><a href=\"https://www.brasildefato.com.br/2026/12/08/em-encontro-com-diaz-canel-padilha-anuncia-cooperacao-cientifica-entre-brasil-e-cuba-para-vacinas-testes-e-medicamentos/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Gabriel Vera Lopes",
+   "data_iso": "2026-12-08T23:33:46+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/08/em-encontro-com-diaz-canel-padilha-anuncia-cooperacao-cientifica-entre-brasil-e-cuba-para-vacinas-testes-e-medicamentos/",
+   "tags": [
+    "Internacional",
+    "alexandre padilha",
+    "arboviroses",
+    "asfixia energética",
+    "Bio-Manguinhos",
+    "biocubafarma"
+   ]
+  },
+  {
+   "id": "dolar-sobe-r-572-com-reacao-pacote-fiscal",
+   "titulo": "Dólar sobe a R$ 5,72 com reação ao pacote fiscal",
+   "resumo": "O dólar fechou em alta nesta terça-feira (8), cotado a R$ 5,7245, após superar R$ 5,80 durante o pregão. No mercado de ações, o Ibovespa recuou cerca de 0,7%, aos 167,7 mil pontos, no menor patamar desde 25 de novembro. O petróleo encerrou...",
+   "corpo_html": "<p><strong>O dólar fechou em alta nesta terça-feira (8), cotado a R$ 5,7245</strong>, após superar R$ 5,80 durante o pregão. No mercado de ações,<strong> o Ibovespa recuou cerca de 0,7%, aos 167,7 mil pontos</strong>, no menor patamar desde 25 de novembro. O petróleo encerrou em alta, com os preços sustentados pelas tensões no Oriente Médio e pela recuperação das importações chinesas.</p>\n\n<p>Os resultados refletem a reação dos investidores sobre a capacidade de aprovação do pacote fiscal e a contenção do avanço da dívida pública.</p>\n\nNúmeros do dia\n\n<ul>\n\t<li>Dólar comercial: R$ 5,724 (+0,53%);</li>\n\t<li>Ibovespa: 167.726,17 pontos (-0,68%);</li>\n\t<li>Petróleo Brent: US$ 90,75 (+0,96%);</li>\n\t<li>Petróleo WTI: US$ 82,29 (+0,86%);</li>\n\t<li>Índice DXY: 104,730 (+0,08%).</li>\n</ul>\n\nDólar\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-preve-fundo-para-investimentos-com-economia-de-recursos\" target=\"_blank\" rel=\"noopener nofollow\">Pacote fiscal prevê fundo para investimentos com economia de recursos.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-preve-aperto-em-limite-de-gastos-e-tributos-bancos\" target=\"_blank\" rel=\"noopener nofollow\">Pacote fiscal prevê aperto em limite de gastos e tributos a bancos.</a></li></ul>O dólar comercial encerrou a sessão com alta de 0,53%, cotado a R$ 5,724. A moeda estadunidense chegou a atingir R$ 5,801 durante a manhã, avanço de 1,89%, antes de reduzir os ganhos ao longo da tarde.</p>\n\n<p>A valorização ocorreu em meio à continuidade das preocupações do mercado com o pacote fiscal apresentado na segunda-feira (7). As propostas, que combinam contenção de despesas e aumento de receitas, têm impacto estimado em aproximadamente R$ 100 bilhões em 2027 e ainda dependem de aprovação do Congresso Nacional.</p>\n\n<p>Entre as principais medidas estão a limitação do crescimento real das despesas públicas a menos de 1,8% quando a dívida estiver em trajetória de alta, além de mecanismos para redução de gastos e mudanças na tributação de determinados setores, como bancos, agronegócio e big techs.</p>\n\n<p>Os investidores têm dúvidas sobre a implementação das medidas e a possibilidade de resistência no Congresso. Parte dos mecanismos de contenção de despesas depende de mudanças legislativas, incluindo uma Proposta de Emenda à Constituição (PEC).</p>\n\n<p>No acumulado do ano, o dólar passou a registrar valorização de 4,29% frente ao real. No exterior, o índice DXY, que mede o desempenho da moeda estadunidense diante de uma cesta de seis divisas fortes, avançava 0,08%, aos 104,730 pontos.</p>\n\n<p>Durante a manhã, o Banco Central brasileiro realizou dois leilões simultâneos de linha, com oferta total de US$ 2 bilhões. A operação consiste na venda de dólares com compromisso de recompra futura e integra as ações sazonais de fornecimento de liquidez ao mercado cambial no fim do ano.</p>\n\nBolsa brasileira\n\n<p>O Ibovespa fechou em queda de 0,68%, aos 167.726,17 pontos, no menor nível desde 25 de novembro. O índice permaneceu no campo negativo durante praticamente toda a sessão, refletindo as preocupações com o cenário fiscal brasileiro e a expectativa pelas decisões de juros no Brasil e nos Estados Unidos.</p>\n\n<p>A mínima do dia foi de 166.411,32 pontos. No fechamento, o giro financeiro da Bolsa somou R$ 28,3 bilhões.</p>\n\n<p>Entre os destaques positivos esteve o Banco do Brasil, cujas ações avançaram 7,45%, em meio às expectativas sobre um novo nome para a presidência da instituição.</p>\n\n<p>O desempenho dos papéis ajudou a reduzir as perdas do índice durante a tarde, mas não foi suficiente para reverter o resultado negativo.</p>\n\n<p>O mercado também acompanhou a perspectiva de juros elevados nas principais economias. Na quarta-feira (9), o Federal Reserve (Fed), banco central dos Estados Unidos, e o Comitê de Política Monetária (Copom) do Banco Central brasileiro anunciam suas decisões sobre as taxas de juros.</p>\n\n<p>Nos Estados Unidos, a expectativa era de elevação de 0,25 ponto percentual nos juros básicos, enquanto, no Brasil, a projeção era de manutenção da Selic em 13,75% ao ano.</p>\n\nPetróleo\n\n<p>Os contratos futuros de petróleo fecharam em alta nesta terça-feira, após oscilarem entre ganhos e perdas durante o pregão. A valorização foi impulsionada pelo aumento das tensões no Oriente Médio e pela recuperação das importações do produto pela China.</p>\n\n<p>O petróleo WTI, referência nos Estados Unidos, para janeiro avançou 0,86%, equivalente a US$ 0,70, e encerrou cotado a US$ 82,29 por barril.</p>\n\n<p>Referência nas negociações internacionais, o barril do Tipo Brent para fevereiro, subiu 0,96%, fechando a US$ 90,75.</p>\n\n<p>As importações chinesas de petróleo superaram 12 milhões de barris por dia em novembro, volume próximo ao registrado em fevereiro. O resultado reforçou as perspectivas de recuperação da demanda do país asiático, especialmente diante da necessidade de recomposição dos estoques e do aumento da atividade de refino.</p>\n\n<p>Outro fator acompanhado pelo mercado foi a intensificação das tensões no Estreito de Ormuz, rota estratégica para o transporte internacional de petróleo. Os ataques a embarcações e as ameaças à navegação elevaram as preocupações com possíveis interrupções no abastecimento.</p>\n\n<p>Apesar da valorização registrada na sessão, as perspectivas de recuperação da produção no Oriente Médio e de recomposição dos estoques globais continuam no radar dos investidores.</p>\n\n<p><em>* Com informações da Reuters</em></p>",
+   "imagem": "dados/imagens/dolar-sobe-r-572-com-reacao-pacote-fiscal.jpg",
+   "autor": "Wellton Máximo – Repórter da Agência Brasil*",
+   "data_iso": "2026-12-08T20:29:00-03:00",
+   "editoria": "Economia",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-r-572-com-reacao-pacote-fiscal",
+   "tags": [
+    "dólar",
+    "Ibovespa",
+    "Pacote fiscal"
+   ]
+  },
+  {
+   "id": "agencia-brasil-ganha-o-primeiro-lugar-no-premio-caudf-de-jornalismo",
+   "titulo": "Agência Brasil ganha o primeiro lugar no Prêmio CAU/DF de Jornalismo",
+   "resumo": "A reportagem Arquitetura de Brasília é racista e excludente, defendem pesquisadores, do jornalista Luiz Cláudio Ferreira conquistou o primeiro lugar na categoria Texto do Prêmio CAU/DF de Jornalismo. Publicada no dia 20 de novembro, Dia da...",
+   "corpo_html": "<p><strong>A reportagem <a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-11/arquitetura-de-brasilia-e-racista-e-excludente-defendem-pesquisadores\" target=\"_blank\" rel=\"noopener nofollow\"><em>Arquitetura de Brasília é racista e excludente, defendem pesquisadores</em></a>, do jornalista Luiz Cláudio Ferreira conquistou o primeiro lugar na categoria Texto do Prêmio CAU/DF de Jornalismo. Publicada no dia 20 de novembro, Dia da Consciência Negra, a reportagem da Agência Brasil ouviu pesquisadores que apontam o caráter contraditório da capital do Brasil: no discurso, igualdade; na execução, racismo e exclusão.</strong></p>\n\n<p>Com edição de Talita Cavalcante, a reportagem ouviu o professor de arquitetura Paulo Tavares, da Universidade de Brasília (UnB). Autor do livro <em>Lúcio Costa era racista?</em>, o pesquisador aborda a obra do célebre arquiteto e urbanista internacionalmente conhecido por ter criado o Plano Piloto de Brasília. Uma cidade anunciada como planejada e democrática, mas que traz contradições por todos os lados. Segundo o professor, os textos de Lúcio Costa explicitam o quão racista o arquiteto era.</p>\n\n<p>Já o professor Paíque Duque Santarém, do Instituto de Ciência Política da UnB, afirma que, desde as primeiras cidades brasileiras, a arquitetura está vinculada à segregação no Brasil e “ao projeto de violência racial e eugenia”. Com Brasília não foi diferente. A cidade, planejada para servidores públicos, teria mirado a parcela mais branca da população.   </p>\n\n<blockquote>\n<p>“As fontes especializadas expressam aspectos históricos que nos ajudaram a compreender como elementos arquitetônicos colaboraram com a exclusão em nossa cidade. Ter tempo e espaço para fazer uma reportagem, com profundidade, é um privilégio que cultivamos na nossa Agência”, afirma Luiz Cláudio Ferreira.  </p>\n</blockquote>Fotojornalismo\n\n<p>O repórter fotográfico da <strong>Agência Brasil</strong>, Rafa Neddermeyer, também conquistou o primeiro lugar na categoria Fotojornalismo. Com a sequência <em>Implosão na Esplanada</em>, o ensaio de quatro fotografias mostra a implosão do antigo Torre Palace Hotel, no Setor Hoteleiro Norte.</p>\n\n<p>\"Fico muito feliz e honrado em receber este prêmio da CAU/DF, o meu segundo reconhecimento neste ano de 2026, que representa um marco muito importante na jornada de um repórter fotográfico. Em um mundo onde as imagens circulam na internet de forma tão rápida e muitas vezes sem autoria ou os devidos créditos, ter a oportunidade de ver um trabalho jornalístico sério não apenas publicado e creditado, mas também valorizado por uma premiação como essa, é algo profundamente gratificante e renova a motivação para continuar contando histórias através das lentes\", celebra Rafa.</p><!-- scald=451128:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=451128 -->\n<!--copyright=451128-->Brasília (DF), 25/01/2026 - Implosão do Torre Palace Hotel. Foto: Rafa Neddermeyer/Agência Brasil - <strong>Rafa Neddermeyer/Agência Brasil</strong><!--END copyright=451128-->\n\n<p>O também repórter fotográfico da <strong>Agência Brasil</strong>, Fabio Charles Pozzebom, ficou em segundo lugar na categoria Mídias Digitais. No perfil pessoal do Instagram <a href=\"https://www.instagram.com/pozzebom/\" target=\"_blank\" rel=\"noopener nofollow\">@pozzebom</a>, ele mantém a série fotográfica <em>Brasília Noir</em> que explora as formas, linhas e contrastes da arquitetura de Brasília e sua relação com os habitantes da cidade.</p>Cerimônia de premiação\n\n<p>A entrega dos certificados de premiação será realizada nesta quarta-feira (9), a partir das 19h, na sede do CAU/DF, durante a Noite da Arquitetura e Urbanismo.</p>",
+   "imagem": "dados/imagens/agencia-brasil-ganha-o-primeiro-lugar-no-premio-caudf-de-jornalismo.jpg",
+   "autor": "Agência Brasil",
+   "data_iso": "2026-12-08T20:29:00-03:00",
+   "editoria": "Geral",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/agencia-brasil-ganha-o-primeiro-lugar-no-premio-caudf-de-jornalismo",
+   "tags": [
+    "Prêmio CAU/DF de Jornalismo",
+    "Agência Brasil"
+   ]
+  },
+  {
+   "id": "palmeiras-estreia-nesta-sexta-na-copa-intercontinental-contra-o-toluca",
+   "titulo": "Palmeiras estreia nesta sexta na Copa Intercontinenal contra o Toluca",
+   "resumo": "Três dias após faturar o pentacampeonato da Copa do Brasil, o Palmeiras inicia a busca pelo título inédito na Copa Intercontinental da Fifa. A estreia será contra o Toluca, do México, às 14h (horário de Brasília) desta quarta-feira (9), no...",
+   "corpo_html": "<p>Três dias após faturar o pentacampeonato da Copa do Brasil, o Palmeiras inicia a busca pelo título inédito na Copa Intercontinental da Fifa. A estreia será contra o Toluca, do México, às 14h (horário de Brasília) desta quarta-feira (9), no Estádio Jassim Bin Hamad, em Doha (Catar).</p>\n\n<p>O duelo colocará frente a frente o Verdão, campeão da Libertadores e os Diablos Rojos - apelido do Toluca - vencedor da Copa dos Campeões da Concacaf (Confederação de Futebol da América do Norte, Central e Caribe). Quem ganhar leva a taça do Dérbi das Américas e se classifica para o segundo confronto do torneio, contra o Mamelodi Sundows (África do Sul), vencedor da Liga dos Campeões da África, no sábado (12).</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/palmeiras-derrota-gremio-e-fatura-pentacampeonato-na-copa-do-brasil\" target=\"_blank\" rel=\"noopener nofollow\">Palmeiras derrota Grêmio e fatura pentacampeonato na Copa do Brasil.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-11/palmeiras-conquista-pela-quarta-vez-libertadores-da-america\" target=\"_blank\" rel=\"noopener nofollow\">Palmeiras conquista pela quarta vez a Libertadores da América.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/fifa-confirma-potes-do-sorteio-da-copa-feminina-de-2027\" target=\"_blank\" rel=\"noopener nofollow\">Fifa confirma potes do sorteio da Copa Feminina de 2027 no Brasil.</a></li></ul>Caso vença o time sul-africano, o Alviverde disputará o titulo contra o Paris Saint-Gemain (PSG), campeão europeu, no dia 16 de dezembro (uma quarta), às 13h, no Estádio Ahmad bin Ali, que foi palco de sete partidas do Mundial de 2022.</p>\n\n<blockquote>\n<p>Next up at the #FIFAIntercontinentalCup 🏆 https://t.co/8vRBrqEmRY</p>\n— FIFA Club Football (@FIFACF) <a href=\"https://x.com/FIFACF/status/2130297447020700016?ref_src=twsrc%5Etfw\" target=\"_blank\" rel=\"noopener nofollow\">December 8, 2026</a></blockquote>\n\n<p>O elenco palmeirense desembarcou em Doha na manhã desta terça (9), após um voo de quase 13 horas, partindo de Brasília (DF). Nesta tarde, a equipe participou do último treino tático antes da estreia. Ainda em recuperação de uma lesão na coxa direita, o lateral-esquerdo Piquerez não participou da atividade física.</p>\n\n<p>O Verdão comandado pelo técnico português Abel Ferreira deve ir a campo com Carlos Miguel; Murilo, Gustavo Gómez e Barboza; Giay, Marlon Freitas, Lucas Evangelista e Arthur; Arias, Flaco López e Sosa.</p>\n\n<p>Diferentemente do time brasileiro, a equipe do Toluca chegou em Doha dividida em dois grupos. Parte do time viajou para a Ásia após a vitória por 2 a 1 contra o Cruz Azul, jogo de ida das semifinais do torneio mexicano Apertura – campeonato nacional disputado no segundo semestre -, na última quarta (2). O restante do time seguiu para Doha após a derrota por 2 a 0 no jogo de volta da competição, no sábado 95).</p>\n\n<blockquote>\n<p>Este amor no entiende de distancias 👹🇶🇦 https://t.co/Nt6HkoQsUh</p>\n— Toluca FC (@TolucaFC) <a href=\"https://x.com/TolucaFC/status/2130105089431896446?ref_src=twsrc%5Etfw\" target=\"_blank\" rel=\"noopener nofollow\">December 8, 2026</a></blockquote>\n\n<p>Comandado pelo técnico argentino Antonio Mohamed, o Toluca pôs fim a um jejum de 15 anos ao conquistar o Torneio Clausura, campeonato nacional disputado de janeiro a maio. Com o título, os mexicanos se classificaram para a Copa<strong> </strong>dos Campeões da Concacaf deste ano, da qual saíram com o título, após vitória contra os compatriotas do Tigres nas cobranças de pênaltis (6 a 5). Foi a terceira vez que os Diablos Rojos levantaram  a taça continental – a equipe também foi campeã em 1968 e 2003.</p>\n\n<p>O time mexicano deve começar jogando com com Luis García; Santiago Simón, Luan (Bruno Méndez), Federico Pereira e Jesús Gallardo; Franco Romero, Jesús Angulo e Nicolás Castro; Helinho, Paulinho e Alexis Veja.</p>",
+   "imagem": "dados/imagens/palmeiras-estreia-nesta-sexta-na-copa-intercontinental-contra-o-toluca.jpg",
+   "autor": "Agência Brasil",
+   "data_iso": "2026-12-08T20:20:00-03:00",
+   "editoria": "Esporte",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/palmeiras-estreia-nesta-sexta-na-copa-intercontinental-contra-o-toluca",
+   "tags": [
+    "Esportes",
+    "Palmeiras",
+    "estreia",
+    "Copa Intercontinental Fifa",
+    "Libertadores",
+    "Abel Ferreira"
+   ]
+  },
+  {
+   "id": "jornalistas-e-entidades-cobram-programa-para-democratizar-a-comunicacao-no-proximo-governo",
+   "titulo": "Jornalistas e entidades cobram programa para democratizar a comunicação no próximo governo Lula",
+   "resumo": "Entidades da sociedade civil, veículos de imprensa, jornalistas e pesquisadores lançaram, nesta segunda-feira (7), uma carta aberta que reivindica a democratização da comunicação como prioridade estratégica do Estado brasileiro. O...",
+   "corpo_html": "Entidades da sociedade civil, veículos de imprensa, jornalistas e pesquisadores lançaram, nesta segunda-feira (7), uma carta aberta que reivindica a democratização da comunicação como prioridade estratégica do Estado brasileiro. O documento defende a criação de um programa nacional permanente, com financiamento, metas e ampla participação social. Entre os signatários estão o Brasil de Fato, a […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/08/jornalistas-e-entidades-cobram-programa-para-democratizar-a-comunicacao-no-proximo-governo-lula/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-08T22:44:32+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/08/jornalistas-e-entidades-cobram-programa-para-democratizar-a-comunicacao-no-proximo-governo-lula/",
+   "tags": [
+    "Direitos",
+    "big techs",
+    "comunicação popular",
+    "comunicação pública",
+    "democracia",
+    "democratização da comunicação"
+   ]
+  },
   {
    "id": "contraventor-vinicius-drumond-e-executado-em-shopping-no-rio",
    "titulo": "Contraventor Vinícius Drumond é executado em shopping no Rio",
@@ -45,7 +339,7 @@ window.GM_DADOS = {
    "id": "inss-divulga-calendario-de-pagamentos-para-2027",
    "titulo": "INSS divulga calendário de pagamentos para 2027",
    "resumo": "Os cerca de 35 milhões de beneficiários do Instituto Nacional do Seguro Social (INSS) já podem conferir a data de pagamento das aposentadorias, dos auxílios e das pensões em 2027. A autarquia divulgou, nesta terça-feira (8), o calendário...",
-   "corpo_html": "<p><strong>Os cerca de 35 milhões de beneficiários do Instituto Nacional do Seguro Social (INSS) já podem conferir a data de pagamento das aposentadorias, dos auxílios e das pensões em 2027.</strong> A autarquia divulgou, nesta terça-feira (8), o calendário de depósitos para todo o próximo ano.</p>\n\n<p>Os depósitos seguirão a sequência de anos anteriores, com um calendário para quem recebe um salário mínimo e outro para quem ganha mais. Para cada categoria, as datas de pagamento serão determinadas pelo número final do cartão, sem considerar o dígito verificador (que vem depois do traço).</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/editora-globo-faz-demissoes-e-anuncia-encerramento-do-jornal-extra\" target=\"_blank\" rel=\"noopener nofollow\">Editora Globo faz demissões e anuncia encerramento do jornal Extra.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-do-df-propoe-federalizacao-ou-privatizacao-do-brb\" target=\"_blank\" rel=\"noopener nofollow\">Governo do DF propõe federalização ou privatização do BRB .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/recursos-esquecidos-em-bancos-chegam-r-63-bi-veja-como-resgatar\" target=\"_blank\" rel=\"noopener nofollow\">Recursos esquecidos em bancos chegam a R$ 6,3 bi; veja como resgatar.</a></li></ul><strong>A aposentadoria, a pensão ou o auxílio de janeiro serão depositados de 25 de janeiro a 5 de fevereiro para quem ganha um salário mínimo. </strong>Segurados com renda superior a esse valor receberão de 1º a 5 de fevereiro.</p>\n\nConsulta aos valores\n\n<p>Os segurados do INSS podem consultar o valor a receber do benefício por meio do aplicativo <a href=\"https://play.google.com/store/apps/details?id=br.gov.dataprev.meuinss&amp;amp;hl=pt_BR&amp;amp;pli=1\" target=\"_blank\" rel=\"noopener nofollow\">Meu INSS</a> ou pelo site <a href=\"https://meu.inss.gov.br/#/login\" target=\"_blank\" rel=\"noopener nofollow\">meu.inss.gov.br</a>.</p>\n\n<p>Também é possível verificar por telefone, ligando na central 135. O usuário deve ligar de segunda-feira a sábado das 7h às 22h, informando o número do Cadastro de Pessoas Físicas (CPF) e confirmando os dados cadastrais.</p>\n\n<p>Os reajustes do <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-01/salario-minimo-de-r-1621-comeca-valer-nesta-quinta\" target=\"_blank\" rel=\"noopener nofollow\">salário mínimo</a> e dos <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-01/teto-de-pensionista-e-aposentado-do-inss-sobe-para-r-847555-em-2026\" target=\"_blank\" rel=\"noopener nofollow\">benefícios acima do mínimo</a> entraram em vigor em janeiro. No entanto, o valor reajustado só será pago entre o fim de janeiro e o início de fevereiro, após a conclusão da folha de pagamentos do INSS.</p>\n\n<p>Confira o calendário de pagamento dos benefícios do INSS em 2027</p>",
+   "corpo_html": "<p><strong>Os cerca de 35 milhões de beneficiários do Instituto Nacional do Seguro Social (INSS) já podem conferir a data de pagamento das aposentadorias, dos auxílios e das pensões em 2027.</strong> A autarquia divulgou, nesta terça-feira (8), o calendário de depósitos para todo o próximo ano.</p>\n\n<p>Os depósitos seguirão a sequência de anos anteriores, com um calendário para quem recebe um salário mínimo e outro para quem ganha mais. Para cada categoria, as datas de pagamento serão determinadas pelo número final do cartão, sem considerar o dígito verificador (que vem depois do traço).</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/editora-globo-faz-demissoes-e-anuncia-encerramento-do-jornal-extra\" target=\"_blank\" rel=\"noopener nofollow\">Editora Globo faz demissões e anuncia encerramento do jornal Extra.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-do-df-propoe-federalizacao-ou-privatizacao-do-brb\" target=\"_blank\" rel=\"noopener nofollow\">Governo do DF propõe federalização ou privatização do BRB .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/recursos-esquecidos-em-bancos-chegam-r-63-bi-veja-como-resgatar\" target=\"_blank\" rel=\"noopener nofollow\">Recursos esquecidos em bancos chegam a R$ 6,3 bi; veja como resgatar.</a></li></ul><strong>A aposentadoria, a pensão ou o auxílio de janeiro serão depositados de 25 de janeiro a 5 de fevereiro para quem ganha um salário mínimo. </strong>Segurados com renda superior a esse valor receberão de 1º a 5 de fevereiro.</p>\n\nConsulta aos valores\n\n<p>Os segurados do INSS podem consultar o valor a receber do benefício por meio do aplicativo <a href=\"https://play.google.com/store/apps/details?id=br.gov.dataprev.meuinss&amp;amp;hl=pt_BR&amp;amp;pli=1\" target=\"_blank\" rel=\"noopener nofollow\">Meu INSS</a> ou pelo site <a href=\"https://meu.inss.gov.br/#/login\" target=\"_blank\" rel=\"noopener nofollow\">meu.inss.gov.br</a>.</p>\n\n<p>Também é possível verificar por telefone, ligando na central 135. O usuário deve ligar de segunda-feira a sábado das 7h às 22h, informando o número do Cadastro de Pessoas Físicas (CPF) e confirmando os dados cadastrais.</p>\n\n<p>Os reajustes do <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-01/salario-minimo-de-r-1621-comeca-valer-nesta-quinta\" target=\"_blank\" rel=\"noopener nofollow\">salário mínimo</a> e dos <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-01/teto-de-pensionista-e-aposentado-do-inss-sobe-para-r-847555-em-2026\" target=\"_blank\" rel=\"noopener nofollow\">benefícios acima do mínimo</a> entraram em vigor em janeiro. No entanto, o valor reajustado só será pago entre o fim de janeiro e o início de fevereiro, após a conclusão da folha de pagamentos do INSS.</p>\n\n<p>Confira o calendário de pagamento dos benefícios do INSS em 2027</p>\n\n<!-- scald=482390:cheio_8colunas -->\n            \n        \n    <!-- END scald=482390 -->\n<strong>Foto</strong> - <strong>INSS/Divulgação</strong><!--END copyright=482390-->",
    "imagem": "dados/imagens/inss-divulga-calendario-de-pagamentos-para-2027.jpg",
    "autor": "Wellton Máximo - Repórter da Agência Brasil",
    "data_iso": "2026-12-08T19:30:00-03:00",
@@ -54,7 +348,27 @@ window.GM_DADOS = {
    "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inss-divulga-calendario-de-pagamentos-para-2027",
    "tags": [
     "INSS",
-    "Aposentadoria"
+    "aposentadoria"
+   ]
+  },
+  {
+   "id": "boulos-defende-orcamento-participativo-nacional-a-partir-de-2027",
+   "titulo": "Boulos defende orçamento participativo nacional a partir de 2027",
+   "resumo": "O ministro da Secretaria-Geral da Presidência da República (SGPR), Guilherme Boulos, defendeu nesta terça-feira (8) a criação de um orçamento participativo nacional, a partir de janeiro de 2027. A proposta permitiria aos cidadãos...",
+   "corpo_html": "O ministro da Secretaria-Geral da Presidência da República (SGPR), Guilherme Boulos, defendeu nesta terça-feira (8) a criação de um orçamento participativo nacional, a partir de janeiro de 2027. A proposta permitiria aos cidadãos interessados colaborar na elaboração do orçamento federal, sugerindo onde o governo deve investir parte dos recursos da União. De acordo com o […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/08/boulos-defende-orcamento-participativo-nacional-a-partir-de-2027/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Alex Rodrigues",
+   "data_iso": "2026-12-08T22:26:17+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/08/boulos-defende-orcamento-participativo-nacional-a-partir-de-2027/",
+   "tags": [
+    "Lutas",
+    "2027",
+    "brasil",
+    "cidadãos",
+    "congresso nacional",
+    "democratização do Estado"
    ]
   },
   {
@@ -208,19 +522,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "qual-e-o-tamanho-do-rombo-deputados-questionam-proposta-para-o-futuro-do-brb",
-   "titulo": "‘Qual é o tamanho do rombo?’: deputados questionam proposta para o futuro do BRB",
-   "resumo": "O futuro do Banco de Brasília (BRB) e a falta de informações sobre a situação financeira do Distrito Federal foram temas de cobrança durante a sessão ordinária da Câmara Legislativa (CLDF), nesta terça-feira (8). Em meio à chegada de um...",
-   "corpo_html": "O futuro do Banco de Brasília (BRB) e a falta de informações sobre a situação financeira do Distrito Federal foram temas de cobrança durante a sessão ordinária da Câmara Legislativa (CLDF), nesta terça-feira (8). Em meio à chegada de um projeto do Governo do Distrito Federal (GDF) que autoriza a transferência do controle acionário do […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/08/qual-e-o-tamanho-do-rombo-deputados-questionam-proposta-para-o-futuro-do-brb/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Ana Gonçalves",
-   "data_iso": "2026-12-08T21:06:51+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/08/qual-e-o-tamanho-do-rombo-deputados-questionam-proposta-para-o-futuro-do-brb/",
-   "tags": []
-  },
-  {
    "id": "fifa-confirma-potes-do-sorteio-da-copa-feminina-de-2027",
    "titulo": "Fifa confirma potes do sorteio da Copa Feminina de 2027 no Brasil",
    "resumo": "O caminho da seleção brasileira na Copa do Mundo Feminina de 2027 começa a ser traçado na próxima sexta-feira (11), com o sorteio de grupos, a partir das 13h30 (horário de Brasília), no Museu de Arte Moderna (MAM), no Rio de Janeiro. Por...",
@@ -278,21 +579,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "bancarios-defendem-sucessao-do-brb-por-banco-federal-e-apresentam-proposta-a-caixa",
-   "titulo": "Bancários defendem sucessão do BRB por banco federal e apresentam proposta à Caixa",
-   "resumo": "O Sindicato dos Bancários de Brasília apresentou ao presidente da Caixa Econômica Federal, Carlos Antônio Vieira, uma proposta para a sucessão do Banco de Brasília (BRB) por uma instituição pública federal. A iniciativa prevê uma divisão...",
-   "corpo_html": "O Sindicato dos Bancários de Brasília apresentou ao presidente da Caixa Econômica Federal, Carlos Antônio Vieira, uma proposta para a sucessão do Banco de Brasília (BRB) por uma instituição pública federal. A iniciativa prevê uma divisão dos ativos e das responsabilidades financeiras do banco entre a Caixa, o Fundo Garantidor de Créditos (FGC) e o […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/08/bancarios-defendem-sucessao-do-brb-por-banco-federal-e-apresentam-proposta-a-caixa/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Ana Gonçalves",
-   "data_iso": "2026-12-08T20:44:04+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/08/bancarios-defendem-sucessao-do-brb-por-banco-federal-e-apresentam-proposta-a-caixa/",
-   "tags": [
-    "Economia"
-   ]
-  },
-  {
    "id": "ebc-lanca-edital-de-r-70-milhoes-para-o-audiovisual-independente",
    "titulo": "EBC lança edital de R$ 70 milhões para o audiovisual independente",
    "resumo": "A Empresa Brasil de Comunicação (EBC) lança, no próximo dia 17 de dezembro, em Salvador (BA), o Edital Seleção TV Brasil 2027, com investimento de R$ 70 milhões para financiar produções audiovisuais independentes brasileiras. O lançamento...",
@@ -308,26 +594,6 @@ window.GM_DADOS = {
     "TV Brasil",
     "EBC",
     "Audiovisual"
-   ]
-  },
-  {
-   "id": "te-rex-criacao-de-pai-e-filha-do-interior-gaucho-conquista-o-trofeu-hqmix",
-   "titulo": "Tê Rex: criação de pai e filha do interior gaúcho conquista o Troféu HQMIX",
-   "resumo": "Marcel e Marcelli Ibaldo, de Alpestre (RS), vencem na categoria Publicação de Tira com Tê Rex: Sonhorama. Dupla também integra obra premiada em homenagem a Mauricio de Sousa. Outros artistas gaúchos estão entre os vencedores da 38ª edição...",
-   "corpo_html": "Marcel e Marcelli Ibaldo, de Alpestre (RS), vencem na categoria Publicação de Tira com Tê Rex: Sonhorama. Dupla também integra obra premiada em homenagem a Mauricio de Sousa. Outros artistas gaúchos estão entre os vencedores da 38ª edição do principal prêmio dos quadrinhos brasileiros.\n\n<p><a href=\"https://www.brasildefato.com.br/2026/12/08/te-rex-criacao-de-pai-e-filha-do-interior-gaucho-conquista-o-trofeu-hqmix/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Marcos Corbari",
-   "data_iso": "2026-12-08T20:31:57+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/08/te-rex-criacao-de-pai-e-filha-do-interior-gaucho-conquista-o-trofeu-hqmix/",
-   "tags": [
-    "Cultura",
-    "Alpestre",
-    "Alpestre RS",
-    "amazon",
-    "artistas gaúchos",
-    "Avec Editora"
    ]
   },
   {
@@ -348,66 +614,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "reforma-agraria-compromisso-com-a-democracia",
-   "titulo": "Reforma agrária: compromisso com a democracia",
-   "resumo": "Temos conquistas importantes para celebrar e a responsabilidade de avançar muito mais Fonte",
-   "corpo_html": "Temos conquistas importantes para celebrar e a responsabilidade de avançar muito mais\n<p><a href=\"https://www.brasildefato.com.br/2026/12/08/reforma-agraria-compromisso-com-a-democracia/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Fernanda Machiaveli",
-   "data_iso": "2026-12-08T20:27:10+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/08/reforma-agraria-compromisso-com-a-democracia/",
-   "tags": [
-    "Opinião",
-    "acesso à terra",
-    "agricultura familiar",
-    "assentamentos ambientalmente diferenciados",
-    "assentamentos rurais",
-    "credito instalacao"
-   ]
-  },
-  {
-   "id": "motta-define-relator-e-diz-que-novo-projeto-de-ajuste-fiscal-e-prioridade-na-camara",
-   "titulo": "Motta define relator e diz que novo projeto de ajuste fiscal é prioridade na Câmara",
-   "resumo": "O presidente da Câmara, deputado federal Hugo Motta (Republicanos-PB), anunciou nesta terça-feira (8) que o deputado Cláudio Cajado (PP-BA) será o relator do projeto de lei da segunda etapa do plano de ajuste fiscal. Na Casa está o texto...",
-   "corpo_html": "O presidente da Câmara, deputado federal Hugo Motta (Republicanos-PB), anunciou nesta terça-feira (8) que o deputado Cláudio Cajado (PP-BA) será o relator do projeto de lei da segunda etapa do plano de ajuste fiscal. Na Casa está o texto com as medidas de arrecadação apresentadas pelo governo federal. Motta disse que Cajado deve apresentar seu […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/08/motta-define-relator-e-diz-que-novo-projeto-de-ajuste-fiscal-e-prioridade-na-camara/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-08T20:25:41+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/08/motta-define-relator-e-diz-que-novo-projeto-de-ajuste-fiscal-e-prioridade-na-camara/",
-   "tags": [
-    "ajuste fiscal",
-    "ajuste fiscal 2027.",
-    "big techs",
-    "brasil",
-    "câmara dos deputados",
-    "Cláudio Cajado"
-   ]
-  },
-  {
-   "id": "justica-cobra-da-copelmi-medidas-contra-enchentes-em-arroio-dos-ratos-rs",
-   "titulo": "Justiça cobra da Copelmi medidas contra enchentes em Arroio dos Ratos (RS)",
-   "resumo": "A Justiça do Rio Grande do Sul determinou que a mineradora Copelmi mantenha as medidas de recuperação da mina de carvão de Arroio dos Ratos (RS) e de prevenção de novas inundações no município. A decisão também exige a apresentação de...",
-   "corpo_html": "A Justiça do Rio Grande do Sul determinou que a mineradora Copelmi mantenha as medidas de recuperação da mina de carvão de Arroio dos Ratos (RS) e de prevenção de novas inundações no município. A decisão também exige a apresentação de resultados de análises da água na área da mina e da água destinada ao […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/08/justica-cobra-da-copelmi-medidas-contra-enchentes-em-arroio-dos-ratos-rs/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-08T20:13:55+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/08/justica-cobra-da-copelmi-medidas-contra-enchentes-em-arroio-dos-ratos-rs/",
-   "tags": [
-    "Socioambiental",
-    "ação civil pública",
-    "água destinada ao abastecimento",
-    "análise da água",
-    "anulação do licenciamento",
-    "Arroio dos Ratos"
-   ]
-  },
-  {
    "id": "estudo-indica-que-creatina-nao-altera-niveis-de-gordura-no-sangue",
    "titulo": "Estudo indica que creatina não altera níveis de gordura no sangue",
    "resumo": "Pesquisadores da Universidade Estadual Paulista (Unesp) concluíram que a suplementação com creatina em humanos não provoca alterações relevantes nos níveis de gordura no sangue. Conduzida com apoio da Fundação de Amparo à Pesquisa do...",
@@ -425,46 +631,6 @@ window.GM_DADOS = {
     "atividade física",
     "suplemento alimentar",
     "Unesp"
-   ]
-  },
-  {
-   "id": "como-se-adaptar-a-crise-climatica-no-novo-cenario-politico",
-   "titulo": "Como se adaptar à crise climática no novo cenário político?",
-   "resumo": "Às vésperas do segundo turno, publicamos nesta coluna o artigo “Emergência climática e urgência democrática: o voto em favor do Estado“. Nele, defendemos que não há adaptação climática sem um Estado capaz de planejar, fiscalizar, investir...",
-   "corpo_html": "Às vésperas do segundo turno, publicamos nesta coluna o artigo “Emergência climática e urgência democrática: o voto em favor do Estado“. Nele, defendemos que não há adaptação climática sem um Estado capaz de planejar, fiscalizar, investir e ouvir a população. Lembramos também que o clima não respeita os mandatos, mas as políticas públicas dependem deles. […]\n<p><a href=\"https://www.brasildefato.com.br/colunista/observatorio-da-metropoles-pr/2026/12/08/como-se-adaptar-a-crise-climatica-no-novo-cenario-politico/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Observatório das Metrópoles - Núcleo Curitiba",
-   "data_iso": "2026-12-08T19:58:13+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/colunista/observatorio-da-metropoles-pr/2026/12/08/como-se-adaptar-a-crise-climatica-no-novo-cenario-politico/",
-   "tags": [
-    "adaptação climática",
-    "adaptação climática no Paraná",
-    "adaptação climática urbana",
-    "Caixa Econômica Federal",
-    "clima",
-    "clima e desigualdade social"
-   ]
-  },
-  {
-   "id": "delcy-rodriguez-reafirma-lealdade-a-chavez-apos-chamar-ataque-dos-eua-de-inicio-de-transfo",
-   "titulo": "Delcy elogia legado de Chávez após críticas por dizer ao NYT que ataque dos EUA marcou ‘início de uma transformação’",
-   "resumo": "Presidenta celebrou efeméride do último discurso de Chávez; a jornal dos EUA, ela elogiou Trump e setores privados Fonte",
-   "corpo_html": "Presidenta celebrou efeméride do último discurso de Chávez; a jornal dos EUA, ela elogiou Trump e setores privados\n\n<p><a href=\"https://www.brasildefato.com.br/2026/12/08/delcy-rodriguez-reafirma-lealdade-a-chavez-apos-chamar-ataque-dos-eua-de-inicio-de-transformacao/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Leonardo Fernandes",
-   "data_iso": "2026-12-08T19:41:21+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/08/delcy-rodriguez-reafirma-lealdade-a-chavez-apos-chamar-ataque-dos-eua-de-inicio-de-transformacao/",
-   "tags": [
-    "Internacional",
-    "#Venezuela",
-    "assembleia geral da onu",
-    "ataque dos EUA",
-    "Cilia Flores",
-    "confrontação com os EUA"
    ]
   },
   {
@@ -759,40 +925,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "tesouro-anuncia-primeira-oferta-de-titulos-da-divida-no-mercado-chines",
-   "titulo": "Tesouro anuncia primeira oferta de títulos da dívida no mercado chinês",
-   "resumo": "O Tesouro Nacional anunciou nesta terça-feira (8) a primeira oferta de títulos da dívida pública brasileira no mercado chinês. A operação, conhecida como Panda Bonds, consiste na emissão de títulos por instituições estrangeiras no mercado...",
-   "corpo_html": "<p><strong>O Tesouro Nacional anunciou nesta terça-feira (8) a primeira oferta de títulos da dívida pública brasileira no mercado chinês. </strong>A operação, conhecida como Panda Bonds, consiste na emissão de títulos por instituições estrangeiras no mercado doméstico da China na moeda oficial do país, o yuan.</p>\n\n<p>A oferta será dividida em duas partes, com vencimentos em três e cinco anos, e poderá alcançar $5 bilhões de iuanes, o equivalente a cerca de R$ 4,25 bilhões, considerando a cotação de hoje (R$ 0,85 yuan).</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-06/brasil-prepara-emissao-de-titulos-em-yuan-na-china\" target=\"_blank\" rel=\"noopener nofollow\">Brasil prepara emissão de títulos em yuan na China.</a></li></ul>Segundo o Tesouro, a iniciativa ocorre após uma rodada bem-sucedida de conversas com investidores e em condições favoráveis de mercado.</p>\n\n<p>A emissão <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-06/brasil-prepara-emissao-de-titulos-em-yuan-na-china\" target=\"_blank\" rel=\"noopener nofollow\">começou a ser preparada em junho</a>, quando o ministro da Fazenda, Dario Durigan, apresentou aos órgãos reguladores chineses a documentação necessária para iniciar o processo.</p>\n\n<p><strong>Na ocasião, o governo informou que a operação ainda dependeria de procedimentos legais e das condições de mercado.</strong></p>\n\n<p>No mercado chinês, o Brasil recebeu classificação de risco AAA, com perspectiva estável, da agência China Lianhe Credit Rating. A avaliação não representa recomendação para comprar, vender ou manter os títulos.</p>\n\nObjetivos\n\n<p><strong>Prevista no Plano Anual de Financiamento 2026, a emissão busca ampliar a base de investidores da dívida pública brasileira, diversificar as moedas utilizadas nas operações e estabelecer uma referência para futuras emissões em moeda chinesa.</strong></p>\n\n<p>A estratégia de diversificação já havia sido adotada em abril, com uma emissão de títulos no mercado europeu.</p>\n\n<p>A operação na China será coordenada pelo Bank of China, com participação do Bank of Communications, China International Capital Corporation, HSBC Bank China e Industrial and Commercial Bank of China.</p>\n\nCalendário\n\n<p>A coleta das intenções de compra dos investidores, processo conhecido como <em>bookbuilding</em>, está prevista para quinta-feira (10).</p>\n\n<p><strong>Nessa etapa, os bancos responsáveis pela operação avaliam a demanda e definem as condições da emissão, como preço, remuneração e distribuição dos títulos.</strong></p>\n\n<p>A liquidação financeira está marcada para 17 de dezembro, quando os investidores pagarão pelos papéis.</p>\n\n<p>No comunicado, o Tesouro informou que o material não se destina à divulgação, publicação ou distribuição nos Estados Unidos, em observância às restrições da legislação norte-americana sobre valores mobiliários.</p>",
-   "imagem": "dados/imagens/tesouro-anuncia-primeira-oferta-de-titulos-da-divida-no-mercado-chines.jpg",
-   "autor": "Pedro Peduzzi – Repórter da Agência Brasil",
-   "data_iso": "2026-12-08T10:30:00-03:00",
-   "editoria": "Economia",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tesouro-anuncia-primeira-oferta-de-titulos-da-divida-no-mercado-chines",
-   "tags": [
-    "Panda Bonds",
-    "China",
-    "Dívida Pública"
-   ]
-  },
-  {
-   "id": "brasil-emprega-mais-jovens-inexperientes-que-paises-da-america-latina",
-   "titulo": "Brasil emprega mais jovens inexperientes que países da América Latina",
-   "resumo": "O começo de carreira no Brasil é mais aberto aos jovens do que em outros países da América Latina (AL). No país, 27% das empresas ouvidas na pesquisa Jovens Talentos e Empresas – edição 2026, oferecem oportunidades a jovens sem...",
-   "corpo_html": "<p><strong>O começo de carreira no Brasil é mais aberto aos jovens do que em outros países da América Latina (AL). </strong>No país, 27% das empresas ouvidas na pesquisa Jovens Talentos e Empresas – edição 2026, oferecem oportunidades a jovens sem experiência.</p>\n\n<p>Já na América Latina, a média é de 17,9%. A maior parte das vagas oferecidas é para empregos estruturados ou permanentes (79,7%), enquanto na AL este número cai para 71,6%.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/numero-de-jovens-de-18-24-anos-na-graduacao-bate-recorde-no-pais\" target=\"_blank\" rel=\"noopener nofollow\">Número de jovens de 18 a 24 anos na graduação bate recorde no país.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/um-terco-dos-jovens-de-ate-29-anos-quer-chegar-universidade\" target=\"_blank\" rel=\"noopener nofollow\">Um terço dos jovens de 16 a 29 anos quer chegar à universidade.</a></li></ul><strong>A situação de emprego para aqueles que tem entre 15 e 24 anos é intermediária no país, na comparação com os vizinhos. </strong>Catorze por cento de nossos jovens nesta faixa etária estavam desempregados em 2025, enquanto na Guatemala eram 4,8%; no México, 5,7% e no Peru, 11,7%.</p>\n\n<p>A média, na região da América Latina e Caribe é de 12%, mas alguns vizinhos tem resultados piores para este grupo. Na Argentina são 19,2% de jovens desempregados, e na Colômbia o percentual alcança 17,7%.</p>\n\n<p>Embora as oportunidades ainda representem uma minoria, indicam uma melhora em médias históricas e um ambiente dinâmico.</p>\n\n<p><strong>A percepção dos pesquisadores é de que as empresas estão mais abertas a terminar a formação destes jovens, a aproveitar suas qualidades dentro do ambiente corporativo e a integrá-los em áreas ligadas à inovação, ao atendimento e ao cerne da atividade fim da empresa.</strong></p>\n\nEstudo\n\n<p><strong>Desenvolvida pela Junior Achievement Americas e pelo ManpowerGroup , a pesquisa ouviu 7.465 jovens de 16 países da América Latina e Caribe e 641 empregadores de 17 países. No Brasil foram ouvidos 624 jovens e 74 empresas. </strong></p>\n\n<p>O estudo analisa a transição para o mercado de trabalho sob duas perspectivas: a dos jovens que buscam oportunidades profissionais e a dos empregadores que recrutam e desenvolvem esses talentos.</p>\n\n<p>Os resultados regionais referentes aos jovens são ponderados entre os países e calibrados por gênero. No Brasil, os resultados dos jovens são calibrados por gênero no país. Já os resultados dos empregadores não passam por ponderação.</p>\n\n<p><a href=\"https://jabrasil.org.br/jovens-talentos-e-empresas-2026/\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Clique aqui e confira a íntegra do material</a></p>\n\nInteresse\n\n<!-- scald=482248:medio_4colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=482248 -->\nDanielli Cristina investiu na formação profissional, trabalhando e estudando ao mesmo tempo. Hoje, alcançou a gerência de Relacionamento do Bradesco Prime, aos 26 anos <strong>Foto:</strong> <strong>Paulo Pinto/Agência Brasil</strong><!--END copyright=482248-->\n\n<p><strong>Da parte dos jovens o interesse também é intenso. Atualmente, 69,7% deles estão procurando oportunidades, enquanto somente 20,7% estão estabelecidos profissionalmente e não buscam novas oportunidades.</strong></p>\n\n<p>Neste total, 20,7% buscam o primeiro emprego e 30,9% percebem uma série de barreiras em sua busca, que é ativa.</p>\n\n<p>Danielli dos Santos está neste grupo que encontrou alguma estabilidade. Aos 26 anos, ela atua como gerente de Relacionamento no banco Bradesco.</p>\n\n<p>É uma \"jovem veterana\", pois trabalha desde os 15 em uma associação do terceiro setor de sua cidade, Osasco (SP). Entrou como participante de um projeto social, mas após um ano já atuava na parte administrativa da organização.</p>\n\n<p>\"Após a bolsa eles me deram a oportunidade de um estágio na prefeitura, na parte administrativa, que durou ali cerca de dois anos, e no finalzinho do meu estágio eles me levaram pra trabalhar diretamente na administração, no RH da associação.\"</p>\n\n<p>Ela conta que, nesta época, decidiu dar continuidade aos estudos na sua área de atuação e os estudos abriram caminhos.</p>\n\n<p>\"Estudei gestão de RH, depois estudei também administração e agora, mais recentemente, eu fiz um MBA em gestão de pessoas Fiquei lá durante quase 10 anos da minha vida e só saí pra entrar aqui no banco\", explicou.</p>\n\n<p>No banco, ela ficou um ano no atendimento e foi promovida para auxiliar de gerente. Pouco depois veio a oportunidade de crescimento, e hoje ocupa uma gerência.</p>\n\n<p>\"Hoje eu trabalho como Gerente de Relacionamento, e isso mudou muito e moldou a minha forma de ver as coisas, porque o meu dia a dia é feito de gente, feito de pessoas, de escuta, de construir relações de confiança e é um aprendizado que eu vou poder aplicar em qualquer outra área\", conclui a jovem.</p>\n\nTipo e tempo de formação\n\n<p>O perfil do mercado brasileiro também exige menor experiência prévia, na visão dos jovens (37% contra 54,4%, comparando com a média latino-americana). A percepção também é de que 41,7% das empresas buscam profissionais que tenham capacidade de aprender e se adaptar, enquanto 35,7% dão preferência para candidatos com boa formação e educação.</p>\n\n<p>Outros 34,9% elegem como prioridade a formação técnica específica. Esta parte do levantamento era aberta para mais de uma resposta.</p>\n\n<p>Na pesquisa os candidatos percebem uma necessidade de formação, com certificações. 42,7% deles buscaram formação em tecnologia ou TI, 30,4% em <em>soft skills</em> (como habilidades de gestão de equipes e de relacionamento corporativo), 29,8% buscam formação em idiomas e 28,9% em programação e <em>software</em>.</p>\n\n<p>À <strong>Agência Brasil</strong>, o diretor-executivo da Junior Achievement Brasil, Alexandre Mutran, conta que as empresas estão procurando pessoas mais preparadas tecnicamente para exercer funções específicas.</p>\n\n<p>\"Um dos nossos programas forma mulheres em cibersegurança. Elas aprendem com as empresas, que patrocinam a formação, e recebem certificações em arquitetura de rede, segurança digital e outras semelhantes. Os certificados são amplamente aceitos e muitas vezes elas já saem empregadas, justamente pela falta de mão-de-obra qualificada que há hoje.\"</p>\n\nPrioridades\n\n<p>A pesquisa também mediu as principais prioridades, tanto para empresas quanto para os jovens, e percebeu que o crescimento profissional é a que mais se destacada, sendo citada por 59,5% das empresas e por 66,7% deles.</p>\n\n<p>Para as empresas, essa prioridade vem em seguida de salário competitivo (32,4%), qualidade do ambiente de trabalho (31,1%) e capacitação e desenvolvimento de habilidades (29,7%).</p>\n\n<p>Já para os jovens as prioridades são o salário (38,9%), a flexibilidade (36,8%) e a capacitação e desenvolvimento de habilidades (35,5%).</p>\n\n<p>O interesse entre as empresas é um bom sinal para este grupo. Cerca de 85% delas contrataram recentemente, e 73% planejam contratar em breve. A expectativa deles cresce proporcionalmente à idade dos candidatos.</p>\n\n<p>Para a faixa de 18 a 21 anos, 52,6% das empresas ouvidas contratam sem experiência prévia. Esse número cai para 37,9% na faixa dos 22 aos 25 e para 23% na faixa dos 26 aos 29.</p>\n\n<p>Para Mutran a preparação dos jovens para o mercado de trabalho tem de considerar três elementos principais: a capacidade de empreender, seja iniciando a carreira por conta própria ou buscando uma atuação que seja interessante; uma noção sólida de educação financeira, seja para sua formação pessoal ou para o mercado, e a busca de habilidades específicas e formação direcionada, como capacidade de trabalho em equipe e organização de tempo.</p>\n\n<p>\"Em nosso modelo temos percebido boa acolhida dos jovens quando há a participação de voluntários de empresas\", informou Mutran, ao contar que levam supervisores, analistas, gerentes, diretores ou mesmo funcionários de áreas diversas para darem seus relatos e contarem suas histórias em sala de aula.</p>\n\n<blockquote>\n<p>\"Os estudantes percebem a existência de histórias que podem ser parecidas com as deles. Então é uma ação muito prática e isso acaba incentivando os jovens a buscarem e aumenta a confiança deles ao longo do processo\", concluiu Mutran.</p>\n</blockquote>",
-   "imagem": "dados/imagens/brasil-emprega-mais-jovens-inexperientes-que-paises-da-america-latina.jpg",
-   "autor": "Guilherme Jerônymo – Repórter da Agência Brasil",
-   "data_iso": "2026-12-08T09:36:00-03:00",
-   "editoria": "Economia",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-emprega-mais-jovens-inexperientes-que-paises-da-america-latina",
-   "tags": [
-    "Jovens Talentos e Empresas",
-    "Junior Achievement",
-    "formação profissional"
-   ]
-  },
-  {
    "id": "comissao-pode-votar-parecer-que-reduz-maioridade-penal-nesta-terca",
    "titulo": "Comissão pode votar parecer que reduz maioridade penal nesta terça",
    "resumo": "A comissão especial da Câmara dos Deputados que analisa a proposta de emenda à Constituição (PEC) 32/15 – que reduz a maioridade penal para 16 anos, se reúne na manhã desta terça-feira (8) para discutir e votar o parecer do relator,...",
@@ -829,22 +961,30 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "governo-amplia-renegociacao-de-divida-rural-entenda",
-   "titulo": "Governo amplia renegociação de dívida rural; entenda",
-   "resumo": "Produtores rurais e cooperativas agropecuárias que enfrentaram perdas de safra ou redução de renda poderão contratar novas linhas de crédito para renegociar dívidas. De acordo com a Lei nº 15.577/2026, as taxas de juros variam entre 5% e...",
-   "corpo_html": "<p><strong><a href=\"https://agenciabrasil.ebc.com.br/tags/agricultores-0\" target=\"_blank\" rel=\"noopener nofollow\">Produtores rurais</a> e cooperativas agropecuárias que enfrentaram perdas de safra ou redução de renda poderão contratar novas linhas de crédito para <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-07/mp-de-renegociacao-de-dividas-rurais-preve-punicoes-contra-fraudes\" target=\"_blank\" rel=\"noopener nofollow\">renegociar dívidas</a>. </strong>De acordo com a <a href=\"https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&amp;amp;jornal=515&amp;amp;pagina=2&amp;amp;totalArquivos=216\" target=\"_blank\" rel=\"noopener nofollow\">Lei nº 15.577/2026</a>, as taxas de juros variam entre 5% e 12% ao ano.</p>\n\n<p>O objetivo é reduzir os impactos econômicos de <a href=\"https://agenciabrasil.ebc.com.br/tags/mudancas-climaticas-1\" target=\"_blank\" rel=\"noopener nofollow\">eventos climáticos extremos</a>, como secas, enchentes, geadas e vendavais, além de dificuldades provocadas pela queda dos preços dos produtos agropecuários.</p>\n\nPerfil\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-07/decreto-adia-exigencia-de-cnpj-para-autonomos-e-produtores-rurais\" target=\"_blank\" rel=\"noopener nofollow\">Decreto adia exigência de CNPJ para autônomos e produtores rurais.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-07/mp-de-renegociacao-de-dividas-rurais-preve-punicoes-contra-fraudes\" target=\"_blank\" rel=\"noopener nofollow\">MP de renegociação de dívidas rurais prevê punições contra fraudes.</a></li></ul><strong>Poderão ser beneficiados produtores rurais e cooperativas que tenham registrado perdas em pelo menos duas safras entre 2019 e 2025, com redução mínima de 30% da renda bruta agropecuária esperada.</strong></p>\n\n<p>Nas áreas de atuação das superintendências de Desenvolvimento da Amazônia (Sudam), do Nordeste (Sudene) e do Centro-Oeste (Sudeco), o percentual mínimo exigido será de 25%.</p>\n\n<p>As perdas deverão ser comprovadas por laudo técnico emitido por profissional habilitado. Para agricultores familiares e pequenos e médios produtores, a legislação também permite a apresentação de laudos coletivos elaborados por entidades, associações ou órgãos governamentais com competência técnica reconhecida.</p>\n\nLimites e juros\n\n<p>Nas condições gerais, os valores máximos de financiamento variam conforme o enquadramento do produtor:<br>\n </p>\n\n\t\n\t\t\n\t\t\t<strong>Categoria</strong>\n\t\t\t<strong>Limite de crédito</strong>\n\t\t\t<strong>Juros anuais</strong>\n\t\t\n\t\t\n\t\t\tAgricultura familiar (Pronaf)\n\t\t\tR$ 400 mil\n\t\t\t6%\n\t\t\n\t\t\n\t\t\tPequenos e médios produtores (Pronamp)\n\t\t\tR$ 2 milhões  \n\t\t\t9%\n\t\t\n\t\t\n\t\t\tDemais produtores\n\t\t\tR$ 4 milhões\n\t\t\t12%\n\t\t\n\t\n\n<p>O prazo de pagamento será de até oito anos, com vencimento da primeira parcela de amortização dois anos após a contratação. Durante a carência, haverá pagamento de juros.</p>\n\nCondições\n\n<p><strong>A lei estabelece condições mais favoráveis para produtores que tenham enfrentado perdas em pelo menos três safras entre 2019 e 2025, provocadas por eventos climáticos extremos, com redução mínima de 40% da renda esperada.</strong></p>\n\n<p>Nesses casos, os limites de financiamento e as taxas de juros serão:<br>\n </p>\n\n\t\n\t\t\n\t\t\tCategoria \n\t\t\tLimite de crédito\n\t\t\t Juros anuais\n\t\t\n\t\t\n\t\t\tAgricultura familiar (Pronaf) \n\t\t\t R$ 500 mil \n\t\t\t5%\n\t\t\n\t\t\n\t\t\tPequenos e médios produtores (Pronamp) \n\t\t\t R$ 2,5 milhões\n\t\t\t8%\n\t\t\n\t\t\n\t\t\tDemais produtores\n\t\t\tR$ 8 milhões\n\t\t\t 11%\n\t\t\n\t\n\n<p>Para empreendimentos localizados nas áreas de atuação da Sudam, Sudene e Sudeco, a perda mínima exigida nessa modalidade será de 35%.</p>\n\n<p>O prazo de pagamento poderá chegar a dez anos, com a primeira parcela de amortização prevista para dois anos após a contratação.</p>\n\nRenegociação \n\n<p><strong>A norma permite a inclusão de operações de crédito rural contratadas até 31 de dezembro de 2025 que tenham entrado em inadimplência a partir de 1º de janeiro de 2021 e permanecido nessa situação em 31 de outubro de 2026.</strong></p>\n\n<p>Também poderão ser contempladas determinadas operações em dia, dívidas anteriormente renegociadas e parcelas de financiamentos de investimento vencidas ou a vencer até 31 de dezembro de 2026.</p>\n\n<p>A lei autoriza ainda a criação de linhas adicionais para dívidas que ultrapassem os limites estabelecidos, com taxas de juros negociadas entre produtores e instituições financeiras.</p>\n\n<p>A contratação dos financiamentos não impedirá o acesso a novas operações de crédito rural nem poderá, por si só, motivar a inclusão do beneficiário em cadastros restritivos.</p>\n\nGarantia\n\n<p><strong>Outra medida prevista na legislação é a autorização para que a <a href=\"https://agenciabrasil.ebc.com.br/tags/uniao\" target=\"_blank\" rel=\"noopener nofollow\">União</a> participe de um fundo garantidor destinado a cobrir operações de crédito rural contratadas por produtores afetados por eventos climáticos adversos.</strong></p>\n\n<p>O fundo deverá contar com a participação de produtores rurais e instituições financeiras, podendo incluir outros entes federativos.</p>\n\n<p>As regras de funcionamento, os limites de garantia e os critérios de participação serão definidos pelo Poder Executivo.</p>\n\nContratação\n\n<p>Os produtores terão até 120 dias, contados da regulamentação da lei, para contratar as principais linhas de crédito. Algumas modalidades permitem a prorrogação desse prazo por igual período.</p>\n\n<p>A concessão dos financiamentos dependerá das regras estabelecidas pelo Conselho Monetário Nacional (CMN) e das políticas de crédito das instituições financeiras.</p>",
-   "imagem": "dados/imagens/governo-amplia-renegociacao-de-divida-rural-entenda.jpg",
-   "autor": "Agência Brasil",
-   "data_iso": "2026-12-08T09:11:00-03:00",
-   "editoria": "Economia",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-amplia-renegociacao-de-divida-rural-entenda",
-   "tags": [
-    "produtores rurais",
-    "Pronaf",
-    "Pronamp",
-    "Diário Oficial da União"
-   ]
+   "id": "1855116",
+   "titulo": "Conflito centro-africano lança 1,9 milhão de pessoas em insegurança alimentar aguda",
+   "resumo": "Nações Unidas observam na República Centro-Africana uma realidade em que piora da violência armada fecha mercados, afeta a renda e força deslocamentos; novo relatório prevê agravamento na época de escassez, mas a ajuda mobilizada cobre...",
+   "corpo_html": "Nações Unidas observam na República Centro-Africana uma realidade em que piora da violência armada fecha mercados, afeta a renda e força deslocamentos; novo relatório prevê agravamento na época de escassez, mas a ajuda mobilizada cobre apenas 8% de quem precisa.",
+   "imagem": "dados/imagens/1855116.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-08T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855116",
+   "tags": []
+  },
+  {
+   "id": "1855114",
+   "titulo": "Alto comissário da ONU lamenta piora da situação no Irã um ano após protestos",
+   "resumo": "Em comunicado, Volker Turk falou sobre agravamento das condições de vida dos iranianos em meio à repressão, a conflitos e dificuldades econômicas; pelo menos 770 pessoas teriam sido executadas no país somente este ano.",
+   "corpo_html": "Em comunicado, Volker Turk falou sobre agravamento das condições de vida dos iranianos em meio à repressão, a conflitos e dificuldades econômicas; pelo menos 770 pessoas teriam sido executadas no país somente este ano.",
+   "imagem": "dados/imagens/1855114.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-08T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855114",
+   "tags": []
   },
   {
    "id": "1855109",
@@ -1736,21 +1876,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "aposta-do-ceara-leva-premio-da-mega-sena-veja-dezenas-sorteadas",
-   "titulo": "Aposta do Ceará leva prêmio da Mega-Sena; veja dezenas sorteadas",
-   "resumo": "Uma aposta simples feita na Casa Lotérica Estrela da Manhã, na cidade de Brejo Santo (CE), acertou as seis dezenas do Concurso 3.095 da Mega-Sena sorteadas neste domingo (6). O ganhador receberá o prêmio de R$ 128.180.747,88. Notícias...",
-   "corpo_html": "<p><strong>Uma aposta simples feita na Casa Lotérica Estrela da Manhã, na cidade de <a href=\"https://cidades.ibge.gov.br/brasil/ce/brejo-santo/panorama\" target=\"_blank\" rel=\"noopener nofollow\">Brejo Santo (CE)</a>, acertou as seis dezenas do Concurso 3.095 da <a href=\"https://agenciabrasil.ebc.com.br/tags/mega-sena-0\" target=\"_blank\" rel=\"noopener nofollow\">Mega-Sena</a> sorteadas neste domingo (6).</strong></p>\n\n<p>O ganhador receberá o prêmio de R$ 128.180.747,88.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-sena-acumula-para-r-130-milhoes-confira-os-numeros-sorteados\" target=\"_blank\" rel=\"noopener nofollow\">Mega-Sena acumula para R$ 130 milhões; confira os números sorteados.</a></li></ul><strong>Os números sorteados são:  33 - 36 - 44 - 46 - 47 - 60.</strong></p>\n\n<p>Já 68 apostas acertaram cinco dezenas e irão receber R$ 38.499,07 cada.</p>\n\n<p>Outras 4.579 apostas acertaram quatro dezenas e irão receber R$ 816,75 cada.</p>\n\nApostas\n\n<p>Para o próximo concurso, na terça-feira (8), o prêmio principal está estimado em R$ 3,5 milhões.</p>\n\n<p>As apostas podem ser feitas até as 20h do dia do sorteio, em qualquer lotérica do país ou pela <a href=\"https://loterias.caixa.gov.br/Paginas/default.aspx\" target=\"_blank\" rel=\"noopener nofollow\">internet</a>, no <em>site</em> ou aplicativo da Caixa.</p>\n\n<p>A aposta simples, com seis dezenas, custa R$ 6.</p>",
-   "imagem": "dados/imagens/aposta-do-ceara-leva-premio-da-mega-sena-veja-dezenas-sorteadas.jpg",
-   "autor": "Agência Brasil",
-   "data_iso": "2026-12-06T12:19:00-03:00",
-   "editoria": "Geral",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/aposta-do-ceara-leva-premio-da-mega-sena-veja-dezenas-sorteadas",
-   "tags": [
-    "undefined"
-   ]
-  },
-  {
    "id": "sete-municipios-tem-eleicoes-suplementares-neste-domingo",
    "titulo": "Sete municípios têm eleições suplementares neste domingo",
    "resumo": "Sete cidades têm eleições suplementares para prefeitos e vice-prefeitos neste domingo (6). Os eleitores de Conchas e Sarutaiá (SP), Buritis, Grupiara e Santo Antônio do Rio Abaixo (MG), Nova Olinda (MA) e São Miguel do Gostoso (RN) podem...",
@@ -1862,24 +1987,6 @@ window.GM_DADOS = {
     "política",
     "redes sociais",
     "tecnologia"
-   ]
-  },
-  {
-   "id": "jair-bolsonaro-recebe-alta-apos-16-dias-internado-em-brasilia",
-   "titulo": "Jair Bolsonaro recebe alta após 16 dias internado em Brasília",
-   "resumo": "O ex-presidente Jair Bolsonaro recebeu alta neste sábado (5) do Hospital DF Star, em Brasília, onde estava internado por conta de uma obstrução intestinal e uma pneumonia. De acordo com nota divulgada pelo hospital, ele deverá seguir...",
-   "corpo_html": "<p>O ex-presidente Jair Bolsonaro recebeu alta neste sábado (5) do Hospital DF Star, em Brasília, onde estava internado por conta de uma obstrução intestinal e uma pneumonia. De acordo com nota divulgada pelo hospital, ele deverá seguir acompanhamento domiciliar com uma equipe médica assistente.</p>\n\n<p>Bolsonaro foi <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/bolsonaro-e-internado-com-quadro-de-dor-e-distens%C3%A3o-abdominal\" target=\"_blank\" rel=\"noopener nofollow\">internado no dia 20 de novembro</a>, após sentir fortes dores abdominais em sua casa, onde cumpre prisão domiciliar. Três dias depois, uma nova bateria de exames <a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/bolsonaro-e-diagnosticado-com-pneumonia-e-continuara-internado\" target=\"_blank\" rel=\"noopener nofollow\">identificou uma pneumonia</a> broncoaspirativa bilateral, motivo pelo qual seguiu internado. </p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/bolsonaro-e-diagnosticado-com-pneumonia-e-continuara-internado\" target=\"_blank\" rel=\"noopener nofollow\">Bolsonaro é diagnosticado com pneumonia e continuará internado.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/bolsonaro-segue-internado-na-uti-sem-previsao-de-alta\" target=\"_blank\" rel=\"noopener nofollow\">Bolsonaro segue internado na UTI sem previsão de alta.</a></li></ul>Jair Bolsonaro cumpre prisão de 27 anos e três meses por tentativa de golpe de Estado. Em março de 2026, o ministro do Supremo Tribunal Federal Alexandre de Moraes, relator do caso, <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-03/alexandre-de-moraes-concede-prisao-domiciliar-bolsonaro\" target=\"_blank\" rel=\"noopener nofollow\">autorizou a prisão domiciliar</a> do ex-presidente.</p>\n\n<p><strong>Saiba mais no Repórter Brasil Tarde, da TV Brasil</strong></p>",
-   "imagem": "dados/imagens/jair-bolsonaro-recebe-alta-apos-16-dias-internado-em-brasilia.jpg",
-   "autor": "Agência Brasil",
-   "data_iso": "2026-12-05T20:54:00-03:00",
-   "editoria": "Geral",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/jair-bolsonaro-recebe-alta-apos-16-dias-internado-em-brasilia",
-   "tags": [
-    "Jair Bolsonaro",
-    "Internação",
-    "DF Star",
-    "Multimídia"
    ]
   },
   {
@@ -2065,37 +2172,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "1855094",
-   "titulo": "Divisões no Conselho de Segurança impedem ação, diz Guterres no Catar",
-   "resumo": "Líder da ONU realiza última viagem oficial à região; em Doha, ele recebeu o Prêmio do Fórum de Doha 2026 das mãos do Emir do Catar, Sheikh Tamim bin Hamad Al Thani; Conselho ainda não decidiu quem recomendar para chefiar organização.",
-   "corpo_html": "Líder da ONU realiza última viagem oficial à região; em Doha, ele recebeu o Prêmio do Fórum de Doha 2026 das mãos do Emir do Catar, Sheikh Tamim bin Hamad Al Thani; Conselho ainda não decidiu quem recomendar para chefiar organização.",
-   "imagem": "dados/imagens/1855094.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-05T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855094",
-   "tags": []
-  },
-  {
-   "id": "operacoes-na-baixada-santista-deixaram-trauma-duradouro-diz-estudo",
-   "titulo": "Operações na Baixada Santista deixaram trauma duradouro, diz estudo",
-   "resumo": "Moradores e trabalhadores dos serviços essenciais de comunidades da Baixada Santista (SP) ainda são afetados pelas operações policiais Escudo e Verão, realizadas entre 2023 e 2025. A conclusão é feita a partir do relatório Impactos das...",
-   "corpo_html": "<p><strong>Moradores e trabalhadores dos serviços essenciais de comunidades da Baixada Santista (SP) ainda são afetados pelas operações policiais Escudo e Verão, realizadas entre 2023 e 2025</strong>. A conclusão é feita a partir do relatório Impactos das Operações Escudo e Verão na Baixada Santista, de autoria do Grupo de Estudos dos Novos Ilegalismos (GENI), da Universidade Federal Fluminense (UFF).</p>\n\n<p>Elaborado com a colaboração da Defensoria Pública do Estado de São Paulo, <strong>o <a href=\"https://drive.google.com/file/d/1GPQwvfVyAmHr27CWJEkHdP3n5fORJeHm/view?pli=1\" target=\"_blank\" rel=\"noopener nofollow\">estudo aponta</a> que os danos provocados pela violência policial são coletivos e duradouros, atingindo a saúde física e mental, o acesso à educação, o trabalho e os vínculos comunitários.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/ministerio-das-mulheres-lanca-guia-contra-misoginia-nas-redes-sociais\" target=\"_blank\" rel=\"noopener nofollow\">Ministério das Mulheres lança guia contra misoginia nas redes sociais.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/comissao-anistia-reconhece-perseguicao-populacao-lgbtqia-na-ditadura\" target=\"_blank\" rel=\"noopener nofollow\">Comissão de Anistia reconhece perseguição à população LGBT na ditadura.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/pr-cimi-denuncia-violencia-policial-contra-indigenas-em-reintegracao\" target=\"_blank\" rel=\"noopener nofollow\">PR: Cimi denuncia violência policial contra indígenas em reintegração.</a></li></ul>As operações Escudo, entre julho e setembro de 2023, e Verão, na temporada turística de 2023-2024 e, em menor monta, de 2024-2025, mobilizaram milhares de policiais de diferentes regiões do estado no primeiro mandato do governador Tarcísio de Freitas. Segundo o grupo de estudos, a letalidade policial na região aumentou 244%, no período com 82 civis mortos.</p>\n\n<p>Também foram registrados relatos de abordagens violentas, invasões domiciliares, ofensas a trabalhadores, restrições à circulação e utilização de escolas como bases das forças de segurança.</p>\n\n<p><strong>O relatório destaca que as consequências das incursões policiais ultrapassam os episódios de violência letal e permanecem no cotidiano dos moradores mesmo depois do encerramento das operações.</strong></p>\n\n<p><strong>Em Santos, Guarujá e São Vicente, as mortes decorrentes de intervenção de agentes do Estado passaram de 32, em 2022, para 110 em 2024. </strong>No conjunto do estado de São Paulo, a letalidade policial praticamente dobrou entre 2022 e 2025, passando de 421 para 834 mortes.</p>\n\n<p><strong>A pesquisa reúne relatos de ansiedade, insônia, estresse, medo intenso, crises de pânico e uso frequente de medicamentos para dormir ou controlar o sofrimento emocional. Também registra referências a problemas como hipertensão, diabetes, infartos e acidentes vasculares cerebrais.</strong></p>\n\n<p>Embora não estabeleça uma relação causal direta entre as operações e o desenvolvimento dessas doenças, o<strong> estudo aponta que a exposição continuada à violência e ao medo constitui um fator importante e difuso de sofrimento e agravamento das condições de saúde.</strong></p>\n\nConsequências\n\n<p><strong>A palavra “medo” apareceu 304 vezes nas entrevistas, associada a diferentes experiências de violência e violações de direitos.</strong></p>\n\n<blockquote>\n<p>“É um medo tipo: eu tenho medo de morrer. Eu tenho medo de morrer, eu tenho medo do que eles vão fazer”, relatou uma liderança comunitária.</p>\n</blockquote>\n\n<p>O estudo também identificou referências a hipertensão, diabetes, infartos e acidentes vasculares cerebrais. Embora não estabeleça uma relação causal direta entre as operações e o desenvolvimento dessas doenças, aponta que a exposição continuada à violência e ao medo contribui para o sofrimento e o agravamento das condições de saúde.</p>\n\n<p>A violência afeta, ainda, a convivência e os vínculos afetivos e familiares, já que a maioria dos moradores relata ter medo de sair de casa e não conseguir voltar por causa de uma operação, ou de, ao retornar, encontrar seus bens violados depois de uma invasão policial.</p>\n\n<p>Essas restrições atingem especialmente as mulheres, que frequentemente acumulam responsabilidades com o trabalho remunerado e o cuidado de crianças, idosos e familiares adoecidos.</p>\n\n<p>“Eu não consigo trabalhar. E quando eu consigo, tenho que deixar as crianças no cuidado de alguém, sendo que já podia estar na escola”, relatou uma moradora. Em outro depoimento, uma mãe descreveu as ligações desesperadas que recebia da filha enquanto estava trabalhando, quando helicópteros da polícia sobrevoavam a residência.</p>\n\n<blockquote>\n<p>“Então é uma impotência muito grande. Só que também se você não sai pra trabalhar, você não paga as suas contas”.</p>\n</blockquote>\n\nInterrupção dos serviços\n\n<p>A violência também compromete a qualidade e o funcionamento dos serviços públicos e o atendimento à população.<strong> Durante as operações, unidades de saúde deixam de funcionar regularmente, equipes suspendem visitas domiciliares e profissionais enfrentam dificuldades para chegar aos locais de trabalho.</strong></p>\n\n<p>“Tem pacientes que a gente estava acompanhando, caso de tuberculose, sífilis, a gente perde, porque eles não estávamos mais no território”, afirma uma profissional de uma equipe do Consultório na Rua. Em um dos locais atingidos, a equipe ficou mais de um mês sem fazer atendimentos.</p>\n\nCrianças e adolescentes\n\n<p>Entre as famílias que perderam parentes durante as operações, o sofrimento relatado é ainda mais intenso. Além do luto, os familiares enfrentam estigmatização, dificuldades na busca por responsabilização e reparação, além do medo de novas incursões policiais.</p>\n\n<p>“A gente ouviu casos cotidianos de invasão de moradia, a presença dos corpos, a naturalização desse terror, a ausência de socorro. A pesquisa procura entender o que significa crescer em meio à violência, olhando para a saúde, a educação, a moradia e a relação com a polícia e com o Estado”, afirma a pesquisadora do Geni/UFF Luciana Fernandes, uma das coordenadoras do estudo.</p>\n\n<p>A experiência de crianças e adolescentes ocupa lugar central no estudo. Em atividade realizada no Centro de Convivência e Fortalecimento de Vínculos (CECONV) do Morro Santa Maria, em Santos, com três crianças e dez adolescentes, a equipe acompanhou conversas, além da produção de cartas, cartazes e desenhos sobre violência policial, segurança e proteção de direitos.</p>\n\n<p><strong>Os registros revelam o medo de tiroteios, abordagens abusivas, invasões domiciliares e da perda de familiares. Para os pesquisadores, essas experiências passam a integrar uma infância que deveria estar associada à convivência, à aprendizagem e ao desenvolvimento.</strong></p>\n\n<p><strong>Na educação, os impactos aparecem na interrupção das aulas, nas dificuldades de deslocamento, na queda da frequência escolar e nos prejuízos à aprendizagem.</strong></p>\n\n<blockquote>\n<p>“O pavor dos alunos de vir pra escola era terrível”, relatou uma profissional da educação.</p>\n</blockquote>\n\n<p>Uma liderança comunitária destacou que as operações ocorriam durante o dia, especialmente em horários de entrada e saída das escolas. U<strong>nidades escolares também foram utilizadas como bases policiais durante o recesso, deixando marcas de destruição percebidas pelos estudantes no retorno às aulas.</strong></p>\n\n<p>Para as pesquisadoras, essas experiências comprometem a imagem da escola como espaço de acolhimento e proteção. O relatório, entretanto, também destaca iniciativas de resistência promovidas por educadores, estudantes e organizações comunitárias, com ações de educação popular e fortalecimento de vínculos.</p>\n\nDesconfiança e resistência\n\n<p><strong>As operações também afetaram a relação dos moradores com as instituições de segurança pública e com o Estado. </strong></p>\n\n<p><strong>De acordo com o estudo, os entrevistados associam a presença policial ao medo e à possibilidade de violações de direitos, em vez de reconhecê-la como garantia de proteção.</strong></p>\n\n<p>Muitas mães relatam dificuldades para ensinar aos filhos que a polícia deve ser uma referência de segurança diante dos episódios de violência vivenciados nas comunidades.</p>\n\n<p>Questionada sobre as formas de proteção disponíveis no bairro, uma moradora da Prainha, no Guarujá, resumiu: “Não tem nenhuma aqui. De qualquer forma, a gente não tem segurança nenhuma. Não tem o que fazer”.</p>\n\n<p>Apesar do medo, os pesquisadores identificaram iniciativas de organização e resistência comunitária. No CECONV Santa Maria, por exemplo, o trabalho com crianças e adolescentes procura estimular a reflexão crítica sobre a violência e o conhecimento dos próprios direitos.</p>\n\n<p>“Como nós somos um serviço de convivência, eles têm um vínculo muito forte conosco. Então, infelizmente, surgem muitos relatos de diversas violências. Acho que o mais importante é que eles tenham um olhar crítico sobre essas posições e não as naturalizem”, afirmou Ana Flávia Ramos, operadora social e chefe do CECONV Santa Maria.</p>\n\n<p>Ela destacou que o trabalho também busca apresentar às crianças e aos adolescentes os caminhos para denunciar violações e reivindicar direitos à educação, à saúde e à proteção.</p>\n\n<p>Para as pesquisadoras, a experiência da Baixada Santista demonstra que as políticas de segurança pública precisam ser avaliadas não apenas pelos resultados operacionais, mas também por seus efeitos sobre a vida da população, a garantia de direitos e o funcionamento dos serviços públicos.</p>\n\n<p>Em nota pouco depois das ocorrências, a Secretaria de Segurança Pública de São Paulo defendeu as operações e informou que \"todas as ocorrências de morte durante a operação são rigorosamente investigadas pelas polícias Civil (Deic de Santos) e Militar, com o acompanhamento das respectivas corregedorias, do Ministério Público e do Poder Judiciário. Todo o conjunto probatório apurado no curso das investigações, incluindo as imagens das câmeras corporais, foi compartilhado com esses órgãos e o trabalho policial segue em segredo de Justiça\".</p>\n\n<p>A reportagem pediu entrou em contato e está aberta para manifestação da Secretaria.</p>",
-   "imagem": "dados/imagens/operacoes-na-baixada-santista-deixaram-trauma-duradouro-diz-estudo.jpg",
-   "autor": "Guilherme Jeronymo - Repórter da Agência Brasil",
-   "data_iso": "2026-12-05T08:43:00-03:00",
-   "editoria": "Direitos Humanos",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/operacoes-na-baixada-santista-deixaram-trauma-duradouro-diz-estudo",
-   "tags": [
-    "Violência Policial",
-    "operação verão",
-    "Operação Escudo",
-    "Baixada Santista"
-   ]
-  },
-  {
    "id": "tv-brasil-transmite-internacional-x-vasco-pela-copinha-f-petrobras",
    "titulo": "TV Brasil transmite Internacional x Vasco pela Copinha F Petrobras",
    "resumo": "Internacional e Vasco se enfrentam neste sábado (5) pelas quartas de final da Copa São Paulo de Futebol Júnior Feminino, a Copinha F Petrobras, e a TV Brasil exibe todos os detalhes da partida ao vivo. As equipes disputam o confronto...",
@@ -2115,24 +2191,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "lula-e-orsi-se-encontram-no-uruguai-nova-ponte-deve-sair-do-papel",
-   "titulo": "Lula e Orsi se encontram no Uruguai; nova ponte deve sair do papel",
-   "resumo": "O presidente Luiz Inácio Lula da Silva se encontrou, nesta sexta-feira (4), com o presidente do Uruguai, Yamandú Orsi. O encontro bilateral entre os chefes de Estado foi no Uruguai, onde ocorria a 69ª Cúpula do Mercosul. Lula reforçou o...",
-   "corpo_html": "<p><strong>O presidente Luiz Inácio Lula da Silva se encontrou, nesta sexta-feira (4), com o presidente do Uruguai, Yamandú Orsi. O encontro bilateral entre os chefes de Estado foi no Uruguai, onde ocorria a 69ª Cúpula do Mercosul. </strong></p>\n\n<p><strong>Lula reforçou o compromisso do Brasil em construir uma nova ponte sobre o Rio Jaguarão, ligando o Rio Grande do Sul ao Uruguai.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-recebe-premio-no-uruguai-e-fala-em-derrotar-extrema-direita\" target=\"_blank\" rel=\"noopener nofollow\">Lula recebe prêmio no Uruguai e fala em derrotar a extrema-direita.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-e-presidente-do-paraguai-dao-prioridade-acordo-de-itaipu\" target=\"_blank\" rel=\"noopener nofollow\">Lula e presidente do Paraguai dão prioridade a acordo de Itaipu.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-acusa-paises-do-mercosul-de-violar-acordo-e-ameaca-revisar-regras\" target=\"_blank\" rel=\"noopener nofollow\">Lula acusa países do Mercosul de violar acordo e ameaça revisar regras.</a></li></ul>Já existe uma ponte, é a Barão de Mauá, que liga a cidade de Jaguarão, no lado brasileiro, à cidade de Río Branco, no Uruguai. O governo uruguaio já concluiu os estudos para a construção de uma nova ponte, considerada necessária para distribuir o intenso fluxo de veículos na região.</p>\n\n<p>Lula e Orsi também conversaram sobre geopolítica e atuação dos dois países na Organização dos Estados Americanos (OEA) e concordaram com a criação de um grupo conjunto de coordenação e reflexão para tratar da agenda bilateral.</p>\n\n<p>O presidente brasileiro também foi celebrado pelos uruguaios na Esplanada do Palácio Municipal, em Montevidéu, ao receber a primeira edição do Prêmio José Pepe Mujica. Durante discurso, <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-recebe-premio-no-uruguai-e-fala-em-derrotar-extrema-direita\" target=\"_blank\" rel=\"noopener nofollow\">Lula exaltou o Uruguai como parceiro na luta do continente contra a extrema-direita</a>.</p>",
-   "imagem": "dados/imagens/lula-e-orsi-se-encontram-no-uruguai-nova-ponte-deve-sair-do-papel.jpg",
-   "autor": "Marcelo Brandão - Repórter da Agência Brasil",
-   "data_iso": "2026-12-04T20:51:00-03:00",
-   "editoria": "Política",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-e-orsi-se-encontram-no-uruguai-nova-ponte-deve-sair-do-papel",
-   "tags": [
-    "Lula",
-    "Uruguai",
-    "Mercosul",
-    "Yamandú Orsi"
-   ]
-  },
-  {
    "id": "mp-aciona-academicos-de-niteroi-por-discriminacao-religiosa-em-desfile",
    "titulo": "MP aciona Acadêmicos de Niterói por discriminação religiosa em desfile",
    "resumo": "O Ministério Público do Estado do Rio de Janeiro (MPRJ) ajuizou ação civil pública contra o Grêmio Recreativo Escola de Samba Acadêmicos de Niterói pela suposta prática de discriminação religiosa contra evangélicos em uma das alas da...",
@@ -2149,24 +2207,6 @@ window.GM_DADOS = {
     "escolas de samba",
     "discriminação religiosa",
     "Intolerância Religiosa"
-   ]
-  },
-  {
-   "id": "tse-aprova-contas-da-campanha-eleitoral-da-chapa-de-lula-e-alckmin",
-   "titulo": "TSE aprova contas da campanha eleitoral da chapa de Lula e Alckmin",
-   "resumo": "O plenário do Tribunal Superior Eleitoral (TSE) aprovou as contas da campanha de reeleição do presidente Luiz Inácio Lula da Silva. A aprovação se deu sem ressalvas. O julgamento ocorreu em ambiente virtual e o voto do relator, ministro...",
-   "corpo_html": "<p><strong>O plenário do Tribunal Superior Eleitoral (TSE) aprovou as contas da campanha de reeleição do presidente Luiz Inácio Lula da Silva. A aprovação se deu sem ressalvas.</strong></p>\n\n<p>O julgamento ocorreu em ambiente virtual e o voto do relator, ministro Dias Toffoli, foi seguido pelos ministros Sebastião Reis Júnior, Estela Aranha, Floriano de Azevedo Marques, Ricardo Villas Bôas Cueva, André Mendonça e Nunes Marques.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/brasil-e-bolivia-querem-abrir-rotas-para-escoamento-de-producao\" target=\"_blank\" rel=\"noopener nofollow\">Brasil e Bolívia querem abrir rotas para escoamento de produção.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-recebe-premio-no-uruguai-e-fala-em-derrotar-extrema-direita\" target=\"_blank\" rel=\"noopener nofollow\">Lula recebe prêmio no Uruguai e fala em derrotar a extrema-direita.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/resolucao-preve-etapas-para-criar-plano-nacional-de-minerais-criticos\" target=\"_blank\" rel=\"noopener nofollow\">Resolução prevê etapas para criar Plano Nacional de Minerais Críticos.</a></li></ul>A aprovação das contas da chapa reeleita é necessária para que possa acontecer a diplomação dos eleitos.</p>\n\n<p>Segundo o relatório de Toffoli, a campanha de Lula e Alckmin arrecadou R$ 138,2 milhões. <strong>Em parecer anexado ao processo, o vice-procurador geral eleitoral, Alexandre Espinosa Bravo Barbosa, se manifestou pela aprovação das contas com ressalvas.</strong></p>\n\n<p><strong>A ressalva se deu em razão de uso de recursos do Fundo Especial de Financiamento de Campanha (FEFC) para impulsionamento de conteúdo negativo com recursos, algo reconhecido como irregular pela Assessoria de Exame de Contas Eleitorais e Partidárias (Asepa).</strong></p>\n\n<p>Toffoli acusou a devolução dos gastos com propaganda irregular e aprovou as contas sem ressalvas.</p>\n\n<p>“Pelas razões expostas, a apreciação individualizada dos apontamentos, considerados os esclarecimentos prestados, a suficiência dos elementos comprobatórios, a natureza e a repercussão das inconsistências identificadas, permite reconhecer a regularidade da arrecadação e da aplicação dos recursos eleitorais”, disse o relator em sua decisão.</p>\n\nVotos apurados\n\n<p><strong>O TSE também aprovou a totalização de votos das eleições de 2026. O ministro Nunes Marques foi o relator desse processo, que também corre em plenário virtual.</strong></p>\n\n<p>Na eleição geral para presidente da República, foram apurados 128.236.074 votos. Desses, pouco mais de 124.082.273 foram considerados válidos. No resultado final, Luiz Inácio Lula da Silva obteve 64.256.232 de votos contra 59.826.041 de Flávio Bolsonaro.</p>",
-   "imagem": "dados/imagens/tse-aprova-contas-da-campanha-eleitoral-da-chapa-de-lula-e-alckmin.jpg",
-   "autor": "Marcelo Brandão – Repórter da Agência Brasil",
-   "data_iso": "2026-12-04T20:06:00-03:00",
-   "editoria": "Política",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/tse-aprova-contas-da-campanha-eleitoral-da-chapa-de-lula-e-alckmin",
-   "tags": [
-    "TSE",
-    "Lula",
-    "eleições 2026",
-    "eleições"
    ]
   },
   {
@@ -2263,19 +2303,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "1855086",
-   "titulo": "ONU pede liberação de ajuda em Gaza para salvar vítimas de inundações",
-   "resumo": "Fortes tempestades que assolam a área desde quarta-feira alagaram e danificaram milhares de abrigos onde vivem famílias deslocadas pela guerra; líder da ONU pede que Israel libere entrada de tendas e maquinário para proteger as pessoas da...",
-   "corpo_html": "Fortes tempestades que assolam a área desde quarta-feira alagaram e danificaram milhares de abrigos onde vivem famílias deslocadas pela guerra; líder da ONU pede que Israel libere entrada de tendas e maquinário para proteger as pessoas da tragédia.&nbsp;",
-   "imagem": "dados/imagens/1855086.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-04T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855086",
-   "tags": []
-  },
-  {
    "id": "tv-brasil-transmite-ferroviaria-x-sao-paulo-pela-copinha-f-petrobras",
    "titulo": "TV Brasil transmite Ferroviária x São Paulo pela Copinha F Petrobras",
    "resumo": "A TV Brasil transmite ao vivo, nesta sexta-feira (4), o duelo entre Ferroviária e São Paulo, válido pelas quartas de final da Copa São Paulo de Futebol Júnior Feminino, a Copinha F Petrobras. A disputa será no Estádio Dr. Oswaldo Teixeira...",
@@ -2350,26 +2377,6 @@ window.GM_DADOS = {
     "Protesto",
     "Disciplinas",
     "Redução"
-   ]
-  },
-  {
-   "id": "brasil-conhece-adversarios-no-mundial-de-volei-masculino-de-2027",
-   "titulo": "Brasil conhece adversários no Mundial de vôlei masculino de 2027",
-   "resumo": "A seleção brasileira masculina de vôlei conheceu os adversários que enfrentará na fase de grupos da Copa do Mundo de 2027, na Polônia. A Amarelinha enfrentará Cuba, Sérvia e Tunísia, pela chave E, após sorteio realizado nesta quinta-feira...",
-   "corpo_html": "<p>A seleção brasileira masculina de vôlei conheceu os adversários que enfrentará na fase de grupos da Copa do Mundo de 2027, na Polônia. A Amarelinha enfrentará Cuba, Sérvia e Tunísia, pela chave E, após sorteio realizado nesta quinta-feira (3) no país anfitrião. O Mundial reunirá 32 seleções e distribuirá três vagas às melhores equipes que ainda não garantiram presença na Olimpíada de Los Angeles 2028. O torneio será disputado entre 9 e 26 de setembro.</p>\n\n<p>A Amarelinha chega à Copa do Mundo já classificada para LA 2028 – a vaga foi assegurada em setembro, com o título no Sul-Americano. Em processo de renovação, o time comandado pelo técnico Bernardinho poderá aproveitar a disputa como preparação para os Jogos.</p>\n\n<!-- scald=481998:cheio_8colunas -->\n            \n        \n    <!-- END scald=481998 -->\n<!--copyright=481998-->grupos, Mundial, vôlei masculino, 2027 - <strong>Reprodução/Volleyball World</strong><!--END copyright=481998-->\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-09/volei-brasil-vence-sul-americano-e-esta-na-olimpiada-2028\" target=\"_blank\" rel=\"noopener nofollow\">Vôlei: Brasil vence Sul-Americano e está na Olimpíada 2028.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/brasil-bate-marrocos-e-enfrentara-italia-nas-quartas-do-mundial-sub-17\" target=\"_blank\" rel=\"noopener nofollow\">Brasil bate Marrocos e enfrentará Itália nas quartas do Mundial Sub-17.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/sindicato-de-jogadores-pede-protecao-contra-sobrecarga-de-trabalho\" target=\"_blank\" rel=\"noopener nofollow\">Sindicato de jogadores pede proteção contra sobrecarga de trabalho.</a></li></ul>Na primeira fase do torneio, as seleções disputarão entre si na mesma chave. Os jogos serão na na cidade de Lodz. As duas melhores equipes avançam às oitavas de final. Pelo chaveamento, os classificados do grupo E, onde está o Brasil, enfrentarão na oitavas os dois primeiros colocados da chave D (Japão, Argentina, Grécia e Porto Rico). As oitavas serão disputadas em Lodz e Gdansk. Já as semifinais, a disputa de bronze e a decisão de título ocorrerão em Cracóvia.</p>\n\n<p>O Brasil coleciona três títulos mundiais (2002, 2006 e 2010), todos conquistados sob a batuta do técnico Bernardinho. O país também conquistou três medalhas de prata (1982, 2024 e 2018) e um bronze (2022). Na última edição (2025), a seleção parou na fase de grupos.</p>",
-   "imagem": "dados/imagens/brasil-conhece-adversarios-no-mundial-de-volei-masculino-de-2027.jpg",
-   "autor": "Agência Brasil",
-   "data_iso": "2026-12-03T19:35:00-03:00",
-   "editoria": "Esporte",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/brasil-conhece-adversarios-no-mundial-de-volei-masculino-de-2027",
-   "tags": [
-    "Esportes",
-    "Copa do Mundo",
-    "Vôlei Masculino",
-    "Seleção Brasileira",
-    "Grupo E",
-    "Cuba"
    ]
   },
   {
