@@ -8,7 +8,7 @@ window.GM_DADOS = {
   "Brasil de Fato"
  ],
  "credito_fonte": "Agência Brasil • ONU News • Agência Pública • Brasil de Fato",
- "atualizado_em": "2026-12-09T22:50:17.432006+00:00",
+ "atualizado_em": "2026-12-10T10:53:58.437870+00:00",
  "editorias": [
   "Política",
   "Economia",
@@ -23,6 +23,559 @@ window.GM_DADOS = {
   "Geral"
  ],
  "noticias": [
+  {
+   "id": "mprj-acompanha-investigacoes-sobre-morte-do-prefeito-de-rio-bonito",
+   "titulo": "MPRJ acompanha investigações sobre morte do prefeito de Rio Bonito",
+   "resumo": "A 3ª Promotoria de Justiça de Rio Bonito (RJ) acompanha as investigações sobre a morte do prefeito da cidade, Marcos Abrahão, ocorrida na manhã dessa quarta-feira (9), na Avenida Manuel Duarte, no bairro Bela Vista. O Grupo de Apoio aos...",
+   "corpo_html": "<p>A 3ª Promotoria de Justiça de Rio Bonito (RJ) acompanha as investigações sobre a morte do prefeito da cidade, Marcos Abrahão, ocorrida na manhã dessa quarta-feira (9), na Avenida Manuel Duarte, no bairro Bela Vista. O Grupo de Apoio aos Promotores de São Gonçalo foi acionado e esteve no local do crime, prestando apoio às diligências e reunindo informações para a elaboração de um relatório. </p>\n\n<p><strong>O inquérito, conduzido pela Delegacia de Homicídios de Niterói, São Gonçalo e Itaboraí, em conjunto com a 119ª DP (Rio Bonito), ficará a cargo do Grupo de Atuação Especializada de Combate ao Crime Organizado (Gaeco)</strong>. O grupo atuará diretamente na investigação, em conjunto com as autoridades responsáveis.</p>\n\nPrisão\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/prefeito-de-rio-bonito-rj-e-assassinado-tiros\" target=\"_blank\" rel=\"noopener nofollow\">Prefeito de Rio Bonito (RJ) é assassinado a tiros.</a></li></ul><strong>Em novembro de 2018, o então deputado estadual Marcos Abrahão foi preso durante a Operação Furna da Onça, desdobramento da Lava Jato no Rio de Janeiro.</strong></p>\n\n<p><strong>A ação foi deflagrada pelo Ministério Público Federal e a Polícia Federal. Com mandados expedidos pelo Tribunal Regional Federal (TRF-2), a Furna da Onça apurou esquemas de corrupção, lavagem de dinheiro e loteamento de cargos públicos (incluindo o pagamento de propinas e irregularidades ligadas ao Detran-RJ.</strong></p>\n\n<p>Após a ação inicial, o TRF-2 converteu a prisão em preventiva e manteve a medida para Marcos Abrahão e outros parlamentares investigados.</p>\n\n<p>Reeleito em 2018 enquanto estava preso, Abrahão teve o trâmite de posse questionado na Justiça estadual.</p>\n\n<p><strong>Depois de 11 meses preso, Abrahão foi beneficiado por decisão da Assembleia Legislativa do Rio </strong>que aprovou a soltura de deputados alcançados por entendimento do Supremo Tribunal Federal.</p>",
+   "imagem": "dados/imagens/mprj-acompanha-investigacoes-sobre-morte-do-prefeito-de-rio-bonito.jpg",
+   "autor": "Douglas Corrêa - Repórter da Agência Brasil",
+   "data_iso": "2026-12-10T07:48:00-03:00",
+   "editoria": "Justiça",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mprj-acompanha-investigacoes-sobre-morte-do-prefeito-de-rio-bonito",
+   "tags": [
+    "Rio Bonito",
+    "prefeito",
+    "assassinato",
+    "Investigações"
+   ]
+  },
+  {
+   "id": "mega-sena-sorteia-premio-de-r-7-milhoes-nesta-quinta-feira",
+   "titulo": "Mega-Sena sorteia prêmio de R$ 7 milhões nesta quinta-feira",
+   "resumo": "A Mega-Sena sorteia nesta quinta-feira (10) prêmio estimado em R$ 7 milhões. As seis dezenas do concurso 3.097 serão sorteadas a partir das 21h (horário de Brasília) no Espaço da Sorte, em São Paulo. As apostas podem ser feitas até às 20h...",
+   "corpo_html": "<p><strong>A Mega-Sena sorteia nesta quinta-feira (10) prêmio estimado em R$ 7 milhões. </strong>As seis dezenas do concurso 3.097 serão sorteadas a partir das 21h (horário de Brasília) no Espaço da Sorte, em São Paulo.</p>\n\n<p><strong>As apostas podem ser feitas até às 20h (horário de Brasília) </strong>em casas lotéricas credenciadas pela Caixa em todo o país ou pela internet, <a href=\"https://loterias.caixa.gov.br/Paginas/Mega-Sena.aspx\" target=\"_blank\" rel=\"noopener nofollow\">no site </a>ou aplicativo da Caixa. A aposta simples, com seis dezenas, custa R$ 6.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/mega-da-virada-caixa-anuncia-que-premio-deve-superar-r-1-bilhao\" target=\"_blank\" rel=\"noopener nofollow\">Mega da Virada: Caixa anuncia que prêmio deve superar R$ 1 bilhão.</a></li></ul>No último concurso, foram sorteados os números 28 - 30 - 36 - 44 - 53 - 59 e <a href=\"http://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-sena-acumula-para-r-7-milhoes-confira-os-numeros-sorteados\" target=\"_blank\" rel=\"noopener nofollow\">nenhuma aposta acertou as seis dezenas</a>.</p>",
+   "imagem": "dados/imagens/mega-sena-sorteia-premio-de-r-7-milhoes-nesta-quinta-feira.jpg",
+   "autor": "Agência Brasil",
+   "data_iso": "2026-12-10T07:28:00-03:00",
+   "editoria": "Geral",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-sena-sorteia-premio-de-r-7-milhoes-nesta-quinta-feira",
+   "tags": [
+    "Mega-Sena",
+    "loterias",
+    "Caixa"
+   ]
+  },
+  {
+   "id": "casos-de-covid-ainda-estao-em-alta-no-estado-do-rio",
+   "titulo": "Casos de covid ainda estão em alta no estado do Rio",
+   "resumo": "O Panorama Covid, divulgado nessa quarta-feira (9), mostra aumento na circulação da doença desde outubro. Somente na semana entre 15 e 21 de novembro, foram registrados cerca de 4.400 casos. De acordo com a Secretaria de Saúde do estado,...",
+   "corpo_html": "<p>O Panorama Covid, divulgado nessa quarta-feira (9), mostra aumento na circulação da doença desde outubro. <strong>Somente na semana entre 15 e 21 de novembro, foram registrados cerca de 4.400 casos. De acordo com a Secretaria de Saúde do estado, “esse foi o maior número verificado este ano</strong>. Apesar disso, os indicadores de gravidade da covid-19 não acompanharam, até o momento, o avanço na transmissão”.</p>\n\n<p>O boletim apresenta ainda indicadores de gravidade e de demanda assistencial, como os atendimentos por síndrome gripal nas unidades de Pronto Atendimento (UPAs), as solicitações de leitos e os óbitos. Nas últimas três semanas, os atendimentos nas UPAs mantiveram-se estáveis, e o número de óbitos permaneceu em patamar inferior ao registrado no início do ano. Desde o início de 2026, 88 pessoas morreram em consequência da covid-19.</p>\n\n<blockquote>\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-registra-1871-casos-de-covid-19-desde-o-inicio-do-ano\" target=\"_blank\" rel=\"noopener nofollow\">São Paulo registra 1.871 casos de covid-19 desde o início do ano.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/casos-graves-de-covid-19-aumentam-em-dez-estados-e-no-df-diz-fiocruz\" target=\"_blank\" rel=\"noopener nofollow\">Casos graves de Covid-19 aumentam em dez estados e no DF, diz Fiocruz.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/rio-de-janeiro-registra-mais-de-20-mil-casos-de-covid-19-em-2026\" target=\"_blank\" rel=\"noopener nofollow\">Rio de Janeiro registra mais de 20 mil casos de covid-19 em 2026.</a></li></ul><strong>“A principal medida de prevenção para os grupos prioritários é manter a vacinação em dia</strong>. Atualmente, a maior parte das solicitações de leitos é para pacientes com 60 anos ou mais com comorbidades\", explica a superintendente de Informações Estratégicas de Vigilância em Saúde, Luciane Velasque.</p>\n</blockquote>\n\n<p>Segundo ela, além desses grupos, a vacina reduz as chances de gravidade entre crianças a partir dos 6 meses e menores de 5 anos, gestantes, imunocomprometidos e pessoas com comorbidades.</p>\n\n<p>A secretaria informou ainda que entre as semanas 40 e 48, a proporção de casos que evoluíram para síndrome respiratória aguda grave (SRAG) caiu de 46,6 para 20,4 por 1.000 casos. O cenário indica que o avanço da transmissão não foi acompanhado, até o momento, de aumento proporcional na gravidade da doença. Em 2026, o estado contabiliza 24.477 casos.</p>\n\n<p><strong>Um dos indicadores que antecipam variações da doença, a taxa de positividade dos testes rápidos realizados na rede pública aumentou nas últimas duas semanas.</strong> Já a taxa de positividade dos exames de RT-PCR analisados pelo Laboratório Central Noel Nutels (Lacen-RJ) e pela Fundação Oswaldo Cruz (Fiocruz) não apresentou tendência definida de aumento ou de queda no período. Os atendimentos nas UPAs apresentaram tendência de queda entre adultos (de 1.981 para 955) e entre crianças (de 1.048 para 505).</p>\n\n<p><strong>A Secretaria de Saúde informou ainda que tem recebido regularmente do Ministério da Saúde doses da vacina contra a covid-19, que são distribuídas aos municípios fluminenses</strong>. Em 2026 já foram aplicadas 822.417 doses do imunizante em todo o estado. Em 2025, foram aplicadas 679.322 doses. Os dados de vacinação são do sistema Seidigi-Demas, do Ministério da Saúde.</p>\n\n<p>A vacinação é destinada a pessoas com 60 anos ou mais, gestantes, puérperas, pessoas imunocomprometidas, trabalhadores da saúde, pessoas com comorbidade e pessoas com deficiência permanente com 12 anos ou mais.</p>",
+   "imagem": "dados/imagens/casos-de-covid-ainda-estao-em-alta-no-estado-do-rio.jpg",
+   "autor": "Douglas Corrêa - Repórter da Agência Brasil",
+   "data_iso": "2026-12-10T07:15:00-03:00",
+   "editoria": "Saúde",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/casos-de-covid-ainda-estao-em-alta-no-estado-do-rio",
+   "tags": [
+    "covid-19",
+    "Rio de Janeiro",
+    "Casos",
+    "Boletim",
+    "Secretaria de Saúde"
+   ]
+  },
+  {
+   "id": "gas-do-povo-libera-vale-recarga-para-46-milhoes-de-familias",
+   "titulo": "Gás do Povo libera vale-recarga para 4,6 milhões de famílias",
+   "resumo": "A Caixa Econômica Federal disponibiliza nesta quinta-feira (10) o vale-recarga do programa Gás do Povo para cerca de 4,6 milhões de famílias. O benefício do Governo Federal permite retirar gratuitamente um botijão de gás de cozinha (GLP)...",
+   "corpo_html": "<p><strong>A Caixa Econômica Federal disponibiliza nesta quinta-feira (10) o vale-recarga do programa Gás do Povo para cerca de 4,6 milhões de famílias</strong>. O benefício do Governo Federal permite retirar gratuitamente um botijão de gás de cozinha (GLP) de 13 quilos em revendedoras credenciadas.</p>\n\n<p>Segundo a Caixa, mais de 15 milhões de famílias já foram contempladas pela iniciativa, que oferece a recarga diretamente nos estabelecimentos participantes. Atualmente, cerca de 27 mil revendas aderiram voluntariamente ao programa em todo o país.</p>\n\nComo retirar o gás\n\n<p>Para utilizar o benefício, o responsável familiar deve procurar uma revendedora cadastrada e validar o vale eletronicamente na maquininha azulzinha da Caixa. A operação pode ser feita de três maneiras:</p>\n\n<ul>\n\t<li>Cartão do Bolsa Família: com chip e senha;</li>\n\t<li>Cartão de débito da Caixa: mediante senha;</li>\n\t<li>CPF: com código de validação enviado por SMS para o celular cadastrado na Caixa.</li>\n</ul>\n\n<p>O beneficiário pode consultar se tem direito ao vale e localizar os estabelecimentos participantes pelos seguintes canais:</p>\n\n<ul>\n\t<li>Aplicativo Meu Social;</li>\n\t<li><a href=\"https://gasdopovo.mds.gov.br/\" target=\"_blank\" rel=\"noopener nofollow\">Site do Ministério do Desenvolvimento e Assistência Social (MDS)</a>;</li>\n\t<li><a href=\"https://cidadao.caixa.gov.br/\" target=\"_blank\" rel=\"noopener nofollow\">Portal Cidadão Caixa</a>;</li>\n\t<li>Atendimento Caixa Cidadão: 111 ou 0800-726-0207;</li>\n\t<li><a href=\"https://www.caixa.gov.br/programas-sociais/programa-gas-do-povo/Paginas/default.aspx\" target=\"_blank\" rel=\"noopener nofollow\">Site da Caixa</a>;</li>\n\t<li>Disque Social: 121.</li>\n</ul>\n\nFrequência do benefício\n\n<p>Os vales são liberados no dia 10 de cada mês. A quantidade de recargas concedidas por ano depende do número de integrantes da família registrado no Cadastro Único (CadÚnico).</p>\n\n<p>A periodicidade é a seguinte:</p>\n\n<ul>\n\t<li>Famílias com dois ou três integrantes: um vale a cada três meses;</li>\n\t<li>Famílias com quatro ou mais integrantes: um vale a cada dois meses.</li>\n</ul>\n\nQuem tem direito\n\n<p>A seleção dos beneficiários é feita pelo Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome (MDS). Entre os critérios estão:</p>\n\n<ul>\n\t<li>Estar inscrito no Cadastro Único;</li>\n\t<li>Ter renda familiar mensal por pessoa de até meio salário mínimo;</li>\n\t<li>Manter os dados do cadastro atualizados há pelo menos 24 meses.</li>\n\t<li>Famílias que já recebem o Bolsa Família têm prioridade no atendimento.</li>\n</ul>\n\nSobre o programa\n\n<p>O Gás do Povo é uma política pública federal que substitui o Auxílio Gás dos Brasileiros. A iniciativa busca ampliar o acesso ao gás de cozinha e garantir a recarga gratuita do botijão de 13 quilos para famílias de baixa renda.</p>\n\n<p>A meta do programa é beneficiar cerca de 50 milhões de pessoas.</p>\n\n<p>A Caixa é responsável pela operacionalização do benefício e pelo sistema de adesão das revendedoras. Para participar, os estabelecimentos precisam estar cadastrados na Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP), em situação regular com a Receita Federal, ter conta de pessoa jurídica na Caixa e utilizar a maquininha azulzinha.</p>\n\nDúvidas e atendimento\n\n<p>Os beneficiários podem buscar informações e esclarecer dúvidas pelos seguintes canais:</p>\n\n<ul>\n\t<li>Disque Social 121: atendimento eletrônico 24 horas por dia. O atendimento humano funciona de segunda a sexta-feira, das 7h às 19h;</li>\n\t<li>SAC Caixa: 0800-726-0101;</li>\n\t<li><a href=\"https://falabr.cgu.gov.br/\" target=\"_blank\" rel=\"noopener nofollow\">Canal Fala.BR:</a> plataforma de atendimento do governo federal.</li>\n</ul>",
+   "imagem": "dados/imagens/gas-do-povo-libera-vale-recarga-para-46-milhoes-de-familias.jpg",
+   "autor": "Agência Brasil",
+   "data_iso": "2026-12-10T07:00:00-03:00",
+   "editoria": "Economia",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/gas-do-povo-libera-vale-recarga-para-46-milhoes-de-familias",
+   "tags": [
+    "Gás do Povo",
+    "vale-recarga"
+   ]
+  },
+  {
+   "id": "caixa-paga-parcela-do-bolsa-familia-de-dezembro-nesta-quinta",
+   "titulo": "Caixa paga parcela do Bolsa Família de dezembro nesta quinta",
+   "resumo": "A Caixa Econômica Federal paga nesta quinta-feira (10) a parcela de dezembro do Bolsa Família. Todas as famílias participantes poderão movimentar os valores do benefício a partir de hoje, independentemente do final do Número de...",
+   "corpo_html": "<p>A Caixa Econômica Federal paga nesta quinta-feira (10) a parcela de dezembro do Bolsa Família. Todas as famílias participantes poderão movimentar os valores do benefício a partir de hoje, independentemente do final do Número de Identificação Social (NIS).</p>\n\n<p><strong>Neste mês, 19 milhões de famílias serão beneficiadas. Por causa do aumento recente nos benefícios, o valor da folha de pagamentos está em R$ 14,9 bilhões em novembro.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bolsa-familia-governo-antecipa-e-unifica-parcelas-para-10-de-dezembro\" target=\"_blank\" rel=\"noopener nofollow\">Bolsa Família: governo antecipa e unifica parcelas para 10 de dezembro.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-10/inss-pagara-beneficio-mulheres-afastadas-por-violencia-domestica\" target=\"_blank\" rel=\"noopener nofollow\">INSS pagará benefício a mulheres afastadas por violência doméstica.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-garante-beneficios-em-novo-governo-mas-defende-revisao\" target=\"_blank\" rel=\"noopener nofollow\">Lula garante benefícios em novo governo, mas defende revisão.</a></li></ul>No modelo tradicional do Bolsa Família, o pagamento ocorre nos últimos dez dias úteis de cada mês, distribuídos conforme o dígito final do Número de Inscrição Social (NIS). No entanto, por causa do fenômeno climático El Niño, o governo concentrou os dias de pagamento.</p>\n\n<p><strong>Em outubro e em novembro, o pagamento havia sido concentrado em três dias: um para as famílias com NIS de final 1; um para o NIS de final 2; e outro para os beneficiários com NIS de 3 a 0.  Neste mês, todas as 19 milhões de famílias receberão em apenas um dia.</strong></p>\n\n<p>O beneficiário poderá consultar informações sobre as datas de pagamento, o valor do benefício e a composição das parcelas no aplicativo Caixa Tem, usado para acompanhar as contas poupança digitais do banco.</p>\n\n<p><strong>Com o reajuste que entrou em vigor em outubro, o valor mínimo corresponde a R$ 691</strong>. Além do benefício mínimo, há o pagamento de três adicionais. O Benefício Variável Familiar Nutriz paga seis parcelas de R$ 58 a mães de bebês de até seis meses de idade, para garantir a alimentação da criança. O Bolsa Família também paga um acréscimo de R$ 58 a famílias com gestantes e filhos de 7 a 18 anos e outro, de R$ 173, a famílias com crianças de até 6 anos.</p>\n\n<p><strong>Além do benefício integral, há o pagamento da regra de proteção</strong>. Em vigor desde junho de 2023, essa regra permite que famílias cujos membros consigam emprego e melhorem a renda recebam 50% do benefício a que teriam direito por até dois anos, desde que cada integrante receba o equivalente a até meio salário mínimo.</p>\n\n<p>Desde junho do ano passado, o tempo de permanência na<a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2025-05/governo-altera-regra-de-transicao-do-bolsa-familia-entenda\" target=\"_blank\" rel=\"noopener nofollow\"> regra de proteção</a> foi reduzido de dois para um ano. No entanto, quem entrou na regra até maio de 2025 continua a receber metade do benefício por dois anos.</p>\n\n<p><strong>Desde 2024, os beneficiários do Bolsa Família não têm mais o desconto do Seguro Defeso</strong>. A mudança foi estabelecida pela <a href=\"https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14601.htm\" target=\"_blank\" rel=\"noopener nofollow\">Lei 14.601/2023</a>, que resgatou o Programa Bolsa Família (PBF). O Seguro Defeso é pago a pessoas que sobrevivem exclusivamente da pesca artesanal e que não podem exercer a atividade durante o período da piracema (reprodução dos peixes).</p>",
+   "imagem": "dados/imagens/caixa-paga-parcela-do-bolsa-familia-de-dezembro-nesta-quinta.jpg",
+   "autor": "Agência Brasil",
+   "data_iso": "2026-12-10T06:45:00-03:00",
+   "editoria": "Economia",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/caixa-paga-parcela-do-bolsa-familia-de-dezembro-nesta-quinta",
+   "tags": [
+    "Bolsa Família",
+    "Dezembro",
+    "Caixa",
+    "Pagamento"
+   ]
+  },
+  {
+   "id": "se-e-pra-falar-de-economia-e-o-nosso-planeta-com-clara-marinho-e-eliane-barbosa",
+   "titulo": "Se é pra falar de economia… e o nosso planeta? – com Clara Marinho e Eliane Barbosa",
+   "resumo": "No mesmo momento em que o ajuste fiscal e a taxa de juros monopolizam as principais manchetes, o norte enfrenta incêndios e fumaça, o nordeste uma grave seca, e a região sul é atingida pelas enchentes. E as entrevistadas do Bom Dia, Fim do...",
+   "corpo_html": "<p>No mesmo momento em que o ajuste fiscal e a taxa de juros monopolizam as principais manchetes, o norte enfrenta incêndios e fumaça, o nordeste uma grave seca, e a região sul é atingida pelas enchentes. E as entrevistadas do <strong>Bom Dia, Fim do Mundo</strong> desta semana mostram como todos esses fatores devem ser levados em conta ao decidirmos os rumos econômicos do nosso país e também do planeta.</p>\n\n<p>Na conversa com Marina Amaral e Ricardo Terto, Clara Marinho, analista de orçamento e doutoranda em Administração Pública e Governo pela FGV, e Eliane Barbosa, professora da UNILAB e diretora de Justiça Econômica, Desigualdades e Reparação da plataforma JUSTA, trazem uma perspectiva da economia como política pública, que deve ser pensada por toda a sociedade, e não apenas pelos economistas e pelos donos do capital. Ambas fazem parte da rede NoVe – Novas Vozes Econômicas, iniciativa que busca democratizar e qualificar o debate econômico brasileiro.</p>\n\n<p>Ouça agora.</p>",
+   "imagem": "dados/imagens/se-e-pra-falar-de-economia-e-o-nosso-planeta-com-clara-marinho-e-eliane-barbosa.jpg",
+   "autor": "Isabel Seta",
+   "data_iso": "2026-12-10T09:00:00+00:00",
+   "editoria": "Geral",
+   "fonte": "Agência Pública",
+   "fonte_url": "https://apublica.org/podcast/2026/12/bom-dia-fim-do-mundo/se-e-pra-falar-de-economia-e-o-nosso-planeta-com-clara-marinho-e-eliane-barbosa/",
+   "tags": [
+    "Português",
+    "economia",
+    "meio ambiente",
+    "política"
+   ]
+  },
+  {
+   "id": "filho-de-marighella-reivindica-memorial-em-cemiterio-de-sp-onde-guerrilheiro-foi-enterrado",
+   "titulo": "Filho de Marighella reivindica memorial em cemitério de SP onde guerrilheiro foi enterrado há 57 anos: ‘Área sagrada de memória’",
+   "resumo": "Passados 57 anos da viagem às pressas vindo do Rio de Janeiro para acompanhar o sepultamento do pai como indigente, Carlos Augusto Marighella, o Carlinhos, voltou ao Cemitério da Vila Formosa, na zona leste da capital paulista, para cobrar...",
+   "corpo_html": "Passados 57 anos da viagem às pressas vindo do Rio de Janeiro para acompanhar o sepultamento do pai como indigente, Carlos Augusto Marighella, o Carlinhos, voltou ao Cemitério da Vila Formosa, na zona leste da capital paulista, para cobrar a transformação do espaço em um memorial oficial dedicado às vítimas da ditadura militar (1964–1985). Ao […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/10/filho-de-marighella-reivindica-memorial-em-cemiterio-de-sp-onde-guerrilheiro-foi-enterrado-ha-57-anos-area-sagrada-de-memoria/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Kaique Dalapola",
+   "data_iso": "2026-12-10T09:00:00+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/10/filho-de-marighella-reivindica-memorial-em-cemiterio-de-sp-onde-guerrilheiro-foi-enterrado-ha-57-anos-area-sagrada-de-memoria/",
+   "tags": [
+    "Direitos Humanos",
+    "Carlos Augusto Marighella",
+    "carlos marighella",
+    "Carlos Marighella filho",
+    "Cemitério de São Paulo",
+    "coletivo Nome dos Números"
+   ]
+  },
+  {
+   "id": "estudo-aponta-padrao-de-atuacao-policial-baseado-em-prisoes",
+   "titulo": "Estudo aponta padrão de atuação policial baseado em prisões",
+   "resumo": "Levantamento da Rede de Observatórios da Segurança identificou que 85,1% das ações policiais monitoradas em nove estados brasileiros resultaram em prisões. No mesmo período, a pesquisa contabilizou 1.881 ocorrências com mortes, 1.190 com...",
+   "corpo_html": "<p><strong>Levantamento da Rede de Observatórios da Segurança identificou que 85,1% das ações policiais monitoradas em nove estados brasileiros resultaram em prisões. No mesmo período, a pesquisa contabilizou 1.881 ocorrências com mortes, 1.190 com pessoas feridas e 96 registros de crianças mortas ou baleadas.</strong></p>\n\n<p>O estudo <em>Das rondas às operações: o que fazem as polícias nas ruas?</em> analisou 35.427 ações realizadas entre 2024 e 2025 no Amazonas, na Bahia, no Ceará, Maranhão, Pará, em Pernambuco, no Piauí, Rio de Janeiro e em São Paulo. O monitoramento incluiu ocorrências com participação de diferentes forças de segurança, desde patrulhamentos e abordagens de rotina até operações policiais.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-11/ministerio-cria-protocolo-policial-com-foco-em-raca-e-genero\" target=\"_blank\" rel=\"noopener nofollow\">Ministério cria protocolo policial com foco em raça e gênero.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/cnj-determina-registro-de-morte-por-intervencao-policial\" target=\"_blank\" rel=\"noopener nofollow\">CNJ determina registro de morte por intervenção policial.</a></li></ul>Os dados foram coletados diariamente a partir de notícias publicadas em jornais impressos, portais, redes sociais e sites regionais. A metodologia considera registros de ocorrências divulgadas publicamente, não o conjunto de todas as ações realizadas pelas polícias nos estados.</p>\n\n<p><strong>A apreensão de drogas foi registrada em 22,2% das ações monitoradas, enquanto a apreensão de armas ocorreu em 13,1% dos casos.</strong></p>\n\n<p><strong>Para a Rede de Observatórios, a diferença entre o volume de prisões e os resultados das apreensões levanta questionamentos sobre a efetividade das estratégias de segurança pública</strong>. O levantamento também aponta a necessidade de avaliar se as ações contribuem para desarticular estruturas criminosas ou se concentram esforços na captura de pessoas que ocupam posições mais vulneráveis nas redes do comércio de drogas.</p>\n\n<blockquote>\n<p>“Ao superlotar os presídios com jovens negros e pobres, muitos presos por crimes sem violência ou grave ameaça, o Estado alimenta as próprias facções que deveria combater. Esse encarceramento em massa apenas fortalece o crime organizado e o racismo estrutural presente no país”, diz Silvia Ramos, cientista social e diretora da Rede de Observatórios da Segurança.</p>\n</blockquote>\n\nDiferenças entre os estados\n\n<p>A pesquisa identificou padrões distintos de atuação policial entre as unidades da Federação. No Amazonas, o patrulhamento de rotina representou 82,5% das ações monitoradas, maior proporção entre os nove estados. No Ceará, também houve predominância desse tipo de atuação, com 71% dos registros.</p>\n\n<p>Já no Piauí, as operações policiais corresponderam a 91,3% das ações, maior percentual do levantamento. No Maranhão, elas representaram 73,6% dos registros. No Pará, chegaram a 70,3%.</p>\n\n<p>A presença da Polícia Civil nas ruas também chamou atenção dos pesquisadores. A corporação participou de 38,9% das ocorrências monitoradas, percentual próximo ao da Polícia Militar, presente em 42,3% dos registros.</p>\n\n<p>Segundo a Rede, essa proximidade pode indicar ampliação da atuação operacional da Polícia Civil, em detrimento de atividades de investigação e inteligência.</p>\n\n<p>Os resultados relacionados à letalidade também variaram entre os estados. <strong>Na Bahia, 20,8% das ocorrências monitoradas tiveram registro de mortes, maior proporção entre as unidades analisadas</strong>. No Pará, o percentual foi de 9,1%, o segundo mais alto.</p>\n\n<p>O Ceará registrou a maior proporção de ocorrências com evidências de abusos e excessos policiais, com 8,3% dos casos.<strong> Em São Paulo, 96% das ações monitoradas resultaram em prisões, maior índice entre os estados</strong>. No Rio de Janeiro, o percentual foi de 60,2%, o menor do levantamento.</p>\n\n<p>Em relação às motivações das ações, os flagrantes corresponderam a 32,8% dos registros, seguidos pelo cumprimento de mandados judiciais, com 23,7%, e pela repressão ao tráfico de drogas, com 19,7%. No Rio de Janeiro, a repressão ao tráfico foi a motivação de 24,2% das ações monitoradas.</p>\n\nRecomendações\n\n<p>A partir dos resultados, a Rede de Observatórios defende mudanças na atuação e na avaliação das forças policiais.<strong> Entre as recomendações estão a substituição da lógica de guerra por uma abordagem baseada na garantia de direitos, a formação continuada dos agentes em direitos humanos e enfrentamento ao racismo e o fortalecimento da inteligência e da investigação criminal.</strong></p>\n\n<p>O documento também propõe a integração dos bancos de dados policiais, investimentos em perícia técnica e protocolos progressivos e proporcionais para o uso da força.</p>\n\n<p><strong>Outra medida defendida é a obrigatoriedade de câmeras corporais com acionamento automático e gravação contínua</strong>, além da ampliação do controle externo das operações e da garantia de investigações independentes sobre mortes decorrentes de intervenções policiais.</p>\n\n<p>Para a organização, a produtividade das forças de segurança não deve ser medida apenas pelo número de abordagens e prisões em flagrante. A avaliação também precisa considerar a redução da letalidade, a prevenção de crimes e a elucidação de delitos graves.</p>",
+   "imagem": "dados/imagens/estudo-aponta-padrao-de-atuacao-policial-baseado-em-prisoes.jpg",
+   "autor": "Rafael Cardoso - Repórter da Agência Brasil",
+   "data_iso": "2026-12-10T05:40:00-03:00",
+   "editoria": "Direitos Humanos",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/estudo-aponta-padrao-de-atuacao-policial-baseado-em-prisoes",
+   "tags": [
+    "Polícia",
+    "Prisões",
+    "Morte"
+   ]
+  },
+  {
+   "id": "cotas-dao-nova-cara-a-diplomacia-mas-9-em-10-chefes-do-itamaraty-ainda-sao-brancos",
+   "titulo": "Cotas dão nova cara à diplomacia, mas 9 em 10 “chefes” do Itamaraty ainda são brancos",
+   "resumo": "Considerando a população de 1,6 milhão de indígenas no Brasil, 0,8% do total, a diplomacia do país se aproxima, a passos lentos, de uma paridade representativa pela primeira vez em 200 anos. Entre os quase 1,7 mil membros do Itamaraty,...",
+   "corpo_html": "<p>Considerando a população de 1,6 milhão de indígenas no Brasil, 0,8% do total, a diplomacia do país se aproxima, a passos lentos, de uma paridade representativa pela primeira vez em 200 anos. Entre os quase 1,7 mil membros do Itamaraty, oito são indígenas ou quilombolas – cerca de 0,5% –, três deles recém-empossados, em novembro de 2026, por meio de uma nova política de diversidade pensada para redesenhar o órgão. Dados do próprio Ministério das Relações Exteriores (MRE) mostram, no entanto, que o desafio vai além do acesso, já que 91% dos ministros de primeira-classe e chefes de postos ainda são pessoas brancas.</p>\n\n<p>Marcelo Kariri, do povo Kariri, Idjahure Terena, do povo Terena, e Helen Borgens, quilombola da comunidade do Retiro, foram os mais recentes empossados a trazerem novos rostos e saberes para uma instituição que em mais de 200 anos de existência ainda é majoritariamente de homens brancos. A turma de 2026 é considerada a turma mais diversa da história do Concurso de Admissão à Carreira de Diplomata (CACD) e nomeou ainda 27 mulheres, 18 pessoas negras e 7 pessoas com deficiência, um resultado prático da nova lei de cotas da instituição, a <a href=\"https://legis.sigepe.gov.br/legis/detalhar/24597\" target=\"_blank\" rel=\"noopener nofollow\">Lei nº 15.142/2025</a>, que ampliou as reservas de vagas de 20% para 30%, agora não mais apenas para pessoas negras, mas também indígenas e quilombolas.</p>\n\n\t\t\t\n\t\t\t\t\n\t\t\t\n\t\tTurma mais diversa do Itamaray teve, em 2026, 27 mulheres, 18 pessoas negras e 7 PCDs como parte de nova política de inclusão\n\n<p>Dados do Boletim Estatístico Geral 2026 do MRE mostram que 76,6% do corpo diplomático brasileiro é constituído por pessoas brancas, enquanto a população do país em maioria negra, 55%, entre pretos e pardos, segundo o último censo do Instituto Brasileiro de Geografia e Estatística (IBGE). A disparidade também fica evidente na questão do gênero: elas são 51% da população, mas apenas 24,2% do corpo de diplomatas brasileiros.</p>\n\n<p>Para a presidente do Sindicato Nacional dos Servidores do Ministério das Relações Exteriores (Sinditamaraty) e oficial de chancelaria há 21 anos, Gabriela Afonso, a diplomacia brasileira é uma das mais respeitadas do mundo, no entanto, ainda carrega marcas de um poder hegemônico. “São muitos anos tendo apenas diplomatas brancos, sudestinos e homens. Então o que acontece? O poder hegemônico tende a se perpetuar, ele quer continuar hegemônico. O Brasil não é só ‘homem branco vestido de terno preto’. O Brasil é muito mais plural. Hoje eu vejo o Itamaraty muito diferente do que era quando eu entrei, mas ainda não é o ideal”, opina.</p>\n\nMarcelo Kariri, do povo Kariri, nasceu em Campina Grande (PB) e foi empossado no Itamaraty em 2026\n\n<p>Escritor e engenheiro elétrico de formação, Marcelo Kariri não tinha o sonho de ser diplomata. Para ele, a diplomacia parecia algo muito distante da sua realidade, ninguém na família sequer tinha ouvido falar em “carreira diplomática”. “O sentimento é que eu estou em uma posição de poder que foi negada. A minha família está acostumada a sempre ser funcionária de alguém, e tanto ela quanto a comunidade em si ficaram muito felizes com a aprovação, muito pela representatividade, porque o povo Kariri não é tão conhecido nacionalmente quanto outras etnias”, contou Marcelo.</p>\n\n\t\t\n\t\t\t\t<i></i>\t\t\n\t\t\tA diplomacia sempre foi vista como algo muito distante, e muita gente falava que ela era o último reduto da monarquia brasileira. Mas isso está mudando. […] Pioneirismo, muita gente pode ver pelo lado do ego, de ser o primeiro em algo, mas eu vejo outra coisa. Eu vejo que a obrigação do pioneiro é trazer mais, trazer a comunidade”\n\t\t\tMarcelo Kariri\t\t\tDiplomata\t\t\n\t\n\n\t\n\n<p>Em 2024, o Instituto Rio Branco, que promove a formação dos diplomatas já havia lançado o Programa “Kuntari Katu: Líderes Indígenas na Política Global”, junto aos ministérios dos Povos Indígenas e Meio Ambiente e Mudança do Clima, para capacitar lideranças indígenas para negociações internacionais envolvendo o meio ambiente. “Inicialmente, nós, indígenas, não éramos considerados nem seres humanos. A posse dos nossos primeiros diplomatas não caiu do céu. É um momento altamente simbólico. Não é apenas um ganho individual ou coletivo, é um ganho de toda a nação e do Estado brasileiro”, discursou o ministro dos Povos Indígenas, Eloy Terena, durante a posse da nova turma no MRE.</p>\n\n\t\t\t\n\t\t\t\t\n\t\t\t\n\t\tNatural do estado do Rio de Janeiro, Idhahure Terena batalhar para que a diversidade étnica integre o Estado\n\n<p>Para o diplomata recém-empossado Idjahure Terena, a chegada dessas “novas existências” ao Itamaraty é uma etapa para a concretização de um outro futuro. “Entrar no Itamaraty é ter consciência de toda essa história pretérita de exclusão e tutela, batalhando por um futuro ancestral e por um novo presente onde a nossa diversidade étnica finalmente integre o Estado”, disse em entrevista à <a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-11/itamaraty-diplomatas-indigenas-e-quilombolas-tomam-posse-pela-1o-vez\" target=\"_blank\" rel=\"noopener nofollow\">Agência Brasil</a>.</p>\n\n<p>A <strong>Agência Pública</strong> procurou o MRE para esclarecer sobre as estratégias internas de combate às desigualdades. A pasta afirmou que, ainda em 2002, foi o primeiro órgão da administração pública federal a instituir a Bolsa-Prêmio de Vocação para a Diplomacia destinada a pessoas negras, e que mais recentemente busca promover ações para tornar o serviço diplomático brasileiro mais diverso, com a criação do Sistema de Promoção de Diversidade e Inclusão e a incorporação desta temática como princípio do Regulamento de Promoções dos Diplomatas.</p>\n\n\t\t\t\n\t\t\t\t\n\t\t\t\n\t\tIdjahure Terena esteve na cerimônia de sua posse acompanhado do pai, Macsuara Kadiwéu, primeiro ator indígena no cinema nacional, e cumprimentou o filósofo ambientalista Ailton Krenak, que considerou o momento como histórico\n\n<strong>Diversidade ainda longe do topo</strong>\n\n<p>Segundo o Boletim Estatístico Geral 2026 do MRE, até abril deste ano o Itamaraty tinha 5 diplomatas que se autodeclaram indígenas, que, somados aos três recém-empossados, representam menos de 0,5% do total da instituição. Nenhum deles, no entanto, é Ministro de Primeira-Classe, o mais alto cargo da carreira diplomática.</p>\n\n<p>Quando analisada a categoria dos Ministros de Primeira-Classe, é possível ver que em quase sua totalidade ele é composto por pessoas brancas: 91%. Desde 2020, ao menos três em cada quatro promoções por ano foram para pessoas brancas. Esse grupo também ocupa 90,7% dos cargos em embaixadas, missões e escritórios internacionais e 88,5% dos consulados-gerais brasileiros.</p>\n\n<p>O esforço para aumentar a diversidade no Itamaraty teve início ainda em 1918, com a posse de Maria José Mendes, a primeira diplomata brasileira. O espaço para mulheres foi contestado com o Decreto-Lei nº 791 de 14 de Outubro de 1938, que, até 1945, proibia as mulheres de ingressar na carreira diplomática. Com menos de um século de aceitação no órgão, as mulheres ainda são minoria em 2026, ocupando apenas uma em cada quatro vagas da instituição e, como <a href=\"https://apublica.org/2026/11/mulheres-negras-na-diplomacia-avancos-e-desafios-dentro-do-itamaraty/\" target=\"_blank\" rel=\"noopener nofollow\">mostrou</a> a <strong>Pública</strong>, enfrentando desafios extras para avançar na carreira ainda hoje, especialmente quando o gênero é atravessado pelo aspecto racial.</p>\n\nHelen Borgens, quilombola de Goiás, diz querer representar o Brasil “pouco representado”\n\n<p>Primeira quilombola diplomata, Helen Borgens tem o desejo de ser embaixadora e levar a história da sua comunidade durante a progressão da carreira. “É uma categoria pouco representada, com pouca voz, que as pessoas não dão muito valor, não conhecem e nem procuram saber sobre a história dos quilombos. Se um dia eu chegasse ao posto de embaixadora, sendo a primeira quilombola a passar no concurso, eu ficaria muito feliz. Mas, no geral, quero ser uma boa diplomata e representar esse Brasil que é pouco representado”, disse em entrevista ao <a href=\"https://jornalufg.ufg.br/noticia/egressa-da-ufg-e-a-primeira-quilombola-do-brasil-aprovada-em-concurso-para-diplomata\" target=\"_blank\" rel=\"noopener nofollow\">Jornal UFG</a>, da Universidade Federal de Goiás, instituição em que ela fez graduação em Relações Internacionais.</p>\n\n\t\t\n\t\t\t\t<i></i>\t\t\n\t\t\tEu espero que, no futuro, nós tenhamos um corpo diplomático mais paritário, e daqui a 20 anos, pelo menos umas duas chanceler mulheres, porque eu acho que ter uma visão mais plural, ter diversidade, é enriquecer a diplomacia brasileira”\n\t\t\tGabriela Afonso\t\t\tPresidente do Sinditamaraty\t\t\n\t\n\n\t\n\n<p>Ainda que seja visto como “plural” pelo resto do mudo e tenha em sua diplomacia uma das instituições mais respeitadas internacionalmente, segundo pesquisadores ouvidos pela <strong>Pública</strong>, a expectativa é de que para que o Brasil alcance ainda mais reconhecimento diplomático, precisa continuar o processo de diversificação de vozes no Itamaraty.</p>\n\n<p>“A diversidade na composição de corpo diplomático contribui para fortalecer essa atuação global do país, pois a formulação da política externa e os processos de tomada de decisão se beneficiam de um ambiente que incorpora múltiplas vozes e perspectivas”, avalia o professor e diretor do Instituto de Relações Internacionais da Universidade de Brasília (UnB), Haroldo Ramanzini.</p>",
+   "imagem": "dados/imagens/cotas-dao-nova-cara-a-diplomacia-mas-9-em-10-chefes-do-itamaraty-ainda-sao-brancos.jpg",
+   "autor": "Cecília Melo",
+   "data_iso": "2026-12-10T07:00:00+00:00",
+   "editoria": "Geral",
+   "fonte": "Agência Pública",
+   "fonte_url": "https://apublica.org/2026/12/cotas-dao-nova-cara-a-diplomacia-mas-9-em-10-chefes-do-itamaraty-ainda-sao-brancos/",
+   "tags": [
+    "Português",
+    "desigualdade social",
+    "Itamaraty",
+    "política",
+    "povos indígenas",
+    "quilombolas"
+   ]
+  },
+  {
+   "id": "camara-aprova-projeto-de-pacote-fiscal-do-governo",
+   "titulo": "Câmara aprova projeto de pacote fiscal do governo",
+   "resumo": "O plenário da Câmara dos Deputados aprovou na noite desta quarta-feira (9) o projeto de lei que institui parte do novo pacote fiscal apresentado pelo governo federal. A proposta prevê medidas de arrecadação que incluem a tributação das...",
+   "corpo_html": "<p><strong>O plenário da Câmara dos Deputados aprovou na noite desta quarta-feira (9) o projeto de lei que institui parte do novo pacote fiscal apresentado pelo governo federal. <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/pacote-fiscal-camara-aprova-urgencia-para-pl-que-taxa-big-techs\" target=\"_blank\" rel=\"noopener nofollow\">A proposta prevê medidas de arrecadação que incluem a tributação das grandes plataformas digitais, as chamadas big techs</a>, e o aumento na contribuição sobre o lucro dos bancos.</strong></p>\n\n<p>De autoria do deputado federal Paulo Pimenta (PT-RS), líder do governo na Câmara, a expectativa é arrecadar cerca de R$ 18 bilhões no próximo ano. Foram 361 votos favoráveis, 122 contrários e duas abstenções ao texto-base. <strong>Em seguida, os parlamentares analisaram destaques ao texto, que poderiam mudar seu teor, mas apenas um deles foi acolhido, para impedir a legalização dos cigarros eletrônicos, após mobilização de diversas bancadas, da base do governo e da oposição. A votação só foi concluída por volta das 23h30. O texto agora vai ao Senado</strong>.  </p>\n\n<p>Em seu parecer, o relator da matéria na Câmara, deputado federal Claudio Cajado (PP-BA), <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/relator-exclui-taxacao-de-alta-renda-do-agro-de-pacote-fiscal\" target=\"_blank\" rel=\"noopener nofollow\">excluiu da proposta original a cobrança de Imposto de Renda (IR) mínimo de 10% para produtores rurais com renda anual superior a R$ 600 mil</a>. </p>\n\nBig techs\n\n<p><strong>Em relação à taxação das grandes plataformas digitais, Cajado manteve a Contribuição de Intervenção no Domínio Econômico sobre Serviços Digitais (CIDE-Digital), com alíquota geral de 5% sobre a receita bruta obtida no Brasil, mas fixou algumas flexibilizações e exclusões de cobrança.</strong> Se aprovada, a contribuição incidirá sobre aquelas empresas com faturamento global acima de R$ 3 bilhões por ano.</p>\n\n<p>No parecer de Cajado ficaram de fora da cobrança da CIDE-Digital as receitas de publicidade em serviços de conteúdo digital licenciados, intermediação de atividades físicas e de bem-estar, e os serviços de segurança da informação e cibernética (quando atividade principal). Em relação aos <em>marketplaces</em>, plataformas virtuais que reúnem vendedores e consumidores, o novo imposto incide apenas sobre a remuneração das plataformas, excluindo valores repassados a vendedores ou prestadores.</p>\n\n<p>O substitutivo também permite uma redução de até 50% na alíquota (caindo para 2,5%) para empresas com uso intensivo de mão de obra no Brasil, elimina o prazo de cinco anos para destinação dos recursos e autoriza o uso da arrecadação na fiscalização de serviços digitais.</p>\n\nBancos e aplicações\n\n<p><strong>A elevação da Contribuição Social sobre o Lucro Líquido (CSLL) de 20% para 25%, cobrada dos bancos, foi mantida no relatório do deputado Claudio Cajado, </strong>incluindo a possibilidade de usar créditos tributários de perdas com empréstimos não pagos para compensar tributos federais até 2040, respeitando limites anuais.</p>\n\n<p>O relator também trouxe para o projeto de lei a cobrança de 5% de Imposto de Renda para pessoas físicas sobre quatro títulos atualmente isentos: Letra de Crédito Imobiliário (LCI), Certificado de Recebíveis Imobiliários (CRI), Letra de Crédito do Agronegócio (LCA) e Certificado de Recebíveis do Agronegócio (CRA). O texto preserva a isenção para papéis emitidos até a publicação da lei, inclusive no mercado secundário.</p>\n\n<p>A tributação dessas aplicações já havia sido anunciada pelo governo, mas seria feita via decreto presidencial. Com a inclusão no PL, se aprovado desta forma, passa a ter força de lei.</p>\n\nSistema S\n\n<p>O relator ainda introduziu mudanças nas regras de repasse financeiro para entidades do Sistema S, que são as instituições privadas de formação profissional geridas por federações e confederações empresariais.</p>\n\n<p>O texto dobrou de 3,5% para 7% a remuneração retida pela Receita Federal pelos serviços de arrecadação das contribuições destinadas a oito entidades do Sistema S, reduzindo o repasse às entidades sem aumentar o tributo pago pelas empresas, de acordo com a informação repassada pelo relator.</p>\n\nMP do Imposto Seletivo\n\n<p>O substitutivo do relator aprovado em plenário ainda absorveu o texto da <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/governo-publica-mp-das-aliquotas-do-imposto-seletivo-para-2027\" target=\"_blank\" rel=\"noopener nofollow\">Medida Provisória (MP) 1.399/2026,</a> a qual ele também é relator. A MP, editada em novembro pelo governo federal, define as alíquotas e normas complementares do Imposto Seletivo, que incidirá sobre bens e serviços considerados prejudiciais à saúde ou ao meio ambiente, a partir de 2 de fevereiro de 2027. A versão do parlamentar informada a jornalistas manteve praticamente a íntegra da MP, apenas com a inclusão de uma referência à classificação sanitária dos produtos fumígenos sujeitos à alíquota de 37,5%, sem alteração do percentual.</p>\n\n<p><strong>Cajado chegou a prever um dispositivo para permitir a comercialização, exportação e importação de cigarros eletrônicos, conhecidos como vapes, para aumentar a arrecadação, especialmente após a exclusão de empresários rurais. No entanto, acabou recuando sobre a proposta e manteve no texto a previsão de que o Poder Executivo deverá estabelecer os requisitos de registro e comercialização desse tipo de produto no país em até 60 dias. Mesmo assim, após pressão de diversas bancadas, o trecho foi retirado do texto no único destaque aprovado.</strong></p>\n\nPEC dos gastos\n\n<p>A nova etapa do pacote de ajuste fiscal anunciada pelo governo federal também envolve medidas para conter despesas e ampliar os investimentos públicos. O plano foi anunciado na segunda-feira (7) pelo ministro do Planejamento e Orçamento, Bruno Moretti, e pelo ministro da Fazenda, Dario Durigan. O futuro ministro da Fazenda, Luiz Carlos Trabuco, acompanhou o anúncio.</p>\n\n<p>Com economia estimada em R$ 78,4 bilhões em 2027 e R$ 297,8 bilhões até 2030, o plano inclui o corte nas emendas parlamentares e nos fundos Partidário e Eleitoral, além da criação de um limite para o crescimento dos gastos públicos quando a dívida estiver em alta. Essa parte do pacote que envolve corte de despesas tramita por meio de uma Proposta de Emenda Constitucional (PEC) no Senado. O texto também está em deliberação no Senado na noite desta quarta.</p>\n\n<p><em>*Texto atualizado após o fim da votação dos destaques</em></p>",
+   "imagem": "dados/imagens/camara-aprova-projeto-de-pacote-fiscal-do-governo.jpg",
+   "autor": "Pedro Rafael Vilela - Repórter da Agência Brasil",
+   "data_iso": "2026-12-09T23:26:00-03:00",
+   "editoria": "Política",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-projeto-de-pacote-fiscal-do-governo",
+   "tags": [
+    "Ajuste fiscal",
+    "taxação big techs",
+    "bancos"
+   ]
+  },
+  {
+   "id": "camara-legislativa-do-df-aprova-em-primeiro-turno-proposta-que-mantem-caminho-para-privati",
+   "titulo": "Câmara Legislativa do DF aprova em primeiro turno proposta que mantém caminho para privatização do BRB",
+   "resumo": "A Câmara Legislativa do Distrito Federal (CLDF) aprovou, nesta quarta-feira (9), em primeiro turno, a Proposta de Emenda à Lei Orgânica (Pelo) 23/2026, enviada pelo Governo do Distrito Federal (GDF), que estabelece as atribuições do Banco...",
+   "corpo_html": "A Câmara Legislativa do Distrito Federal (CLDF) aprovou, nesta quarta-feira (9), em primeiro turno, a Proposta de Emenda à Lei Orgânica (Pelo) 23/2026, enviada pelo Governo do Distrito Federal (GDF), que estabelece as atribuições do Banco de Brasília (BRB) como agente financeiro do Tesouro distrital em diferentes cenários de transferência do controle acionário. A votação […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/09/camara-legislativa-do-df-aprova-em-primeiro-turno-proposta-que-mantem-caminho-para-privatizacao-do-brb/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Kennedy Cruz",
+   "data_iso": "2026-12-10T01:00:50+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/09/camara-legislativa-do-df-aprova-em-primeiro-turno-proposta-que-mantem-caminho-para-privatizacao-do-brb/",
+   "tags": [
+    "Economia",
+    "distrito federal"
+   ]
+  },
+  {
+   "id": "quase-60-das-laqueaduras-feitas-no-sus-entre-2015-e-2024-foram-em-pessoas-negras-aponta-le",
+   "titulo": "Quase 60% das laqueaduras feitas no SUS entre 2015 e 2024 foram em pessoas negras, aponta levantamento",
+   "resumo": "Entre 2015 e 2024, mais de 1 milhão de laqueaduras tubárias foram realizadas pelo Sistema Único de Saúde (SUS). Dessas, quase 60% dos procedimentos foram realizados em pessoas negras, segundo pesquisa do Observatório das Mulheres...",
+   "corpo_html": "Entre 2015 e 2024, mais de 1 milhão de laqueaduras tubárias foram realizadas pelo Sistema Único de Saúde (SUS). Dessas, quase 60% dos procedimentos foram realizados em pessoas negras, segundo pesquisa do Observatório das Mulheres Periféricas (OMPerifa). O levantamento também identifica que 52,2% das cirurgias foram registradas em internações classificadas como de urgência, um dado […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/09/quase-60-das-laqueaduras-feitas-no-sus-entre-2015-e-2024-foram-em-pessoas-negras-aponta-levantamento/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Larissa Bohrer",
+   "data_iso": "2026-12-10T00:56:31+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/09/quase-60-das-laqueaduras-feitas-no-sus-entre-2015-e-2024-foram-em-pessoas-negras-aponta-levantamento/",
+   "tags": [
+    "Rádio Brasil de Fato",
+    "acesso à informação",
+    "acesso a métodos contraceptivos",
+    "acesso à saúde",
+    "autonomia reprodutiva",
+    "dados de saúde"
+   ]
+  },
+  {
+   "id": "conferencia-da-onu-aponta-necessidade-de-triplicar-investimentos-em-agua-cobra-professor-d",
+   "titulo": "Conferência da ONU aponta necessidade de triplicar investimentos em água, cobra professor da USP",
+   "resumo": "A Conferência da Organização das Nações Unidas (ONU) sobre a Água acontece até esta quinta-feira (10) em Abu Dhabi, nos Emirados Árabes Unidos, e mostra que a questão do acesso à água potável passou a ser um tema de máxima urgência em...",
+   "corpo_html": "A Conferência da Organização das Nações Unidas (ONU) sobre a Água acontece até esta quinta-feira (10) em Abu Dhabi, nos Emirados Árabes Unidos, e mostra que a questão do acesso à água potável passou a ser um tema de máxima urgência em tempos de crise climática e escassez de recursos. Ao Conexão BdF, da Rádio […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/09/conferencia-da-onu-aponta-necessidade-de-triplicar-investimentos-em-agua-cobra-professor-da-usp/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Larissa Bohrer",
+   "data_iso": "2026-12-10T00:50:49+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/09/conferencia-da-onu-aponta-necessidade-de-triplicar-investimentos-em-agua-cobra-professor-da-usp/",
+   "tags": [
+    "Rádio Brasil de Fato",
+    "Abu Dhabi",
+    "acesso à água potável",
+    "agrotóxicos",
+    "água de consumo",
+    "água e desenvolvimento"
+   ]
+  },
+  {
+   "id": "stf-confirma-direito-a-consulta-previa-a-indigenas-e-quilombolas-por-obras-de-infraestrutu",
+   "titulo": "STF confirma direito à consulta prévia a indígenas e quilombolas por obras de infraestrutura, mas afasta poder de veto",
+   "resumo": "A consulta livre, prévia e informada não dá aos povos indígenas, quilombolas e comunidades tradicionais, como regra geral, poder de veto sobre obras e outras medidas que afetem seus territórios. O entendimento foi fixado pelo Supremo...",
+   "corpo_html": "A consulta livre, prévia e informada não dá aos povos indígenas, quilombolas e comunidades tradicionais, como regra geral, poder de veto sobre obras e outras medidas que afetem seus territórios. O entendimento foi fixado pelo Supremo Tribunal Federal (STF) nesta quarta-feira (9). No mesmo julgamento, a Corte reconheceu, por unanimidade, que o direito à consulta […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/09/stf-confirma-direito-a-consulta-previa-a-indigenas-e-quilombolas-por-obras-de-infraestrutura-mas-afasta-poder-de-veto/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Pietra Alcântara",
+   "data_iso": "2026-12-10T00:45:25+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/09/stf-confirma-direito-a-consulta-previa-a-indigenas-e-quilombolas-por-obras-de-infraestrutura-mas-afasta-poder-de-veto/",
+   "tags": [
+    "Direitos",
+    "comunidades tradicionais",
+    "consulta livre e informada",
+    "consulta obrigatória",
+    "consulta prévia",
+    "consulta prévia e consentimento"
+   ]
+  },
+  {
+   "id": "economia-de-r-170-bilhoes-tem-impacto-limitado-diante-de-gasto-anual-de-r-12-trilhao-com-j",
+   "titulo": "Economia de R$ 170 bilhões tem impacto limitado diante de gasto anual de R$ 1,2 trilhão com juros, avalia economista da Unicamp",
+   "resumo": "A proposta de ajuste fiscal em duas etapas apresentada pelo governo Lula ao Congresso tem gerado descontentamento e avaliações pedindo cautela por parte do presidente, que busca manter os compromissos de campanha. Economistas alinhados ao...",
+   "corpo_html": "A proposta de ajuste fiscal em duas etapas apresentada pelo governo Lula ao Congresso tem gerado descontentamento e avaliações pedindo cautela por parte do presidente, que busca manter os compromissos de campanha. Economistas alinhados ao governo apontam que os juros altos são o grande vilão da economia atual e que um projeto que não ataque […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/09/economia-de-r-170-bilhoes-tem-impacto-limitado-diante-de-gasto-anual-de-r-12-trilhao-com-juros-avalia-economista-da-unicamp/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Larissa Bohrer",
+   "data_iso": "2026-12-10T00:33:29+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/09/economia-de-r-170-bilhoes-tem-impacto-limitado-diante-de-gasto-anual-de-r-12-trilhao-com-juros-avalia-economista-da-unicamp/",
+   "tags": [
+    "Rádio Brasil de Fato",
+    "ajuste fiscal",
+    "ajuste fiscal em duas etapas",
+    "autonomia do Banco Central",
+    "banco central",
+    "brasil de fato"
+   ]
+  },
+  {
+   "id": "setor-produtivo-e-centrais-sindicais-criticam-manutencao-da-taxa-selic",
+   "titulo": "Setor produtivo e centrais sindicais criticam manutenção da Taxa Selic",
+   "resumo": "Entidades do setor produtivo e centrais sindicais criticaram a decisão do Comitê de Política Monetária (Copom) do Banco Central de manter a taxa básica de juros (Selic) em 13,75% ao ano. Para representantes da indústria, da construção...",
+   "corpo_html": "<p><strong>Entidades do setor produtivo e centrais sindicais criticaram a decisão do Comitê de Política Monetária (Copom) do Banco Central de <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-mantem-juros-basicos-em-1375-ao-ano-por-segunda-vez-seguida\" target=\"_blank\" rel=\"noopener nofollow\">manter a taxa básica de juros (Selic) em 13,75% ao ano.</a></strong></p>\n\n<p>Para representantes da indústria, da construção civil e do mercado imobiliário, a medida prolonga um cenário restritivo, encarece o crédito e compromete investimentos e geração de empregos.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-mantem-juros-basicos-em-1375-ao-ano-por-segunda-vez-seguida\" target=\"_blank\" rel=\"noopener nofollow\">Copom mantém juros básicos em 13,75% ao ano pela segunda vez seguida.</a></li></ul>Já as centrais sindicais questionam a eficácia dos juros elevados no controle da inflação e apontam impactos negativos sobre as contas públicas e as condições de vida dos trabalhadores.</p>\n\nIndústria critica decisão\n\n<p><strong>A Confederação Nacional da Indústria (CNI) classificou como equivocada a manutenção da Selic e afirmou que a decisão desconsidera a retração do Produto Interno Bruto (PIB) no terceiro trimestre, algo que não ocorria desde 2021. </strong></p>\n\n<p>Para a entidade, a política monetária permanece excessivamente restritiva e penaliza empresas e famílias em um momento de desaceleração da atividade econômica.</p>\n\n<p>O presidente da CNI, Ricardo Alban, defendeu a retomada dos cortes na primeira reunião do Copom do próximo ano.</p>\n\n<blockquote>\n<p>“É fundamental que o Banco Central retome o ciclo de redução da Selic na primeira reunião do Copom do ano que vem. A política monetária é contracionista há 59 meses e seus efeitos continuam a se acumular sobre o crédito, o investimento e a atividade”, afirmou.</p>\n</blockquote>\n\n<p>Alban também cobrou do Congresso Nacional a aprovação de medidas de contenção das despesas obrigatórias para contribuir com a redução sustentável dos juros.</p>\n\nConstrução vê restrições\n\n<p><strong>A Câmara Brasileira da Indústria da Construção (CBIC) avaliou que a decisão prolonga um ambiente restritivo para o setor, com obstáculos ao crédito, aos investimentos e ao planejamento das empresas. </strong></p>\n\n<p>A entidade destaca que os juros elevados aparecem recorrentemente como o principal problema enfrentado pelos empresários da construção, conforme a Sondagem da Indústria da Construção, realizada pela CNI com seu apoio.</p>\n\n<p>A economista-chefe da CBIC, Ieda Vasconcelos, ressaltou que a previsibilidade econômica é essencial para um segmento cujo ciclo produtivo pode durar cerca de três anos, desde a aquisição do terreno até a entrega das unidades.</p>\n\n<blockquote>\n<p>“O setor precisa de estabilidade e previsibilidade para lançar seus empreendimentos, o setor precisa de maior previsibilidade econômica para aumentar seus investimentos e continuar contribuindo para a geração de renda e emprego no país”, afirmou.</p>\n</blockquote>\n\nMercado imobiliário cobra ajuste\n\n<p><strong>A Associação das Empresas de Loteamento e Desenvolvimento Urbano (Aelo) também manifestou preocupação com a manutenção da Selic em patamar elevado. </strong></p>\n\n<p>Para a entidade, o custo do dinheiro limita os investimentos no mercado imobiliário, dificulta o acesso ao crédito e reduz a capacidade de compra dos consumidores, especialmente no segmento de loteamentos e desenvolvimento urbano.</p>\n\n<p>O presidente da Aelo, Caio Portugal, defendeu o compromisso com o ajuste fiscal como condição para a redução sustentável dos juros. Segundo ele, o equilíbrio das contas públicas e a recuperação da confiança dos agentes econômicos são fundamentais para criar um ambiente favorável aos investimentos.</p>\n\n<blockquote>\n<p>“É fundamental que o Brasil avance no ajuste fiscal para criar condições efetivas de redução dos juros. A manutenção de taxas elevadas por períodos prolongados inibe investimentos, dificulta o acesso ao crédito e limita a capacidade das famílias de realizar o sonho da casa própria”, avaliou.</p>\n</blockquote>\n\nDieese\n\n<p>A economista e técnica do Departamento Intersindical de Estatística e Estudos Socioeconômicos (Dieese), Vivian Machado, afirmou que a política monetária não atinge diretamente as causas de boa parte da inflação brasileira.</p>\n\n<p>“O tipo de inflação do Brasil, em grande medida, é provocado pela alta dos preços nos alimentos e nos combustíveis que, por sua vez, são influenciados por fatores externos, como conflitos internacionais e mudanças climáticas. São diversos os estudos e os exemplos práticos que mostram que a taxa de juros elevada não é eficiente para controlar esse tipo de inflação”, explicou.</p>\n\nCentrais sindicais reagem\n\n<p><strong>A Confederação Nacional dos Trabalhadores do Ramo Financeiro (Contraf-CUT) também condenou a decisão do Copom. </strong></p>\n\n<p>A entidade questionou a utilização da Selic como principal instrumento de combate à inflação, argumentando que parte significativa da alta dos preços está relacionada a fatores externos, como conflitos internacionais, mudanças climáticas e oscilações nos preços dos alimentos e combustíveis.</p>\n\n<p>A vice-presidenta da CUT e presidenta da Contraf-CUT, Juvandia Moreira, afirmou que os juros elevados reduzem o poder de compra dos trabalhadores e dificultam a expansão das empresas.</p>\n\n<blockquote>\n<p>“É por isso que o movimento sindical cutista tem ido às ruas e ampliado as manifestações nas redes sociais contra a política monetária abusiva do Banco Central”, declarou.</p>\n</blockquote>\n\n<p>Para Juvandia, a autoridade monetária tem atuado mais em favor dos interesses do mercado financeiro do que do crescimento econômico e social do país.</p>\n\n<p><strong>A Força Sindical classificou a manutenção da Selic em 13,75% como prejudicial à economia brasileira e ao setor produtivo.</strong> Para a central, os juros elevados comprometem o crescimento econômico e dificultam o consumo. A entidade também relacionou a política monetária ao avanço do endividamento e da inadimplência.</p>\n\n<p>O presidente da Força Sindical, Miguel Torres, afirmou que a manutenção dos juros em patamar elevado contribui para uma crise econômica e restringe a capacidade de investimento do Estado.</p>\n\n<blockquote>\n<p>“É importante salientar que temos que conciliar crescimento econômico, taxa de juros baixas e investimentos em infraestrutura, com ganhos sociais”, declarou.</p>\n</blockquote>\n\n<p>Ele também criticou os efeitos da política monetária sobre os recursos destinados a áreas como saúde, educação e assistência social.</p>",
+   "imagem": "dados/imagens/setor-produtivo-e-centrais-sindicais-criticam-manutencao-da-taxa-selic.jpg",
+   "autor": "Wellton Máximo – Repórter da Agência Brasil",
+   "data_iso": "2026-12-09T21:28:00-03:00",
+   "editoria": "Economia",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-e-centrais-sindicais-criticam-manutencao-da-taxa-selic",
+   "tags": [
+    "Copom",
+    "Selic",
+    "banco central",
+    "Taxa de Juros"
+   ]
+  },
+  {
+   "id": "cooperacao-com-a-china-por-maquinas-agricolas-partiu-do-mst-diz-diretor-de-documentario-do",
+   "titulo": "Cooperação com a China por máquinas agrícolas partiu do MST, diz diretor de documentário do Brasil de Fato",
+   "resumo": "A cooperação que trouxe máquinas agrícolas chinesas para o campo brasileiro partiu dos próprios movimentos populares, como o Movimento dos Trabalhadores Rurais Sem Terra (MST). A avaliação é do jornalista Mauro Ramos, correspondente do...",
+   "corpo_html": "A cooperação que trouxe máquinas agrícolas chinesas para o campo brasileiro partiu dos próprios movimentos populares, como o Movimento dos Trabalhadores Rurais Sem Terra (MST). A avaliação é do jornalista Mauro Ramos, correspondente do Brasil de Fato na China e diretor do documentário “Plantar Tecnologia, Colher Soberania: o Sul Global e as Máquinas Chinesas”, lançado […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/09/cooperacao-com-a-china-por-maquinas-agricolas-partiu-do-mst-diz-diretor-de-documentario-do-brasil-de-fato/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Pietra Alcântara",
+   "data_iso": "2026-12-10T00:20:13+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/09/cooperacao-com-a-china-por-maquinas-agricolas-partiu-do-mst-diz-diretor-de-documentario-do-brasil-de-fato/",
+   "tags": [
+    "Reforma Agrária",
+    "agricultura camponesa",
+    "agricultura familiar",
+    "brasil de fato",
+    "china",
+    "cooperação internacional"
+   ]
+  },
+  {
+   "id": "aline-rocha-leva-medalha-inedita-para-o-pais-no-mundial-do-parabiatlo",
+   "titulo": "Aline Rocha leva medalha inédita para o país no Mundial do parabiatlo",
+   "resumo": "A paranaense Aline Rocha estreou em grande estilo na Copa do Mundo de parabiatlo, em Vuokatti (Finlândia), que abre a temporada 2026/27. Primeira campeã mundial de esqui cross-country do Brasil (2023), a atleta voltou a fazer história ao...",
+   "corpo_html": "<p>A paranaense Aline Rocha estreou em grande estilo na Copa do Mundo de parabiatlo, em Vuokatti (Finlândia), que abre a temporada 2026/27. Primeira campeã mundial de esqui cross-country do Brasil (2023), a atleta voltou a fazer história ao faturar o bronze, medalha inédita para o país na modalidade, que une corrida de esqui e tiro esportivo. Aline concluiu a prova de sprint de 7,5 quilômetros da categoria sentada em 29min13s1 e acertou oito de um total de 10 tiros.</p>\n\n<p>O topo o pódio ficou com a atual campeã, a alemã Anja Wicker (26min11s0/ 10 acertos) e o segundo lugar com a sul-coreana Yunji Kim (28min27s5/seis acertos).</p>\n\n<blockquote>\n\n \n\n \n\n \n\n \n\n<a href=\"https://www.instagram.com/p/Dgu9UMRESr_/?utm_source=ig_embed&amp;amp;utm_campaign=loading\" target=\"_blank\" rel=\"noopener nofollow\"><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/brenda-freitas-e-cristian-ribera-levam-premio-brasil-paralimpico-2026\" target=\"_blank\" rel=\"noopener nofollow\">Brenda Freitas e Cristian Ribera levam Prêmio Brasil Paralímpico 2026.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/palmeiras-despacha-toluca-e-avanca-semi-da-copa-intercontinental\" target=\"_blank\" rel=\"noopener nofollow\">Palmeiras despacha Toluca e avança à semi da Copa Intercontinental.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-11/definidas-regras-para-o-sorteio-dos-grupos-da-copa-feminina-de-2027\" target=\"_blank\" rel=\"noopener nofollow\">Definidas as regras para o sorteio dos grupos da Copa feminina de 2027.</a></li></ul></a>\n\n<a href=\"https://www.instagram.com/p/Dgu9UMRESr_/?utm_source=ig_embed&amp;amp;utm_campaign=loading\" target=\"_blank\" rel=\"noopener nofollow\">Ver esse post no Instagram</a>\n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n<p><a href=\"https://www.instagram.com/p/Dgu9UMRESr_/?utm_source=ig_embed&amp;amp;utm_campaign=loading\" target=\"_blank\" rel=\"noopener nofollow\">Um post compartilhado por CBDN / BrasilNaNeve (@brasilnaneve)</a></p>\n\n</blockquote>\n\n<p>Outras duas brasileiras competiram hoje em Vuokatti: Elena Sena terminou na sexta posição e Jéssica Giacomelli na oitava.</p>\n\n<p>Já na disputa masculina do parabiatlo, o país contou com quatro representantes. Guilherme Rocha  encerrou em oitavo lugar, seguido por Robelson Lula (16º), <!--TgQPHd||||[]--><!--TgQPHd||||[]--><!--TgQPHd||||[]-->Wesley Vinícius dos Santos.<!--TgQPHd||||[]--> (12º) e <!--TgQPHd||||[]--><!--TgQPHd||||[]--><!--TgQPHd||||[]-->Altair Marangne (17º). <!--TgQPHd||||[]--><!--TgQPHd||||[]--></p>\n\n<p><!--TgQPHd||||[]--></p>\n\n<p><!--TgQPHd||||[]--></p>\n\n<p><!--TgQPHd||||[]--></p>\n\n<p><!--TgQPHd||||[]--></p>\n\n<p><!--TgQPHd||||[]--></p>\n\n<p><!--TgQPHd||||[]--></p>\n\n<p>A delegação Amarelinha conta Cristian Ribera, eleito o atleta do ano no prêmio Troféu Brasil Paralímpico na última terça (8), Kauã Vinicius de Almeida e Wellington da Silva. </p>\n\nProgramação\n\n<p>sexta-feira (11) - prova de sprint perseguição</p>\n\n<p>sábado (12)- revezamento misto</p>",
+   "imagem": "dados/imagens/aline-rocha-leva-medalha-inedita-para-o-pais-no-mundial-do-parabiatlo.jpg",
+   "autor": "Agência Brasil",
+   "data_iso": "2026-12-09T21:15:00-03:00",
+   "editoria": "Esporte",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/aline-rocha-leva-medalha-inedita-para-o-pais-no-mundial-do-parabiatlo",
+   "tags": [
+    "Esportes",
+    "Aline Rocha",
+    "Bronze",
+    "Medalha Inédita",
+    "Copa do Mundo de parabiatlo",
+    "paranaense"
+   ]
+  },
+  {
+   "id": "inmet-emite-alerta-vermelho-para-cinco-estados-por-onda-de-calor",
+   "titulo": "Inmet emite alerta vermelho para cinco estados por onda de calor",
+   "resumo": "O Instituto Nacional de Meteorologia (Inmet) emitiu um aviso vermelho de grande perigo para onda de calor até o dia 14 de dezembro. Nos próximos dias, as temperaturas máximas devem permanecer acima da média em áreas do Nordeste e do norte...",
+   "corpo_html": "<p><strong>O Instituto Nacional de Meteorologia (Inmet) emitiu um aviso vermelho de grande perigo para onda de calor até o dia 14 de dezembro. Nos próximos dias, as temperaturas máximas devem permanecer acima da média em áreas do Nordeste e do norte de Minas Gerais. </strong></p>\n\n<p>Em algumas localidades, os valores poderão superar em mais de 5°C a média climatológica por pelo menos cinco dias consecutivos. </p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-11/dezembro-tera-chuvas-e-calor-acima-da-media-em-grande-parte-do-pais\" target=\"_blank\" rel=\"noopener nofollow\">Dezembro terá chuvas e calor acima da média em grande parte do país.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/inmet-publica-aviso-meteorologico-de-temporal-para-o-sul-do-pais\" target=\"_blank\" rel=\"noopener nofollow\">Inmet publica aviso meteorológico de temporal para o Sul do país.</a></li></ul><strong>O aviso atinge cinco estados: Minas Gerais, Bahia, Goiás, Piauí e Tocantins. </strong></p>\n\n<p>Na Bahia, os municípios mais afetados estão concentrados no centro e no oeste do estado, incluindo importantes polos de produção agrícola, como Formosa do Rio Preto, Luís Eduardo Magalhães, São Desidério, Correntina e Cocos. A área de abrangência do aviso também se estende à região central do estado, alcançando municípios como Irecê, Bom Jesus da Lapa e Xique-Xique.</p>\n\n<p>Em Minas Gerais, o aviso contempla municípios do extremo noroeste do estado, entre eles Chapada Gaúcha, Itacarambi, São João das Missões e Montalvânia.</p>\n\n<p>No Piauí seis estações meteorológicas registraram temperaturas superiores a 40°C na terça-feira (8), com destaque para Castelo do Piauí (41,2°C), Oeiras (41,1°C), Teresina (40,8°C), Campo Maior (40,7°C), Picos (40,5°C) e São João do Piauí (40,3°C).</p>\n\n<p><strong>Ao todo, os municípios abrangidos pelo aviso reúnem uma população estimada de aproximadamente 3 milhões de habitantes, considerando as estimativas populacionais do IBGE para 2026.</strong></p>\n\n<p>“Além dos impactos sobre a população, as temperaturas elevadas exigem atenção aos possíveis efeitos sobre as atividades agropecuárias e as condições ambientais da região”, informou o Inmet. </p>\n\n<!-- scald=482521:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=482521 -->\n<strong>Arte/ INMET</strong><!--END copyright=482521-->",
+   "imagem": "dados/imagens/inmet-emite-alerta-vermelho-para-cinco-estados-por-onda-de-calor.jpg",
+   "autor": "Agência Brasil",
+   "data_iso": "2026-12-09T20:59:00-03:00",
+   "editoria": "Meio Ambiente",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/inmet-emite-alerta-vermelho-para-cinco-estados-por-onda-de-calor",
+   "tags": [
+    "Inmet",
+    "Onda de Calor"
+   ]
+  },
+  {
+   "id": "cuba-adverte-que-reagira-a-novas-invasoes-do-espaco-aereo-e-cobra-investigacoes-conduzidas",
+   "titulo": "Cuba adverte que reagirá a novas invasões do espaço aéreo e cobra investigações conduzidas pelos EUA e Canadá",
+   "resumo": "Havana exige que Estados Unidos e Canadá investiguem incursão de avião que lançou panfletos contra o governo cubano Fonte",
+   "corpo_html": "Havana exige que Estados Unidos e Canadá investiguem incursão de avião que lançou panfletos contra o governo cubano\n<p><a href=\"https://www.brasildefato.com.br/2026/12/09/cuba-adverte-que-reagira-a-novas-invasoes-do-espaco-aereo-e-cobra-investigacoes-conduzidas-pelos-eua-e-canada/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Gabriel Vera Lopes",
+   "data_iso": "2026-12-09T23:56:51+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/09/cuba-adverte-que-reagira-a-novas-invasoes-do-espaco-aereo-e-cobra-investigacoes-conduzidas-pelos-eua-e-canada/",
+   "tags": [
+    "Internacional",
+    "Aviação civil",
+    "avião",
+    "canadá",
+    "CBP",
+    "comunicação com centros de controle"
+   ]
+  },
+  {
+   "id": "reforma-tributaria-senado-aprova-cbs-de-105-para-2027",
+   "titulo": "Reforma tributária: Senado aprova CBS de 10,5% para 2027",
+   "resumo": "O plenário do Senado Federal aprovou nesta quarta-feira (9) a alíquota de referência de 10,5% para a Contribuição sobre Bens e Serviços (CBS), novo tributo federal sobre o consumo que começa a valer em 2027. A proposta foi aprovada em...",
+   "corpo_html": "<p><strong>O plenário do Senado Federal aprovou nesta quarta-feira (9) a alíquota de referência de 10,5% para a Contribuição sobre Bens e Serviços (CBS), novo tributo federal sobre o consumo que começa a valer em 2027.</strong> A proposta foi aprovada em votação simbólica e agora será promulgada pelo Congresso Nacional.</p>\n\n<p>Relatada pelo senador Eduardo Braga (MDB-AM), o texto foi construído em entendimento com o Ministério da Fazenda e já <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/comissao-do-senado-aprova-cbs-de-105-para-2027\" target=\"_blank\" rel=\"noopener nofollow\">havia sido aprovado</a>, mais cedo, pela Comissão de Assuntos Econômicos (CAE). O percentual é inferior aos 11,3% calculados pelo Tribunal de Contas da União (TCU) no fim de outubro.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-070-e-fecha-abaixo-de-r-570-em-dia-de-copom\" target=\"_blank\" rel=\"noopener nofollow\">Dólar cai 0,70% e fecha abaixo de R$ 5,70 em dia de Copom.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-mantem-juros-basicos-em-1375-ao-ano-por-segunda-vez-seguida\" target=\"_blank\" rel=\"noopener nofollow\">Copom mantém juros básicos em 13,75% ao ano pela segunda vez seguida.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/emprego-na-industria-cai-05-e-atinge-menor-nivel-em-dois-anos\" target=\"_blank\" rel=\"noopener nofollow\">Emprego na indústria cai 0,5% e atinge menor nível em dois anos.</a></li></ul>A CBS substituirá o PIS e a Cofins, além de parte do Imposto sobre Produtos Industrializados (IPI). A cobrança efetiva poderá variar conforme o produto ou serviço, em razão das reduções e dos regimes diferenciados previstos na reforma tributária.</p>\n\n<p>\"10,5% é a alíquota máxima. A alíquota média é da ordem de 7,1% de CBS na vida do povo brasileiro\", afirmou o senador após ler o parecer em plenário.</p>\n\nMudanças no cálculo\n\n<p>Para chegar aos 10,5%, Braga alterou duas premissas utilizadas pelo TCU na estimativa da alíquota:</p>\n\n<ul>\n\t<li>Hiato de conformidade: a estimativa de recursos que deixam de ser arrecadados por sonegação, inadimplência e outras irregularidades caiu de 15,9% para 12,5%.</li>\n\t<li>Ano-base: o relator retirou 2023 do cálculo e adotou apenas 2024 como referência para estimar a arrecadação do novo sistema.</li>\n</ul>\n\n<p>O hiato de conformidade representa a diferença entre o potencial de arrecadação de um tributo e o valor efetivamente recolhido. Na avaliação do relator, os mecanismos previstos na reforma tributária devem reduzir as perdas e ampliar a eficiência da cobrança.</p>\n\n<p>Braga também destacou o papel de ferramentas como o split payment, sistema que separa automaticamente o valor do imposto no momento da liquidação financeira das operações.</p>\n\n<p>\"No plano operacional, haverá o split payment [recolhimento na liquidação financeira], que será implementado de forma gradual a partir de 2027. Haverá também nota fiscal eletrônica com padrão nacional, inclusive para serviços, cálculo automático do tributo, apuração assistida, responsabilização das plataformas digitais e compartilhamento de dados entre as administrações tributárias\", argumentou o senador no relatório.</p>\n\n<p>O mecanismo será implementado de forma opcional e gradual em 2027, com previsão de obrigatoriedade a partir de 2028.</p>\n\nFazenda\n\n<p>Em nota, o Ministério da Fazenda confirmou que houve entendimento com o relator sobre as premissas utilizadas para chegar à alíquota de 10,5%. A pasta afirmou que as mudanças preservam a neutralidade arrecadatória, ou seja, a intenção de manter o nível atual de arrecadação com tributos sobre o consumo.</p>\n\n<p>Segundo o ministério, a alteração não exige mudanças no Projeto de Lei Orçamentária Anual (PLOA) de 2027 porque as premissas para o cálculo da receita foram alteradas.</p>\n\n<p><strong>A alíquota de referência deverá valer apenas em 2027. Para 2028, o percentual será recalculado com base nos dados de arrecadação do primeiro ano de funcionamento do novo tributo.</strong></p>\n\nRedutor nas compras\n\n<p>O relatório de Braga também diminuiu de 44,2% para 39,6% o redutor aplicado às alíquotas da CBS nas compras do governo. O mecanismo reduz a tributação sobre bens e serviços adquiridos pelo Poder Público.</p>\n\n<p>De acordo com o parecer, a alíquota de referência de 10,5% corresponde a uma alíquota média efetiva de 7,1% sobre uma cesta padrão de consumo das famílias, considerando as exceções e os regimes diferenciados previstos na legislação.</p>\n\nReforma tributária\n\n<p>A CBS integra o novo modelo de tributação sobre o consumo, baseado no Imposto sobre Valor Agregado (IVA), adotado em diversos países. O sistema prevê cobrança não cumulativa: as empresas poderão descontar os impostos pagos nas etapas anteriores da cadeia produtiva.</p>\n\n<p>Além do tributo federal, a reforma prevê o Imposto sobre Bens e Serviços (IBS), de competência estadual e municipal.</p>\n\n<p>A transição do IBS será gradual:</p>\n\n<ul>\n\t<li>Em 2027 e 2028, a alíquota será de 0,1%.</li>\n\t<li>A partir de 2029, estados e municípios aumentarão progressivamente a cobrança.</li>\n\t<li>Em 2033, o novo sistema estará plenamente implementado.</li>\n</ul>\n\n<p>A CBS e o IBS terão alíquotas de referência próprias. A soma dos dois tributos poderá resultar em uma carga elevada sobre o consumo, embora o percentual final dependa das regras de transição e dos regimes diferenciados.</p>\n\nExceções e alíquotas\n\n<p><strong>A reforma prevê alíquota zero ou reduzida para determinados produtos e serviços, como itens da cesta básica, medicamentos, educação e saúde, além de atividades culturais e desportivas.</strong></p>\n\n<p>Esses benefícios influenciam o cálculo da alíquota padrão. Como a reforma estabelece a manutenção da carga tributária global, quanto maior o número de setores com tratamento favorecido, mais elevada tende a ser a alíquota aplicada aos demais produtos e serviços.</p>\n\n<p>Eduardo Braga também destacou que, somente no ano que vem, o cashback da reforma tributária será de R$ 10 bilhões.</p>\n\n<p>O mecanismo se refere à devolução de parte dos tributos pagos no consumo para famílias de baixa renda inscritas no Cadastro Único de Programas Sociais (CadÚnico), com renda familiar mensal per capita de até meio salário mínimo. Essa devolução vai se aplicar sobre os dois novos tributos instituídos pela reforma: a CBS e o IBS. \"Essa, sem dúvida, é uma das grandes vitórias da reforma tributária\", afirmou.</p>",
+   "imagem": "dados/imagens/reforma-tributaria-senado-aprova-cbs-de-105-para-2027.jpg",
+   "autor": "Pedro Rafael Vilela - Repórter da Agência Brasil",
+   "data_iso": "2026-12-09T20:48:00-03:00",
+   "editoria": "Economia",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/reforma-tributaria-senado-aprova-cbs-de-105-para-2027",
+   "tags": [
+    "Reforma Tributária",
+    "Senado",
+    "CBS"
+   ]
+  },
+  {
+   "id": "sao-paulo-registra-enchentes-e-alagamentos-com-chuvas-fortes-hoje",
+   "titulo": "Estado de São Paulo registra enchentes e alagamentos com chuvas fortes",
+   "resumo": "O estado de São Paulo registrou chuvas intensas nesta quarta-feira (9), atingindo principalmente a região central do estado, desde Piracicaba até a região metropolitana. A Defesa Civil estadual emitiu 51 alertas para risco de chuvas e...",
+   "corpo_html": "<p><strong>O estado de São Paulo registrou chuvas intensas nesta quarta-feira (9), atingindo principalmente a região central do estado, desde Piracicaba até a região metropolitana. A Defesa Civil estadual emitiu 51 alertas para risco de chuvas e alagamentos.</strong></p>\n\n<p>Também houve registro de extravasamento de rios nas cidades de Cajuru, Mogi das Cruzes, Mariápolis, Itatiba, Piracicaba, Atibaia, Jaguariúna e Ribeirão Pires. Nas cidades de Santa Bárbara d'Oeste, Paulínia e Pariquera-Açu houve registro de situação de emergência, que ocorre quando o rio está quase transbordando.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/defesa-civil-de-sp-monitora-prejuizos-causados-por-chuvas-e-ventanias\" target=\"_blank\" rel=\"noopener nofollow\">Defesa Civil de SP monitora prejuízos causados por chuvas e ventanias.</a></li></ul><strong>Embora não haja ainda registro de vítimas fatais, a capital teve registro de imagens de carros ilhados e arrastados nos bairros do Capão Redondo e Guaianases. </strong></p>\n\n<p><strong>O Centro de Gerenciamento de Emergências da prefeitura de São Paulo reportou seis pontos de alagamento</strong>, sendo que dois, na Avenida Professor Francisco Morato, na Zona Oeste, permaneciam intransitáveis. Na região choveu 60,8 mm.</p>\n\n<p>A média acumulada de chuvas foi de 22 milímetros de precipitação até o início da noite. A a concessionária Enel registra cerca de 70 mil unidades sem abastecimento de energia, menos de 1% de seus clientes, dos quais 47 mil na capital. </p>",
+   "imagem": "dados/imagens/sao-paulo-registra-enchentes-e-alagamentos-com-chuvas-fortes-hoje.jpg",
+   "autor": "Guilherme Jeronymo - Repórter da Agência Brasil",
+   "data_iso": "2026-12-09T20:42:00-03:00",
+   "editoria": "Meio Ambiente",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/sao-paulo-registra-enchentes-e-alagamentos-com-chuvas-fortes-hoje",
+   "tags": [
+    "chuvas",
+    "chuvas em São Paulo",
+    "emergência ambiental"
+   ]
+  },
+  {
+   "id": "copom-mantem-juros-basicos-em-1375-ao-ano-pela-segunda-vez-seguida",
+   "titulo": "Copom mantém juros básicos em 13,75% ao ano pela segunda vez seguida",
+   "resumo": "As tensões em torno do câmbio, da guerra no Oriente Médio e do fenômeno climático El Niño fizeram o Banco Central (BC) continuar com o pé no freio. Por unanimidade, o Comitê de Política Monetária (Copom) manteve a Taxa Selic, juros básicos...",
+   "corpo_html": "As tensões em torno do câmbio, da guerra no Oriente Médio e do fenômeno climático El Niño fizeram o Banco Central (BC) continuar com o pé no freio. Por unanimidade, o Comitê de Política Monetária (Copom) manteve a Taxa Selic, juros básicos da economia, em 13,75% ao ano pela segunda vez seguida. A decisão era […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/09/copom-mantem-juros-basicos-em-1375-ao-ano-pela-segunda-vez-seguida/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Wellton Máximo",
+   "data_iso": "2026-12-09T23:38:17+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/09/copom-mantem-juros-basicos-em-1375-ao-ano-pela-segunda-vez-seguida/",
+   "tags": [
+    "Economia",
+    "7% do PIB",
+    "75% ao ano",
+    "banco central",
+    "Banco Central do Brasil",
+    "boletim focus"
+   ]
+  },
+  {
+   "id": "governo-reconhece-mais-oito-cidades-do-para-afetadas-por-desastres",
+   "titulo": "Governo reconhece mais oito cidades do Pará afetadas por desastres",
+   "resumo": "O Ministério da Integração e do Desenvolvimento Regional (MIDR) reconheceu nesta quarta-feira (9) a situação de emergência em mais oito cidades paraenses afetadas por desastres. Com a medida, as prefeituras estão aptas a solicitar recursos...",
+   "corpo_html": "<p><strong>O Ministério da Integração e do Desenvolvimento Regional (MIDR) reconheceu nesta quarta-feira (9) a situação de emergência em mais oito cidades paraenses afetadas por desastres. </strong>Com a medida, as prefeituras estão aptas a solicitar recursos do governo federal para ações de defesa civil. </p>\n\n<p>Os municípios com reconhecimento por estiagem são: Acará, Medicilândia, Nova Esperança do Piriá, Oeiras do Pará e Salvaterra. Baião e Itaituba obtiveram o reconhecimento federal de situação de emergência por causa de incêndio florestal. Vitória do Xingu foi atingida por outras infestações.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ministerio-da-defesa-aumenta-efetivo-de-combate-incendios-no-para\" target=\"_blank\" rel=\"noopener nofollow\">Ministério da Defesa aumenta efetivo de combate a incêndios no Pará.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/morre-primeira-pessoa-intoxicada-por-fumaca-de-queimadas-em-santarem\" target=\"_blank\" rel=\"noopener nofollow\">Morre primeira pessoa intoxicada por fumaça de queimadas em Santarém.</a></li></ul><strong>O governo federal <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ministerio-da-defesa-aumenta-efetivo-de-combate-incendios-no-para\" target=\"_blank\" rel=\"noopener nofollow\">já aprovou 101 planos na área de assistência humanitária</a>, totalizando R$ 76 milhões. Outros 11 planos, no valor de R$ 24,4 milhões, estão em processo de análise. </strong></p>\n\n<p>As ações do MIDR, por meio da Secretaria Nacional de Proteção e Defesa Civil, envolveram reconhecimento federal de situações de emergência, liberação de recursos para assistência humanitária, apoio à contratação de brigadistas, distribuição de equipamentos de proteção e mobilização de estruturas federais para o combate aos incêndios.</p>\n\n<p>“A força-tarefa se concentra, prioritariamente, em controlar os incêndios, que já têm resultados bastante significativos, e assistir as pessoas atingidas. Para cada situação há a questão de mobilidade, de saúde pública, uma série de frentes em que os ministérios estão todos envolvidos”, explica o ministro da Integração e do Desenvolvimento Regional (MIDR), Waldez Góes.</p>\n\n<p><strong>Uma comitiva do governo desembarcou em Santarém (PA), nesta terça-feira (8), para acompanhar o reforço da força-tarefa e a assistência às populações atingidas. </strong>Até essa data, o Pará contabilizava 109 municípios com reconhecimento federal vigente relacionados à estiagem e aos incêndios.</p>",
+   "imagem": "dados/imagens/governo-reconhece-mais-oito-cidades-do-para-afetadas-por-desastres.jpg",
+   "autor": "Agência Brasil",
+   "data_iso": "2026-12-09T20:16:00-03:00",
+   "editoria": "Meio Ambiente",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-reconhece-mais-oito-cidades-do-para-afetadas-por-desastres",
+   "tags": [
+    "emergência ambiental",
+    "Santarém",
+    "MIDR"
+   ]
+  },
+  {
+   "id": "gilberto-gil-recebe-da-usp-titulo-de-doutor-honoris-causa",
+   "titulo": "Gilberto Gil recebe da USP título de doutor honoris causa",
+   "resumo": "O cantor, compositor e ex-ministro da Cultura Gilberto Gil recebeu, nesta quarta-feira (9), da Universidade de São Paulo (USP), o título de doutor honoris causa. A cerimônia foi realizada no auditório do Centro de Difusão Internacional...",
+   "corpo_html": "<p><strong>O cantor, compositor e ex-ministro da Cultura Gilberto Gil recebeu, nesta quarta-feira (9), da Universidade de São Paulo (USP), o título de <em>doutor honoris causa</em>.</strong> A cerimônia foi realizada no auditório do Centro de Difusão Internacional (CDI), localizado na Cidade Universitária.</p>\n\n<p>Aprovada pelo Conselho Universitário, na sessão realizada em 25 de agosto deste ano, a proposta de concessão do título foi apresentada pela Escola de Comunicações e Artes (ECA), por meio do Departamento de Cinema, Rádio e Televisão, que destacou que Gil “é uma das maiores personalidades da cultura nacional dos séculos 20 e 21”.</p>\n\n<blockquote>\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-04/usp-confirma-titulo-doutor-honoris-causa-ao-jornalista-vladimir-herzog\" target=\"_blank\" rel=\"noopener nofollow\">USP confirma título Doutor Honoris Causa ao jornalista Vladimir Herzog.</a></li></ul>“Ao inscrever o nome de Gilberto Gil em nossos anais, a Universidade de São Paulo reitera, portanto, seu compromisso inegociável com o desenvolvimento social do país, a promoção da cultura, a criação artística e a defesa da democracia, da justiça social e dos direitos humanos”, disse o reitor da USP, Aluisio Augusto Cotrim Segurado.</p>\n</blockquote>\n\n<p>“Recebê-lo em nossos quadros significa oferecer a nossos estudantes, docentes, pesquisadoras e pesquisadores e aos membros do corpo técnico e administrativo da universidade um referencial vivo de excelência, integridade e humanismo”, acrescentou.</p>\n\n<p>A honraria é concedida pela instituição a personalidades que tenham contribuído para o progresso das ciências, das letras ou das artes; que tenham beneficiado de forma excepcional a humanidade ou o país; ou que tenham prestado relevantes serviços à universidade.</p>\n\n<p>“Vivemos tempos que exigem das instituições universitárias clareza de propósito para seguir cumprindo nossa tripla missão: a formação, não apenas técnica e profissional, mas também ética e cidadã das futuras gerações, a produção do conhecimento e da arte e sua tradução em ações capazes de impulsionar o desenvolvimento científico, cultural e social do país”, afirmou o reitor.</p>\n\n<!-- scald=482498:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=482498 -->\nGilberto Gil recebe o título de doutor honoris causa, durante cerimônia na USP - <strong>Foto: Paulo Pinto/Agência Brasil</strong><!--END copyright=482498-->\n\nCerimônia\n\n<p>No início do evento, Gilberto Gil foi conduzido ao palco pelo cortejo do Conselho Universitário. A Orquestra de Câmara da USP executou a música <em>Estrela</em>. Ao longo do evento, a orquestra executou <em>Drão</em> e <em>Se Eu Quiser Falar com Deus</em>, com voz de Natália Dantas.</p>\n\n<p><strong>Em seu discurso, Gil agradeceu à USP e disse que a honraria mostra que a universidade cumpre seu papel público ao ouvir também o que vem de fora da comunidade acadêmica.</strong></p>\n\n<p>“Recebo este título de <em>doutor honoris causa</em> não como o coroamento de uma trajetória individual, mas como um gesto de reconciliação histórica entre o saber erudito e o saber das ruas, dos terreiros, das encruzilhadas e dos palcos.”</p>\n\n<p>“Subir a esta tribuna na casa que consolidou grande parte do pensamento crítico brasileiro, trazendo nas mãos apenas o ofício da canção popular, é a prova viva de que o conhecimento não habita apenas os tratados acadêmicos, mas também pulsa na síncope do tambor, na poesia cantada e na memória oral do nosso povo”, acrescentou.</p>\n\n<p>Gil ressalvou que durante décadas a cultura popular brasileira foi vista por parte da sociedade como pitoresca e até ameaçadora da ordem. “No entanto, quem faz música popular no Brasil sabe que cada verso e cada acorde carregam uma visão de mundo, uma filosofia prática de resistência e de reinvenção da vida”, disse.</p>\n\n<p>“Ao me conceder esta honraria, a Universidade de São Paulo reafirma o seu compromisso com a pluralidade, reconhece que a universidade pública só cumpre plenamente sua missão quando se deixa atravessar pelas vozes que vêm de fora dos seus muros”, acrescentou.</p>\n\n<p>Nascido em Salvador em junho de 1942, Gilberto Gil foi um dos ícones da Tropicália, movimento artístico brasileiro que surgiu na década de 1960. O artista lançou mais de 50 álbuns e foi também ministro da Cultura de 2003 a 2008, no governo de Luiz Inácio Lula da Silva.</p>\n\n<blockquote>\n<p>“Ao aceitar este título de <em>doutor honoris causa</em>, assumo o compromisso de continuar usando a minha voz, o meu violão, a minha presença pública para defender a educação pública de qualidade, para combater todas as formas de racismo e igualdade e para promover uma cultura de paz, diálogo e integração entre os povos”, disse.</p>\n</blockquote>\n\n<p>Gil dedicou a homenagem aos mestres anônimos da cultura popular, aos compositores dos morros e dos sertões, aos artistas perseguidos pela intolerância e aos jovens estudantes \"que hoje ocupam os bancos desta universidade graças a políticas de inclusão e ações afirmativas, trazendo para dentro da academia a verdadeira face do Brasil”.</p>\n\nLuta contra o racismo\n\n<p>Gil ainda lembrou em seu discurso a sua trajetória política e de luta contra o racismo. O cantor e compositor destacou que a cultura afro-brasileira é a espinha dorsal do país.</p>\n\n<p>“Durante muito tempo, o conceito de democracia racial foi utilizado de forma perversa para mascarar o racismo estrutural e silenciar as reivindicações das populações da população negra e indígena. Minha militância, tanto na arte quanto na vida pública, sempre buscou resgatar a democracia racial, não como um mito do passado, mas como um projeto político urgente para o futuro.”</p>\n\n<blockquote>\n<p>“Não haverá democracia plena no Brasil enquanto a cor da pele determinar o acesso à universidade, aos espaços de poder e ao direito básico à vida. A cultura afro-brasileira é a espinha dorsal da nossa civilização e honrá-la exige reparação, justiça social e igualdade de oportunidades”, completou.</p>\n</blockquote>\n\n<p>Embaixador da Boa Vontade da Organização das Nações Unidas para a Alimentação e a Agricultura (FAO) e nomeado Artista da Paz pela Organização das Nações Unidas para a Educação, a Ciência e a Cultura (Unesco), Gil também foi eleito membro da Academia Brasileira de Letras (ABL) em novembro de 2021 e <a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2022-04/gilberto-gil-toma-posse-na-academia-brasileira-de-letras\" target=\"_blank\" rel=\"noopener nofollow\">tomou posse como imortal </a>em abril do ano seguinte.</p>\n\n<p>Gil lançou ainda obras literárias, como <em>O Poético e o Político e Outros Escritos</em>, de 1988, com Antonio Risério; <em>Gilberto Bem Perto</em>, de 2013, com Regina Zappa; <em>Cultura pela Palavra</em>, de 2013, com Juca Ferreira; e <em>Disposições Amoráveis</em>, de 2016, com Ana de Oliveira.</p>\n\n<p>Além do reitor da USP, estiveram presentes na cerimônia a vice-reitora Liedi Bernucci, a diretora da ECA, Maria Clotilde Rodrigues, e o secretário-geral da USP, Gustavo Mônaco.</p>\n\n<p>Na plateia, estavam a esposa do artista, Flora Gil, a filha Bela Gil, além de autoridades, artistas, escritores e ex-ministros, entre outros.</p>\n\nTropicália e ditadura militar\n\n<p>Gil foi um dos criadores do movimento tropicalista nos anos de 1960, ao lado de Caetano Veloso, Maria Bethânia, Gal Costa e Tom Zé, e é autor de músicas consagradas como <em>Procissão</em>, D<em>omingo no Parque</em> e <em>Aquele Abraço</em>. Com <em>Domingo no Parque</em>, que ele cantou com os Mutantes, no 3º Festival da Música Popular Brasileira, em 1967, obteve o segundo lugar. O festival foi o ponto de partida para o tropicalismo.</p>\n\n<p>O movimento tropicalista foi considerado subversivo pela ditadura militar, e Gilberto Gil foi preso, junto com Caetano Veloso. Em 1969, Gil se exilou na Inglaterra. Naquele mesmo ano, lançou o disco <em>Gilberto Gil</em>, com a música <em>Aquele Abraço</em>, última música que havia gravado no Brasil, um dia antes de partir para a Europa.</p>\n\n<p>No início de 1972, Gilberto Gil voltou do exílio e, em 1976, junto com Caetano, Gal e Bethânia, formou o conjunto Doces Bárbaros, que rendeu um álbum e turnês pelo país. Em 1978, se apresentou no Festival de Montreux, na Suíça. Nesse mesmo ano, ganhou o Grammy de Melhor Álbum de World Music com <em>Quanta Gente Veio Ver</em>.</p>",
+   "imagem": "dados/imagens/gilberto-gil-recebe-da-usp-titulo-de-doutor-honoris-causa.jpg",
+   "autor": "Bruno Bocchini e Camila Boehm - Repórteres da Agência Brasil",
+   "data_iso": "2026-12-09T20:11:00-03:00",
+   "editoria": "Cultura",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/gilberto-gil-recebe-da-usp-titulo-de-doutor-honoris-causa",
+   "tags": [
+    "Gilberto Gil",
+    "USP",
+    "doutor honoris causa"
+   ]
+  },
+  {
+   "id": "a-cidade-nao-e-uma-pista-de-corrida-reduzir-a-velocidade-e-preservar-vidas",
+   "titulo": "A cidade não é uma pista de corrida: reduzir a velocidade é preservar vidas",
+   "resumo": "A Prefeitura do Recife anunciou que, a partir do início de 2027, a velocidade máxima permitida na avenida Boa Viagem será reduzida, saindo de 60 km/h para 50 km/h. Considerando as críticas de muitos que almejam sempre “ganhar tempo”,...",
+   "corpo_html": "A Prefeitura do Recife anunciou que, a partir do início de 2027, a velocidade máxima permitida na avenida Boa Viagem será reduzida, saindo de 60 km/h para 50 km/h. Considerando as críticas de muitos que almejam sempre “ganhar tempo”, colocamos a seguinte questão: reduzir os limites de velocidade é pertinente em uma cidade cuja velocidade […]\n<p><a href=\"https://www.brasildefato.com.br/colunista/yara-baiardi/2026/12/09/a-cidade-nao-e-uma-pista-de-corrida-reduzir-a-velocidade-e-preservar-vidas/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Yara Baiardi",
+   "data_iso": "2026-12-09T23:10:52+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/colunista/yara-baiardi/2026/12/09/a-cidade-nao-e-uma-pista-de-corrida-reduzir-a-velocidade-e-preservar-vidas/",
+   "tags": [
+    "acidente de trânsito",
+    "direito à cidade",
+    "mobilidade",
+    "mobilidade urbana",
+    "pernambuco",
+    "recife"
+   ]
+  },
+  {
+   "id": "dolar-cai-070-e-fecha-abaixo-de-r-570-em-dia-de-copom",
+   "titulo": "Dólar cai 0,70% e fecha abaixo de R$ 5,70 em dia de Copom",
+   "resumo": "O dólar fechou em queda nesta quarta-feira (9), abaixo de R$ 5,70, enquanto os investidores acompanharam a decisão do Federal Reserve (Fed), nos Estados Unidos, e aguardavam o anúncio do Comitê de Política Monetária (Copom), no Brasil. Na...",
+   "corpo_html": "<p>O dólar fechou em queda nesta quarta-feira (9), abaixo de R$ 5,70, enquanto os investidores acompanharam a decisão do Federal Reserve (Fed), nos Estados Unidos, e aguardavam o anúncio do Comitê de Política Monetária (Copom), no Brasil.</p>\n\n<p>Na bolsa, o Ibovespa avançou 0,23%, aos 168,1 mil pontos, registrando a primeira alta de dezembro. O petróleo fechou em queda, pressionado pelo aumento dos estoques estadunidenses e pelas perspectivas de oferta global.</p>\n\nNúmeros do dia\n\n<ul>\n\t<li>Dólar comercial: R$ 5,6843 (-0,70%)</li>\n\t<li>Ibovespa: 168.112,33 pontos (+0,23%)</li>\n\t<li>Petróleo tipo Brent: US$ 89,70 (-1,16%)</li>\n\t<li>Petróleo tipo WTI: US$ 82,01 (-0,34%)</li>\n\t<li>Dólar DXY: 105,000 pontos (em torno da estabilidade)</li>\n</ul>\n\nCâmbio\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-mantem-juros-basicos-em-1375-ao-ano-por-segunda-vez-seguida\" target=\"_blank\" rel=\"noopener nofollow\">Copom mantém juros básicos em 13,75% ao ano pela segunda vez seguida.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/emprego-na-industria-cai-05-e-atinge-menor-nivel-em-dois-anos\" target=\"_blank\" rel=\"noopener nofollow\">Emprego na indústria cai 0,5% e atinge menor nível em dois anos.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/sul-e-sudeste-concentram-data-centers-no-pais-mostra-pesquisa\" target=\"_blank\" rel=\"noopener nofollow\">Sul e Sudeste concentram data centers no país, mostra pesquisa.</a></li></ul><strong>O dólar comercial encerrou a sessão com queda de 0,70%, cotado a R$ 5,6843, voltando a ficar abaixo de R$ 5,70</strong>. A moeda estadunidense acompanhou o movimento de desvalorização observado diante de outras divisas de países emergentes.</p>\n\n<p>Durante a manhã, o dólar se manteve no campo negativo e atingiu a mínima de R$ 5,6728, com recuo de 0,90%, às 11h54. À tarde, após o anúncio da decisão do Federal Reserve, a moeda recuperou parte das perdas, mas voltou a perder força antes do fechamento.</p>\n\n<p>O Fed elevou a taxa básica de juros dos Estados Unidos em 0,25 ponto percentual, para o intervalo entre 4% e 4,25% ao ano. A decisão era esperada pelo mercado.</p>\n\n<p>As projeções divulgadas pela autoridade monetária estadunidense, entretanto, indicaram a possibilidade de pelo menos mais duas elevações de 0,25 ponto percentual em 2027. </p>\n\n<p>Após a divulgação das projeções, o índice DXY, que mede o desempenho do dólar em relação a uma cesta de seis moedas fortes, superou os 105 pontos e chegou à máxima de 105,247. No Brasil, a moeda estadunidense também voltou a se aproximar de R$ 5,71, mas perdeu força posteriormente.</p>\n\n<p>No cenário doméstico, os investidores acompanharam a tramitação das medidas fiscais apresentadas pelo governo federal no Congresso Nacional. A Câmara dos Deputados aprovou a urgência do projeto de lei que reúne iniciativas de aumento da arrecadação, enquanto a proposta de emenda à Constituição (PEC), voltada à contenção de despesas, também estava no radar dos parlamentares.</p>\n\n<p>O mercado também aguardava o resultado da reunião do Copom sobre a taxa Selic. O BC manteve os juros básicos da economia em 13,75% ao ano, mas a decisão saiu após o fechamento do mercado.</p>\n\nIbovespa\n\n<p><strong>Principal índice da B3, o Ibovespa encerrou o pregão com alta de 0,23%, aos 168.112,33 pontos, registrando seu primeiro fechamento positivo de dezembro.</strong></p>\n\n<p>O indicador chegou a subir mais de 1% durante a tarde, alcançando a máxima de 169.547,96 pontos. No entanto, perdeu força após a divulgação da decisão do Federal Reserve e atingiu a mínima de 167.039,46 pontos.</p>\n\n<p>O volume financeiro movimentado na sessão somou R$ 27,45 bilhões.</p>\n\n<p>Entre os destaques positivos esteve a Petrobras, papéis com maior peso no Ibovespa, cujas ações contribuíram para sustentar o desempenho do índice, apesar da queda dos preços do petróleo no mercado internacional.</p>\n\n<p>A sessão também foi marcada pela expectativa em torno das decisões de política monetária no Brasil e nos Estados Unidos. A elevação dos juros estadunidenses e as projeções de novas altas em 2027 influenciaram o comportamento dos investidores ao longo da tarde.</p>\n\n<p>No cenário doméstico, a tramitação do pacote fiscal no Congresso também permaneceu entre os principais fatores acompanhados pelo mercado, especialmente diante das propostas de contenção de despesas e aumento da arrecadação.</p>\n\nPetróleo\n\n<p>Os contratos futuros de petróleo fecharam em queda nesta quarta-feira, após uma sessão de oscilações marcada pelo acompanhamento das tensões no Oriente Médio e dos dados de estoques dos Estados Unidos.</p>\n\n<p>Referência nas negociações internacionais, o petróleo do tipo Brent para fevereiro recuou 1,16% e encerrou cotado a US$ 89,70 por barril.</p>\n\n<p>O barril do tipo WTI para janeiro, referência nos Estados Unidos, caiu 0,34%, fechando a US$ 82,01 por barril.</p>\n\n<p>A pressão sobre os preços ocorreu após a divulgação dos dados de estoques de energia dos Estados Unidos. Segundo o Departamento de Energia estadunidense, os estoques de petróleo aumentaram 2,4 milhões de barris na semana encerrada em 4 de dezembro, acima da expectativa de crescimento de 700 mil barris.</p>\n\n<p>No cenário internacional, os investidores continuaram monitorando os ataques a embarcações no Oriente Médio e as condições de circulação de petroleiros na região, especialmente no Estreito de Ormuz.</p>\n\n<p>* com informações da Reuters</p>",
+   "imagem": "dados/imagens/dolar-cai-070-e-fecha-abaixo-de-r-570-em-dia-de-copom.jpg",
+   "autor": "Wellton Máximo – Repórter da Agência Brasil*",
+   "data_iso": "2026-12-09T19:58:00-03:00",
+   "editoria": "Economia",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-070-e-fecha-abaixo-de-r-570-em-dia-de-copom",
+   "tags": [
+    "Dólar",
+    "Câmbio",
+    "Ibovespa"
+   ]
+  },
+  {
+   "id": "conselho-nacional-recomenda-cobranca-pelo-uso-da-agua-em-todo-o-rio-grande-do-sul",
+   "titulo": "Conselho Nacional recomenda cobrança pelo uso da água em todo o Rio Grande do Sul",
+   "resumo": "Moção apresentada pelo Comitesinos foi aprovada durante encontro nacional de comitês de bacias e reforça pressão para que o Estado efetive instrumento previsto na legislação de recursos hídricos Fonte",
+   "corpo_html": "Moção apresentada pelo Comitesinos foi aprovada durante encontro nacional de comitês de bacias e reforça pressão para que o Estado efetive instrumento previsto na legislação de recursos hídricos\n<p><a href=\"https://www.brasildefato.com.br/2026/12/09/conselho-nacional-recomenda-cobranca-pelo-uso-da-agua-em-todo-o-rio-grande-do-sul/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-09T22:51:44+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/09/conselho-nacional-recomenda-cobranca-pelo-uso-da-agua-em-todo-o-rio-grande-do-sul/",
+   "tags": [
+    "Socioambiental",
+    "agências de bacia",
+    "cobrança pelo uso da água",
+    "Comitê de Gerenciamento da Bacia Hidrográfica do Rio dos Sinos",
+    "comitesinos",
+    "Conselho Nacional de Recursos Hídricos"
+   ]
+  },
+  {
+   "id": "planalto-amplia-ajuda-humanitaria-a-cuba-mas-evita-envio-direto-de-petroleo-por-risco-de-s",
+   "titulo": "Planalto amplia ajuda humanitária a Cuba, mas evita envio direto de petróleo por risco de sanções à Petrobras",
+   "resumo": "Visita do ministro da Saúde, Alexandre Padilha, a Havana, é parte de um esforço para mitigar o sofrimento dos cubanos Fonte",
+   "corpo_html": "Visita do ministro da Saúde, Alexandre Padilha, a Havana, é parte de um esforço para mitigar o sofrimento dos cubanos\n<p><a href=\"https://www.brasildefato.com.br/2026/12/09/planalto-amplia-ajuda-humanitaria-a-cuba-mas-evita-envio-direto-de-petroleo-por-risco-de-sancoes-a-petrobras/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Leonardo Fernandes",
+   "data_iso": "2026-12-09T22:49:36+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/09/planalto-amplia-ajuda-humanitaria-a-cuba-mas-evita-envio-direto-de-petroleo-por-risco-de-sancoes-a-petrobras/",
+   "tags": [
+    "Internacional",
+    "ajuda humanitária",
+    "ajuda humanitária internacional Cuba",
+    "alexandre padilha",
+    "apoio internacional a Cuba",
+    "arboviroses"
+   ]
+  },
+  {
+   "id": "relator-exclui-taxacao-de-alta-renda-do-agro-de-pacote-fiscal",
+   "titulo": "Relator exclui taxação de alta renda do agro de pacote fiscal",
+   "resumo": "O relator do novo pacote fiscal em tramitação na Câmara dos Deputados, Claudio Cajado (PP-BA), informou nesta quarta-feira (9) que excluiu da proposta a cobrança de Imposto de Renda (IR) mínimo de 10% para produtores rurais com renda anual...",
+   "corpo_html": "<p><strong>O relator do novo pacote fiscal em tramitação na Câmara dos Deputados, Claudio Cajado (PP-BA), informou nesta quarta-feira (9) que excluiu da proposta a cobrança de Imposto de Renda (IR) mínimo de 10% para produtores rurais com renda anual superior a R$ 600 mil. Com isso, a arrecadação prevista com a proposta deverá ser menor.</strong></p>\n\n<p>O substitutivo (texto alternativo) apresentado pelo parlamentar ao projeto de lei (PL) 6155/2026 manteve a <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/pacote-fiscal-camara-aprova-urgencia-para-pl-que-taxa-big-techs\" target=\"_blank\" rel=\"noopener nofollow\">tributação das grandes plataformas digitais, as chamadas big techs, e aumentou a contribuição sobre o lucro dos bancos</a>.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/pacote-fiscal-camara-aprova-urgencia-para-pl-que-taxa-big-techs\" target=\"_blank\" rel=\"noopener nofollow\">Pacote fiscal: Câmara aprova urgência para PL que taxa big techs.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-preve-fundo-para-investimentos-com-economia-de-recursos\" target=\"_blank\" rel=\"noopener nofollow\">Pacote fiscal prevê fundo para investimentos com economia de recursos.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-preve-aperto-em-limite-de-gastos-e-tributos-bancos\" target=\"_blank\" rel=\"noopener nofollow\">Pacote fiscal prevê aperto em limite de gastos e tributos a bancos.</a></li></ul>O substitutivo do relator ainda absorveu o texto da <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/governo-publica-mp-das-aliquotas-do-imposto-seletivo-para-2027\" target=\"_blank\" rel=\"noopener nofollow\">Medida Provisória (MP) 1.399/2026</a>, a qual Cajado também é relator. A MP, editada em novembro pelo governo federal, define as alíquotas e normas complementares do Imposto Seletivo, que incidirá sobre bens e serviços considerados prejudiciais à saúde ou ao meio ambiente, a partir de 2 de fevereiro de 2027.</p>\n\n<p>Segundo nota repassado a jornalistas, o substitutivo mantém praticamente a íntegra da MP, apenas com a inclusão de uma referência à classificação sanitária dos produtos fumígenos sujeitos à alíquota de 37,5%, sem alteração do percentual.</p>\n\nCIDE-Digital\n\n<p>Em relação à taxação das grandes plataformas digitais, o relator manteve a Contribuição de Intervenção no Domínio Econômico sobre Serviços Digitais (CIDE-Digital) com alíquota geral de 5% sobre a receita bruta obtida no Brasil, mas fixou algumas flexibilizações e exclusões dessa cobrança. Se aprovada, a contribuição incidirá sobre aquelas empresas com faturamento global acima de R$ 3 bilhões por ano.</p>\n\n<p>No parecer de Cajado, ficam de fora da cobrança da CIDE-Digital as receitas de publicidade em serviços de conteúdo digital licenciados, intermediação de atividades físicas e de bem-estar e serviços de segurança da informação e cibernética (quando atividade principal). Em relação aos marketplaces, plataformas virtuais que reúnem vendedores e consumidores, o novo imposto incide apenas sobre a remuneração das plataformas, excluindo valores repassados a vendedores ou prestadores.</p>\n\n<p>O substitutivo também permite uma redução de até 50% na alíquota (caindo para 2,5%) para empresas com uso intensivo de mão de obra no Brasil, elimina o prazo de cinco anos para destinação dos recursos e autoriza o uso da arrecadação na fiscalização de serviços digitais.</p>\n\nBancos e aplicações\n\n<p>A elevação da Contribuição Social sobre o Lucro Líquido (CSLL) de 20% para 25%, cobrada dos bancos, foi mantida no relatório do deputado Claudio Cajado, incluindo a possibilidade de usar créditos tributários de perdas com empréstimos não pagos para compensar tributos federais até 2040, respeitando limites anuais.</p>\n\n<p>O relator também trouxe para o projeto de lei a cobrança de 5% de Imposto de Renda para pessoas físicas sobre quatro títulos atualmente isentos: Letra de Crédito Imobiliário (LCI), Certificado de Recebíveis Imobiliários (CRI), Letra de Crédito do Agronegócio (LCA) e Certificado de Recebíveis do Agronegócio (CRA). O texto preserva a isenção para papéis emitidos até a publicação da lei, inclusive no mercado secundário.</p>\n\n<p>A tributação dessas aplicações já havia sido anunciada pelo governo, mas seria feita via decreto presidencial. Com a inclusão no PL, se aprovado desta forma, passa a ter força de lei.</p>\n\nSistema S\n\n<p>O relator ainda introduziu mudanças nas regras de repasse financeiro para entidades do Sistema S, que são instituições privadas de formação profissional geridas por federações e confederações empresariais.</p>\n\n<p>O texto dobra de 3,5% para 7% a remuneração retida pela Receita Federal pelos serviços de arrecadação das contribuições destinadas a oito entidades do Sistema S, reduzindo o repasse às entidades sem aumentar o tributo pago pelas empresas, de acordo com a informação repassada pelo relator.</p>\n\n<p>A previsão que o texto seja votado ainda na noite desta quarta no plenário da Câmara. Ontem, por ampla margem, os deputados aprovaram o regime de urgência para o projeto de lei, dispensando prazos regimentais de análise e a necessidade de a medida tramitar em comissões da Casa Legislativa antes de ser votada.</p>",
+   "imagem": "dados/imagens/relator-exclui-taxacao-de-alta-renda-do-agro-de-pacote-fiscal.jpg",
+   "autor": "Pedro Rafael Vilela - Repórter da Agência Brasil",
+   "data_iso": "2026-12-09T19:49:00-03:00",
+   "editoria": "Política",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/relator-exclui-taxacao-de-alta-renda-do-agro-de-pacote-fiscal",
+   "tags": [
+    "Pacote Fiscal",
+    "taxação",
+    "produtores rurais",
+    "Claudio Cajado"
+   ]
+  },
   {
    "id": "no-mundo-35-jornalistas-foram-mortos-por-exercer-profissao",
    "titulo": "No mundo, 35 jornalistas foram mortos por exercer a profissão",
@@ -80,21 +633,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "museus-de-bh-tem-oficinas-exposicoes-e-atividades-gratuitas-na-programacao-de-dezembro",
-   "titulo": "Museus de BH têm oficinas, exposições e atividades gratuitas na programação de dezembro",
-   "resumo": "O mês de dezembro chega com uma programação cultural diversificada em Belo Horizonte, com exposições, oficinas, espetáculos teatrais, atividades educativas e atrações relacionadas ao Natal. Museus e espaços culturais da capital oferecem...",
-   "corpo_html": "O mês de dezembro chega com uma programação cultural diversificada em Belo Horizonte, com exposições, oficinas, espetáculos teatrais, atividades educativas e atrações relacionadas ao Natal. Museus e espaços culturais da capital oferecem opções para diferentes públicos, com atividades gratuitas e pagas, que convidam moradores e visitantes a conhecer a produção artística, revisitar a memória da […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/09/museus-de-bh-tem-oficinas-exposicoes-e-atividades-gratuitas-na-programacao-de-dezembro/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-09T21:51:58+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/09/museus-de-bh-tem-oficinas-exposicoes-e-atividades-gratuitas-na-programacao-de-dezembro/",
-   "tags": [
-    "Cultura"
-   ]
-  },
-  {
    "id": "tv-digital-publica-chega-quase-20-milhoes-de-brasileiros",
    "titulo": "TV digital pública chega a quase 20 milhões de brasileiros",
    "resumo": "Os canais digitais de comunicação pública já chegam a quase 20 milhões de brasileiros. Só em 2026, foram instaladas 126 novas estações de televisão digital, que abrangem 139 canais. Desse total, 70 estações passaram a transmitir a...",
@@ -131,26 +669,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "democratizar-a-producao-da-cidade-moradia-participacao-popular-e-o-centro-de-santos-2",
-   "titulo": "Democratizar a produção da cidade: moradia, participação popular e o Centro de Santos",
-   "resumo": "1- Centro da cidade e a cidade já construída O Centro de Santos guarda parte importante da história da cidade. Foi em torno do Porto, do comércio, dos armazéns e das atividades ligadas à economia portuária que a cidade cresceu e se...",
-   "corpo_html": "1- Centro da cidade e a cidade já construída O Centro de Santos guarda parte importante da história da cidade. Foi em torno do Porto, do comércio, dos armazéns e das atividades ligadas à economia portuária que a cidade cresceu e se transformou. Suas ruas concentram edifícios históricos, comércio, serviços e importantes equipamentos públicos, como […]\n<p><a href=\"https://www.brasildefato.com.br/colunista/observatorio-das-metropoles-nucleo-sao-paulo/2026/12/09/democratizar-a-producao-da-cidade-moradia-participacao-popular-e-o-centro-de-santos-2/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Observatório das Metrópoles - Núcleo São Paulo",
-   "data_iso": "2026-12-09T21:05:47+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/colunista/observatorio-das-metropoles-nucleo-sao-paulo/2026/12/09/democratizar-a-producao-da-cidade-moradia-participacao-popular-e-o-centro-de-santos-2/",
-   "tags": [
-    "associação cortiços centro",
-    "centro santos",
-    "cortiços santos",
-    "democratizar produção cidade",
-    "direito cidade",
-    "Estatuto da Cidade"
-   ]
-  },
-  {
    "id": "emprego-na-industria-cai-05-e-atinge-menor-nivel-em-dois-anos",
    "titulo": "Emprego na indústria cai 0,5% e atinge menor nível em dois anos",
    "resumo": "O emprego na indústria de transformação caiu 0,5% em outubro, na comparação com setembro, e atingiu o menor nível desde julho de 2024. O resultado representa a terceira queda consecutiva do indicador, que acumula retração de 1,1% desde...",
@@ -164,26 +682,6 @@ window.GM_DADOS = {
    "tags": [
     "indústria",
     "Emprego"
-   ]
-  },
-  {
-   "id": "a-palestina-tem-direito-a-um-futuro",
-   "titulo": "A Palestina tem direito a um futuro",
-   "resumo": "Privados da vida política, os palestinos são reduzidos a um problema humanitário a ser administrado. Solidariedade significa defendê-los como sujeitos políticos, com o direito de permanecer, retornar, organizar-se e autogovernar-se....",
-   "corpo_html": "Privados da vida política, os palestinos são reduzidos a um problema humanitário a ser administrado. Solidariedade significa defendê-los como sujeitos políticos, com o direito de permanecer, retornar, organizar-se e autogovernar-se. Queridas amigas e amigos, Saudações do Instituto Tricontinental de Pesquisa Social. O inverno se aproxima de Gaza. Para mais de dois milhões de palestinos, as […]\n<p><a href=\"https://www.brasildefato.com.br/colunista/vijay-prashad/2026/12/09/a-palestina-tem-direito-a-um-futuro/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Vijay Prashad",
-   "data_iso": "2026-12-09T20:48:06+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/colunista/vijay-prashad/2026/12/09/a-palestina-tem-direito-a-um-futuro/",
-   "tags": [
-    "anexação da Cisjordânia",
-    "apoio à palestina",
-    "assistência humanitária",
-    "conflito israelo-palestino",
-    "direito à água potável",
-    "direito à alimentação"
    ]
   },
   {
@@ -279,81 +777,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "fim-de-fundos-de-pesquisa-proposto-por-tarcisio-pode-paralisar-estudos-no-butantan-e-preve",
-   "titulo": "Fim de fundos de pesquisa proposto por Tarcísio pode paralisar estudos no Butantan e prevenção de riscos climáticos em SP",
-   "resumo": "A gestão Tarcísio de Freitas (Republicanos) enviou um projeto de lei para a Assembleia Legislativa de São Paulo (Alesp) que propõe extinguir 43 fundos de despesas, vários ligados a instituições de pesquisa. A proposta vem sendo alvo de...",
-   "corpo_html": "A gestão Tarcísio de Freitas (Republicanos) enviou um projeto de lei para a Assembleia Legislativa de São Paulo (Alesp) que propõe extinguir 43 fundos de despesas, vários ligados a instituições de pesquisa. A proposta vem sendo alvo de críticas da comunidade científica, que teme a redução de verbas em institutos como Butantan, Pasteur e Emílio […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/09/fim-de-fundos-de-pesquisa-proposto-por-tarcisio-pode-paralisar-estudos-no-butantan-e-prevencao-de-riscos-climaticos-em-sp/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Gabriela Carvalho",
-   "data_iso": "2026-12-09T20:12:53+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/09/fim-de-fundos-de-pesquisa-proposto-por-tarcisio-pode-paralisar-estudos-no-butantan-e-prevencao-de-riscos-climaticos-em-sp/",
-   "tags": [
-    "Rádio Brasil de Fato",
-    "agricultura",
-    "Assembleia Legislativa de São Paulo",
-    "Associação dos Pesquisadores Científicos",
-    "butantan",
-    "ciência em São Paulo"
-   ]
-  },
-  {
-   "id": "juliana-cardoso-pode-assumir-povos-indigenas-rui-falcao-herdaria-vaga-na-camara",
-   "titulo": "Juliana Cardoso pode assumir Povos Indígenas; Rui Falcão herdaria vaga na Câmara",
-   "resumo": "Ex-presidente da legenda é primeiro suplente do partido e pode assumir o mandato no Congresso Nacional Fonte",
-   "corpo_html": "Ex-presidente da legenda é primeiro suplente do partido e pode assumir o mandato no Congresso Nacional \n<p><a href=\"https://www.brasildefato.com.br/2026/12/09/juliana-cardoso-pode-assumir-povos-indigenas-rui-falcao-herdaria-vaga-na-camara/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Igor Carvalho",
-   "data_iso": "2026-12-09T20:00:05+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/09/juliana-cardoso-pode-assumir-povos-indigenas-rui-falcao-herdaria-vaga-na-camara/",
-   "tags": [
-    "apib",
-    "bancada do PT",
-    "brasil de fato",
-    "deputada federal",
-    "edinho silva",
-    "eleições 2022"
-   ]
-  },
-  {
-   "id": "reducao-da-maioridade-penal-e-racista-em-sua-natureza-e-ineficaz-afirma-especialista",
-   "titulo": "Redução da maioridade penal é ‘racista em sua natureza’ e ineficaz, afirma especialista",
-   "resumo": "A comissão especial da Proposta de Emenda à Constituição (PEC) da redução da maioridade penal na Câmara dos Deputados aprovou na terça-feira (8) o parecer do relator, Mendonça Filho (PL-PE), pela punição penal a partir dos 16 anos para...",
-   "corpo_html": "A comissão especial da Proposta de Emenda à Constituição (PEC) da redução da maioridade penal na Câmara dos Deputados aprovou na terça-feira (8) o parecer do relator, Mendonça Filho (PL-PE), pela punição penal a partir dos 16 anos para todos os tipos de crimes. A proposta terá que passar pelo plenário da Casa em duas […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/09/reducao-da-maioridade-penal-e-racista-em-sua-natureza-e-ineficaz-afirma-especialista/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Larissa Bohrer",
-   "data_iso": "2026-12-09T19:51:11+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/09/reducao-da-maioridade-penal-e-racista-em-sua-natureza-e-ineficaz-afirma-especialista/",
-   "tags": [
-    "Rádio Brasil de Fato",
-    "adolescentes e direitos humanos",
-    "Adolescentes em Conflito com a Lei",
-    "alternativas à prisão",
-    "câmara dos deputados",
-    "coalizão contra a violência"
-   ]
-  },
-  {
-   "id": "camara-legislativa-do-df-derruba-29-vetos-do-executivo-a-projetos-de-autoria-parlamentar",
-   "titulo": "Câmara Legislativa do DF derruba 29 vetos do Executivo a projetos de autoria parlamentar",
-   "resumo": "A Câmara Legislativa do Distrito Federal (CLDF) derrubou, na noite desta terça-feira (8), 29 vetos do Executivo a projetos de lei aprovados anteriormente pelos deputados distritais e pela Comissão Parlamentar de Inquérito (CPI) do Rio...",
-   "corpo_html": "A Câmara Legislativa do Distrito Federal (CLDF) derrubou, na noite desta terça-feira (8), 29 vetos do Executivo a projetos de lei aprovados anteriormente pelos deputados distritais e pela Comissão Parlamentar de Inquérito (CPI) do Rio Melchior. A decisão representa uma reação do Legislativo às restrições impostas pelo governo a propostas que já haviam passado pela […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/09/camara-legislativa-do-df-derruba-29-vetos-do-executivo-a-projetos-de-autoria-parlamentar/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-09T19:49:13+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/09/camara-legislativa-do-df-derruba-29-vetos-do-executivo-a-projetos-de-autoria-parlamentar/",
-   "tags": [
-    "distrito federal"
-   ]
-  },
-  {
    "id": "papai-noel-dos-correios-visita-criancas-em-tratamento-no-inca",
    "titulo": "Papai Noel dos Correios visita crianças em tratamento no Inca",
    "resumo": "O Natal deste ano vai ser mais especial para um grupo de crianças no Rio de Janeiro. Nesta quarta-feira (9), pequenos pacientes do Instituto Nacional de Câncer (Inca) receberam o Papai Noel dos Correios. A visita ocorreu na unidade...",
@@ -395,7 +818,7 @@ window.GM_DADOS = {
    "id": "pacto-contra-feminicidio-reduz-prazo-de-analise-de-medidas-protetivas",
    "titulo": "Pacto contra feminicídio reduz prazo de análise de medidas protetivas",
    "resumo": "O tempo médio para analisar medidas protetivas de urgência da Lei Maria da Penha caiu de 16 dias para 48 horas no Brasil entre fevereiro e dezembro deste ano. Entre janeiro e outubro de 2026, o Poder Judiciário concedeu 588.712 medidas,...",
-   "corpo_html": "<p><strong>O tempo médio para analisar medidas protetivas de urgência da Lei Maria da Penha caiu de 16 dias para 48 horas no Brasil entre fevereiro e dezembro deste ano.</strong></p>\n\n<p>Entre janeiro e outubro de 2026, o Poder Judiciário concedeu 588.712 medidas, uma média de 1.962 por dia, o que corresponde a 82 por hora, no país.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-02/pacto-contra-o-feminicidio-busca-colocar-leis-em-pratica-diz-lula\" target=\"_blank\" rel=\"noopener nofollow\">Pacto contra o feminicídio busca colocar leis em prática, diz Lula.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-02/tres-poderes-lancam-pacto-para-enfrentamento-ao-feminicidio-no-brasil\" target=\"_blank\" rel=\"noopener nofollow\">Três Poderes lançam pacto para enfrentamento ao feminicídio no Brasil.</a></li></ul><strong>Os dados fazem parte do balanço dos 300 dias do Pacto Nacional Brasil entre os Três Poderes para Enfrentamento do Feminicídio</strong>, apresentado nesta quarta-feira (9), em Brasília. <a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-02/tres-poderes-lancam-pacto-para-enfrentamento-ao-feminicidio-no-brasil\" target=\"_blank\" rel=\"noopener nofollow\">Firmado em fevereiro deste ano</a>, o acordo uniu o Executivo, o Legislativo e o Judiciário para destravar a burocracia e integrar a rede de atendimento às vítimas com o objetivo de salvar as vidas de mulheres.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da Agência Brasil no WhatsApp</a></p>\n\nCeleridade\n\n<p>Ao comentar a celeridade das análises, o presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, explicou que, até 30 de novembro, 87% das decisões do Poder Judiciário foram tomadas no mesmo dia, resultado da união de esforços dos tribunais de justiça das 27 unidades da federação.</p>\n\n<blockquote>\n<p>“Não se trata de um simples dado, porque medida protetiva de urgência significa acompanhamento da vítima pelo Estado, por meio de serviços como Patrulha Maria da Penha, acesso a outras medidas como afastamento do agressor do lar, atendimento psicossocial a mulheres e seus filhos e todo o suporte, incluindo pensão alimentícia, entre outros direitos”, enumerou Fachin.</p>\n</blockquote>\n\n<p>Representando o presidente Luiz Inácio Lula da Silva na cerimônia, o vice-presidente da República, Geraldo Alckmin, recordou que a média de assassinatos de mulheres por razões de gênero no Brasil, em 2025, equivale a quatro mortes por dia ou uma morte a cada seis horas.</p>\n\n<p><strong>Geraldo Alckmin destacou que a celeridade das ações faz a diferença entre a vida e a morte dessas mulheres.</strong></p>\n\n<blockquote>\n<p>“A luta em defesa das mulheres não pode ser só delas: é responsabilidade de toda a sociedade, principalmente de todos os homens. Trata-se de um tema urgente para debater nas escolas, universidades, empresas, nos ambientes institucionais, para conversas entre amigos depois do futebol, nos bares e em todos os espaços possíveis”, disse o vice-presidente.</p>\n</blockquote>\n\n<p>Anunciado para comandar o futuro Ministério da Segurança Pública no quarto mandato do presidente Lula (2027-2030), Alckmin reforçou que, para acabar com o ciclo de violência, a sociedade precisa evoluir para uma convivência baseada no respeito e no diálogo.</p>\n\n<p>“Não basta não ser um agressor, é preciso lutar para que não haja mais agressores. Isso exige conscientização de jovens e adultos, educação dos meninos.”</p>\n\nVítimas reais e representatividade\n\n<p><strong>O evento no Palácio do Planalto contou com a presença de mulheres vítimas de violência doméstica e familiar, como Juliana Garcia dos Santos, que foi agredida com 60 socos pelo então namorado em um elevador de Natal, em julho de 2025. </strong></p>\n\n<p>Ela estava ao lado da estudante de 21 anos Ana Clara Antero de Oliveira, que teve as mãos decepadas pelo cunhado, a mando do então namorado, Ronivaldo Rocha dos Santos, em maio deste ano, em Quixeramobim (CE). </p>\n\n<p><strong>A primeira-dama, Janja Lula da Silva, homenageou nominalmente diversas mulheres mortas pela violência de gênero em diferentes cidades brasileiras. </strong></p>\n\n<p>Ela também defendeu a criação de uma secretaria específica de proteção à vida das mulheres dentro do novo Ministério da Segurança Pública. O objetivo seria integrar os estados e os municípios para combater a violência contra as mulheres e meninas, da mesma forma que está previsto o combate ao crime organizado. </p>\n\n<p>“Os estados e municípios precisam trabalhar de forma homogênea para garantir a vida das mulheres. Precisam trabalhar juntos para que as medidas de conscientização e proteção sejam efetivadas.”</p>\n\n<p>Janja relacionou a segurança das mulheres ao fortalecimento da democracia, lembrando o peso do eleitorado feminino nas eleições de 2022 e 2026 e cobrou a indicação de mulheres para a Suprema Corte do país.</p>\n\n<blockquote>\n<p>\"Para seguirmos defendendo a nossa democracia e tudo aquilo no que acreditamos para nós e nossos filhos, precisamos estar vivas. Vivas para ocupar lugares de decisão e poder, inclusive ocuparmos cadeiras do Supremo Tribunal Federal\", defendeu Janja.</p>\n</blockquote>\n\n<!-- scald=482430:cheio_8colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=482430 -->\n<!--copyright=482430-->Cerimônia marcou os 300 dias do Pacto Brasil entre os Três Poderes para o Enfrentamento ao Feminicídio. Foto: <strong>Marcelo Camargo/Agência Brasil</strong><!--END copyright=482430-->\n\nRedução de feminicídios\n\n<p><strong>O balanço também chamou a atenção para a redução do número de feminicídios em 38,2% nas cidades de médio porte e em 24,4% nas de pequeno porte,</strong> após a realização da Operação Mulher Segura, coordenada pelo Ministério da Justiça e Segurança Pública em integração com os estados e o Distrito Federal.</p>\n\n<p>A ação nacional alcançou 4.253 municípios. Em relação ao combate à impunidade, a repressão à violência resultou em 6.816 prisões de agressores.</p>\n\nLegislativo\n\n<p><strong>No campo legislativo, a apresentação dos resultados alcançados pelo pacto destacou a aprovação de 21 leis nos últimos 300 dias.</strong></p>\n\n<p>Entre as mudanças legais, a coordenadora do Comitê Interinstitucional do Pacto Brasil de Enfrentamento ao Feminicídio, Maria Helena Guarezi, listou as principais:</p>\n\n<ul>\n\t<li>o feminicídio passou a ser formalmente tipificado na Lei Maria da Penha como violência doméstica e familiar contra a mulher e foi incluído no rol dos crimes hediondos;</li>\n\t<li>ampliação do prazo legal para o registro de queixas de violência doméstica, que dobrou de seis para 12 meses, garantindo mais tempo para que as vítimas busquem amparo institucional;</li>\n\t<li>o monitoramento eletrônico de agressores de mulheres no contexto doméstico e familiar como política permanente de enfrentamento à violência contra a mulher, incluindo compra e manutenção dos dispositivos.</li>\n</ul>\n\n<p>“Era preciso que vocês, que têm caneta, que detêm o poder de decidir, assumissem o compromisso de colocarem a estrutura do Estado brasileiro a serviço dessa causa com prioridade”, destacou Maria Helena. </p>\n\n<p>No âmbito global, o governo do Brasil comemorou a inclusão do feminicídio na Classificação Internacional de Doenças (CID) da Organização Mundial da Saúde (OMS), fruto de proposta brasileira protocolada em março de 2026.</p>\n\n<p>Ainda mereceu destaque o <a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-10/inss-pagara-beneficio-mulheres-afastadas-por-violencia-domestica\" target=\"_blank\" rel=\"noopener nofollow\">parecer vinculante da Advocacia-Geral da União (AGU) assinado em outubro</a> deste ano que assegura renda e vínculo empregatício a mulheres vítimas de violência doméstica e familiar afastadas do trabalho por medida protetiva com base na Lei Maria da Penha..</p>\n\nCombate digital\n\n<p>O balanço também chamou a atenção para a necessidade de coibir a misoginia na internet. O vice-presidente Geraldo Alckmin ressaltou que as plataformas digitais precisam ser responsabilizadas e citou o lançamento do ECA digital (Lei nº 15.211/2025) para ampliar a proteção de meninas e mulheres no ambiente virtual.</p>\n\n<p>“Em todas as instâncias, a violência de gênero não pode e não deve ser tolerada. Há ainda um grupo de homens que se recusa a entender o óbvio. As mulheres são protagonistas de suas histórias e donas de seus destinos. Ocupam cada vez mais espaço de poder, por competência e merecimento.”</p>\n\n<p>Maria Helena Guarezi também citou o Decreto nº 12.976/2026 para remoção de conteúdo íntimo não autorizado pelas plataformas digitais em até duas horas após a notificação judicial. As empresas de tecnologia devem impedir que o mesmo material volte a circular.</p>\n\nJudiciário\n\n<p>O presidente do STF ressaltou que o Judiciário tem apostado na integração de sistemas para garantir que as decisões sejam cumpridas. Entre as ferramentas está o programa Aliança Lilás, que conecta a Justiça à segurança pública para emitir alertas em caso de descumprimento de ordens judiciais.</p>\n\n<p>Também foi citada a digitalização do Formulário Nacional de Avaliação de Risco (Fonar), desenvolvido pelo Conselho Nacional de Justiça (CNJ) e pelo Conselho Nacional do Ministério Público (CNMP). O questionário tem o objetivo de identificar fatores de risco de a mulher vir a sofrer violência doméstica e familiar e a gravidade das situações.</p>\n\n<p>O instrumento resultou em um aumento de 90% de novas instalações de tornozeleiras eletrônicas em agressores de mulheres.</p>\n\nViolência interseccional\n\n<p><strong>Segundo dados do <a href=\"https://forumseguranca.org.br/publicacoes/anuario-brasileiro-de-seguranca-publica-2025/\" target=\"_blank\" rel=\"noopener nofollow\">Anuário Brasileiro de Segurança Pública de 2025</a>, 65% das vítimas de feminicídio são mulheres negras.</strong></p>\n\n<p>Fachin avalia que a vulnerabilidade também oprime mais as mulheres indígenas, ribeirinhas e do campo, pois enfrentam barreiras adicionais de distância e idioma, entre outras. “Olhar o problema de modo interseccional também é condição de eficácia de proteção.”</p>\n\n<p>Como resposta prática para superar esses obstáculos, o presidente do STF relembrou a inauguração, em agosto, de um ponto de inclusão digital na aldeia indígena Jaguari Porã, em Mato Grosso.  A iniciativa permite que mulheres indígenas em situação de violência solicitem medidas protetivas dentro do próprio território e com atendimento na língua Guarani Kaiowá.</p>\n\n<p>No encerramento, Fachin reforçou a importância da atuação cooperada entre os três poderes e da reeducação de homens. “Sabemos que uma transformação duradoura virá da educação, do respeito e do envolvimento de toda a sociedade e, especialmente, dos homens.”</p>",
+   "corpo_html": "<p><strong>O tempo médio para analisar medidas protetivas de urgência da Lei Maria da Penha caiu de 16 dias para 48 horas no Brasil entre fevereiro e dezembro deste ano.</strong></p>\n\n<p>Entre janeiro e outubro de 2026, o Poder Judiciário concedeu 588.712 medidas, uma média de 1.962 por dia, o que corresponde a 82 por hora, no país.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-02/pacto-contra-o-feminicidio-busca-colocar-leis-em-pratica-diz-lula\" target=\"_blank\" rel=\"noopener nofollow\">Pacto contra o feminicídio busca colocar leis em prática, diz Lula.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-02/tres-poderes-lancam-pacto-para-enfrentamento-ao-feminicidio-no-brasil\" target=\"_blank\" rel=\"noopener nofollow\">Três Poderes lançam pacto para enfrentamento ao feminicídio no Brasil.</a></li></ul><strong>Os dados fazem parte do balanço dos 300 dias do Pacto Nacional Brasil entre os Três Poderes para Enfrentamento do Feminicídio</strong>, apresentado nesta quarta-feira (9), em Brasília. <a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-02/tres-poderes-lancam-pacto-para-enfrentamento-ao-feminicidio-no-brasil\" target=\"_blank\" rel=\"noopener nofollow\">Firmado em fevereiro deste ano</a>, o acordo uniu o Executivo, o Legislativo e o Judiciário para destravar a burocracia e integrar a rede de atendimento às vítimas com o objetivo de salvar as vidas de mulheres.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da Agência Brasil no WhatsApp</a></p>\n\nCeleridade\n\n<p>Ao comentar a celeridade das análises, o presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, explicou que, até 30 de novembro, 87% das decisões do Poder Judiciário foram tomadas no mesmo dia, resultado da união de esforços dos tribunais de justiça das 27 unidades da federação.</p>\n\n<blockquote>\n<p>“Não se trata de um simples dado, porque medida protetiva de urgência significa acompanhamento da vítima pelo Estado, por meio de serviços como Patrulha Maria da Penha, acesso a outras medidas como afastamento do agressor do lar, atendimento psicossocial a mulheres e seus filhos e todo o suporte, incluindo pensão alimentícia, entre outros direitos”, enumerou Fachin.</p>\n</blockquote>\n\n<p>Representando o presidente Luiz Inácio Lula da Silva na cerimônia, o vice-presidente da República, Geraldo Alckmin, recordou que a média de assassinatos de mulheres por razões de gênero no Brasil, em 2025, equivale a quatro mortes por dia ou uma morte a cada seis horas.</p>\n\n<p><strong>Geraldo Alckmin destacou que a celeridade das ações faz a diferença entre a vida e a morte dessas mulheres.</strong></p>\n\n<blockquote>\n<p>“A luta em defesa das mulheres não pode ser só delas: é responsabilidade de toda a sociedade, principalmente de todos os homens. Trata-se de um tema urgente para debater nas escolas, universidades, empresas, nos ambientes institucionais, para conversas entre amigos depois do futebol, nos bares e em todos os espaços possíveis”, disse o vice-presidente.</p>\n</blockquote>\n\n<p>Anunciado para comandar o futuro Ministério da Segurança Pública no quarto mandato do presidente Lula (2027-2030), Alckmin reforçou que, para acabar com o ciclo de violência, a sociedade precisa evoluir para uma convivência baseada no respeito e no diálogo.</p>\n\n<p>“Não basta não ser um agressor, é preciso lutar para que não haja mais agressores. Isso exige conscientização de jovens e adultos, educação dos meninos.”</p>\n\nVítimas reais e representatividade\n\n<p><strong>O evento no Palácio do Planalto contou com a presença de mulheres vítimas de violência doméstica e familiar, como Juliana Garcia dos Santos, que foi agredida com 60 socos pelo então namorado em um elevador de Natal, em julho de 2025. </strong></p>\n\n<p>Ela estava ao lado da estudante de 21 anos Ana Clara Antero de Oliveira, que teve as mãos decepadas pelo cunhado, a mando do então namorado, Ronivaldo Rocha dos Santos, em maio deste ano, em Quixeramobim (CE). </p>\n\n<p><strong>A primeira-dama, Janja Lula da Silva, homenageou nominalmente diversas mulheres mortas pela violência de gênero em diferentes cidades brasileiras. </strong></p>\n\n<p>Ela também defendeu a criação de uma secretaria específica de proteção à vida das mulheres dentro do novo Ministério da Segurança Pública. O objetivo seria integrar os estados e os municípios para combater a violência contra as mulheres e meninas, da mesma forma que está previsto o combate ao crime organizado. </p>\n\n<p>“Os estados e municípios precisam trabalhar de forma homogênea para garantir a vida das mulheres. Precisam trabalhar juntos para que as medidas de conscientização e proteção sejam efetivadas.”</p>\n\n<p>Janja relacionou a segurança das mulheres ao fortalecimento da democracia, lembrando o peso do eleitorado feminino nas eleições de 2022 e 2026 e cobrou a indicação de mulheres para a Suprema Corte do país.</p>\n\n<blockquote>\n<p>\"Para seguirmos defendendo a nossa democracia e tudo aquilo no que acreditamos para nós e nossos filhos, precisamos estar vivas. Vivas para ocupar lugares de decisão e poder, inclusive ocuparmos cadeiras do Supremo Tribunal Federal\", defendeu Janja.</p>\n</blockquote>\n\n<!-- scald=482430:cheio_8colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=482430 -->\n<!--copyright=482430-->Cerimônia marcou os 300 dias do Pacto Brasil entre os Três Poderes para o Enfrentamento ao Feminicídio. Foto: <strong>Marcelo Camargo/Agência Brasil</strong><!--END copyright=482430-->\n\nRedução de feminicídios\n\n<p><strong>O balanço também chamou a atenção para a redução do número de feminicídios em 38,2% nas cidades de médio porte e em 24,4% nas de pequeno porte,</strong> após a realização da Operação Mulher Segura, coordenada pelo Ministério da Justiça e Segurança Pública em integração com os estados e o Distrito Federal.</p>\n\n<p>A ação nacional alcançou 4.253 municípios. Em relação ao combate à impunidade, a repressão à violência resultou em 6.816 prisões de agressores.</p>\n\nLegislativo\n\n<p><strong>No campo legislativo, a apresentação dos resultados alcançados pelo pacto destacou a aprovação de 21 leis nos últimos 300 dias.</strong></p>\n\n<p>Entre as mudanças legais, a coordenadora do Comitê Interinstitucional do Pacto Brasil de Enfrentamento ao Feminicídio, Maria Helena Guarezi, listou as principais:</p>\n\n<ul>\n\t<li>o feminicídio passou a ser formalmente tipificado na Lei Maria da Penha como violência doméstica e familiar contra a mulher e foi incluído no rol dos crimes hediondos;</li>\n\t<li>ampliação do prazo legal para o registro de queixas de violência doméstica, que dobrou de seis para 12 meses, garantindo mais tempo para que as vítimas busquem amparo institucional;</li>\n\t<li>o monitoramento eletrônico de agressores de mulheres no contexto doméstico e familiar como política permanente de enfrentamento à violência contra a mulher, incluindo compra e manutenção dos dispositivos.</li>\n</ul>\n\n<p>“Era preciso que vocês, que têm caneta, que detêm o poder de decidir, assumissem o compromisso de colocarem a estrutura do Estado brasileiro a serviço dessa causa com prioridade”, destacou Maria Helena. </p>\n\n<p>No âmbito global, o governo do Brasil comemorou a inclusão do feminicídio na Classificação Internacional de Doenças (CID) da Organização Mundial da Saúde (OMS), fruto de proposta brasileira protocolada em março de 2026.</p>\n\n<p>Ainda mereceu destaque o <a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-10/inss-pagara-beneficio-mulheres-afastadas-por-violencia-domestica\" target=\"_blank\" rel=\"noopener nofollow\">parecer vinculante da Advocacia-Geral da União (AGU) assinado em outubro</a> deste ano que assegura renda e vínculo empregatício a mulheres vítimas de violência doméstica e familiar afastadas do trabalho por medida protetiva com base na Lei Maria da Penha..</p>\n\nCombate digital\n\n<p>O balanço destacou ainda a necessidade de coibir a misoginia na internet. O vice-presidente Geraldo Alckmin ressaltou que as plataformas digitais precisam ser responsabilizadas e citou o lançamento do ECA digital (Lei nº 15.211/2025) para ampliar a proteção de meninas e mulheres no ambiente virtual.</p>\n\n<p>“Em todas as instâncias, a violência de gênero não pode e não deve ser tolerada. Há ainda um grupo de homens que se recusa a entender o óbvio. As mulheres são protagonistas de suas histórias e donas de seus destinos. Ocupam cada vez mais espaço de poder, por competência e merecimento.”</p>\n\n<p>Maria Helena Guarezi também citou o Decreto nº 12.976/2026 para remoção de conteúdo íntimo não autorizado pelas plataformas digitais em até duas horas após a notificação judicial. As empresas de tecnologia devem impedir que o mesmo material volte a circular.</p>\n\nJudiciário\n\n<p>O presidente do STF ressaltou que o Judiciário tem apostado na integração de sistemas para garantir que as decisões sejam cumpridas. Entre as ferramentas está o programa Aliança Lilás, que conecta a Justiça à segurança pública para emitir alertas em caso de descumprimento de ordens judiciais.</p>\n\n<p>Também foi citada a digitalização do Formulário Nacional de Avaliação de Risco (Fonar), desenvolvido pelo Conselho Nacional de Justiça (CNJ) e pelo Conselho Nacional do Ministério Público (CNMP). O questionário tem o objetivo de identificar fatores de risco de a mulher vir a sofrer violência doméstica e familiar e a gravidade das situações.</p>\n\n<p>O instrumento resultou em um aumento de 90% de novas instalações de tornozeleiras eletrônicas em agressores de mulheres.</p>\n\nViolência interseccional\n\n<p><strong>Segundo dados do <a href=\"https://forumseguranca.org.br/publicacoes/anuario-brasileiro-de-seguranca-publica-2025/\" target=\"_blank\" rel=\"noopener nofollow\">Anuário Brasileiro de Segurança Pública de 2025</a>, 65% das vítimas de feminicídio são mulheres negras.</strong></p>\n\n<p>Fachin avalia que a vulnerabilidade também oprime mais as mulheres indígenas, ribeirinhas e do campo, pois enfrentam barreiras adicionais de distância e idioma, entre outras. “Olhar o problema de modo interseccional também é condição de eficácia de proteção.”</p>\n\n<p>Como resposta prática para superar esses obstáculos, o presidente do STF relembrou a inauguração, em agosto, de um ponto de inclusão digital na aldeia indígena Jaguari Porã, em Mato Grosso.  A iniciativa permite que mulheres indígenas em situação de violência solicitem medidas protetivas dentro do próprio território e com atendimento na língua Guarani Kaiowá.</p>\n\n<p>No encerramento, Fachin reforçou a importância da atuação cooperada entre os três poderes e da reeducação de homens. “Sabemos que uma transformação duradoura virá da educação, do respeito e do envolvimento de toda a sociedade e, especialmente, dos homens.”</p>",
    "imagem": "dados/imagens/pacto-contra-feminicidio-reduz-prazo-de-analise-de-medidas-protetivas.jpg",
    "autor": "Daniella Almeida - Repórter da Agência Brasil",
    "data_iso": "2026-12-09T16:12:00-03:00",
@@ -404,48 +827,8 @@ window.GM_DADOS = {
    "fonte_url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/pacto-contra-feminicidio-reduz-prazo-de-analise-de-medidas-protetivas",
    "tags": [
     "Pacto Nacional Brasil contra o Feminicídio",
-    "Feminicídio",
-    "Violência Contra a Mulher"
-   ]
-  },
-  {
-   "id": "trilhars-abre-inscricoes-para-projetos-de-educacao-climatica-com-ate-r-3-milhoes-em-recurs",
-   "titulo": "TrilhaRS abre inscrições para projetos de educação climática com até R$ 3 milhões em recursos",
-   "resumo": "Projetos que utilizam a educação como ferramenta para enfrentar os desafios climáticos no Rio Grande do Sul poderão receber recursos da segunda edição do programa TrilhaRS: Educação, Clima e Território. A iniciativa vai disponibilizar até...",
-   "corpo_html": "Projetos que utilizam a educação como ferramenta para enfrentar os desafios climáticos no Rio Grande do Sul poderão receber recursos da segunda edição do programa TrilhaRS: Educação, Clima e Território. A iniciativa vai disponibilizar até R$ 3 milhões em aportes para até 30 projetos. As inscrições estão abertas até a próxima terça-feira (15), pela plataforma […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/09/trilhars-abre-inscricoes-para-projetos-de-educacao-climatica-com-ate-r-3-milhoes-em-recursos/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-09T19:11:06+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/09/trilhars-abre-inscricoes-para-projetos-de-educacao-climatica-com-ate-r-3-milhoes-em-recursos/",
-   "tags": [
-    "Socioambiental",
-    "Benfeitoria",
-    "brde",
-    "clima e território",
-    "CoalizãoRS",
-    "comunidades preparadas"
-   ]
-  },
-  {
-   "id": "172-organizacoes-assinam-manifesto-pelo-retorno-de-marina-silva-ao-ministerio-do-meio-ambi",
-   "titulo": "Mais de 170 organizações assinam manifesto pelo retorno de Marina Silva ao Ministério do Meio Ambiente",
-   "resumo": "Organizações da sociedade civil lançaram um manifesto em defesa da volta de Marina Silva (Rede) ao Ministério do Meio Ambiente no quarto mandato do presidente Luiz Inácio Lula da Silva (PT). Articulado pelo Observatório do Clima e validado...",
-   "corpo_html": "Organizações da sociedade civil lançaram um manifesto em defesa da volta de Marina Silva (Rede) ao Ministério do Meio Ambiente no quarto mandato do presidente Luiz Inácio Lula da Silva (PT). Articulado pelo Observatório do Clima e validado pelas 172 organizações que compõem a rede, o documento reúne a assinatura individual de 120 organizações até […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/09/172-organizacoes-assinam-manifesto-pelo-retorno-de-marina-silva-ao-ministerio-do-meio-ambiente/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Pietra Alcântara",
-   "data_iso": "2026-12-09T19:04:49+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/09/172-organizacoes-assinam-manifesto-pelo-retorno-de-marina-silva-ao-ministerio-do-meio-ambiente/",
-   "tags": [
-    "amazônia",
-    "amazônida marina silva",
-    "autoridade nacional segurança climática",
-    "compromisso ambiental lula",
-    "compromisso internacional clima",
-    "cop30 conferência clima"
+    "feminicídio",
+    "violência contra a mulher"
    ]
   },
   {
@@ -464,54 +847,6 @@ window.GM_DADOS = {
     "Torcidas Organizadas",
     "Participação Social",
     "Futebol"
-   ]
-  },
-  {
-   "id": "mineracao-coloca-serra-do-cipo-sob-ameaca",
-   "titulo": "Mineração coloca Serra do Cipó sob ameaça",
-   "resumo": "A população de Santana do Pirapama, região central de Minas Gerais, ficou assustada ao saber da notícia de que uma mineradora estava invadindo, no fim do mês de novembro, as serras do município para iniciar um projeto de exploração...",
-   "corpo_html": "A população de Santana do Pirapama, região central de Minas Gerais, ficou assustada ao saber da notícia de que uma mineradora estava invadindo, no fim do mês de novembro, as serras do município para iniciar um projeto de exploração mineral.  O povo se mobilizou, ocupou a Câmara Municipal em audiência realizada no início de dezembro, […]\n<p><a href=\"https://www.brasildefato.com.br/colunista/movimento-pela-soberania-popular-na-mineracao/2026/12/09/mineracao-coloca-serra-do-cipo-sob-ameaca/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Movimento pela Soberania Popular na Mineração (MAM)",
-   "data_iso": "2026-12-09T18:53:45+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/colunista/movimento-pela-soberania-popular-na-mineracao/2026/12/09/mineracao-coloca-serra-do-cipo-sob-ameaca/",
-   "tags": []
-  },
-  {
-   "id": "grammy-latino-e-eleicao-cantora-urias-fala-sobre-o-premio-internacional-e-engajamento-poli",
-   "titulo": "Grammy latino e eleição: Cantora Urias fala sobre o prêmio internacional e engajamento político",
-   "resumo": "Com seu terceiro trabalho de estúdio, o álbum “Carranca”, a cantora Urias ganhou o Grammy Latino na categoria Melhor Álbum de Rock ou de Música Alternativa em Língua Portuguesa. Na criação da obra, a cantora retomou a sua própria história...",
-   "corpo_html": "Com seu terceiro trabalho de estúdio, o álbum “Carranca”, a cantora Urias ganhou o Grammy Latino na categoria Melhor Álbum de Rock ou de Música Alternativa em Língua Portuguesa. Na criação da obra, a cantora retomou a sua própria história para ter inspiração para cantar sobre fé e pertencimento. Em entrevista ao programa Conversa Bem […]\n<p><a href=\"https://www.brasildefato.com.br/podcast/bem-viver/2026/12/09/grammy-latino-e-eleicao-cantora-urias-fala-sobre-o-premio-internacional-e-engajamento-politico/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Conversa Bem Viver",
-   "data_iso": "2026-12-09T18:45:30+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/podcast/bem-viver/2026/12/09/grammy-latino-e-eleicao-cantora-urias-fala-sobre-o-premio-internacional-e-engajamento-politico/",
-   "tags": [
-    "9 FM",
-    "Águas de um Mar Azul",
-    "arte",
-    "Carranca",
-    "carreira artística",
-    "Clipe Musical"
-   ]
-  },
-  {
-   "id": "projeto-do-governo-do-df-nao-descarta-privatizacao-do-brb-e-acende-alerta-sobre-futuro-de-",
-   "titulo": "Projeto do Governo do DF não descarta privatização do BRB e acende alerta sobre futuro de trabalhadores",
-   "resumo": "O Governo do Distrito Federal (GDF) encaminhou à Câmara Legislativa (CLDF) dois projetos que autorizam a transferência do controle acionário do Banco de Brasília (BRB): o Projeto de Lei (PL) nº 2.551/2026, que autoriza a venda das ações do...",
-   "corpo_html": "O Governo do Distrito Federal (GDF) encaminhou à Câmara Legislativa (CLDF) dois projetos que autorizam a transferência do controle acionário do Banco de Brasília (BRB): o Projeto de Lei (PL) nº 2.551/2026, que autoriza a venda das ações do Distrito Federal na instituição, e uma Proposta de Emenda à Lei Orgânica (Pelo) nº 23/2026, que […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/09/projeto-do-governo-do-df-nao-descarta-privatizacao-do-brb-e-acende-alerta-sobre-futuro-de-trabalhadores/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Ana Gonçalves",
-   "data_iso": "2026-12-09T18:43:45+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/09/projeto-do-governo-do-df-nao-descarta-privatizacao-do-brb-e-acende-alerta-sobre-futuro-de-trabalhadores/",
-   "tags": [
-    "Brasília"
    ]
   },
   {
@@ -856,84 +1191,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "1855123",
-   "titulo": "Ataques desalojam quase 55 mil pessoas no norte de Moçambique",
-   "resumo": "Escritório da ONU para a Coordenação de Assuntos Humanitários destaca que mais da metade dos deslocados são crianças; resposta humanitária enfrenta falta de recursos, chuvas e surto de cólera.",
-   "corpo_html": "Escritório da ONU para a Coordenação de Assuntos Humanitários destaca que mais da metade dos deslocados são crianças; resposta humanitária enfrenta falta de recursos, chuvas e surto de cólera.",
-   "imagem": "dados/imagens/1855123.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-09T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855123",
-   "tags": []
-  },
-  {
-   "id": "1855125",
-   "titulo": "Ator Matt Damon se une à ONU para prover água a mais de 100 milhões de pessoas",
-   "resumo": "Astro de Hollywood compartilhou vivência na Zâmbia, onde viu de perto o impacto do acesso à água na vida de uma jovem estudante; Conferência das Nações Unidas em Abu Dhabi discute estratégias de financiamento, incluindo microfinanças, para...",
-   "corpo_html": "Astro de Hollywood compartilhou vivência na Zâmbia, onde viu de perto o impacto do acesso à água na vida de uma jovem estudante; Conferência das Nações Unidas em Abu Dhabi discute estratégias de financiamento, incluindo microfinanças, para ajudar famílias a se conectarem na rede hídrica.",
-   "imagem": "dados/imagens/1855125.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-09T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855125",
-   "tags": []
-  },
-  {
-   "id": "1855121",
-   "titulo": "Relatório destaca esforços de países lusófonos para conter avanço da malária",
-   "resumo": "Em 2025, doença fez 634 mil vítimas fatais, com cerca de 287 milhões de casos no mundo; OMS aponta países de língua portuguesa como exemplos de sucesso: Brasil registra o menor número de casos em quase 50 anos, Cabo Verde e Timor-Leste...",
-   "corpo_html": "Em 2025, doença fez 634 mil vítimas fatais, com cerca de 287 milhões de casos no mundo; OMS aponta países de língua portuguesa como exemplos de sucesso: Brasil registra o menor número de casos em quase 50 anos, Cabo Verde e Timor-Leste estão livres da doença e Moçambique avança na prevenção e na vacinação.",
-   "imagem": "dados/imagens/1855121.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-09T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855121",
-   "tags": []
-  },
-  {
-   "id": "1855113",
-   "titulo": "Unesco prepara diretrizes internacionais sobre inteligência artificial e juventude",
-   "resumo": "Em entrevista ao Podcast ONU News, vice-diretora da agência e responsável pela área de Ciências da Unesco, Denise Pires de Carvalho, contou que sessão extraordinária, em janeiro de 2027, avaliará proposta; brasileira, que assumiu posto em...",
-   "corpo_html": "Em entrevista ao Podcast ONU News, vice-diretora da agência e responsável pela área de Ciências da Unesco, Denise Pires de Carvalho, contou que sessão extraordinária, em janeiro de 2027, avaliará proposta; brasileira, que assumiu posto em outubro, incentiva mais mulheres em carreiras como ciências, matemática, engenharia e tecnologia.",
-   "imagem": "dados/imagens/1855113.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-09T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855113",
-   "tags": []
-  },
-  {
-   "id": "1855118",
-   "titulo": "ONU afirma que para vencer crime organizado é preciso acabar com corrupção",
-   "resumo": "Dia Internacional contra a Corrupção deste ano foca em combate a atos corruptos que favorecem redes criminosas; campanha estimula rastreamento de fluxos financeiros ilícitos, intervenções antecipadas e fechamento de brechas legais.",
-   "corpo_html": "Dia Internacional contra a Corrupção deste ano foca em combate a atos corruptos que favorecem redes criminosas; campanha estimula rastreamento de fluxos financeiros ilícitos, intervenções antecipadas e fechamento de brechas legais.",
-   "imagem": "dados/imagens/1855118.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-09T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855118",
-   "tags": []
-  },
-  {
-   "id": "1855111",
-   "titulo": "OMS apoia unidades de isolamento e combate ao ebola em prisões da RD Congo",
-   "resumo": "Estrutura de quatro leitos construída pela agência da ONU com a missão de paz da reforça a prevenção em cadeias superlotadas; autoridades tentam conter surto causado pelo vírus bundibugyo no nordeste da nação africana.",
-   "corpo_html": "Estrutura de quatro leitos construída pela agência da ONU com a missão de paz da reforça a prevenção em cadeias superlotadas; autoridades tentam conter surto causado pelo vírus bundibugyo no nordeste da nação africana.",
-   "imagem": "dados/imagens/1855111.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-09T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855111",
-   "tags": []
-  },
-  {
    "id": "natal-alvorada-palacio-tera-agenda-musical-gratuita-aberta-ao-publico",
    "titulo": "Natal Alvorada: palácio terá agenda musical gratuita aberta ao público",
    "resumo": "A partir do dia 12 de dezembro, o Palácio do Alvorada abrirá as portas para a população com uma programação musical gratuita a céu aberto. O projeto Natal Alvorada ocorre até o dia 5 de janeiro e prevê apresentações de artistas da região,...",
@@ -966,24 +1223,6 @@ window.GM_DADOS = {
     "infância e juventude",
     "política",
     "racismo"
-   ]
-  },
-  {
-   "id": "copom-deve-manter-selic-em-1375-na-ultima-reuniao-do-ano",
-   "titulo": "Copom deve manter Selic em 13,75% na última reunião do ano",
-   "resumo": "Em meio à alta do dólar e às incertezas econômicas, o Comitê de Política Monetária (Copom) do Banco Central (BC) faz nesta quarta-feira (9) a última reunião do ano. Mesmo com a alta recente do dólar, analistas de mercado acreditam na sexta...",
-   "corpo_html": "<p>Em meio à alta do dólar e às incertezas econômicas,  o Comitê de Política Monetária (Copom) do Banco Central (BC) faz nesta quarta-feira (9) a última reunião do ano. Mesmo com a alta recente do dólar, analistas de mercado acreditam na sexta redução seguida de juros.</p>\n\n<p><strong>Atualmente em 13,75% ao ano, a Taxa Selic (juros básicos da economia) deve ser mantida, segundo o <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-eleva-previsao-da-inflacao-para-518-em-2026\" target=\"_blank\" rel=\"noopener nofollow\">boletim Focus</a>, pesquisa semanal do BC com instituições financeiras </strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/ata-do-copom-indica-que-desaceleracao-da-economia-nao-conteve-inflacao\" target=\"_blank\" rel=\"noopener nofollow\">Ata do Copom indica que desaceleração da economia não conteve inflação.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-eleva-previsao-da-inflacao-para-518-em-2026\" target=\"_blank\" rel=\"noopener nofollow\">Mercado eleva previsão da inflação para 5,18% em 2026.</a></li></ul>A taxa ficou em 15%, no maior nível em quase 20 anos, de junho de 2025 a março deste ano. Na reunião de novembro, a Selic permaneceu em 13,75% ao ano, após cinco cortes seguidos.</p>\n\n<p><strong>A decisão será anunciada no início da noite desta quarta</strong>. O Copom estará desfalcado porque o mandato dos ex-diretores de Organização do Sistema Financeiro, Renato Gomes, e de Política Econômica, Diego Guillen, expirou no fim de 2025. O presidente Luiz Inácio Lula da Silva até agora não encaminhou as indicações dos substitutos ao Congresso Nacional.</p>\n\n<p><strong>Na <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/ata-do-copom-indica-que-desaceleracao-da-economia-nao-conteve-inflacao\" target=\"_blank\" rel=\"noopener nofollow\">ata da reunião</a> de novembro, o Copom reafirmou a cautela com a condução da política monetária em meio à pressão por demanda sobre a inflação.</strong> O documento apontou avanço das projeções de inflação e maior incerteza econômica.</p>\n\n<p>Além da instabilidade no câmbio, a inflação sofre com a pressão do petróleo e do aumento dos gastos públicos sobre os preços. Outro fator é o El Niño, que deve pressionar o preço dos alimentos nos próximos meses.</p>\n\nInflação\n\n<p><strong>Apesar de um repique em setembro, a inflação recuou em outubro e novembro. No mês passado, a prévia da inflação oficial pelo Índice Nacional de Preços ao Consumidor Amplo-15 (IPCA-15) caiu pela metade: <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/ipca-15-teve-alta-de-022-em-novembro\" target=\"_blank\" rel=\"noopener nofollow\">ficou em 0,22%</a>.</strong></p>\n\n<p>No acumulado de 12 meses, a prévia, no entanto, subiu de 4,62% para 4,64%, acima do teto da meta de inflação. O Instituto Brasileiro de Geografia e Estatística (IBGE) só divulgará o IPCA cheio de novembro no próximo dia 11.</p>\n\n<p><strong>Segundo o último boletim Focus, a estimativa de inflação para 2026 subiu de 5,17% para 5,18%, por causa do conflito no Oriente Médio e da alta recente do dólar. </strong>Isso representa inflação acima do teto da meta contínua estabelecida pelo Conselho Monetário Nacional (CMN). Oficialmente, a meta está em 3%, podendo chegar a 4,5% por causa do intervalo de tolerância de 1,5 ponto.</p>\n\n<p><a href=\"http://https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da Agência Brasil no WhatsApp</a></p>\n\nTaxa Selic\n\n<p><strong>A taxa básica de juros é usada nas negociações de títulos públicos emitidos pelo Tesouro Nacional no Sistema Especial de Liquidação e Custódia (Selic) e serve de referência para as demais taxas da economia</strong>. Ela é o principal instrumento do Banco Central para manter a inflação sob controle. O BC atua diariamente por meio de operações de mercado aberto – comprando e vendendo títulos públicos federais – para manter a taxa de juros próxima do valor definido na reunião.</p>\n\n<p>Quando o Copom aumenta a taxa básica de juros, pretende conter a demanda aquecida, e isso causa reflexos nos preços porque os juros mais altos encarecem o crédito e estimulam a poupança. Desse modo, taxas mais altas também podem dificultar a expansão da economia. Mas, além da Selic, os bancos consideram outros fatores na hora de definir os juros cobrados dos consumidores, como risco de inadimplência, lucro e despesas administrativas.</p>\n\n<p><strong>Ao reduzir a Selic, a tendência é de que o crédito fique mais barato, com incentivo à produção e ao consumo, reduzindo o controle da inflação e estimulando a atividade econômica.</strong></p>\n\n<p>O Copom reúne-se a cada 45 dias. No primeiro dia do encontro, são feitas apresentações técnicas sobre a evolução e as perspectivas das economias brasileira e mundial e o comportamento do mercado financeiro. No segundo dia, os membros do Copom, formado pela diretoria do BC, analisam as possibilidades e definem a Selic.</p>\n\nMeta contínua\n\n<p>Pelo novo <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2024-06/cmn-define-centro-da-meta-continua-de-inflacao-em-3\" target=\"_blank\" rel=\"noopener nofollow\">sistema de meta contínua</a> em vigor desde janeiro de 2025, a meta de inflação que deve ser perseguida pelo BC, definida pelo Conselho Monetário Nacional, é de 3%, com intervalo de tolerância de 1,5 ponto percentual para cima ou para baixo. Ou seja, o limite inferior é 1,5% e o superior é 4,5%.</p>\n\n<p>Nesse sistema, a meta passa ser apurada mês a mês, considerando a inflação acumulada em 12 meses. Em dezembro de 2026, a inflação desde janeiro do mesmo ano é comparada com a meta e o intervalo de tolerância. Em janeiro de 2027, o procedimento se repete, com apuração a partir de fevereiro de 2026. Dessa forma, a verificação se desloca ao longo do tempo, não ficando mais restrita ao índice fechado de dezembro de cada ano.</p>\n\n<p><strong>No último <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/bc-reduz-projecao-de-crescimento-da-economia-para-18\" target=\"_blank\" rel=\"noopener nofollow\">Relatório de Política Monetária</a>, divulgado no fim de setembro pelo Banco Central, a autoridade monetária manteve em 5,2% a previsão para o IPCA em 2026</strong>, <strong>mas a estimativa pode ser revista caso a alta do dólar persista</strong>. A próxima edição do documento, que substituiu o Relatório de Inflação, será divulgada no fim de dezembro.</p>",
-   "imagem": "dados/imagens/copom-deve-manter-selic-em-1375-na-ultima-reuniao-do-ano.jpg",
-   "autor": "Wellton Máximo - Repórter da Agência Brasil",
-   "data_iso": "2026-12-09T07:48:00-03:00",
-   "editoria": "Economia",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-deve-manter-selic-em-1375-na-ultima-reuniao-do-ano",
-   "tags": [
-    "Copom",
-    "Taxa Básica de Juros",
-    "Selic",
-    "banco central"
    ]
   },
   {
@@ -1091,39 +1330,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "governo-conclui-portal-unico-para-simplificar-comercio-exterior",
-   "titulo": "Governo conclui Portal Único para simplificar comércio exterior",
-   "resumo": "Após 12 anos de implementação, o governo federal realizou nesta terça-feira (8), em Brasília, a entrega oficial do Portal Único de Comércio Exterior, plataforma digital criada para simplificar os procedimentos de importação e exportação no...",
-   "corpo_html": "<p><strong>Após 12 anos de implementação, o governo federal realizou nesta terça-feira (8), em Brasília, a entrega oficial do Portal Único de Comércio Exterior, plataforma digital criada para simplificar os procedimentos de importação e exportação no Brasil. </strong></p>\n\n<p>A ferramenta integra sistemas e informações de 18 órgãos públicos, com o objetivo de reduzir a burocracia, diminuir custos e agilizar operações comerciais.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/brasil-simplifica-exportacao-de-cosmeticos-para-america-latina\" target=\"_blank\" rel=\"noopener nofollow\">Brasil simplifica exportação de cosméticos para América Latina.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-08/durigan-defende-que-brasil-deve-ampliar-comercio-exterior\" target=\"_blank\" rel=\"noopener nofollow\">Durigan defende que Brasil deve ampliar comércio exterior.</a></li></ul>Coordenada pelo Ministério do Desenvolvimento, Indústria, Comércio e Serviços (Mdic) e pela Receita Federal, a iniciativa é resultado de uma parceria com a Confederação Nacional da Indústria (CNI) e o setor privado. Segundo o governo, a modernização deve proporcionar uma economia estimada em R$ 40 bilhões por ano.</p>\n\n<p>A cerimônia contou com a participação do vice-presidente da República, Geraldo Alckmin, do ministro do Desenvolvimento, Indústria, Comércio e Serviços, Márcio Elias Rosa, e do ministro da Agricultura, André de Paula, além de representantes de instituições parceiras.</p>\n\nMenos burocracia\n\n<p>O <a href=\"https://portalunico.siscomex.gov.br/portal/\" target=\"_blank\" rel=\"noopener nofollow\">Portal Único reúne, em um ambiente digital</a>, procedimentos antes realizados em diferentes sistemas e órgãos públicos. A proposta é evitar a repetição de informações, reduzir documentos e tornar mais rápido o processo de liberação de mercadorias.</p>\n\n<p>Entre os resultados alcançados, o governo destaca:</p>\n\n<ul>\n\t<li>Queda no prazo médio de importação de 17 para 6,8 dias;</li>\n\t<li>Queda no prazo médio de exportação de 13 para 4,5 dias;</li>\n\t<li>Redução de 75% no volume mensal de licenças e autorizações;</li>\n\t<li>Diminuição de 70% dos documentos exigidos;</li>\n\t<li>Redução de 60% dos campos de preenchimento;</li>\n\t<li>Queda de 80% no tempo de liberação do Controle de Carga e Trânsito (CCT) Aéreo.</li>\n</ul>\n\n<p>No Instituto Nacional de Metrologia, Qualidade e Tecnologia (Inmetro), a aprovação de licenças caiu de 11 para quatro dias. No transporte aéreo, a liberação de cargas passou de quatro dias para um. Na Agência Nacional de Vigilância Sanitária (Anvisa), acabou o prazo de 48 horas de espera entre o pagamento da taxa e o início da análise.</p>\n\nAmbiente de negócios\n\n<p>Durante a cerimônia, Alckmin ressaltou a importância de eliminar exigências desnecessárias para melhorar o ambiente de negócios.</p>\n\n<blockquote>\n<p>“É fácil criar exigência, mas tirar exigência sem tirar o mérito, é persistência e política pública, é extremamente necessário. Temos que ter um esforço permanente de desburocratizar e reduzir custos”, afirmou o vice-presidente.</p>\n</blockquote>\n\nExpectativas\n\n<p><strong>Segundo o Mdic, a expectativa é reduzir para cinco dias o prazo médio das importações ao longo de 2027.</strong></p>\n\n<p>Cada dia a menos tem peso na economia. O Mdic estima que um dia a mais de espera custa cerca de R$ 28,7 bilhões por ano ao comércio exterior brasileiro. Dados do ministério mostram que, em 2025, o país tinha 60.115 empresas importadoras e 29.818 exportadoras.</p>\n\nImplementação gradual\n\n<p>O programa foi lançado em abril de 2014 e passou por diferentes etapas de implementação. As operações de exportação começaram a migrar para a plataforma em 2017, com conclusão em 2018. A integração dos procedimentos de importação iniciou-se em 2018 e foi concluída em 2026, após uma revisão mais ampla dos processos e sistemas.</p>\n\n<p>Para o ministro Márcio Elias Rosa, a entrega representa um avanço na modernização econômica do país.</p>\n\n<blockquote>\n<p>“O Brasil se moderniza. A plataforma facilita o comércio. Demoramos para chegar neste momento, mas o mais valioso é que nós chegamos”, declarou.</p>\n</blockquote>\n\n<p>O ministro também destacou os resultados do comércio exterior brasileiro em 2026, com recordes na corrente de comércio, no superávit e nas exportações.</p>\n\nMais competitividade\n\n<p>Márcio Elias Rosa relacionou os avanços à ampliação dos acordos comerciais firmados pelo Brasil. Segundo ele, o acordo entre Mercosul e União Europeia já representa crescimento de 28,7% nas exportações brasileiras, enquanto o acordo com Singapura, em vigor desde agosto, contribuiu para uma alta de 10,4%.</p>\n\n<p>O ministro destacou ainda que a parcela do comércio brasileiro coberta por preferências tarifárias passou de aproximadamente 12% para 31%.</p>\n\n<p>Alckmin também ressaltou a importância de ampliar o acesso da indústria nacional aos mercados internacionais. Segundo ele, a exportação é fundamental para setores como o aeronáutico, que depende da presença em mercados estrangeiros para sustentar sua produção.</p>\n\n<p>A expectativa do governo é que a integração dos sistemas, a redução de exigências administrativas e a maior previsibilidade das operações tornem o Brasil mais competitivo no comércio internacional, facilitando a atuação de empresas exportadoras e importadoras.</p>",
-   "imagem": "dados/imagens/governo-conclui-portal-unico-para-simplificar-comercio-exterior.jpg",
-   "autor": "Wellton Máximo – Repórter da Agência Brasil",
-   "data_iso": "2026-12-08T20:56:00-03:00",
-   "editoria": "Economia",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-conclui-portal-unico-para-simplificar-comercio-exterior",
-   "tags": [
-    "Comércio Exterior",
-    "Portal Único de Comércio Exterior",
-    "MDIC"
-   ]
-  },
-  {
-   "id": "receita-federal-apreende-r-40-milhoes-em-perfumes-falsificados-no-rio",
-   "titulo": "Receita Federal apreende R$ 40 milhões em perfumes falsificados no Rio",
-   "resumo": "A Receita Federal apreendeu nesta terça-feira (8), no Porto do Rio de Janeiro, uma carga de aproximadamente 285 mil perfumes falsificados da marca árabe Lattafa. A mercadoria estava acondicionada em três contêineres provenientes da China,...",
-   "corpo_html": "<p><strong>A Receita Federal apreendeu nesta terça-feira (8), no Porto do Rio de Janeiro, uma carga de aproximadamente 285 mil perfumes falsificados da marca árabe Lattafa. A mercadoria estava acondicionada em três contêineres provenientes da China, com peso estimado em 81 toneladas.</strong></p>\n\n<p>De acordo com a Receita, o valor da carga foi estimado em cerca de R$ 40 milhões. A inautenticidade dos produtos foi confirmada pelo representante da marca, que providenciará o respectivo laudo técnico.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/cigarro-apreendido-pela-receita-federal-vai-virar-fertilizante\" target=\"_blank\" rel=\"noopener nofollow\">Cigarros apreendidos pela Receita Federal vão virar fertilizante .</a></li></ul>\"A Receita Federal mantém atuação permanente no combate ao contrabando, ao descaminho, à pirataria e às demais práticas ilícitas que afetam a economia nacional. A apreensão contribui para a proteção da propriedade intelectual, da livre concorrência e dos consumidores, além de impedir a comercialização de produtos de origem irregular no mercado brasileiro\", disse a Receita. </p>",
-   "imagem": "dados/imagens/receita-federal-apreende-r-40-milhoes-em-perfumes-falsificados-no-rio.jpg",
-   "autor": "Douglas Corrêa - Repórter da Agência Brasil",
-   "data_iso": "2026-12-08T20:43:00-03:00",
-   "editoria": "Economia",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-federal-apreende-r-40-milhoes-em-perfumes-falsificados-no-rio",
-   "tags": [
-    "Rio de Janeiro",
-    "Receita Federal"
-   ]
-  },
-  {
    "id": "maioria-das-mulheres-ja-sofreu-assedio-ou-violencia-no-trabalho",
    "titulo": "Maioria das mulheres já sofreu assédio ou violência no trabalho",
    "resumo": "Mais da metade das brasileiras (55%) afirma já ter sofrido discriminação, constrangimento, violência ou assédio no trabalho pelo fato de ser mulher, e em metade dos casos (50%) o agressor não sofreu punição. Os dados são da pesquisa...",
@@ -1139,23 +1345,6 @@ window.GM_DADOS = {
     "Violência de Gênero",
     "Instituto Patrícia Galvão",
     "Instituto GMR"
-   ]
-  },
-  {
-   "id": "dolar-sobe-r-572-com-reacao-pacote-fiscal",
-   "titulo": "Dólar sobe a R$ 5,72 com reação ao pacote fiscal",
-   "resumo": "O dólar fechou em alta nesta terça-feira (8), cotado a R$ 5,7245, após superar R$ 5,80 durante o pregão. No mercado de ações, o Ibovespa recuou cerca de 0,7%, aos 167,7 mil pontos, no menor patamar desde 25 de novembro. O petróleo encerrou...",
-   "corpo_html": "<p><strong>O dólar fechou em alta nesta terça-feira (8), cotado a R$ 5,7245</strong>, após superar R$ 5,80 durante o pregão. No mercado de ações,<strong> o Ibovespa recuou cerca de 0,7%, aos 167,7 mil pontos</strong>, no menor patamar desde 25 de novembro. O petróleo encerrou em alta, com os preços sustentados pelas tensões no Oriente Médio e pela recuperação das importações chinesas.</p>\n\n<p>Os resultados refletem a reação dos investidores sobre a capacidade de aprovação do pacote fiscal e a contenção do avanço da dívida pública.</p>\n\nNúmeros do dia\n\n<ul>\n\t<li>Dólar comercial: R$ 5,724 (+0,53%);</li>\n\t<li>Ibovespa: 167.726,17 pontos (-0,68%);</li>\n\t<li>Petróleo Brent: US$ 90,75 (+0,96%);</li>\n\t<li>Petróleo WTI: US$ 82,29 (+0,86%);</li>\n\t<li>Índice DXY: 104,730 (+0,08%).</li>\n</ul>\n\nDólar\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-preve-fundo-para-investimentos-com-economia-de-recursos\" target=\"_blank\" rel=\"noopener nofollow\">Pacote fiscal prevê fundo para investimentos com economia de recursos.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-preve-aperto-em-limite-de-gastos-e-tributos-bancos\" target=\"_blank\" rel=\"noopener nofollow\">Pacote fiscal prevê aperto em limite de gastos e tributos a bancos.</a></li></ul>O dólar comercial encerrou a sessão com alta de 0,53%, cotado a R$ 5,724. A moeda estadunidense chegou a atingir R$ 5,801 durante a manhã, avanço de 1,89%, antes de reduzir os ganhos ao longo da tarde.</p>\n\n<p>A valorização ocorreu em meio à continuidade das preocupações do mercado com o pacote fiscal apresentado na segunda-feira (7). As propostas, que combinam contenção de despesas e aumento de receitas, têm impacto estimado em aproximadamente R$ 100 bilhões em 2027 e ainda dependem de aprovação do Congresso Nacional.</p>\n\n<p>Entre as principais medidas estão a limitação do crescimento real das despesas públicas a menos de 1,8% quando a dívida estiver em trajetória de alta, além de mecanismos para redução de gastos e mudanças na tributação de determinados setores, como bancos, agronegócio e big techs.</p>\n\n<p>Os investidores têm dúvidas sobre a implementação das medidas e a possibilidade de resistência no Congresso. Parte dos mecanismos de contenção de despesas depende de mudanças legislativas, incluindo uma Proposta de Emenda à Constituição (PEC).</p>\n\n<p>No acumulado do ano, o dólar passou a registrar valorização de 4,29% frente ao real. No exterior, o índice DXY, que mede o desempenho da moeda estadunidense diante de uma cesta de seis divisas fortes, avançava 0,08%, aos 104,730 pontos.</p>\n\n<p>Durante a manhã, o Banco Central brasileiro realizou dois leilões simultâneos de linha, com oferta total de US$ 2 bilhões. A operação consiste na venda de dólares com compromisso de recompra futura e integra as ações sazonais de fornecimento de liquidez ao mercado cambial no fim do ano.</p>\n\nBolsa brasileira\n\n<p>O Ibovespa fechou em queda de 0,68%, aos 167.726,17 pontos, no menor nível desde 25 de novembro. O índice permaneceu no campo negativo durante praticamente toda a sessão, refletindo as preocupações com o cenário fiscal brasileiro e a expectativa pelas decisões de juros no Brasil e nos Estados Unidos.</p>\n\n<p>A mínima do dia foi de 166.411,32 pontos. No fechamento, o giro financeiro da Bolsa somou R$ 28,3 bilhões.</p>\n\n<p>Entre os destaques positivos esteve o Banco do Brasil, cujas ações avançaram 7,45%, em meio às expectativas sobre um novo nome para a presidência da instituição.</p>\n\n<p>O desempenho dos papéis ajudou a reduzir as perdas do índice durante a tarde, mas não foi suficiente para reverter o resultado negativo.</p>\n\n<p>O mercado também acompanhou a perspectiva de juros elevados nas principais economias. Na quarta-feira (9), o Federal Reserve (Fed), banco central dos Estados Unidos, e o Comitê de Política Monetária (Copom) do Banco Central brasileiro anunciam suas decisões sobre as taxas de juros.</p>\n\n<p>Nos Estados Unidos, a expectativa era de elevação de 0,25 ponto percentual nos juros básicos, enquanto, no Brasil, a projeção era de manutenção da Selic em 13,75% ao ano.</p>\n\nPetróleo\n\n<p>Os contratos futuros de petróleo fecharam em alta nesta terça-feira, após oscilarem entre ganhos e perdas durante o pregão. A valorização foi impulsionada pelo aumento das tensões no Oriente Médio e pela recuperação das importações do produto pela China.</p>\n\n<p>O petróleo WTI, referência nos Estados Unidos, para janeiro avançou 0,86%, equivalente a US$ 0,70, e encerrou cotado a US$ 82,29 por barril.</p>\n\n<p>Referência nas negociações internacionais, o barril do Tipo Brent para fevereiro, subiu 0,96%, fechando a US$ 90,75.</p>\n\n<p>As importações chinesas de petróleo superaram 12 milhões de barris por dia em novembro, volume próximo ao registrado em fevereiro. O resultado reforçou as perspectivas de recuperação da demanda do país asiático, especialmente diante da necessidade de recomposição dos estoques e do aumento da atividade de refino.</p>\n\n<p>Outro fator acompanhado pelo mercado foi a intensificação das tensões no Estreito de Ormuz, rota estratégica para o transporte internacional de petróleo. Os ataques a embarcações e as ameaças à navegação elevaram as preocupações com possíveis interrupções no abastecimento.</p>\n\n<p>Apesar da valorização registrada na sessão, as perspectivas de recuperação da produção no Oriente Médio e de recomposição dos estoques globais continuam no radar dos investidores.</p>\n\n<p><em>* Com informações da Reuters</em></p>",
-   "imagem": "dados/imagens/dolar-sobe-r-572-com-reacao-pacote-fiscal.jpg",
-   "autor": "Wellton Máximo – Repórter da Agência Brasil*",
-   "data_iso": "2026-12-08T20:29:00-03:00",
-   "editoria": "Economia",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-r-572-com-reacao-pacote-fiscal",
-   "tags": [
-    "dólar",
-    "Ibovespa",
-    "Pacote fiscal"
    ]
   },
   {
@@ -1211,22 +1400,6 @@ window.GM_DADOS = {
     "crime organizado",
     "segurança pública",
     "Multimídia"
-   ]
-  },
-  {
-   "id": "inss-divulga-calendario-de-pagamentos-para-2027",
-   "titulo": "INSS divulga calendário de pagamentos para 2027",
-   "resumo": "Os cerca de 35 milhões de beneficiários do Instituto Nacional do Seguro Social (INSS) já podem conferir a data de pagamento das aposentadorias, dos auxílios e das pensões em 2027. A autarquia divulgou, nesta terça-feira (8), o calendário...",
-   "corpo_html": "<p><strong>Os cerca de 35 milhões de beneficiários do Instituto Nacional do Seguro Social (INSS) já podem conferir a data de pagamento das aposentadorias, dos auxílios e das pensões em 2027.</strong> A autarquia divulgou, nesta terça-feira (8), o calendário de depósitos para todo o próximo ano.</p>\n\n<p>Os depósitos seguirão a sequência de anos anteriores, com um calendário para quem recebe um salário mínimo e outro para quem ganha mais. Para cada categoria, as datas de pagamento serão determinadas pelo número final do cartão, sem considerar o dígito verificador (que vem depois do traço).</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/editora-globo-faz-demissoes-e-anuncia-encerramento-do-jornal-extra\" target=\"_blank\" rel=\"noopener nofollow\">Editora Globo faz demissões e anuncia encerramento do jornal Extra.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-do-df-propoe-federalizacao-ou-privatizacao-do-brb\" target=\"_blank\" rel=\"noopener nofollow\">Governo do DF propõe federalização ou privatização do BRB .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/recursos-esquecidos-em-bancos-chegam-r-63-bi-veja-como-resgatar\" target=\"_blank\" rel=\"noopener nofollow\">Recursos esquecidos em bancos chegam a R$ 6,3 bi; veja como resgatar.</a></li></ul><strong>A aposentadoria, a pensão ou o auxílio de janeiro serão depositados de 25 de janeiro a 5 de fevereiro para quem ganha um salário mínimo. </strong>Segurados com renda superior a esse valor receberão de 1º a 5 de fevereiro.</p>\n\nConsulta aos valores\n\n<p>Os segurados do INSS podem consultar o valor a receber do benefício por meio do aplicativo <a href=\"https://play.google.com/store/apps/details?id=br.gov.dataprev.meuinss&amp;amp;hl=pt_BR&amp;amp;pli=1\" target=\"_blank\" rel=\"noopener nofollow\">Meu INSS</a> ou pelo site <a href=\"https://meu.inss.gov.br/#/login\" target=\"_blank\" rel=\"noopener nofollow\">meu.inss.gov.br</a>.</p>\n\n<p>Também é possível verificar por telefone, ligando na central 135. O usuário deve ligar de segunda-feira a sábado das 7h às 22h, informando o número do Cadastro de Pessoas Físicas (CPF) e confirmando os dados cadastrais.</p>\n\n<p>Os reajustes do <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-01/salario-minimo-de-r-1621-comeca-valer-nesta-quinta\" target=\"_blank\" rel=\"noopener nofollow\">salário mínimo</a> e dos <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-01/teto-de-pensionista-e-aposentado-do-inss-sobe-para-r-847555-em-2026\" target=\"_blank\" rel=\"noopener nofollow\">benefícios acima do mínimo</a> entraram em vigor em janeiro. No entanto, o valor reajustado só será pago entre o fim de janeiro e o início de fevereiro, após a conclusão da folha de pagamentos do INSS.</p>\n\n<p>Confira o calendário de pagamento dos benefícios do INSS em 2027</p>\n\n<!-- scald=482390:cheio_8colunas -->\n            \n        \n    <!-- END scald=482390 -->\n<strong>Foto</strong> - <strong>INSS/Divulgação</strong><!--END copyright=482390-->",
-   "imagem": "dados/imagens/inss-divulga-calendario-de-pagamentos-para-2027.jpg",
-   "autor": "Wellton Máximo - Repórter da Agência Brasil",
-   "data_iso": "2026-12-08T19:30:00-03:00",
-   "editoria": "Economia",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inss-divulga-calendario-de-pagamentos-para-2027",
-   "tags": [
-    "INSS",
-    "aposentadoria"
    ]
   },
   {
@@ -1453,25 +1626,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "rio-homem-que-morreu-tentando-salvar-menino-em-tiroteio-e-enterrado",
-   "titulo": "Rio: homem que morreu tentando salvar menino em tiroteio é enterrado",
-   "resumo": "O menino Caio Miguel Duarte Pacheco, de 6 anos, baleado no Complexo do Lins, na zona norte do Rio de Janeiro, permanece internado em estado grave no Hospital Municipal Souza Aguiar. Ele foi atingido no abdômen dia 25 de novembro, durante...",
-   "corpo_html": "<p><strong>O menino Caio Miguel Duarte Pacheco, de 6 anos, baleado no Complexo do Lins, na zona norte do Rio de Janeiro, permanece internado em estado grave no Hospital Municipal Souza Aguiar. Ele foi atingido no abdômen dia 25 de novembro, durante uma Operação da Polícia Civil no local.</strong></p>\n\n<p><strong>O barbeiro Marcelo de Souza Ferreira, de 26 anos, atingido enquanto tentava resgatar e proteger Caio, foi enterrado nesta segunda-feira (7).</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/homens-atacam-ocupacao-de-mulheres-em-sp-e-agridem-integrantes\" target=\"_blank\" rel=\"noopener nofollow\">Homens atacam ocupação de mulheres em SP e agridem integrantes.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/operacoes-na-baixada-santista-deixaram-trauma-duradouro-diz-estudo\" target=\"_blank\" rel=\"noopener nofollow\">Operações na Baixada Santista deixaram trauma duradouro, diz estudo.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-11/ato-marca-um-ano-do-duplo-feminicidio-de-servidoras-no-cefet-rj\" target=\"_blank\" rel=\"noopener nofollow\">Ato marca um ano do duplo feminicídio de servidoras no Cefet-RJ.</a></li></ul>Familiares, amigos e moradores do Lins fizeram um ato de protesto em frente ao cemitério de Inhaúma, onde o corpo de Marcelo foi sepultado. Muitos vestiam camisetas com a foto da vítima, portavam balões brancos e cartazes. Eles questionavam a política de segurança fluminense, focada no confronto entre policiais e bandidos, que tem vitimado mais moradores de áreas periféricas.</p>\n\n<blockquote>\n<p>\"Até quando vamos assistir a trabalhadores, moradores e pessoas inocentes pagarem com a própria vida por operações que acontecem dentro das favelas? Não podemos normalizar que pessoas saiam de casa para trabalhar e não voltem\", desabafou uma familiar de Marcelo, que não quis se identificar. </p>\n</blockquote>\n\n<!-- scald=482371:medio_4colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=482371 -->\nMarcelo de Souza Ferreira ao lado da sua mãe Ludmila. Foto: <strong>ludmila_rodrigues_s/Instagram</strong><!--END copyright=482371--><br>\n\n<p><strong>Em nota, a Polícia Civil informou que atuava na região contra o roubos de veículo e cargas. Também buscava prender um criminoso responsável pela morte de um coronel da Polícia Militar, quando foi surpreendida. O bandido não foi localizado e ninguém foi preso na ação</strong>.</p>\n\n<p>A corporação informou que não houve confronto, mas que apreendeu todas as armas dos agentes e disse que investiga o ocorrido. A Polícia Civil não confirmou se haverá perícia e o prazo para a apuração dos fatos.</p>\n\n<p><strong>Na operação deste ano, além de Marcelo e Caio, foram atingidas uma grávida de 4 meses, tia do menino, Vitória Vivian de Almeida Fernandes, com um tiro no pé, além de uma idosa de 74 anos, Marisa Pinheiro. Ambas tiveram alta nos últimos dias.</strong></p>\n\n<p><strong>A família de Marcelo, que faleceu tentando salvar a vida de Caio, autorizou a doação de órgãos do jovem barbeiro</strong>, destacando que o trabalhador deve ser lembrado pelo gesto de amor e de solidariedade, pelo qual acabou alvejado e morto. O corpo foi aplaudido na saída do hospital.</p>\n\n<p>Nas redes sociais, amigos e familiares destacaram o gesto como uma forma de \"eternizar sua generosidade\". </p>\n\nCríticas à operação\n\n<p>A organização de direitos humanos Anistia Internacional criticou a ação policial e reforçou, em nota pública, que o estado do Rio \"precisa proteger vidas, garantir direitos e respeitar a dignidade de todas as pessoas\".</p>\n\n<blockquote>\n<p>\"O que aconteceu nesta quarta-feira (25 de novembro) não pode ser tratado como um efeito colateral inevitável\", criticou a organização.</p>\n</blockquote>\n\n<p>Para a entidade, o episódio revela que o direito à vida não é assegurado a moradores de áreas periféricas, majoritariamente, negros. \"Quando uma operação coloca em risco a vida de quem mora em uma comunidade, é preciso questionar que tipo de proteção está sendo oferecida e a quem\", reforçou.</p>\n\n<p>Por conta da alta letalidade policial no estado, o <a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-09/rio-mpf-vai-justica-cobrar-plano-de-reducao-da-letalidade-policial\" target=\"_blank\" rel=\"noopener nofollow\">Ministério Público Federal entrou com ação</a> na Justiça Federal, pedindo que os governos do Rio e federal apresentem um plano com medidas mensuráveis para reduzir os óbitos provocados por policiais. O estado registrou, em 2025, 4,6 mortes  desse tipo por 100 mil habitantes, acima da média nacional, de 3,1.</p><!-- scald=481515:cheio_8colunas -->\n            \n        \n    <!-- END scald=481515 -->\n<br>\n\n<p>Moradora do Lins, Ingrid Gonçalves também usou as redes sociais para desabafar: \"O morador de favela só quer uma chance para vencer na vida sem o governo, mas quando começa a conquistar suas coisas, tiram o seu direito de viver\".</p>\n\n<p>Em 2021, também no Lins, durante ação da Polícia Militar, a jovem modelo e designer de interior <a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-09/mae-de-kathlen-romeu-cobra-apoio-da-sociedade-no-tribunal-do-juri\" target=\"_blank\" rel=\"noopener nofollow\">Kathlen Romeu</a> foi baleada grávida, enquanto caminhava com a avó. Dois policiais militares serão julgados pelo crime em março de 2027. Os dois já foram condenados por fraudarem a cena do crime.</p>\n\n<p>*texto ampliado às 14h41 </p>",
-   "imagem": "dados/imagens/rio-homem-que-morreu-tentando-salvar-menino-em-tiroteio-e-enterrado.jpg",
-   "autor": "Isabela Vieira - Repórter da Agência Brasil",
-   "data_iso": "2026-12-08T14:27:00-03:00",
-   "editoria": "Geral",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/rio-homem-que-morreu-tentando-salvar-menino-em-tiroteio-e-enterrado",
-   "tags": [
-    "Rio de Janeiro",
-    "letalidade policial",
-    "Complexo do Lins",
-    "polícia civil",
-    "Anistia Internacional"
-   ]
-  },
-  {
    "id": "ferramenta-com-ia-ajuda-na-tomada-de-decisao-sobre-cancer-de-mama",
    "titulo": "Ferramenta com IA ajuda na tomada de decisão sobre câncer de mama",
    "resumo": "Uma ferramenta de inteligência artificial desenvolvida a partir da análise de dados de pacientes de câncer de mama brasileiras promete ser mais um recurso para auxiliar no entendimento sobre os benefícios da quimioterapia pós-cirúrgica em...",
@@ -1526,24 +1680,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "comissao-pode-votar-parecer-que-reduz-maioridade-penal-nesta-terca",
-   "titulo": "Comissão pode votar parecer que reduz maioridade penal nesta terça",
-   "resumo": "A comissão especial da Câmara dos Deputados que analisa a proposta de emenda à Constituição (PEC) 32/15 – que reduz a maioridade penal para 16 anos, se reúne na manhã desta terça-feira (8) para discutir e votar o parecer do relator,...",
-   "corpo_html": "<p><strong>A comissão especial da Câmara dos Deputados que analisa a proposta de emenda à Constituição (PEC) 32/15 – que reduz a maioridade penal para 16 anos, se reúne na manhã desta terça-feira (8) para discutir e votar o parecer do relator, deputado Mendonça Filho (PL-PE).</strong></p>\n\n<p>Apresentado na última quarta-feira (2), o <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/relator-apresenta-parecer-por-reducao-da-maioridade-penal-para-16-anos\" target=\"_blank\" rel=\"noopener nofollow\">relatório do parlamentar</a> propõe alterar o Artigo 228 da Constituição Federal, reduzindo a idade penal para todos os tipos de crimes, mas estabelecendo condições diferenciadas para jovens de 16 a 18 anos.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/jovem-internado-critica-pec-da-maioridade-e-cita-abandono-em-periferia\" target=\"_blank\" rel=\"noopener nofollow\">Jovem internado critica PEC da maioridade e cita abandono em periferia.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-11/revolta-e-abandono-fizeram-jovem-entrar-no-mundo-do-crime\" target=\"_blank\" rel=\"noopener nofollow\">Apoio social, cultura e educação levaram jovem a abandonar crime.</a></li></ul>Pela proposta, esse grupo etário deverá cumprir pena em estabelecimentos prisionais separados daqueles destinados aos adultos, com tratamento menos gravoso na aplicação e execução da pena.</p>\n\n<p>Caso a PEC seja aprovada, esses parâmetros deverão ser definidos em uma lei própria a ser votada pelo Congresso Nacional em até 180 dias.</p>\n\n<p>&gt;&gt; Clique aqui e leia mais sobre a <a href=\"https://agenciabrasil.ebc.com.br/tags/reducao-da-maioridade-penal\" target=\"_blank\" rel=\"noopener nofollow\">redução da maioridade penal</a> na Agência Brasil</p>\n\nPropostas\n\n<p>Além da PEC 32/15, a comissão analisa outras duas propostas que tramitam em conjunto por tratarem de temas relacionados.</p>\n\n<p>Uma delas é a PEC 8/26, que trata da redução excepcional da maioridade penal em casos de crimes hediondos e de extrema crueldade contra pessoas e animais.</p>\n\n<p>A outra é a PEC 9/26, que reduz a maioridade penal para 16 anos, com previsão de que adolescentes entre 12 e 16 anos respondam criminalmente por crimes cometidos com violência ou grave ameaça, crimes hediondos e crimes contra a vida.</p>\n\n<p>Crimes hediondos são aqueles considerados pela legislação brasileira como de extrema gravidade, em razão da violência empregada, da crueldade ou do elevado potencial de causar danos à sociedade.</p>\n\nComo é hoje\n\n<p>Atualmente, jovens que cometem infrações graves cumprem medidas socioeducativas de internação por, no máximo, três anos.</p>\n\n<p>Essas medidas estão previstas no Estatuto da Criança e do Adolescente (ECA) e funcionam como ferramentas de responsabilização e reinserção social para jovens de 12 a 18 anos.</p>\n\n<p><strong>Saiba mais no Repórter Brasil Tarde, da TV Brasil</strong></p><p><em>*Com informações da Agência Câmara de Notícias</em></p>",
-   "imagem": "dados/imagens/comissao-pode-votar-parecer-que-reduz-maioridade-penal-nesta-terca.jpg",
-   "autor": "Agência Brasil*",
-   "data_iso": "2026-12-08T09:28:00-03:00",
-   "editoria": "Política",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/comissao-pode-votar-parecer-que-reduz-maioridade-penal-nesta-terca",
-   "tags": [
-    "Redução da Maioridade Penal",
-    "Comissão especial da Câmara",
-    "Mendonça Filho",
-    "Multimídia"
-   ]
-  },
-  {
    "id": "sao-paulo-sedia-edicao-de-10-anos-do-festival-revita-prates",
    "titulo": "São Paulo sedia edição de 10 anos do Festival Revita Prates",
    "resumo": "Pioneiro, o Festival Revita Prates, que coloca a arte, a cultura e a sensação de pertencimento a serviço da proteção à saúde mental, chega este ano à décima edição. As atividades são gratuitas e ocorrem na próxima sexta-feira (11), no...",
@@ -1560,71 +1696,6 @@ window.GM_DADOS = {
     "exposição",
     "festival"
    ]
-  },
-  {
-   "id": "1855116",
-   "titulo": "Conflito centro-africano lança 1,9 milhão de pessoas em insegurança alimentar aguda",
-   "resumo": "Nações Unidas observam na República Centro-Africana uma realidade em que piora da violência armada fecha mercados, afeta a renda e força deslocamentos; novo relatório prevê agravamento na época de escassez, mas a ajuda mobilizada cobre...",
-   "corpo_html": "Nações Unidas observam na República Centro-Africana uma realidade em que piora da violência armada fecha mercados, afeta a renda e força deslocamentos; novo relatório prevê agravamento na época de escassez, mas a ajuda mobilizada cobre apenas 8% de quem precisa.",
-   "imagem": "dados/imagens/1855116.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-08T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855116",
-   "tags": []
-  },
-  {
-   "id": "1855114",
-   "titulo": "Alto comissário da ONU lamenta piora da situação no Irã um ano após protestos",
-   "resumo": "Em comunicado, Volker Turk falou sobre agravamento das condições de vida dos iranianos em meio à repressão, a conflitos e dificuldades econômicas; pelo menos 770 pessoas teriam sido executadas no país somente este ano.",
-   "corpo_html": "Em comunicado, Volker Turk falou sobre agravamento das condições de vida dos iranianos em meio à repressão, a conflitos e dificuldades econômicas; pelo menos 770 pessoas teriam sido executadas no país somente este ano.",
-   "imagem": "dados/imagens/1855114.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-08T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855114",
-   "tags": []
-  },
-  {
-   "id": "1855109",
-   "titulo": "Água é vida: Conferência em Abu Dhabi abre com um apelo à ação",
-   "resumo": "Encontro global é o terceiro da história sobre o tema e reflete urgência cada vez maior por segurança hídrica; na abertura, líder da ONU pediu alívio da dívida dos países em desenvolvimento, para que possam investir no acesso à água;...",
-   "corpo_html": "Encontro global é o terceiro da história sobre o tema e reflete urgência cada vez maior por segurança hídrica; na abertura, líder da ONU pediu alívio da dívida dos países em desenvolvimento, para que possam investir no acesso à água; cantor senegalês Youssou N'Dour fez show ressaltando importância da conferência.",
-   "imagem": "dados/imagens/1855109.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-08T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855109",
-   "tags": []
-  },
-  {
-   "id": "1855105",
-   "titulo": "América Latina recupera mais de 37 mil bens culturais em nove anos, mas tráfico segue ativo",
-   "resumo": "Relatório da Unesco mostra que México e Peru concentram dois terços das peças devolvidas; parte do patrimônio da região continua sendo vendida em leilões e plataformas de internet.",
-   "corpo_html": "Relatório da Unesco mostra que México e Peru concentram dois terços das peças devolvidas; parte do patrimônio da região continua sendo vendida em leilões e plataformas de internet.",
-   "imagem": "dados/imagens/1855105.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-08T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855105",
-   "tags": []
-  },
-  {
-   "id": "1855103",
-   "titulo": "Angola diz que a África quer pagar pela paz, e a ONU precisa completar a conta",
-   "resumo": "Ao completar 50 anos nas Nações Unidas, chefe da diplomacia angolana reitera a aplicação da Resolução 2719 para financiar a prevenção de conflitos na região; Téte António defende que quem viveu 42 anos de guerra sabe o preço de não agir.",
-   "corpo_html": "Ao completar 50 anos nas Nações Unidas, chefe da diplomacia angolana reitera a aplicação da Resolução 2719 para financiar a prevenção de conflitos na região; Téte António defende que quem viveu 42 anos de guerra sabe o preço de não agir.",
-   "imagem": "dados/imagens/1855103.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-08T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855103",
-   "tags": []
   },
   {
    "id": "filme-reflete-sobre-violencia-estatal-no-brasil",
@@ -1679,24 +1750,6 @@ window.GM_DADOS = {
     "Casarões",
     "desabamento",
     "Rio de Janeiro"
-   ]
-  },
-  {
-   "id": "rio-embratur-repassara-r-12-milhoes-para-escolas-do-grupo-especial",
-   "titulo": "Rio: Embratur repassará R$ 12 milhões para escolas do Grupo Especial",
-   "resumo": "A Liga Independente das Escolas de Samba do Rio de Janeiro (Liesa) e o Instituto Brasileiro de Turismo (Embratur) assinaram, nesta segunda-feira (7), na Cidade do Samba, zona portuária da capital fluminense, um novo termo de cooperação...",
-   "corpo_html": "<p>A Liga Independente das Escolas de Samba do Rio de Janeiro (Liesa) e o Instituto Brasileiro de Turismo (Embratur) assinaram, nesta segunda-feira (7), na Cidade do Samba, zona portuária da capital fluminense, um novo termo de cooperação para apoiar os desfiles do Rio Carnaval 2027. <strong>O acordo prevê o repasse de R$ 12 milhões do governo federal às agremiações. O valor será dividido de forma igualitária entre as 12 escolas do Grupo Especial: R$ 1 milhão para cada uma.</strong></p>\n\n<p>O novo termo renova, nos mesmos moldes e valores, a parceria firmada para o carnaval de 2026. Como no ano anterior, <strong>a operacionalização dos repasses ficará a cargo da própria Liesa.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-11/sp-lanca-edital-em-busca-de-patrocinio-para-780-blocos-de-carnaval\" target=\"_blank\" rel=\"noopener nofollow\">SP lança edital em busca de patrocínio para 780 blocos de carnaval.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-08/liesa-inicia-venda-ingressos-para-carnaval-2027-na-marques-de-sapucai\" target=\"_blank\" rel=\"noopener nofollow\">Liesa inicia venda ingressos para carnaval 2027 na Marquês de Sapucaí.</a></li></ul>“Renovar esse acordo com mais antecedência ajuda a dar previsibilidade às escolas, que preparam seus desfiles com muitos meses de antecedência. O carnaval do Rio é uma das plataformas de promoção do Brasil com maior alcance no mundo, e esse investimento volta em visibilidade internacional, em turistas estrangeiros e em renda para quem vive da festa”, afirmou a gerente de Relações Institucionais e Patrocínios da Embratur, Monique Lemos.</p>\n\n<p>Uma das maiores vitrines culturais e turísticas do Brasil para o mundo, com transmissão para milhões de espectadores em mais de 160 países, o carnaval impulsiona o fluxo de turistas durante e depois da festa. <strong>Só no Rio de Janeiro, deve movimentar mais de R$ 6 bilhões em 2027.</strong></p>\n\n<!-- scald=482282:cheio_8colunas -->\n            \n        \n    <!-- END scald=482282 -->\nLiesa e Embratur firmam cooperação para os desfiles das escolas do Grupo Especial no carnaval de 2027 - <strong>Foto: Fernando Frazão/Agência Brasil</strong><!--END copyright=482282-->\n\n<p>Para o ex-presidente da Embratur Marcelo Freixo, que assinou o primeiro acordo com a Liesa, a renovação consolida uma visão de promoção do país. “Quando firmamos essa parceria, dissemos que as escolas de samba são parceiras diplomáticas do Brasil no mundo. Poucas imagens do Brasil chegam a tantos países quanto a da Sapucaí. É o samba levando para fora a nossa criatividade, a nossa diversidade e a força das nossas comunidades, e trazendo de volta turistas, emprego e renda para o Rio.”</p>\n\n<p>O presidente da Liesa, Gabriel David, destacou que a parceria com o governo federal é fundamental para os desfiles das escolas de samba como patrimônio cultural essencial para o turismo brasileiro. \"O espetáculo só tem a ganhar com a chegada desses recursos\", comemorou.</p>",
-   "imagem": "dados/imagens/rio-embratur-repassara-r-12-milhoes-para-escolas-do-grupo-especial.jpg",
-   "autor": "Douglas Corrêa - Repórter da Agência Brasil",
-   "data_iso": "2026-12-07T19:46:00-03:00",
-   "editoria": "Cultura",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/rio-embratur-repassara-r-12-milhoes-para-escolas-do-grupo-especial",
-   "tags": [
-    "carnaval 2027",
-    "embratur",
-    "Rio de Janeiro",
-    "Liesa"
    ]
   },
   {
@@ -1771,25 +1824,6 @@ window.GM_DADOS = {
     "Movimento Olga Benário",
     "São Paulo",
     "multimídia"
-   ]
-  },
-  {
-   "id": "eles-so-pensam-naquilo",
-   "titulo": "Eles só pensam naquilo",
-   "resumo": "Quer receber os textos desta coluna em primeira mão no seu e-mail? Assine a newsletter Xeque na Democracia, enviada toda segunda-feira, 12h. Para receber as próximas edições, inscreva-se aqui. Com a chegada do final do ano, talvez o leitor...",
-   "corpo_html": "<blockquote>\n<p><em>Quer receber os textos desta coluna em primeira mão no seu e-mail? Assine a newsletter Xeque na Democracia, enviada toda segunda-feira, 12h. Para receber as próximas edições, </em><a href=\"https://agen.pub/xequenademocracia\" target=\"_blank\" rel=\"noopener nofollow\"><em>inscreva-se aqui.</em></a></p>\n</blockquote>\n\n<p>Com a chegada do final do ano, talvez o leitor tenha passado a tarde de sábado fazendo compras de Natal, ou em alguma confraternização com colegas ou familiares. Pois eu tive o desprazer de passar uma parte do meu tempo assistindo a um vídeo no canal de cortes de de Paulo Figueiredo, publicado um dia antes, e que ao longo do sábado atingiu 45 mil visualizações. Não porque eu quisesse me informar, obviamente. Foram os ossos do ofício. </p>\n\n<p>O maior aliado de Eduardo e Flávio Bolsonaro nos EUA resolveu dedicar todo um episódio à <strong>Agência Pública</strong>, a quem ele mesmo relata chamar “carinhosamente” de “agência puta”. O título do corte é “Vieram atrás de mim nos EUA e descobri isso sobre deles”. O “deles”, além de errado, está no masculino porque para o neto do ditador Figueiredo – aquele que preferia o cheiro de cavalo ao cheiro de povo – é difícil assimilar que a Agência Pública, agência de jornalismo investigativo mais premiada do país, é fundada e dirigida por mulheres, e, portanto, “delas”.</p>\n\n<p>Ao longo de 12 minutos e pouco, Paulo relembra reportagens que fizemos sobre sua atuação nos EUA nos últimos dois anos – e, por se tratar desta coluna de número 200, achei que seria um serviço de interesse público ampliar a lista que o comentarista fez e dar-lhe contexto.</p>\n\n<p>Paulo cita como primeira reportagem <a href=\"https://apublica.org/2025/02/pingos-nos-is-o-que-programa-da-jovem-pan-conta-sobre-os-bastidores-da-tentativa-de-golpe/\" target=\"_blank\" rel=\"noopener nofollow\">esta aqui,</a> que fizemos sobre como a Jovem Pan, emissora onde ele trabalhava, sofria interferência direta do governo Jair Bolsonaro. Na verdade, cobrimos as alianças de Eduardo Bolsonaro nos EUA desde pelo menos 2022, quando fizemos <a href=\"https://apublica.org/2022/09/77-reunioes-com-a-direita-americana/\" target=\"_blank\" rel=\"noopener nofollow\">esta grande reportagem</a> demonstrando que ele, àquela altura, já tinha feito 77 reuniões com a extrema direita norte-americana e citando seus principais aliados naquele momento, tais como o finado Charlie Kirk, Matt e Mercedes Schlapp, fundadores do CPAC, Darren Beattie, aliado que questionou a integridade das urnas brasileiras e virou assessor para o Brasil no Departamento de Estado do atual governo Trump (ele acaba de deixar o Departamento de Estado) e o assessor de Trump, Jason Miller.</p>\n\n<p>Foi a <strong>Pública</strong>, também, que <a href=\"https://apublica.org/2024/04/como-eduardo-bolsonaro-e-comitiva-articulam-com-parlamentares-dos-eua-punicoes-ao-brasil/\" target=\"_blank\" rel=\"noopener nofollow\">revelou ainda no começo de 2024</a> a estratégia de Eduardo – sempre ao lado de Paulo Figueiredo – de pedir ao governo Trump retaliações contra o Brasil por causa do processo judicial contra o pai. A reportagem contava que uma comitiva de 15 deputados bolsonaristas foi até o Congresso americano para pedir sanções contra o que chamavam de “ditadura de esquerda”.</p>\n\n<p>Paulo não cita este fato na sua live, mas na época ele chegou <a href=\"https://apublica.org/2024/05/eduardo-bolsonaro-e-aliados-fazem-campanha-de-desinformacao-contra-a-publica/\" target=\"_blank\" rel=\"noopener nofollow\">a fazer outro vídeo nos difamando</a>, e fazendo <em>doxxing</em> da nossa repórter, mostrando seu rosto, nome e incitando ataques digitais. Tanto ele quanto Eduardo negaram que estavam fazendo lobby por retaliações contra o Brasil – <strong>mas, como se demonstrou nos anos seguintes, a afirmação das reportagens era verdadeira.</strong></p>\n\n<p>Depois de terem se tornado peça-chave no lobby contra o Brasil a partir dos EUA, seguimos, assim como diversos veículos da imprensa, buscando rastrear suas relações e seu negócios nos EUA – trata-se da máxima <em>“follow the money”</em> do jornalismo, que ensina <strong>a seguir de onde vem o dinheiro para compreender quem está pagando por uma operação tão consistente de lobby.</strong></p>\n\n<p>Paulo Figueiredo sabe que não precisamos ir até os EUA; há um vasto cabedal de informações e documentos em fontes abertas que dão pistas valiosas sobre a tal operação de lobby. Em outubro, o ICL Notícias conseguiu <a href=\"https://iclnoticias.com.br/paulo-figueiredo-contratou-empresa-de-lobby-para-influenciar-relacao-dos-eua-com-brasil/\" target=\"_blank\" rel=\"noopener nofollow\">demonstrar</a>, por exemplo, que Figueiredo usou um de seus institutos para contratar uma empresa de lobby próxima do círculo de Trump para atuar no período que antecedeu o anúncio das tarifas contra o Brasil este ano, pagando R$400 mil. Ao ICL, Paulo afirmou que seu esforço era no sentido de “impedir a imposição de tarifas contra o Brasil”. No entanto, em julho de 2025 em um podcast, ele havia afirmado: “Estou 100% convencido de que as tarifas foram um movimento correto para o Brasil. O presidente Trump agiu corretamente e eu sou muito grato a ele”.</p>\n\n<p>Aqui na <strong>Pública</strong> descobrimos outras partes desse quebra-cabeça. Por exemplo, o fato que Figueiredo <a href=\"https://apublica.org/2026/08/paulo-figueiredo-doou-r-54-mil-a-deputada-dos-eua-que-propos-lei-contra-moraes/\" target=\"_blank\" rel=\"noopener nofollow\">doou US$10</a> mil à campanha da deputada republicana Elvira Salazar – o máximo permitido – um mês antes dela apresentar um projeto de lei que tinha como alvo o ministro do STF Alexandre de Moraes. </p>\n\n<p>Mostramos, ainda, que uma empresa de Figueiredo <a href=\"https://apublica.org/2025/08/paulo-figueiredo-justica-dos-eua-liga-influenciador-a-fraude/\" target=\"_blank\" rel=\"noopener nofollow\">foi incluída em um processo</a> de fraude contra o empresário Chinês Miles Guo, apontado pela justiça americana como controlador secreto da rede Gettr, fundada por Jason Miller. (O nome vem da frase “get her”, slogan que Trump usava contra Hillary Clinton na campanha eleitoral de 2016 ao ameaçar prendê-la se fosse eleito). Como também demonstramos na <strong>Pública</strong>, Jason Miller esteve no Brasil algumas vezes para se reunir com os Bolsonaro, <a href=\"https://apublica.org/sentinela/2022/09/rede-social-gettr-promove-7-de-setembro-em-tom-de-campanha-para-bolsonaro/\" target=\"_blank\" rel=\"noopener nofollow\">participou do 7 de setembro</a> golpista de Jair Bolsonaro em Copacabana em 2022 e <a href=\"https://apublica.org/sentinela/2022/09/rede-social-gettr-promove-7-de-setembro-em-tom-de-campanha-para-bolsonaro/\" target=\"_blank\" rel=\"noopener nofollow\">financiou</a> eventos de pré-campanha eleitoral bolsonarista naquele ano. Paulo Figueiredo afirma que o pagamento foi feito por uma “consultoria” para a Gettr. A justiça americana acredita que o dinheiro pode fazer parte de um esquema para esconder a grana do milionário chinês. Ele segue preso.</p>\n\n<p>Mais recentemente, mostramos que Paulo <a href=\"https://apublica.org/2026/07/paulo-figueiredo-comprou-mansao-de-r-61-milhoes-nos-eua-mas-deve-r-49-milhoes-a-uniao/\" target=\"_blank\" rel=\"noopener nofollow\">comprou</a> uma mansão de R$ 6,1 milhão na Flórida, embora deva R$ 4,9 milhões à União. Paulo afirmou que os dois imóveis que possui foram financiados e que não deve satisfação sobre seu patrimônio. Ao longo da apuração, descobrimos outras coisas sobre o estilo de vida que ele e o Eduardo mantêm nos EUA: registros online de visitas a restaurantes de luxo, reservas em hotéis caros, posts em redes sobre passeios e viagens ao Oriente Médio, gastos com colégios privados, entre outros. São gastos de padrão acima da média pra quem mora nos EUA e contrastam com declarações do próprio Figueredo, que já afirmou em 2024 que estava “desempregado, sem minhas redes sociais e suas respectivas monetizações”. Ele também disse à Justiça dos EUA que <a href=\"https://apublica.org/2026/07/paulo-figueiredo-comprou-mansao-de-r-61-milhoes-nos-eua-mas-deve-r-49-milhoes-a-uniao/\" target=\"_blank\" rel=\"noopener nofollow\">não tinha como pagar advogados</a>. Ah, encontramos também o Cybertruck, aquele carro horroroso da Tesla, de Elon Musk, que é usado como um símbolo de hombridade por aqueles que apoiam o estilo Tech Bro e Maga.</p>\n\n<p>Tudo isso foi alvo de mais uma reportagem, publicada em parceria com o ICL, e que relembrou ainda revelações de outros veículos, como a mansão onde vive Eduardo no Texas (<a href=\"https://www.intercept.com.br/2026/05/27/eduardo-bolsonaro-casa-luxo-milhoes-texas/\" target=\"_blank\" rel=\"noopener nofollow\">do Intercept</a>) e a outra casa de Paulo que foi vendida dias antes do segundo turno, segundo reportagem do <a href=\"https://www.metropoles.com/colunas/ramiro-brites/paulo-figueiredo-vendeu-casa-na-florida-dois-dias-antes-do-2o-turno\" target=\"_blank\" rel=\"noopener nofollow\">Metrópoles</a>. São informações de interesse público, por se tratarem de pessoas que se tornaram figuras públicas com atuação de lobby internacional contra a economia do país.</p>\n\n<p>Pois. O vídeo desta semana, atacando a <strong>Pública</strong> teve como motivação outra reportagem nossa, na qual relatamos que ele tem usado uma empresa sua, a Immigrex, para vender serviços de imigração para brasileiros nos EUA – e a empresa usou a fuga de Flávio Bolsonaro como <a href=\"https://apublica.org/2026/11/empresa-de-paulo-figueiredo-usou-fuga-de-flavio-para-vender-servicos-de-imigracao/\" target=\"_blank\" rel=\"noopener nofollow\">instrumento de marketing</a>.</p>\n\n<p>Paulo não refuta a revelação da reportagem, apenas a corrobora. Mas, depois de discorrer sobre o financiamento da Pública com base nos nossos relatórios anuais e página de transparência, ele aproveita para fazer um apelo pedindo dinheiro à sua audiência “Eu não sou puta. Eu trabalho, eu faço jornalismo e vocês de casa, aliás, não posso nem dizer vocês de casa, uma ínfima parcela de vocês de casa (…) 1% são apoiadores do programa, os outros 99% assistem de graça nas costas daqueles que pagam a conta”.</p>\n\n<p>O que nos traz para o título desta coluna: <strong>eles só pensam em dinheiro.</strong></p>\n\n<p>A verdade é que <strong>ser um “influenciador” do pensamento golpista bolsonarista abriu portas financeiras a políticos e blogueiros</strong> – e o modelo das Big Techs, que não zelam pela qualidade da informação nem desprivilegiam conteúdos difamatórios, mentirosos ou golpistas simplesmente criou uma infraestrutura de incentivo econômico para essas pessoas. O problema, em um momento de baixa do bolsonarismo como o atual, é que eles seguem presos nessa roda-viva de ter que seguir criando conteúdo inflamado, com caretas cada vez mais fingidas, para segurar e “monetizar” sua audiência.</p>\n\n<p>É isso. Mesmo se Paulo quisesse repensar o seu papel no mundo, ele dificilmente poderia: hoje, ele é produto, conteúdo e marqueteiro de si mesmo. <strong>Um efeito colateral desta estrutura que tentamos, ao longo de duzentas edições, destrinchar aqui nesta coluna, e que demonstra que a extrema direita só consegue vicejar em um ambiente informacional em que não há pesos e contrapesos, nem premissas democráticas.</strong> E que, por outro lado, ironia das ironias, é o algoritmo que empurra à radicalização e à roda infinita do golpismo infinito. É daí que vem o abraço de afogados das Big Techs com a extrema direita. Um bromance que talvez esteja com seus dias contados.</p>\n\n<p>Esta é a minha última coluna do ano, então deixo você com esta reflexão. Entro agora de férias e retorno em 4 de janeiro, direto de Brasília.</p>",
-   "imagem": "dados/imagens/eles-so-pensam-naquilo.png",
-   "autor": "Natalia Viana",
-   "data_iso": "2026-12-07T20:00:00+00:00",
-   "editoria": "Geral",
-   "fonte": "Agência Pública",
-   "fonte_url": "https://apublica.org/2026/12/eles-so-pensam-naquilo/",
-   "tags": [
-    "Português",
-    "extrema direita",
-    "Flávio Bolsonaro",
-    "Paulo Figueiredo",
-    "política"
    ]
   },
   {
@@ -1887,93 +1921,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "ventania-provoca-queda-de-arvores-em-sp-mulher-esta-desaparecida",
-   "titulo": "Ventania provoca queda de árvores em SP; mulher está desaparecida",
-   "resumo": "Entre a meia-noite e as 6h da manhã desta segunda-feira (7), chuvas e rajadas de vento provocaram 184 quedas de árvores, sete desabamentos e uma inundação na Grande São Paulo. Até as 9h30, 729.837 clientes da Enel estavam sem energia...",
-   "corpo_html": "<p><strong>Entre a meia-noite e as 6h da manhã desta segunda-feira (7), chuvas e rajadas de vento provocaram 184 quedas de árvores, sete desabamentos e uma inundação na Grande São Paulo. </strong></p>\n\n<p>Até as 9h30, 729.837 clientes da Enel estavam sem energia elétrica no estado de São Paulo. No interior, na cidade de Tarumã, uma mulher está desaparecida.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/frente-fria-favorece-chuvas-intensas-no-centro-oeste-e-sudeste-do-pais\" target=\"_blank\" rel=\"noopener nofollow\">Frente fria favorece chuvas intensas no Centro-Oeste e Sudeste do país.</a></li></ul>As rajadas de vento atingiram velocidade de 76,7 quilômetros por hora (km/h) na cidade de Paranapanema. Na capital paulista, a ventania alcançou 74,9 km/h na Zona Sul.</p>\n\n<p>Em relação às chuvas, os municípios Rio das Pedras, Monte Mor e Sumaré registraram acúmulos de chuva superiores a 150 milímetros (mm).</p>\n\n<p><strong>Os ventos são reflexo de um ciclone extratropical que avança pelo Sul do país, projetando rajadas para o interior do continente e mantendo toda a faixa leste paulista, incluindo a região de Sorocaba, em estado de atenção ao longo do dia.</strong></p>\n\n<p>A faixa leste engloba a região metropolitana de São Paulo, o litoral paulista e o Vale do Paraíba. Em alertas mais amplos, podem entrar regiões vizinhas do leste paulista, como Campinas e Sorocaba.</p>\n\n<p>Confira as maiores rajadas de vento registradas:</p>\n\n<ul>\n\t<li>Paranapanema: 76,7 km/h</li>\n\t<li>São Paulo/Zona Sul: 74,9 km/h</li>\n\t<li>Ariranha: 73,8 km/h</li>\n\t<li>São Bernardo do Campo: 73,0 km/h</li>\n\t<li>São Paulo/Aeroporto de Congonhas: 70,4 km/h</li>\n\t<li>Iperó: 69,8 km/h</li>\n\t<li>Piraju: 68,4 km/h</li>\n\t<li>Cotia: 66,3 km/h</li>\n\t<li>Quadra: 63,3 km/h</li>\n</ul>\n\n<p>Na cidade de Tarumã, no interior do estado, um automóvel com quatro ocupantes foi arrastado pela enxurrada. De acordo com o Corpo de Bombeiros, três pessoas foram resgatadas, mas uma mulher que estava no veículo está desaparecida. Equipes seguem na busca por ela.</p>\n\n<p>Já no município de Monte Mor, o Rio Capivari transbordou na altura da Rua Siqueira Campos. As equipes da Defesa Civil Municipal seguem acompanhando de perto o cenário, visto que o nível do rio continua subindo. Não há registros de pessoas feridas, desabrigadas ou desalojadas até o momento.</p>\n\n<p>Em Ribeirão Pires, todos os 44.480 clientes da Enel estão com o fornecimento de energia interrompido. Na capital paulista, cerca de 432.876 consumidores estavam sem luz, o equivalente a 7,14% do total.</p>\n\nInstabilidade em São Paulo\n\n<p><strong>Ao longo desta segunda-feira (7), a instabilidade atmosférica persiste em todo o estado de São Paulo. Estão previstas pancadas de chuva de intensidade moderada a forte, que devem vir acompanhadas de descargas elétricas e rajadas de vento, ocorrendo principalmente durante a tarde.</strong></p>\n\n<p>Na maior parte de São Paulo, as rajadas de vento tem velocidade entre 40 km/h e 70 km/h, mas podem exceder 90 km/h no sul do estado, perto da divisa com o Paraná, o que aumenta o risco de queda de árvores e desabastecimento de energia elétrica.</p>\n\n<p>A situação exige atenção em ampla extensão territorial do estado, sobretudo nas cidades ao longo da divisa com Minas Gerais, sob risco de precipitação volumosa e ininterrupta. Na Região Metropolitana de São Paulo, os acumulados de chuva podem superar a marca dos 50 mm em certos pontos.</p>\n\n<p>Em nota enviada à <strong>Agência Brasil</strong>, a Enel informou que o fornecimento de energia foi retomado para cerca de 90% dos clientes atingidos ao longo do dia.</p>\n\n<p>\"A distribuidora mantém seu plano de contingência ativo, com mais de 1.400 equipes mobilizadas ao longo do dia para agilizar os atendimentos. Em Ribeirão Pires, a companhia concluiu o trabalho de recuperação da linha de alta tensão, atingida por uma árvore localizada fora da faixa de servidão, e está restabelecendo as cargas na região. Neste momento, menos de 8% dos clientes do município, cerca de 3 mil, estão com o fornecimento de energia afetado\", diz a nota.</p>\n\n<p><strong>Saiba mais no Repórter Brasil Tarde, da TV Brasil</strong></p><p><em>*Estagiário sob supervisão de Odair Braz Junior. Texto atualizado às 20h55 para incluir posicionamento da Enel</em></p>",
-   "imagem": "dados/imagens/ventania-provoca-queda-de-arvores-em-sp-mulher-esta-desaparecida.jpg",
-   "autor": "Matheus Crobelatti* – Agência Brasil",
-   "data_iso": "2026-12-07T12:25:00-03:00",
-   "editoria": "Meio Ambiente",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/ventania-provoca-queda-de-arvores-em-sp-mulher-esta-desaparecida",
-   "tags": [
-    "meteorologia",
-    "São Paulo",
-    "emergência ambiental",
-    "ventania",
-    "Vale do Paraíba",
-    "multimídia"
-   ]
-  },
-  {
-   "id": "apos-42-dias-sem-novos-casos-nigeria-se-declara-livre-do-ebola",
-   "titulo": "Após 42 dias sem novos casos, Nigéria se declara livre do ebola",
-   "resumo": "Após 42 dias consecutivos sem casos confirmados, o Ministério da Saúde da Nigéria declarou o país livre do ebola. De acordo com comunicado emitido nesta segunda-feira (7), nenhum novo caso da doença foi confirmado depois que um paciente de...",
-   "corpo_html": "<p><strong>Após 42 dias consecutivos sem casos confirmados, o Ministério da Saúde da Nigéria declarou o país livre do ebola.</strong></p>\n\n<p>De acordo com comunicado emitido nesta segunda-feira (7), nenhum novo caso da doença foi confirmado depois que um paciente de 26 anos foi isolado em razão do diagnóstico.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-suspende-venda-e-distribuicao-de-lotes-de-dois-antibioticos\" target=\"_blank\" rel=\"noopener nofollow\">Anvisa suspende venda e distribuição de lotes de dois antibióticos.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-aprova-duas-novas-canetas-emagrecedoras\" target=\"_blank\" rel=\"noopener nofollow\">Anvisa aprova duas novas canetas emagrecedoras.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sus-mais-medicos-especialistas-supera-meta-e-chega-2036-contratos\" target=\"_blank\" rel=\"noopener nofollow\">SUS: Mais Médicos Especialistas supera meta e chega a 2.036 contratos.</a></li></ul>A declaração, segundo o governo nigeriano, segue critérios estabelecidos pela Organização Mundial da Saúde (OMS). O único caso de ebola no país foi confirmado no dia 20 de outubro e foi classificado como importado, já que o paciente tinha histórico de viagens internacionais.</p>\n\n<p>Segundo a pasta, todos os 62 contatos próximos ao caso confirmado foram monitorados por um período de 21 dias, que se encerrou em 14 de novembro, e não houve transmissão secundária do vírus – nem mesmo entre profissionais de saúde que participaram do atendimento ao paciente.</p>",
-   "imagem": "dados/imagens/apos-42-dias-sem-novos-casos-nigeria-se-declara-livre-do-ebola.jpg",
-   "autor": "Paula Laboissière - Repórter da Agência Brasil",
-   "data_iso": "2026-12-07T12:20:00-03:00",
-   "editoria": "Saúde",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/apos-42-dias-sem-novos-casos-nigeria-se-declara-livre-do-ebola",
-   "tags": [
-    "ebola",
-    "Nigéria",
-    "OMS"
-   ]
-  },
-  {
-   "id": "uma-em-cada-tres-localidades-indigenas-tem-acesso-internet-diz-ibge",
-   "titulo": "Uma em cada três localidades indígenas tem acesso à internet, diz IBGE",
-   "resumo": "O acesso à internet é a principal forma de telecomunicação em um conjunto de quase 6 mil localidades indígenas do país. Praticamente uma em cada três (35,82%) dessas regiões tem infraestrutura de internet que podia ser utilizada por todos...",
-   "corpo_html": "<p><strong>O acesso à internet é a principal forma de telecomunicação em um conjunto de quase 6 mil localidades indígenas do país. Praticamente uma em cada três (35,82%) dessas regiões tem infraestrutura de internet que podia ser utilizada por todos os integrantes da comunidade.</strong></p>\n\n<p>A constatação faz parte de um levantamento inédito, divulgado nesta segunda-feira (7) pelo <a href=\"https://www.ibge.gov.br/pt/inicio.html\" target=\"_blank\" rel=\"noopener nofollow\">Instituto Brasileiro de Geografia e Estatística (IBGE)</a>. Os dados são parte do Censo 2022, que mapeou 8.579 localidades indígenas em todo o Brasil.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/pr-cimi-denuncia-violencia-policial-contra-indigenas-em-reintegracao\" target=\"_blank\" rel=\"noopener nofollow\">PR: Cimi denuncia violência policial contra indígenas em reintegração.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ritual-indigena-yaokwa-e-declarado-patrimonio-da-humanidade\" target=\"_blank\" rel=\"noopener nofollow\">Ritual indígena Yaokwa é declarado Patrimônio da Humanidade.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/povos-indigenas-cobram-medidas-contra-queimadas-em-santarem\" target=\"_blank\" rel=\"noopener nofollow\">Povos indígenas cobram medidas contra queimadas em Santarém.</a></li></ul>Dessas, 5.826 responderam a questionários sobre condições de estrutura na região. As respostas foram fornecidas, em grande maioria, por lideranças das comunidades.</p>\n\n<p><strong>O estudo mostra que quase 2,3 mil comunidades (38,86% das pesquisadas) não tinham meio nenhum de telecomunicação.</strong></p>\n\n<p>Existência de infraestrutura de telecomunicações:</p>\n\n<ul>\n\t<li>Sem infraestrutura: 38,86%</li>\n\t<li>Acesso à internet: 35,82%</li>\n\t<li>Radiofonia (sistema de comunicação via rádio): 19,98%</li>\n\t<li>Rede de celular: 17,58%</li>\n\t<li>Antena parabólica: 17,39%</li>\n\t<li>Telefone público: 7,26%</li>\n</ul>\n\n<p>Como as localidades podem ter mais de uma forma de telecomunicação, a soma das respostas supera 100%.</p>\n\n<p>O IBGE considerou localidades indígenas agrupamentos de 15 ou mais pessoas declaradas indígenas, que formam aglomerados como comunidades, sítios, acampamentos e instituições de acolhimento.<br>\n </p>\n\n<!-- scald=421388:cheio_8colunas -->\n            \n        \n    <!-- END scald=421388 -->\nLevantamento analisou cerca de 5,8 mil comunidades indígenas. Na foto, vista da Aldeia Beira Rio, na Terra Indígena Erikpatsa (MT) - <strong>Foto: Fernando Frazão/Arquivo Agência Brasil</strong><!--END copyright=421388-->\n\nEnergia elétrica\n\n<p><strong>Os pesquisadores identificaram que praticamente metade (50,89%) das localidades pesquisadas conta com energia elétrica da rede pública de distribuição. Eram 2.965 comunidades.</strong></p>\n\n<p>Uma em cada cinco (19,09%) depende de gerador elétrico para uso comunitário, enquanto 12,36% têm placas solares.</p>\n\nEscuridão total\n\n<p><strong>Quase um quarto (24,01%) das localidades não dispõe de qualquer tipo de infraestrutura comunitária de acesso à energia elétrica.</strong></p>\n\n<p>Das mais de 5,8 mil localidades que forneceram informações ao IBGE, cerca de 4,7 mil ficam dentro de terras indígenas (TIs), e 1,1 mil estão fora de TI.</p>\n\n<p>Dez terras indígenas têm todas as localidades sem infraestrutura comunitária de acesso à energia elétrica. Entre elas estão a TI Zo’é (PA), com 14 localidades, e a TI Pirahã (AM), com oito.</p>\n\n<p>Em 62 terras indígenas, todas as localidades estão sem acesso à rede pública de energia elétrica. A TI Yanomami (AM/RR) reúne 340 localidades nessa condição; a TI Waimiri-Atroari (AM/RR), 67; e a TI Vale do Javari (AM), 61.</p>\n\n<p>A Terra Indígena Yanomami é a maior do país em extensão, compreendendo mais de 9,5 milhões de hectares, o que corresponde, praticamente, ao tamanho do estado de Santa Catarina.</p>\n\n<!-- scald=368796:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=368796 -->\n<!--copyright=368796-->Sala de aula da Aldeia Kurãma, da comunidade indígena Pataxó Hã-Hã-Hãe, na zona rural de Brumadinho (MG) - <strong>Foto: Tânia Rêgo/Arquivo Agência Brasil</strong><!--END copyright=368796-->\n\nEducação e saúde\n\n<p><strong>Duas em cada três (64,61%) localidades indígenas tinham escola ou local para realização de aulas.</strong> Nas localidades sem esse tipo de infraestrutura, crianças precisavam se deslocar para poder ter acesso à educação.</p>\n\n<p><strong>Em cerca de 4,2 mil localidades, não havia posto de saúde ou local similar, o que correspondia a 71,44% das comunidades analisadas</strong>.</p>\n\n<p>A pesquisadora do IBGE Marta Antunes, no entanto, aponta que esse dado não significa que os indígenas dessas localidades sejam totalmente desassistidos.</p>\n\n<p>“Pode ter a visita do agente de saúde indígena, um agente de saneamento ou da própria equipe de saúde, que faz visita à localidade. Então, o fato de não ter na localidade não impede que possa receber esse atendimento em outro local.”</p>\n\n<p>O IBGE mapeou que 76,4% das localidades em terras indígenas não têm transporte coletivo regular, seja público ou privado.</p>\n\nRecursos naturais\n\n<p><strong>O suplemento do Censo 2022 mostra que em 5.390 localidades indígenas (92,5%) há rios, igarapés, igapós (florestas alagadas), lagos ou lagoas. Para o IBGE, são recursos naturais “muito relevantes para a segurança hídrica e alimentar”.</strong></p>\n\n<p>Em 434 localidades (7,45%), não havia acesso natural a recursos hídricos.</p>\n\n<p>Os poços, presentes em 36,54% das localidades analisadas, são a infraestrutura comunitária mais comum para acesso à água.</p>\n\n<p>Existência e tipo de infraestrutura:</p>\n\n<ul>\n\t<li>Poço comunitário: 36,54%</li>\n\t<li>Caixa-d’água ou cisterna comunitária: 31,14%</li>\n\t<li>Rede geral de distribuição de água: 28,44%</li>\n\t<li>Múltiplas fontes: 24,92%</li>\n\t<li>Rios, açudes, córregos, lagos e igarapés: 10,52%</li>\n\t<li>Água da chuva armazenada: 1,94%</li>\n\t<li>Outro modo comunitário de acesso à água para consumo humano: 1,89%</li>\n\t<li>Fonte, nascente ou mina: 1,12%</li>\n\t<li>Carro-pipa: 0,98%</li>\n\t<li>Não tem: 1,68%<br>\n\t </li>\n</ul>\n\n<!-- scald=454192:cheio_8colunas -->\n            \n        \n    <!-- END scald=454192 -->\n<!--copyright=454192-->Acesso à água na Terra Indígena Apyterewa, no Pará - <strong>Foto: Bruno Peres/Arquivo Agência Brasil</strong><!--END copyright=454192-->\n\nMatas e florestas\n\n<p>As respostas fornecidas pelos indígenas levaram o IBGE a identificar que em 5.232 localidades (89,80%) há floresta, matas ou bosques nelas ou nas proximidades.</p>\n\n<p>“Nessas localidades foram investigadas atividades com potencial de contribuir para a segurança alimentar das famílias das comunidades”, avalia o instituto.</p>\n\n<p>Quase nove em cada dez localidades (87,88%) apontaram que era possível coletar alimentos como mel, castanhas e palmito nas áreas verdes.</p>\n\n<p>Quase metade (47,31%) tinha percepção de que existia caça em quantidade suficiente para a comunidade.</p>\n\n<!-- scald=421444:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=421444 -->\nMulheres trabalham com artesanato na Aldeia Pé de Mutum, Terra Indígena Japuíra (MT) - <strong>Foto: Fernando Frazão/Arquivo Agência Brasil</strong><!--END copyright=421444-->\n\nHábitos\n\n<p>Os recenseadores conseguiram identificar hábitos e práticas comunitárias “com potencial de gerar produção para o próprio sustento e para o consumo alimentar das famílias ou da comunidade”.</p>\n\n<p>Nas terras indígenas, “fazer roça” foi a atividade mais comum, presente em quase todas (96,48%) as localidades.</p>\n\n<ul>\n\t<li>Fazer roça: 96,48%</li>\n\t<li>Caçar: 95,44%</li>\n\t<li>Pescar: 94,61%</li>\n\t<li>Coletar alimentos na floresta, mata ou bosques: 85,74%</li>\n\t<li>Criar animais para consumo, troca ou venda: 79,47%</li>\n\t<li>Fazer artesanato: 78,52%</li>\n\t<li>Não têm nenhum dos hábitos: 0,02%</li>\n</ul>\n\n<p>O levantamento do IBGE não assinala quantas pessoas residiam nas 5.826 localidades que responderam aos questionários.</p>\n\n<p>O Censo 2022 <a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2023-12/brasil-tem-169-milhao-de-indigenas-e-133-milhao-de-quilombolas\" target=\"_blank\" rel=\"noopener nofollow\">registrou 1.694.836 pessoas indígenas</a> no Brasil, o que representa 0,83% da população do país.</p>",
-   "imagem": "dados/imagens/uma-em-cada-tres-localidades-indigenas-tem-acesso-internet-diz-ibge.jpg",
-   "autor": "Bruno de Freitas Moura - Repórter da Agência Brasil",
-   "data_iso": "2026-12-07T10:01:00-03:00",
-   "editoria": "Direitos Humanos",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/uma-em-cada-tres-localidades-indigenas-tem-acesso-internet-diz-ibge",
-   "tags": [
-    "IBGE",
-    "Povos Indígenas",
-    "Censo 2022"
-   ]
-  },
-  {
-   "id": "pl-das-big-techs-e-uma-tentativa-de-incluir-empresas-nas-regras-do-jogo-diz-pesquisador",
-   "titulo": "PL das big techs é uma tentativa de incluir empresas nas “regras do jogo”, diz pesquisador",
-   "resumo": "A Câmara Federal deu o primeiro passo para criar mecanismos de prevenção a práticas de grandes empresas de tecnologia como Amazon, Meta, Ifood, Google e Apple, que possam inibir a concorrência no país. Na última quinta-feira, 3 de...",
-   "corpo_html": "<p>A Câmara Federal deu o primeiro passo para criar mecanismos de prevenção a práticas de grandes empresas de tecnologia como Amazon, Meta, Ifood, Google e Apple, que possam inibir a concorrência no país. Na última quinta-feira, 3 de dezembro, os deputados aprovaram o Projeto de Lei 4.675/2025, que ficou conhecido como PL das Big Techs. </p>\n\n<p>O texto, que será analisado pelo Senado, prevê a criação, dentro do Conselho Administrativo de Defesa Econômica (Cade), da Superintendência de Mercados Digitais, que atuará exclusivamente em relação a empresas ou grupos que faturam a partir de R$ 50 bilhões globalmente, ou R$ 5 bilhões no Brasil. O objetivo será evitar que essas gigantes usem do poder econômico e do monopólio para inibir a concorrência e adotarem práticas abusivas. </p>\n\n<p>A tarefa tem sido árdua. O relator do projeto, Aliel Machado (PV-PR), adiou a votação mais de uma vez e fez várias alterações no texto original apresentado pelo Executivo, para atender os pedidos de deputados, em sua maioria ligados ao Centrão. Conforme a <strong>Agência Pública</strong> apurou, o lobby das big techs foi um dos principais fatores para os seguidos adiamentos da votação do PL. <a href=\"https://apublica.org/2026/11/pl-das-big-techs-amazon-pressionou-relator-de-projeto-que-regula-mercados-digitais/\" target=\"_blank\" rel=\"noopener nofollow\">Segundo a investigação da <strong>Pública</strong></a>, Machado foi abordado, em meio às negociações, por representantes da Amazon no II Fórum de Buenos Aires, que ocorreu em novembro. </p>\n\n<p>A pressão percebida no Congresso é uma amostra do processo que, segundo o pesquisador do Laboratório de Tecnologia, Política e Conhecimento da Unifesp (Pimentalab), Lucas Paolo Vilalta, pode ser compreendido como a privatização da dimensão pública. </p>\n\n<p>“A esfera pública se encontra privatizada na confluência dos interesses de grandes corporações tecnológicas e da organização dos meios pelos quais a informação circula – e dos trabalhos cognitivos que a produzem e a interpretam – também dominada pelos interesses dessas empresas”, afirma.</p>\n\n<p>Lucas Vilalta é autor do relatório “Impactos estruturais dos algoritmos e da inteligência artificial na democracia e nos direitos humanos”, publicado pela Fundação Friedrich Ebert Brasil (FES Brasil), em parceria com o Instituto Vladimir Herzog. O relatório se debruça sobre as transformações provocadas pelas plataformas de tecnologia na sociedade e a influência dos algoritmos no debate público. </p>\n\n<p>A influência dessas empresas no Congresso mostra, segundo o pesquisador, “uma tentativa de elas continuarem se autorregulando sem contrapesos institucionais democráticos que permitam responsabilização e supervisão democrática”. Vilalta observa que toda tentativa das “instituições tradicionais democráticas”, como o Congresso ou o Supremo Tribunal Federal (STF), de regular e inserir as big techs nas “regras do jogo”, gera um forte apelo sobre moderação de conteúdo e liberdade de expressão. “Extremamente mentiroso, diga-se de passagem”, ressalta.  </p>\n\n<p>“Todos os indivíduos, empresas e instituições seguem regras, apenas as big techs têm vivido sob regime de excepcionalidade”, acrescenta o autor do relatório.</p>\n\n<p>O estudo não trata da regulação dos mercados digitais diretamente, mas discute como as big techs afetam a autodeterminação de indivíduos, empresas e Estados. “Agora, o que o PL 4.675/2025 coloca em discussão é a agência que uma empresa pode ter nos mercados digitais tão monopolizados”, explica Vilalta. </p>\n\n<p>“Um comerciante […] se quiser chegar ao consumidor hoje em dia, precisa aparecer nas buscas do Google, ter contas com alcance nas redes sociais e/ou ser bem posicionado nas ofertas da Amazon ou Mercado Livre. [Ele fica] completamente refém do monopólio que […] ‘agentes de relevância sistêmica’ como o projeto descreve, têm sobre o funcionamento do mercado”, exemplifica. </p>\n\n\t\t\t\n\t\t\t\t\n\t\t\t\n\t\tLucas Paolo Vilalta, pesquisador do Laboratório de Tecnologia, Política e Conhecimento da Unifesp (Pimentalab)\n\n<strong>Conclusões do Relatório</strong>\n\n<p>Em entrevista à <strong>Agência Pública</strong>, Lucas Vilalta, que é doutor em filosofia, afirma que, segundo a pesquisa, o efeito mais grave das interferências das big techs na democracia é a perda de realidade socialmente partilhada. Isso porque a digitalização das relações e os efeitos dos algoritmos e IAs oferecem uma realidade “personalizada e privada” para cada indivíduo.</p>\n\n<p>“Quando isso acontece, não há democracia e direitos humanos que sobrevivam, pois estes estão calcados em um pacto coletivo, público e comum sobre a realidade que partilhamos e que queremos partilhar”. </p>\n\n<p>Ele ainda ressalta que há um risco de que os indivíduos não sejam capazes de enxergar a gravidade da situação que estão vivendo. </p>\n\n<p>“Há um sequestro da democracia tanto de um ponto de vista individual quanto institucional. Mas o risco é nem percebermos que fomos sequestrados, pois, afinal, nós vencemos [as eleições presidenciais de 2026] não é mesmo? O problema da perda de realidade socialmente partilhada não foi apagado pós-eleições, e todos os entreveros que estamos vendo no campo progressista dão conta de quão difícil é sustentar a realidade socialmente compartilhada atualmente”, complementa.</p>\n\n<p>Para explicar como big techs e IAs são responsáveis por mudanças estruturais na sociedade e na democracia, o relatório aborda a relação entre elas, o Estado, o trabalho e a elaboração e distribuição de informação. </p>\n\n<p>“As big techs operam como novas instituições – um terceiro modelo institucional, diferente do Estado e do mercado – que determinam como as demais instituições funcionarão”, alerta Vilalta.     </p>\n\n<p>Leia os principais trechos da entrevista:</p>\n\n<p><strong>1. Quais são os efeitos das interferências das gigantes de tecnologia no trabalho e na produção de informação, incluindo o jornalismo?</strong></p>\n\n<p>Sobre o trabalho, mostramos como os sistemas de Inteligência Artificial – que seguindo Luciano Floridi, poderíamos melhor nomear de Agência Artificial – estão impactando o trabalhador por dois lados, pressionado simultaneamente pela queda do valor do que faz e pelo imperativo surreal de produtividade.</p>\n\n<p>Nesse sentido, afirmamos no relatório que estamos vivendo um momento análogo ao descrito por Marx na Revolução Industrial em que há uma completa reconfiguração da relação do ser humano com o trabalho e com a técnica. Só que agora o trabalhador é, de alguma forma que precisamos estudar melhor ainda, alienado de seu próprio trabalho. É como se o trabalhador não fosse mais o responsável pelo seu próprio trabalho e pelo valor que produz. </p>\n\n<p>Isso faz parte de uma enorme transformação em curso de que as IAs ‘agênticas’ são apenas a ponta do iceberg. Atualmente, convivem formas de precarização e exploração do trabalho típicas do neoliberalismo com novas formas que estão apenas surgindo.</p>\n\n<p>Com relação à informação e ao jornalismo, temos todo um capítulo em que mostramos a crise da integridade informacional em que vivemos e como ela tem sido potencializada por esse momento em que uma ampla gama de trabalhos cognitivos que constituem a base da vida democrática estão sendo automatizados. </p>\n\n<p>Isto é, se um jornalista produz um texto com assistência de IA e o leitor se informa com resumos de IA, há um agente novo de mediação da informação que será decisivo na formação da opinião pública e na tomada de decisões. </p>\n\n<p>Nesse sentido, nossa conclusão é muito clara: a esfera pública se encontra privatizada na confluência dos interesses de grandes corporações tecnológicas, e a organização dos meios pelos quais a informação circula e dos trabalhos cognitivos que a produzem e a interpretam, encontra-se também dominada pelos interesses dessas empresas. </p>\n\n<p><strong>2. O que é necessário para proteger essas estruturas das IAs e das big techs e, assim, proteger a democracia? Quais são os entraves para que essa proteção seja implementada?</strong></p>\n\n<p>Acreditamos que o principal entrave hoje é que apenas a regulação das big techs não será suficiente como mostramos reiteradamente no relatório. Isso, como dizemos, é apenas garantir que essas novas instituições sejam institucionalizadas, isto é, sigam minimamente as regras do jogo democrático.</p>\n\n<p>Os entraves concretamente são que sem soberania digital não conseguiremos fazer frente aos desafios que estão colocados. Porque a técnica e a tecnologia são cada vez mais o meio que organiza como as pessoas se relacionam na sociedade, se esse meio é dominado pelos interesses privados das big techs, seja nas plataformas, redes sociais ou IAs, ficamos reféns de suas maneiras de organizar nossa maneira de viver e nos relacionar. </p>\n\n<p>Para enfrentar isso, a proposta da Rede pela Soberania Digital apresentada nos cinco pontos da <a href=\"https://carta.soberania.digital/?_gl=1*1rveuro*_ga*MjcyMzMwMzE0LjE3Nzc0NjY3MTY.*_ga_TW0YFKYXXG*czE3OTYyODU1MDIkbzQkZzAkdDE3OTYyODU1MjEkajQxJGwwJGgw&amp;pk_vid=545fb614c6d3ba6317962855240a1a61\" target=\"_blank\" rel=\"noopener nofollow\">Carta Pública à Transição do Governo Lula — 2027–2030</a> me parece primorosa. Há muito acúmulo no Brasil sobre como fazer, o que precisamos é de vontade política do executivo e do legislativo para que um plano de transição para a soberania digital seja colocado como prioridade máxima e comece já. </p>\n\n<p><strong>3. É possível distinguir a influência mais direta, como lobby no Congresso, ou o poder econômico, de uma influência mais sutil, que passa pelos algoritmos e pela presença quase absoluta dessas empresas em praticamente todas as relações sociais atuais? Caso sim, como esses dois sistemas se complementam?</strong></p>\n\n<p>Sim. Para fazer essa distinção utilizamos o conceito que muitas autoras contemporâneas têm discutido que é a governamentalidade algorítmica. Foucault já havia demonstrado claramente como o poder não se exerce apenas sobre a forma da coerção, da influência direta por aspectos políticos, econômicos e militares. Ele havia proposto o conceito de governamentalidade para descrever esse controle da maneira como as pessoas pensam, agem e sentem. </p>\n\n<p>Autoras como Antoinette Rouvroy – e aqui no Brasil a Rede LAVITS tem todo um trabalho sobre esse tema – têm proposto que essa governamentalidade atualmente ocorre por meio do realismo algorítmico. </p>\n\n<p>Assim como a famigerada frase citada por Mark Fisher, “é mais fácil imaginar o fim do mundo do que o fim do capitalismo”; poderíamos dizer que é mais fácil imaginar o fim do mundo pelo colapso ambiental, do que imaginar um mundo sem IAs e dados e algoritmos pautando a racionalidade das nossas decisões. </p>\n\n<p>O que queremos dizer é que além do lobby direto das big techs, há um realismo algorítmico que se infiltrou em nossas maneiras de agir, sentir e pensar, que faz com que achemos que é inevitável a presença de algoritmos e IAs mediando e agindo sobre todas as formas de relações sociais atuais. Nesse sentido, assim como também mostrava Foucault, enquanto nosso horizonte de expectativas políticas for o realismo algorítmico estaremos sobre o governo das big techs.</p>",
-   "imagem": "dados/imagens/pl-das-big-techs-e-uma-tentativa-de-incluir-empresas-nas-regras-do-jogo-diz-pesquisador.jpg",
-   "autor": "Igor de Paula",
-   "data_iso": "2026-12-07T13:00:00+00:00",
-   "editoria": "Geral",
-   "fonte": "Agência Pública",
-   "fonte_url": "https://apublica.org/2026/12/pl-das-big-techs-e-uma-tentativa-de-incluir-empresas-nas-regras-do-jogo-diz-pesquisador/",
-   "tags": [
-    "Português",
-    "big techs",
-    "Câmara dos Deputados",
-    "lobby",
-    "política",
-    "tecnologia"
-   ]
-  },
-  {
-   "id": "1855102",
-   "titulo": "ONU pede US$ 37 bilhões para ajuda humanitária em 2027",
-   "resumo": "Organização quer prestar assistência a 148 milhões de pessoas 13 milhões a mais do que a meta de 2026; recursos serão usados para salvar vidas em zonas de guerra, emergências climáticas e epidemias; principais focos de ajuda são Território...",
-   "corpo_html": "Organização quer prestar assistência a 148 milhões de pessoas 13 milhões a mais do que a meta de 2026; recursos serão usados para salvar vidas em zonas de guerra, emergências climáticas e epidemias; principais focos de ajuda são Território Palestino Ocupado, Sudão, Síria e Ucrânia.&nbsp;",
-   "imagem": "dados/imagens/1855102.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-07T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855102",
-   "tags": []
-  },
-  {
    "id": "fifa-apresenta-mascote-da-copa-do-mundo-feminina-de-2027-no-brasil",
    "titulo": "Fifa apresenta a mascote da Copa do Mundo Feminina de 2027 no Brasil",
    "resumo": "A Fifa apresentou ao público neste domingo (6) a mascote oficial da Copa do Mundo Feminina de 2027 no Brasil, a primeira da América do Sul. O nome dela é Zanara, uma arara colorida nativa da Mata Atlântica. A personagem foi apresentada...",
@@ -2014,44 +1961,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "governo-discute-neste-domingo-acoes-contra-queimadas",
-   "titulo": "Governo discute neste domingo ações contra queimadas",
-   "resumo": "A região do Polo Tapajós, no Norte do país, está no centro da atenção dos governos estadual e federal para o combate às queimadas. Localizada no oeste do Pará, entre os municípios paraenses de Santarém e Belterra, é conhecida pelas praias...",
-   "corpo_html": "<p><strong>A região do Polo Tapajós, no <a href=\"https://agenciabrasil.ebc.com.br/tags/regiao-norte\" target=\"_blank\" rel=\"noopener nofollow\">Norte do país</a>, está no centro da atenção dos governos estadual e federal para o combate às <a href=\"https://agenciabrasil.ebc.com.br/tags/queimadas\" target=\"_blank\" rel=\"noopener nofollow\">queimadas</a>. Localizada no oeste do Pará, entre os municípios paraenses de Santarém e Belterra, é conhecida pelas praias de rio e pela extensa área de floresta.</strong></p>\n\n<p>Além das ações de campo nos parques e áreas de conservação, ocorreu neste domingo reunião de alinhamento na sede do Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio), em Santarém (PA), para alinhar prioridades de trabalho durante esta semana.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-brasil-nunca-esteve-tao-preparado-para-enfrentar-el-nino\" target=\"_blank\" rel=\"noopener nofollow\">Lula diz que Brasil nunca esteve tão preparado para enfrentar El Niño.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-amplia-acoes-contra-queimadas-na-regiao-norte\" target=\"_blank\" rel=\"noopener nofollow\">Governo amplia ações contra queimadas na Região Norte.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/em-meio-queimadas-saude-entrega-fabrica-de-oxigenio-em-manaus\" target=\"_blank\" rel=\"noopener nofollow\">Em meio a queimadas, Saúde entrega fábrica de oxigênio em Manaus.</a></li></ul>Estão na agenda reuniões e planejamento de novas ações com prefeitos, secretários de meio ambiente, secretários de assistência social, Defesa Civil Estadual, representantes da sociedade civil, além de lideranças indígenas do Baixo Tapajós. </p>\n\n<p>“O Governo Federal vem atuando em Santarém e nos municípios da região com iniciativas que envolvem, sobretudo, a prevenção e combate aos incêndios, a fiscalização e repressão a quem provoca queimadas de forma criminosa, e o apoio à população na saúde e na assistência social”, explicou o secretário adjunto da Secretaria de Articulação e Monitoramento da Casa Civil, Paulo Eduardo Oliveira.</p>\n\n<p>A reunião contou com profissionais do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama), Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio), Defesa Civil Nacional, Força Nacional de Saúde, Força Nacional de Segurança Pública, Polícia Federal, Polícia Rodoviária Federal e Secretaria de Saúde Indígena (SESAI), Força de Proteção do Sistema Único de Assistência Social (FORSUAS) e Secretaria Nacional de Segurança Alimentar e Nutricional (SESAN). </p>\n\nNúmeros\n\n<p><strong>O Pará registrou até hoje total de 39.498 focos de queimadas, segundo o <a href=\"https://data.inpe.br/queimadas/bdqueimadas/\" target=\"_blank\" rel=\"noopener nofollow\">sistema BDQueimadas</a>, do Instituto Nacional de Pesquisas Espaciais (Inpe). O estado, que já é historicamente um dos que têm maior quantidade de registros, apresentou aumento de 139% em relação ao ano passado.</strong></p>\n\n<p>O aumento também foi registrado em outros estados da região, como Amapá, que teve 3451 focos e aumento de 309%, o Amazonas, com 9.266 focos e aumento de 109%, e Roraima, com 2005 focos e aumento de 118%. </p>\n\n<p>Apesar de quedas percentuais, Maranhão (19.606 focos e queda de 12%) e Mato Grosso (10548 focos e queda de 3%) ainda tiveram números chamativos.<br>\n </p>",
-   "imagem": "dados/imagens/governo-discute-neste-domingo-acoes-contra-queimadas.jpg",
-   "autor": "Guilherme Jeronymo - Repórter da Agência Brasil",
-   "data_iso": "2026-12-06T18:02:00-03:00",
-   "editoria": "Meio Ambiente",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-discute-neste-domingo-acoes-contra-queimadas",
-   "tags": [
-    "queimadas",
-    "incêndios",
-    "Região Norte",
-    "Tapajós",
-    "emergência ambiental"
-   ]
-  },
-  {
-   "id": "bb-alcanca-resultado-historico-em-avaliacao-socioambiental",
-   "titulo": "BB alcança resultado histórico em avaliação socioambiental",
-   "resumo": "O Banco do Brasil (BB) alcançou seu melhor desempenho histórico numa das principais plataformas internacionais de avaliação da gestão ambiental de empresas. No resultado de 2026 do Carbon Disclosure Project (CDP), a instituição manteve a...",
-   "corpo_html": "<p><strong>O <a href=\"https://www.bb.com.br/\" target=\"_blank\" rel=\"noopener nofollow\">Banco do Brasil (BB)</a> alcançou seu melhor desempenho histórico numa das principais plataformas internacionais de avaliação da gestão ambiental de empresas.</strong></p>\n\n<p>No resultado de 2026 do Carbon Disclosure Project (CDP), a instituição manteve a nota máxima no quesito<a href=\"https://agenciabrasil.ebc.com.br/tags/mudancas-climaticas-1\" target=\"_blank\" rel=\"noopener nofollow\"> mudanças climáticas</a> pelo terceiro ano consecutivo e avançou nas avaliações de Florestas e Segurança Hídrica, passando de B para A- nas duas categorias.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/fundo-amazonia-anuncia-r-94-mi-para-combate-incendios-florestais\" target=\"_blank\" rel=\"noopener nofollow\">Fundo Amazônia anuncia R$ 94 mi para combate a incêndios florestais.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/reuso-de-computadores-pelo-governo-brasileiro-gera-economia-de-agua\" target=\"_blank\" rel=\"noopener nofollow\">Reúso de computadores pelo governo brasileiro gera economia de água.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-11/mudancas-climaticas-836-das-areas-turisticas-estao-vulneraveis\" target=\"_blank\" rel=\"noopener nofollow\">Mudanças climáticas: 83,6% das áreas turísticas estão vulneráveis.</a></li></ul>Com o resultado A / A- / A-, o banco atingiu o nível de liderança nas três áreas avaliadas. Essa é a classificação mais elevada da metodologia do CDP, que considera as notas A e A-.</p>\n\nO que é CDP?\n\n<p><strong>O CDP é uma organização internacional sem fins lucrativos que opera um sistema global de divulgação e avaliação de informações ambientais de empresas, cidades e governos.</strong></p>\n\n<p>A plataforma coleta dados sobre temas como mudanças climáticas, desmatamento e recursos hídricos. Com base nas informações fornecidas, avalia como as organizações identificam riscos ambientais, estabelecem metas e adotam medidas para reduzir impactos.</p>\n\n<p>As notas vão de A a D-, sendo A a classificação máxima. A avaliação também considera a transparência das informações e a integração das questões ambientais à estratégia dos negócios.</p>\n\nAvanço nas avaliações\n\n<p>Em mudanças climáticas, o Banco do Brasil permanece na chamada A List do CDP, que reúne organizações com nota máxima. Segundo o levantamento, apenas 6% das empresas avaliadas em 2026 alcançaram esse resultado.</p>\n\n<p>A trajetória do banco mostra evolução nas três categorias:</p>\n\n<ul>\n\t<li>até 2023: nota B em mudanças climáticas.</li>\n\t<li>2024: nota A em mudanças climáticas e entrada na A List. Também começou a ser avaliado em florestas e segurança hídrica, com nota B nas duas áreas.</li>\n\t<li>2025: manutenção das notas B em florestas e segurança hídrica e da nota A em mudanças climáticas.</li>\n\t<li>2026: nota A em Mudanças Climáticas e A- em florestas e segurança hídrica.</li>\n</ul>\n\n<p><strong>Em nota, o vice-presidente de Governo e Sustentabilidade Empresarial do BB, José Ricardo Sasseron, afirmou que o resultado reflete a incorporação da sustentabilidade à estratégia e às atividades comerciais da instituição.</strong></p>\n\nCrédito sustentável\n\n<p>O avanço na avaliação ocorre em meio à ampliação dos negócios relacionados à agenda ambiental. Em setembro de 2026, a carteira de crédito sustentável do Banco do Brasil alcançou R$ 431,5 bilhões, o equivalente a aproximadamente 30% do volume total de crédito da instituição.</p>\n\n<p>A carteira reúne financiamentos destinados a atividades como:</p>\n\n<ul>\n\t<li>agricultura de baixo carbono;</li>\n\t<li>energias renováveis;</li>\n\t<li>bioeconomia;</li>\n\t<li>conservação florestal e reflorestamento;</li>\n\t<li>recuperação de áreas degradadas.</li>\n</ul>\n\n<p>Durante a <a href=\"https://agenciabrasil.ebc.com.br/tags/cop31\" target=\"_blank\" rel=\"noopener nofollow\">31ª Conferência das Nações Unidas sobre as Mudanças Climáticas de 2026 (COP31)</a>, o banco ampliou a cooperação internacional em iniciativas relacionadas a finanças sustentáveis, transição energética, conservação da biodiversidade e mercado de carbono. A instituição anunciou parcerias com instituições multilaterais, organismos internacionais, governos e sociedade civil.</p>",
-   "imagem": "dados/imagens/bb-alcanca-resultado-historico-em-avaliacao-socioambiental.jpg",
-   "autor": "Wellton Máximo – Repórter da Agência Brasil",
-   "data_iso": "2026-12-06T17:42:00-03:00",
-   "editoria": "Meio Ambiente",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/bb-alcanca-resultado-historico-em-avaliacao-socioambiental",
-   "tags": [
-    "Banco do Brasil",
-    "Mudanças Climáticas",
-    "economia",
-    "Florestas",
-    "Água"
-   ]
-  },
-  {
    "id": "exercito-israelense-mata-lider-da-ala-armada-do-hamas-em-gaza",
    "titulo": "Exército israelense mata líder da ala armada do Hamas em Gaza",
    "resumo": "As forças armadas de Israel informaram neste domingo (6) que mataram o líder da ala armada do Hamas em um ataque na madrugada em Gaza. Segundo moradores locais e profissionais de saúde, o ataque causou a morte de seis pessoas, incluindo...",
@@ -2083,24 +1992,6 @@ window.GM_DADOS = {
     "EUA",
     "Donald Trump",
     "fuzilamento"
-   ]
-  },
-  {
-   "id": "lula-diz-que-brasil-nunca-esteve-tao-preparado-para-enfrentar-el-nino",
-   "titulo": "Lula diz que Brasil nunca esteve tão preparado para enfrentar El Niño",
-   "resumo": "O presidente Luiz Inácio Lula da Silva afirmou neste domingo (6) que o Brasil nunca esteve tão preparado para enfrentar o El Niño. A declaração foi feita durante uma live com o deputado federal André Janones. Lula afirmou que, no último...",
-   "corpo_html": "<p><strong>O presidente <u><a href=\"https://agenciabrasil.ebc.com.br/tags/lula\" target=\"_blank\" rel=\"noopener nofollow\">Luiz Inácio Lula da Silva</a></u> afirmou neste domingo (6) que o Brasil nunca esteve tão preparado para enfrentar o <a href=\"https://agenciabrasil.ebc.com.br/tags/el-nino\" target=\"_blank\" rel=\"noopener nofollow\">El Niño</a>. A declaração foi feita durante uma <em>live</em> com o deputado federal André Janones. </strong></p>\n\n<p>Lula afirmou que, no último ano, o governo fez reuniões com 24 ministérios, Defesa Civil e forças militares para preparar ações contra as consequências do fenômeno climático. </p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-amplia-acoes-contra-queimadas-na-regiao-norte\" target=\"_blank\" rel=\"noopener nofollow\">Governo amplia ações contra queimadas na Região Norte.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/em-meio-queimadas-saude-entrega-fabrica-de-oxigenio-em-manaus\" target=\"_blank\" rel=\"noopener nofollow\">Em meio a queimadas, Saúde entrega fábrica de oxigênio em Manaus.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/santarem-tem-nova-ubs-para-fortalecer-assistencia-em-meio-queimadas\" target=\"_blank\" rel=\"noopener nofollow\">Santarém tem nova UBS para fortalecer assistência em meio a queimadas.</a></li></ul>Sobre as<a href=\"https://agenciabrasil.ebc.com.br/tags/queimadas\" target=\"_blank\" rel=\"noopener nofollow\"> queimadas na Região Norte do país</a>, Lula disse que a situação se agravou porque o estado do Pará demorou a destinar policiais para atuarem contra o fogo. De acordo com ele, há, no momento, mil homens e mulheres trabalhando no combate aos incêndios, além de 18 aeronaves, 96 veículos e três embarcações. </p>\n\n<p>O presidente também citou pessoas indiciadas por suspeita de causar incêndios propositalmente e pediu à Justiça que atue com rapidez nesses processos. </p>\n\n<p>Na última sexta-feira (4), o governo anunciou uma série de <a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-amplia-acoes-contra-queimadas-na-regiao-norte\" target=\"_blank\" rel=\"noopener nofollow\">medidas para reforçar o combate aos incêndios</a> e ampliar a assistência às populações afetadas. </p>\n\n<p>Entre as medidas estão:</p>\n\n<ul>\n\t<li>mais equipamentos e profissionais de saúde;</li>\n\t<li>contratação de brigadistas;</li>\n\t<li>doação de alimentos;</li>\n\t<li>apoio às comunidades indígenas. </li>\n</ul>",
-   "imagem": "dados/imagens/lula-diz-que-brasil-nunca-esteve-tao-preparado-para-enfrentar-el-nino.jpg",
-   "autor": "Iara Balduino - Repórter da Agência Brasil",
-   "data_iso": "2026-12-06T15:24:00-03:00",
-   "editoria": "Política",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-brasil-nunca-esteve-tao-preparado-para-enfrentar-el-nino",
-   "tags": [
-    "Lula",
-    "queimadas",
-    "Região Norte",
-    "El Niño"
    ]
   },
   {
@@ -2178,26 +2069,6 @@ window.GM_DADOS = {
     "Piauí",
     "Pará",
     "Bahia"
-   ]
-  },
-  {
-   "id": "com-robert-scheidt-brasil-vai-quartas-do-mundial-de-vela-no-rj",
-   "titulo": "Com Robert Scheidt, Brasil vai às quartas do Mundial de Vela no RJ",
-   "resumo": "Liderada pelo bicampeão olímpico Robert Scheidt, a seleção brasileira avançou às quartas de final da Copa do Mundo de Vela (SSL Gold Cup, em inglês),disputada na Baía de Guanabara, no Rio de Janeiro. Na regata deste sábado (5), o time...",
-   "corpo_html": "<p>Liderada pelo bicampeão olímpico Robert Scheidt, a seleção brasileira avançou às quartas de final da Copa do Mundo de Vela (SSL Gold Cup, em inglês),disputada na Baía de Guanabara, no Rio de Janeiro. Na regata deste sábado (5), o time canarinho chegou em terceiro lugar, resultado suficiente para selar a classificação em segundo lugar no Grupo B, com14 pontos, atrás apenas da Malásia, que soma 17.</p>\n\n<p>Apenas os dois primeiros colocados na chave arremataram vaga nas quartas, que começam na próxima segunda (7). O Brasil enfrentará as seleções da Espanha e da Itália, e o vencedor do Grupo D (França, Argentina ou Uruguai). A competição tem <a href=\"https://www.youtube.com/@Starsailors/streams\" target=\"_blank\" rel=\"noopener nofollow\"><strong>transmissão ao vivo</strong></a> no canal oficial da Star Sailors League (SSL) no YouTube.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-11/portugal-estreia-com-vitoria-de-virada-na-copa-do-mundo-de-vela-no-rj\" target=\"_blank\" rel=\"noopener nofollow\">Portugal estreia com vitória de virada na Copa do Mundo de vela no RJ.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/selecao-feminina-sofre-virada-do-japao-em-ultimo-compromisso-do-ano\" target=\"_blank\" rel=\"noopener nofollow\">Seleção feminina sofre virada do Japão em último compromisso do ano .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/brasil-conhece-adversarios-no-mundial-de-volei-masculino-de-2027\" target=\"_blank\" rel=\"noopener nofollow\">Brasil conhece adversários no Mundial de vôlei masculino de 2027.</a></li></ul>Adversária direta do Brasil na luta pela classificação, a Polônia cruzou a linha de chegada na quarta posição e acabou eliminada, com oito pontos. Embora tenha vencido a regata decisiva, a Ucrânia também deu adeus ao Mundial: terminou em terceiro lugar na classificação da chave, com 11 pontos.</p>\n\n<blockquote>\n\n \n\n \n\n \n\n \n\n<a href=\"https://www.instagram.com/p/DgimQUZFpc0/?utm_source=ig_embed&amp;amp;utm_campaign=loading\" target=\"_blank\" rel=\"noopener nofollow\"></a>\n\n<a href=\"https://www.instagram.com/p/DgimQUZFpc0/?utm_source=ig_embed&amp;amp;utm_campaign=loading\" target=\"_blank\" rel=\"noopener nofollow\">Ver esse post no Instagram</a>\n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n<p><a href=\"https://www.instagram.com/p/DgimQUZFpc0/?utm_source=ig_embed&amp;amp;utm_campaign=loading\" target=\"_blank\" rel=\"noopener nofollow\">Um post compartilhado por SSL Gold Cup (@sslgoldcup)</a></p>\n\n</blockquote>\n\n<p>A equipe brasileira travou uma batalha constante com os poloneses, os únicos que ainda lutavam por vaga nas quartas, já que a Malásia liderava a chave com vantagem e a Ucrânia não tinha mais chances de classificação. Logo no início da prova, os poloneses queimaram a largada, e como penalização tiveram que retornar. Mesmo assim, a equipe brasileira seguiu marcando de perto a equipe adversária, evitando a ultrapassagem. Enquanto isso, Ucrânia e Malásia seguiam na dianteira.</p>\n\n<p>\"Estávamos bastante abertos no começo, mas a Polônia veio em nossa direção e acabamos nos envolvendo um pouco. Percebemos que eles estavam chegando muito cedo à linha, então conseguimos nos posicionar por trás, e eles acabaram voltando. Mas a Malásia fez a melhor largada e começou a nos atacar. Isso deu à Polônia a oportunidade de voltar. Foi uma regata muito estressante, com muitas situações e muitos ataques, mas estou muito feliz porque a equipe manteve a calma e conseguimos chegar às quartas de final”, comemorou Scheidt após a classificação.</p>\n\n<p>O time canarinho, comandado pelo técnico Henrique Haddad, disputa o Mundial com 10 velejadores. Além de Scheidt, a equipe conta com Joca Signorini (função de tático), Alfredo Rovere, Bruna Patrício, Guilherme Hamelmann, Andres Leandro Azambuya, Mário Sérgio de Jesus Júnior, Mário Tinoco, André Fonseca e Giovanna Prada. </p>\n\nDemais classificados\n\n<p>Também neste sábado (5), Canadá e Lituânia avançaram pelo Grupo C, com 15 pontos cada um. No mesma chave, Suécia (11) e Hungria (nove) foram eliminadas.</p>\n\n<p>No grupo A, Suiça (10 pontos) e Portugal (nove) avançaram pela pontuação acumulada, já que a comissão de regatas decidiu não realizar a última prova neste sábado (5). Equador (seis) e Nova Zelândia (cinco) se despediram do Mundial. </p>\n\nProgramação\n\n<p>Quartas de final - de 7 a 10 de dezembro;</p>\n\n<p>Semifinais -  sábado (12);</p>\n\n<p>Regata final (decisão do título mundial) - domingo (13). </p>",
-   "imagem": "dados/imagens/com-robert-scheidt-brasil-vai-quartas-do-mundial-de-vela-no-rj.jpg",
-   "autor": "Agência Brasil",
-   "data_iso": "2026-12-05T20:33:00-03:00",
-   "editoria": "Esporte",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/com-robert-scheidt-brasil-vai-quartas-do-mundial-de-vela-no-rj",
-   "tags": [
-    "Esportes",
-    "copa do mundo de vela",
-    "Baía de Guanabara",
-    "quartas de final",
-    "classificado",
-    "Polônia"
    ]
   },
   {
@@ -2326,25 +2197,6 @@ window.GM_DADOS = {
     "Fuzis",
     "PM",
     "Rio de Janeiro"
-   ]
-  },
-  {
-   "id": "moraes-vota-favor-da-lei-da-dosimetria-e-placar-esta-4-0-no-stf",
-   "titulo": "Moraes vota a favor da Lei da Dosimetria e placar está 4 a 0 no STF",
-   "resumo": "O ministro do Supremo Tribunal Federal (STF) Alexandre de Moraes votou, nesta sexta-feira (4), a favor da Lei da Dosimetria. Ele julgou “improcedentes” as quatros ações diretas de inconstitucionalidade (ADIs) que questionam a norma que...",
-   "corpo_html": "<p><strong>O ministro do Supremo Tribunal Federal (STF) Alexandre de Moraes votou, nesta sexta-feira (4), a favor da Lei da Dosimetria. </strong>Ele julgou “improcedentes” as quatros ações diretas de inconstitucionalidade (ADIs) que questionam a norma que reduz a pena para condenados por crimes contra a democracia.</p>\n\n<p><strong>Os ministros Dias Toffoli, Gilmar Mendes e Cristiano Zanin seguiram o voto do relator, deixando o placar do julgamento em 4 a 0 a favor da validade da legislação. Faltam apenas mais dois votos favoráveis para a regra ser considerada constitucional.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/entidades-veem-risco-democracia-em-julgamento-da-lei-da-dosimetria\" target=\"_blank\" rel=\"noopener nofollow\">Entidades veem risco à democracia em julgamento da Lei da Dosimetria.</a></li></ul>O Supremo iniciou hoje, em plenário virtual, o julgamento das ações que questionam a lei e foram apresentadas pelas federações PSOL-Rede e PT-PV-PCdoB, pelo PDT e pela Associação Brasileira de Imprensa (ABI).</p>\n\n<p>A Lei da Dosimetria (<a href=\"https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15402.htm\" target=\"_blank\" rel=\"noopener nofollow\">15.402/2026</a>) foi <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-05/dosimetria-alcolumbre-promulga-lei-que-beneficia-condenados-pelo-81\" target=\"_blank\" rel=\"noopener nofollow\">promulgada</a> em maio de 2026 após o Congresso derrubar o <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-01/lula-veta-integralmente-pl-da-dosimetria\" target=\"_blank\" rel=\"noopener nofollow\">veto integral</a> ao projeto do presidente Luiz Inácio Lula da Silva. A norma deve beneficiar os condenados pela trama golpista ligada ao 8 de janeiro de 2023, incluindo o ex-presidente Jair Bolsonaro.</p>\n\n<p>Ao receber as ADIs, o relator Moraes <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-05/moraes-suspende-aplicacao-da-lei-da-dosimetria-ate-decisao-do-stf\" target=\"_blank\" rel=\"noopener nofollow\">suspendeu os efeitos da norma</a> até o STF finalizar a análise do caso. O julgamento virtual segue aberto até o dia 15 de dezembro, podendo se encerrar antes desse prazo.</p>\n\n<!-- scald=468468:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=468468 -->\nMinistro Alexandre de Moraes votou pela validade da Lei da Dosimetria - <strong>Foto: Victor Piemonte/Arquivo STF</strong><!--END copyright=468468-->\n\n<p>A lei aprovada proíbe a aplicação cumulativa de penas por crimes de golpe de Estado e abolição violenta do Estado Democrático de Direito quando praticadas no mesmo contexto. Além disso, estabelece condições mais favoráveis de progressão de regime para condenados por crimes contra a democracia.</p>\n\n<p>Os partidos e a associação que ingressaram no STF contra a norma alegam irregularidades no processo legislativo, assim como “inconstitucionalidade material” da regra por ela enfraquecer a proteção ao Estado Democrático de Direito ao relativizar atos de ruptura democrática.</p>\n\n<blockquote>\n<p>“A Constituição Federal não impõe a maximização punitiva nem engessa o legislador na formatação das frações de diminuição ou de agravação de penas”, justificou Moraes ao julgar improcedente as ADIs.</p>\n</blockquote>\n\nRiscos à democracia\n\n<p>Em nota, o Pacto Pela Democracia – coalizão que reúne dezenas de organizações da sociedade civil – aponta <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/entidades-veem-risco-democracia-em-julgamento-da-lei-da-dosimetria\" target=\"_blank\" rel=\"noopener nofollow\">risco ao processo democrático do Brasil</a> no julgamento da Lei da Dosimetria.</p>\n\n<!-- scald=311312:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=311312 -->\n<!--copyright=311312-->Manifestantes invadem Palácio do Planalto no 8 de janeiro de 2023 - Foto: Marcelo Camargo/Arquivo Agência Brasil<!--END copyright=311312-->\n\n<p>A gerente de Incidência do Pacto pela Democracia, Natália Neris, afirmou que as organizações não negam a legitimidade do debate sobre a proporcionalidade das penas, mas que enxergam um risco de produzir formas indiretas de anistia.</p>\n\n<p>“A responsabilização cumpre uma função que vai muito além da dimensão penal. Ela estabelece limites ao exercício do poder e sinaliza às gerações presentes e futuras que a violência não é um instrumento legítimo de disputa política”, disse.</p>\n\n<em>Democracia Inabalada</em>\n\n<p><strong>Das 1.535 pessoas condenadas pelos atos ligados ao 8 de janeiro, cerca de 70% receberam penas restritivas de direitos ou celebraram acordos de não persecução penal.</strong></p>\n\n<p>Em 19 de novembro de 2023, 13% dos condenados continuavam presos, incluindo os casos de prisão domiciliar. Os dados são do <a href=\"https://noticias.stf.jus.br/wp-content/uploads/2026/11/Relatorio_do_Gabinete_Alexandre_de_Moraes_08_de_janeiro____19-11-26_v3.pdf\" target=\"_blank\" rel=\"noopener nofollow\">relatório <em>Democracia Inabalada</em></a>, produzido pelo relator do julgamento no STF, ministro Alexandre de Moraes.</p>\n\n<p><strong>Saiba mais no Repórter Brasil Tarde, da TV Brasil</strong></p>",
-   "imagem": "dados/imagens/moraes-vota-favor-da-lei-da-dosimetria-e-placar-esta-4-0-no-stf.jpg",
-   "autor": "Lucas Pordeus León - Repórter da Agência Brasil",
-   "data_iso": "2026-12-04T16:14:00-03:00",
-   "editoria": "Justiça",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-vota-favor-da-lei-da-dosimetria-e-placar-esta-4-0-no-stf",
-   "tags": [
-    "stf",
-    "Lei da Dosimetria",
-    "Alexandre de Moraes",
-    "8 de janeiro",
-    "Golpe de Estado"
    ]
   },
   {
