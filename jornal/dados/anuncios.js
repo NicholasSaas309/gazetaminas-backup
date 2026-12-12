@@ -8,16 +8,18 @@ window.GM_ANUNCIOS = {
     "video": ""
   },
   "meio": {
-    "imagem": "dados/anuncios/meio.jpg?v=1796660725592",
+    "imagem": "dados/anuncios/meio.jpg?v=1797110671572",
     "link": "",
     "ativo": true,
-    "legenda": ""
+    "legenda": "",
+    "video": ""
   },
   "inferior": {
     "imagem": "",
     "link": "",
     "ativo": true,
-    "legenda": ""
+    "legenda": "",
+    "video": "dados/anuncios/inferior.mp4?v=1797110674735"
   },
   "lateral": {
     "imagem": "",
