@@ -276,31 +276,38 @@ function renderHome() {
 }
 
 /* ------------------------------ publicidade ----------------------- */
-function bannerHTML(slot, rotulo) {
-  const a = ANUNCIOS[slot] || {};
-  const ativo = a.ativo !== false;
+// Renderiza UM anúncio (vídeo / imagem / texto), com legenda opcional embaixo.
+function unidadeAnuncioHTML(a) {
   const legenda = a.legenda ? `<div class="pub-legenda">${esc(a.legenda)}</div>` : "";
   const comLink = (html) => a.link
     ? `<a href="${esc(a.link)}" target="_blank" rel="noopener sponsored">${html}</a>` : html;
-
-  // 1) vídeo: loop, mudo por padrão, com botão de mutar/desmutar
-  if (ativo && a.video) {
+  if (a.video) {
     const v = `<video class="pub-media" src="${esc(a.video)}" autoplay loop muted playsinline
                  preload="metadata"></video>`;
     const box = `<div class="pub-video">${comLink(v)}` +
       `<button class="pub-mute" type="button" onclick="return GM.mute(this)" aria-label="Ativar som">🔇</button></div>`;
-    return `<div class="publicidade">${box}${legenda}</div>`;
+    return `<div class="pub-item">${box}${legenda}</div>`;
   }
-  // 2) imagem
-  if (ativo && a.imagem) {
+  if (a.imagem) {
     const im = `<img class="pub-img" src="${esc(a.imagem)}" alt="Publicidade" loading="lazy">`;
-    return `<div class="publicidade">${comLink(im)}${legenda}</div>`;
+    return `<div class="pub-item">${comLink(im)}${legenda}</div>`;
   }
-  // 3) só texto (sem mídia): usa a legenda como anúncio
-  if (ativo && a.legenda) {
-    return `<div class="publicidade">${comLink(`<div class="pub-texto">${esc(a.legenda)}</div>`)}</div>`;
+  if (a.legenda) {
+    return `<div class="pub-item">${comLink(`<div class="pub-texto">${esc(a.legenda)}</div>`)}</div>`;
   }
-  // 4) vazio: selo
+  return "";
+}
+
+// Um espaço pode ter VÁRIOS anúncios (lista); eles se organizam em grade.
+function bannerHTML(slot, rotulo) {
+  const raw = ANUNCIOS[slot];
+  const itens = (Array.isArray(raw) ? raw : (raw ? [raw] : []))
+    .filter(a => a && a.ativo !== false && (a.video || a.imagem || a.legenda));
+  if (itens.length) {
+    const cls = "pub-grupo " + (slot === "lateral" ? "lateral" : "full");
+    return `<div class="publicidade"><div class="${cls}">` +
+      itens.map(unidadeAnuncioHTML).join("") + `</div></div>`;
+  }
   return `<div class="publicidade vazio"><div class="pub-ph">` +
     `<b>PUBLICIDADE</b><span>${esc(rotulo || "BANNER")}</span></div></div>`;
 }
