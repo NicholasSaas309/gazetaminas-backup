@@ -345,7 +345,6 @@ function sidebarHTML() {
         </ol>
       </div>
     </div>
-    ${newsletterHTML()}
     ${bannerHTML("lateral", "BANNER 300×250")}
     <div class="widget envie">
       <h3>Envie seu conteúdo</h3>
