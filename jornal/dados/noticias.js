@@ -8,7 +8,7 @@ window.GM_DADOS = {
   "Brasil de Fato"
  ],
  "credito_fonte": "Agência Brasil • ONU News • Agência Pública • Brasil de Fato",
- "atualizado_em": "2026-12-13T02:26:35.374642+00:00",
+ "atualizado_em": "2026-12-13T16:44:50.530214+00:00",
  "editorias": [
   "Política",
   "Economia",
@@ -23,6 +23,247 @@ window.GM_DADOS = {
   "Geral"
  ],
  "noticias": [
+  {
+   "id": "oscar-do-turismo-rio-e-eleito-melhor-destino-de-praia-sul-americano",
+   "titulo": "Oscar do Turismo: Rio é eleito melhor destino de praia sul-americano",
+   "resumo": "Conhecida no mundo pela orla de Copacabana, com seu calçado icônico de pedras portuguesas, a cidade do Rio de Janeiro recebeu nesse sábado (12) dois prêmios internacionais de turismo concedidos pelo World Travel Awards. A premiação...",
+   "corpo_html": "<p>Conhecida no mundo pela orla de Copacabana, com seu calçado icônico de pedras portuguesas, a cidade do Rio de Janeiro recebeu nesse sábado (12) dois prêmios internacionais de turismo concedidos pelo World Travel Awards. A premiação internacional reconhece destinos e empresas do setor e é conhecida como o \"Oscar do Turismo\".</p>\n\n<p><strong>A cidade venceu nas categorias South America's Leading Beach Destination (principal destino de praia da América do Sul) – pela segunda vez consecutiva – e South America's Leading Sports Tourism Destination (principal destino de turismo esportivo), superando Buenos Aires, na Argentina, Lima, no Peru, entre outros destinos.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/camara-do-rio-aprova-taxa-para-turistas-que-se-hospedarem-na-cidade\" target=\"_blank\" rel=\"noopener nofollow\">Câmara do Rio aprova taxa para turistas que se hospedarem na cidade.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasileiros-viajaram-mais-em-2025-e-gasto-com-turismo-bateu-recorde\" target=\"_blank\" rel=\"noopener nofollow\">Brasileiros viajaram mais em 2025; gasto com turismo bateu recorde.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/turismo-estrangeiro-movimentou-r-53-bi-na-economia-brasileira-em-2026\" target=\"_blank\" rel=\"noopener nofollow\">Turismo estrangeiro movimentou R$ 53 bi na economia brasileira em 2026.</a></li></ul>No Rio, <strong>a premiação ainda reconheceu o Bondinho do Pão de Açúcar como o melhor teleférico do mundo, um prêmio inédito</strong>. A atração superou concorrentes do Vietnã, da África do Sul e da Armênia.</p>\n\n<p>Maldivas foi a grande vencedora da edição de 2026 do prêmio, liderando a categoria de World's Leading Destination. Já o Chile foi o mais votado como World's Leading Adventura Tourism Destination. A cidade portuguesa de Algarve foi escolhida a World’s Leading Beach Destination.</p>\n\n<p>Os vencedores foram definidos por votação <em>on-line</em> aberta a profissionais do turismo e ao público, embora o voto de especialistas tenha peso diferenciado. As categorias abrangem desde destino turísticos até atrativos e hotéis.</p>",
+   "imagem": "dados/imagens/oscar-do-turismo-rio-e-eleito-melhor-destino-de-praia-sul-americano.jpg",
+   "autor": "Isabela Vieira - Repórter da Agência Brasil",
+   "data_iso": "2026-12-13T13:28:00-03:00",
+   "editoria": "Geral",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/oscar-do-turismo-rio-e-eleito-melhor-destino-de-praia-sul-americano",
+   "tags": [
+    "Rio de Janeiro",
+    "turismo",
+    "Oscar do Turismo",
+    "World Travel Awards"
+   ]
+  },
+  {
+   "id": "rio-lenda-do-jornalismo-policial-luarlindo-ernesto-morre-aos-82-anos",
+   "titulo": "Rio: lenda do jornalismo policial, Luarlindo Ernesto morre aos 82 anos",
+   "resumo": "O jornalista Luarlindo Ernesto, um dos repórteres investigativos mais antigos em atividade no Rio de Janeiro, morreu nesse sábado (12), aos 82 anos. Luar, como era carinhosamente chamado, estava internado com uma infecção pulmonar desde...",
+   "corpo_html": "<p><strong>O jornalista Luarlindo Ernesto, um dos repórteres investigativos mais antigos em atividade no Rio de Janeiro, morreu nesse sábado (12), aos 82 anos. Luar, como era carinhosamente chamado, estava internado com uma infecção pulmonar desde quinta-feira (10), no Hospital AmericanCor, na zona norte do Rio. Ele deixa três filhos.</strong></p>\n\n<p>O Sindicato dos Jornalistas Profissionais do Município do Rio de Janeiro manifestou pesar por meio de nota. A entidade lembrou que Luarlindo começou a trabalhar aos 14 anos, no Jornal <em>Última Hora</em>, e passou por grandes redações ao longo da carreira, laureada com três prêmios Esso – um dos maiores reconhecimentos dados a repórteres investigativos.</p>\n\n<p>O sindicato destacou, entre as coberturas premiadas de Luarlindo, a do atentado ao Riocentro, em 1981, sobre a vida do mafioso italiano Tommaso Buscetta, no Brasil, nos anos 1980, além do caso Amarildo. O pedreiro desapareceu após ser torturado por 12 policiais militares, na Favela da Rocinha, em 2013.</p>\n\n<p>O profissional ainda mantinha uma coluna em Jornal <em>O Dia</em>, publicada aos sábados com histórias da profissão, até precisar se afastar por causa da saúde. A última edição é de 29 de setembro.</p>\n\n<p>Nota no jornal revela que ele era apaixonado pela profissão e sua marca era o bom humor. \"O prazer em exercer a profissão foi um dos principais motivos para que continuasse na ativa, mantendo o mesmo entusiasmo e disposição de quando começou.\"</p>\n\n<p>O repórter também participou, mais recentemente, da série da TV Globo <em>Vale o Escrito</em>, na qual compartilhou sua opinião sobre o crime, no Rio, e do <em>podcast</em> República de Milícias.</p>\n\n<p>Em maio de 2026, foi lançada a biografia <em>Luar – O Último Repórter dos Anos de Chumbo</em>, escrita por Elenilce Bottari. Sua história também foi retratada no documentário <em>Com as Próprias Mãos</em> (2023), dirigido por José Francisco Tapajós.</p>\n\n<p><strong>O corpo será velado na segunda-feira (14), a partir das 10h, no 9º andar da Associação Brasileira de Imprensa (ABI), no centro do Rio de Janeiro. Em seguida, será cremado no Cemitério de São João Batista, na zona sul da cidade.</strong></p>",
+   "imagem": "dados/imagens/rio-lenda-do-jornalismo-policial-luarlindo-ernesto-morre-aos-82-anos.jpeg",
+   "autor": "Isabela Vieira - Repórter da Agência Brasil",
+   "data_iso": "2026-12-13T12:37:00-03:00",
+   "editoria": "Geral",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/rio-lenda-do-jornalismo-policial-luarlindo-ernesto-morre-aos-82-anos",
+   "tags": [
+    "obituário",
+    "Luarlindo Ernesto",
+    "jornalismo investigativo"
+   ]
+  },
+  {
+   "id": "anatel-abre-inscricoes-para-concurso-de-fotos-e-videos",
+   "titulo": "Anatel abre inscrições para concurso de fotos e vídeos",
+   "resumo": "Estão abertas as inscrições para o 4º Concurso de Fotos e Vídeos da Agência Nacional de Telecomunicações (Anatel). Os candidatos podem se inscrever gratuitamente até 3 de janeiro de 2027, pelo site da Agência. Com o tema Mundo Digital:...",
+   "corpo_html": "<p><strong>Estão abertas as inscrições para o 4º Concurso de Fotos e Vídeos da Agência Nacional de Telecomunicações (Anatel). Os candidatos podem se inscrever gratuitamente até 3 de janeiro de 2027, pelo site da Agência. </strong></p>\n\n<p>Com o tema Mundo Digital: Mais Respeito e Proteção, a edição 2027 do concurso propõe uma reflexão sobre proteção, cidadania digital, proteção de dados, combate à desinformação, prevenção ao cyberbullying e uso consciente das tecnologias. </p>\n\n<p>O concurso está dividido em três categorias: </p>\n\n<ul>\n\t<li>Foto (ampla concorrência), </li>\n\t<li>Foto feita por pessoa com 60 anos ou mais </li>\n\t<li>Vídeos, que poderão ter até 120 segundos de duração e devem ser publicados no YouTube como “não listado”. </li>\n</ul>\n\n<p>Os interessados devem ter mais de 18 anos e podem concorrer em mais de uma categoria, mas podem inscrever um único trabalho em cada uma.  </p>\n\n<p>As obras serão avaliadas por uma comissão julgadora nos critérios qualidade técnica, qualidade artística e adequação ao tema do concurso, sendo este o item de maior peso na nota da comissão. Os com melhor classificação irão a votação popular no site da Anatel. </p>\n\n<p>Serão premiados sete trabalhos, com valores entre R$ 1,5 mil e R$ 6 mil, totalizando R$ 26,5 mil em premiações.   </p>\n\n<p>O resultado está previsto para ser divulgado durante o evento <em>Mundo Digital: Mais Respeito e Proteção</em>, em 24 de março de 2027, quando também ocorrerá a cerimônia de premiação. Os vencedores terão passagens e diárias pagas para participar do evento em Brasília.</p>",
+   "imagem": "dados/imagens/anatel-abre-inscricoes-para-concurso-de-fotos-e-videos.jpg",
+   "autor": "Agência Brasil",
+   "data_iso": "2026-12-13T12:01:00-03:00",
+   "editoria": "Cultura",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/anatel-abre-inscricoes-para-concurso-de-fotos-e-videos",
+   "tags": [
+    "Anatel"
+   ]
+  },
+  {
+   "id": "diaz-canel-rechaca-ameacas-dos-eua-e-diz-que-nenhuma-potencia-governara-cuba",
+   "titulo": "Díaz-Canel rechaça ameaças dos EUA e diz que nenhuma potência governará Cuba",
+   "resumo": "O presidente de Cuba, Miguel Díaz-Canel, rechaçou neste sábado (12) as ameaças de agressão militar dos Estados Unidos. “A este país não o governará, dominará nem tutelará jamais nenhuma potência estrangeira.” A declaração foi dada em...",
+   "corpo_html": "O presidente de Cuba, Miguel Díaz-Canel, rechaçou neste sábado (12) as ameaças de agressão militar dos Estados Unidos. “A este país não o governará, dominará nem tutelará jamais nenhuma potência estrangeira.” A declaração foi dada em Havana, capital cubana, no encerramento do 12º pleno do Comitê Central do Partido Comunista de Cuba, em meio ao […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/13/diaz-canel-rechaca-ameacas-dos-eua-e-diz-que-nenhuma-potencia-governara-cuba/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-13T15:00:50+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/13/diaz-canel-rechaca-ameacas-dos-eua-e-diz-que-nenhuma-potencia-governara-cuba/",
+   "tags": [
+    "Internacional",
+    "ameaças militares",
+    "apagões em Cuba",
+    "bloqueio econômico",
+    "Crise energética",
+    "crise internacional"
+   ]
+  },
+  {
+   "id": "mega-sena-acumula-para-r-34-milhoes-confira-dezenas-sorteadas",
+   "titulo": "Mega-Sena acumula para R$ 34 milhões; confira dezenas sorteadas",
+   "resumo": "Nenhum apostador acertou as seis dezenas do Concurso 3.098 da Mega-Sena, realizado neste domingo (13), no Espaço da Sorte, em São Paulo. O prêmio acumulou e está estimado em R$ 16 milhões para o próximo sorteio, marcado para terça-feira...",
+   "corpo_html": "<p><strong>Nenhum apostador acertou as seis dezenas do Concurso 3.098 da Mega-Sena, realizado neste domingo (13), no Espaço da Sorte, em São Paulo. O prêmio acumulou e está estimado em R$ 16 milhões para o próximo sorteio, marcado para terça-feira (15).</strong></p>\n\n<p>Os números sorteados hoje foram: <strong>14 - 16 - 25 - 33 - 34 - 35.</strong></p>\n\n<ul>\n\t<li>42 apostas acertaram cinco dezenas e irão receber R$ 26.984,27 cada;</li>\n\t<li>2.504 apostas acertaram quatro dezenas e irão receber R$ 646,58 cada.</li>\n</ul>\n\nApostas\n\n<p>Para o próximo concurso, as apostas podem ser feitas até as 20h de terça-feira em qualquer lotérica do país ou pela internet, no <a href=\"https://www.loteriasonline.caixa.gov.br/silce-web/#/termos-de-uso\" target=\"_blank\" rel=\"noopener nofollow\"><em>site</em></a> ou aplicativo da Caixa.</p>\n\n<p>A aposta simples, com seis dezenas, custa R$ 6.</p>",
+   "imagem": "dados/imagens/mega-sena-acumula-para-r-34-milhoes-confira-dezenas-sorteadas.jpg",
+   "autor": "Agência Brasil",
+   "data_iso": "2026-12-13T11:57:00-03:00",
+   "editoria": "Geral",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-sena-acumula-para-r-34-milhoes-confira-dezenas-sorteadas",
+   "tags": [
+    "Mega-Sena",
+    "Caixa",
+    "Loterias"
+   ]
+  },
+  {
+   "id": "lula-viaja-para-o-g20-e-preve-reunioes-com-china-mexico-e-canada",
+   "titulo": "Lula viaja para o G20 e prevê reuniões com China, México e Canadá",
+   "resumo": "O presidente Luiz Inácio Lula da Silva embarca neste domingo (13) para Miami, nos Estados Unidos, onde participa da cúpula do G20, marcada para segunda-feira (14) e terça-feira (15). A previsão é que o avião presidencial decole de Brasília...",
+   "corpo_html": "<p><strong>O presidente Luiz Inácio Lula da Silva embarca neste domingo (13) para Miami, nos Estados Unidos, onde participa da cúpula do G20, marcada para segunda-feira (14) e terça-feira (15). A previsão é que o avião presidencial decole de Brasília nesta manhã, com retorno ao Brasil na madrugada de quarta-feira (16).</strong></p>\n\n<p>O G20 reúne as 19 maiores economias do planeta, mais União Europeia e União Africana. <strong>A agenda inclui uma reunião trilateral com a presidenta do México, Claudia Sheinbaum, e o primeiro-ministro do Canadá, Mark Carney. Lula também pretende se reunir com o presidente da China, Xi Jinping.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-pedidos-de-adiamento-da-escala-5x2\" target=\"_blank\" rel=\"noopener nofollow\">Lula contesta pedidos de adiamento da escala 5x2.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-defende-aprovacao-de-ajuste-fiscal-e-nega-reducao-de-beneficios\" target=\"_blank\" rel=\"noopener nofollow\">Lula defende aprovação de ajuste fiscal e nega redução de benefícios.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-enviara-projeto-para-regular-supersalarios-de-servidores\" target=\"_blank\" rel=\"noopener nofollow\">Lula diz que enviará projeto para regular supersalários de servidores.</a></li></ul>Os encontros foram anunciados por Lula durante uma transmissão ao vivo nas redes sociais, no sábado (12), ao lado do deputado federal André Janones (Rede-MG).</p>\n\n<p>“Tenho uma bilateral com o presidente Xi Jinping da China, e tenho uma trilateral com presidente do Canadá [Mark Carney] e a presidenta do México [Claudia Sheinbaum]”, afirmou.</p>\n\n<p>O presidente não detalhou os assuntos da conversa com o presidente da China. Em relação ao encontro com Sheinbaum e Carney, Lula disse que pretende melhorar as relações comerciais com Canadá e México. Entre os temas previstos para a reunião trilateral estão acordos comerciais, cooperação em defesa, minerais críticos e combate ao narcotráfico.</p>\n\nEncontro com sindicalistas\n\n<p><strong>Lula também anunciou uma reunião com representantes de sindicatos dos Estados Unidos. A previsão é receber entre 15 e 20 dirigentes para discutir as condições de trabalho no país.</strong></p>\n\n<p>“Vou ter uma novidade que o Trump não faz, eu vou fazer. Uma reunião com os trabalhadores americanos. Ou seja, eu vou receber uns 15 a 20 dirigentes sindicais americanos para discutir com eles como é que está a situação dos trabalhadores nos Estados Unidos”, disse, em referência ao presidente Donald Trump.</p>\n\n<p>Durante a cúpula, Lula também fará três discursos, cada um com duração máxima de cinco minutos. O presidente não informou quais temas pretende abordar nas intervenções.</p>\n\nPossível conversa com Trump\n\n<p><strong>Não há reunião formalmente marcada entre Lula e Trump, mas existe a expectativa de que os dois presidentes se encontrem em Miami</strong>. Em novembro, o ministro do Desenvolvimento, Indústria, Comércio e Serviços, Márcio Elias Rosa, avaliou como “muito provável” a realização do encontro.</p>\n\n<p>Na transmissão de sábado, <strong>Lula manifestou ainda interesse em conversar com Trump, Xi Jinping e o presidente da Rússia, Vladimir Putin, sobre os conflitos no Irã e na Ucrânia.</strong></p>\n\n<p>“Eu espero poder conversar nos Estados Unidos com os três grandes presidentes dos países grandes sobre a questão da paz”, afirmou. Esses encontros, porém, não foram confirmados na agenda oficial.</p>\n\nDivergências no G20\n\n<p>A cúpula ocorre em meio a divergências entre Brasil e Estados Unidos sobre propostas de energia e comércio internacional. O governo brasileiro defende referências às fontes alternativas e à transição energética, enquanto os americanos querem ampliar a oferta de energia sem incluir esses compromissos.</p>\n\n<p>Na área comercial, Washington propõe reduzir exigências regulatórias. O Brasil critica a resistência americana em discutir tarifas sobre produtos estrangeiros.</p>\n\n<p>Os impasses podem dificultar a construção de consenso e elevar o risco de a cúpula terminar sem uma declaração final conjunta.</p>\n\n<p>Na sexta-feira (12), o Ministério das Relações Exteriores da China confirmou a ida de Xi Jinping à reunião do G20. Segundo o órgão, o presidente chinês fará um discurso sobre propostas para estimular o crescimento econômico mundial. A participação ocorre em meio às negociações comerciais entre China e Estados Unidos.</p>",
+   "imagem": "dados/imagens/lula-viaja-para-o-g20-e-preve-reunioes-com-china-mexico-e-canada.jpg",
+   "autor": "Wellton Máximo - Repórter da Agência Brasil",
+   "data_iso": "2026-12-13T11:07:00-03:00",
+   "editoria": "Internacional",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-viaja-para-o-g20-e-preve-reunioes-com-china-mexico-e-canada",
+   "tags": [
+    "Lula",
+    "G20",
+    "Cúpula do G20",
+    "Miami",
+    "Estados Unidos"
+   ]
+  },
+  {
+   "id": "dia-do-forro-rio-de-janeiro-ganha-mapa-dos-forrozeiros-no-estado",
+   "titulo": "Dia do Forró: Rio de Janeiro ganha \"mapa\" dos forrozeiros no estado",
+   "resumo": "Neste 13 de dezembro é celebrado o Dia Nacional do Forró, data que marca o aniversário do Rei do Baião, Luiz Gonzaga, que em 2026 completaria 114 anos. O gênero musical recebeu um reforço para a preservação desse patrimônio do país. Uma...",
+   "corpo_html": "<p><strong>Neste 13 de dezembro é celebrado o Dia Nacional do Forró, data que marca o aniversário do Rei do Baião, Luiz Gonzaga, que em 2026 completaria 114 anos. </strong>O gênero musical recebeu um reforço para a preservação desse patrimônio do país. </p>\n\n<p><strong>Uma pesquisa</strong> realizada pelo Centro Nacional de Folclore e Cultura Popular (CNFCP), em parceria com as universidades Federal Fluminense (UFF) e do Estado do Rio de Janeiro (UERJ), <strong>mapeou a forte presença do forró no estado do Rio de Janeiro, que tem origem na migração de nordestinos para a região. </strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/bezerra-da-silva-cantava-visao-popular-sobre-realidade-brasileira\" target=\"_blank\" rel=\"noopener nofollow\">Bezerra da Silva cantava visão popular sobre realidade brasileira.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/encontro-no-rio-debate-futuro-da-literatura-indigena-no-brasil\" target=\"_blank\" rel=\"noopener nofollow\">Encontro no Rio debate futuro da literatura indígena no Brasil.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/rio-embratur-repassara-r-12-milhoes-para-escolas-do-grupo-especial\" target=\"_blank\" rel=\"noopener nofollow\">Rio: Embratur repassará R$ 12 milhões para escolas do Grupo Especial.</a></li></ul>Durante dois anos e meio de estudos, os pesquisadores constataram a presença do forró nas regiões Metropolitana, Costa Verde, Baixadas Litorâneas e Serrana do estado. Foram  identificados mestres, grupos, espaços culturais, festivais e quadrilhas. </p>\n\n<p>A pesquisa denominada <a href=\"https://inrc.iphan.gov.br/2-1-projetos/mapeamento-do-forro-no-rio-de-janeiro/?perpage=12&amp;amp;order=ASC&amp;amp;orderby=date&amp;amp;pos=0&amp;amp;source_list=term&amp;amp;source_entity_id=6672&amp;amp;ref=%2Fversao-do-inrc%2Fnovo%2F%3Fperpage%3D12%26view_mode%3Dmasonry%26paged%3D1%26order%3DASC%26orderby%3Ddate%26fetch_only%3Dthumbnail%252Ccreation_date%252Ctitle%252Cdescription%26fetch_only_meta%3D\" target=\"_blank\" rel=\"noopener nofollow\"><em>Mapeamento das Matrizes Tradicionais do Forró no Estado do Rio de Janeiro</em></a> é o primeiro projeto virtual do Inventário Nacional de Referências Culturais (INRC), metodologia usada pelo Instituto do Patrimônio Histórico e Artístico Nacional (Iphan) para a identificação, documentação e organização das informações sobre bens culturais, comunidades e territórios. </p>\n\n<p>O mapeamento inclui conteúdos em formato de documentário e podcast, além dos dados coletados. </p>\n\n<p>“Os dados colhidos sobre os forrozeiros, espaços culturais, festivais, feiras e quadrilhas juninas, sobre todos os aspectos envolvendo o forró, foram inseridos na plataforma”, explicou o pesquisador e professor da UFF, Edilberto José de Macedo Fonseca. </p>\n\n<p>A pesquisa não é um censo e, por isso, não traz números absolutos.  Na avaliação de Edilberto, seria praticamente impossível mapear toda a ampla rede forrozeira do estado, mas considerou que as 130 entrevistas realizadas refletem uma amostragem “bem representativa\".  </p>\n\n<blockquote>\n<p>“O fluxo migratório nordestino durante a segunda metade do século 20 para cá foi muito intenso. Gerou, de fato, uma cultura nordestina aqui no Rio muito forte”, completou. </p>\n</blockquote>\n\nDados \n\n<p>Os inventários são formados por fichas com informações sobre o bem cultural. No caso do Forró no Rio de Janeiro, foram 200 registros, que ainda podem aumentar. Isso porque, a plataforma abrirá a possibilidade de os detentores de saberes criarem fichas próprias. </p>\n\n<blockquote>\n<p>“Existe uma dinâmica muito grande nos bens de natureza imaterial. As pessoas formam grupos e se mudam, então, vão poder manter atualizadas as informações”, afirmou a antropóloga Ana Carolina Nascimento, da coordenação do CNFCP. </p>\n</blockquote>\n\n<p>O centro é uma unidade especial do Iphan.  </p>\n\nFeira de São Cristóvão<!-- scald=112121:cheio_8colunas -->\n            \n        \n    <!-- END scald=112121 -->\n<!--copyright=112121-->A Feira de São Cristóvão, no Rio de Janeiro, é um espaço que celebra as tradições e a cultura nordestina- <strong>Tânia Rêgo/Agência Brasil/Arquivo</strong><!--END copyright=112121-->\n\n<p><strong>Na análise do forró no estado, não só como um gênero musical, mas como espaço de articulação da comunidade nordestina, a pesquisa identificou a Feira de São Cristóvão, na Zona Norte do Rio, como um local determinante.  </strong></p>\n\n<p>Na visão do pesquisador, a história do espaço, que concentra estabelecimentos como restaurantes e lojas de artigos nordestinos, entre outros produtos, se confunde com a trajetória de Luiz Gonzaga, que também veio para o Rio no final da década de 40.  </p>\n\n<blockquote>\n<p>“Aos poucos a feira foi ganhando legitimidade no em torno do Pavilhão até que em 2003 é criado, no local, o Centro Luiz Gonzaga de Tradições Nordestinas”, lembrou o pesquisador.  </p>\n</blockquote>\n\n<p>O Pavilhão, projetado pelo arquiteto Sérgio Bernardes, foi inaugurado em 1962 para ser um local de exposições nacionais e internacionais e se transformou em ponto de encontro dos nordestinos. </p>\n\n<p><strong>De acordo com Fonseca, a feira tem atualmente mais visitantes que o Pão de Açúcar, cartão-postal do Rio. </strong></p>\n\nInfluências \n\n<p>De acordo com o Edilberto, uma especificidade encontrada na pesquisa foi uma variação do gênero, especialmente na Costa Verde e na Região Serrana do estado. Além das raízes nordestinas, nesses locais há influência de outros gêneros como o calango e as folias de reis, nos quais o uso da sanfona também é muito popularizado. </p>\n\n<blockquote>\n<p>“A gente sente que, nessas localidades, há uma influência de outras culturas mais do interior, já não mais marcadamente nordestinas”, afirmou Fonseca. </p>\n</blockquote>\n\n<p>O compositor e cantor Marcus Lucenna, que morreu em março deste ano, foi o primeiro entrevistado para a pesquisa na Região Serrana. “Fizemos ao todo cerca de 130 entrevistas e o primeiro foi ele, que era uma referência para toda essa cultura das matrizes tradicionais do forró no estado do Rio”, lamentou. </p>\n\nPatrimônio Nacional \n\n<!-- scald=280227:medio_4colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=280227 -->\n<!--copyright=280227-->Luiz Gonzaga, o Rei do Baião - <strong>Arquivo Nacional</strong><!--END copyright=280227-->\n\n<p><strong>Em dezembro de 2021, as Matrizes Tradicionais do Forró receberam do Iphan o reconhecimento como Patrimônio Cultural Imaterial do Brasil. Agora, aguarda a decisão da Organização das Nações Unidas para a Educação, a Ciência e a Cultura (Unesco) para o reconhecimento do Forró como Patrimônio Cultural Imaterial da Humanidade. </strong></p>\n\n<p>De acordo com Ana Carolina, em razão das próprias regras da Unesco, essa avaliação deve ocorrer em 2030. Ela acredita que o mapeamento realizado no Rio vai dar suporte a essa análise. </p>\n\n<p>Também conhecido como Forró de Raiz, o Forró Tradicional é descrito pelo Iphan como “uma expressão cultural conformada por tradições seculares de música e dança originárias da região Nordeste do país, como baião, xote, xaxado, arrasta-pé, rojão e coco”. Em geral, se apresenta com conjuntos musicais formados com sanfona, zabumba e triângulo, chamados de trios de forró, mas também tem mestres rabequeiros e bandas de pífano. </p>\n\n<p>Quando o Iphan faz o registro de um bem como Patrimônio Cultural do Brasil, de acordo com Ana Carolina, se dá o início a um processo de salvaguarda. Isso é feito a partir de um coletivo formado pelos detentores dos saberes, junto com instituições que, de alguma forma, têm potencial de serem parceiros e colaboradores desse bem. </p>\n\n<p>No caso da pesquisa fluminense, a ideia do mapeamento surgiu de uma demanda do Fórum de Forrozeiros do Rio de Janeiro. O trabalho se concretizou a partir de um edital do Iphan, em parceria com a Associação Cultural de Amigos do Museu do Folclore Edison Carneiro (Acamufec). </p>\n\n<p>“Havia uma demanda dos forrozeiros do Rio de Janeiro que queriam um inventário específico que desse conta de onde estão e quais são os espaços referenciais”, acrescentou, a antropóloga Diana Dianovsky, coordenadora geral de Identificação e Registro do Departamento de Patrimônio Imaterial (DPI) do Iphan.  </p>\n\n<p>De acordo com ela, bens culturais passam por processo de inventário desde o século  19, como metodologia para registrar o patrimônio de uma nação. Ela destaca que o Iphan usou a mesma metodologia para mapear referências culturais em vários territórios como das Congadas, em Minas Gerais, e das Folias de Reis, no Rio de Janeiro. </p>\n\n<blockquote>\n<p>“O forró é um dos muitos caminhos que a gente tem para pensar a importância dos nordestinos na construção do nosso país. Quando a gente vai, principalmente, na região metropolitana ver onde se faz forró hoje, na história desses imigrantes, por onde chegaram, os trabalhos que vieram fazer aqui, as instituições que constituíram”, analisou Ana Carolina Nascimento. </p>\n</blockquote>\n\n<p>No entendimento de Diana, os dados são fundamentais para a elaboração de políticas públicas culturais.  </p>\n\n<blockquote>\n<p>“A gente precisa de informação sobre quem são os detentores desses saberes, onde estão as principais demandas, qual é o valor que atribuem para aquele bem cultural”, afirmou. </p>\n</blockquote>\n\nDocumentário \n\n<p><em>De Onde Eu Vim – O Forró Nordestino no Rio de Janeiro</em> é o nome do documentário que integra o mapeamento e foi exibido no lançamento da pesquisa, no início deste mês. Com roteiro e direção de Rudá K. Andrade e Joana Corrêa, é uma homenagem à presença cultural dos nordestinos no Rio de Janeiro, como definem os produtores.  </p>\n\n<p>No filme, há depoimentos de Adélio Silva, Neidinha Rocha, Cassiano Beija-Flor, Betão da Paraíba e Moraes do Acordeon. “O documentário percorre as memórias da formação e consolidação do forró na região metropolitana, como no município de Duque de Caxias, no Complexo do Alemão e em São Cristóvão”. </p>\n\n<p>A obra ainda não está disponível em plataformas de streaming.  </p>",
+   "imagem": "dados/imagens/dia-do-forro-rio-de-janeiro-ganha-mapa-dos-forrozeiros-no-estado.jpg",
+   "autor": "Cristina Indio do Brasil - Repórter da Agência Brasil",
+   "data_iso": "2026-12-13T11:00:00-03:00",
+   "editoria": "Cultura",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/dia-do-forro-rio-de-janeiro-ganha-mapa-dos-forrozeiros-no-estado",
+   "tags": [
+    "Forró",
+    "Iphan",
+    "luiz gonzaga",
+    "Feira de São Cristóvão"
+   ]
+  },
+  {
+   "id": "bombardeio-saudita-a-prisao-no-iemen-deixa-55-mortos-e-27-feridos",
+   "titulo": "Bombardeio saudita à prisão no Iêmen deixa 55 mortos e 27 feridos",
+   "resumo": "Ao menos 55 pessoas morreram e 27 ficaram feridas em um bombardeio aéreo atribuído à Arábia Saudita contra um centro correcional e de detenção em Saada, no norte do Iêmen. O balanço de 82 vítimas foi divulgado no sábado (12) pela agência...",
+   "corpo_html": "Ao menos 55 pessoas morreram e 27 ficaram feridas em um bombardeio aéreo atribuído à Arábia Saudita contra um centro correcional e de detenção em Saada, no norte do Iêmen. O balanço de 82 vítimas foi divulgado no sábado (12) pela agência de notícias iemenita Saba, ligada ao movimento houthi, com base em fontes de […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/13/bombardeio-saudita-a-prisao-no-iemen-deixa-55-mortos-e-27-feridos/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-13T13:40:35+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/13/bombardeio-saudita-a-prisao-no-iemen-deixa-55-mortos-e-27-feridos/",
+   "tags": [
+    "Internacional",
+    "acordos de troca de prisioneiros",
+    "aden",
+    "arábia saudita",
+    "ataques aéreos",
+    "ataques ao iêmen"
+   ]
+  },
+  {
+   "id": "em-partida-descontraida-alcaraz-vence-guto-miguel-pelo-super-match",
+   "titulo": "Em partida descontraída, Alcaraz vence Guto Miguel pelo Super Match",
+   "resumo": "O tenista espanhol Carlos Alcaraz, atual terceiro colocado no ranking da Associação dos Tenistas Profissionais (ATP), venceu o jogo realizado na noite deste sábado (12) contra o tenista brasileiro Guto Miguel. A partida faz parte do São...",
+   "corpo_html": "<p><strong>O tenista espanhol Carlos Alcaraz, atual terceiro colocado no <em>ranking</em> da Associação dos Tenistas Profissionais (ATP), venceu o jogo realizado na noite deste sábado (12) contra o tenista brasileiro Guto Miguel. A partida faz parte do São Paulo Super Match 2026, um jogo de exibição ocorrido no Nubank Parque, na capital paulista.</strong></p>\n\n<p>Em um jogo bastante animado, com diversos momentos de descontração e animação, <strong>Alcaraz bateu o brasileiro por 2 sets a 0, parciais de 6/4 e 6/4, e celebrou a conquista.</strong> “Há muito tempo que não jogo aqui. Mas a verdade é que tenho disfrutado muitissimo. Me alegro muito de ter voltado ao Brasil e de ter jogado diante de vocês. Tem sido uma experiência maravilhosa”, disse o tenista espanhol.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/nana-silva-vence-duelo-contra-lenda-venus-williams-em-jogo-de-exibicao\" target=\"_blank\" rel=\"noopener nofollow\">Naná Silva vence duelo contra lenda Venus Williams em jogo de exibição.</a></li></ul>Inicialmente, a competição previa que Alcaraz iria enfrentar o tenista João Fonseca, melhor brasileiro ranqueado, mas, devido a uma lesão, ele acabou sendo substituído por Guto Miguel. Apesar de não poder jogar, Fonseca esteve presente ao evento e assistiu à partida.</p>\n\n<p>Antes da disputa começar, Guto fez uma homenagem especial, entrando em quadra com uma camisa da seleção brasileira de futebol feminino que, no próximo ano,<a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/conheca-os-adversarios-do-brasil-na-1a-fase-da-copa-do-mundo-feminina\" target=\"_blank\" rel=\"noopener nofollow\"> disputa a Copa do Mundo em casa</a>. Ao final da partida, ele voltou a usar a camisa da seleção. “É difícil dizer o que estou sentindo agora. Mas é um momento de muita felicidade e de muito trabalho. Estar finalizando o ano desse jeito, com a presença da torcida, é muito gratificante”, disse Guto.</p>\n\n<p>Além do jogo entre Alcaraz e Guto Miguel, o Nubank Parque recebeu uma disputa feminina de tênis. Nesse duelo, a<a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/nana-silva-vence-duelo-contra-lenda-venus-williams-em-jogo-de-exibicao\" target=\"_blank\" rel=\"noopener nofollow\"> tenista brasileira Naná Silva bateu a lenda do tênis mundial Venus Williams</a> por 2 sets a 0, parciais de 6/3 e 6/4.</p>",
+   "imagem": "dados/imagens/em-partida-descontraida-alcaraz-vence-guto-miguel-pelo-super-match.jpg",
+   "autor": "Elaine Patricia Cruz – Repórter da Agência Brasil",
+   "data_iso": "2026-12-13T10:36:00-03:00",
+   "editoria": "Esporte",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/em-partida-descontraida-alcaraz-vence-guto-miguel-pelo-super-match",
+   "tags": [
+    "Esportes",
+    "Tênis",
+    "Carlos Alcaraz",
+    "Guto Miguel",
+    "São Paulo Super Match 2026"
+   ]
+  },
+  {
+   "id": "chanceler-de-israel-chama-gaza-de-tragedia-humana-mas-descarta-estado-palestino",
+   "titulo": "Chanceler de Israel chama Gaza de ‘tragédia humana’, mas descarta Estado palestino",
+   "resumo": "O novo ministro das Relações Exteriores de Israel, Yair Lapid, classificou, neste domingo (13), a situação dos palestinos na Faixa de Gaza como uma “tragédia humana”, condenou agressões na Cisjordânia ocupada e prometeu mudar o rumo do que...",
+   "corpo_html": "O novo ministro das Relações Exteriores de Israel, Yair Lapid, classificou, neste domingo (13), a situação dos palestinos na Faixa de Gaza como uma “tragédia humana”, condenou agressões na Cisjordânia ocupada e prometeu mudar o rumo do que chamou de gestão “catastrófica” da diplomacia israelense. Apesar do tom crítico à condução anterior, o chanceler descartou […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/13/chanceler-de-israel-chama-gaza-de-tragedia-humana-mas-descarta-estado-palestino/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-13T13:11:52+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/13/chanceler-de-israel-chama-gaza-de-tragedia-humana-mas-descarta-estado-palestino/",
+   "tags": [
+    "Internacional",
+    "assentamentos ilegais",
+    "benjamin netanyahu",
+    "Chanceler Yair Lapid",
+    "coalizão governamental",
+    "coalizão Yesh Atid"
+   ]
+  },
+  {
+   "id": "saiba-como-escolher-brinquedos-seguros-para-as-criancas-neste-natal",
+   "titulo": "Saiba como escolher brinquedos seguros para as crianças neste Natal",
+   "resumo": "Pais e responsáveis devem redobrar os cuidados na escolha de brinquedos para as crianças com a proximidade do Natal. Produtos sem certificação ou inadequados à idade podem causar acidentes, como intoxicação e engasgo. No Brasil, brinquedos...",
+   "corpo_html": "<p>Pais e responsáveis devem redobrar os cuidados na escolha de brinquedos para as crianças com a proximidade do Natal. <strong>Produtos sem certificação ou inadequados à idade podem causar acidentes, como intoxicação e engasgo</strong>.</p>\n\n<p>No Brasil, brinquedos para crianças de até 14 anos precisam ser registrados pelo Instituto Nacional de Metrologia, Qualidade e Tecnologia (Inmetro). O selo do órgão indica que o produto atende a requisitos de segurança, como controle de toxicidade e inflamabilidade, além da adequação à faixa etária indicada. </p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/natal-alvorada-palacio-tera-agenda-musical-gratuita-aberta-ao-publico\" target=\"_blank\" rel=\"noopener nofollow\">Natal Alvorada: palácio terá agenda musical gratuita aberta ao público.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/responsaveis-por-contratos-de-decoracao-de-natal-em-sp-sao-afastados\" target=\"_blank\" rel=\"noopener nofollow\">Responsáveis por contratos de decoração de Natal em SP são afastados.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-10/pediatras-alertam-para-riscos-de-brinquedos-com-ia\" target=\"_blank\" rel=\"noopener nofollow\">Pediatras alertam para riscos de brinquedos com IA.</a></li></ul><strong>Em novembro de 2025, por exemplo, o Inmetro apreendeu mais de 90 mil produtos com irregularidades durante a Operação Natal Seguro</strong>. A falta do Selo de Identificação da Conformidade obrigatório do instituto estava entre as principais infrações identificadas.</p>\n\n<p>Segundo o pediatra Tiago Dalcin, membro do Departamento Científico de Segurança da Sociedade Brasileira de Pediatria (SBP), é comum que acidentes causados por brinquedos estejam ligados a itens “comprados às pressas ou pela internet, sem selo e sem indicação de idade”.</p>\n\n<p>De acordo com Dalcin, essa prática envolve diferentes riscos, que crescem durante as férias de dezembro e janeiro, quando as crianças recebem os presentes de Natal e passam mais tempo em casa. </p>\n\n<blockquote>\n<p>“Os riscos mais comuns são peças pequenas que soltam e podem causar engasgo, pilhas e baterias de botão fáceis de acessar, ímãs pequenos e potentes, cordões longos que podem enforcar, tintas e plásticos com substâncias tóxicas e brinquedos com som alto demais, que podem prejudicar a audição”, alerta o pediatra.</p>\n</blockquote>\n\n<p>Essa também é uma preocupação da moradora da Região Metropolitana do Rio de Janeiro Rosângela Mendonça ao procurar presentes para os três sobrinhos-netos neste Natal. Ela afirma estar atenta à segurança dos brinquedos, mesmo priorizando o custo-benefício:</p>\n\n<p>“A gente presta atenção mais no preço, mas procura não comprar brinquedo muito pequeno, coisas que a gente sabe que podem engasgar [a criança]. [Observamos] Se solta algum tipo de tinta também.” </p>\n\n<p>A SBP também orienta que a escolha adequada do brinquedo deve acompanhar outros cuidados igualmente importantes. Entre eles estão a supervisão de um adulto durante as brincadeiras, a manutenção e o armazenamento correto dos produtos.</p><!-- scald=482740:cheio_8colunas -->\n            \n        \n    <!-- END scald=482740 -->\nMovimento de consumidores no comércio popular do Saara no centro da capital. Foto: <strong>Rovena Rosa/Agência Brasil</strong><!--END copyright=482740-->\n\nCompras pela internet\n\n<p>Segundo o secretário de Estado de Defesa do Consumidor do Rio de Janeiro, Rogério Pimenta, <strong>denúncias sobre a qualidade dos produtos em compras online aumentam no final do ano</strong>. Para evitar acidentes com crianças e adolescentes, Pimenta alerta que os responsáveis devem se preocupar com a credibilidade dos fornecedores.</p>\n\n<p>“Verificar se existe algum histórico de reclamações, se é um vendedor certificado e se não há histórico de foto em desconformidade com o produto real”, orienta o secretário.</p>\n\n<p>Na <em>Black Friday</em> de 2026, as vendas do setor de brinquedos no Brasil diminuíram 45% em comparação com o ano anterior. A Associação Brasileira dos Fabricantes de Brinquedos (Abrinq) associa a queda à busca por produtos importados com preços atrativos e comercializados em plataformas digitais. De acordo com Pimenta, no entanto, <strong>descontos desproporcionais em vendas online são um sinal de alerta</strong>:</p>\n\n<p>“Outro cuidado que o consumidor deve ter é com preços que estão muito abaixo do mercado. Não quer dizer que todas as vezes aconteça, mas é um indício de fraude”, destaca.</p>\n\n<p>Caso as irregularidades sejam identificadas após a entrega, o consumidor tem direito ao arrependimento sem necessidade de justificativa. O prazo é de sete dias para devolver o produto e receber o dinheiro de volta.</p>\n\n<p>“A recomendação sempre é: guarde todos os comprovantes de compra, nota fiscal, print de conversa, troca de mensagem em chat, e-mail, redes sociais, porque isso dá robustez na hora de formular a denúncia”, acrescenta o secretário.</p>\n\n<p><em>*Estagiária sob supervisão da jornalista Mariana Tokarnia. </em></p>",
+   "imagem": "dados/imagens/saiba-como-escolher-brinquedos-seguros-para-as-criancas-neste-natal.jpg",
+   "autor": "Ana Beatriz Oliveira*",
+   "data_iso": "2026-12-13T09:40:00-03:00",
+   "editoria": "Economia",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-como-escolher-brinquedos-seguros-para-as-criancas-neste-natal",
+   "tags": [
+    "Natal",
+    "compras",
+    "Inmetro",
+    "direito do consumidor",
+    "criança",
+    "Sociedade Brasileira de Pediatria"
+   ]
+  },
+  {
+   "id": "funttel-destina-r-143-bilhao-inovacao-em-telecomunicacoes",
+   "titulo": "Funttel destina R$ 1,43 bilhão à inovação em telecomunicações",
+   "resumo": "Projetos de telemedicina, aportes em data centers (centros de dados) e investimento na comunicação direta entre objetos pela internet. Essas são algumas das iniciativas beneficiadas pelos investimentos do Fundo para o Desenvolvimento...",
+   "corpo_html": "<p>Projetos de telemedicina, aportes em <em>data centers </em>(centros de dados) e investimento na comunicação direta entre objetos pela internet. Essas são algumas das iniciativas beneficiadas pelos investimentos do Fundo para o Desenvolvimento Tecnológico das Telecomunicações (Funttel).</p>\n\n<p><strong>De 2023 a 2026, o fundo destinou R$ 1,43 bilhão a projetos de tecnologia e inovação no país</strong>, com mais de 160 operações de financiamento em áreas como 5G, inteligência artificial e infraestrutura digital.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/mpsp-estabelece-recomendacoes-ambientais-para-data-centers-ate-janeiro\" target=\"_blank\" rel=\"noopener nofollow\">MPSP estabelece recomendações ambientais para data centers até janeiro.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/sul-e-sudeste-concentram-data-centers-no-pais-mostra-pesquisa\" target=\"_blank\" rel=\"noopener nofollow\">Sul e Sudeste concentram data centers no país, mostra pesquisa.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-11/festival-discute-uso-de-inteligencia-artificial-na-montagem-de-filmes\" target=\"_blank\" rel=\"noopener nofollow\">Festival discute uso de inteligência artificial na montagem de filmes.</a></li></ul>Os recursos foram aplicados por meio de parcerias com instituições como o Banco Nacional de Desenvolvimento Econômico e Social (BNDES), a Financiadora de Estudos e Projetos (Finep) e o Centro de Pesquisa e Desenvolvimento em Telecomunicações (CPQD).</p>\n\n<p>Segundo o Ministério das Comunicações, os investimentos buscam ampliar a infraestrutura de telecomunicações, estimular o desenvolvimento de tecnologias nacionais e levar soluções digitais a serviços públicos e empresas.</p>\n\nExames a distância\n\n<p>Um dos projetos financiados é o 5G Saúde, que utiliza a tecnologia 5G Open RAN para conectar pacientes atendidos pelo SUS em Miguel Alves, no Piauí, a especialistas da Beneficência Portuguesa, em São Paulo.</p>\n\n<p>Com a ferramenta, exames cardíacos, como ecocardiogramas, podem ser transmitidos em tempo real para avaliação dos médicos.</p>\n\n<p><strong>A tecnologia permite que pacientes de municípios distantes dos grandes centros tenham acesso a profissionais especializados sem precisar se deslocar até hospitais de referência para a análise dos exames</strong>.</p>\n\n<p>Segundo o ministro das Comunicações, Frederico de Siqueira Filho, o financiamento do Funttel é estratégico para ampliar a presença da tecnologia nacional e fortalecer a infraestrutura do setor. Para a população, os investimentos resultam em inovações na saúde, na educação e nos negócios.</p>\n\nRecursos para <em>data centers</em>\n\n<p>Outra frente de investimentos é a infraestrutura necessária para o armazenamento e o processamento de dados. Em 2026, foi destinado R$ 1,3 bilhão a projetos de conectividade, redes avançadas e <em>data centers</em>, estruturas consideradas fundamentais para o funcionamento de serviços digitais.</p>\n\n<p>Entre as iniciativas apoiadas está o projeto Prisma, desenvolvido pela Fundação CPQD, que recebeu R$ 46,3 milhões do Funttel. A proposta prevê a criação de uma plataforma baseada em inteligência artificial para otimizar a distribuição e o processamento de dados entre diferentes infraestruturas computacionais.</p>\n\n<p>A expectativa é aumentar a eficiência, a segurança e a sustentabilidade dos <em>data centers</em> brasileiros. O projeto também integra a estratégia de fortalecimento da autonomia tecnológica do país e de redução da dependência de soluções desenvolvidas no exterior.</p>\n\nAvanço tecnológico\n\n<p>Além da telemedicina e da infraestrutura digital, os financiamentos concedidos de 2023 a 2026 contemplaram projetos em diferentes segmentos das telecomunicações. Entre as áreas apoiadas estão:</p>\n\n<ul>\n\t<li>Internet das Coisas (IoT): conexão entre dispositivos e sistemas inteligentes;</li>\n\t<li>Inteligência artificial: aplicações para aprimorar serviços de telefonia;</li>\n\t<li>Redes 5G: soluções para modernizar o atendimento em hospitais e serviços de saúde;</li>\n\t<li>Infraestrutura digital: desenvolvimento de redes avançadas e ampliação da capacidade de processamento de dados.</li>\n</ul>\n\n<p>No período, os investimentos anuais do Funttel cresceram R$ 83,7 milhões, alta superior a 26%, segundo os dados divulgados pelo Ministério das Comunicações.</p>\n\n<p>Os aportes reforçam o papel do fundo no financiamento de pesquisas, no desenvolvimento de tecnologias nacionais e na expansão da infraestrutura de telecomunicações. A expectativa é que os projetos contribuam para ampliar a conectividade e incorporar novas soluções tecnológicas a serviços utilizados pela população.</p>",
+   "imagem": "dados/imagens/funttel-destina-r-143-bilhao-inovacao-em-telecomunicacoes.jpg",
+   "autor": "Wellton Máximo – Repórter da Agência Brasil",
+   "data_iso": "2026-12-13T09:30:00-03:00",
+   "editoria": "Economia",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/funttel-destina-r-143-bilhao-inovacao-em-telecomunicacoes",
+   "tags": [
+    "tecnologia",
+    "Data centers",
+    "Ministério das Comunicações",
+    "telemedicina"
+   ]
+  },
+  {
+   "id": "apenas-dois-pontos-do-guaiba-estao-proprios-para-banho-em-porto-alegre-aponta-relatorio",
+   "titulo": "Apenas dois pontos do Guaíba estão próprios para banho em Porto Alegre, aponta relatório",
+   "resumo": "Monitoramento do Dmae identificou condições impróprias em q uatro dos seis locais avaliados; em Belém Novo, nenhum dos pontos está liberado para banhistas Fonte",
+   "corpo_html": "Monitoramento do Dmae identificou condições impróprias em q\nuatro dos seis locais avaliados; em Belém Novo, nenhum dos pontos está liberado para banhistas\n<p><a href=\"https://www.brasildefato.com.br/2026/12/13/apenas-dois-pontos-do-guaiba-estao-proprios-para-banho-em-porto-alegre-aponta-relatorio/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-13T12:00:00+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/13/apenas-dois-pontos-do-guaiba-estao-proprios-para-banho-em-porto-alegre-aponta-relatorio/",
+   "tags": [
+    "Cidades",
+    "água doce",
+    "amostras de água",
+    "análise de água",
+    "áreas impróprias",
+    "Balneabilidade"
+   ]
+  },
   {
    "id": "palacio-do-alvorada-inaugura-arvore-e-programacao-especial-de-natal",
    "titulo": "Palácio do Alvorada inaugura árvore e programação especial de Natal",
@@ -601,26 +842,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "racha-no-pl-leva-valdemar-costa-neto-aos-eua-para-negociar-poder-com-familia-bolsonaro",
-   "titulo": "Racha no PL leva Valdemar Costa Neto aos EUA para negociar poder com família Bolsonaro",
-   "resumo": "O presidente nacional do Partido Liberal (PL), Valdemar Costa Neto, se reuniu na sexta-feira (11), nos Estados Unidos, com os irmãos Flávio e Eduardo Bolsonaro. O encontro ocorre em meio ao agravamento das disputas internas da legenda e à...",
-   "corpo_html": "O presidente nacional do Partido Liberal (PL), Valdemar Costa Neto, se reuniu na sexta-feira (11), nos Estados Unidos, com os irmãos Flávio e Eduardo Bolsonaro. O encontro ocorre em meio ao agravamento das disputas internas da legenda e à tentativa do dirigente de conter o avanço de uma crise entre a cúpula partidária e a […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/12/racha-no-pl-leva-valdemar-costa-neto-aos-eua-para-negociar-poder-com-familia-bolsonaro/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-12T13:23:56+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/12/racha-no-pl-leva-valdemar-costa-neto-aos-eua-para-negociar-poder-com-familia-bolsonaro/",
-   "tags": [
-    "ala ideológica do PL",
-    "argentina",
-    "cancelamento de encontro com Lula",
-    "crise no pl",
-    "críticas a Valdemar",
-    "diálogo com governo federal"
-   ]
-  },
-  {
    "id": "tv-brasil-transmite-final-da-copinha-f-entre-fluminense-e-ferroviaria",
    "titulo": "TV Brasil transmite final da Copinha F entre Fluminense e Ferroviária",
    "resumo": "A TV Brasil transmite ao vivo, neste sábado (12), a grande final da Copinha F Petrobras 2026 entre Fluminense e Ferroviária. A cobertura da emissora pública para a partida no Estádio Dr. Oswaldo Teixeira Duarte (Canindé), em São Paulo...",
@@ -676,24 +897,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "baile-do-menino-deus-ocupa-praca-historica-de-goiana-pe-com-musica-e-cultura-popular",
-   "titulo": "Baile do Menino Deus ocupa praça histórica de Goiana (PE) com música e cultura popular",
-   "resumo": "Espetáculo aposta na tradição cultural da cidade, com participação ampliada de artistas locais no elenco Fonte",
-   "corpo_html": "Espetáculo aposta na tradição cultural da cidade, com participação ampliada de artistas locais no elenco\n<p><a href=\"https://www.brasildefato.com.br/2026/12/12/baile-do-menino-deus-ocupa-praca-historica-de-goiana-pe-com-musica-e-cultura-popular/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Fátima Pereira",
-   "data_iso": "2026-12-12T13:00:00+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/12/baile-do-menino-deus-ocupa-praca-historica-de-goiana-pe-com-musica-e-cultura-popular/",
-   "tags": [
-    "Cultura",
-    "baile do menino deus",
-    "cultura popular",
-    "pernambuco"
-   ]
-  },
-  {
    "id": "primeira-fabrica-de-tratores-da-agricultura-familiar-ficara-em-marica",
    "titulo": "Primeira fábrica de tratores da agricultura familiar ficará em Maricá",
    "resumo": "O município de Maricá (RJ) recebeu a pedra fundamental da primeira fábrica de tratores dedicada à agricultura familiar no Brasil no início do mês. A ideia é que o novo maquinário seja ajustado às pequenas propriedades. Além de tratores, o...",
@@ -711,41 +914,6 @@ window.GM_DADOS = {
     "Rio de Janeiro",
     "Maricá",
     "tratores"
-   ]
-  },
-  {
-   "id": "ministerio-da-saude-entrega-20-ambulancias-a-municipios-do-rio-grande-do-sul",
-   "titulo": "Ministério da Saúde entrega 20 ambulâncias a municípios do Rio Grande do Sul",
-   "resumo": "O Ministério da Saúde entregou 20 novas ambulâncias para reforçar o atendimento de urgência e emergência em 20 municípios do Rio Grande do Sul. A iniciativa recebeu investimento de aproximadamente R$ 6,4 milhões por meio do Novo Programa...",
-   "corpo_html": "O Ministério da Saúde entregou 20 novas ambulâncias para reforçar o atendimento de urgência e emergência em 20 municípios do Rio Grande do Sul. A iniciativa recebeu investimento de aproximadamente R$ 6,4 milhões por meio do Novo Programa de Aceleração do Crescimento (PAC Saúde). A entrega foi realizada na quinta-feira (10), em Porto Alegre, e […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/12/ministerio-da-saude-entrega-20-ambulancias-a-municipios-do-rio-grande-do-sul/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-12T12:00:00+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/12/ministerio-da-saude-entrega-20-ambulancias-a-municipios-do-rio-grande-do-sul/",
-   "tags": [
-    "Saúde"
-   ]
-  },
-  {
-   "id": "para-alem-da-russofobia-entender-as-atitudes-ocidentais-em-relacao-a-russia",
-   "titulo": "Para além da russofobia: entender as atitudes ocidentais em relação à Rússia",
-   "resumo": "A russofobia é com frequência apresentada como uma disposição política ocidental de longa data, que se faz remontar a John Stuart Mill, em 1836, e que foi reanimada durante o atual conflito entre a Rússia e a Ucrânia. Jeffrey Sachs...",
-   "corpo_html": "A russofobia é com frequência apresentada como uma disposição política ocidental de longa data, que se faz remontar a John Stuart Mill, em 1836, e que foi reanimada durante o atual conflito entre a Rússia e a Ucrânia. Jeffrey Sachs descreve essa russofobia renovada como um preconceito estrutural que presume que os interesses russos são […]\n<p><a href=\"https://www.brasildefato.com.br/colunista/clube-valdai/2026/12/12/para-alem-da-russofobia-entender-as-atitudes-ocidentais-em-relacao-a-russia/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Clube Valdai",
-   "data_iso": "2026-12-12T12:00:00+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/colunista/clube-valdai/2026/12/12/para-alem-da-russofobia-entender-as-atitudes-ocidentais-em-relacao-a-russia/",
-   "tags": [
-    "ameaça sistêmica",
-    "análise política",
-    "capitalismo global",
-    "complexo militar-industrial",
-    "conflito russo-ucraniano",
-    "críticas à Rússia"
    ]
   },
   {
@@ -1017,25 +1185,6 @@ window.GM_DADOS = {
     "CNI",
     "indústria",
     "Icei"
-   ]
-  },
-  {
-   "id": "governo-bloqueou-mais-de-126-mil-sites-de-apostas-ilegais-em-2026",
-   "titulo": "Governo bloqueou mais de 126 mil sites de apostas ilegais em 2026",
-   "resumo": "O governo federal bloqueou mais de 126 mil sites irregulares de apostas e removeu 383 aplicativos ao longo de 2026, segundo balanço divulgado nesta sexta-feira (11). As ações foram conduzidas pelo Ministério da Justiça e Segurança Pública...",
-   "corpo_html": "<p>O governo federal bloqueou mais de 126 mil sites irregulares de apostas e removeu 383 aplicativos ao longo de 2026, segundo balanço divulgado nesta sexta-feira (11).</p>\n\n<p>As ações foram conduzidas pelo Ministério da Justiça e Segurança Pública (MJSP) e também envolveram medidas contra a movimentação financeira de operações clandestinas.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/servicos-caem-03-em-outubro-afetados-pelo-fim-de-propaganda-de-bets\" target=\"_blank\" rel=\"noopener nofollow\">Serviços caem 0,3% em outubro, afetados pelo fim de propaganda de bets.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fim-das-bets-tem-apoio-de-67-dos-brasileiros-aponta-pesquisa\" target=\"_blank\" rel=\"noopener nofollow\">Fim das bets tem apoio de 67% dos brasileiros, aponta pesquisa.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/agu-quer-r-30-milhoes-de-influenciadores-que-divulgaram-bets\" target=\"_blank\" rel=\"noopener nofollow\">AGU quer R$ 30 milhões de influenciadores que divulgaram bets.</a></li></ul><strong>De 25 de setembro a 7 de dezembro, foram bloqueados 87.692 endereços eletrônicos e removidos 183 aplicativos</strong>. Antes desse período, as autoridades haviam retirado do ar mais de 39 mil sites e 200 aplicativos.</p>\n\n<p>O combate ao mercado ilegal também alcançou instituições financeiras. Foram encaminhadas aproximadamente 1,6 mil notificações sobre operações suspeitas, além do encerramento de centenas de contas bancárias ligadas a atividades irregulares.</p>\n\nBloqueio de plataformas\n\n<p><strong>As ações foram intensificadas após a edição da <a href=\"https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1394.htm\" target=\"_blank\" rel=\"noopener nofollow\">Medida Provisória 1.394/2026</a>, em setembro, que proibiu a exploração, oferta, intermediação e publicidade de loterias de apostas de quota fixa no território nacional, como as bets</strong>.</p>\n\n<p>Esse modelo corresponde às apostas em que o jogador conhece previamente a proporção do prêmio que poderá receber caso acerte o resultado.</p>\n\n<p>A medida estabeleceu mecanismos para interromper o funcionamento das plataformas e a circulação de dinheiro relacionado às operações. Entre as determinações estão:</p>\n\n<ul>\n\t<li>Bloqueio de sites e aplicativos que oferecem apostas proibidas;</li>\n\t<li>Proibição de bancos e instituições de pagamento que processarem transações destinadas a essas atividades;</li>\n\t<li>Possibilidade de bloqueio ou redirecionamento de páginas irregulares.</li>\n</ul>\n\n<p>A Agência Nacional de Telecomunicações (Anatel) é responsável por distribuir às empresas de telecomunicações as ordens de bloqueio dos endereços eletrônicos.</p>\n\nInvestigação financeira\n\n<p>A Polícia Federal também realizou a Operação Véu de Maia, que investiga um suposto esquema de lavagem de dinheiro e evasão de divisas relacionado à exploração ilegal de apostas.</p>\n\n<p>Deflagrada em julho deste ano, a investigação começou após informações encaminhadas pela Secretaria de Prêmios e Apostas do Ministério da Fazenda. Foram cumpridos nove mandados de busca e apreensão em municípios de Goiás, São Paulo e Rio Grande do Sul.</p>\n\n<p>Segundo as apurações, 87 empresas são suspeitas de participar da movimentação de recursos de operadores irregulares. A Polícia Federal também investiga possíveis remessas de dinheiro ao exterior por meio de criptoativos.</p>\n\nRegras para publicidade\n\n<p>Outra iniciativa foi a publicação da <a href=\"https://www.gov.br/mj/pt-br/assuntos/noticias/novas-regras-para-publicidade-digital-visam-conter-fraudes-e-golpes/sei_37080960_portaria_conjunta_31.pdf\" target=\"_blank\" rel=\"noopener nofollow\">portaria conjunta que estabelece novas regras de transparência para anúncios digitais</a>.</p>\n\n<p>A norma determina que plataformas com mais de 1 milhão de usuários ativos mensais no Brasil mantenham repositórios públicos, gratuitos e pesquisáveis de anúncios, com informações sobre os conteúdos e seus anunciantes.</p>\n\n<p>Os registros devem permanecer disponíveis por pelo menos um ano após o encerramento das campanhas publicitárias.</p>\n\n<p>A regulamentação também prevê a verificação da identidade de anunciantes de produtos e serviços financeiros e da autorização para exercer suas atividades.</p>\n\n<p>O objetivo é facilitar a identificação de publicidade enganosa, abusiva ou fraudulenta, inclusive de plataformas ilegais de apostas, e ampliar a proteção dos consumidores.</p>",
-   "imagem": "dados/imagens/governo-bloqueou-mais-de-126-mil-sites-de-apostas-ilegais-em-2026.jpg",
-   "autor": "Wellton Máximo – Repórter da Agência Brasil",
-   "data_iso": "2026-12-11T17:29:00-03:00",
-   "editoria": "Economia",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-bloqueou-mais-de-126-mil-sites-de-apostas-ilegais-em-2026",
-   "tags": [
-    "fim das bets",
-    "bets",
-    "Apostas online",
-    "ministério da Justiça e Segurança Pública",
-    "Ministério da Fazenda"
    ]
   },
   {
@@ -1358,26 +1507,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "inpc-inflacao-que-corrige-salarios-acumula-489-em-12-meses",
-   "titulo": "INPC: inflação que corrige salários acumula 4,89% em 12 meses",
-   "resumo": "Pressionado pelo preço dos alimentos, o Índice Nacional de Preços ao Consumidor (INPC) fechou o mês de novembro em 0,41%. Com isso, o acumulado de 12 meses ficou em 4,89%. Em outubro, a inflação de um ano estava em 4,49%. Os dados foram...",
-   "corpo_html": "<p><strong>Pressionado pelo preço dos alimentos, o Índice Nacional de Preços ao Consumidor (INPC) fechou o mês de novembro em 0,41%. Com isso, o acumulado de 12 meses ficou em 4,89%. Em outubro, a inflação de um ano estava em 4,49%. </strong></p>\n\n<p>Os <a href=\"https://biblioteca.ibge.gov.br/visualizacao/periodicos/236/inpc_ipca_2026_nov.pdf\" target=\"_blank\" rel=\"noopener nofollow\">dados foram divulgados</a> nesta sexta-feira (11) pelo Instituto Brasileiro de Geografia e Estatística (IBGE).</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inflacao-oficial-fica-em-036-em-novembro-puxada-por-alimentos\" target=\"_blank\" rel=\"noopener nofollow\">Inflação oficial fica em 0,36% em novembro, puxada por alimentos.</a></li></ul>No mês passado, o grupo dos produtos alimentícios subiu 1,73%, enquanto o dos não alimentícios recuou 0,02%.</p>\n\nReajuste de salários\n\n<p><strong>O INPC influencia diretamente a vida de muitos brasileiros, pois o acumulado móvel de 12 meses é utilizado como parâmetro para o <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-10/bc-cria-indicador-para-acompanhar-reajustes-salariais-negociados\" target=\"_blank\" rel=\"noopener nofollow\">reajuste do salário mínimo e em negociações salariais</a> de diversas categorias profissionais ao longo do ano.</strong></p>\n\n<p>O salário mínimo, por exemplo, leva o dado de novembro em seu cálculo. <strong>O seguro-desemprego, o teto do INSS e o benefício de quem recebe acima do salário mínimo são reajustados com base no resultado do INPC acumulado até dezembro. </strong></p>\n\n<p>&gt;&gt; Siga o canal da Agência Brasil no <a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">WhatsApp</a></p>\n\nINPC x IPCA\n\n<p>O IBGE também divulgou nesta sexta-feira o Índice Nacional de Preços ao Consumidor Amplo (IPCA), conhecido como inflação oficial, que <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inflacao-oficial-fica-em-036-em-novembro-puxada-por-alimentos\" target=\"_blank\" rel=\"noopener nofollow\">fechou o mês passado em 0,36% e marca 4,82% em 12 meses</a>.</p>\n\n<p>A principal diferença entre os dois índices é que <strong>o INPC apura a inflação para as famílias com renda de um a cinco salários mínimos. Já o IPCA leva em conta lares com renda de um a 40 salários mínimos. </strong>Atualmente, o mínimo é de R$ 1.621.  </p>\n\n<p>No INPC são pesquisados preços de 367 produtos e serviços (os chamados subitens), dez a menos que no IPCA. </p>\n\nAlimentos com mais representatividade  \n\n<p>O IBGE confere pesos diferentes aos grupos de preços pesquisados. No INPC, por exemplo, os alimentos representam cerca de 25% do índice, mais que no IPCA (aproximadamente 21%), pois as famílias de menor renda gastam proporcionalmente mais com comida.</p>\n\n<p>Na ótica inversa, o preço de passagem de avião pesa menos no INPC do que no IPCA. </p>\n\n<p>De acordo com o IBGE, a apuração do INPC “tem por objetivo a correção do poder de compra dos salários, através da mensuração das variações de preços da cesta de consumo da população assalariada com mais baixo rendimento”. </p>\n\n<p>A coleta de preços é feita em dez regiões metropolitanas: Belém, Fortaleza, Recife, Salvador, Belo Horizonte, Vitória, Rio de Janeiro, São Paulo, Curitiba e Porto Alegre. A coleta também é feita em Brasília, Goiânia, Campo Grande, Rio Branco, São Luís e Aracaju.</p>\n\n<p><strong>Saiba mais no Repórter Brasil Tarde, da TV Brasil</strong></p>",
-   "imagem": "dados/imagens/inpc-inflacao-que-corrige-salarios-acumula-489-em-12-meses.jpg",
-   "autor": "Bruno de Freitas Moura – Repórter da Agência Brasil",
-   "data_iso": "2026-12-11T11:33:00-03:00",
-   "editoria": "Economia",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inpc-inflacao-que-corrige-salarios-acumula-489-em-12-meses",
-   "tags": [
-    "INPC",
-    "IBGE",
-    "Alimentos",
-    "Inflação",
-    "Reajuste Salarial",
-    "Salário Mínimo"
-   ]
-  },
-  {
    "id": "para-a-policia-ataque-de-homens-armados-a-mulheres-em-ocupacao-e-uma-rixa",
    "titulo": "Para a Polícia, ataque de homens armados a mulheres em ocupação é uma ‘rixa’",
    "resumo": "Foram dois ataques ilegais em oito dias. O Movimento de Mulheres Olga Benário, que ocupa a antiga Biblioteca Clara Luz, um casarão no Bom Retiro, no Centro de São Paulo, passou por dois episódios de violência seguidos. Primeiro, a partir...",
@@ -1508,6 +1637,97 @@ window.GM_DADOS = {
     "abusos sexuais",
     "Papa Leão XIV"
    ]
+  },
+  {
+   "id": "1855158",
+   "titulo": "Enviado da ONU pede diálogo e ordem para superar crises na Guiné-Bissau",
+   "resumo": "Representante especial do secretário-geral esteve na capital guineense para acompanhar transição que agora se estende até novembro de 2027; na visita, Leonardo Simão falou de saídas para romper o ciclo de crises e garantir uma transição...",
+   "corpo_html": "Representante especial do secretário-geral esteve na capital guineense para acompanhar transição que agora se estende até novembro de 2027; na visita, Leonardo Simão falou de saídas para romper o ciclo de crises e garantir uma transição estável no país africano.",
+   "imagem": "dados/imagens/1855158.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-11T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855158",
+   "tags": []
+  },
+  {
+   "id": "1855156",
+   "titulo": "Unicef celebra 80 anos ouvindo as gerações que vão moldar o futuro",
+   "resumo": "Agência organizou encontro na Assembleia Geral com crianças e jovens com reflexões sobre desafios encontrados pelas crianças e uma grande ausculta de seus sonhos e anseios; evento contou com representantes de governos e da sociedade civil,...",
+   "corpo_html": "Agência organizou encontro na Assembleia Geral com crianças e jovens com reflexões sobre desafios encontrados pelas crianças e uma grande ausculta de seus sonhos e anseios; evento contou com representantes de governos e da sociedade civil, artistas e celebridades e embaixadores da Boa Vontade.&nbsp;",
+   "imagem": "dados/imagens/1855156.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-11T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855156",
+   "tags": []
+  },
+  {
+   "id": "1855151",
+   "titulo": "Acnur lança apelo para apoiar deslocados internos em inverno extremo",
+   "resumo": "Em casas destruídas e abrigos improvisados, milhões de pessoas em países como Afeganistão, Síria, Ucrânia e Líbano enfrentam temperaturas extremamente baixas; Acnur busca US$ 50 milhões para proteger os afetados.",
+   "corpo_html": "Em casas destruídas e abrigos improvisados, milhões de pessoas em países como Afeganistão, Síria, Ucrânia e Líbano enfrentam temperaturas extremamente baixas; Acnur busca US$ 50 milhões para proteger os afetados.",
+   "imagem": "dados/imagens/1855151.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-11T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855151",
+   "tags": []
+  },
+  {
+   "id": "1855145",
+   "titulo": "Escalada de ataques e rigor do inverno pioram crise em Kyiv, diz ONU",
+   "resumo": "No fim da visita à Ucrânia, subsecretário-geral Jorge Moreira da Silva alertou para os efeitos dos confrontos sobre infraestruturas de energia, água e alimentos; missão testemunhou desgaste extremo das equipes e riscos do bloqueio no Mar...",
+   "corpo_html": "No fim da visita à Ucrânia, subsecretário-geral Jorge Moreira da Silva alertou para os efeitos dos confrontos sobre infraestruturas de energia, água e alimentos; missão testemunhou desgaste extremo das equipes e riscos do bloqueio no Mar Negro para a segurança alimentar.",
+   "imagem": "dados/imagens/1855145.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-11T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855145",
+   "tags": []
+  },
+  {
+   "id": "1855146",
+   "titulo": "Moçambique: Unodc treina 300 jovens para travar crimes e fraudes digitais",
+   "resumo": "Escritório das Nações Unidas sobre Drogas e Crime lançou, em Maputo, a segunda fase do projeto SaferCyber; iniciativa vai formar jovens em literacia financeira digital, tecnologias blockchain e prevenção contra o recrutamento pelo crime...",
+   "corpo_html": "Escritório das Nações Unidas sobre Drogas e Crime lançou, em Maputo, a segunda fase do projeto SaferCyber; iniciativa vai formar jovens em literacia financeira digital, tecnologias blockchain e prevenção contra o recrutamento pelo crime organizado.",
+   "imagem": "dados/imagens/1855146.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-11T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855146",
+   "tags": []
+  },
+  {
+   "id": "1855143",
+   "titulo": "América Latina e no Caribe desaceleram criação de vagas em meio à informalidade",
+   "resumo": "Desemprego diminui mais lentamente e criação de empregos perde ritmo na região; novo relatório da Organização Internacional do Trabalho, OIT, também alerta para persistência da informalidade e destaca necessidade de antecipar mudanças.",
+   "corpo_html": "Desemprego diminui mais lentamente e criação de empregos perde ritmo na região; novo relatório da Organização Internacional do Trabalho, OIT, também alerta para persistência da informalidade e destaca necessidade de antecipar mudanças.",
+   "imagem": "dados/imagens/1855143.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-11T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855143",
+   "tags": []
+  },
+  {
+   "id": "1855138",
+   "titulo": "Dia Internacional das Montanhas celebra papel vital de pastores desse ecossistema",
+   "resumo": "Data destaca guardiões unindo mobilidade e saberes locais para regenerar solos, manter ciclos da água e enfrentar a mudança climática; celebrações ressaltam alianças, desafios e mudanças.",
+   "corpo_html": "Data destaca guardiões unindo mobilidade e saberes locais para regenerar solos, manter ciclos da água e enfrentar a mudança climática; celebrações ressaltam alianças, desafios e mudanças.",
+   "imagem": "dados/imagens/1855138.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-11T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855138",
+   "tags": []
   },
   {
    "id": "ira-proibe-navegacao-em-ormuz-de-navios-com-escala-em-israel",
@@ -1692,42 +1912,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "mega-sena-acumula-para-r-12-milhoes-confira-os-numeros-sorteados",
-   "titulo": "Mega-Sena acumula para R$ 12 milhões; confira os números sorteados",
-   "resumo": "Nenhum apostador acertou as seis dezenas do Concurso 3.097 da Mega-Sena, realizado nesta quinta-feira (10). O prêmio acumulou e está estimado em R$ 12 milhões para o próximo sorteio. Os números sorteados foram: 08 - 12 - 33 - 37 - 39 - 60...",
-   "corpo_html": "<p>Nenhum apostador acertou as seis dezenas do Concurso 3.097 da Mega-Sena, realizado nesta quinta-feira (10). <strong>O prêmio acumulou e está estimado em R$ 12 milhões para o próximo sorteio.</strong></p>\n\n<p><strong>Os números sorteados foram: 08 - 12 - 33 - 37 - 39 - 60</strong></p>\n\n<ul>\n\t<li>38 apostas acertaram cinco dezenas e irão receber R$ 23.349,62 cada</li>\n\t<li>2.382 apostas acertaram quatro dezenas e irão receber R$ 532,13 cada</li>\n</ul>\n\nApostas\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/mega-da-virada-caixa-anuncia-que-premio-deve-superar-r-1-bilhao\" target=\"_blank\" rel=\"noopener nofollow\">Mega da Virada: Caixa anuncia que prêmio deve superar R$ 1 bilhão.</a></li></ul><strong>O próximo concurso será realizado no domingo (13), às 11h. As apostas podem ser feitas até às 22h de sábado (12) em qualquer lotérica do país ou <a href=\"https://loterias.caixa.gov.br/Paginas/Mega-Sena.aspx\" target=\"_blank\" rel=\"noopener nofollow\">pela internet, no site</a> ou aplicativo da Caixa.</strong></p>\n\n<p>A aposta simples, com seis dezenas, custa R$ 6.</p>\n\n<p>&gt;&gt; Siga o canal da Agência Brasil no <a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">WhatsApp</a></p>",
-   "imagem": "dados/imagens/mega-sena-acumula-para-r-12-milhoes-confira-os-numeros-sorteados.jpg",
-   "autor": "Agência Brasil",
-   "data_iso": "2026-12-10T21:34:00-03:00",
-   "editoria": "Geral",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-sena-acumula-para-r-12-milhoes-confira-os-numeros-sorteados",
-   "tags": [
-    "Mega-Sena",
-    "Loterias",
-    "Caixa"
-   ]
-  },
-  {
-   "id": "camara-do-rio-aprova-taxa-para-turistas-que-se-hospedarem-na-cidade",
-   "titulo": "Câmara do Rio aprova taxa para turistas que se hospedarem na cidade",
-   "resumo": "A Câmara Municipal do Rio de Janeiro aprovou, nesta quinta-feira (10), a criação de uma taxa para turistas brasileiros e estrangeiros que se hospedarem na cidade. O valor será de R$ 20 por dia para cada pessoa. O projeto de lei seguirá...",
-   "corpo_html": "<p><strong>A Câmara Municipal do Rio de Janeiro aprovou, nesta quinta-feira (10), a criação de uma taxa para turistas brasileiros e estrangeiros que se hospedarem na cidade. O valor será de R$ 20 por dia para cada pessoa. O projeto de lei seguirá para sanção ou veto da Prefeitura.</strong></p>\n\n<p>A cobrança prevê desconto de 10% no quinto dia, 25% no sexto e sétimo. A partir do oitavo, não haverá cobrança adicional. <strong>Brasileiros e estrangeiros que residem fora do estado do Rio terão desconto de 50% no valor total. Moradores do estado do Rio estão isentos.</strong></p>\n\n<p>A medida abrange hotéis, pousadas, cruzeiros marítimos, imóveis de aluguel por temporada e outras modalidades de hospedagem remunerada. O recolhimento da taxa acontecerá diretamente na hospedagem e ficará sob responsabilidade daqueles que prestam o serviço.</p>\n\n<p>O texto prevê que o dinheiro arrecadado seja destinado ao Fundo Municipal de Turismo e sirva para um conjunto de melhorias na cidade:</p>\n\n<ul>\n\t<li>ordenamento dos espaços públicos;</li>\n\t<li>monitoramento do fluxo de visitantes;</li>\n\t<li>fiscalização ambiental;</li>\n\t<li>mobilidade urbana;</li>\n\t<li>segurança e acessibilidade.</li>\n</ul>\n\n<p>Um Conselho Executivo do fundo, com representantes do Executivo e de entidades da sociedade civil e do setor turístico, será responsável por acompanhar e fiscalizar a aplicação dos recursos. <strong>A Prefeitura também deverá divulgar periodicamente, em seus canais oficiais, os valores arrecadados e sua destinação.</strong></p>\n\n<p>O autor do projeto é o vereador Marcio Ribeiro (PSD), líder do governo na Câmara, que defende a Taxa VIA Sustentável (Visitação, Identidade e Ambiente) como fator de desenvolvimento do turismo no município.</p>\n\n<p>“Essa taxa tem toda a sua arrecadação voltada para o turismo. Todas as grandes cidades turísticas do mundo cresceram após a criação dessa taxa”, diz Marcio.</p>\n\n<p>A vereadora Monica Benicio (PSOL) critica o projeto por entender que a finalidade é apenas acertar as contas da Prefeitura.</p>\n\n<p>“O projeto que está sendo discutido aqui teve melhorias em suas emendas. Mas tem o intuito de encher os cofres do prefeito, que está sofrendo com o endividamento da cidade. Não se pode valer da identidade e da vocação do Rio para o turismo para fazer isso”, diz Monica.</p>\n\n<p>A cobrança terá início no primeiro dia do exercício financeiro seguinte ao da publicação da lei, respeitado o prazo mínimo de 90 dias após a sua publicação.</p>\n\n<p><strong>Saiba mais sobre a nova taxa no Repórter Brasil Tarde, da TV Brasil</strong></p>",
-   "imagem": "dados/imagens/camara-do-rio-aprova-taxa-para-turistas-que-se-hospedarem-na-cidade.jpg",
-   "autor": "Rafael Cardoso - Repórter da Agência Brasil",
-   "data_iso": "2026-12-10T20:38:00-03:00",
-   "editoria": "Geral",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/camara-do-rio-aprova-taxa-para-turistas-que-se-hospedarem-na-cidade",
-   "tags": [
-    "Turistas",
-    "Taxa",
-    "Hospedagem",
-    "Rio de Janeiro",
-    "Multimídia"
-   ]
-  },
-  {
    "id": "lula-tem-fe-inabalavel-na-democracia-diz-nunes-marques-em-diplomacao",
    "titulo": "Lula tem fé inabalável na democracia, diz Nunes Marques em diplomação",
    "resumo": "O presidente do Tribunal Superior Eleitoral (TSE), ministro Kassio Nunes Marques, disse, nesta quinta-feira (10), que o presidente reeleito Luiz Inácio Lula da Silva tem “uma fé inabalável na democracia e no Brasil”. O ministro discursou...",
@@ -1802,26 +1986,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "fifa-reabre-venda-de-ingressos-para-copa-feminina-na-segunda-feira",
-   "titulo": "Fifa reabre venda de ingressos para Copa Feminina na segunda-feira",
-   "resumo": "Após a procura recorde por ingressos da Copa do Mundo Feminina 2027 no Brasil, a Fifa abrirá a venda de uma nova leva de bilhetes na próxima segunda-feira (14), a partir das 10h (horário de Brasília), exclusiva para clientes do cartão...",
-   "corpo_html": "<p>Após a procura recorde por ingressos da Copa do Mundo Feminina 2027 no Brasil, a Fifa abrirá a venda de uma nova leva de bilhetes na próxima segunda-feira (14), a partir das 10h (horário de Brasília), exclusiva para clientes do cartão Visa, um dos patrocinadores da competição. O lote terá entradas para os 64 jogos do Mundial (incluindo semifinais, disputa de terceiro lugar e decisão do título), já com horários, datas e locais definidos. </p>\n\n<p>Será a primeira comercialização de entradas após o <a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/fifa-confirma-potes-do-sorteio-da-copa-feminina-de-2027\" target=\"_blank\" rel=\"noopener nofollow\"><strong>sorteio de grupos e chaveamento</strong></a> programado para esta sexta (11). O bilhete da categoria 3 (partidas selecionadas) custará a partir de R$ 30 (aproximadamente US$ 5). O primeiro Mundial Feminino da América do Sul ocorrerá de 24 de junho a 25 de julho de 2027 em oito capitais brasileiras: Belo Horizonte, Brasília, Fortaleza, Porto Alegre, Recife, Rio de Janeiro, Salvador e São Paulo.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/fifa-confirma-potes-do-sorteio-da-copa-feminina-de-2027\" target=\"_blank\" rel=\"noopener nofollow\">Fifa confirma potes do sorteio da Copa Feminina de 2027 no Brasil.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/copa-feminina-2027-tem-450-mil-ingressos-sao-vendidos-no-1o-dia\" target=\"_blank\" rel=\"noopener nofollow\">Copa Feminina 2027 tem 450 mil ingressos vendidos no primeiro dia .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/fifa-apresenta-mascote-da-copa-do-mundo-feminina-de-2027-no-brasil\" target=\"_blank\" rel=\"noopener nofollow\">Fifa apresenta a mascote da Copa do Mundo Feminina de 2027 no Brasil.</a></li></ul><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da<strong> Agência Brasil </strong>no WhatsApp</a></p>\n\n<p>Os interessados poderão adquirir os ingressos até às 6h do dia 21 de dezembro, apenas no site <a href=\"https://www.fifa.com/pt/tickets\" target=\"_blank\" rel=\"noopener nofollow\"><strong>fifa.com/tickets</strong></a>. Para facilitar a compra, a Fifa recomenda que os torcedores registrem interesse de adquirir os bilhetes no site, antes da abertura das vendas, para criar um FIFA ID.</p>\n\n<blockquote>\n<p>Your next chance to secure tickets! The @Visa pre-sale for #FIFAWWC 2027 begins on Monday 14 December. 🙌</p>\n— FIFA Women's World Cup (@FIFAWWC) <a href=\"https://x.com/FIFAWWC/status/2130789899049517421?ref_src=twsrc%5Etfw\" target=\"_blank\" rel=\"noopener nofollow\">December 9, 2026</a></blockquote>\n\n<p>Na primeira fase de vendas foram comercializados 500 mil ingressos nas primeiras 24 horas, o equivalente a um quarto do público total registrado na última edição na Austrália e Nova Zelândia (2023). Os brasileiros lideraram a procura por bilhetes, seguidos por torcedores de Estados Unidos, Reino Unido, México, França, Alemanha, Canadá, Espanha, Austrália e China.</p>\n\n<blockquote>\n<p>“Foi incrível ver tantos torcedores empolgados em garantir seus ingressos com antecedência, e estamos muito felizes com o entusiasmo demonstrado não só no Brasil, mas em todo o mundo”, comemorou Jill Ellis, diretora de Futebol da Fifa, em nota da entidade.</p>\n</blockquote>\n\n<p>De acordo com a Fifa, após o período de vendas exclusivas para clientes Visa, serão abertos outros dois lotes de ingressos para o público em geral. As datas, no entanto, seguem indefinidas.</p>",
-   "imagem": "dados/imagens/fifa-reabre-venda-de-ingressos-para-copa-feminina-na-segunda-feira.jpg",
-   "autor": "Agência Brasil",
-   "data_iso": "2026-12-10T19:29:00-03:00",
-   "editoria": "Esporte",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/fifa-reabre-venda-de-ingressos-para-copa-feminina-na-segunda-feira",
-   "tags": [
-    "Esportes",
-    "Ingressos",
-    "copa do mundo feminina",
-    "clientes Visa",
-    "venda exclusiva",
-    "entradas"
-   ]
-  },
-  {
    "id": "indigenas-marcam-ato-na-sexta-contra-o-marco-temporal-em-frente-ao-stf",
    "titulo": "Indígenas marcam ato na sexta contra o marco temporal em frente ao STF",
    "resumo": "Com cantos sagrados e rituais, lideranças indígenas de povos de todas as regiões do país realizam um ato nesta sexta-feira (11), em frente ao Supremo Tribunal Federal (STF), em Brasília, contra a Lei do Marco Temporal (Lei 14.701 de 2023)....",
@@ -1838,23 +2002,6 @@ window.GM_DADOS = {
     "stf",
     "Povos Indígenas",
     "terras indígenas"
-   ]
-  },
-  {
-   "id": "ii-encontro-da-rncp-faz-balanco-dos-avancos-da-comunicacao-publica",
-   "titulo": "Encontro da RNCP faz balanço dos avanços da comunicação pública",
-   "resumo": "Profissionais de 15 emissoras públicas do Brasil participaram, nesta quinta-feira (10), do II Encontro da Rede Nacional de Comunicação Pública (RNCP), promovido pela Empresa Brasil de Comunicação (EBC), no Cinesystem Caixa do Casa Park, em...",
-   "corpo_html": "<p>Profissionais de 15 emissoras públicas do Brasil participaram, nesta quinta-feira (10), do <strong>II</strong> <strong>Encontro da Rede Nacional de Comunicação Pública</strong> (<strong>RNCP</strong>), promovido pela <strong>Empresa Brasil de Comunicação</strong> (<strong>EBC</strong>), no Cinesystem Caixa do Casa Park, em Brasília.</p>\n\n<!-- scald=482627:medio_4colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=482627 -->\n<!--copyright=482627-->Antonia Pellegrino celebrou a expansão da <strong>RNCP</strong>. <strong>Foto: </strong>- <strong>Bruno Peres/Agência Brasil</strong><!--END copyright=482627-->\n\n<p>Foi feito um balanço das conquistas do setor em 2026, como a <a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-digital-publica-chega-quase-20-milhoes-de-brasileiros\" target=\"_blank\" rel=\"noopener nofollow\">ampliação do sinal de TV digital pública</a> para mais 20 milhões de brasileiros. Só da <strong>RNCP</strong>, gerida pela <strong>EBC</strong>, foram implantadas 70 estações, que ampliaram o alcance do sinal para 9 milhões de pessoas. </p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-digital-publica-chega-quase-20-milhoes-de-brasileiros\" target=\"_blank\" rel=\"noopener nofollow\">TV digital pública chega a quase 20 milhões de brasileiros.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/agencia-brasil-ganha-o-primeiro-lugar-no-premio-caudf-de-jornalismo\" target=\"_blank\" rel=\"noopener nofollow\">Agência Brasil ganha o primeiro lugar no Prêmio CAU/DF de Jornalismo.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ebc-lanca-edital-de-r-70-milhoes-para-o-audiovisual-independente\" target=\"_blank\" rel=\"noopener nofollow\">EBC e Ancine lançam edital para produções audiovisuais independentes.</a></li></ul>No painel de abertura do dia, a diretora-presidente da <strong>EBC</strong>, Antonia Pellegrino, celebrou a expansão da <strong>RNCP </strong>e reforçou que esse tipo de encontro permite aos profissionais dialogar, olhar para os desafios superados ao longo do caminho e celebrar as conquistas.</p>\n\n<blockquote>\n<p>\"É o fim de um ciclo vitorioso, de ganho de relevância para a comunicação pública no Brasil. Com a parceria da Rede, conseguimos oferecer a todo o país uma comunicação pública de qualidade, com informação checada, conteúdo audiovisual brasileiro e diverso. É a possibilidade de ver e ouvir as nossas histórias contadas com os nossos sotaques”, concluiu.  </p>\n</blockquote>\n\n<p>Para a gerente-executiva de Integração de Conteúdos de Rede da <strong>EBC</strong>, Lídia Neves, o Encontro permite uma aproximação entre parceiros da <strong>RNCP</strong> e um alinhamento de planejamento que coopera para o fortalecimento do setor.</p>\n\n<p>“Temos agendas muito produtivas e que nos dão fôlego para seguir nessa luta pelo crescimento da comunicação pública. Só nessa semana, tivemos três anúncios importantes para a gente: o lançamento da trilha de cursos para a qualificação profissional das emissoras públicas, a distribuição de receptores de TV 3.0 para as parceiras, além da viabilização de transmissores de TV 3.0”, comemorou.   </p>\n\n<!-- scald=482625:medio_4colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=482625 -->\nWilson Wellisch avalia que a radiodifusão brasileira ainda é a principal forma de consumo de audiovisual no país. <strong>Foto</strong>- <strong>Bruno Peres/Agência Brasil</strong><!--END copyright=482625-->\n\n<p>Também participaram do evento Wilson Wellisch, secretário nacional de Radiodifusão do Ministério das Comunicações (MCom); Marco Antonio Konopacki, assessor especial da Secretaria de Comunicação da Presidência da República (Secom/PR); Letícia Lima, do Canal Educação; além de Thiago Regotto, diretor-geral da <strong>EBC</strong>; Bráulio Ribeiro, diretor de Operações, Engenharia e Tecnologia da <strong>EBC</strong>; e Jonas Valente, gerente de Inovação e Tecnologia da <strong>EBC</strong>. </p>\n\n<p>Wellisch avalia que a radiodifusão brasileira, apesar de estar em forte transformação com a chegada dos <em>streamings</em>, ainda é a principal forma de consumo de audiovisual em todo o país. O secretário apontou para investimentos na TV 3.0 como mais uma forma de fortalecimento da comunicação pública no país.</p>\n\n<p>“Mais de 70% da população ainda usa a radiodifusão como a principal forma de consumir conteúdo audiovisual. Por isso, o Brasil Digital é um programa tão importante. Com recursos dele, ampliamos o alcance de TVs públicas em todo o país, fazendo informação e conteúdo de qualidade chegar para uma população muitas vezes desassistida de sinal. E não para por aqui. Temos trabalhado na evolução desse programa para investimentos na TV 3.0”, afirmou. </p>\n\n<!-- scald=482626:medio_4colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=482626 -->\n Konopacki destaca o papel da comunicação pública para a soberania do Brasil. <strong>Foto</strong> - <strong>Bruno Peres/Agência Brasil</strong><!--END copyright=482626-->\n\n<p>Já Konopacki destacou o papel da comunicação pública para a soberania do país. “Os números da comunicação pública no Brasil são impressionantes e isso é de uma importância enorme para o projeto de soberania do país. Não existe soberania sem uma rede nacional de comunicação pública forte. Ela tem o potencial de combater desertos desinformacionais e levar o pensamento crítico para todos os cantos do país”, ressaltou.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da Agência Brasil no WhatsApp</a></p>\n\n<p>O assessor da Secom destacou que o compromisso do governo com a comunicação pública se reflete na ampliação do orçamento da EBC para 2027, que agora é preciso que lutar para manter \" diante dessa conjuntura que está se colocando\". \"Acredito que se dará, por causa do fortalecimento dos argumentos em prol desse projeto de país que coloca a centralidade da comunicação pública”, concluiu o assessor da Secom.</p>\n\n<p>Na sequência, os diretores da EBC Thiago Regotto e Bráulio Ribeiro, além do gerente de Inovação Jonas Valente, apresentaram o relatório do Grupo de Trabalho EBC 3.0, elaborado com a participação de mais de 400 profissionais da Empresa, e discutiram propostas que englobam temas relacionados à modernização institucional, transformação digital, sustentabilidade financeira, valorização dos profissionais e fortalecimento da RNCP. Eles também abordaram temas como TV 3.0 e Inteligência Artificial. </p>\n\n<!-- scald=482628:cheio_8colunas -->\n            \n        \n    <!-- END scald=482628 -->\nOs diretores Bráulio Ribeiro e Thiago Regotto, além do gerente de Inovação Jonas Valente, apresentaram o relatório do Grupo de Trabalho EBC 3.0. <strong>Foto</strong>- <strong>Bruno Peres/Agência Brasil</strong><!--END copyright=482628-->\n\nSelo para os 20 anos da EBC \n\n<p>Com o tema <em>Rumos da Comunicação Pública nos 20 anos da EBC</em>, o II Encontro Nacional da <strong>RNCP</strong> marca o início das comemorações pelas duas décadas de existência da <strong>EBC</strong>, celebrados em outubro de 2027. Neste contexto, também foi apresentado nesta quinta-feira um selo comemorativo alusivo à data. O projeto traz o mote <em><strong>EBC</strong> - 20 anos fazendo o Brasil ecoar</em>, refletindo a missão da empresa de fortalecer a democracia com informação pública, plural e de qualidade, de diversas regiões do país.</p>\n\n<p>A identidade visual tem como proposta olhar para o futuro, com uma linguagem visual alinhada às tendências do design e às transformações do mercado audiovisual.</p>\n\n<blockquote>\n<p>\"O projeto aponta para uma empresa que busca superar a nostalgia, que se renova, amplia seu alcance e segue fazendo o Brasil ecoar, ampliando vozes e valorizando a informação, a cultura, a diversidade e a democracia\", pontuou Regotto durante a apresentação da marca. </p>\n</blockquote>\n\n<!-- scald=482629:cheio_8colunas -->\n            \n        \n    <!-- END scald=482629 -->\nSelo para os 20 anos da EBC. Foto - <strong>EBC</strong><!--END copyright=482629-->\n\nII Encontro da RNCP \n\n<p>O evento continua nesta sexta-feira (11), a partir das 10h, também no Cinesystem Caixa, com o debate <em>Rumos da Comunicação Pública nos 20 anos da EBC</em>, aberto à sociedade. No mesmo dia, às 14h30, a sede da <strong>EBC</strong> recebe a primeira reunião aberta do Sistema Nacional de Participação Social na Comunicação Pública (Sinpas). Às 16h30, a programação prevê visita à estação de TV 3.0 e outras instalações da empresa. </p>\n\n<p>No sábado (12) pela manhã, os participantes do Encontro visitam o Parque do Rodeador, em Brazlândia (DF), onde está instalado o complexo de transmissão de rádio da <strong>EBC</strong>, reconhecido como um dos maiores da América Latina.</p>\n\n<p>À noite, as parceiras da Rede estão convidadas para a final do Festival de Música Rádio Nacional, na Caixa Cultural Brasília. O evento vai reunir os artistas finalistas e terá show especial de Teresa Cristina, em celebração aos 90 anos da emissora. </p>\n\nSobre a RNCP \n\n<p>A <strong>RNCP</strong> é a rede que reúne emissoras públicas de rádio e televisão parceiras da <strong>EBC</strong> em todo o Brasil. Seu objetivo é fortalecer a comunicação pública em escala nacional, garantindo à população acesso a conteúdos informativos, educativos, culturais e de entretenimento com qualidade e relevância social. </p>\n\n<p>Ao mesmo tempo em que integra a programação nacional, a <strong>RNCP</strong> valoriza a produção regional e estimula a diversidade e a pluralidade de vozes, princípios centrais da comunicação pública.</p>\n\n<p>Prevista na lei de criação da <strong>EBC</strong>, a <strong>RNCP</strong> é um instrumento estratégico para ampliar a presença, a cooperação e o alcance do sistema público de rádio e televisão no país. </p>\n\n<p>Coordenada pela <strong>EBC</strong>, a rede foi inaugurada em 2010 com 22 instituições parceiras e atualmente conta com 119 emissoras de televisão e 172 de rádio em todas as regiões, consolidando-se como o principal sistema de integração da comunicação pública do Brasil. A <strong>RNCP</strong> vem passando por um processo histórico de expansão nos últimos anos. </p>\n\n<p>Saiba quem é a parceira da <strong>TV Brasil</strong>, <strong>Rádio Nacional</strong> e <strong>Rádio MEC</strong> em sua cidade. Acesse <a href=\"http://rncp.ebc.com.br\" target=\"_blank\" rel=\"noopener nofollow\">rncp.ebc.com.br</a>.</p>",
-   "imagem": "dados/imagens/ii-encontro-da-rncp-faz-balanco-dos-avancos-da-comunicacao-publica.jpg",
-   "autor": "EBC",
-   "data_iso": "2026-12-10T19:06:00-03:00",
-   "editoria": "Geral",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/ii-encontro-da-rncp-faz-balanco-dos-avancos-da-comunicacao-publica",
-   "tags": [
-    "RNPC",
-    "EBC",
-    "Comunicação Pública"
    ]
   },
   {
@@ -2132,26 +2279,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "america-sou-eu-mostra-de-gordon-parks-destaca-luta-antirracista",
-   "titulo": "“A América sou eu”: mostra de Gordon Parks destaca luta antirracista",
-   "resumo": "O ano era 2000. Equipado de uma câmera e um filme preto e branco, Vantoen Pereira Júnior correu ansioso para Ipanema, no Rio de Janeiro. Gordon Parks, um dos maiores fotógrafos da história dos Estados Unidos, gravava na praia cenas para um...",
-   "corpo_html": "<p>O ano era 2000. Equipado de uma câmera e um filme preto e branco, Vantoen Pereira Júnior correu ansioso para Ipanema, no Rio de Janeiro. Gordon Parks, um dos maiores fotógrafos da história dos Estados Unidos, gravava na praia cenas para um documentário biográfico. <strong>No meio da produção, o norte-americano encontrou-se com um ícone do cinema brasileiro, o ator e cineasta Zózimo Bulbul, tio de Vantoen.</strong></p>\n\n<p>Tudo foi registrado orgulhosamente pelos olhos e lentes de Vantoen, que tinha 39 anos à época.</p>\n\n<p><strong>“Eu tive um momento emblemático. Poder ver o Gordon ali na minha frente. Ele era de uma elegância e, principalmente, de uma história tão importante para a população negra. Um homem de quem eu já conhecia muitas coisas por meio da minha família e do ativismo. Foi algo único na vida”, recorda.</strong></p>\n\n<p><strong>Aquela foi a última vez que Gordon Parks veio ao Brasil. Ele morreu em 2006, aos 93 anos, em Nova York.</strong> <strong>O trabalho de décadas do norte-americano e algumas imagens feitas por Vantoen em 2000 estão na exposição que estreou nesta quarta-feira (9), no Centro Cultural Banco do Brasil, no Rio de Janeiro.</strong></p>\n\n<p>Há retratos de referências do movimento negro dos EUA, como os de Malcom X, Martin Luther King e Muhammad Ali. Também há registros do cotidiano de trabalhadores em estados como Illinois, Nova York e Kansas, com foco nas questões de injustiça social e discriminação racial.</p>\n\n<p><strong>A exposição tem a curadoria de Janaina Damaceno e Iliriana Fontoura Rodrigues. Para ambas, trata-se de valorizar o protagonismo de um sujeito negro, relembrar momentos críticos de um passado recente e conectá-los com a realidade atual.</strong></p>\n\n<!-- scald=482551:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=482551 -->\nFotógrafo Vantoen Pereira Jr participa da abertura da exposição no CCBB Rio -  <strong>Foto:</strong> <strong>Rovena Rosa/Agência Brasil</strong><!--END copyright=482551-->\n\n<p><strong>\"Temos a possibilidade de ver, através das imagens, a violência de uma forma que não desejamos presenciar outra vez. Além disso, o racismo permanece, assim como outras formas de discriminação. Se o Gordon estivesse vivo, certament“e estaria lutando contra isso”, diz Janaina.</strong></p>\n\n<p>“É uma exposição que olha para o passado, mas vai além. Nosso futuro depende das escolhas de hoje. Vemos aqui parte da história dos Estados Unidos, mas esta é sobretudo a história da diáspora negra e como ela se atualiza. No Brasil, por exemplo, ainda temos crianças negras que não podem frequentar determinados espaços e que sofrem com a violência do Estado”, reflete Iliriana.</p>\n\nSegregação em preto e branco\n\n<p>A primeira imagem da exposição é de 1942, em Washington D.C.: o retrato de uma funcionária do departamento de limpeza da Farm Security Administration (FSA), agência do governo federal voltada para o desenvolvimento de áreas agrícolas. Ella Watson segura em uma mão uma vassoura, na outra um rodo, e tem a bandeira dos EUA ao fundo.</p>\n\n<p>Gordon descreveu a cena como um símbolo do “gótico americano”, uma realidade sombria vivida historicamente pelos afro-americanos. Depois que a escravidão foi abolida em todo o país em 1865, um conjunto de leis e práticas sociais contribuíram para a segregação racial: o acesso a espaços, serviços e oportunidades era determinado pela cor da pele.</p>\n\n<p>O próprio Gordon trabalhava na FSA por meio de uma bolsa de estudos para artistas negros e sofreu com a segregação na cidade. Foi expulso e impedido de entrar em restaurantes, cinemas e lojas. A série de fotos do cotidiano de Ella Watson - uma viúva, que cuidava sozinha dos netos com um salário irrisório - era representativa desta experiência coletiva de exclusão.</p>\n\n<p><strong>Em outra sessão, Parks retrata o cotidiano no Harlem, em Nova York, bairro que abrigou milhares de pessoas que fugiram da segregação racial do Sul. A série “Líder de uma gangue no Harlem (1948)” marca a estreia de Parks na revista Life.</strong></p>\n\n<p>Na série <em>De volta a Fort Scott (1950)</em>, o fotógrafo vai até a terra natal dele, no Kansas, para registrar o que aconteceu com ex-colegas de classe. Ele descobre que dez migraram para o Norte e apenas uma permaneceu no território, tendo de lidar com racismo e violência.</p>\n\n<p><strong>A curadora Janaina lembra que esta é uma das séries que a revista Life decide não publicar.</strong></p>\n\n<blockquote>\n<p>“A forma como o Gordon retrata as pessoas não é como a revista desejava, por não ser estereotipada. Porém, ele tem consciência do que ele precisava entregar, que era a complexidade da vida negra nas Américas”, diz.</p>\n</blockquote>\n\n<p>Na série <em>Histórias da segregação no Sul (1956)</em>, Parks documenta experiências da população afro-americana em diferentes estados em imagens coloridas. <strong>Durante o trabalho, o próprio fotógrafo passou por situações de violência e chegou a ser perseguido por nacionalistas brancos.</strong></p>\n\n<p>Além das opressões, há registros da luta organizada do movimento negro, como a Marcha para Washington, de 1963, em que Martin Luther King Jr. proferiu o famoso discurso <em>I Have a Dream</em> (Eu tenho um sonho). Também uma reportagem do mesmo ano sobre a organização negra muçulmana, focada no líder Malcolm X. Além de retratos de lideranças dos Panteras Negras, como Stokely Carmichael, em 1966-1967, e Eldridge e Kathleen Cleaver, em 1970.</p>\n\n<p><strong>Em alguns desses casos, apenas Gordon teve autorização para fotografar. Havia o entendimento de que apenas um homem negro seria capaz de entender e reproduzir aquelas realidades, segundo a curadora Iliriana.</strong></p>\n\n<blockquote>\n<p>“Ele teve a experiência de nascer em uma cidade segregada e de viver uma infância nesse contexto. Aos 11 anos de idade, meninos brancos tentaram afogá-lo. Quem sobreviveu à violência da segregação racial e à tentativa de assassinato por ser negro, vai contar a história de uma outra maneira”, diz.</p>\n</blockquote>\n\nPassagens pelo Rio\n\n<p>Gordon Parks visitou o Rio de Janeiro em 1961 para documentar a vida nas favelas cariocas. Entre os registros, estava o da família Silva, que migrou do Nordeste para o Rio de Janeiro. Um dos filhos, chamado Flávio, ganhou destaque por sofrer de bronquite crônica.</p>\n\n<p>A reportagem foi publicada na revista <em>Life</em> e sensibilizou leitores norte-americanos. <strong>A família brasileira recebeu doações, comprou uma casa no subúrbio carioca e a criança foi levada para os Estados Unidos para tratamento contra a doença.</strong></p>\n\n<p>Hoje, com 77 anos, Flávio é grato a Parks por ter dado visibilidade àquelas dificuldades de quando ainda era um menino.<strong> Ele diz que as fotos da exposição trazem “lembranças muito boas”.</strong></p>\n\n<blockquote>\n<p>“Se não fossem por aquelas fotos, eu não estaria mais aqui. Certamente, por causa da bronquite asmática, eu já teria morrido. E aquela reportagem veio para mudar tudo”, conta.</p>\n</blockquote>\n\n<p>A história seria contada sob nova linguagem anos mais tarde, em 1964, quando Parks veio ao Rio de Janeiro para produzir o filme <em>Flavio</em>.</p>\n\nA América sou eu\n\n<p>A exposição em cartaz no CCBB do Rio de Janeiro é realizada em parceria com o Instituto Moreira Salles e com a Fundação Gordon Parks. O título <em>A América sou eu</em> é baseado em um texto que Parks escreveu para a revista <em>Life</em>, em 1968, direcionado à população branca.</p>\n\n<p>“Entre nós dois há algo que vai além do sangue ou do preto e branco. Trata-se da nossa busca compartilhada por uma vida melhor, um mundo melhor. O solo sobre o qual protesto é o mesmo que você no passado protestou. As coisas pelas quais luto são as mesmas que você luta. As necessidades dos meus filhos são as mesmas que as dos seus. Eu, também, sou a América. A América sou eu”, diz um dos trechos escritos por Parks.</p>\n\n<p>O trabalho e as palavras do norte-americano continuam inspirando outras gerações. O fotógrafo Vantoen, que fez as fotos de Parks em 2000, hoje é professor na área do audiovisual e apresentou a exposição para um grupo de quase 80 alunos. Não se trata apenas de abordar as técnicas fotográficas, mas provocar refleões mais amplas sobre desigualdades.</p>\n\n<blockquote>\n<p>“Quero que eles também entendam a nossa história, nossa luta e o nosso ativismo. Assim como qualquer outra, a população negra precisa ser respeitada”, diz Vantoen.</p>\n</blockquote>\n\nServiço\n\n<p><strong>Gordon Parks: a América sou eu</strong></p>\n\n<p>9 de dezembro de 2026 a 8 de março de 2027</p>\n\n<p><strong>CCBB Rio de Janeiro [2º andar]</strong></p>\n\n<p>Rua Primeiro de Março, 66, Centro, Rio de Janeiro (RJ)  </p>\n\n<p><strong>De quarta a segunda, das 9h às 20h (fecha às terças).</strong></p>\n\n<p>Entrada gratuita. Classificação indicativa livre.</p><!-- scald=482552:cheio_8colunas -->\n      <a href=\"https://imagens.ebc.com.br/GGn6Yp7FmYvhw1eP0__bV9IVacM=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/10/0g0a2424.jpg?itok=c5Q_caJF\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/vS5T-VyWBljf0quNJObt4_1Bdso=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/10/0g0a2384.jpg?itok=JOS-27DF\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/GzQWCbq0zNul-5TWct6YKVI4vSE=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/10/0g0a2354.jpg?itok=VwECVnbR\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/rfWiHPb2oHZiTkGYtyW3Tq8mKzA=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/10/0g0a2549.jpg?itok=ngrSy693\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/p2ufjpu_UE80DVdX1olDXKqwm3Y=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/10/captura_de_tela_2026-12-10_090932_copy.jpg?itok=aVKPi2b5\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/9HujrwqkVG9VX5JPHnoNkd9Ki0s=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/10/captura_de_tela_2026-12-10_091027_copy.jpg?itok=as6EhC_x\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/7nQ2FpXzOlbBWo1zO1AQFL9r-D8=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/10/0g0a2267.jpg?itok=MnrAfs1m\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/nR2zM-x_tdOvjfVGal78KzWFZFg=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/10/captura_de_tela_2026-12-10_091017_copy.jpg?itok=WNhc8Cyu\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/obKGuXXZGUHS_LfsSmuc8GL5-fs=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/10/0g0a2323.jpg?itok=3AAj1q1H\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/G_DGRYpik0G2ZR5B6yfUSafE_ns=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/10/0g0a2289.jpg?itok=NY-e34mj\" target=\"_blank\" rel=\"noopener nofollow\"></a>  \n<!-- END scald=482552 -->\n<!--copyright=482552-->Galeria: Mostra Gordon Parks: A América sou eu, por <a href=\"/usuario/rafaelneddermeyer\" target=\"_blank\" rel=\"noopener nofollow\">rafael.neddermeyer</a><!--END copyright=482552-->",
-   "imagem": "dados/imagens/america-sou-eu-mostra-de-gordon-parks-destaca-luta-antirracista.jpg",
-   "autor": "Rafael Cardoso - Repórter da Agência Brasil",
-   "data_iso": "2026-12-10T09:47:00-03:00",
-   "editoria": "Cultura",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/america-sou-eu-mostra-de-gordon-parks-destaca-luta-antirracista",
-   "tags": [
-    "mostra",
-    "A América sou eu",
-    "luta antirracista",
-    "secregação",
-    "desigualdade",
-    "rio"
-   ]
-  },
-  {
    "id": "2026-pode-ser-o-ano-mais-quente-ja-registrado-diz-servico-climatico",
    "titulo": "2026 pode ser o ano mais quente já registrado, diz serviço climático",
    "resumo": "Novembro foi o primeiro mês registrado em que as temperaturas médias globais ficaram mais de 2 graus Celsius acima dos níveis pré-industriais, colocando 2026 no caminho para, no mínimo, igualar o ano mais quente já registrado, informou o...",
@@ -2169,6 +2296,58 @@ window.GM_DADOS = {
     "Calor",
     "2026"
    ]
+  },
+  {
+   "id": "1855142",
+   "titulo": "Conferência da ONU sobre água encerra com forte apelo à ação",
+   "resumo": "Evento de três dias nos Emirados Árabes Unidos encerrou com US$ 53 bilhões em financiamento anunciado, novas parcerias e soluções inovadoras; atingir a meta global de água e saneamento exigirá cerca de US$ 1 trilhão por ano.",
+   "corpo_html": "Evento de três dias nos Emirados Árabes Unidos encerrou com US$ 53 bilhões em financiamento anunciado, novas parcerias e soluções inovadoras; atingir a meta global de água e saneamento exigirá cerca de US$ 1 trilhão por ano.",
+   "imagem": "dados/imagens/1855142.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-10T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855142",
+   "tags": []
+  },
+  {
+   "id": "1855137",
+   "titulo": "Jovens brasileiros ganham prêmio global com solução para captar água da chuva",
+   "resumo": "Instituto Águas Resilientes, liderado por Erley Bispo e Verena Meirelles, foi premiado durante a Conferência da ONU sobre Água, em Abu Dhabi; em entrevista para a ONU News, Erley contou a inspiração por trás do projeto e os planos para...",
+   "corpo_html": "Instituto Águas Resilientes, liderado por Erley Bispo e Verena Meirelles, foi premiado durante a Conferência da ONU sobre Água, em Abu Dhabi; em entrevista para a ONU News, Erley contou a inspiração por trás do projeto e os planos para 2027.",
+   "imagem": "dados/imagens/1855137.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-10T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855137",
+   "tags": []
+  },
+  {
+   "id": "1855134",
+   "titulo": "No Dia dos Direitos Humanos, ONU ressalta “bússola moral” pela justiça e paz",
+   "resumo": "Mensagem pela data enfatiza ataques deliberados e pede união global em defesa de valores fundamentais; vigilância crescente, repressão a protestos e retrocessos na igualdade de gênero e racial ameaçam bilhões de pessoas; chamado de António...",
+   "corpo_html": "Mensagem pela data enfatiza ataques deliberados e pede união global em defesa de valores fundamentais; vigilância crescente, repressão a protestos e retrocessos na igualdade de gênero e racial ameaçam bilhões de pessoas; chamado de António Guterres defende proteção a quem protege a humanidade.",
+   "imagem": "dados/imagens/1855134.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-10T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855134",
+   "tags": []
+  },
+  {
+   "id": "1855133",
+   "titulo": "Haiti na corrida para salvar crianças da desnutrição em meio à violência",
+   "resumo": "Grupos armados em expansão deixaram quase 1,5 milhão de deslocados e 5,9 milhões de pessoas em insegurança alimentar aguda; equipes locais tratam milhares de menores e gestantes apoiadas pelo Fundo Humanitário para o Haiti.",
+   "corpo_html": "Grupos armados em expansão deixaram quase 1,5 milhão de deslocados e 5,9 milhões de pessoas em insegurança alimentar aguda; equipes locais tratam milhares de menores e gestantes apoiadas pelo Fundo Humanitário para o Haiti.",
+   "imagem": "dados/imagens/1855133.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-10T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855133",
+   "tags": []
   },
   {
    "id": "mprj-acompanha-investigacoes-sobre-morte-do-prefeito-de-rio-bonito",
@@ -2264,24 +2443,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "gilberto-gil-recebe-da-usp-titulo-de-doutor-honoris-causa",
-   "titulo": "Gilberto Gil recebe da USP título de doutor honoris causa",
-   "resumo": "O cantor, compositor e ex-ministro da Cultura Gilberto Gil recebeu, nesta quarta-feira (9), da Universidade de São Paulo (USP), o título de doutor honoris causa. A cerimônia foi realizada no auditório do Centro de Difusão Internacional...",
-   "corpo_html": "<p><strong>O cantor, compositor e ex-ministro da Cultura Gilberto Gil recebeu, nesta quarta-feira (9), da Universidade de São Paulo (USP), o título de <em>doutor honoris causa</em>.</strong> A cerimônia foi realizada no auditório do Centro de Difusão Internacional (CDI), localizado na Cidade Universitária.</p>\n\n<p>Aprovada pelo Conselho Universitário, na sessão realizada em 25 de agosto deste ano, a proposta de concessão do título foi apresentada pela Escola de Comunicações e Artes (ECA), por meio do Departamento de Cinema, Rádio e Televisão, que destacou que Gil “é uma das maiores personalidades da cultura nacional dos séculos 20 e 21”.</p>\n\n<blockquote>\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-04/usp-confirma-titulo-doutor-honoris-causa-ao-jornalista-vladimir-herzog\" target=\"_blank\" rel=\"noopener nofollow\">USP confirma título Doutor Honoris Causa ao jornalista Vladimir Herzog.</a></li></ul>“Ao inscrever o nome de Gilberto Gil em nossos anais, a Universidade de São Paulo reitera, portanto, seu compromisso inegociável com o desenvolvimento social do país, a promoção da cultura, a criação artística e a defesa da democracia, da justiça social e dos direitos humanos”, disse o reitor da USP, Aluisio Augusto Cotrim Segurado.</p>\n</blockquote>\n\n<p>“Recebê-lo em nossos quadros significa oferecer a nossos estudantes, docentes, pesquisadoras e pesquisadores e aos membros do corpo técnico e administrativo da universidade um referencial vivo de excelência, integridade e humanismo”, acrescentou.</p>\n\n<p>A honraria é concedida pela instituição a personalidades que tenham contribuído para o progresso das ciências, das letras ou das artes; que tenham beneficiado de forma excepcional a humanidade ou o país; ou que tenham prestado relevantes serviços à universidade.</p>\n\n<p>“Vivemos tempos que exigem das instituições universitárias clareza de propósito para seguir cumprindo nossa tripla missão: a formação, não apenas técnica e profissional, mas também ética e cidadã das futuras gerações, a produção do conhecimento e da arte e sua tradução em ações capazes de impulsionar o desenvolvimento científico, cultural e social do país”, afirmou o reitor.</p>\n\n<!-- scald=482498:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=482498 -->\nGilberto Gil recebe o título de doutor honoris causa, durante cerimônia na USP - <strong>Foto: Paulo Pinto/Agência Brasil</strong><!--END copyright=482498-->\n\nCerimônia\n\n<p>No início do evento, Gilberto Gil foi conduzido ao palco pelo cortejo do Conselho Universitário. A Orquestra de Câmara da USP executou a música <em>Estrela</em>. Ao longo do evento, a orquestra executou <em>Drão</em> e <em>Se Eu Quiser Falar com Deus</em>, com voz de Natália Dantas.</p>\n\n<p><strong>Em seu discurso, Gil agradeceu à USP e disse que a honraria mostra que a universidade cumpre seu papel público ao ouvir também o que vem de fora da comunidade acadêmica.</strong></p>\n\n<p>“Recebo este título de <em>doutor honoris causa</em> não como o coroamento de uma trajetória individual, mas como um gesto de reconciliação histórica entre o saber erudito e o saber das ruas, dos terreiros, das encruzilhadas e dos palcos.”</p>\n\n<p>“Subir a esta tribuna na casa que consolidou grande parte do pensamento crítico brasileiro, trazendo nas mãos apenas o ofício da canção popular, é a prova viva de que o conhecimento não habita apenas os tratados acadêmicos, mas também pulsa na síncope do tambor, na poesia cantada e na memória oral do nosso povo”, acrescentou.</p>\n\n<p>Gil ressalvou que durante décadas a cultura popular brasileira foi vista por parte da sociedade como pitoresca e até ameaçadora da ordem. “No entanto, quem faz música popular no Brasil sabe que cada verso e cada acorde carregam uma visão de mundo, uma filosofia prática de resistência e de reinvenção da vida”, disse.</p>\n\n<p>“Ao me conceder esta honraria, a Universidade de São Paulo reafirma o seu compromisso com a pluralidade, reconhece que a universidade pública só cumpre plenamente sua missão quando se deixa atravessar pelas vozes que vêm de fora dos seus muros”, acrescentou.</p>\n\n<p>Nascido em Salvador em junho de 1942, Gilberto Gil foi um dos ícones da Tropicália, movimento artístico brasileiro que surgiu na década de 1960. O artista lançou mais de 50 álbuns e foi também ministro da Cultura de 2003 a 2008, no governo de Luiz Inácio Lula da Silva.</p>\n\n<blockquote>\n<p>“Ao aceitar este título de <em>doutor honoris causa</em>, assumo o compromisso de continuar usando a minha voz, o meu violão, a minha presença pública para defender a educação pública de qualidade, para combater todas as formas de racismo e igualdade e para promover uma cultura de paz, diálogo e integração entre os povos”, disse.</p>\n</blockquote>\n\n<p>Gil dedicou a homenagem aos mestres anônimos da cultura popular, aos compositores dos morros e dos sertões, aos artistas perseguidos pela intolerância e aos jovens estudantes \"que hoje ocupam os bancos desta universidade graças a políticas de inclusão e ações afirmativas, trazendo para dentro da academia a verdadeira face do Brasil”.</p>\n\nLuta contra o racismo\n\n<p>Gil ainda lembrou em seu discurso a sua trajetória política e de luta contra o racismo. O cantor e compositor destacou que a cultura afro-brasileira é a espinha dorsal do país.</p>\n\n<p>“Durante muito tempo, o conceito de democracia racial foi utilizado de forma perversa para mascarar o racismo estrutural e silenciar as reivindicações das populações da população negra e indígena. Minha militância, tanto na arte quanto na vida pública, sempre buscou resgatar a democracia racial, não como um mito do passado, mas como um projeto político urgente para o futuro.”</p>\n\n<blockquote>\n<p>“Não haverá democracia plena no Brasil enquanto a cor da pele determinar o acesso à universidade, aos espaços de poder e ao direito básico à vida. A cultura afro-brasileira é a espinha dorsal da nossa civilização e honrá-la exige reparação, justiça social e igualdade de oportunidades”, completou.</p>\n</blockquote>\n\n<p>Embaixador da Boa Vontade da Organização das Nações Unidas para a Alimentação e a Agricultura (FAO) e nomeado Artista da Paz pela Organização das Nações Unidas para a Educação, a Ciência e a Cultura (Unesco), Gil também foi eleito membro da Academia Brasileira de Letras (ABL) em novembro de 2021 e <a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2022-04/gilberto-gil-toma-posse-na-academia-brasileira-de-letras\" target=\"_blank\" rel=\"noopener nofollow\">tomou posse como imortal </a>em abril do ano seguinte.</p>\n\n<p>Gil lançou ainda obras literárias, como <em>O Poético e o Político e Outros Escritos</em>, de 1988, com Antonio Risério; <em>Gilberto Bem Perto</em>, de 2013, com Regina Zappa; <em>Cultura pela Palavra</em>, de 2013, com Juca Ferreira; e <em>Disposições Amoráveis</em>, de 2016, com Ana de Oliveira.</p>\n\n<p>Além do reitor da USP, estiveram presentes na cerimônia a vice-reitora Liedi Bernucci, a diretora da ECA, Maria Clotilde Rodrigues, e o secretário-geral da USP, Gustavo Mônaco.</p>\n\n<p>Na plateia, estavam a esposa do artista, Flora Gil, a filha Bela Gil, além de autoridades, artistas, escritores e ex-ministros, entre outros.</p>\n\n<blockquote>\n\n \n\n \n\n \n\n \n\n<a href=\"https://www.instagram.com/reel/DgxOvj8hDC1/?utm_source=ig_embed&amp;amp;utm_campaign=loading\" target=\"_blank\" rel=\"noopener nofollow\"></a>\n\n<a href=\"https://www.instagram.com/reel/DgxOvj8hDC1/?utm_source=ig_embed&amp;amp;utm_campaign=loading\" target=\"_blank\" rel=\"noopener nofollow\">Ver esse post no Instagram</a>\n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n<p><a href=\"https://www.instagram.com/reel/DgxOvj8hDC1/?utm_source=ig_embed&amp;amp;utm_campaign=loading\" target=\"_blank\" rel=\"noopener nofollow\">Um post compartilhado por Agência Brasil (@agencia.brasil)</a></p>\n\n</blockquote>\n\nTropicália e ditadura militar\n\n<p>Gil foi um dos criadores do movimento tropicalista nos anos de 1960, ao lado de Caetano Veloso, Maria Bethânia, Gal Costa e Tom Zé, e é autor de músicas consagradas como <em>Procissão</em>, D<em>omingo no Parque</em> e <em>Aquele Abraço</em>. Com <em>Domingo no Parque</em>, que ele cantou com os Mutantes, no 3º Festival da Música Popular Brasileira, em 1967, obteve o segundo lugar. O festival foi o ponto de partida para o tropicalismo.</p>\n\n<p>O movimento tropicalista foi considerado subversivo pela ditadura militar, e Gilberto Gil foi preso, junto com Caetano Veloso. Em 1969, Gil se exilou na Inglaterra. Naquele mesmo ano, lançou o disco <em>Gilberto Gil</em>, com a música <em>Aquele Abraço</em>, última música que havia gravado no Brasil, um dia antes de partir para a Europa.</p>\n\n<p>No início de 1972, Gilberto Gil voltou do exílio e, em 1976, junto com Caetano, Gal e Bethânia, formou o conjunto Doces Bárbaros, que rendeu um álbum e turnês pelo país. Em 1978, se apresentou no Festival de Montreux, na Suíça. Nesse mesmo ano, ganhou o Grammy de Melhor Álbum de World Music com <em>Quanta Gente Veio Ver</em>.</p>",
-   "imagem": "dados/imagens/gilberto-gil-recebe-da-usp-titulo-de-doutor-honoris-causa.jpg",
-   "autor": "Bruno Bocchini e Camila Boehm - Repórteres da Agência Brasil",
-   "data_iso": "2026-12-09T20:11:00-03:00",
-   "editoria": "Cultura",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/gilberto-gil-recebe-da-usp-titulo-de-doutor-honoris-causa",
-   "tags": [
-    "Gilberto Gil",
-    "USP",
-    "doutor honoris causa",
-    "Multimídia"
-   ]
-  },
-  {
    "id": "mec-anuncia-mais-135-mil-vagas-para-professor-e-tecnico-de-federais",
    "titulo": "MEC anuncia mais 13,5 mil vagas para professor e técnico de federais",
    "resumo": "O Ministério da Educação (MEC) anunciou a ampliação de 13.522 vagas no quadro de profissionais de universidades federais. O crescimento se dará a partir do remanejamento e distribuição de cargos entre a pasta e instituições Federais de...",
@@ -2360,6 +2521,19 @@ window.GM_DADOS = {
    ]
   },
   {
+   "id": "1855131",
+   "titulo": "Apelo do Unicef destaca necessidades crescentes das crianças em crise",
+   "resumo": "Cerca de 203 milhões de crianças precisarão de ajuda humanitária no próximo ano; novo pedido procura garantir apoio essencial a 73 milhões de menores nos contextos mais afetados do mundo.",
+   "corpo_html": "Cerca de 203 milhões de crianças precisarão de ajuda humanitária no próximo ano; novo pedido procura garantir apoio essencial a 73 milhões de menores nos contextos mais afetados do mundo.",
+   "imagem": "dados/imagens/1855131.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-09T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855131",
+   "tags": []
+  },
+  {
    "id": "exercito-israelense-mata-lider-da-ala-armada-do-hamas-em-gaza",
    "titulo": "Exército israelense mata líder da ala armada do Hamas em Gaza",
    "resumo": "As forças armadas de Israel informaram neste domingo (6) que mataram o líder da ala armada do Hamas em um ataque na madrugada em Gaza. Segundo moradores locais e profissionais de saúde, o ataque causou a morte de seis pessoas, incluindo...",
@@ -2374,23 +2548,6 @@ window.GM_DADOS = {
     "Gaza",
     "Israel",
     "Benjamin Netanyahu"
-   ]
-  },
-  {
-   "id": "eua-exercito-fuzila-nidal-hasan-autor-de-tiroteio-em-base-militar",
-   "titulo": "EUA: Exército fuzila Nidal Hasan, autor de tiroteio em base militar",
-   "resumo": "Um pelotão de fuzilamento executou o atirador de Fort Hood, Nidal Hasan, de 56 anos, pelo massacre que ele cometeu em 2009, marcando a primeira vez em 65 anos que as Forças Armadas dos EUA executam um soldado. A execução – a primeira...",
-   "corpo_html": "<p><strong>Um pelotão de fuzilamento executou o atirador de Fort Hood, Nidal Hasan, de 56 anos, pelo massacre que ele cometeu em 2009, marcando a primeira vez em 65 anos que as Forças Armadas dos EUA executam um soldado.</strong></p>\n\n<p>A execução – a primeira realizada pelo Exército por meio de pelotão de fuzilamento desde a Segunda Guerra Mundial – ocorreu após o fracasso do recurso de última hora do ex-psiquiatra militar à Suprema Corte dos EUA. A execução ocorreu nesse sábado (5) na base do Texas onde ele matou 13 pessoas, no pior tiroteio já registrado em uma instalação militar dos EUA.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/trump-afirma-que-nvidia-tomou-decisao-certa-ao-reintegrar-huang\" target=\"_blank\" rel=\"noopener nofollow\">Trump afirma que Nvidia tomou decisão certa ao reintegrar Huang.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/xi-trump-e-putin-sinalizam-disposicao-para-dialogo-entre-potencias\" target=\"_blank\" rel=\"noopener nofollow\">Xi, Trump e Putin sinalizam disposição para diálogo entre potências.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/trump-xi-e-putin-encerram-reuniao-historica-na-china\" target=\"_blank\" rel=\"noopener nofollow\">Trump, Xi e Putin encerram reunião histórica na China.</a></li></ul>Ele estava sentado em uma “cadeira de execução” e as acusações contra ele foram lidas, informou o Exército. Um capuz foi colocado sobre sua cabeça antes que a ordem de disparar fosse dada por volta das 16h15, segundo testemunhas de duas organizações de mídia, a Fox News e a Reuters.</p>\n\n<p>O pelotão de fuzilamento era composto por 14 soldados que se ofereceram voluntariamente para a tarefa. Quatro deles dispararam munição real, nove dispararam balas de festim e um oficial estava no comando, segundo o Exército.</p>\n\n<p>Cerca de 55 sobreviventes e familiares das vítimas assistiram à execução, informou o Exército. Alguns deles optaram por assistir de perto por meio de um circuito fechado de TV em Fort Hood, disse um oficial. As imagens foram gravadas para fins de arquivo, disse o oficial, que falou sob condição de anonimato.</p>\n\n<p>O sargento-ajudante aposentado do Exército Alonzo Lunsford, que sobreviveu após ser baleado várias vezes por Hasan, estava entre aqueles que testemunharam a execução. “Foi um encerramento”, disse ele aos repórteres.</p>\n\n<p>Enquanto a execução ocorria do lado de fora de um grande galpão, Hasan vestia um macacão bordô e estava preso por uma série de correias pretas, segundo os repórteres do grupo de imprensa. Sua testa, boca e nariz estavam cobertos por um tecido antes que o capuz fosse colocado sobre sua cabeça, disseram eles.</p>\n\n<p>Os membros do pelotão de fuzilamento estavam em posição com rifles com mira telescópica apoiados em uma mesa alta antes que um oficial gritasse: “Prontos, mirem, fogo”, relataram os repórteres.</p>\n\n<p>Hasan não proferiu nenhuma última palavra e não emitiu nenhum som quando foi atingido, disseram as testemunhas da imprensa, que não viram sinais de sangue ou movimento por parte de Hasan. Um médico então usou um estetoscópio para verificar seu coração antes de declarar sua morte, disseram os repórteres.</p>\n\n<p>Hasan optou por abrir mão de uma última refeição e não procurou aconselhamento espiritual de um capelão muçulmano antes de sua morte, informou o Exército.<br>\n<br>\n“Este foi um ato de justiça pelas 13 belas almas que Hasan assassinou”, postou o presidente Donald Trump em sua plataforma Truth Social. “Tanta dor e sofrimento, tantas famílias destruídas pelas ações monstruosas desse terrorista.”</p>\n\n“Decisão óbvia”\n\n<p>O plano para a execução de Hasan assumiu conotações políticas depois que o secretário de Defesa, Pete Hegseth, inicialmente tentou transmitir a execução ao vivo para o mundo. Trump acabou vetando a transmissão após um amplo clamor público, mas aprovou a morte de Hasan por fuzilamento, um plano proposto por Hegseth.</p>\n\n<p>Hegseth disse em outubro que era “óbvio” que Hasan morreria por fuzilamento, afirmando que a morte do ex-major do Exército deveria refletir a hora, o local e a forma de seu ataque.</p>\n\n<p>Críticos da execução por fuzilamento, incluindo alguns especialistas jurídicos, afirmam que isso corre o risco de transformar Hasan em mártir.</p>\n\n<p>Janai Nelson, presidente do Legal Defense Fund, uma organização sem fins lucrativos de direitos civis, condenou a execução.</p>\n\n<p>“Isso marca mais um capítulo horrível na história da violência sancionada pelo Estado neste país.”</p>\n\n<p>Ao falar no sábado no Fórum Reagan de Defesa Nacional em Simi Valley, Califórnia, Hegseth chamou Hasan de “terrorista islâmico” e “um dos piores da nossa geração”, acrescentando que a justiça havia sido feita com sua execução.</p>\n\n<p>Hasan, nascido nos EUA de pais palestinos, não demonstrou remorso pelo ataque de 2009, quando gritou “Allahu Akbar” - que em árabe significa “Deus é o maior” - e abriu fogo contra seus pares soldados. Além dos mortos, 31 ficaram feridos.</p>\n\nRecursos negados\n\n<p>A polícia militar atirou em Hasan durante o ataque, deixando-o parcialmente paralisado e dependente de uma cadeira de rodas.</p>\n\n<p>Hasan, que foi condenado por um tribunal militar em 2013 e sentenciado à morte, defendeu-se sozinho durante o julgamento e admitiu desde o início que era o assassino. Ele afirmou ter agido para defender muçulmanos e combatentes talibãs no Afeganistão contra as forças norte-americanas.</p>\n\n<p>Ele tentou, de última hora, obter um adiamento judicial. Mas a Suprema Corte negou na sexta-feira seu pedido de adiamento da execução, enquanto ele contestava sua condenação e sentença. Um juiz de tribunal federal, um tribunal de apelação e, finalmente, a Suprema Corte rejeitaram novamente os recursos finais na madrugada de sábado.</p>\n\n<p>John G. Baker, defensor público federal do Distrito Oeste da Carolina do Norte e um dos advogados que auxiliou Hasan em suas tentativas de suspender a execução, classificou o caso como um “espetáculo bárbaro e politizado” por parte do governo, que subordina a \"Constituição à sua busca por retaliação”.</p>\n\n<p>“É uma afronta a uma sociedade civilizada e uma mancha em nossa consciência”, disse Baker, um brigadeiro-general aposentado do Corpo de Fuzileiros Navais dos EUA.<br>\nCentenas de soldados foram executados por pelotão de fuzilamento durante a Guerra Civil dos EUA, de 1861 a 1865, muitas vezes por deserção, mas isso tem sido raro na história moderna dos EUA.</p>\n\n<p>A última execução por pelotão de fuzilamento das Forças Armadas ocorreu em 1945. A última vez que um soldado foi condenado à morte foi por enforcamento, em 1961.<br>\nA ideia de usar pelotões de fuzilamento está voltando a ganhar força tanto no sistema judicial federal quanto no estadual, impulsionada por casos de grande repercussão envolvendo injeções letais mal executadas e pelas dificuldades em obter os medicamentos necessários para a execução. A Carolina do Sul executou três pessoas por pelotão de fuzilamento em 2025.</p>\n\n<p><em>*É proibida a reprodução deste material.</em></p>",
-   "imagem": "dados/imagens/eua-exercito-fuzila-nidal-hasan-autor-de-tiroteio-em-base-militar.jpg",
-   "autor": "Phil Stewart e Matt Spetalnick - Repórteres da Reuters*",
-   "data_iso": "2026-12-06T16:39:00-03:00",
-   "editoria": "Internacional",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/eua-exercito-fuzila-nidal-hasan-autor-de-tiroteio-em-base-militar",
-   "tags": [
-    "EUA",
-    "Donald Trump",
-    "fuzilamento"
    ]
   },
   {
