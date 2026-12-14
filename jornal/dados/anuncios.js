@@ -1,7 +1,7 @@
 // Publicidade do GAZETA MINAS. Editável pelo Painel.
 window.GM_ANUNCIOS = {
   "superior": {
-    "imagem": "dados/anuncios/superior.jpg?v=1797110808880",
+    "imagem": "dados/anuncios/superior.jpg?v=1797265661429",
     "link": "",
     "ativo": true,
     "legenda": "",
