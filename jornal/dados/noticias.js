@@ -8,7 +8,7 @@ window.GM_DADOS = {
   "Brasil de Fato"
  ],
  "credito_fonte": "Agência Brasil • ONU News • Agência Pública • Brasil de Fato",
- "atualizado_em": "2026-12-13T16:44:50.530214+00:00",
+ "atualizado_em": "2026-12-14T06:50:32.957142+00:00",
  "editorias": [
   "Política",
   "Economia",
@@ -24,10 +24,220 @@ window.GM_DADOS = {
  ],
  "noticias": [
   {
+   "id": "estamos-construindo-uma-metodologia-para-o-povo-deixar-de-depender-de-caridade-diz-stedile",
+   "titulo": "‘Estamos construindo uma metodologia para o povo deixar de depender de caridade’, diz Stédile sobre cozinhas populares",
+   "resumo": "Pesquisa da UFRPE em parceria com a Conab e movimentos sociais traçou perfis de cozinhas comunitárias e dos beneficiados Fonte",
+   "corpo_html": "Pesquisa da UFRPE em parceria com a Conab e movimentos sociais traçou perfis de cozinhas comunitárias e dos beneficiados\n\n<p><a href=\"https://www.brasildefato.com.br/2026/12/13/estamos-construindo-uma-metodologia-para-o-povo-deixar-de-depender-de-caridade-diz-stedile-sobre-cozinhas-populares/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Vinicius Sobreira",
+   "data_iso": "2026-12-13T23:16:25+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/13/estamos-construindo-uma-metodologia-para-o-povo-deixar-de-depender-de-caridade-diz-stedile-sobre-cozinhas-populares/",
+   "tags": [
+    "Agroecologia",
+    "combate à fome",
+    "cozinhas comunitárias",
+    "cozinhas populares",
+    "cozinhas solidárias",
+    "fome"
+   ]
+  },
+  {
+   "id": "operacao-verao-no-rio-criticas-de-trabalhadores-elogios-de-turistas",
+   "titulo": "Operação Verão no Rio: críticas de trabalhadores, elogios de turistas",
+   "resumo": "O tempo nublado, apesar do calor úmido, afastou banhistas das praias neste domingo (13), primeiro dia da Operação Tolerância Zero Contra o Crime no Verão nas Praias, da prefeitura do Rio de Janeiro. Desde as 7h, agentes de segurança...",
+   "corpo_html": "<p>O tempo nublado, apesar do calor úmido, afastou banhistas das praias neste domingo (13), primeiro dia da Operação Tolerância Zero Contra o Crime no Verão nas Praias, da prefeitura do Rio de Janeiro. <strong>Desde as 7h, agentes de segurança estavam posicionados nos acessos às praias das zonas sul e sudoeste para fiscalizar a entrada e a saída de pessoas. O objetivo da ação, prevista para durar até fevereiro de 2027, é reduzir furtos e roubos.</strong></p>\n\n<p><strong>As abordagens foram realizadas em cerca de 60 pontos de checagem por guardas municipais e policiais militares, com o apoio de trabalhadores terceirizados que utilizaram detectores de metal. A fiscalização busca apreender armas de fogo, facas, outros objetos perfurocortantes, drogas ilícitas, fogos de artifício e caixas de som, cujo uso é proibido nas praias.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/oscar-do-turismo-rio-e-eleito-melhor-destino-de-praia-sul-americano\" target=\"_blank\" rel=\"noopener nofollow\">Oscar do Turismo: Rio é eleito melhor destino de praia sul-americano.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mais-de-500-celulares-sao-recuperados-em-operacao-no-rio\" target=\"_blank\" rel=\"noopener nofollow\">Mais de 500 celulares são recuperados em operação no Rio.</a></li></ul>A operação inclui ainda blitzes de trânsito e fiscalização do comércio ambulante e da cobrança de estacionamento irregulares na orla, que foi dividida em dez regiões:</p>\n\n<ul>\n\t<li>Flamengo, Botafogo e Urca;</li>\n\t<li>Leme e Copacabana;</li>\n\t<li>Arpoador, Ipanema e Leblon;</li>\n\t<li>São Conrado;</li>\n\t<li>Joatinga, Jardim Oceânico e Pepê;</li>\n\t<li>Barra da Tijuca e Reserva;</li>\n\t<li>Recreio;</li>\n\t<li>Prainha e Grumari;</li>\n\t<li>Barra de Guaratiba;</li>\n\t<li>Praia da Engenhoca.</li>\n</ul>\n\nTrabalhadores criticam\n\n<p><strong>Com cercas e barreiras instaladas, a Operação Verão divide opiniões entre moradores, turistas e trabalhadores. </strong>Na Praia de Botafogo, por exemplo, as intervenções afetam o acesso a trechos da orla que integram a paisagem cultural do Rio, reconhecida como Patrimônio Mundial pela Organização das Nações Unidas para a Educação, a Ciência e a Cultura (Unesco) em 2012.</p><!-- scald=482876:cheio_8colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=482876 -->\n<!--copyright=482876-->Rio de Janeiro (RJ), 13/12/2026 - Operação Tolerância Zero da prefeitura do Rio de Janeiro instala grades e promove revistas nas calçadas de acesso à praia de Copacabana.<strong> Foto: Rovena Rosa/Agência Brasi</strong>l<!--END copyright=482876-->\n\n<p><strong>Entre os trabalhadores da praia, uma das principais críticas é a de discriminação nas abordagens</strong>, que, segundo eles, dificultam a circulação de quem transita entre o calçadão e a areia e precisa atravessar as barreiras policiais.</p>\n\n<p>Jefferson* faz entregas tanto para barraqueiros quanto para turistas e afirma que a fiscalização prejudica o trabalho. “Está atrapalhando muito a gente. Eles param para ‘orientar’ sobre o uso de capacete, mas, mesmo estando com capacete, eles param também”, reclamou. Para ele, os trabalhadores são abordados com mais frequência do que outras pessoas que circulam pela orla.</p>\n\n<p>Há 15 anos empregado em uma barraca na Praia de Copacabana, Nivaldo* também considera insuficiente o policiamento nos acessos para impedir os crimes. Ele diz que a segurança na areia é garantida, em grande parte, pelos próprios camelôs e barraqueiros, que recorrem a \"acordos\" para inibir a ação de ladrões.</p>\n\n<p>“A polícia, infelizmente, não traz paz, só traz guerra, só atrapalha a gente a passar”, disse Nivaldo, enquanto atravessava a Rua Rodolfo Dantas carregando três pacotes de cerveja nas costas.</p>\n\n<p>“São os trabalhadores da areia que fazem a segurança da praia. Cansei de ver furto de celular e a polícia não faz nada”, afirmou. Segundo ele, policiais evitam registrar ocorrências e encaminhar detidos à delegacia. Procurada, a Polícia Militar não comentou as declarações.</p>\n\n<p>Carlos*, camelô que trabalha há quatro anos em Copacabana, compartilha dessa avaliação. Ele afirma que, na Praia, os arrastões — ações em que grupos abordam banhistas para cometer roubos e furtos em sequência — deixaram de ocorrer graças à própria atuação de camelôs e barraqueiros.</p>\n\n<p>“Se não fossem os camelôs aqui na praia, não ia ter segurança para banhista e turista”, disse o jovem vendedor de biscoito. “Infelizmente, aqui foi na força da mão: quem vinha roubar aqui, a gente metia a porrada. Agora, quem vem curtir conhece o melhor da orla”.</p>\n\n<p><strong>O camelô também defende que a prefeitura amplie a concessão de licenças para trabalhadores informais nas areias e evite apreender mercadorias de carrocinhas que vendem queijo e milho, por exemplo</strong>. “A areia tem espaço para todo mundo”, avaliou.</p>\n\n<p>Vendedora de marmitas, Paula* ressalta que muitos trabalhadores dependem das vendas para sustentar a família. “Eles [agentes de segurança] atrasam nosso trabalho. Querem pegar nossas coisas, esculachar. Essa operação é tolerância zero só com trabalhador, que eu vejo eles pararem”, reclamou.</p>\n\nTuristas e moradores aprovam\n\n<p><strong>No calçadão, a avaliação é diferente. Turistas e moradores elogiaram a iniciativa, por considerar que o policiamento pode inibir crimes e aumentar a sensação de segurança, especialmente após a circulação de imagens de episódios de violência nos meios de comunicação.</strong></p>\n\n<p>“Essa operação passa uma segurança, sim, porque a gente fica receoso de vir, não sabe se pode ou não andar com celular na mão, com bijuteria. Então, eu acho importante”, disse a turista Suelen Cristina Francisco Leite, de 29 anos, que mora no interior de São Paulo e está de férias no Rio.</p>\n\n<p>Também do interior paulista, Clara Lessa de Jesus, de 51 anos, afirmou que se sente mais tranquila com a presença dos agentes. “A gente, que vem do interior, tem medo de acontecer alguma coisa, como vemos nos jornais, mas estamos gostando e sentindo tranquilidade”, disse. “Nós vimos muita polícia desde que chegamos”.</p>\n\n<p>Moradora do bairro, a estudante Mariana Fernanda, de 24 anos, avalia que a presença policial pode ajudar a controlar o fluxo de pessoas e inibir assaltos e furtos, principalmente no fim da tarde, quando a orla fica mais movimentada.</p>\n\nDiscriminação não pode ser critério de abordagem\n\n<p>Nas redes sociais, a deputada estadual eleita Luciana Boiteux (PSOL), que faz oposição à prefeitura, criticou a ação e sugeriu uma discussão mais ampla sobre a medida, citando racismo nas abordagens e defendendo o direito à cidade. Advogada e professora de Direito da Universidade Federal do Rio de Janeiro (UFRJ), ela questiona o risco de as revistas serem orientadas pela cor da pele e pelo local de moradia.</p>\n\n<p>“Não podemos aceitar que o endereço de alguém, a cor ou condição social sejam transformados em justificativa para o constrangimento”, afirmou Boiteux, que foi vereadora do Rio até 2024.</p>\n\n<p>Os dados apresentados pela prefeitura também são objeto de questionamento. Segundo os números divulgados, apenas 11% das ocorrências registradas nos bairros abrangidos pela operação aconteceram nas praias. Ao todo, foram contabilizadas 2.635 ocorrências, das quais 2.108 foram furtos (80%) e 527, roubos (20%).</p>\n\n<p><strong>Na sexta-feira (11), ao apresentar a iniciativa, o prefeito do Rio, Eduardo Cavaliere, afirmou que a intenção é tratar o verão como um grande evento, “independentemente de chuva ou sol”</strong>. “Todo grande evento exige um planejamento especial de trânsito, transporte público, Guarda Municipal, ordem pública e Força Municipal. E o verão é um momento totalmente atípico do funcionamento da cidade”, disse.</p>\n\n<p>Cavaliere também citou as férias escolares e o aumento de turistas estrangeiros como justificativas para intensificar a fiscalização. Segundo ele, o total de visitantes estrangeiros passou de 500 mil, em 2023, para 2,2 milhões neste ano. A expectativa é de que a cidade receba ainda mais turistas durante o Réveillon, em 31 de dezembro.</p>\n\n<p>De acordo com a prefeitura, o planejamento da operação levou em conta registros de roubos e furtos, além de ocorrências de vandalismo em linhas de ônibus.</p>\n\n<p><em>*Nome alterado para preservar a identidade.</em></p>",
+   "imagem": "dados/imagens/operacao-verao-no-rio-criticas-de-trabalhadores-elogios-de-turistas.jpg",
+   "autor": "Isabela Vieira - repórter da Agência Brasil",
+   "data_iso": "2026-12-13T18:44:00-03:00",
+   "editoria": "Geral",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/operacao-verao-no-rio-criticas-de-trabalhadores-elogios-de-turistas",
+   "tags": [
+    "Operação Tolerância Zero",
+    "orla",
+    "praias"
+   ]
+  },
+  {
+   "id": "titulo-da-copinha-coroa-ano-historico-da-ferroviaria-na-base-feminina",
+   "titulo": "Título da Copinha coroa ano histórico da Ferroviária na base feminina",
+   "resumo": "A conquista do título inédito da Copinha F Petrobras no último sábado (12), ao golear o Fluminense por 4 a 0 no Canindé, em São Paulo, corou uma temporada histórica da Associação Ferroviária de Esportes no futebol feminino de base. Foram...",
+   "corpo_html": "<p><strong>A conquista do título inédito da Copinha F Petrobras no último sábado (12), ao golear o Fluminense por 4 a 0 no Canindé, em São Paulo, corou uma temporada histórica da Associação Ferroviária de Esportes no futebol feminino de base.</strong></p>\n\n<p>Foram seis finais em sete possíveis e quatro títulos – sendo um nacional e três estaduais – atingidos pelo tradicional clube de Araraquara (SP), que é dono de dois títulos brasileiros (2014 e 2019) e da Libertadores (2015 e 2020) e de uma Copa do Brasil (2014) na modalidade.</p>\n\n<p>As Guerreiras Grenás chegaram a todas as finais dos torneios de base organizados pela Federação Paulista de Futebol (FPF). <strong>Ergueram a taça nos estaduais sub-13 e sub-20 e na própria Copinha F e ficaram com o vice no sub-15 e no sub-17. Nos campeonatos brasileiros, o time do interior foi campeão sub-17 e semifinalista no sub-20 – única competição em que não alcançou a decisão.</strong></p>\n\n<p>A trajetória da Ferrinha foi acompanhada de perto pela <strong>TV Brasil</strong>. A Tela do Futebol Feminino transmitiu as finais do Brasileirão sub-17, dos estaduais sub-15 e sub-17, as semifinais e a decisão do sub-20, além da Copinha F.</p>\n\n<p>A queda no Brasileirão, aliás, marcou a \"virada de chave\", nas palavras da zagueira e capitã Ana Elisa, da equipe sub-20 da Ferroviária no ano. A derrota por 4 a 2 para o São Paulo, na Arena da Fonte Luminosa, em Araraquara, pelo jogo de volta das semifinais, em 20 de maio, foi a última da equipe no ano. De lá para cá, foram 22 jogos, com 20 vitórias e dois empates.</p>\n\n<p><strong>Ao longo da temporada, o sub-20 das Guerreiras Grenás fez 105 gols em apenas 32 jogos, média de quase 3,3 por partida.</strong> Com 17 bolas na rede, a centroavante Gabi Pusch terminou como artilheira, seguida pela atacante Lívia (13) e pela meia Nogueira (12).</p>\n\n<p><strong>Em contrapartida, a equipe foi vazada somente 17 vezes, sendo 11 no Brasileiro da categoria. </strong>Ou seja, nos quase sete meses seguintes, considerando Paulista F Sub-20 Petrobras e Copinha F, o time comandado pelo técnico Anderson Clayton sofreu apenas seis gols em 22 jogos.</p>\n\n<p>\"Foi um ano difícil, mas que uniu muito o grupo. Tivemos a mudança de ciclo, em que passamos [sub-20] a trabalhar com as meninas [nascidas em] 2009 e 2010 [do sub-17], então demorou um pouco se adaptar. Mas quando pegamos o jeito, e o Brasileiro foi essa virada de chave, serviu para unir o grupo, crescer e nos trazer força\", contou Ana Elisa, em entrevista coletiva na última sexta-feira (11), que antecedeu a decisão no Canindé.</p>\n\n<p>Quis o destino que a goleadora da final da Copinha F – que é sub-20 – fosse uma jovem de 17 anos. Lara entrou em campo aos 12 minutos do segundo tempo, quando a Ferroviária já vencia por 2 a 0, mesmo atuando com uma a menos.</p>\n\n<p>Três minutos depois, acertou um belo chute de fora da área, em que a bola ainda bateu no travessão antes de entrar no gol. Já aos 33, aproveitou um lançamento perfeito de Nogueira, cabeceando para as redes na saída da goleira Thainá.</p>\n\n<p>A mesma Lara já havia se destacado na final do Brasileirão sub-17, diante do Internacional. No jogo de ida, em Araraquara, a meia fez três dos quatro gols das Guerreiras Grenás no empate por 4 a 4 com as gaúchas. Na volta, o time paulista venceu por 2 a 1 no Passo d'Areia, em Porto Alegre, garantindo o título inédito.</p>\n\n<p><strong>A base é parte fundamental do projeto da Ferroviária. Das jogadoras que figuram no profissional, 16 passaram pelas categorias de formação do clube, desde o início ou parcialmente.</strong> Isso representa quase metade (48%) do elenco. Do grupo da Copinha, seis estão no time principal: a goleira Isa Faichel, a zagueira e lateral Sarah, a meia Diana Benítez e as atacantes Rhaissa, Dudinha e Tainá – que, inclusive, fez o primeiro gol da final de sábado.</p>\n\n<p>As duas últimas, além de Nogueira, representaram a Ferroviária na Copa do Mundo sub-20 deste ano, na Polônia. Já no Mundial sub-17, em Marrocos, o clube foi o que mais teve jogadoras na seleção brasileira: seis. Foram convocadas a goleira Dossena, a zagueira Yasmin Queiroz, a lateral Nany, a volante Andreyna e as atacantes Greise e Marcelinha - Dossena, Yasmin Queiroz, Andreyna e Greise integraram a equipe campeã da Copinha.</p>\n\nÚltima do ano\n\n<p><strong>O torcedor da Ferroviária ainda pode celebrar mais um título em 2026.</strong> Também no último sábado, as Guerreiras Grenás se classificaram para a final do Paulistão F Petrobras ao vencerem, em Araraquara, o Red Bull Bragantino por 2 a 0, no segundo jogo da semifinal – a zagueira Luana, formada na base, fez um dos gols. Na ida, disputada no Estádio Cícero de Souza Marques, em Bragança Paulista (SP), a equipe já tinha vencido por 1 a 0.</p>\n\n<p>Na final, prevista para os dias 16 (jogo de ida) e 20 (volta) de dezembro, em horários e locais a serem confirmados, a Ferrinha terá pela frente quem avançar entre São Paulo e Palmeiras. O Verdão, com quatro títulos, é o maior campeão do Paulistão F, ao lado de Santos, Corinthians e Juventus. O time de Araraquara, com três conquistas (2004, 2005 e 2013), pode se igualar na estatística.</p>",
+   "imagem": "dados/imagens/titulo-da-copinha-coroa-ano-historico-da-ferroviaria-na-base-feminina.jpg",
+   "autor": "Lincoln Chaves - Repórter da EBC",
+   "data_iso": "2026-12-13T18:02:00-03:00",
+   "editoria": "Esporte",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/titulo-da-copinha-coroa-ano-historico-da-ferroviaria-na-base-feminina",
+   "tags": [
+    "Esportes",
+    "Copinha F",
+    "Futebol Feminino",
+    "ferroviária",
+    "Fluminense"
+   ]
+  },
+  {
+   "id": "china-habilita-mais-sete-frigorificos-brasileiros-para-exportacao",
+   "titulo": "China habilita mais sete frigoríficos brasileiros para exportação",
+   "resumo": "A China autorizou mais sete estabelecimentos brasileiros a exportar carnes para o mercado asiático. O anúncio foi feito na última sexta-feira (11) pela Administração-Geral de Aduanas da China (GACC) e contempla três unidades produtoras de...",
+   "corpo_html": "<p><strong>A China autorizou mais sete estabelecimentos brasileiros a exportar carnes para o mercado asiático. O anúncio foi feito na última sexta-feira (11) pela Administração-Geral de Aduanas da China (GACC) e contempla três unidades produtoras de carne bovina, três de carne de aves e uma de carne suína, distribuídas em cinco estados.</strong></p>\n\n<p>De 17 a 23 de setembro, o governo chinês avaliou remotamente 17 unidades. Logo após as auditorias sanitárias, quatro haviam recebido autorização inicial para exportar: duas de carne bovina e duas de aves. <strong>Com as novas liberações, chega a 11 o número de estabelecimentos brasileiros habilitados.</strong></p>\n\nExigências sanitárias\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/governo-e-produtores-repudiam-critica-de-macron-carne-brasileira\" target=\"_blank\" rel=\"noopener nofollow\">Governo e produtores repudiam crítica de Macron à carne brasileira.</a></li></ul>Para conseguir a habilitação, os frigoríficos precisaram atender a exigências complementares apresentadas pelas autoridades chinesas. As adequações foram organizadas em planos de ação elaborados pelas empresas em conjunto com o Ministério da Agricultura e Pecuária (Mapa).</p>\n\n<p>Segundo o ministério, as autorizações refletem a cooperação técnica entre Brasil e China e a avaliação do sistema brasileiro de inspeção sanitária.</p>\n\nExportações bilionárias\n\n<p>A China é o principal destino das exportações do agronegócio brasileiro. De janeiro a novembro de 2026, informou o Ministério da Agricultura e Pecuária, o país asiático respondeu por 31,2% das vendas externas do setor, com compras de US$ 51,4 bilhões.</p>\n\n<p>No segmento de proteínas animais, as exportações brasileiras de carne bovina <em>in natura</em> para o mercado chinês movimentaram US$ 6,8 bilhões no período. As vendas de carne de frango somaram US$ 909,7 milhões, enquanto as de carne suína alcançaram US$ 208,7 milhões.</p>\n\n<p>Juntas, as três proteínas representaram aproximadamente US$ 7,9 bilhões em negócios com o país asiático no período de janeiro a novembro deste ano.</p>\n\n<p>A ampliação das habilitações abre novas possibilidades para os frigoríficos brasileiros no mercado chinês e poderá contribuir para aumentar a participação do país nas exportações de proteínas animais.</p>",
+   "imagem": "dados/imagens/china-habilita-mais-sete-frigorificos-brasileiros-para-exportacao.jpeg",
+   "autor": "Wellton Máximo - Repórter da Agência Brasil",
+   "data_iso": "2026-12-13T17:44:00-03:00",
+   "editoria": "Economia",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/china-habilita-mais-sete-frigorificos-brasileiros-para-exportacao",
+   "tags": [
+    "frigoríficos",
+    "Exportações de carnes",
+    "China",
+    "Comércio Exterior",
+    "ministério da Agricultura e Pecuária"
+   ]
+  },
+  {
+   "id": "pa-forca-nacional-do-sus-amplia-assistencia-atingidos-por-queimadas",
+   "titulo": "PA: Força Nacional do SUS amplia assistência a atingidos por queimadas",
+   "resumo": "As populações afetadas pelas queimadas e pela estiagem em Santarém, no oeste do Pará, contam desde sábado (12) com o auxílio de mais 34 profissionais da Força Nacional do Sistema Único de Saúde (FN-SUS). Com isso, o efetivo totaliza 44...",
+   "corpo_html": "<p><strong>As populações afetadas pelas queimadas e pela estiagem em Santarém, no oeste do Pará, contam desde sábado (12) com o auxílio de mais 34 profissionais da Força Nacional do Sistema Único de Saúde (FN-SUS). Com isso, o efetivo totaliza 44 pessoas destinadas à missão, incluindo os dez que já atuam em territórios indígenas.</strong></p>\n\n<p>Os profissionais têm experiência no atendimento a comunidades tradicionais e populações de áreas remotas, As equipes atuam no reforço da atenção primária à saúde (APS), priorizando indígenas, ribeirinhos, quilombolas e comunidades de pescadores, e considera os impactos das queimadas e da estiagem sobre a saúde e as dificuldades de acesso aos serviços da rede local.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/santarem-tem-2a-morte-causada-por-intoxicacao-causada-por-queimadas\" target=\"_blank\" rel=\"noopener nofollow\">Santarém tem segunda morte por intoxicação causada por queimadas.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/pesquisadora-defende-trabalho-permanente-contra-incendios-na-amazonia\" target=\"_blank\" rel=\"noopener nofollow\">Pesquisadora defende trabalho permanente contra incêndios na Amazônia.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/para-tem-recorde-de-area-queimada-em-novembro-119-milhao-de-hectares\" target=\"_blank\" rel=\"noopener nofollow\">Pará tem recorde de área queimada em novembro: 1,19 milhão de hectares.</a></li></ul><strong>O Ministério da Saúde também liberou mais de R$ 1 milhão em recursos emergenciais para o município, para ações de enfrentamento aos impactos da exposição à fumaça das queimadas sobre a saúde da população.</strong></p>\n\n<p>Oito comunidades foram inicialmente definidas como prioritárias nesta nova etapa da missão. O cronograma de visitas considera as necessidades identificadas em campo, em articulação com a gestão municipal de saúde.</p>\n\n<p><strong>Segundo a prefeitura de Santarém, foram identificados, até sexta-feira (11), pelo menos 937 focos de incêndio, sendo 427 deles na região oeste do estado, incluindo cinco em Santarém.</strong> A cidade aferiu que a qualidade do ar neste momento é “ruim”. As cidades com mais registros são Almerim (121 focos), Prainha (98) e Porto de Moz (75).</p>\n\n<p>No fim de novembro, o município decretou situação de emergência em saúde pública em razão dos impactos causados pela fumaça de incêndios florestais.</p>\n\n<p>“O reforço, destinado à atuação nas zonas urbana e rural de Santarém, é composto por seis profissionais de gestão e 28 voluntários, entre médicos, enfermeiros, técnicos de enfermagem, psicólogos e assistentes sociais. A mobilização contempla também ações de comunicação de risco e engajamento comunitário”, diz o ministério.</p>\n\n<p>Entre os atendimentos realizados estão avaliações clínicas, como aferição da pressão arterial e da frequência cardíaca, verificação da glicemia e avaliação de sintomas respiratórios. Os moradores também recebem orientações sobre os cuidados diante da exposição à fumaça das queimadas e o reconhecimento de sintomas e sinais de alerta.</p>\n\n<p>“Quando necessário, os pacientes são encaminhados às Unidades Básicas de Saúde (UBS) para acompanhamento pela rede municipal”, explica o ministério.</p>\n\n<p>A mobilização da Força Nacional do SUS integra as ações da força-tarefa do governo federal no enfrentamento aos impactos das queimadas no oeste do Pará, em articulação com o governo do estado e a prefeitura de Santarém.</p>\n\nVítimas\n\n<p>Mais uma pessoa <a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/santarem-tem-2a-morte-causada-por-intoxicacao-causada-por-queimadas\" target=\"_blank\" rel=\"noopener nofollow\">morreu </a>na cidade de Santarém vítima de intoxicação causada pelas queimadas que atingem a região, conforme divulgou a prefeitura local no sábado. Não há informações sobre a identidade da vítima. Uma pessoa está internada.</p>\n\n<p>Ainda segundo o boletim, 72 pessoas foram atendidas pelo sistema de saúde local no sábado. O maior número de pacientes tinha entre 20 e 59 anos. Dez idosos e 27 crianças também receberam os primeiros cuidados. Até agora, as queimadas levaram 558 pessoas a procurarem atendimento.</p>\n\n<p>A <a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/morre-primeira-pessoa-intoxicada-por-fumaca-de-queimadas-em-santarem\" target=\"_blank\" rel=\"noopener nofollow\">primeira morte </a>em decorrência da fumaça das queimadas tinha sido registrada no último dia 8.</p>\n\nPrevenção\n\n<p>A Defesa Civil de Santarém reforçou a importância dos cuidados preventivos, especialmente para crianças, idosos, gestantes e pessoas com doenças cardíacas ou respiratórias.</p>\n\n<p>“Entre as principais recomendações estão evitar a exposição prolongada à fumaça, utilizar máscaras ao sair de casa, manter portas e janelas fechadas nos períodos de maior concentração de fumaça, reduzir atividades físicas ao ar livre e manter a hidratação”.</p>\n\n<p>Em caso de sintomas respiratórios, a orientação da prefeitura é procurar atendimento na unidade de saúde mais próxima.</p>",
+   "imagem": "dados/imagens/pa-forca-nacional-do-sus-amplia-assistencia-atingidos-por-queimadas.jpeg",
+   "autor": "Flávia Albuquerque - Repórter da Agência Brasil",
+   "data_iso": "2026-12-13T17:25:00-03:00",
+   "editoria": "Saúde",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/pa-forca-nacional-do-sus-amplia-assistencia-atingidos-por-queimadas",
+   "tags": [
+    "Força Nacional do SUS",
+    "Emergência Ambiental",
+    "Pará",
+    "Santarém",
+    "Queimadas",
+    "Incêndios Florestais"
+   ]
+  },
+  {
+   "id": "ato-na-avenida-paulista-critica-privatizacoes-de-tarcisio-e-defende-setor-publico",
+   "titulo": "Ato na Avenida Paulista critica privatizações de Tarcísio e defende setor público",
+   "resumo": "Manifestantes se reuniram na Avenida Paulista, em São Paulo, na tarde deste domingo (13), em um ato contra as privatizações promovidas pelo governador Tarcísio de Freitas (Republicanos). Presente no ato, a deputada federal eleita Luna...",
+   "corpo_html": "Manifestantes se reuniram na Avenida Paulista, em São Paulo, na tarde deste domingo (13), em um ato contra as privatizações promovidas pelo governador Tarcísio de Freitas (Republicanos). Presente no ato, a deputada federal eleita Luna Zarattini (PT) defendeu a reestatização da Companhia de Saneamento Básico do Estado de São Paulo (Sabesp), dos trens e do […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/13/ato-na-avenida-paulista-critica-privatizacoes-de-tarcisio-e-defende-setor-publico/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-13T19:59:46+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/13/ato-na-avenida-paulista-critica-privatizacoes-de-tarcisio-e-defende-setor-publico/",
+   "tags": [
+    "Cidades",
+    "Água como direito humano",
+    "água contaminada",
+    "aumento nas contas de água",
+    "Central Única dos Trabalhadores",
+    "CEUs"
+   ]
+  },
+  {
+   "id": "brasil-tera-cep-digital-para-identificar-enderecos-com-mais-precisao",
+   "titulo": "Brasil terá CEP Digital para identificar endereços com mais precisão",
+   "resumo": "O Brasil terá um novo sistema de identificação de endereços, chamado CEP Digital. A iniciativa foi regulamentada pelo Ministério das Comunicações por meio de uma portaria publicada na última quinta-feira (10). A proposta é ampliar a...",
+   "corpo_html": "<p><strong>O Brasil terá um novo sistema de identificação de endereços, chamado CEP Digital.</strong> A iniciativa foi regulamentada pelo Ministério das Comunicações por meio de uma <a href=\"https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=602&amp;amp;pagina=1&amp;amp;data=10/12/2026\" target=\"_blank\" rel=\"noopener nofollow\">portaria</a> publicada na última quinta-feira (10). A proposta é ampliar a precisão na localização de residências e estabelecimentos e modernizar os serviços postais, logísticos e públicos.</p>\n\n<p><strong>A ferramenta prevê o uso de tecnologias de geolocalização e geoprocessamento para integrar o Código de Endereçamento Postal (CEP) a informações geográficas, demográficas, socioeconômicas e comerciais. </strong>Na prática, o sistema permitirá associar um endereço a dados mais detalhados sobre a região onde está localizado.</p>\n\nComo vai funcionar?\n\n<p>Atualmente, o CEP é utilizado para identificar ruas, avenidas, bairros e localidades, facilitando o encaminhamento e a entrega de correspondências e encomendas.</p>\n\n<p>Com o CEP Digital, a proposta é ampliar essa capacidade por meio de tecnologias conhecidas como Sistemas de Informações Geográficas (GIS). Esses recursos permitem reunir, organizar e analisar informações sobre determinado território.</p>\n\n<p>Assim, além de localizar um endereço, o sistema poderá oferecer dados sobre as características da região, contribuindo para o planejamento de rotas, a organização de entregas e a identificação de demandas locais.</p>\n\nBenefícios para a população\n\n<p><strong>Um dos principais objetivos é facilitar o acesso a serviços em regiões onde a identificação dos endereços ainda representa um problema, como periferias urbanas, comunidades afastadas e áreas rurais.</strong></p>\n\n<p>A localização mais precisa poderá melhorar a entrega de correspondências e mercadorias e facilitar o atendimento de serviços essenciais, como saúde, educação e comunicação.</p>\n\n<p>A ferramenta também poderá auxiliar governos no planejamento e no monitoramento de políticas públicas, permitindo identificar características e necessidades de diferentes comunidades.</p>\n\nUso por empresas\n\n<p>O setor privado também poderá utilizar as informações do CEP Digital. Uma das possibilidades é o geomarketing, estratégia que cruza dados geográficos e comerciais para identificar o perfil dos consumidores e as características de cada região.</p>\n\n<p>As informações poderão ajudar empresas a planejar rotas logísticas, identificar áreas com potencial de consumo, organizar a distribuição de mercadorias e avaliar locais para expansão de negócios.</p>\n\nGestão dos Correios\n\n<p><strong>A implementação ficará sob responsabilidade da Empresa Brasileira de Correios e Telégrafos (ECT), os Correios, que também será proprietária da base de dados.</strong></p>\n\n<p>A portaria estabelece regras para a gestão, a manutenção e a utilização das informações, oferecendo segurança jurídica à empresa. O desenvolvimento tecnológico poderá ocorrer por meio de parcerias público-privadas ou cooperação com organismos postais internacionais, conforme a legislação.</p>\n\n<p>O Ministério das Comunicações ficará responsável pelas diretrizes relacionadas à universalização dos serviços postais.</p>\n\nQuando começa\n\n<p>A publicação da portaria estabelece as regras para a criação do CEP Digital, mas não significa que a ferramenta já esteja disponível para a população. <strong>A implementação dependerá das etapas de desenvolvimento tecnológico conduzidas pelos Correios.</strong></p>\n\n<p>A expectativa do governo é transformar o CEP em uma infraestrutura de dados mais ampla, com usos além da localização de endereços e da entrega de encomendas, alcançando também o planejamento territorial e a prestação de serviços públicos.</p>",
+   "imagem": "dados/imagens/brasil-tera-cep-digital-para-identificar-enderecos-com-mais-precisao.jpg",
+   "autor": "Wellton Máximo - Repórter da Agência Brasil",
+   "data_iso": "2026-12-13T16:51:00-03:00",
+   "editoria": "Geral",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/brasil-tera-cep-digital-para-identificar-enderecos-com-mais-precisao",
+   "tags": [
+    "CEP Digital",
+    "endereços",
+    "Correios",
+    "Ministério das Comunicações"
+   ]
+  },
+  {
+   "id": "naufragio-no-rs-buscas-por-15-pescadores-continuam-neste-domingo",
+   "titulo": "Naufrágio no RS: buscas por 15 pescadores continuam neste domingo",
+   "resumo": "As buscas pelos 15 pescadores desaparecidos após o naufrágio da embarcação Alalunga V continuam neste domingo (13) no litoral norte do Rio Grande do Sul. A operação, coordenada pela Marinha do Brasil, conta com o apoio da Força Aérea...",
+   "corpo_html": "<p><strong>As buscas pelos 15 pescadores desaparecidos após o naufrágio da embarcação Alalunga V continuam neste domingo (13) no litoral norte do Rio Grande do Sul. A operação, coordenada pela Marinha do Brasil, conta com o apoio da Força Aérea Brasileira (FAB) e abrange uma área de aproximadamente 6 mil quilômetros quadrados (km²) em alto-mar, nas proximidades de Tramandaí.</strong></p>\n\n<p>O barco pesqueiro afundou na quarta-feira (9), durante a formação de um ciclone extratropical, que provocou temporais e ondas elevadas na região.<strong> Dos 25 tripulantes que estavam a bordo, dez foram resgatados na quinta-feira (10). Um deles, Ednilson Paulo da Silva, de 53 anos, morreu no sábado (12), após complicações de saúde. Os demais 15 continuam desaparecidos.</strong></p>\n\n<p>As equipes concentram os trabalhos na região onde os sobreviventes foram encontrados, a cerca de 75 quilômetros da costa gaúcha. A operação envolve militares, aeronaves e embarcações de socorro, que atuam de forma contínua na tentativa de localizar possíveis sobreviventes e destroços.</p>\n\nOperação de resgate\n\n<p>A Marinha mobilizou cerca de 70 militares, o navio rebocador de alto-mar Tritão e um helicóptero UH-15, deslocado de São Pedro da Aldeia, no Rio de Janeiro.</p>\n\n<p>A FAB participa com aeronaves de patrulha marítima P-95 Bandeirante e SC-105 Amazonas, além de outros aviões mobilizados a partir da Base Aérea de Canoas, na região metropolitana de Porto Alegre.</p>\n\n<p>Os sobrevoos seguem protocolos internacionais de busca e salvamento. As aeronaves permanecem na área até se aproximarem do limite de autonomia de voo e retornam à base para abastecimento e eventual substituição das tripulações. Depois, retomam imediatamente a operação.</p>\n\n<p>Um helicóptero H-60 Black Hawk também permanece de prontidão para possíveis resgates.</p>\n\n<p>Durante os trabalhos realizados na sexta-feira (11), as equipes aéreas avistaram pequenos objetos que podem ser destroços da embarcação. Segundo a Marinha, os fragmentos não foram recolhidos devido ao tamanho reduzido. O material está sendo fotografado para auxiliar a investigação do naufrágio.</p>\n\nSobreviventes à deriva\n\n<p>O Alalunga V partiu do Porto de Itajaí, em Santa Catarina, em 12 de novembro, com 25 pessoas a bordo. A embarcação realizava uma viagem para a pesca de atum e já estava retornando quando o contato foi perdido, às 6h54 de quarta-feira.</p>\n\n<p><strong>Os dez sobreviventes permaneceram mais de 30 horas à deriva no oceano.</strong> Para continuar flutuando, improvisaram uma estrutura com cilindros de gás vazios, pedaços de madeira e cordas.</p>\n\n<p>O grupo foi localizado por volta das 16h30 de quinta-feira (10) pela tripulação do pesqueiro Eduarda II, que navegava pela região. Após o resgate, os pescadores receberam os primeiros atendimentos médicos de militares da Marinha durante o deslocamento até a costa.</p>\n\n<p>Cinco sobreviventes receberam alta hospitalar na sexta-feira e retornaram a Santa Catarina. Outros quatro permaneceram internados sob acompanhamento médico.</p>\n\nMorte após complicações\n\n<p><strong>Ednilson Paulo da Silva, de 53 anos, morreu no sábado, após apresentar complicações clínicas decorrentes do período em que permaneceu à deriva.</strong></p>\n\n<p>O pescador estava internado na Unidade de Terapia Intensiva (UTI) do Hospital Tramandaí. <strong>Segundo informações médicas, ele apresentava rabdomiólise grave, insuficiência renal aguda, infarto agudo do miocárdio e síndrome compartimental nos membros inferiores.</strong></p>\n\n<p>Durante a internação, passou por uma cirurgia de emergência, sessões de hemodiálise e recebeu suporte intensivo. Apesar dos procedimentos, não resistiu.</p>\n\n<p>A rabdomiólise é uma condição caracterizada pela destruição de fibras musculares, que libera substâncias na corrente sanguínea e pode provocar danos aos rins e ao coração. O quadro pode estar associado ao esforço físico extremo e à exposição prolongada a condições adversas.</p>\n\nEquipamentos de segurança\n\n<p>A Marinha informou que o Alalunga V estava com a documentação e as vistorias de segurança em dia antes do acidente. A embarcação passou por inspeção relacionada ao Certificado de Segurança da Navegação (CSN) em 20 de outubro de 2026, com resultado satisfatório.</p>\n\n<p>O barco também tinha equipamentos de segurança e salvatagem para 25 pessoas, mesma quantidade de tripulantes que estava a bordo.</p>\n\n<p><strong>Entretanto, o sobrevivente Luiz Gustavo Crescêncio Antunes, de 26 anos, relatou dificuldades para acessar os equipamentos durante o naufrágio. Segundo ele, a rápida entrada de água comprometeu a retirada dos botes.</strong></p>\n\n<p>“O barco é todo equipado, só que ele estava preso com um cabo de aço, não facilitou a retirada dele. Não deu tempo de pegar”, afirmou.</p>\n\n<p>O relato aponta para uma questão que deverá ser considerada na investigação: a disponibilidade dos equipamentos de emergência e as condições efetivas de acesso a eles durante o acidente.</p>\n\nBarco havia naufragado\n\n<p>Outro dado divulgado pela Marinha é que o Alalunga V havia se envolvido em um naufrágio em julho de 2009, no canal do Rio Itajaí-Açu, em Itajaí (SC).</p>\n\n<p>Na ocasião, o acidente foi investigado pela Delegacia da Capitania dos Portos e julgado pelo Tribunal Marítimo. A decisão, publicada em fevereiro de 2012, apontou erro de manobra, deficiência de equipagem, adernamento da embarcação e forte nevoeiro como fatores determinantes.</p>\n\n<p>Após o episódio, o barco passou por serviços de recuperação e reforma e voltou às atividades pesqueiras.</p>\n\n<p>A Marinha ressaltou que, antes do acidente ocorrido no Rio Grande do Sul, a embarcação estava com a certificação e os procedimentos de vistoria em conformidade com as normas da autoridade marítima.</p>\n\nInvestigação em andamento\n\n<p>A Marinha instaurou um Inquérito Administrativo sobre Acidentes e Fatos da Navegação (IAFN) para apurar as causas, as circunstâncias e eventuais responsabilidades pelo naufrágio.</p>\n\n<p>Em nota, o proprietário da embarcação, Giovanni Perciavalle, manifestou solidariedade aos familiares dos pescadores desaparecidos e agradeceu aos profissionais envolvidos nas operações de busca.</p>\n\n<p>“A notícia do resgate de dez tripulantes trouxe alívio e renovou a esperança de que os demais também sejam encontrados”, declarou.</p>\n\n<p>O empresário também afirmou que está colaborando com as autoridades e que a prioridade, neste momento, é prestar assistência aos sobreviventes e aos familiares dos desaparecidos.</p>\n\n<p>As buscas pelos 15 pescadores continuam neste domingo, sem previsão de encerramento.</p>",
+   "imagem": "dados/imagens/naufragio-no-rs-buscas-por-15-pescadores-continuam-neste-domingo.jpg",
+   "autor": "Wellton Máximo - Repórter da Agência Brasil",
+   "data_iso": "2026-12-13T16:37:00-03:00",
+   "editoria": "Geral",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/naufragio-no-rs-buscas-por-15-pescadores-continuam-neste-domingo",
+   "tags": [
+    "naufrágio",
+    "Rio Grande do Sul",
+    "Marinha",
+    "FAB"
+   ]
+  },
+  {
+   "id": "prefeitura-do-rio-inicia-revistas-nas-praias-sob-questionamento-do-mpf",
+   "titulo": "Prefeitura do Rio inicia revistas nas praias sob questionamento do MPF",
+   "resumo": "A Prefeitura do Rio de Janeiro iniciou, neste domingo (13), a Operação Tolerância Zero contra o Crime no Verão nas Praias. A ação prevê a instalação de gradis, controle de acesso e revistas nos acessos à orla aos fins de semana, das 7h às...",
+   "corpo_html": "A Prefeitura do Rio de Janeiro iniciou, neste domingo (13), a Operação Tolerância Zero contra o Crime no Verão nas Praias. A ação prevê a instalação de gradis, controle de acesso e revistas nos acessos à orla aos fins de semana, das 7h às 21h, pelos próximos 60 dias. A iniciativa é questionada pelo Ministério […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/13/prefeitura-do-rio-inicia-revistas-nas-praias-sob-questionamento-do-mpf/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-13T18:27:00+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/13/prefeitura-do-rio-inicia-revistas-nas-praias-sob-questionamento-do-mpf/",
+   "tags": [
+    "Cidades",
+    "abordagem por fundada suspeita",
+    "acordos do STF",
+    "agentes municipais",
+    "aumento de 20% em crimes",
+    "aumento de crimes"
+   ]
+  },
+  {
+   "id": "cancelamento-de-festival-geek-em-sp-tem-organizador-detido-e-denuncia-contra-gcm",
+   "titulo": "Cancelamento de festival geek em SP tem organizador detido e denúncia contra GCM",
+   "resumo": "O cancelamento do Geek Festival Asiático, programado para ocorrer no sábado (12) e no domingo (13), no Parque Cidade, em Limeira (SP), terminou com um dos organizadores detido e denúncias de violência contra a Guarda Civil Municipal (GCM)....",
+   "corpo_html": "O cancelamento do Geek Festival Asiático, programado para ocorrer no sábado (12) e no domingo (13), no Parque Cidade, em Limeira (SP), terminou com um dos organizadores detido e denúncias de violência contra a Guarda Civil Municipal (GCM). A prefeitura alega falta de alvará de funcionamento, enquanto a produção divulgou registros de conversas e documentos […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/13/cancelamento-de-festival-geek-em-sp-tem-organizador-detido-e-denuncia-contra-gcm/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-13T17:48:43+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/13/cancelamento-de-festival-geek-em-sp-tem-organizador-detido-e-denuncia-contra-gcm/",
+   "tags": [
+    "Cidades",
+    "alvará de funcionamento",
+    "alvará judicial",
+    "alvará municipal",
+    "cancelamento de evento",
+    "cancelamento de festival"
+   ]
+  },
+  {
+   "id": "tv-brasil-celebra-os-91-anos-da-cantora-alaide-costa-neste-domingo",
+   "titulo": "TV Brasil celebra os 91 anos da cantora Alaíde Costa neste domingo",
+   "resumo": "Em tributo à cantora Alaíde Costa, que completou 91 anos no último dia 8, o programa Recordar TV apresenta na TV Brasil o encontro da diva com o compositor Maurício Tapajós e o produtor e compositor Hermínio Bello de Carvalho, neste...",
+   "corpo_html": "<p>Em tributo à cantora Alaíde Costa, que completou 91 anos no último dia 8, o programa <em>Recordar TV</em> apresenta na <strong>TV Brasil</strong> o encontro da diva com o compositor Maurício Tapajós e o produtor e compositor Hermínio Bello de Carvalho, neste domingo (13), às 19h.</p>\n\n<p>A homenagem mescla entrevista e performance no especial <em>Água Viva</em>, com imagens raras e exclusivas da diva, gravadas pela extinta <strong>TVE do Rio de Janeiro</strong>, em 1981. Entre conversas reveladoras e interpretações de clássicos da MPB, a atração mostra por que a cantora é considerada uma das vozes mais expressivas de sua geração.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ebc-lanca-edital-de-r-70-milhoes-para-o-audiovisual-independente\" target=\"_blank\" rel=\"noopener nofollow\">EBC e Ancine lançam edital para produções audiovisuais independentes.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-digital-publica-chega-quase-20-milhoes-de-brasileiros\" target=\"_blank\" rel=\"noopener nofollow\">TV digital pública chega a quase 20 milhões de brasileiros.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/faixa-infantil-tv-brasil-animada-tera-conteudos-ineditos\" target=\"_blank\" rel=\"noopener nofollow\">Faixa infantil TV Brasil Animada terá conteúdos inéditos .</a></li></ul>Acompanhada de Maurício Tapajós, Alaíde Costa abre o coração no musical registrado há 45 anos na telinha. A artista interpreta clássicos como <em>Sabe Você</em>, <em>Modinha</em>, <em>Tempo Calado</em>, <em>Corpus</em> e <em>Tomara</em>, além de uma versão à capela de <em>Estrada Branca</em>.</p>\n\n<p>Reconhecida como uma das pioneiras da bossa nova, Alaíde Costa teve uma consagração tardia, com shows lotados e apresentações internacionais. Dona de uma voz que acalenta como um sussurro no ouvido, a veterana emociona com um talento que ecoa na alma.</p>\n\nSobre o <em>Recordar TV</em>\n\n<p>O programa <em>Recordar TV</em> leva ao telespectador conteúdos que representam momentos importantes da memória da televisão brasileira a partir de material preservado pelo canal público com os registros feitos na época da <strong>TVE do Rio de Janeiro</strong>.</p>\n\n<p>Shows e grandes entrevistas musicais são revisitados em nova roupagem pela produção. O objetivo é tornar esses vídeos mantidos no acervo atraentes ao grande público e alvo da curiosidade daqueles que se interessam pelo panorama das mídias como um dos expoentes da cultura nacional.</p>\n\n<p>Apresentada pela jornalista Marília Arrigoni, a atração propõe uma aproximação renovada com o arquivo ao valorizar gravações históricas de produções musicais. A sequência de edições privilegia a expressiva memória musical diversa, rara e exclusiva gravada pela emissora desde os anos 1970.</p>\n\n<p>A temporada resgata apresentações de personalidades preservadas no acervo da<strong> Empresa Brasil de Comunicação</strong> (<strong>EBC</strong>) que faz a gestão da <strong>TV Brasil</strong>. O projeto reconhece nas próximas edições a obra de nomes como Luiz Gonzaga, Gal Costa, Baden Powell, Elis Regina, João Bosco, Elis Regina, Arlindo Cruz, Nara Leão, Elza Soares e Belchior, artistas que ajudaram a construir a história da música brasileira.</p><!-- scald=482650:cheio_8colunas -->\n            \n        \n    <!-- END scald=482650 -->\nCantora Alaíde Costa. Foto: <strong>TV Brasil</strong><!--END copyright=482650-->\n\n<p>Os episódios partem de um olhar atento sobre o material para revelar o que há de singular em cada registro. O programa convida o espectador a uma viagem pela televisão de outras épocas com seus cenários, repertórios, conversas e maneiras de apresentar a música. A proposta é preservar a atmosfera e a espontaneidade dos encontros originais.</p>\n\n<p>Com essa preciosidade no centro da narrativa, o <em>Recordar TV </em>traz um olhar diferenciado para imagens, sons e momentos que atravessaram o tempo. A faixa oferece uma nova experiência com esse patrimônio audiovisual para criar conexões entre aquelas sequências históricas e o público atual.</p>\n\n<p>Oportunidade para que a memória da televisão brasileira ganhe vida e encontre o presente, o programa tem direção de Linei Lopes e roteiro de Paulo Fernandes. Nova produção semanal da emissora, o <em>Recordar TV </em>tem horário alternativo nas quintas, às 22h30, e pode ser acompanhado também no <em>app</em> <strong>TV Brasil Play</strong>.</p>\n\n<p>Para as próximas semanas estão previstas edições temáticas do Recordar TV com grandes ícones da música, além de homenagens a artistas consagrados como Cartola, Elis Regina e João Bosco, entre outros que fizeram história na cena da cultura brasileira.</p>\n\n<p>Acompanhe a programação da <strong>TV Brasil</strong> pelo canal aberto, TV por assinatura e parabólica. Sintonize: <a href=\"https://tvbrasil.ebc.com.br/comosintonizar\" target=\"_blank\" rel=\"noopener nofollow\">https://tvbrasil.ebc.com.br/comosintonizar</a>.</p>",
+   "imagem": "dados/imagens/tv-brasil-celebra-os-91-anos-da-cantora-alaide-costa-neste-domingo.jpg",
+   "autor": "EBC",
+   "data_iso": "2026-12-13T14:05:00-03:00",
+   "editoria": "Cultura",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-celebra-os-91-anos-da-cantora-alaide-costa-neste-domingo",
+   "tags": [
+    "TV Brasil",
+    "EBC",
+    "música popular brasileira",
+    "Recordar TV",
+    "Alaíde Costa"
+   ]
+  },
+  {
    "id": "oscar-do-turismo-rio-e-eleito-melhor-destino-de-praia-sul-americano",
    "titulo": "Oscar do Turismo: Rio é eleito melhor destino de praia sul-americano",
    "resumo": "Conhecida no mundo pela orla de Copacabana, com seu calçado icônico de pedras portuguesas, a cidade do Rio de Janeiro recebeu nesse sábado (12) dois prêmios internacionais de turismo concedidos pelo World Travel Awards. A premiação...",
-   "corpo_html": "<p>Conhecida no mundo pela orla de Copacabana, com seu calçado icônico de pedras portuguesas, a cidade do Rio de Janeiro recebeu nesse sábado (12) dois prêmios internacionais de turismo concedidos pelo World Travel Awards. A premiação internacional reconhece destinos e empresas do setor e é conhecida como o \"Oscar do Turismo\".</p>\n\n<p><strong>A cidade venceu nas categorias South America's Leading Beach Destination (principal destino de praia da América do Sul) – pela segunda vez consecutiva – e South America's Leading Sports Tourism Destination (principal destino de turismo esportivo), superando Buenos Aires, na Argentina, Lima, no Peru, entre outros destinos.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/camara-do-rio-aprova-taxa-para-turistas-que-se-hospedarem-na-cidade\" target=\"_blank\" rel=\"noopener nofollow\">Câmara do Rio aprova taxa para turistas que se hospedarem na cidade.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasileiros-viajaram-mais-em-2025-e-gasto-com-turismo-bateu-recorde\" target=\"_blank\" rel=\"noopener nofollow\">Brasileiros viajaram mais em 2025; gasto com turismo bateu recorde.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/turismo-estrangeiro-movimentou-r-53-bi-na-economia-brasileira-em-2026\" target=\"_blank\" rel=\"noopener nofollow\">Turismo estrangeiro movimentou R$ 53 bi na economia brasileira em 2026.</a></li></ul>No Rio, <strong>a premiação ainda reconheceu o Bondinho do Pão de Açúcar como o melhor teleférico do mundo, um prêmio inédito</strong>. A atração superou concorrentes do Vietnã, da África do Sul e da Armênia.</p>\n\n<p>Maldivas foi a grande vencedora da edição de 2026 do prêmio, liderando a categoria de World's Leading Destination. Já o Chile foi o mais votado como World's Leading Adventura Tourism Destination. A cidade portuguesa de Algarve foi escolhida a World’s Leading Beach Destination.</p>\n\n<p>Os vencedores foram definidos por votação <em>on-line</em> aberta a profissionais do turismo e ao público, embora o voto de especialistas tenha peso diferenciado. As categorias abrangem desde destino turísticos até atrativos e hotéis.</p>",
+   "corpo_html": "<p>Conhecida no mundo pela orla de Copacabana, com seu calçado icônico de pedras portuguesas, a cidade do Rio de Janeiro recebeu nesse sábado (12) dois prêmios internacionais de turismo concedidos pelo World Travel Awards. A premiação internacional reconhece destinos e empresas do setor e é conhecida como o \"Oscar do Turismo\".</p>\n\n<p><strong>A cidade venceu nas categorias South America's Leading Beach Destination (principal destino de praia da América do Sul) – pela segunda vez consecutiva – e South America's Leading Sports Tourism Destination (principal destino de turismo esportivo), superando Buenos Aires, na Argentina, Lima, no Peru, entre outros destinos.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/camara-do-rio-aprova-taxa-para-turistas-que-se-hospedarem-na-cidade\" target=\"_blank\" rel=\"noopener nofollow\">Câmara do Rio aprova taxa para turistas que se hospedarem na cidade.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasileiros-viajaram-mais-em-2025-e-gasto-com-turismo-bateu-recorde\" target=\"_blank\" rel=\"noopener nofollow\">Brasileiros viajaram mais em 2025; gasto com turismo bateu recorde.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/turismo-estrangeiro-movimentou-r-53-bi-na-economia-brasileira-em-2026\" target=\"_blank\" rel=\"noopener nofollow\">Turismo estrangeiro movimentou R$ 53 bi na economia brasileira em 2026.</a></li></ul>No Rio, <strong>a premiação ainda reconheceu o Bondinho do Pão de Açúcar como o melhor teleférico do mundo, um prêmio inédito</strong>. A atração superou concorrentes do Vietnã, da África do Sul e da Armênia.<br>\n </p>\n\n<!-- scald=445990:cheio_8colunas -->\n            \n        \n    <!-- END scald=445990 -->\nBondinho do Pão de Açúcar, no bairro da Urca, na zona sul do Rio de Janeiro - <strong>Foto: Tomaz Silva/Agência Brasil</strong><!--END copyright=445990-->\n\n<p>Maldivas foi a grande vencedora da edição de 2026 do prêmio, liderando a categoria World's Leading Destination. Já o Chile foi o mais votado como World's Leading Adventura Tourism Destination. A cidade portuguesa de Algarve foi escolhida a World’s Leading Beach Destination.</p>\n\n<p>Os vencedores foram definidos por votação <em>on-line</em> aberta a profissionais do turismo e ao público, embora o voto de especialistas tenha peso diferenciado. As categorias abrangem desde destino turísticos até atrativos e hotéis.</p>",
    "imagem": "dados/imagens/oscar-do-turismo-rio-e-eleito-melhor-destino-de-praia-sul-americano.jpg",
    "autor": "Isabela Vieira - Repórter da Agência Brasil",
    "data_iso": "2026-12-13T13:28:00-03:00",
@@ -39,6 +249,26 @@ window.GM_DADOS = {
     "turismo",
     "Oscar do Turismo",
     "World Travel Awards"
+   ]
+  },
+  {
+   "id": "santarem-tem-segunda-morte-por-intoxicacao-causada-por-queimadas",
+   "titulo": "Santarém tem segunda morte por intoxicação causada por queimadas",
+   "resumo": "Mais uma pessoa morreu na cidade de Santarém, no oeste do Pará, vítima de intoxicação causada pelas queimadas que atingem a região, conforme divulgou a prefeitura local neste sábado (12). Não há informações sobre a identidade da vítima....",
+   "corpo_html": "Mais uma pessoa morreu na cidade de Santarém, no oeste do Pará, vítima de intoxicação causada pelas queimadas que atingem a região, conforme divulgou a prefeitura local neste sábado (12). Não há informações sobre a identidade da vítima. Uma pessoa está internada. Ainda segundo o boletim, 72 pessoas foram atendidas pelo sistema de saúde local […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/13/santarem-tem-segunda-morte-por-intoxicacao-causada-por-queimadas/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Luiz Cláudio Ferreira",
+   "data_iso": "2026-12-13T16:06:00+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/13/santarem-tem-segunda-morte-por-intoxicacao-causada-por-queimadas/",
+   "tags": [
+    "Socioambiental",
+    "atendimento médico em Santarém",
+    "crianças e fumaça",
+    "cuidados com a saúde",
+    "Defesa Civil de Santarém",
+    "doenças respiratórias e fumaça"
    ]
   },
   {
@@ -581,26 +811,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "posse-de-lula-tera-roger-waters-zeca-pagodinho-liniker-e-mais-de-30-atracoes",
-   "titulo": "Posse de Lula terá Roger Waters, Zeca Pagodinho, Liniker e mais de 30 atrações",
-   "resumo": "A posse do presidente Luiz Inácio Lula da Silva (PT), marcada para 5 de janeiro de 2027, em Brasília (DF), terá uma programação cultural com mais de 30 atrações nacionais e internacionais. Anunciada neste sábado (12) pela primeira-dama...",
-   "corpo_html": "A posse do presidente Luiz Inácio Lula da Silva (PT), marcada para 5 de janeiro de 2027, em Brasília (DF), terá uma programação cultural com mais de 30 atrações nacionais e internacionais. Anunciada neste sábado (12) pela primeira-dama Janja da Silva, durante transmissão ao vivo no canal Exército do Lula, a programação recebeu o nome […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/12/posse-de-lula-tera-roger-waters-zeca-pagodinho-liniker-e-mais-de-30-atracoes/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Lucas Wilker",
-   "data_iso": "2026-12-12T16:43:06+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/12/posse-de-lula-tera-roger-waters-zeca-pagodinho-liniker-e-mais-de-30-atracoes/",
-   "tags": [
-    "apresentações na posse",
-    "artistas internacionais",
-    "artistas na posse",
-    "artistas nacionais",
-    "artistas no Brasil",
-    "artistas no evento"
-   ]
-  },
-  {
    "id": "lula-critica-pedidos-de-adiamento-da-escala-5x2",
    "titulo": "Lula contesta pedidos de adiamento da escala 5x2",
    "resumo": "O presidente Luiz Inácio Lula da Silva criticou, neste sábado (12), os pedidos de adiamento para a entrada em vigor da jornada de trabalho 5x2 (cinco dias trabalhados com dois dias de descanso), que substitui a escala 6x1. A legislação...",
@@ -635,46 +845,6 @@ window.GM_DADOS = {
     "Live",
     "Youtube",
     "Ajuste Fiscal"
-   ]
-  },
-  {
-   "id": "teatro-cinema-e-circo-nossa-palestina-une-linguagens-para-denunciar-violencia-em-gaza",
-   "titulo": "Teatro, cinema e circo: ‘Nossa Palestina’ une linguagens para denunciar violência em Gaza",
-   "resumo": "A partir da inquietação “é possível fazer poesia depois do genocídio de Gaza?”, o Núcleo Leila Khaled de Cinema e Teatro idealizou o espetáculo “Nossa Palestina”, em cartaz até 14 de dezembro, no espaço cultural Al Janiah, no Bixiga, no...",
-   "corpo_html": "A partir da inquietação “é possível fazer poesia depois do genocídio de Gaza?”, o Núcleo Leila Khaled de Cinema e Teatro idealizou o espetáculo “Nossa Palestina”, em cartaz até 14 de dezembro, no espaço cultural Al Janiah, no Bixiga, no centro de São Paulo.  A montagem, definida por um dos seus diretores como “um ato-espetáculo-musical”, […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/12/teatro-cinema-e-circo-nossa-palestina-une-linguagens-para-denunciar-violencia-em-gaza/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Luis Indriunas",
-   "data_iso": "2026-12-12T16:00:00+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/12/teatro-cinema-e-circo-nossa-palestina-une-linguagens-para-denunciar-violencia-em-gaza/",
-   "tags": [
-    "Bem Viver",
-    "al janiah",
-    "arte como manifestação política",
-    "arte e ativismo",
-    "arte e educação",
-    "arte e política"
-   ]
-  },
-  {
-   "id": "nao-tem-razao-nenhuma-de-atrasar-afirma-lula-sobre-fim-da-escala-6x1",
-   "titulo": "‘Não tem razão nenhuma de atrasar’, afirma Lula sobre fim da escala 6×1",
-   "resumo": "O presidente Luiz Inácio Lula da Silva (PT) afirmou, neste sábado (12), que não há justificativa para adiar a implementação do fim da escala 6×1 e a adoção do modelo 5×2. “Não tem necessidade nenhuma de atrasar”, declarou durante uma...",
-   "corpo_html": "O presidente Luiz Inácio Lula da Silva (PT) afirmou, neste sábado (12), que não há justificativa para adiar a implementação do fim da escala 6×1 e a adoção do modelo 5×2. “Não tem necessidade nenhuma de atrasar”, declarou durante uma transmissão ao vivo no canal Exército do Lula, ao lado do deputado federal André Janones […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/12/nao-tem-razao-nenhuma-de-atrasar-afirma-lula-sobre-fim-da-escala-6x1/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Lucas Wilker",
-   "data_iso": "2026-12-12T15:52:26+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/12/nao-tem-razao-nenhuma-de-atrasar-afirma-lula-sobre-fim-da-escala-6x1/",
-   "tags": [
-    "16 de dezembro de 2027",
-    "44 para 42 horas",
-    "adaptação da legislação",
-    "adaptação das empresas",
-    "ajuste fiscal",
-    "andré janones"
    ]
   },
   {
@@ -785,26 +955,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "o-psol-e-boulos",
-   "titulo": "O Psol e Boulos",
-   "resumo": "A paciência é amarga, mas o seu fruto é doce.Sabedoria popular portuguesa. *Valerio Arcary é professor titular no Instituto Federal de São Paulo (IFSP), militante da Resistência/Psol e autor de “O Martelo da história”, entre outros livros....",
-   "corpo_html": "A paciência é amarga, mas o seu fruto é doce.Sabedoria popular portuguesa. *Valerio Arcary é professor titular no Instituto Federal de São Paulo (IFSP), militante da Resistência/Psol e autor de “O Martelo da história”, entre outros livros. **Este é um artigo de opinião e não necessariamente representa a linha editorial do Brasil de Fato.\n<p><a href=\"https://www.brasildefato.com.br/colunista/valerio-arcary/2026/12/12/o-psol-e-boulos/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Valerio Arcary",
-   "data_iso": "2026-12-12T14:00:00+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/colunista/valerio-arcary/2026/12/12/o-psol-e-boulos/",
-   "tags": [
-    "boulos",
-    "campanha eleitoral",
-    "cláusula de barreira",
-    "eleições 2022",
-    "eleições 2026",
-    "eleições em São Paulo"
-   ]
-  },
-  {
    "id": "premio-de-direitos-humanos-destaca-agencia-brasil-e-radio-nacional",
    "titulo": "Prêmio de direitos humanos destaca Agência Brasil e Rádio Nacional",
    "resumo": "Dois fotógrafos da Agência Brasil e uma jornalista da Rádio Nacional, dois veículos da Empresa Brasil de Comunicação (EBC), receberam o Prêmio Direitos Humanos de Jornalismo, entregue ontem (10) em Porto Alegre. O reconhecimento, promovido...",
@@ -819,26 +969,6 @@ window.GM_DADOS = {
     "EBC",
     "Agência Brasil",
     "Rádio Nacional"
-   ]
-  },
-  {
-   "id": "sessao-sulanca-reune-curtas-premiados-do-agreste-em-exibicao-gratuita-no-cinema-sao-luiz",
-   "titulo": "Sessão Sulanca reúne curtas premiados do Agreste em exibição gratuita no Cinema São Luiz",
-   "resumo": "Serão exibidas produções de Santa Cruz do Capibaribe, entre curtas e videoclipes, na tela do cinema patrimônio do Recife Fonte",
-   "corpo_html": "Serão exibidas produções de Santa Cruz do Capibaribe, entre curtas e videoclipes, na tela do cinema patrimônio do Recife\n<p><a href=\"https://www.brasildefato.com.br/2026/12/12/sessao-sulanca-reune-curtas-premiados-do-agreste-em-exibicao-gratuita-no-cinema-sao-luiz/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Fátima Pereira",
-   "data_iso": "2026-12-12T13:30:00+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/12/sessao-sulanca-reune-curtas-premiados-do-agreste-em-exibicao-gratuita-no-cinema-sao-luiz/",
-   "tags": [
-    "Cultura",
-    "agreste",
-    "cinema",
-    "cinema são luiz",
-    "recife",
-    "santa cruz do capibaribe"
    ]
   },
   {
@@ -1171,23 +1301,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "confianca-da-industria-sobe-2-pontos-em-dezembro-mas-segue-baixa",
-   "titulo": "Confiança da indústria sobe 2 pontos em dezembro, mas segue baixa",
-   "resumo": "Em meio aos juros altos e à desaceleração da economia, a indústria brasileira encerra 2026 acumulando dois anos de falta de confiança entre os empresários. É o que mostra o Índice de Confiança do Empresário Industrial (Icei), divulgado...",
-   "corpo_html": "<p><strong>Em meio aos juros altos e à desaceleração da economia, a indústria brasileira encerra 2026 acumulando dois anos de falta de confiança entre os empresários.</strong> É o que mostra o Índice de Confiança do Empresário Industrial (Icei), divulgado pela Confederação Nacional da Indústria (CNI) nesta sexta-feira (11).</p>\n\n<p><strong>Em dezembro, o indicador avançou dois pontos, alcançando 42,2 pontos. </strong>Apesar da recuperação, o resultado permanece abaixo do nível considerado positivo.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-bloqueou-mais-de-126-mil-sites-de-apostas-ilegais-em-2026\" target=\"_blank\" rel=\"noopener nofollow\">Governo bloqueou mais de 126 mil sites de apostas ilegais em 2026.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inpc-inflacao-que-corrige-salarios-acumula-489-em-12-meses\" target=\"_blank\" rel=\"noopener nofollow\">INPC: inflação que corrige salários acumula 4,89% em 12 meses.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/atividade-economica-cresce-01-em-outubro-informa-bc\" target=\"_blank\" rel=\"noopener nofollow\">Atividade econômica cresce 0,1% em outubro, informa BC.</a></li></ul>A última vez que o setor demonstrou otimismo foi em dezembro de 2024, quando o Icei chegou a 50,1 pontos. Desde então, o indicador perdeu 7,9 pontos, refletindo a percepção negativa dos empresários sobre as condições econômicas e as perspectivas para os negócios.</p>\n\n<p>O Icei varia de zero a 100 pontos. A marca de 50 pontos funciona como referência para avaliar o sentimento do setor: resultados acima desse patamar indicam confiança, enquanto números inferiores sinalizam falta de confiança.</p>\n\nJuros e custos pressionam\n\n<p><strong>Na avaliação da CNI, a permanência dos juros elevados é um dos principais fatores que explicam o pessimismo da indústria. </strong>O custo do crédito dificulta o financiamento das empresas, desestimula investimentos e reduz o consumo.</p>\n\n<p>O gerente de Análise Econômica da entidade, Marcelo Azevedo, também aponta outros fatores que prejudicam a confiança empresarial.</p>\n\n<p>\"A indústria completa dois anos sem confiança porque enfrenta juros muito altos há muito tempo. A Selic ficou em 15% por quase nove meses e, mesmo com os cortes deste ano, segue em 13,75%, o que encarece o crédito, adia investimentos e enfraquece a demanda\", afirma o especialista da CNI em nota.</p>\n\n<p>Entre os fatores citados pelo economista estão:</p>\n\n<ul>\n\t<li>Juros elevados: encarecem empréstimos e financiamentos para empresas.</li>\n\t<li>Tarifas dos Estados Unidos: aumentam as dificuldades para setores expostos ao comércio internacional.</li>\n\t<li>Importações: a entrada de produtos estrangeiros amplia a concorrência com a indústria nacional.</li>\n\t<li>Petróleo e fretes: a alta desses custos pode encarecer matérias-primas e transporte.</li>\n\t<li>Incerteza fiscal: dificulta o planejamento econômico e empresarial.</li>\n\t<li>Redução da jornada: pode elevar os custos de produção, segundo a avaliação da entidade.</li>\n</ul>\n\n<p>Azevedo ressalta que a melhora registrada em dezembro ainda não representa uma mudança consistente no cenário.</p>\n\n<p>\"A alta de dezembro não muda o quadro geral de falta de confiança forte e disseminada. E com os cortes de juros interrompidos e um cenário externo adverso, a confiança dificilmente terá uma recuperação firme no início de 2027\", completa.</p>\n\nCondições atuais\n\n<p>O levantamento também avalia como os empresários enxergam a situação econômica do país e o desempenho de suas próprias empresas.</p>\n\n<p><strong>O Índice de Condições Atuais subiu um ponto em dezembro, passando de 37,7 para 38,7 pontos. Mesmo com a melhora, continua distante dos 50 pontos, indicando que a percepção predominante ainda é de deterioração em comparação com os últimos seis meses.</strong></p>\n\n<p>Os dois componentes do indicador apresentaram avanço:</p>\n\n<ul>\n\t<li>Economia brasileira: alta de 0,7 ponto, chegando a 31,3 pontos.</li>\n\t<li>Situação das empresas: crescimento de 1,2 ponto, alcançando 42,4 pontos.</li>\n</ul>\n\n<p>O resultado mostra que os empresários estão menos pessimistas do que no mês anterior, mas ainda avaliam negativamente tanto o ambiente econômico nacional quanto às condições de seus próprios negócios.</p>\n\nExpectativas para 2027\n\n<p><strong>O Índice de Expectativas, que mede a percepção dos empresários sobre os próximos seis meses, apresentou uma recuperação maior. O indicador avançou 2,5 pontos, passando de 41,5 para 44 pontos.</strong></p>\n\n<p>Apesar da alta, o resultado também permanece abaixo da linha de 50 pontos, o que demonstra que o pessimismo continua predominante em relação ao futuro.</p>\n\n<p>Veja os resultados:</p>\n\n<ul>\n\t<li>Expectativas para a economia: alta de 3,1 pontos, chegando a 35,8 pontos.</li>\n\t<li>Expectativas para as empresas: avanço de 2,2 pontos, alcançando 48,1 pontos.</li>\n</ul>\n\n<p>O dado sobre as empresas ficou mais próximo da faixa de confiança, mas ainda não ultrapassou os 50 pontos. Já as perspectivas para a economia brasileira continuam mais negativas.</p>\n\n<p>Segundo a CNI, isso significa que os empresários demonstram alguma melhora na avaliação dos próprios negócios, mas ainda não enxergam um cenário favorável para a atividade econômica como um todo.</p>\n\n<p>A pesquisa da CNI ouviu 1.121 empresas entre 1º e 8 de dezembro de 2026. Desse total, 475 são pequenas empresas, 399 médias e 247 grandes.</p>",
-   "imagem": "dados/imagens/confianca-da-industria-sobe-2-pontos-em-dezembro-mas-segue-baixa.jpg",
-   "autor": "Wellton Máximo - Repórter da Agência Brasil",
-   "data_iso": "2026-12-11T17:31:00-03:00",
-   "editoria": "Economia",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/confianca-da-industria-sobe-2-pontos-em-dezembro-mas-segue-baixa",
-   "tags": [
-    "CNI",
-    "indústria",
-    "Icei"
-   ]
-  },
-  {
    "id": "caminhos-da-reportagem-da-tv-brasil-vence-premio-feac-de-jornalismo",
    "titulo": "Caminhos da Reportagem, da TV Brasil, vence prêmio FEAC de Jornalismo",
    "resumo": "O programa Caminhos da Reportagem, da TV Brasil, foi o vencedor do 26º Prêmio Fundação FEAC de Jornalismo. Na cerimônia, realizada nesta quinta-feira (10) em Campinas (SP), a atração levou o primeiro lugar na categoria Prêmio Honorário...",
@@ -1315,26 +1428,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "rj-suspeito-de-executar-prefeito-de-rio-bonito-e-preso-em-flagrante",
-   "titulo": "RJ: suspeito de executar prefeito de Rio Bonito é preso em flagrante",
-   "resumo": "O suspeito de ter matado o prefeito de Rio Bonito, Marcos Abrahão, foi preso nesta sexta-feira (11) em uma ação conjunta das polícias Civil e Militar do Rio de Janeiro. A identidade do atirador não foi informada pelas corporações. Marcos...",
-   "corpo_html": "<p><strong>O suspeito de ter matado o prefeito de Rio Bonito, Marcos Abrahão, foi preso nesta sexta-feira (11) em uma ação conjunta das polícias Civil e Militar do Rio de Janeiro. </strong>A identidade do atirador não foi informada pelas corporações.</p>\n\n<p>Marcos Abrahão <a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/prefeito-de-rio-bonito-rj-e-assassinado-tiros\" target=\"_blank\" rel=\"noopener nofollow\">foi alvo de tiros à queima-roupa</a> por volta das 6h da manhã de quarta-feira (9), enquanto caminhava em uma ciclovia da cidade, que fica no interior fluminense.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/prefeito-de-rio-bonito-rj-e-assassinado-tiros\" target=\"_blank\" rel=\"noopener nofollow\">Prefeito de Rio Bonito (RJ) é assassinado a tiros.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mprj-acompanha-investigacoes-sobre-morte-do-prefeito-de-rio-bonito\" target=\"_blank\" rel=\"noopener nofollow\">MPRJ acompanha investigações sobre morte do prefeito de Rio Bonito.</a></li></ul>O crime foi filmado por câmeras de segurança, que registraram o momento em que um carro parou perto do prefeito, dois homens desembarcaram e um deles efetuou os disparos.</p>\n\n<p>O vereador Carlos Guarda acompanhava o prefeito durante a caminhada e não sofreu ferimentos.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil </strong>no WhatsApp</a></p>\n\nOperação conjunta\n\n<p><strong>O homem apontado como o assassino foi identificado pela investigação da Delegacia de Homicídios de Niterói, São Gonçalo e Itaboraí (DHNSG), com apoio do 35º BPM (Itaboraí).</strong></p>\n\n<p>Após a identificação, os agentes monitoraram o suspeito e seu veículo, até que obtiveram a localização e realizaram a prisão.</p>\n\n<p>A abordagem foi feita pelo Batalhão de Patrulhamento em Vias Expressas (BPVE), grupo da Polícia Militar.</p>\n\n<p><strong>A Polícia Civil continuará a trabalhar no inquérito sobre o caso, para definir a motivação do crime e saber se há mais pessoas envolvidas.</strong></p>\n\n<p>Marcos Abrahão já tinha sido deputado estadual e era policial militar da reserva.</p>\n\n<p><strong>Acusado de atrasar o salário de servidores e repasses ao fundo de previdência, o chefe do executivo da cidade respondia a um processo de cassação aberto pela Câmara Municipal no mês passado</strong>.</p>\n\n<p><em>*Com informações da TV Brasil</em></p>",
-   "imagem": "dados/imagens/rj-suspeito-de-executar-prefeito-de-rio-bonito-e-preso-em-flagrante.jpeg",
-   "autor": "Agência Brasil",
-   "data_iso": "2026-12-11T16:11:00-03:00",
-   "editoria": "Geral",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/rj-suspeito-de-executar-prefeito-de-rio-bonito-e-preso-em-flagrante",
-   "tags": [
-    "Segurança Pública",
-    "assassinato",
-    "Marcos Abrahão",
-    "Rio Bonito",
-    "Polícia Militar",
-    "polícia civil"
-   ]
-  },
-  {
    "id": "limite-de-repasse-para-estados-e-municipios-fica-fora-do-ajuste-fiscal",
    "titulo": "Limite de repasse para estados e municípios fica fora do ajuste fiscal",
    "resumo": "A Câmara dos Deputados retirou nesta sexta-feira (11) três dispositivos da Proposta de Emenda à Constituição (PEC) 26/2026, conhecida como PEC do ajuste fiscal. As mudanças foram feitas durante a votação de destaques ao texto aprovado pelo...",
@@ -1369,25 +1462,6 @@ window.GM_DADOS = {
     "Restauração",
     "Desmatamento",
     "Sinaveg"
-   ]
-  },
-  {
-   "id": "operacao-rodovida-da-prf-comeca-nesta-sexta-e-vai-ate-14-de-fevereiro",
-   "titulo": "Operação Rodovida da PRF começa nesta sexta e vai até 14 de fevereiro",
-   "resumo": "A Polícia Rodoviária Federal (PRF) inicia nesta sexta-feira (11) a Operação Rodovida, que intensifica a fiscalização e a prevenção de sinistros de trânsito nas rodovias federais. A operação vai até 14 de fevereiro de 2027 e tem por...",
-   "corpo_html": "<p><strong>A Polícia Rodoviária Federal (PRF) inicia nesta sexta-feira (11) a Operação Rodovida, </strong>que intensifica a fiscalização e a prevenção de sinistros de trânsito nas rodovias federais.</p>\n\n<p><strong>A operação vai até 14 de fevereiro de 2027 e tem por objetivo melhorar a segurança no trânsito, especialmente em trechos das rodovias federais considerados críticos.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/natal-alvorada-palacio-tera-agenda-musical-gratuita-aberta-ao-publico\" target=\"_blank\" rel=\"noopener nofollow\">Natal Alvorada: palácio terá agenda musical gratuita aberta ao público.</a></li></ul>Segundo a corporação, a chegada das férias aumenta a circulação de veículos de passeio e ônibus nas rodovias, que acabam dividindo o trânsito com veículos maiores e mais pesados, como caminhões.</p>\n\n<p>Esse período também engloba diversas datas comemorativas como Natal e Ano Novo, além da posse presidencial e o Carnaval, em janeiro e fevereiro de 2027.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da Agência Brasil no WhatsApp</a></p>\n\n<p><strong>Essa sequência de eventos reforça a necessidade de alerta aos condutores para um trânsito mais seguro, diminuindo o risco de sinistros de trânsito, mortes e feridos.</strong></p>\n\n<p>“Estatísticas da PRF indicam que o mês de dezembro foi o que teve maior índice de sinistros de trânsito em 2024 e 2025. O levantamento também aponta que, somados, o período de dezembro de 2025 a fevereiro de 2026 houve alta das ocorrências e das mortes nas rodovias federais em comparação com o mesmo período dos anos de 2024 e 2025. O aumento foi de 4,65% no período”, informou a PRF.</p>\n\n<p><strong>A PRF disse ainda que três estados concentraram a maior parte dos registros: Minas Gerais, Santa Catarina e Paraná. Somados, eles concentram 35,19% dos sinistros e 28,48% das mortes.</strong></p>\n\n<p>Em Minas foram registrados 2.346 acidentes, com 193 mortes e 700 feridos. Em Santa Catarina foram Santa Catarina 2.177 sinistros, com 96 mortes e 585 feridos. No Paraná, a PRF contabilizou 1.893 acidentes, com 142 mortes e 492 feridos.</p>\n\nRodovida\n\n<p>Durante a Operação Rodovida, as ações de fiscalizações vão se centrar, especialmente, nas principais condutas de risco, como ultrapassagens indevidas, excesso de velocidade, embriaguez ao volante, não utilização do cinto de segurança e transporte inadequado de crianças.</p>\n\n<p>Também serão observadas outras infrações que comprometem a segurança dos usuários das rodovias.</p>\n\n<p>Além da fiscalização, a operação Rodovida prevê ações educativas e atividades integradas com outras instituições, buscando conscientizar os condutores e fortalecer a atuação conjunta na prevenção de sinistros de trânsito.</p>\n\n<p>O coordenador-geral de Segurança Viária da PRF, Stênio Pires, disse que o planejamento da operação é focado na prevenção de situações que possam representar riscos para quem vai viajar, e na participação dos motoristas.</p>\n\n<p>“Na Operação Rodovida, a PRF busca a atuação integrada a outras instituições federais, estaduais e municipais para que as ações conjuntas resultem na preservação de vidas no trânsito. Isso inclui, por exemplo, o mapeamento de trechos críticos, campanhas educativas, fiscalização e a conscientização dos motoristas sobre a participação deles para o trânsito seguro\", destacou.</p>\n\n<p>Entre as recomendações da PRF para quem pretende pegar a estrada estão: fazer a revisão do veículo; descansar antes da viagem; verificar as condições da rodovia; acompanhar as condições meteorológicas.</p>\n\n<p>Também é fundamental não consumir bebidas alcoólicas antes de dirigir; utilizar os equipamentos obrigatórios; respeitar os limites de velocidade; não usar o celular na direção do veículo; e ultrapasse somente em local permitido.</p>",
-   "imagem": "dados/imagens/operacao-rodovida-da-prf-comeca-nesta-sexta-e-vai-ate-14-de-fevereiro.jpeg",
-   "autor": "Luciano Nascimento – Repórter da Agência Brasil",
-   "data_iso": "2026-12-11T15:20:00-03:00",
-   "editoria": "Geral",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/operacao-rodovida-da-prf-comeca-nesta-sexta-e-vai-ate-14-de-fevereiro",
-   "tags": [
-    "Polícia Rodoviária Federal",
-    "PRF",
-    "Operação Rodovida",
-    "Natal",
-    "Ano-Novo"
    ]
   },
   {
@@ -1543,25 +1617,6 @@ window.GM_DADOS = {
     "Flávio Dino",
     "AGU",
     "Luiz Fux"
-   ]
-  },
-  {
-   "id": "fifa-sorteia-nesta-sexta-grupos-da-copa-do-mundo-feminina-de-futebol",
-   "titulo": "Fifa sorteia nesta sexta grupos da Copa do Mundo Feminina de futebol",
-   "resumo": "O sorteio dos grupos da Copa do Mundo Feminina Fifa 2027 será realizado nesta sexta-feira (11), às 13h30, no Museu de Arte Moderna (MAM), no Rio de Janeiro. O Brasil vai receber, entre 24 de junho e 25 de julho de 2027, 64 partidas em oito...",
-   "corpo_html": "<p><strong>O sorteio dos grupos da Copa do Mundo Feminina Fifa 2027 será realizado nesta sexta-feira (11), às 13h30, no Museu de Arte Moderna (MAM), no Rio de Janeiro.  </strong></p>\n\n<p><strong>O Brasil vai receber, entre 24 de junho e 25 de julho de 2027, 64 partidas em oito cidades-sede: Belo Horizonte, Brasília, Fortaleza, Porto Alegre, Recife, Rio de Janeiro, Salvador e São Paulo.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/fifa-reabre-venda-de-ingressos-para-copa-feminina-na-segunda-feira\" target=\"_blank\" rel=\"noopener nofollow\">Fifa reabre venda de ingressos para Copa Feminina na segunda-feira.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/fifa-confirma-potes-do-sorteio-da-copa-feminina-de-2027\" target=\"_blank\" rel=\"noopener nofollow\">Fifa confirma potes do sorteio da Copa Feminina de 2027 no Brasil.</a></li></ul>A cerimônia de sorteio será conduzida pela bicampeã mundial de futebol Julie Ertz e pela diretora executiva de Futebol Feminino da FIFA, Sarai Bareman, com a participação das atletas Formiga, Kaká, Rebeca Andrade.</p>\n\n<p>&gt;&gt; Siga o canal da Agência Brasil no <a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">WhatsApp</a></p>\n\n<p>O evento também terá apresentações musicais de Ludmilla e Marina Sena e a presença de Zanara, mascote oficial da competição.</p>\n\n<p><strong>As seleções serão distribuídas em oito grupos de quatro equipes. </strong>Após o sorteio, a Fifa prevê divulgar, ainda nesta sexta-feira, o calendário detalhado das partidas, com os respectivos horários.</p>\n\n<p><strong>Das 32 seleções que vão disputar o Mundial, 29 já estão classificadas. </strong>As três vagas restantes serão definidas na repescagem internacional, entre fevereiro e março de 2027. <strong>Como anfitrião, o Brasil será cabeça de chave do Grupo A.</strong></p>\n\nFase de grupos\n\n<p>A Seleção Brasileira vai estrear no dia 24 de junho, no Maracanã, no Rio de Janeiro, e disputar os outros dois jogos da fase de grupos em São Paulo, no dia 29 de junho, e em Brasília, no dia 4 de julho.</p>\n\n<p><strong>Segundo o Ministério do Esporte, mais de 500 mil ingressos foram vendidos nas primeiras 24 horas de vendas por torcedores de mais de 100 países. </strong></p>\n\n<p>O evento terá preços populares, com pacotes de ingressos a partir de R$ 30 por partida e meia-entrada a partir de R$ 15 nessas categorias.</p>\n\n<p><strong>Após o sorteio de hoje, a Fifa <a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/fifa-reabre-venda-de-ingressos-para-copa-feminina-na-segunda-feira\" target=\"_blank\" rel=\"noopener nofollow\">vai abrir uma nova fase de venda</a> de ingressos, no dia 14 de dezembro.</strong></p>",
-   "imagem": "dados/imagens/fifa-sorteia-nesta-sexta-grupos-da-copa-do-mundo-feminina-de-futebol.jpg",
-   "autor": "Ana Cristina Campos – Repórter da Agência Brasil",
-   "data_iso": "2026-12-11T10:48:00-03:00",
-   "editoria": "Esporte",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/fifa-sorteia-nesta-sexta-grupos-da-copa-do-mundo-feminina-de-futebol",
-   "tags": [
-    "Esportes",
-    "Copa do Mundo Feminina 2027",
-    "esportes",
-    "ingressos",
-    "Fifa"
    ]
   },
   {
@@ -1785,23 +1840,6 @@ window.GM_DADOS = {
     "Calor",
     "Nordeste",
     "Multimídia"
-   ]
-  },
-  {
-   "id": "entidades-veem-oportunidade-para-ampliar-regulacao-de-plataformas",
-   "titulo": "Entidades veem oportunidade para ampliar regulação de plataformas",
-   "resumo": "O compromisso assumido pelo presidente Luiz Inácio Lula da Silva de regular as plataformas digitais, após vencer as eleições, segue ecoando entre organizações da sociedade civil que atuam na proteção de direitos na internet. Para elas, o...",
-   "corpo_html": "<p>O compromisso assumido pelo presidente <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/lula-agradece-votos-e-diz-que-teve-de-vencer-intromissao-vinda-de-fora\" target=\"_blank\" rel=\"noopener nofollow\">Luiz Inácio Lula da Silva</a> de regular as plataformas digitais, após vencer as eleições, segue ecoando entre organizações da sociedade civil que atuam na proteção de direitos na internet. Para elas, o Brasil vive um momento de avanços na agenda de regulação do setor.</p>\n\n<p>Apesar disso, essas organizações consideram que as medidas aprovadas recentemente pelo Congresso Nacional ainda são insuficientes para enfrentar a concentração de poder econômico e tecnológico das chamadas big techs.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-muda-pl-que-taxa-plataformas-digitais-e-texto-voltara-camara\" target=\"_blank\" rel=\"noopener nofollow\">Senado muda PL que taxa plataformas digitais e texto voltará à Câmara.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-09/especialistas-defendem-maior-regulacao-de-plataformas-digitais\" target=\"_blank\" rel=\"noopener nofollow\">Especialistas defendem maior regulação de plataformas digitais.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2025-01/agu-prorroga-consulta-publica-sobre-moderacao-em-plataformas-digitais\" target=\"_blank\" rel=\"noopener nofollow\">AGU prorroga consulta pública sobre moderação em plataformas digitais.</a></li></ul>Nesse contexto, as entidades cobram do governo federal novas iniciativas para ampliar a transparência das empresas, proteger os direitos dos usuários e fortalecer a soberania digital do país.</p>\n\n<p>Uma carta assinada por mais 200 entidades, batizada de <a href=\"https://dobrarameta.com/\" target=\"_blank\" rel=\"noopener nofollow\">Dobrar a Meta</a>, tenta viabilizar, por exemplo, a edição de uma medida provisória (MP) que estabeleça obrigações de maior abertura dessas empresas, incluindo a divulgação de critérios utilizados na recomendação de conteúdos e na moderação de perfis e publicações. O documento também propõe a criação de canais para que usuários possam contestar decisões das empresas.</p>\n\n<blockquote>\n<p>\"Essas plataformas devem informar suas regras, critérios, parâmetros e métodos utilizados na recomendação de conteúdos e na moderação de contas e publicações\", defende a pesquisadora Helena Martins, professora da Universidade Federal do Ceará (UFC), que estuda a economia política dos mercados digitais.</p>\n</blockquote>\n\n<p>Integrante da organização DiraCom - Direito à Comunicação e Democracia, Helena foi uma das participantes da 5ª Caravana do Fórum Nacional pela Democratização da Comunicação (FNDC), realizada nessa quinta-feira (10) na Câmara dos Deputados, em Brasília. O encontro reuniu representantes de organizações da sociedade civil, movimentos sociais e instituições de defesa do jornalismo para discutir os impactos das plataformas digitais sobre a democracia e o exercício de direitos.</p>\n\n<p>&gt;&gt; Siga o canal da Agência Brasil no <a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">WhatsApp</a></p>\n\n<p>Pesquisadora do Netlab, laboratório de pesquisa sobre internet e redes sociais vinculado à Universidade Federal do Rio de Janeiro (UFRJ), Marie Santini defendeu uma regulação que alcance também a dinâmica da publicidade digital, que está no centro do funcionamento econômico das plataformas.</p>\n\n<blockquote>\n<p>\"A publicidade nas plataformas é individual, personalizada, feita usando dados dos usuários. Por isso, a gente não sabe o que está circulando, porque cada um recebe um conteúdo único, com base em suas preferências e em seus dados demográficos\", aponta.</p>\n</blockquote>\n\n<p>Marie lembra que o termo publicidade vem de publicizar, ser público, mas que essa publicidade nas plataformas não é pública. Cita, como exemplo, a publicidade de remédio que é regulada no Brasil, mas nas plataformas não é.</p>\n\n<p>Helena Martins critica o uso do argumento da censura por parlamentares e opositores à regulação das plataformas. Segundo ela, a alegação tem sido utilizada para impedir discussões que, na verdade, tratam de regras de transparência e funcionamento das empresas.</p>\n\n<p>A pesquisadora afirma que as medidas propostas pelas organizações não interferem no conteúdo publicado pelos usuários, mas buscam dar transparência aos critérios de recomendação e moderação das plataformas. Para ela, o problema que precisa ser enfrentado é a chamada \"censura privada\", exercida pelas próprias empresas por meio de decisões pouco transparentes sobre a circulação de informações.</p>\n\n<blockquote>\n<p>\"São medidas que não afetam o conteúdo publicado nas plataformas, que não afetam o direito de cada um se expressar individualmente, mas que, sobretudo, olham para essa dinâmica algorítmica opaca que organiza o funcionamento das plataformas digitais. Não tem nada a ver com censura. O que a gente está vivenciando hoje é a censura privada, isso que a gente quer enfrentar\".</p>\n</blockquote>\n\nRegular não é impossível\n\n<p>Entre avanços recentes, a diretora da Repórteres Sem Fronteiras (RSF) Bia Barbosa mencionou a aprovação do <a href=\"https://www.planalto.gov.br/ccivil_03/projetos/ato_2023_2026/2025/pl/pl-4675.htm\" target=\"_blank\" rel=\"noopener nofollow\">Projeto de Lei 4.675/2025</a>, que estabelece regras de <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-projeto-para-regular-concorrencia-em-mercados-digitais\" target=\"_blank\" rel=\"noopener nofollow\">concorrência nos mercados digitais</a>, amplamente controlado pelas chamadas big techs. O texto, que foi aprovado na Câmara, mas ainda precisa passar pelo Senado, institui nova superintendência especial no Conselho Administrativo de Defesa Econômica (Cade) para fiscalizar as gigantes do setor.  </p>\n\n<blockquote>\n<p>\"Foi importante a gente aprovar o texto do PL de Mercados Digitais, porque ele muda uma lógica que está colocada no campo da concorrência aqui no Brasil\", afirmou.</p>\n</blockquote>\n\n<p>A representante da RSF, no entanto, ponderou que a pressão exercida pelas grandes empresas de tecnologia durante a tramitação legislativa contribuiu para flexibilizar trechos que originalmente previam obrigações mais abrangentes. Para ela, será necessário acompanhar a implementação da nova legislação e pressionar as autoridades para que os instrumentos previstos sejam efetivamente utilizados.</p>\n\n<p>Apesar das limitações do texto aprovado, a jornalista avalia que os avanços recentes demonstram uma mudança na correlação de forças em torno da regulação das plataformas. \"A gente teve algumas importantes conquistas na última semana, o que mostra que não é impossível regular as plataformas\", afirmou. Para ela, a mobilização da sociedade civil e o envolvimento do governo são fundamentais para que novas medidas avancem.</p>\n\nFinanciamento do jornalismo\n\n<p>Bia Barbosa também destacou a inclusão do pluralismo no ambiente digital e da sustentabilidade econômica do jornalismo entre as finalidades previstas para os recursos que serão arrecadados por meio da Contribuição de Intervenção no Domínio Econômico sobre Serviços Digitais (Cide-Digital), que incidirá sobre grande empresas de tecnologia com faturamento anual superior a R$ 3 bilhões. O <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-muda-pl-que-taxa-plataformas-digitais-e-texto-voltara-camara\" target=\"_blank\" rel=\"noopener nofollow\">novo tributo</a> foi instituído no projeto de lei que trata do pacote fiscal do governo.</p>\n\n<p>\"Para o setor jornalístico, foi muito importante haver essa previsão no âmbito da Cide-Digital, porque pode significar um aporte de recursos justamente para a gente enfrentar aquilo que chamamos no Brasil de desertos de notícias ou do brutal problema que a sustentabilidade dos meios de comunicação enfrenta hoje\", afirmou.</p>\n\n<p>A previsão no projeto de lei não garante, por si só, que os recursos sejam destinados a cada uma das finalidades estabelecidas. Somente uma futura regulamentação, após a aprovação final do texto, é que vai determinar o acesso dos meios de comunicação a esse financiamento.</p>\n\n<p>\"Não adianta só a gente taxar as grandes empresas de tecnologia e o recurso depois ser usado para fazer superávit primário ou ser usado para outras medidas que não sejam aquilo que está previsto ali\", disse.</p>",
-   "imagem": "dados/imagens/entidades-veem-oportunidade-para-ampliar-regulacao-de-plataformas.jpeg",
-   "autor": "Pedro Rafael Vilela - Repórter da Agência Brasil",
-   "data_iso": "2026-12-11T08:12:00-03:00",
-   "editoria": "Geral",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/entidades-veem-oportunidade-para-ampliar-regulacao-de-plataformas",
-   "tags": [
-    "plataformas digitais",
-    "regulação",
-    "legislação"
    ]
   },
   {
@@ -2035,22 +2073,6 @@ window.GM_DADOS = {
    "tags": [
     "CIDH",
     "Dia Internacional dos Direitos Humanos"
-   ]
-  },
-  {
-   "id": "encontro-no-rio-debate-futuro-da-literatura-indigena-no-brasil",
-   "titulo": "Encontro no Rio debate futuro da literatura indígena no Brasil",
-   "resumo": "O futuro da literatura indígena brasileira é o tema de debate da XXI edição do Encontro de escritores e artistas indígenas, que acontece até esta sexta-feira (11). Cerca de 30 escritores, pensadores e ilustradores indígenas de diferentes...",
-   "corpo_html": "<p><strong>O futuro da literatura indígena brasileira é o tema de debate da XXI edição do Encontro de escritores e artistas indígenas, que acontece até esta sexta-feira (11).</strong></p>\n\n<p><strong>Cerca de 30 escritores, pensadores e ilustradores indígenas de diferentes povos estão reunidos na programação, que inclui mesas de debate, apresentações culturais, lançamentos de livros e uma feira literária.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ritual-indigena-yaokwa-e-declarado-patrimonio-da-humanidade\" target=\"_blank\" rel=\"noopener nofollow\">Ritual indígena Yaokwa é declarado Patrimônio da Humanidade.</a></li></ul>O tema dessa edição é <em>Literatura indígena: um furo no futuro</em>, como uma forma de pensar para onde vão essas manifestações culturais. A entrada é gratuita, mas é preciso fazer inscrição pelo site Sympla.</p>\n\n<p>O escritor e educador Daniel Munduruku, idealizador do encontro, disse que a ideia desse tema é justamente tentar fazer uma averiguação de como a literatura indígena está sendo um diálogo entre o tempo passado, representando a memória e a ancestralidade, e o tempo que há de vir.</p>\n\n<blockquote>\n<p>“Nesse sentido, a literatura indígena está trazendo o futuro para o presente. Está abrindo um furo nesse buraco temporal e está trazendo esse tempo que ainda há de vir para agora, para a gente dialogar”, disse em entrevista à <strong>Agência Brasil</strong>.</p>\n</blockquote>\n\n<p>A abertura, nesta quarta-feira (9), foi na Universidade Federal Fluminense (UFF), em Niterói (RJ). A Fundação Biblioteca Nacional (FBN) e a Secretaria de Formação Artística e Cultural, Livro e Leitura (Sefli) do Ministério da Cultura (MinC) são parceiras na realização do encontro.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da Agência Brasil no WhatsApp</a></p>\n\n<p><strong>No entendimento de Munduruku, a diversidade linguística dos povos indígenas é um capital importante que gera uma bibliodiversidade relevante, inclusive, para influenciar políticas públicas federais, estaduais e municipais.</strong></p>\n\n<p>“Para que as pessoas entendam o importante papel da literatura indígena na construção, reconfiguração, o nome que se queira dar, da identidade brasileira que não pode mais prescindir dos povos indígenas como os verdadeiros protagonistas dessa identidade que se escreve hoje”, completou.</p>\n\n<p>A atriz Lian Gaia, do povo Kariri, fez a performance Nainã Pega no Laço que, conforme os organizadores “apresenta uma reflexão profunda e urgente sobre a violência histórica contra as mulheres originárias e indígenas ao fazer referência ao sequestro histórico de mulheres indígenas”.</p>\n\n<p>A professora de literatura da UFF, Claudete Daflon, responsável pela organização, lembrou que, mesmo sem ter infraestrutura necessária, os escritores indígenas mantiveram a tradição do encontro, que teve a primeira edição em 2004. Por conta dessa resiliência, em 2025 houve a comemoração dos 20 anos de realização marcando a história do evento.</p>\n\n<blockquote>\n<p>“O encontro deste ano é como uma ponte entre essa tradição, que é super importante acompanhar e um presente que aponta para o futuro. O furo no futuro é a possibilidade de a gente conseguir alcançar ações, projetos, perspectivas, que deem ao livro indígena mais espaço no Brasil, no mercado editorial, nas bibliotecas, livrarias, escolas e universidades”, disse em entrevista à <strong>Agência Brasil</strong>.</p>\n</blockquote>\n\n<p>No primeiro dia da programação, além de assistir aos debates da mesa de abertura do encontro, o público pôde visitar a feira de livros e artesanato. Nesta sexta-feira, as atividades serão na Fundação Biblioteca Nacional, das 9h30 às 17h. Entre os convidados estão o escritor e historiador Edson Kayapó, a escritora Eva Potiguara e o escritor e ambientalista Kaká Werá.</p>\n\n<!-- scald=482613:cheio_8colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=482613 -->\nAtriz Lian Gaia, do povo Kariri, fez a performance Nainã Pega. Foto: <strong>Leandro Ribeiro/Divulgação</strong><!--END copyright=482613-->\n\nPúblico\n\n<p>Segundo Munduruku, o público participante do evento vem crescendo nos últimos anos com o aumento da demanda sobre a literatura indígena.<strong> Na avaliação dele, o público é híbrido, formado por representantes de universidades, educadores, professores de escolas públicas e particulares, mas também uma parcela espontânea que se interessa por literatura.</strong></p>\n\n<p>“Esse público vem aumentando ano após ano. Em se tratando de um evento que acontece em uma data que as pessoas estão mais focadas em tantas outras coisas, a gente percebe que a adesão está muito boa e existe, inclusive, um público on-line assistindo e acompanhando”, disse.</p>\n\n<p>O escritor pontuou que essa procura reforça a necessidade de usar a transmissão on-line para também construir um público leitor que, mesmo longe, pode participar e compreender o que está em debate. A transmissão on-line, como afirmou, é também “o registro que vai ficar para sempre nas redes sociais e as pessoas certamente, os interessados sobretudo, vão poder acompanhar isso em outros momentos.”</p>\n\n<p>Munduruku explicou que, para a cultura indígena, ao falar em futuro, primeiro é preciso entender o que se passa no presente, que é onde se começa a construir uma narrativa que pode se perpetuar em um tempo que vem pela frente.</p>\n\n<p>“O ocidente chama de futuro e a gente chama simplesmente de presente, de agora, é o nosso futuro ancestral como costumamos dizer”.</p>\n\n<p>Pensando nesse futuro, o encontro destaca a nova geração de autores e artistas indígenas, como a designer, ilustradora e artista plástica do povo Mura Auá Mendes, que produziu a identidade visual do encontro. A escritora, doutora em Educação e empresária Naine Terena também participa, além da designer e escritora Glicéria Tupinambá; do artista plástico e criador do Selo Editorial Picada, Gustavo Caboco, e das poetas Ellen Wassú e Sony Ferseck.</p>\n\nVisibilidade\n\n<p><strong>Para Claudete Daflon, a literatura indígena evoluiu muito nas últimas décadas e atualmente existe uma quantidade enorme de escritores do Brasil inteiro, de diferentes biomas e povos. </strong>Embora a produção de livros desta literatura tenha aumentado, ainda é uma parcela pequena do mercado editorial.</p>\n\n<p>A questão se agrava porque, conforme afirmou, livrarias não conseguem identificar a existência de literatura indígena e o máximo que encontram é algum nicho de literatura infanto-juvenil, em que algumas obras são de autoria indígena. Além disso, destacou, muitas iniciativas de publicação são de pequenos selos e editoras pequenas e independentes.</p>\n\n<blockquote>\n<p>“Porque as grandes não fazem esta aposta, que é a que nós entendemos ser necessária em todas as frentes, desde as instâncias públicas que gerenciam muito do funcionamento das nossas políticas educativas e culturais, mas também e, principalmente, o entendimento das instituições e do mercado editorial, sobre a relevância dessa literatura de assinatura indígena”, pontuou.</p>\n</blockquote>\n\n<p>A professora reforçou a necessidade de mais atenção para a literatura indígena, embora reconheça o avanço que ocorreu desde a primeira edição do Encontro.</p>\n\n<p>“Falta ainda o entendimento de que indígenas produzem literatura e que essa literatura pode ser voltada para o público infantil e juvenil, mas não necessariamente tem que ser esse nicho. Tem uma diversidade enorme, inclusive, de produção de poesia, de trabalho de artistas que usam o livro como suporte de criação e de romance”, observou.</p>\n\n<p>Claudete indicou a necessidade de uma reconfiguração da ideia do que seja produção literária de autores indígenas e o reconhecimento dessa produção no Brasil. “Mais do que isso, o entendimento de que deve haver um espaço válido e incentivo, inclusive, das políticas públicas voltadas para o livro e para a cultura no Brasil”, completou.</p>\n\nLegislação \n\n<p><strong>Munduruku se diz impressionado ao ver um interesse cada vez maior no mercado editorial e livreiro em livros escritos por autores e autoras indígenas. </strong>Ele relaciona esse avanço da demanda ao aumento do número de escolas que colocam em prática a Lei 11.645, que garante a presença da temática indígena no contexto das salas de aula.</p>\n\n<p>“Há uma demanda maior na procura desses livros e, portanto, há também um interesse maior do mercado editorial de produzir livros escritos por autores e autoras indígenas, já que essa literatura abre um mercado bastante interessante e que vem crescendo”, apontou.</p>\n\n<p>Para o secretário de Formação Artística e Cultural, Livro e Leitura do Ministério da Cultura, Fabiano Piúba, o Encontro de Escritores e Artistas Indígenas vai além de um ambiente de reunião em torno da literatura indígena.</p>\n\n<p>“É uma espécie de demarcação cultural e política de autores indígenas de vários territórios brasileiros, que têm suas maneiras de contar e de ler suas histórias. Portanto, é uma demarcação na literatura brasileira numa perspectiva da bibliodiversidade em suas múltiplas vozes, cosmovisões, expressões e manifestações artísticas, literárias e culturais”, apontou em texto de divulgação do encontro.</p>\n\n<p>Para o presidente da Fundação Biblioteca Nacional, Marco Lucchesi, a instituição reconhece no encontro uma oportunidade de reafirmar a pluralidade constitutiva da literatura brasileira, feita de muitas vozes, línguas, territórios e cosmovisões. </p>\n\n<p>“Não há bibliodiversidade sem o reconhecimento pleno dos povos originários, de suas narrativas, de seus saberes e de sua extraordinária potência criadora”, concluiu, no texto de divulgação.</p>",
-   "imagem": "dados/imagens/encontro-no-rio-debate-futuro-da-literatura-indigena-no-brasil.jpg",
-   "autor": "Cristina Indio do Brasil - Repórter da Agência Brasil",
-   "data_iso": "2026-12-10T18:02:00-03:00",
-   "editoria": "Cultura",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/encontro-no-rio-debate-futuro-da-literatura-indigena-no-brasil",
-   "tags": [
-    "literatura indígena",
-    "Povos Indígenas"
    ]
   },
   {
@@ -2365,25 +2387,6 @@ window.GM_DADOS = {
     "prefeito",
     "assassinato",
     "Investigações"
-   ]
-  },
-  {
-   "id": "casos-de-covid-ainda-estao-em-alta-no-estado-do-rio",
-   "titulo": "Casos de covid ainda estão em alta no estado do Rio",
-   "resumo": "O Panorama Covid, divulgado nessa quarta-feira (9), mostra aumento na circulação da doença desde outubro. Somente na semana entre 15 e 21 de novembro, foram registrados cerca de 4.400 casos. De acordo com a Secretaria de Saúde do estado,...",
-   "corpo_html": "<p>O Panorama Covid, divulgado nessa quarta-feira (9), mostra aumento na circulação da doença desde outubro. <strong>Somente na semana entre 15 e 21 de novembro, foram registrados cerca de 4.400 casos. De acordo com a Secretaria de Saúde do estado, “esse foi o maior número verificado este ano</strong>. Apesar disso, os indicadores de gravidade da covid-19 não acompanharam, até o momento, o avanço na transmissão”.</p>\n\n<p>O boletim apresenta ainda indicadores de gravidade e de demanda assistencial, como os atendimentos por síndrome gripal nas unidades de Pronto Atendimento (UPAs), as solicitações de leitos e os óbitos. Nas últimas três semanas, os atendimentos nas UPAs mantiveram-se estáveis, e o número de óbitos permaneceu em patamar inferior ao registrado no início do ano. Desde o início de 2026, 88 pessoas morreram em consequência da covid-19.</p>\n\n<blockquote>\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-registra-1871-casos-de-covid-19-desde-o-inicio-do-ano\" target=\"_blank\" rel=\"noopener nofollow\">São Paulo registra 1.871 casos de covid-19 desde o início do ano.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/casos-graves-de-covid-19-aumentam-em-dez-estados-e-no-df-diz-fiocruz\" target=\"_blank\" rel=\"noopener nofollow\">Casos graves de Covid-19 aumentam em dez estados e no DF, diz Fiocruz.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/rio-de-janeiro-registra-mais-de-20-mil-casos-de-covid-19-em-2026\" target=\"_blank\" rel=\"noopener nofollow\">Rio de Janeiro registra mais de 20 mil casos de covid-19 em 2026.</a></li></ul><strong>“A principal medida de prevenção para os grupos prioritários é manter a vacinação em dia</strong>. Atualmente, a maior parte das solicitações de leitos é para pacientes com 60 anos ou mais com comorbidades\", explica a superintendente de Informações Estratégicas de Vigilância em Saúde, Luciane Velasque.</p>\n</blockquote>\n\n<p>Segundo ela, além desses grupos, a vacina reduz as chances de gravidade entre crianças a partir dos 6 meses e menores de 5 anos, gestantes, imunocomprometidos e pessoas com comorbidades.</p>\n\n<p>A secretaria informou ainda que entre as semanas 40 e 48, a proporção de casos que evoluíram para síndrome respiratória aguda grave (SRAG) caiu de 46,6 para 20,4 por 1.000 casos. O cenário indica que o avanço da transmissão não foi acompanhado, até o momento, de aumento proporcional na gravidade da doença. Em 2026, o estado contabiliza 24.477 casos.</p>\n\n<p><strong>Um dos indicadores que antecipam variações da doença, a taxa de positividade dos testes rápidos realizados na rede pública aumentou nas últimas duas semanas.</strong> Já a taxa de positividade dos exames de RT-PCR analisados pelo Laboratório Central Noel Nutels (Lacen-RJ) e pela Fundação Oswaldo Cruz (Fiocruz) não apresentou tendência definida de aumento ou de queda no período. Os atendimentos nas UPAs apresentaram tendência de queda entre adultos (de 1.981 para 955) e entre crianças (de 1.048 para 505).</p>\n\n<p><strong>A Secretaria de Saúde informou ainda que tem recebido regularmente do Ministério da Saúde doses da vacina contra a covid-19, que são distribuídas aos municípios fluminenses</strong>. Em 2026 já foram aplicadas 822.417 doses do imunizante em todo o estado. Em 2025, foram aplicadas 679.322 doses. Os dados de vacinação são do sistema Seidigi-Demas, do Ministério da Saúde.</p>\n\n<p>A vacinação é destinada a pessoas com 60 anos ou mais, gestantes, puérperas, pessoas imunocomprometidas, trabalhadores da saúde, pessoas com comorbidade e pessoas com deficiência permanente com 12 anos ou mais.</p>",
-   "imagem": "dados/imagens/casos-de-covid-ainda-estao-em-alta-no-estado-do-rio.jpg",
-   "autor": "Douglas Corrêa - Repórter da Agência Brasil",
-   "data_iso": "2026-12-10T07:15:00-03:00",
-   "editoria": "Saúde",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/casos-de-covid-ainda-estao-em-alta-no-estado-do-rio",
-   "tags": [
-    "covid-19",
-    "Rio de Janeiro",
-    "Casos",
-    "Boletim",
-    "Secretaria de Saúde"
    ]
   },
   {
