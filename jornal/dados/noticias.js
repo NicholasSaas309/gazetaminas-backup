@@ -8,7 +8,7 @@ window.GM_DADOS = {
   "Brasil de Fato"
  ],
  "credito_fonte": "Agência Brasil • ONU News • Agência Pública • Brasil de Fato",
- "atualizado_em": "2026-12-15T22:17:38.526283+00:00",
+ "atualizado_em": "2026-12-16T09:59:54.200144+00:00",
  "editorias": [
   "Política",
   "Economia",
@@ -23,6 +23,400 @@ window.GM_DADOS = {
   "Geral"
  ],
  "noticias": [
+  {
+   "id": "escala-5x2-veja-o-que-muda-partir-desta-quarta-feira",
+   "titulo": "Escala 5x2: veja o que muda a partir desta quarta-feira",
+   "resumo": "A escala 5x2 começa a valer no Brasil nesta quarta-feira (16). Com a mudança, os trabalhadores passam a ter direito a dois dias de descanso remunerado por semana, e a jornada máxima semanal será reduzida de 44 para 42 horas, sem diminuição...",
+   "corpo_html": "<p><strong>A escala 5x2 começa a valer no Brasil nesta quarta-feira (16). Com a mudança, os trabalhadores passam a ter direito a dois dias de descanso remunerado por semana, e a jornada máxima semanal será reduzida de 44 para 42 horas, sem diminuição de salário.</strong></p>\n\n<p>A alteração faz parte da <a href=\"https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm\" target=\"_blank\" rel=\"noopener nofollow\">Emenda Constitucional 141/2026</a>, que prevê uma segunda redução: <strong>em 16 de dezembro de 2027, o limite semanal cairá para 40 horas. A escala 6x1 deixa de ser o modelo geral, mas empresas poderão continuar funcionando aos fins de semana, desde que organizem as equipes de acordo com as novas regras.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-vota-para%20manter-inicio-da-escala-5x2-nesta-quarta\" target=\"_blank\" rel=\"noopener nofollow\">Dino vota para manter início da escala 5x2 nesta quarta.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-pedidos-de-adiamento-da-escala-5x2\" target=\"_blank\" rel=\"noopener nofollow\">Lula contesta pedidos de adiamento da escala 5x2.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-portaria-estende-compensacao-de-folgas-mais-categorias\" target=\"_blank\" rel=\"noopener nofollow\">Escala 5x2: portaria estende compensação de folgas a mais categorias.</a></li></ul>Após dois dias de julgamento, na segunda (14) e na terça-feira (15), o Supremo Tribunal Federal (STF) <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/maioria-do-stf-mantem-para-amanha-inicio-da-escala-5x2\" target=\"_blank\" rel=\"noopener nofollow\">rejeitou os pedidos</a> de entidades para adiar o início da escala 5x2. Até então, uma decisão liminar garantia o início da mudança para esta quarta.</p>\n\nComo funciona?\n\n<p><strong>Na escala 5x2, o empregado trabalha cinco dias e descansa dois, com repousos remunerados de 24 horas consecutivas cada. As folgas podem ser seguidas ou separadas e não precisam ocorrer necessariamente no sábado e no domingo</strong>.</p>\n\n<p>A regra geral estabelece:</p>\n\n<ul>\n\t<li>Cinco dias de trabalho por semana;</li>\n\t<li>Dois dias de descanso remunerado;</li>\n\t<li>Até oito horas diárias de jornada normal;</li>\n\t<li>Até 42 horas semanais na primeira etapa;</li>\n\t<li>Até 40 horas semanais a partir de dezembro de 2027.</li>\n</ul>\n\n<p>O trabalhador não pode cumprir mais de seis dias consecutivos de trabalho. Um dos descansos deve coincidir preferencialmente com o domingo, respeitada a frequência mínima prevista para cada atividade.</p>\n\nQuando começa?\n\n<p>A mudança será implementada em duas etapas:<br>\n </p>\n\n\t\n\t\t\n\t\t\t<strong>Período</strong>\n\t\t\t<strong>Jornada máxima semanal</strong>\n\t\t\t<strong>Descanso</strong>\n\t\t\n\t\t\n\t\t\tAté 15/12/2026\n\t\t\t44 horas\n\t\t\tUm dia\n\t\t\n\t\t\n\t\t\t16/12/2026 a 15/12/2027\n\t\t\t42 horas\n\t\t\tDois dias\n\t\t\n\t\t\n\t\t\tA partir de 16/12/2027\n\t\t\t40 horas\n\t\t\tDois dias\n\t\t\n\t\n\n<em>Fonte: Ministério do Trabalho e Emprego </em>\n\n<p>Portanto, a partir desta quarta-feira, passam a valer os dois dias de repouso e o limite de 42 horas semanais. A redução para 40 horas ocorrerá um ano depois.</p>\n\nQuantas horas por dia?\n\n<p>O limite diário normal continua sendo de oito horas. Na etapa inicial, porém, há uma dúvida importante: como distribuir as 42 horas semanais em cinco dias?</p>\n\n<p>Uma possibilidade é cumprir oito horas e 24 minutos por dia. A questão é saber se os 24 minutos que ultrapassam oito horas devem ser pagos como hora extra.</p>\n\n<p>O Ministério do Trabalho e Emprego entende que jornadas normais acima de oito horas dependem de previsão em acordo ou convenção coletiva. Sem esse ajuste, o tempo excedente deve ser remunerado como hora extra.</p>\n\n<p>Uma liminar do ministro Flávio Dino, do STF, admite a distribuição das 42 horas em cinco dias de até oito horas e 24 minutos, sem adicional sobre os 24 minutos, quando não houver norma coletiva.</p>\n\n<p>Para evitar a controvérsia, uma empresa pode organizar a jornada em cinco dias de oito horas, totalizando 40 horas semanais.</p>\n\nComo ficam as folgas?\n\n<p>Os dois dias de descanso podem ser consecutivos ou alternados. A empresa define a distribuição, respeitando as regras de repouso e o limite de dias trabalhados seguidos.</p>\n\n<p>Exemplos de organização:</p>\n\n<ul>\n\t<li>Segunda a sexta: trabalho de segunda a sexta e folga no sábado e no domingo.</li>\n\t<li>Terça a sábado: trabalho de terça a sábado e descanso no domingo e na segunda.</li>\n\t<li>Folgas alternadas: trabalho em cinco dias, com descanso, por exemplo, na quarta-feira e no domingo.</li>\n</ul>\n\n<p>O trabalho aos domingos continua permitido em atividades autorizadas, como comércio, restaurantes e hospitais. Nesses casos, a escala deve garantir a folga dominical com a frequência exigida:</p>\n\n<ul>\n\t<li>Comércio em geral: pelo menos um domingo de descanso a cada três semanas.</li>\n\t<li>Demais atividades: pelo menos um domingo a cada quatro semanas.</li>\n\t<li>Mulheres: revezamento quinzenal, conforme a regra específica da Consolidação das Leis do Trabalho (CLT).</li>\n</ul>\n\n<p>Se o empregado trabalhar em um dia de repouso, deverá receber uma folga compensatória ou o pagamento em dobro, conforme as regras aplicáveis.</p>\n\nO salário vai mudar?\n\n<p><strong>Não. A emenda proíbe a redução nominal ou proporcional do salário em razão da diminuição da jornada e da inclusão do segundo dia de descanso.</strong></p>\n\n<p>O que muda é o valor da hora trabalhada. O divisor usado no cálculo do salário-hora passa de 220 para 210 na etapa de 42 horas semanais e para 200 quando o limite chegar a 40 horas.</p>\n\n<p>Veja um exemplo para um trabalhador que recebe R$ 2.640 por mês:<br>\n </p>\n\n\t\n\t\t\n\t\t\t<strong>Etapa</strong>\n\t\t\t<strong>Divisor</strong>\n\t\t\t<strong>Valor da hora</strong>\n\t\t\n\t\t\n\t\t\tJornada anterior de 44 horas\n\t\t\t220\n\t\t\tR$ 12\n\t\t\n\t\t\n\t\t\tJornada de 42 horas\n\t\t\t210\n\t\t\tR$ 12,57\n\t\t\n\t\t\n\t\t\tJornada de 40 horas\n\t\t\t200\n\t\t\tR$ 13,20\n\t\t\n\t\n\n<em>Fonte: Ministério do Trabalho e Emprego</em>\n\n<p>O segundo dia de folga não representa aumento automático para quem recebe salário mensal, pois o repouso já está incluído na remuneração.</p>\n\n<p>Quem recebe por hora, dia, tarefa ou peça também terá o valor unitário ajustado para preservar a remuneração, considerando a média dos pagamentos dos 12 meses anteriores à mudança.</p>\n\nHora extra e banco\n\n<p>A escala 5x2 não acaba com as horas extras nem com o banco de horas. Continuam valendo as regras da CLT, que permitem até duas horas suplementares por dia, com adicional mínimo de 50%.</p>\n\n<p>O que muda é o limite semanal usado para identificar o tempo extraordinário: 42 horas na primeira etapa e 40 horas a partir de dezembro de 2027.</p>\n\n<p>As horas acumuladas no banco até 15 de dezembro continuam válidas e poderão ser compensadas ou pagas conforme as regras do acordo que instituiu o sistema. Não há obrigação geral de zerar o saldo antes da mudança.</p>\n\nQuem tem direito?\n\n<p>A regra alcança empregados urbanos, rurais e domésticos, além dos trabalhadores avulsos, conforme as condições previstas na regulamentação.</p>\n\n<p>Algumas categorias têm regras específicas, como trabalhadores em turnos de revezamento, teleatendimento, mineração, transporte e atividades realizadas longe da base de trabalho.</p>\n\n<p>A jornada 12x36 também continua permitida mediante convenção ou acordo coletivo. Nesse regime, devem ser observados os limites de jornada e a média semanal aplicável.</p>\n\n<p>Servidores públicos estatutários não entram automaticamente na mudança, pois seguem os regimes jurídicos próprios. Há ainda exceções previstas para determinadas funções e empregados com nível superior e remuneração elevada.</p>\n\nO que conferir?\n\n<p>Empresas e trabalhadores devem observar alguns pontos antes da entrada em vigor das novas regras.</p>\n\n<p>Os empregadores precisam:</p>\n\n<ul>\n\t<li>Reorganizar as escalas para garantir dois repousos semanais;</li>\n\t<li>Conferir o limite de horas e os intervalos entre jornadas;</li>\n\t<li>Ajustar a folha de pagamento e o divisor do salário-hora;</li>\n\t<li>Revisar acordos e convenções coletivas;</li>\n\t<li>Atualizar as informações exigidas no eSocial.</li>\n</ul>\n\n<p>Em relação ao e-Social, os empregadores domésticos também <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/fim-da-escala-6x1-exige-atualizacao-no-esocial-ate-15-de-janeiro\" target=\"_blank\" rel=\"noopener nofollow\">devem inserir no sistema</a> a mudança da jornada do trabalhador.</p>\n\n<p>Os trabalhadores devem verificar:</p>\n\n<ul>\n\t<li>Se a escala prevê dois dias de descanso por semana;</li>\n\t<li>Se o limite semanal de horas está sendo respeitado;</li>\n\t<li>Se o salário foi mantido;</li>\n\t<li>Se as horas extras estão sendo registradas e pagas corretamente.</li>\n</ul>\n\n<p>A fiscalização terá um período inicial de 90 dias com aplicação do critério da dupla visita para as novas obrigações, conforme a regulamentação. Isso significa priorizar a orientação e a oportunidade de correção em determinadas situações, mas não elimina os direitos dos trabalhadores desde o início da vigência.</p>\n\nO que falta decidir?\n\n<p>O STF analisa ações que questionam a aplicação das novas regras. Entre os pontos em discussão estão a jornada de oito horas e 24 minutos sem adicional, a flexibilização das folgas por negociação coletiva e o prazo para adaptação dos contratos.</p>\n\n<p>Na segunda e na terça-feira, a Corte rejeitou ações que tentavam adiar o início da escala 5x2 com jornada de 42 horas nesta quarta-feira. A redução para 40 horas semanais está prevista para 16 de dezembro de 2027.</p>",
+   "imagem": "dados/imagens/escala-5x2-veja-o-que-muda-partir-desta-quarta-feira.jpg",
+   "autor": "Wellton Máximo - Repórter da Agência Brasil",
+   "data_iso": "2026-12-16T06:35:00-03:00",
+   "editoria": "Economia",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-veja-o-que-muda-partir-desta-quarta-feira",
+   "tags": [
+    "fim da escala 6x1",
+    "Escala 5x2",
+    "Jornada de Trabalho",
+    "Ministério do Trabalho e Emprego"
+   ]
+  },
+  {
+   "id": "chacina-da-lapa-completa-50-anos-ditadura-tentou-aniquilar-a-direcao-do-pcdob",
+   "titulo": "Chacina da Lapa completa 50 anos; ditadura tentou aniquilar a direção do PCdoB",
+   "resumo": "Uma das últimas grandes operações de extermínio de opositores políticos da ditadura militar brasileira (1964-1985), a Chacina da Lapa completa 50 anos nesta quarta-feira (16). Em 16 de dezembro de 1976, agentes da repressão assassinaram...",
+   "corpo_html": "Uma das últimas grandes operações de extermínio de opositores políticos da ditadura militar brasileira (1964-1985), a Chacina da Lapa completa 50 anos nesta quarta-feira (16). Em 16 de dezembro de 1976, agentes da repressão assassinaram três dirigentes do Partido Comunista do Brasil (PCdoB), em São Paulo, numa tentativa de desarticular a organização partidária após a […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/16/chacina-da-lapa-completa-50-anos-ditadura-tentou-aniquilar-a-direcao-do-pcdob/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Pietra Alcantara",
+   "data_iso": "2026-12-16T09:00:00+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/16/chacina-da-lapa-completa-50-anos-ditadura-tentou-aniquilar-a-direcao-do-pcdob/",
+   "tags": [
+    "Direitos Humanos",
+    "50 anos",
+    "Aldo Arantes",
+    "Ângelo Arroyo",
+    "aniquilação da direção do PCdoB",
+    "Chacina da Lapa"
+   ]
+  },
+  {
+   "id": "tem-que-ter-o-minimo-de-civilidade-diz-lula-sobre-trump-apos-o-g20",
+   "titulo": "‘Tem que ter o mínimo de civilidade’, diz Lula sobre Trump após o G20",
+   "resumo": "Em entrevista coletiva após a reunião do G20 nesta terça-feira (15), o presidente Luiz Inácio Lula da Silva voltou a criticar o presidente dos Estados Unidos, Donald Trump, após o Brasil se recursar a assinar o acordo que fechou o encontro...",
+   "corpo_html": "Em entrevista coletiva após a reunião do G20 nesta terça-feira (15), o presidente Luiz Inácio Lula da Silva voltou a criticar o presidente dos Estados Unidos, Donald Trump, após o Brasil se recursar a assinar o acordo que fechou o encontro de dois dias. “Tem que ter o mínimo de civilidade no nosso comportamento. Quando […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/15/tem-que-ter-o-minimo-de-civilidade-diz-lula-sobre-trump-apos-o-g20/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-16T01:10:48+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/15/tem-que-ter-o-minimo-de-civilidade-diz-lula-sobre-trump-apos-o-g20/",
+   "tags": [
+    "Internacional",
+    "acordo trilateral",
+    "assinatura de acordos",
+    "brasil",
+    "canadá",
+    "cooperação internacional"
+   ]
+  },
+  {
+   "id": "apos-g20-lula-diz-que-nenhum-pais-deve-buscar-supremacia-sobre-outros",
+   "titulo": "Após G20, Lula diz que nenhum país deve buscar supremacia sobre outros",
+   "resumo": "O presidente Lula disse nesta terça-feira (15) que nenhum país deve buscar supremacia sobre os outros. E que o Brasil precisa ser respeitado, da mesma forma como respeita países ricos como Estados Unidos e China. As declarações foram dadas...",
+   "corpo_html": "<p><strong>O presidente Lula disse nesta terça-feira (15) que nenhum país deve buscar supremacia sobre os outros. E que o Brasil precisa ser respeitado, da mesma forma como respeita países ricos como Estados Unidos e China. </strong></p>\n\n<p>As declarações foram dadas durante entrevista coletiva em Miami (EUA), após a Cúpula do G20, o encontro que reúne as maiores economias do mundo. </p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-nao-assina-documento-final-do-g20-divulgado-pela-casa-branca\" target=\"_blank\" rel=\"noopener nofollow\">Brasil não assina documento final do G20 divulgado pela Casa Branca.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/lula-critica-ausencia-de-debate-sobre-crise-climatica-no-g20\" target=\"_blank\" rel=\"noopener nofollow\">Lula critica ausência de debate sobre crise climática no G20.</a></li></ul><strong>Durante sua fala, Lula <a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/lula-critica-ausencia-de-debate-sobre-crise-climatica-no-g20\" target=\"_blank\" rel=\"noopener nofollow\">voltou a criticar a ausência de temas como mudanças climáticas</a> entre os assuntos debatidos da Cúpula e reafirmou que não concorda com a <a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-nao-assina-documento-final-do-g20-divulgado-pela-casa-branca\" target=\"_blank\" rel=\"noopener nofollow\">declaração divulgada pelos Estados Unidos</a>,</strong> especialmente no que diz respeito às justificativas para a aplicação de tarifas, como as impostas por Washington a diversos países, inclusive o Brasil. </p>\n\n<p>O presidente brasileiro lembrou que o G20 foi criado para resolver uma crise causada pelos países ricos na década de 1990 e que deveria se preocupar com questões da humanidade, mas lamentou que as principais decisões tomadas pelo grupo não são colocadas em prática. </p>\n\n<blockquote>\n<p>“Temos que discutir temas que estão mexendo com a sociedade humana. Temos que discutir a IA [inteligência artificial], em benefício da humanidade. Temos que discutir os efeitos das guerras, dos preços dos fertilizantes e combustível. Porque afeta diretamente as pessoas pobres”, disse. </p>\n</blockquote>\n\nRelação com Trump\n\n<p>Na entrevista, Lula negou que tenha ignorado o presidente dos Estados Unidos Donald Trump na chegada do líder estadunidense ao debate sobre abundância energética. Mas admitiu que a relação entre os dois está “truncada” por causa do tarifaço aplicado por Trump ao Brasil. </p>\n\n<p>Lula também disse que é triste que os Estados Unidos tenham se tornado um “receptor de milicianos e sonegadores de impostos”, em referência a Ricardo Magro, ex-proprietário do grupo Refit. Magro mora nos Estados Unidos e é considerado foragido do Brasil. </p>\n\nRegulação das Big Techs\n\n<p>Ainda sobre as relações entre Brasil e Estados Unidos, Lula defendeu a regulação das empresas de tecnologia, as chamadas Big Techs, pelo Congresso Nacional. E disse que o Brasil pode ter opinião diferente dos Estados Unidos em relação ao tema. </p>\n\n<p>“Quem é louco de ser contra a IA? Mas é importante que ela esteja regulada e a serviço da humanidade e não a serviço de um empresa”, disse. </p>\n\n<p>O presidente também afirmou que quer fazer uma revolução digital no Brasil. Segundo ele, o objetivo é fazer um grande investimento para que brasileiros estudem inteligência artificial. </p>",
+   "imagem": "dados/imagens/apos-g20-lula-diz-que-nenhum-pais-deve-buscar-supremacia-sobre-outros.jpg",
+   "autor": "Iara Balduino - Repórter da Agência Brasil",
+   "data_iso": "2026-12-15T22:08:00-03:00",
+   "editoria": "Internacional",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/apos-g20-lula-diz-que-nenhum-pais-deve-buscar-supremacia-sobre-outros",
+   "tags": [
+    "Lula",
+    "G20",
+    "Estados Unidos"
+   ]
+  },
+  {
+   "id": "aposta-de-campo-grande-leva-r-15-milhoes-na-mega-sena-veja-numeros",
+   "titulo": "Aposta de Campo Grande leva R$ 15 milhões na Mega-Sena, veja números",
+   "resumo": "Uma aposta simples feita em Campo Grande (MS), acertou as seis dezenas do Concurso 3.099 da Mega-Sena sorteadas nesta terça-feira (15). O ganhador receberá o prêmio de R$ 15.317.036,35. Os números sorteados são: 28 - 30 - 33 - 43 - 51 - 57...",
+   "corpo_html": "<p><strong>Uma aposta simples feita em Campo Grande (MS), acertou as seis dezenas do Concurso 3.099 da Mega-Sena sorteadas nesta terça-feira (15). O ganhador receberá o prêmio de R$ 15.317.036,35.</strong></p>\n\n<p>Os números sorteados são:  28 - 30 - 33 - 43 - 51 - 57</p>\n\n<ul>\n\t<li>18 apostas acertaram cinco dezenas e irão receber R$ 58.231,21 cada;</li>\n\t<li>1.883 apostas acertaram quatro dezenas e irão receber R$ 795,20 cada.</li>\n</ul>\n\nMega da Virada\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/mega-da-virada-caixa-anuncia-que-premio-deve-superar-r-1-bilhao\" target=\"_blank\" rel=\"noopener nofollow\">Mega da Virada: Caixa anuncia que prêmio deve superar R$ 1 bilhão.</a></li></ul>Esse foi o último sorteio regular do ano. O próximo será a Mega da Virada, com sorteio no dia 1º de janeiro de 2027. <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/mega-da-virada-caixa-anuncia-que-premio-deve-superar-r-1-bilhao\" target=\"_blank\" rel=\"noopener nofollow\">O prêmio deve superar o valor de R$ 1 bilhão</a>. </p>\n\n<p>As apostas para o concurso especial 3100 podem ser feitas até às 22h do dia 31 de dezembro.</p>",
+   "imagem": "dados/imagens/aposta-de-campo-grande-leva-r-15-milhoes-na-mega-sena-veja-numeros.jpg",
+   "autor": "Agência Brasil",
+   "data_iso": "2026-12-15T21:56:00-03:00",
+   "editoria": "Geral",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/aposta-de-campo-grande-leva-r-15-milhoes-na-mega-sena-veja-numeros",
+   "tags": [
+    "Mega-Sena",
+    "Caixa",
+    "Sorteio",
+    "Loterias",
+    "mega da virada"
+   ]
+  },
+  {
+   "id": "ebc-adota-medidas-para-implantar-escala-5x2-para-todos-os-empregados",
+   "titulo": "EBC adota medidas para implantar escala 5x2 para todos os empregados",
+   "resumo": "A Diretoria Executiva da Empresa Brasil de Comunicação (EBC) publicou portaria, nesta terça-feira (15), estabelecendo os procedimentos internos para garantir o fim da escala 6x1 desde o primeiro dia de validade da Emenda Constitucional nº...",
+   "corpo_html": "<p><strong>A Diretoria Executiva da Empresa Brasil de Comunicação (EBC) publicou portaria, nesta terça-feira (15), estabelecendo os procedimentos internos para garantir o fim da escala 6x1 desde o primeiro dia de validade da Emenda Constitucional nº 141. </strong></p>\n\n<p>Promulgada pelo Congresso Nacional em 16 de outubro deste ano, a Emenda determina que todas as categorias passem a ter 2 dias de descanso semanal dentro do prazo de 60 dias após a promulgação.</p>\n\n<blockquote>\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/maioria-do-stf-mantem-para-amanha-inicio-da-escala-5x2\" target=\"_blank\" rel=\"noopener nofollow\">Maioria do STF mantém para amanhã início da escala 5x2 .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/um-dia-da-mudanca-mais-da-metade-de-acordos-preve-escala-5x2\" target=\"_blank\" rel=\"noopener nofollow\">A um dia da mudança, mais da metade de acordos prevê escala 5x2.</a></li></ul>“Essa é uma conquista de todos os trabalhadores do Brasil e a EBC está assegurando a todos os seus funcionários desde o primeiro dia de validade, garantindo melhor qualidade de vida a todos os profissionais que atuam nos nossos veículos”, afirma a diretora-presidente da <strong>EBC</strong>, Antonia Pellegrino.</p>\n</blockquote>\n\n<p><strong>A medida, de caráter transitório, vale até que um acordo coletivo ou nova norma gere uma forma definitiva com maior segurança jurídica para funcionários e gestores.</strong> Com isso, a empresa garante a aplicação da nova norma constitucional desde seu primeiro dia de validade, sem prejuízo dos funcionários.</p>\n\nDecisão do STF\n\n<p>A Emenda Constitucional nº 141 entra em vigor nesta quarta-feira 16).<a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/maioria-do-stf-mantem-para-amanha-inicio-da-escala-5x2\" target=\"_blank\" rel=\"noopener nofollow\"> A maioria do plenário do Supremo Tribunal Federal (STF) votou por manter na data prevista</a> a entrada em vigor da nova escala 5x2, com cinco dias de trabalho e dois dias de folga na semana.  </p>\n\n<p>Prevalece o voto do relator, ministro Flávio Dino, que manteve a entrada em vigor da nova escala para o 16 de dezembro. Dino, no entanto, flexibilizou algumas regras previstas para o período de transição de um ano entre as escalas 6x1 e 5x2. </p>\n\n<p>Até o momento, seguiram Dino os ministros Alexandre de Moraes, Cármen Lúcia, Cristiano Zanin, Gilmar Mendes e Dias Toffoli. O tema é julgado em sessão extraordinária do plenário virtual. Os demais ministros têm até as 23h59 desta terça (15) para votar. </p>\n\n<p>No voto predominante, <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-vota-para%20manter-inicio-da-escala-5x2-nesta-quarta\" target=\"_blank\" rel=\"noopener nofollow\">Dino lembrou que a redução anterior da jornada</a> semanal de trabalho ocorreu há quase 40 anos, entre 1987 e 1988, e que a carga de trabalho no Brasil é superior à de grande número de países, motivo pelo qual se mostra necessária a implementação da escala 5x2 “sem novos adiamentos”. </p>\n\n<p>“A redução da jornada de trabalho constitui expressão de progresso social e relevante marco civilizatório, contribuindo para limitar a sujeição da vida humana às exigências da atividade produtiva e ampliar o tempo disponível para o descanso, a convivência familiar, o estudo, a participação na vida religiosa, cultural e comunitária e o desenvolvimento pessoal”, afirmou o ministro-relator.</p>",
+   "imagem": "dados/imagens/ebc-adota-medidas-para-implantar-escala-5x2-para-todos-os-empregados.jpg",
+   "autor": "EBC",
+   "data_iso": "2026-12-15T21:55:00-03:00",
+   "editoria": "Economia",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ebc-adota-medidas-para-implantar-escala-5x2-para-todos-os-empregados",
+   "tags": [
+    "EBC",
+    "Escala 5x2",
+    "fim da escala 6x1"
+   ]
+  },
+  {
+   "id": "pf-desarticula-quadrilha-que-agia-contra-correntistas-da-caixa",
+   "titulo": "PF desarticula quadrilha que agia contra correntistas da Caixa",
+   "resumo": "A Polícia Federal realizou nesta terça-feira (15), a Operação Serviço Especializado para desarticular um grupo criminoso investigado por promover invasões de sistemas informatizados e fraudes eletrônicas contra correntistas da Caixa...",
+   "corpo_html": "<p><strong>A Polícia Federal realizou nesta terça-feira (15), a Operação Serviço Especializado para desarticular um grupo criminoso investigado por promover invasões de sistemas informatizados e fraudes eletrônicas contra correntistas da Caixa Econômica Federal.</strong></p>\n\n<p>Os agentes federais da Delegacia de Repressão a Crimes Cibernéticos cumpriram um mandado de prisão preventiva, três mandados de busca e apreensão e três medidas cautelares diversas da prisão, com recolhimento de passaporte do investigado. As ordens judiciais foram cumpridas nos municípios de São Paulo (SP), Rio de Janeiro (RJ) e e Armação dos Búzios (RJ).</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/rio-pf-deflagra-operacao-contra-esquema-de-liberacao-ilegal-de-fuzis\" target=\"_blank\" rel=\"noopener nofollow\">Rio: PF deflagra operação contra esquema de liberação ilegal de fuzis.</a></li></ul>As investigações foram iniciadas em setembro de 2023, a partir da prisão em flagrante de um gerente da Caixa que foi surpreendido enquanto executava um programa malicioso destinado ao desvio de valores de contas de clientes.</p>\n\n<p><strong>Com o aprofundamento das investigações, a PF identificou que o grupo atuava mediante o aliciamento de empregados e prestadores de serviços terceirizados da Caixa,</strong> para a instalação e execução de programas maliciosos que possibilitaram a geração não autorizada de tokens de segurança. </p>\n\n<p>Os criminosos conseguiram gerar ao menos 3.168 tokens em menos de um mês, além de realizar consultas a dados vinculados a 25.839 CPFs. </p>\n\nRecomendação\n\n<p>A PF recomenda que os clientes ao utilizar terminais de autoatendimento não aceitem ajuda de desconhecidos, protejam suas senhas durante a digitação e verifiquem se o cartão devolvido pelo equipamento é efetivamente o seu.</p>\n\n<p>Em caso de suspeita de fraude, a orientação é comunicar imediatamente a instituição financeira e registrar ocorrência policial.</p>",
+   "imagem": "dados/imagens/pf-desarticula-quadrilha-que-agia-contra-correntistas-da-caixa.jpg",
+   "autor": "Douglas Corrêa - Repórter da Agência Brasil",
+   "data_iso": "2026-12-15T21:44:00-03:00",
+   "editoria": "Justiça",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pf-desarticula-quadrilha-que-agia-contra-correntistas-da-caixa",
+   "tags": [
+    "Polícia Federal",
+    "Caixa",
+    "fraudes eletrônicas"
+   ]
+  },
+  {
+   "id": "brasil-chega-a-quase-3-mil-casos-de-mpox-em-2026",
+   "titulo": "Brasil chega a quase 3 mil casos de mpox em 2026",
+   "resumo": "O Brasil chegou nesta terça-feira (15) a 2.932 casos confirmados de mpox em 2026 e, com os 97 casos prováveis, pode já ter superado os 3 mil. Os dados constam no painel epidemiológico do Ministério da Saúde sobre a doença, que informa...",
+   "corpo_html": "O Brasil chegou nesta terça-feira (15) a 2.932 casos confirmados de mpox em 2026 e, com os 97 casos prováveis, pode já ter superado os 3 mil. Os dados constam no painel epidemiológico do Ministério da Saúde sobre a doença, que informa ainda haver 2.534 casos em investigação. O número de casos confirmados já é […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/15/brasil-chega-a-quase-3-mil-casos-de-mpox-em-2026/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Ana Beatriz Oliveira",
+   "data_iso": "2026-12-16T00:25:42+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/15/brasil-chega-a-quase-3-mil-casos-de-mpox-em-2026/",
+   "tags": [
+    "Saúde",
+    "2026",
+    "brasil",
+    "campanha de imunização",
+    "campanha de vacinação",
+    "casos confirmados"
+   ]
+  },
+  {
+   "id": "por-culpa-dos-eua-nao-tenho-agua-e-luz-a-vida-de-jornalista-em-cuba",
+   "titulo": "Por culpa dos EUA, não tenho água e luz: a vida de jornalista em Cuba",
+   "resumo": "O Brasil de Fato é dos poucos veículos de comunicação brasileira que possui correspondente em Cuba. Há quatro anos, Gabriel Vera Lopes, chamado pelos seus colegas carinhosamente de Gabo, reporta notícias da ilha caribenha. O...",
+   "corpo_html": "O Brasil de Fato é dos poucos veículos de comunicação brasileira que possui correspondente em Cuba. Há quatro anos, Gabriel Vera Lopes, chamado pelos seus colegas carinhosamente de Gabo, reporta notícias da ilha caribenha. O recrudescimento do bloqueio econômico à Cuba é uma realidade que ele acompanha como jornalista e como morador de Havana. Ao […]\n<p><a href=\"https://www.brasildefato.com.br/podcast/brasil-de-fato-entrevista/2026/12/15/por-culpa-dos-eua-nao-tenho-agua-e-luz-a-vida-de-jornalista-em-cuba/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "BdF Entrevista",
+   "data_iso": "2026-12-15T23:57:36+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/podcast/brasil-de-fato-entrevista/2026/12/15/por-culpa-dos-eua-nao-tenho-agua-e-luz-a-vida-de-jornalista-em-cuba/",
+   "tags": [
+    "bloqueio econômico Cuba",
+    "correspondente brasil de fato",
+    "Correspondente internacional",
+    "crise econômica Cuba",
+    "crise energética Cuba",
+    "crise no setor de água"
+   ]
+  },
+  {
+   "id": "maria-luiza-benitez-recebe-titulo-de-cidada-de-porto-alegre-nesta-quinta-feira-17",
+   "titulo": "Maria Luiza Benitez recebe título de Cidadã de Porto Alegre nesta quinta-feira (17)",
+   "resumo": "Cantora, compositora, jornalista e radialista bageense construiu sua trajetória profissional na Capital, onde vive desde 1976; homenagem foi proposta pelo vereador Pedro Ruas (Psol) Fonte",
+   "corpo_html": "Cantora, compositora, jornalista e radialista bageense construiu sua trajetória profissional na Capital, onde vive desde 1976; homenagem foi proposta pelo vereador Pedro Ruas (Psol)\n\n<p><a href=\"https://www.brasildefato.com.br/2026/12/15/maria-luiza-benitez-recebe-titulo-de-cidada-de-porto-alegre-nesta-quinta-feira-17/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-15T23:48:54+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/15/maria-luiza-benitez-recebe-titulo-de-cidada-de-porto-alegre-nesta-quinta-feira-17/",
+   "tags": [
+    "Cultura",
+    "artista gaúcha",
+    "artista multifacetada",
+    "atuação na TV",
+    "avós argentinos",
+    "avós uruguaios"
+   ]
+  },
+  {
+   "id": "com-temperatura-de-39oc-rio-entra-em-protocolo-de-calor-nivel-3",
+   "titulo": "Com temperatura de 39ºC, Rio entra em protocolo de calor nível 3",
+   "resumo": "A cidade do Rio de Janeiro registrou nesta terça-feira (15) a temperatura máxima de 39 graus Celsius (ºC) às 14h, no Aeroporto de Jacarepaguá, de acordo com a Rede de Meteorologia do Comando da Aeronáutica (Redemet). Já a temperatura...",
+   "corpo_html": "<p>A cidade do Rio de Janeiro registrou nesta terça-feira (15) a temperatura máxima de 39 graus Celsius (ºC) às 14h, no Aeroporto de Jacarepaguá, de acordo com a Rede de Meteorologia do Comando da Aeronáutica (Redemet). Já a temperatura mínima de 22,6ºC, foi registrada à 1h35m na estação Alto da Boa Vista, de acordo com o Sistema Alerta Rio.</p>\n\n<p>Para este fim de noite, áreas de instabilidade seguirão influenciando o tempo na cidade com previsão de pancadas isoladas de chuva moderada, podendo ser pontualmente forte em curto período e vir acompanhadas de raios e rajadas de vento moderadas a ocasionalmente fortes.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-alerta-para-chuvas-intensas-em-todo-o-estado-de-sp\" target=\"_blank\" rel=\"noopener nofollow\">Defesa Civil alerta para chuvas intensas em todo o estado de SP .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/saude-de-atingidos-por-crime-da-samarco-sera-monitorada-por-15-anos\" target=\"_blank\" rel=\"noopener nofollow\">Saúde de atingidos por crime da Samarco será monitorada por 15 anos.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/lula-critica-ausencia-de-debate-sobre-crise-climatica-no-g20\" target=\"_blank\" rel=\"noopener nofollow\">Lula critica ausência de debate sobre crise climática no G20.</a></li></ul>Choveu forte no final da tarde nas cidades de Nova Iguaçu, Duque de Caxias e São João de Meriti, na Baixada Fluminense, com ventos e trovoadas. Agora à noite, a chuva perdeu intensidade nessas regiões.</p>\n\n<p>O Alerta de Cheias do Instituto Estadual do Ambiente (Inea) informou que “há previsão de pancadas isoladas de chuva, com raios, em todo estado do Rio de Janeiro\". Além disso, são esperadas elevações pontuais nos níveis dos rios monitorados.</p>\n\nNível de Calor 3\n\n<p>Com a temperatura máxima a 39ºC, a capital atingiu o terceiro nível do Protocolo de Calor (Calor 3) às 12h35 desta segunda-feira, (14) e permanece neste nível nesta terça-feira.</p>\n\n<p>O nível é alcançado quando há registro de índices de calor (IC) de 36ºC a 40ºC - com previsão de permanência ou aumento por, ao menos, três dias consecutivos.</p>\n\nRecomendações\n\n<ul>\n\t<li>Aumentar a ingestão de água ou de sucos de frutas naturais, mesmo sem ter sede </li>\n\t<li>Consumir alimentos leves como frutas e saladas</li>\n\t<li>Usar roupas leves</li>\n\t<li>Evitar bebidas alcoólicas e com elevado teor de açúcar</li>\n\t<li>Evitar a exposição direta ao sol, em especial, de 10h às 16h</li>\n\t<li>Usar protetor solar;</li>\n\t<li>Proteger as crianças com chapéu de abas</li>\n</ul>",
+   "imagem": "dados/imagens/com-temperatura-de-39oc-rio-entra-em-protocolo-de-calor-nivel-3.jpg",
+   "autor": "Douglas Corrêa - Repórter da Agência Brasil",
+   "data_iso": "2026-12-15T20:44:00-03:00",
+   "editoria": "Meio Ambiente",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/com-temperatura-de-39oc-rio-entra-em-protocolo-de-calor-nivel-3",
+   "tags": [
+    "calor no Rio",
+    "El Niño",
+    "meteorologia",
+    "Previsão do Tempo"
+   ]
+  },
+  {
+   "id": "trump-fez-autopromocao-nunca-vista-antes-na-historia-do-g20-avalia-professor",
+   "titulo": "Trump fez ‘autopromoção nunca vista antes na história do G20’, avalia professor",
+   "resumo": "A cúpula do G20, encerrada nesta terça-feira (15), em Miami, nos Estados Unidos, foi marcada por divergências sobre o comércio internacional, a crise climática e a exclusão da África do Sul. Na avaliação de Giorgio Romano Schutte,...",
+   "corpo_html": "A cúpula do G20, encerrada nesta terça-feira (15), em Miami, nos Estados Unidos, foi marcada por divergências sobre o comércio internacional, a crise climática e a exclusão da África do Sul. Na avaliação de Giorgio Romano Schutte, professor da Universidade Federal do ABC (UFABC), o presidente estadunidense, Donald Trump, usou a presidência do grupo para […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/15/trump-fez-autopromocao-nunca-vista-antes-na-historia-do-g20-avalia-professor/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Pietra Alcântara",
+   "data_iso": "2026-12-15T23:26:12+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/15/trump-fez-autopromocao-nunca-vista-antes-na-historia-do-g20-avalia-professor/",
+   "tags": [
+    "Rádio Brasil de Fato",
+    "África do Sul",
+    "donald trump",
+    "estados unidos",
+    "g20",
+    "Giorgio Romano Schutte"
+   ]
+  },
+  {
+   "id": "estudantes-da-zona-norte-de-porto-alegre-transformam-escola-em-estudio-para-contar-as-hist",
+   "titulo": "Estudantes da zona norte de Porto Alegre transformam escola em estúdio para contar as histórias do bairro",
+   "resumo": "Uma câmera ligada, uma pergunta no ar e muitas histórias à espera de quem as conte. Ao longo de 2026, 134 estudantes da Escola Estadual de Ensino Médio Santa Rosa trocaram parte da rotina de sala de aula por tripés, microfones e roteiros....",
+   "corpo_html": "Uma câmera ligada, uma pergunta no ar e muitas histórias à espera de quem as conte. Ao longo de 2026, 134 estudantes da Escola Estadual de Ensino Médio Santa Rosa trocaram parte da rotina de sala de aula por tripés, microfones e roteiros. A escola fica no bairro Santa Rosa de Lima, na zona norte […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/15/estudantes-da-zona-norte-de-porto-alegre-transformam-escola-em-estudio-para-contar-as-historias-do-bairro/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Marcela Brandes",
+   "data_iso": "2026-12-15T23:20:05+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/15/estudantes-da-zona-norte-de-porto-alegre-transformam-escola-em-estudio-para-contar-as-historias-do-bairro/",
+   "tags": [
+    "Educação",
+    "aluno",
+    "Ancestralidade",
+    "Aprendizagem prática",
+    "arte",
+    "Artista na Escola"
+   ]
+  },
+  {
+   "id": "brasil-nao-assina-documento-final-do-g20-divulgado-pela-casa-branca",
+   "titulo": "Brasil não assina documento final do G20 divulgado pela Casa Branca",
+   "resumo": "O Brasil não aparece como um dos países que assinam o texto divulgado pela Casa Branca nesta terça-feira (15) após a Cúpula do G20 em Miami. Chamado de “Declaração de Doral”, o texto foi publicado no site oficial do governo dos Estados...",
+   "corpo_html": "<p><strong>O Brasil não aparece como um dos países que assinam o texto divulgado pela Casa Branca nesta terça-feira (15) após a Cúpula do G20 em Miami.</strong> Chamado de “Declaração de Doral”, o texto foi publicado no site oficial do governo dos Estados Unidos e assinado por todos os outros países que participaram do encontro, além da União Europeia e da União Africana. </p>\n\n<p>Após a publicação, o <a href=\"https://www.gov.br/mre/pt-br/canais_atendimento/imprensa/notas-a-imprensa/cupula-do-g20-posicao-brasileira\" target=\"_blank\" rel=\"noopener nofollow\">Itamaraty divulgou um comunicado</a> afirmando que não reconhece o documento como a Declaração de Líderes do G20. <strong>Na nota, o ministério de Relações Exteriores do Brasil diz que a presidência do turno do G20, que no momento são os Estados Unidos, optou por suprimir das deliberações diversos temas relevantes da agenda internacional como mudança do clima, transições energéticas, fontes renováveis e desenvolvimento sustentável. </strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/lula-critica-ausencia-de-debate-sobre-crise-climatica-no-g20\" target=\"_blank\" rel=\"noopener nofollow\">Lula critica ausência de debate sobre crise climática no G20.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-e-xi-tem-protagonismo-no-g20-tregua-comercial-proxima-do-fim\" target=\"_blank\" rel=\"noopener nofollow\">Trump e Xi têm protagonismo no G20; trégua comercial está perto do fim.</a></li></ul><strong>O Itamaraty criticou ainda o trecho da declaração que tenta legitimar as tarifas aplicadas pelos Estados Unidos contra diversos países, incluindo o Brasil. E a exclusão da África do Sul, citando que o país não foi convidado para participar dos trabalhos do G20 ao longo do ano de 2026.  </strong></p>\n\n“Declaração de Doral”\n\n<p>A declaração publicada pela Casa Branca afirma que os países do G20 consideram uma prioridade fundamental para as economias a promoção de um crescimento econômico forte e duradouro e reconhecem o papel do setor privado nesse desenvolvimento. </p>\n\n<p>Diz também que o grupo reconhece o papel essencial da energia na promoção do crescimento econômico e que “ações coercitivas, inclusive as disfarçadas de medidas regulatórias, podem interromper cadeias específicas de produtos agrícolas e alimentos, ameaçando a segurança alimentar”.</p>",
+   "imagem": "dados/imagens/brasil-nao-assina-documento-final-do-g20-divulgado-pela-casa-branca.jpg",
+   "autor": "Iara Balduino - Repórter da Agência Brasil",
+   "data_iso": "2026-12-15T20:02:00-03:00",
+   "editoria": "Internacional",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-nao-assina-documento-final-do-g20-divulgado-pela-casa-branca",
+   "tags": [
+    "G20",
+    "cúpula",
+    "Declaração de Doral"
+   ]
+  },
+  {
+   "id": "aos-93-anos-mestre-paraquedas-lanca-cuba-querida-cancao-guardada-desde-1958",
+   "titulo": "Aos 93 anos, Mestre Paraquedas lança ‘Cuba Querida’, canção guardada desde 1958",
+   "resumo": "Uma canção escrita a partir de uma viagem a Cuba, em 1958, passou mais de seis décadas guardada até ganhar gravação. Aos 93 anos, o compositor porto-alegrense Mestre Paraquedas lança nesta quarta-feira (16) “Cuba Querida”, música de sua...",
+   "corpo_html": "Uma canção escrita a partir de uma viagem a Cuba, em 1958, passou mais de seis décadas guardada até ganhar gravação. Aos 93 anos, o compositor porto-alegrense Mestre Paraquedas lança nesta quarta-feira (16) “Cuba Querida”, música de sua autoria que chega às plataformas digitais com acesso gratuito. A faixa inaugura a parceria do compositor com […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/15/aos-93-anos-mestre-paraquedas-lanca-cuba-querida-cancao-guardada-desde-1958/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-15T22:34:37+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/15/aos-93-anos-mestre-paraquedas-lanca-cuba-querida-cancao-guardada-desde-1958/",
+   "tags": [
+    "Cultura",
+    "2027",
+    "Academia de Samba Puro",
+    "Afro-Sul",
+    "Afro-Sul Odomodê",
+    "álbum Cabeça Aberta e Corpo Fechado"
+   ]
+  },
+  {
+   "id": "estudo-aponta-empobrecimento-de-favelas-do-rio-durante-upps",
+   "titulo": "Estudo aponta empobrecimento de favelas do Rio durante auge das UPPs",
+   "resumo": "Um estudo inédito realizado por uma pesquisadora do Insper revela que as favelas do Rio de Janeiro empobreceram durante o período considerado mais bem-sucedido das Unidades de Polícia Pacificadora (UPPs). A conclusão foi antecipada nesta...",
+   "corpo_html": "<p><strong>Um estudo inédito realizado por uma pesquisadora do Insper revela que as favelas do Rio de Janeiro empobreceram durante o período considerado mais bem-sucedido das Unidades de Polícia Pacificadora (UPPs).</strong></p>\n\n<p>A conclusão foi antecipada nesta terça-feira (15) pelo historiador e especialista na área de direitos humanos Ricardo Balestreri, coordenador do Núcleo de Urbanismo Social e Segurança Pública da instituição, onde o trabalho será apresentado. </p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ministerio-da-seguranca-publica-fica-com-pf-e-prf-abin-vai-para-o-mj\" target=\"_blank\" rel=\"noopener nofollow\">Ministério da Segurança Pública fica com PF e PRF; Abin vai para o MJ.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2025-11/abin-diz-que-projeto-das-upps-resultaram-na-expansao-nacional-do-cv\" target=\"_blank\" rel=\"noopener nofollow\">Abin diz que projeto das UPPs resultou na expansão nacional do CV.</a></li></ul>Ao participar de um curso de capacitação do Ministério da Justiça e Segurança Pública, em Brasília (DF), Balestreri disse que a conclusão do estudo contraria a ideia de que a ação policial, sozinha, é capaz de impulsionar a prosperidade econômica em territórios antes dominados por narcotraficantes ou milícias.</p>\n\n<p>“Não se faz segurança pública só com as polícias”, argumentou o historiador e especialista em segurança pública e direitos humanos.</p>\n\n<p><strong>Ele lembrou que, originalmente, o projeto de ocupação e pacificação territorial do governo fluminense previa não só a instalação de unidades comunitárias de polícia, mas também a implementação de outros serviços públicos em favelas </strong>e outros territórios do Rio de Janeiro desassistidos e dominados pelo crime organizado.</p>\n\n<p>“Olhávamos aquela experiência tão boa e pensávamos: ‘O Rio vai enriquecer e o comércio vai ressurgir mais forte nestes territórios; a atividade econômica nas favelas vai crescer e a vida socioeconômica da população vai melhorar’”, contou Balestreri, relembrando o sucesso das primeiras experiências, entre 2008 e 2014, quando o projeto já era alvo de muitas críticas.</p>\n\n<blockquote>\n<p>“Esta pesquisa demonstra que ocorreu o contrário, que as favelas empobreceram. E o que é pior, que isso ocorreu devido ao impacto da operação para as atividades econômicas formais. O que é contraintuitivo, mas óbvio”, disse.</p>\n</blockquote>\n\n<p>Segundo Balestreri, embora a ação de uma polícia de proximidade tenha reduzido temporariamente os confrontos armados, o golpe nas finanças dos grupos criminosos atingiu também os estabelecimentos comerciais e as atividades autônomas em várias comunidades.</p>\n\n<p>“Entrou lá uma polícia correta, não invasora, que não foi fazer faroeste, e que permaneceu na comunidade por algum tempo. Com isso, a economia do crime, que é sempre opressiva, mas também pujante, foi afetada. Só que este dinheiro do crime também deixou de chegar à economia formal por meio do armazém do bairro, da barbearia, do artesanato e de uma série de atividades lícitas que também os criminosos utilizam”, problematizou o especialista.</p>\n\n<p>“Isso aconteceu porque o Estado não investiu como devia nas UPPs Sociais, oferecendo alternativas”, acrescentou, destacando que o governo estadual falhou em implementar, nos territórios retomados, o chamado \"bloco social\" — ou seja, a prometida UPP Social, que deveria levar saneamento, escolas em tempo integral, regularização de serviços e linhas de crédito popular.</p>\n\nContrapontos\n\n<p>Além de ter comandado a Secretaria Nacional de Segurança Pública (2008-2010) e a <a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2017-02/ex-secretario-nacional-de-seguranca-publica-assume-pasta-em-goias\" target=\"_blank\" rel=\"noopener nofollow\">Secretaria de Segurança Pública de Goiás</a> entre 2017 e 2018, Balestreri chefiou a Secretaria de Articulação da Cidadania do Pará, onde, em 2019, idealizou e ajudou a estruturar programas como o Territórios pela Paz (TerPaz) e o Usinas da Paz (UsiPaz) – exemplos de contrapontos às UPPs, segundo ele.</p>\n\n<p>“Aprendemos com os acertos e com os erros do Rio de Janeiro. Criamos um modelo com o qual entramos nos territórios mais conflagrados, com ruas fechadas com barricadas de concreto armado e onde atuavam três dos mais violentos bandidos do planeta. Entramos sem disparar um tiro, sem nenhum morto e sem nenhuma denúncia de violação aos direitos humanos.”</p>\n\n<p>“No dia seguinte [à ação policial], 16 secretarias e órgãos de governo entraram no território. Inclusive o Banco do Pará, fazendo empréstimos populares a juros baixos para as pessoas da comunidade montarem seus negócios”, contou Balestreri, garantindo que, em quatro anos, a ação ajudou a reduzir os crimes violentos nos territórios retomados em 82%.</p>\n\n<p>“Só não digo que todas as Usinas da Paz funcionam muito bem porque, devido ao sucesso, o projeto cresceu muito rapidamente, mas arrisco dizer que, seguramente, ao menos metade delas segue fazendo um bom trabalho de resgate social”, assegurou.</p>\n\n<p><strong>Balestreri também criticou operações policiais pontuais de alta letalidade como as incursões nos complexos da Penha e do Alemão </strong>que, em outubro de 2025, <a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2025-10/acao-no-rio-e-maior-em-15-anos-e-mais-letal\" target=\"_blank\" rel=\"noopener nofollow\">deixaram mais de uma centena de mortos</a> sem impedir que, tempos depois, facções criminosas voltassem a dominar as duas áreas.</p>\n\n<p>“Qual foi o resultado da invasão? Absolutamente nenhum além de mais uma desmoralização do Poder Público. No dia seguinte, o Comando Vermelho já estava de volta. Porque o Estado entrou na pauleira, no tiroteio, mas não entrou para permanecer. Isso não é segurança pública. É espetáculo populista para fazer votos para políticos inescrupulosos que sabem que isto não resolve absolutamente nada”, concluiu Balestreri.</p>",
+   "imagem": "dados/imagens/estudo-aponta-empobrecimento-de-favelas-do-rio-durante-upps.jpg",
+   "autor": "Alex Rodrigues - Repórter da Agência Brasil",
+   "data_iso": "2026-12-15T19:33:00-03:00",
+   "editoria": "Justiça",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/estudo-aponta-empobrecimento-de-favelas-do-rio-durante-upps",
+   "tags": [
+    "UPPs",
+    "crime organizado",
+    "segurança pública",
+    "Insper"
+   ]
+  },
+  {
+   "id": "brasil-chega-quase-3-mil-casos-de-mpox-em-2026",
+   "titulo": "Brasil chega a quase 3 mil casos de mpox em 2026",
+   "resumo": "O Brasil chegou nesta terça-feira (15) a 2.932 casos confirmados de mpox em 2026 e, com os 97 casos prováveis, pode já ter superado os 3 mil. Os dados constam no painel epidemiológico do Ministério da Saúde sobre a doença, que informa...",
+   "corpo_html": "<p>O Brasil chegou nesta terça-feira (15) a 2.932 casos confirmados de mpox em 2026 e, com os 97 casos prováveis, pode já ter superado os 3 mil. Os dados constam no <a href=\"https://www.gov.br/saude/pt-br/composicao/svsa/cnie/painel-mpox\" target=\"_blank\" rel=\"noopener nofollow\">painel epidemiológico do Ministério da Saúde sobre a doença</a>, que informa ainda haver 2.534 casos em investigação.</p>\n\n<p><strong>O número de casos confirmados já é o mais alto desde 2022, quando a doença chegou ao país e somou mais de 10 mil ocorrências, e se aproxima do triplo do contabilizado em 2025, de 1.081</strong>.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-tem-primeira-morte-por-mpox-em-2026\" target=\"_blank\" rel=\"noopener nofollow\">São Paulo tem primeira morte por Mpox em 2026.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-recebe-25-mil-doses-de-vacina-contra-mpox\" target=\"_blank\" rel=\"noopener nofollow\">Ministério da Saúde recebe 25 mil doses de vacina contra mpox.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-de-janeiro-registra-segunda-morte-por-mpox\" target=\"_blank\" rel=\"noopener nofollow\">Rio de Janeiro registra segunda morte por mpox.</a></li></ul>Com as quatro mortes deste ano, a quantidade de óbitos também ultrapassou a do ano passado, quando foram registradas duas vítimas.</p>\n\nCasos no Rio de Janeiro\n\n<p>O estado do Rio de Janeiro concentra três vítimas, e a última delas foi confirmada no último domingo (13), em Magé, na Região Metropolitana do Rio. O primeiro óbito de São Paulo em 2026 foi <a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-tem-primeira-morte-por-mpox-em-2026\" target=\"_blank\" rel=\"noopener nofollow\">confirmado na segunda-feira (14)</a>. </p>\n\n<p> Rio de Janeiro é o segundo estado com o maior número de casos de mpox em 2026, com 861 casos confirmados e prováveis, atrás apenas de São Paulo, com 954. </p>\n\n<p>Há registros da doença em ao menos 30 municípios até o momento, e a capital fluminense tem o maior número de casos confirmados, de 556.</p>\n\n<p>Com 32 casos, o município de Macaé tem, proporcionalmente, a maior taxa de incidência da doença, com 12 diagnósticos a cada 100 mil habitantes.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no WhatsApp</a></p>\n\nVacinação\n\n<p>Segundo a Secretaria Municipal de Saúde do Rio de Janeiro, a campanha de vacinação contra a doença na cidade foi interrompida em novembro por falta de estoque.</p>\n\n<p><a href=\"https://agenciabrasil.ebc.com.br/radioagencia-nacional/saude/audio/2026-12/brasil-recebe-mais-25-mil-doses-de-vacina-contra-mpox\" target=\"_blank\" rel=\"noopener nofollow\">Na última quinta-feira (10), o Ministério da Saúde recebeu 25 mil doses da vacina</a>, que serão distribuídas no Sistema Único de Saúde (SUS). A expectativa é direcionar a maior parte da oferta para grupos prioritários.</p>\n\n<p>A mpox é uma doença infecciosa e transmissível causada pelo vírus MPXV. Segundo o Ministério da Saúde, os principais sintomas são lesões na pele, linfonodos inchados (ínguas), febre, dor de cabeça, dores no corpo, calafrio e fraqueza. </p>\n\n<p>Grupos com maior risco de complicações são pessoas imunossuprimidas ou vivendo com HIV, gestantes, transplantados, pacientes oncológicos, crianças e idosos. </p>\n\n<p>A principal medida de prevenção é evitar contato direto com pessoas infectadas, especialmente com lesões. Além disso, manter a higiene pessoal, não compartilhar objetos pessoais e desinfetar superfícies são cuidados essenciais.</p><!-- scald=432757:cheio_8colunas -->\n            \n        \n    <!-- END scald=432757 -->\n<strong>Arte: Ministério da Saúde</strong><!--END copyright=432757-->\n\n<p><em>*Estagiária sob supervisão da jornalista Mariana Tokarnia.</em> </p>",
+   "imagem": "dados/imagens/brasil-chega-quase-3-mil-casos-de-mpox-em-2026.jpg",
+   "autor": "Ana Beatriz Oliveira*",
+   "data_iso": "2026-12-15T19:29:00-03:00",
+   "editoria": "Saúde",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-chega-quase-3-mil-casos-de-mpox-em-2026",
+   "tags": [
+    "mpox",
+    "Sistema Único de Saúde",
+    "SUS",
+    "Vacinação",
+    "Ministério da Saúde"
+   ]
+  },
+  {
+   "id": "bolsa-volta-cair-e-fecha-no-menor-nivel-desde-janeiro",
+   "titulo": "Bolsa volta a cair e fecha no menor nível desde janeiro",
+   "resumo": "A bolsa de valores fechou esta terça-feira (15) em queda, abaixo dos 163 mil pontos, e renovou a menor cotação de encerramento desde janeiro. O índice foi pressionado principalmente pelas ações de petroleiras e de bancos e pelo mercado...",
+   "corpo_html": "<p><strong>A bolsa de valores fechou esta terça-feira (15) em queda, abaixo dos 163 mil pontos, e renovou a menor cotação de encerramento desde janeiro. O índice foi pressionado principalmente pelas ações de petroleiras e de bancos e pelo mercado externo.</strong></p>\n\n<p>No câmbio, o dólar chegou a superar R$ 5,80, mas perdeu força e terminou praticamente estável, perto de R$ 5,77. O petróleo caiu diante das perspectivas de excesso de oferta global em 2027.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-040-e-fecha-r-577-com-pressao-externa\" target=\"_blank\" rel=\"noopener nofollow\">Dólar sobe 0,40% e fecha a R$ 5,77 com pressão externa.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-575-nesta-sexta-feira-mas-sobe-074-na-semana\" target=\"_blank\" rel=\"noopener nofollow\">Dólar cai para R$ 5,75 nesta sexta-feira, mas sobe 0,74% na semana.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-171-e-fecha-proximo-de-r-580-em-dia-de-aversao-ao-risco\" target=\"_blank\" rel=\"noopener nofollow\">Dólar sobe 1,71% e fecha próximo de R$ 5,80 em dia de aversão ao risco.</a></li></ul><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no WhatsApp</a></p>\n\nPrincipais números\n\n<ul>\n\t<li>Ibovespa: 162.465,66 pontos (-0,66%);</li>\n\t<li>Dólar à vista: R$ 5,7730 (-0,01%);</li>\n\t<li>Dow Jones: 47.713,51 pontos (-1,62%);</li>\n\t<li>S&amp;P 500: 6.893,46 pontos (-1,30%);</li>\n\t<li>Nasdaq: 23.106,43 pontos (-0,87%);</li>\n\t<li>Petróleo WTI: US$ 76,08 (-1,86%);</li>\n\t<li>Petróleo Brent: US$ 83,17 (-1,90%).</li>\n</ul>\n\nIbovespa em queda\n\n<p>Principal índice da B3, o Ibovespa recuou 0,66%, aos 162.465,66 pontos. Com o resultado, renovou a mínima de fechamento desde meados de janeiro.</p>\n\n<p><strong>Durante o pregão, o indicador chegou a 164.703,35 pontos na máxima. O volume financeiro somava R$ 24,6 bilhões antes dos ajustes finais.</strong></p>\n\n<p>As ações de maior peso, especialmente de petroleiras e de bancos, pressionaram o índice. O mercado brasileiro também permaneceu cauteloso, com menor disposição dos investidores para assumir riscos.</p>\n\n<p>No cenário doméstico, a ata da última reunião do Comitê de Política Monetária (Copom) destacou o enfraquecimento da atividade econômica, mas voltou a apontar a desancoragem das expectativas de inflação como motivo para manter uma postura cautelosa.</p>\n\nBolsas de NY recuam\n\n<p><strong>Os principais índices de Wall Street fecharam em baixa, próximos das mínimas da sessão. O Dow Jones (das empresas industriais) perdeu quase 800 pontos e recuou 1,62%. O S&amp;P 500 (das 500 maiores empresas) caiu 1,3%. O Nasdaq (das empresas de tecnologia) teve baixa de 0,87%.</strong></p>\n\n<p>No Dow Jones, 28 das 30 ações encerraram o pregão em queda. O índice também apagou os ganhos acumulados no ano, em meio às preocupações com a atividade econômica dos Estados Unidos.</p>\n\nCâmbio fica estável\n\n<p><strong>O dólar à vista encerrou o dia praticamente estável, com leve queda de 0,01%, cotado a R$ 5,773.</strong> No início da sessão, porém, a moeda norte-americana superou R$ 5,80 e atingiu a máxima de R$ 5,811, com alta de 0,65%, por volta das 11h10.</p>\n\n<p>A divisa perdeu força ao longo do pregão e zerou os ganhos. No acumulado do ano, registra valorização de 5,17%.</p>\n\n<p>No exterior, o índice do dólar, que mede o desempenho da moeda diante de uma cesta de seis divisas, caía 0,17%, aos 105,730 pontos, às 17h06.</p>\n\n<p>A ata do Copom destacou que o ambiente de expectativas de inflação desancoradas exige uma política monetária restritiva por mais tempo. Na semana anterior, o Banco Central havia mantido a Selic em 13,75% ao ano, sem indicar os próximos passos.</p>\n\nPetróleo recua\n\n<p>Os contratos futuros do petróleo fecharam em queda, pressionados pelas expectativas de que a oferta global supere a demanda em 2027.</p>\n\n<p>Referência para as negociações internacionais, o barril do tipo Brent para fevereiro recuou 1,9%, para US$ 83,17.</p>\n\n<p>O petróleo do tipo WTI para janeiro, referência nos Estados Unidos, caiu 1,86%, a 76,08 o barril.</p>\n\n<p>A Agência Internacional de Energia (AIE) projeta excedente de oferta no próximo ano. A possibilidade de recomposição dos estoques comerciais e estratégicos, porém, pode absorver parte desse volume adicional.</p>\n\n<p>O mercado também acompanhou os riscos geopolíticos no Oriente Médio, incluindo ataques a embarcações no entorno do Estreito de Ormuz e novas ameaças à Arábia Saudita.</p>\n\n<p><em>* Com informações da Reuters</em></p>",
+   "imagem": "dados/imagens/bolsa-volta-cair-e-fecha-no-menor-nivel-desde-janeiro.jpg",
+   "autor": "Wellton Máximo – Repórter da Agência Brasil*",
+   "data_iso": "2026-12-15T19:28:00-03:00",
+   "editoria": "Economia",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bolsa-volta-cair-e-fecha-no-menor-nivel-desde-janeiro",
+   "tags": [
+    "Bolsa de Valores",
+    "dólar",
+    "pregão"
+   ]
+  },
+  {
+   "id": "com-carmem-lucia-favor-votacao-da-dosimemtria-fica-7-0-no-stf",
+   "titulo": "Com Cármem Lúcia a favor, votação da Dosimetria fica 7 a 0 no STF",
+   "resumo": "A ministra Cármen Lúcia, do Supremo Tribunal Federal (STF), acompanhou a maioria da Corte e votou pela constitucionalidade da Lei da Dosimetria (Lei 15.402/2026). O voto da ministra foi depositado nesta terça-feira (15), no plenário...",
+   "corpo_html": "<p><strong>A ministra Cármen Lúcia, do Supremo Tribunal Federal (STF), acompanhou a maioria da Corte e votou pela constitucionalidade da <a href=\"https://agenciabrasil.ebc.com.br/tags/lei-da-dosimetria\" target=\"_blank\" rel=\"noopener nofollow\">Lei da Dosimetria</a> (Lei 15.402/2026)</strong>. O voto da ministra foi depositado nesta terça-feira (15), no plenário virtual, deixando o placar em sete votos a zero pela validade da legislação.</p>\n\n<p>O STF formou, no domingo (6), a maioria a favor da Lei da Dosimetria. A norma deve beneficiar os condenados pela trama golpista ligada aos atos de <a href=\"https://agenciabrasil.ebc.com.br/tags/8-de-janeiro\" target=\"_blank\" rel=\"noopener nofollow\">8 de janeiro de 2023</a>, incluindo o ex-presidente <a href=\"https://agenciabrasil.ebc.com.br/tags/jair-bolsonaro\" target=\"_blank\" rel=\"noopener nofollow\">Jair Bolsonaro</a>.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/justica-mantem-prisao-de-assaltantes-de-mosteiro-no-rio\" target=\"_blank\" rel=\"noopener nofollow\">Justiça mantém prisão de assaltantes de mosteiro no Rio.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/trf-3-condena-grupo-que-usou-nome-de-passageiras-para-despachar-drogas\" target=\"_blank\" rel=\"noopener nofollow\">TRF-3 condena grupo que usou nome de passageiras para despachar drogas.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/maioria-do-stf-mantem-para-amanha-inicio-da-escala-5x2\" target=\"_blank\" rel=\"noopener nofollow\">Maioria do STF mantém para amanhã início da escala 5x2 .</a></li></ul>A sessão no plenário virtual começou na sexta-feira (4), com o julgamento das <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-vota-favor-da-lei-da-dosimetria-e-placar-esta-4-0-no-stf\" target=\"_blank\" rel=\"noopener nofollow\">ações que questionam a lei</a>, apresentadas pelas federações PSOL-Rede e PT-PV-PCdoB, pelo PDT e pela Associação Brasileira de Imprensa (ABI).</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no WhatsApp</a></p>\n\n<p>A maioria foi formada após o voto do ministro Flávio Dino, que acompanhou, com ressalvas, o voto do relator, ministro Alexandre de Moraes. Os ministros Dias Toffoli, Gilmar Mendes, Cristiano Zanin e Nunes Marques também votaram pela constitucionalidade da lei, seguindo Moraes.</p>\n\n<p>A <a href=\"https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15402.htm\" target=\"_blank\" rel=\"noopener nofollow\">Lei da Dosimetria</a> foi <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-05/dosimetria-alcolumbre-promulga-lei-que-beneficia-condenados-pelo-81\" target=\"_blank\" rel=\"noopener nofollow\">promulgada em maio</a> de 2026, após o Congresso Nacional <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-01/lula-veta-integralmente-pl-da-dosimetria\" target=\"_blank\" rel=\"noopener nofollow\">derrubar o veto integral</a> do presidente Luiz Inácio Lula da Silva ao projeto.</p>\n\n<p><strong>A nova norma alterou a Lei de Execução Penal e o Código Penal e proíbe a aplicação cumulativa de penas por crimes de golpe de Estado e abolição violenta do Estado Democrático de Direito quando praticadas no mesmo contexto. Além disso, estabelece condições mais favoráveis de progressão de regime para condenados por crimes contra a democracia.</strong></p>\n\n<p>Os partidos e a associação que ingressaram no STF contra a lei alegaram irregularidades no processo legislativo, assim como “inconstitucionalidade material” da regra, por ela enfraquecer a proteção ao Estado Democrático de Direito ao relativizar atos de ruptura democrática.</p>\n\n<p>Eles ainda argumentaram que a alteração retroativa dos critérios de dosimetria e de progressão de regime foi usada como um instrumento indireto para anistiar ou esvaziar a punição dos responsáveis pelos atos de<a href=\"https://agenciabrasil.ebc.com.br/tags/8-de-janeiro\" target=\"_blank\" rel=\"noopener nofollow\"> 8 de janeiro de 2023</a> e pela tentativa de golpe de Estado.</p>\n\nVoto\n\n<p>No voto, Cármem Lúcia afastou, inicialmente, os pedidos de vícios formais na tramitação da matéria no Congresso Nacional, por considerar matéria <em>corporis</em>, ou seja, de competência do Legislativo, e também os pedidos de vícios materiais, que envolveriam conflitos com o que determina a Constituição.</p>\n\n<p><strong>A ministra disse que as alterações introduzidas pela lei não suprimem do julgador o exame, na dosimetria da pena, da gravidade e da reprovabilidade da conduta praticada pelo agente, de acordo com as circunstâncias do caso concreto.</strong></p>\n\n<p>“É dever do julgador individualizar a pena, em cada caso, nos termos constitucionalmente estabelecidos, com a motivação, em cada qual, da observância e decisão judicial da fixação dos parâmetros legais para o apenamento. O princípio da legalidade penal impõe ao legislador estabelecer os contornos legais em observância aos quais se exerce a função judicante de individualização da pena”, afirmou.</p>\n\n<p><strong>Cámem Lúcia considerou ainda que a norma não altera as regras gerais de aplicação da pena previstas no Código Penal, que tratam da progressão de regime prisional “no qual se fixa a margem de discrição judicial para observância, em cada caso, de dois critérios cumulativos: tempo de cumprimento de pena no regime anterior e apresentação, pelo apenado, de mérito indicativo da adequação jurídica da mudança de regime”.</strong></p>\n\n<p>Em relação ao debate sobre a diminuição da pena, a ministra afirmou que ao prever a diminuição da pena de um terço a dois terços, a lei fixou apenas os limites mínimo e máximo e que cabe ao magistrado escolha da fração adequada.</p>\n\n<p>Cármem Lúcia destacou que essa escolha deve considerar, entre outros elementos, a intensidade da participação do agente nos atos da multidão, sua proximidade com os núcleos de execução mais graves, a extensão dos danos para os quais concorreu e o grau de adesão consciente ao propósito antidemocrático.</p>\n\n<blockquote>\n<p>“Assim, a redução máxima ficará reservada às hipóteses de participação efetivamente periférica, e a mínima, às condutas que, embora diluídas no contexto coletivo, revelem maior protagonismo do sujeito”, disse.</p>\n</blockquote>\n\n<p>“Em um segundo plano, a incidência da causa de diminuição condiciona-se à circunstância de que o agente não tenha praticado ato de financiamento nem exercido papel de liderança. São elementos normativos cuja verificação depende de valoração judicial dos fatos”, continuou.</p>\n\n<p>Já em relação a argumentação de que a lei seria uma espécie de anistia para quem foi condenado pelos atos golpistas,<strong> a ministra julgou que a legislação manteve os tipos penais “hígidos” e que “as penas cominadas em abstrato não foram reduzidas”.</strong></p>\n\n<p>A ministra apontou ainda que as condenações criminais por crimes contra o Estado Democrático de Direito subsistem integralmente com todos os efeitos, penais e extrapenais e que, em sua análise, a legislação não tratou de anistia, de forma direta ou sub-reptícia.</p>\n\n<p>“A Lei 15.402/2026 não aboliu crimes, não extinguiu a punibilidade e não reduziu, por ato próprio, penas concretamente aplicadas. Estabeleceu critérios gerais e abstratos de progressão de regime, de remição, de concurso de crimes e de dosimetria, realçando-se que eventuais repercussões dos critérios legais sobre situações concretas dependerão de exame e conclusão judicial, verificado cada caso”, disse.</p>",
+   "imagem": "dados/imagens/com-carmem-lucia-favor-votacao-da-dosimemtria-fica-7-0-no-stf.jpg",
+   "autor": "Luciano Nascimento - Repórter da Agência Brasil",
+   "data_iso": "2026-12-15T19:19:00-03:00",
+   "editoria": "Justiça",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/com-carmem-lucia-favor-votacao-da-dosimemtria-fica-7-0-no-stf",
+   "tags": [
+    "Cármen Lúcia",
+    "stf",
+    "Lei da Dosimetria"
+   ]
+  },
+  {
+   "id": "inter-contrata-tecnico-jair-ventura-para-campanha-na-serie-b-de-2027",
+   "titulo": "Inter contrata técnico Jair Ventura para campanha na Série B de 2027",
+   "resumo": "O Internacional anunciou nesta terça-feira (15) a contratação do técnico carioca Jair Ventura para comandar o time masculino ano que vem na Série B, com o objetivo de reconduzir o clube à elite do futebol brasileiro. As negociações foram...",
+   "corpo_html": "<p>O Internacional anunciou nesta terça-feira (15) a contratação do técnico carioca Jair Ventura para comandar o time masculino ano que vem na Série B, com o objetivo de reconduzir o clube à elite do futebol brasileiro. As negociações foram abertas pelo presidente recém-eleito Roberto Melo e concluídas pelo vice Alexandre Chaves Barcellos, em viagem ao Rio de Janeiro. O vínculo de Ventura com o Colorado vai até o final de 2027.</p>\n\n<p>Em 2023, o treinador foi o responsável por devolver o Atlético Goianiense à Série A do Brasileirão. Em quase cinco meses de trabalho, o Dragão ascendeu da 17ª para a quarta posição na classificação geral. Já em 2025, Ventura também liderou o Avaí na busca pelo acesso à Série A, mas deixou a equipe no meio do ano para comandar o Vitória.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/mamelodi-sundowns-encara-psg-na-quarta-em-busca-de-titulo-inedito\" target=\"_blank\" rel=\"noopener nofollow\">Mamelodi Sundowns encara PSG na quarta em busca de título inédito .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/calderano-encerra-2026-com-titulo-inedito-para-o-pais-no-wtt-finals\" target=\"_blank\" rel=\"noopener nofollow\">Calderano encerra 2026 com título inédito para o país no WTT Finals.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/lucas-pinheiro-fatura-dobradinha-nos-alpes-franceses-no-fim-de-semana\" target=\"_blank\" rel=\"noopener nofollow\">Lucas Pinheiro fatura dobradinha nos Alpes Franceses no fim de semana.</a></li></ul><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no WhatsApp</a></p>\n\n<blockquote>\n\n \n\n \n\n \n\n<a href=\"https://www.instagram.com/p/Dg-rUuZxbBq/?utm_source=ig_embed&amp;amp;utm_campaign=loading\" target=\"_blank\" rel=\"noopener nofollow\"></a>\n\n<a href=\"https://www.instagram.com/p/Dg-rUuZxbBq/?utm_source=ig_embed&amp;amp;utm_campaign=loading\" target=\"_blank\" rel=\"noopener nofollow\">Ver esse post no Instagram</a>\n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n<p><a href=\"https://www.instagram.com/p/Dg-rUuZxbBq/?utm_source=ig_embed&amp;amp;utm_campaign=loading\" target=\"_blank\" rel=\"noopener nofollow\">Um post compartilhado por Sport Club Internacional (@scinternacional)</a></p>\n\n</blockquote>\n\n<p>O treinador de 47 anos chega ao Inter após ter comandado o Vitória de setembro de 2025 a novembro passado. No ano passado ele evitou o rebaixamento do time baiano para a Série B. Nesta temporada faturou a Copa do Nordeste e levou a equipe até às quartas da Copa do Brasil, tendo eliminado Flamengo e Athletico-PR pelo caminho. Ventura foi demitido no início de novembro, após queda no rendimento do time no segundo semestre. Na ocasião, o Vitória ocupava o 14º lugar na tabela, com 38 pontos, e estava a apenas dois pontos de entrar na zona de rebaixamento (ZR).</p>\n\n<p>Além de Jair Ventura, também farão parte da comissão técnica do Colorado o auxiliar Emílio Faro e o analista de desempenho Antônio Macedo.</p>\n\n<p>Graduado em Educação Física, Ventura iniciou a carreira de técnico em 2026 no Botafogo e, de cara, classificou o clube carioca para a Libertadores do ano seguinte.  O treinador também teve passagens pelo Santos e Corinthians (ambos em 2018). Sport (2020), Chapecoense (2021), Juventude (2021 e 2024), Goiás (2022 e 2025) e Avaí (2025).</p>",
+   "imagem": "dados/imagens/inter-contrata-tecnico-jair-ventura-para-campanha-na-serie-b-de-2027.jpg",
+   "autor": "Agência Brasil",
+   "data_iso": "2026-12-15T19:12:00-03:00",
+   "editoria": "Esporte",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/inter-contrata-tecnico-jair-ventura-para-campanha-na-serie-b-de-2027",
+   "tags": [
+    "Esportes",
+    "jair ventura",
+    "técnico",
+    "internacional",
+    "Série B",
+    "acesso"
+   ]
+  },
+  {
+   "id": "alianca-entre-canada-brasil-e-mexico-e-o-fato-mais-relevante-dessa-cupula-do-g20-afirma-in",
+   "titulo": "Aliança entre Canadá, Brasil e México é o fato mais relevante dessa cúpula do G20, afirma internacionalista",
+   "resumo": "A Cúpula do G20 terminou nesta terça-feira (15), em Miami, Flórida (EUA) com uma declaração conjunta sem a assinatura do Brasil, evidenciando as divergências entre o governo Lula e o presidente dos Estados Unidos, Donald Trump. Um dos...",
+   "corpo_html": "A Cúpula do G20 terminou nesta terça-feira (15), em Miami, Flórida (EUA) com uma declaração conjunta sem a assinatura do Brasil, evidenciando as divergências entre o governo Lula e o presidente dos Estados Unidos, Donald Trump. Um dos principais pontos de discordância se dá com relação à transição energética. O outro ponto de conflito, que […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/15/alianca-entre-canada-brasil-e-mexico-e-o-fato-mais-relevante-dessa-cupula-do-g20-afirma-internacionalista/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Lucas Krupacz",
+   "data_iso": "2026-12-15T22:03:02+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/15/alianca-entre-canada-brasil-e-mexico-e-o-fato-mais-relevante-dessa-cupula-do-g20-afirma-internacionalista/",
+   "tags": [
+    "Internacional",
+    "acordos comerciais",
+    "américa",
+    "brasil",
+    "canadá",
+    "conexão bdf"
+   ]
+  },
   {
    "id": "tempo-medio-de-espera-do-inss-cai-para-21-dias-em-dezembro",
    "titulo": "Tempo médio de espera do INSS cai para 21 dias em dezembro",
@@ -179,21 +573,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "professores-do-df-convocam-ato-contra-mudancas-nas-matrizes-curriculares",
-   "titulo": "Professores do DF convocam ato contra mudanças nas matrizes curriculares",
-   "resumo": "Professoras, professores e orientadores educacionais do Distrito Federal voltam a se mobilizar contra as mudanças nas matrizes curriculares da rede pública de ensino. O Sindicato dos Professores do DF (Sinpro-DF) convocou a categoria para...",
-   "corpo_html": "Professoras, professores e orientadores educacionais do Distrito Federal voltam a se mobilizar contra as mudanças nas matrizes curriculares da rede pública de ensino. O Sindicato dos Professores do DF (Sinpro-DF) convocou a categoria para um ato nesta quinta-feira (17), às 13h, no Shopping ID, em Brasília, onde será realizada uma reunião do Conselho de Educação […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/15/professores-do-df-convocam-ato-contra-mudancas-nas-matrizes-curriculares/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Ana Gonçalves",
-   "data_iso": "2026-12-15T20:58:54+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/15/professores-do-df-convocam-ato-contra-mudancas-nas-matrizes-curriculares/",
-   "tags": [
-    "Lutas"
-   ]
-  },
-  {
    "id": "saude-de-atingidos-por-crime-da-samarco-sera-monitorada-por-15-anos",
    "titulo": "Saúde de atingidos por crime da Samarco será monitorada por 15 anos",
    "resumo": "\"A gente vive com a poeira, com os adoecimentos mentais.\" O desabafo é de Andreia Mendes, do município de Barra Longa, em Minas Gerais, a única cidade da Bacia do Rio Doce que teve o centro urbano atingido diretamente pela lama liberada no...",
@@ -213,26 +592,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "marina-silva-cacique-raoni-deixa-legado-que-transborda-para-alem-da-causa-indigena",
-   "titulo": "Marina Silva: ‘Cacique Raoni deixa legado que transborda para além da causa indígena’",
-   "resumo": "Marina Silva conta que líder indígena era contumaz defensor do que ele chamava de \"infraestrutura natural do planeta\" Fonte",
-   "corpo_html": "Marina Silva conta que líder indígena era contumaz defensor do que ele chamava de \"infraestrutura natural do planeta\"\n<p><a href=\"https://www.brasildefato.com.br/2026/12/15/marina-silva-cacique-raoni-deixa-legado-que-transborda-para-alem-da-causa-indigena/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Lucas Krupacz",
-   "data_iso": "2026-12-15T20:52:08+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/15/marina-silva-cacique-raoni-deixa-legado-que-transborda-para-alem-da-causa-indigena/",
-   "tags": [
-    "Rádio Brasil de Fato",
-    "amazônia",
-    "Amazônia Legal",
-    "cacique raoni",
-    "chico mendes",
-    "conservação da natureza"
-   ]
-  },
-  {
    "id": "feito-pipa-fica-fora-da-lista-de-pre-selecionados-ao-oscar-2027",
    "titulo": "Feito Pipa fica fora da lista de pré-selecionados ao Oscar 2027",
    "resumo": "O filme brasileiro Feito Pipa ficou fora da lista de pré-selecionados na categoria de Melhor Filme Internacional no Oscar 2027. A lista traz a pré-seleção do brasileiro Adolpho Veloso, diretor de fotografia de Rainha ao Mar, ao prêmio de...",
@@ -247,101 +606,6 @@ window.GM_DADOS = {
     "Oscar 2027",
     "Feito Pipa",
     "Cinema Nacional"
-   ]
-  },
-  {
-   "id": "sindicato-denuncia-espera-de-12-horas-em-delegacia-da-mulher-da-policia-civil-em-mg",
-   "titulo": "Sindicato denuncia espera de 12 horas em Delegacia da Mulher da Polícia Civil em MG",
-   "resumo": "Mulheres que procuraram o plantão da Delegacia Especializada de Atendimento à Mulher, em Minas Gerais, para registrar denúncias de violência doméstica enfrentaram cerca de 12 horas de espera. A demora, registrada no dia 30 de novembro,...",
-   "corpo_html": "Mulheres que procuraram o plantão da Delegacia Especializada de Atendimento à Mulher, em Minas Gerais, para registrar denúncias de violência doméstica enfrentaram cerca de 12 horas de espera.  A demora, registrada no dia 30 de novembro, acompanhada de filas, viaturas acumuladas e falta de estrutura para receber as vítimas, expôs problemas no funcionamento da Polícia […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/15/sindicato-denuncia-espera-de-12-horas-em-delegacia-da-mulher-da-policia-civil-em-mg/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Lucas Wilker",
-   "data_iso": "2026-12-15T20:42:10+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/15/sindicato-denuncia-espera-de-12-horas-em-delegacia-da-mulher-da-policia-civil-em-mg/",
-   "tags": [
-    "Segurança Pública"
-   ]
-  },
-  {
-   "id": "no-fim-do-g20-lula-critica-omissao-a-crise-climatica-e-volta-a-pedir-a-paz",
-   "titulo": "No fim do G20, Lula critica omissão à crise climática e volta a pedir a paz",
-   "resumo": "O presidente Luiz Inácio Lula da Silva (PT) criticou, nesta terça-feira (15), a ausência das mudanças climáticas na agenda da cúpula do G20, em Miami, nos Estados Unidos. No segundo dia do encontro das maiores economias do mundo, o...",
-   "corpo_html": "O presidente Luiz Inácio Lula da Silva (PT) criticou, nesta terça-feira (15), a ausência das mudanças climáticas na agenda da cúpula do G20, em Miami, nos Estados Unidos. No segundo dia do encontro das maiores economias do mundo, o brasileiro também cobrou o fim das guerras envolvendo o Irã e a Rússia e defendeu a […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/15/no-fim-do-g20-lula-critica-omissao-a-crise-climatica-e-volta-a-pedir-a-paz/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Pietra Alcântara",
-   "data_iso": "2026-12-15T20:41:03+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/15/no-fim-do-g20-lula-critica-omissao-a-crise-climatica-e-volta-a-pedir-a-paz/",
-   "tags": [
-    "Internacional",
-    "crise climática",
-    "g20",
-    "governança global",
-    "inteligência artificial",
-    "lula"
-   ]
-  },
-  {
-   "id": "de-direitos-humanos-a-agroecologia-brasil-de-fato-rs-ganha-reconhecimento-jornalistico-em-",
-   "titulo": "De direitos humanos à agroecologia, Brasil de Fato RS ganha reconhecimento jornalístico em 2026",
-   "resumo": "Veículo conquistou primeiro lugar no Prêmio ADPERGS, com reportagem sobre pessoas idosas atingidas pelas enchentes, e recebeu o Prêmio Folha Verde pela cobertura do mundo rural; reconhecimentos se somam a outras premiações ao longo do ano...",
-   "corpo_html": "Veículo conquistou primeiro lugar no Prêmio ADPERGS, com reportagem sobre pessoas idosas atingidas pelas enchentes, e recebeu o Prêmio Folha Verde pela cobertura do mundo rural; reconhecimentos se somam a outras premiações ao longo do ano\n<p><a href=\"https://www.brasildefato.com.br/2026/12/15/de-direitos-humanos-a-agroecologia-brasil-de-fato-rs-ganha-reconhecimento-jornalistico-em-2026/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-15T20:36:51+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/15/de-direitos-humanos-a-agroecologia-brasil-de-fato-rs-ganha-reconhecimento-jornalistico-em-2026/",
-   "tags": [
-    "Direitos Humanos",
-    "agricultura familiar",
-    "agricultura familiar no rs",
-    "agroecologia",
-    "Agroecologia no RS",
-    "alternativas ao modelo convencional"
-   ]
-  },
-  {
-   "id": "no-g20-chanceler-da-russia-diz-que-europa-engana-suas-populacoes-sobre-guerra-na-ucrania",
-   "titulo": "Chanceler da Rússia diz que Europa engana suas populações sobre guerra na Ucrânia",
-   "resumo": "No G20, chanceler da Rússia diz que Europa engana suas populações sobre guerra na Ucrânia Fonte",
-   "corpo_html": "No G20, chanceler da Rússia diz que Europa engana suas populações sobre guerra na Ucrânia \n<p><a href=\"https://www.brasildefato.com.br/2026/12/15/no-g20-chanceler-da-russia-diz-que-europa-engana-suas-populacoes-sobre-guerra-na-ucrania/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Serguei Monin",
-   "data_iso": "2026-12-15T20:31:14+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/15/no-g20-chanceler-da-russia-diz-que-europa-engana-suas-populacoes-sobre-guerra-na-ucrania/",
-   "tags": [
-    "Internacional",
-    "Acordos de Minsk",
-    "análise do conflito",
-    "argumentos de Moscou",
-    "chanceler alemão",
-    "chanceler alemão Friedrich Merz"
-   ]
-  },
-  {
-   "id": "stf-acerta-em-votar-pela-constitucionalidade-da-dosimetria-erro-historico-foi-do-congresso",
-   "titulo": "STF acerta em votar pela constitucionalidade da dosimetria; erro histórico foi do Congresso, afirma advogado",
-   "resumo": "Termina nesta terça-feira (15) o prazo para que os ministros do Supremo Tribunal Federal (STF) se manifestem a respeito da constitucionalidade da Lei da Dosimetria, que pode reduzir as penas dos condenados pela tentativa de golpe de 8 de...",
-   "corpo_html": "Termina nesta terça-feira (15) o prazo para que os ministros do Supremo Tribunal Federal (STF) se manifestem a respeito da constitucionalidade da Lei da Dosimetria, que pode reduzir as penas dos condenados pela tentativa de golpe de 8 de janeiro de 2023, incluindo o ex-presidente Jair Bolsonaro (PL). Até agora, o STF já formou maioria, […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/15/stf-acerta-em-votar-pela-constitucionalidade-da-dosimetria-erro-historico-foi-do-congresso-afirma-advogado/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Lucas Krupacz",
-   "data_iso": "2026-12-15T20:30:49+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/15/stf-acerta-em-votar-pela-constitucionalidade-da-dosimetria-erro-historico-foi-do-congresso-afirma-advogado/",
-   "tags": [
-    "Rádio Brasil de Fato",
-    "40 horas semanais",
-    "42 horas semanais",
-    "8 de janeiro",
-    "advogado Olavo Hamilton",
-    "Alex Poatan"
    ]
   },
   {
@@ -376,41 +640,6 @@ window.GM_DADOS = {
    "tags": [
     "G20",
     "crise climática"
-   ]
-  },
-  {
-   "id": "sem-recursos-de-editais-trabalhadores-da-cultura-do-df-organizam-ato-nesta-quarta-16",
-   "titulo": "Sem recursos de editais, trabalhadores da cultura do DF organizam ato nesta quarta (16)",
-   "resumo": "Artistas, produtores e trabalhadores da cultura do Distrito Federal realizam, nesta quarta-feira (16), uma mobilização para cobrar do Governo do Distrito Federal (GDF) a liberação de recursos destinados ao setor. Com concentração às 10h e...",
-   "corpo_html": "Artistas, produtores e trabalhadores da cultura do Distrito Federal realizam, nesta quarta-feira (16), uma mobilização para cobrar do Governo do Distrito Federal (GDF) a liberação de recursos destinados ao setor. Com concentração às 10h e ato previsto para as 11h, a manifestação será realizada em frente à Secretaria de Economia, no Anexo do Palácio do […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/15/sem-recursos-de-editais-trabalhadores-da-cultura-do-df-organizam-ato-nesta-quarta-16/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Ana Gonçalves",
-   "data_iso": "2026-12-15T20:10:00+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/15/sem-recursos-de-editais-trabalhadores-da-cultura-do-df-organizam-ato-nesta-quarta-16/",
-   "tags": [
-    "Cultura"
-   ]
-  },
-  {
-   "id": "governo-cubano-acusa-colombia-de-subordinacao-aos-eua-apos-de-la-espriella-romper-relacoes",
-   "titulo": "Governo cubano acusa Colômbia de subordinação aos EUA após De la Espriella romper relações com Cuba",
-   "resumo": "Havana condena a decisão e afirma que o rompimento não impedirá Cuba de seguir lutando pela paz na região Fonte",
-   "corpo_html": "Havana condena a decisão e afirma que o rompimento não impedirá Cuba de seguir lutando pela paz na região\n<p><a href=\"https://www.brasildefato.com.br/2026/12/15/governo-cubano-acusa-colombia-de-subordinacao-aos-eua-apos-de-la-espriella-romper-relacoes-com-cuba/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Gabriel Vera Lopes",
-   "data_iso": "2026-12-15T20:09:29+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/15/governo-cubano-acusa-colombia-de-subordinacao-aos-eua-apos-de-la-espriella-romper-relacoes-com-cuba/",
-   "tags": [
-    "Internacional",
-    "Abelardo De la Espriella",
-    "américa latina",
-    "amizade internacional",
-    "bloqueio econômico",
-    "Bogotá"
    ]
   },
   {
@@ -884,84 +1113,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "1855178",
-   "titulo": "Fórum de Governança da Internet aborda rápido avanço da IA",
-   "resumo": "Encontro em Nairobi reúne mais de 11 mil participantes; na abertura, secretário-geral da ONU disse que nenhum governo ou empresa consegue governar a rede digital global sozinho.",
-   "corpo_html": "Encontro em Nairobi reúne mais de 11 mil participantes; na abertura, secretário-geral da ONU disse que nenhum governo ou empresa consegue governar a rede digital global sozinho.",
-   "imagem": "dados/imagens/1855178.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-15T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855178",
-   "tags": []
-  },
-  {
-   "id": "1855173",
-   "titulo": "Regime russo em escolas da Ucrânia foi crime contra humanidade, diz Comissão",
-   "resumo": "Segundo especialistas em direitos humanos, autoridades teriam praticado perseguição ao impor seu sistema pedagógico e uma educação patriótico-militar nas áreas ucranianas.",
-   "corpo_html": "Segundo especialistas em direitos humanos, autoridades teriam praticado perseguição ao impor seu sistema pedagógico e uma educação patriótico-militar nas áreas ucranianas.",
-   "imagem": "dados/imagens/1855173.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-15T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855173",
-   "tags": []
-  },
-  {
-   "id": "1855170",
-   "titulo": "Timor-Leste na linha de frente contra o El Niño no Sudeste Asiático",
-   "resumo": "Fenômeno climático já ameaça colheitas de 2027; rios secam e safras de milho e arroz estão em risco; famílias chegam a caminhar 3km por água potável; FAO adverte que se deve agir antes do agravamento da crise para salvar vidas e lavouras.",
-   "corpo_html": "Fenômeno climático já ameaça colheitas de 2027; rios secam e safras de milho e arroz estão em risco; famílias chegam a caminhar 3km por água potável; FAO adverte que se deve agir antes do agravamento da crise para salvar vidas e lavouras.",
-   "imagem": "dados/imagens/1855170.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-15T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855170",
-   "tags": []
-  },
-  {
-   "id": "1855167",
-   "titulo": "América Latina tem três vezes média global de homicídios de crianças e jovens",
-   "resumo": "Somente no Brasil foram 2.079 assassinatos nesta faixa etária, em 2025; Unicef enfatiza que nenhuma criança deve crescer sob a sombra do medo em meio à violência armada que rouba infâncias e ameaça escolas.",
-   "corpo_html": "Somente no Brasil foram 2.079 assassinatos nesta faixa etária, em 2025; Unicef enfatiza que nenhuma criança deve crescer sob a sombra do medo em meio à violência armada que rouba infâncias e ameaça escolas.",
-   "imagem": "dados/imagens/1855167.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-15T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855167",
-   "tags": []
-  },
-  {
-   "id": "1855166",
-   "titulo": "Brasil deve investir ainda mais na descentralização e inclusão da cultura",
-   "resumo": "Diretor regional do Sesc-DF, Valcides de Araújo Silva, diz à ONU News que criações brasileiras no setor precisam chegar a outras pessoas fora do eixo Rio-São Paulo e ainda ao exterior; delegação da entidade lança livro na Universidade de...",
-   "corpo_html": "Diretor regional do Sesc-DF, Valcides de Araújo Silva, diz à ONU News que criações brasileiras no setor precisam chegar a outras pessoas fora do eixo Rio-São Paulo e ainda ao exterior; delegação da entidade lança livro na Universidade de Nova Iorque refletindo sobre outras culturas que formaram nação enquanto preparam complexo cultural para 2028.",
-   "imagem": "dados/imagens/1855166.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-15T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855166",
-   "tags": []
-  },
-  {
-   "id": "1855149",
-   "titulo": "Exposição na ONU mostra roupas de mulheres assassinadas por parceiros",
-   "resumo": "Exibição “Ela se Foi” mostra as vestimentas das vítimas e levanta um clamor contra a violência de gênero; evento fez parte dos 16 Dias de Ativismo contra o problema que atinge pelo menos uma em cada três mulheres no mundo; campanha...",
-   "corpo_html": "Exibição “Ela se Foi” mostra as vestimentas das vítimas e levanta um clamor contra a violência de gênero; evento fez parte dos 16 Dias de Ativismo contra o problema que atinge pelo menos uma em cada três mulheres no mundo; campanha terminou em 10 de dezembro, Dia dos Direitos Humanos.",
-   "imagem": "dados/imagens/1855149.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-15T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855149",
-   "tags": []
-  },
-  {
    "id": "sao-paulo-tem-primeira-morte-por-mpox-em-2026",
    "titulo": "São Paulo tem primeira morte por Mpox em 2026",
    "resumo": "O estado de São Paulo confirmou a primeira morte por mpox em 2026. A vítima é um homem de 30 anos, que morava na cidade de São Paulo, com histórico de viagem ao exterior, segundo informa a Secretaria de Estado da Saúde de São Paulo. O...",
@@ -1200,43 +1351,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "dolar-sobe-040-e-fecha-r-577-com-pressao-externa",
-   "titulo": "Dólar sobe 0,40% e fecha a R$ 5,77 com pressão externa",
-   "resumo": "O dólar fechou em alta nesta segunda-feira (14), acompanhando a valorização da moeda estadunidense no mercado internacional. A bolsa brasileira teve mais um pregão de perdas, pressionada principalmente pelas ações de mineradoras. O...",
-   "corpo_html": "<p><strong>O dólar fechou em alta nesta segunda-feira (14), acompanhando a valorização da moeda estadunidense no mercado internacional. A bolsa brasileira teve mais um pregão de perdas, pressionada principalmente pelas ações de mineradoras.</strong></p>\n\n<p>O Ibovespa recuou quase 1%, para a faixa dos 163 mil pontos, e renovou a mínima de fechamento desde janeiro. O petróleo encerrou o dia praticamente estável, com leve alta nos contratos dos barris do tipo Brent e WTI.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-575-nesta-sexta-feira-mas-sobe-074-na-semana\" target=\"_blank\" rel=\"noopener nofollow\">Dólar cai para R$ 5,75 nesta sexta-feira, mas sobe 0,74% na semana.</a></li></ul>Confira os principais números:</p>\n\n<ul>\n\t<li>Dólar: R$ 5,773 (+0,40%);</li>\n\t<li>Ibovespa: 163.550,43 pontos (-0,98%);</li>\n\t<li>Petróleo WTI: US$ 77,52 (+0,41%);</li>\n\t<li>Petróleo Brent: US$ 84,78 (+0,01%).</li>\n</ul>\n\nCâmbio\n\n<p>O dólar comercial encerrou a sessão desta segunda-feira em alta de 0,40%, cotado a R$ 5,7733. Com o resultado, a moeda estadunidense passou a acumular valorização de 3,70% em dezembro e de 5,18% no ano.</p>\n\n<p>Durante o pregão, a divisa oscilou entre a mínima de R$ 5,761 e a máxima de R$ 5,79, em uma sessão de variações relativamente estreitas e sem grandes indicadores econômicos no Brasil ou no exterior.</p>\n\n<p>O movimento acompanhou a valorização global da moeda estadunidense, em meio à expectativa de novas decisões sobre juros por bancos centrais de economias desenvolvidas.</p>\n\n<p>Ao longo da semana, os investidores aguardam definições do Banco Central Europeu (BCE), do Banco do Japão (BoJ) e do Banco da Inglaterra.</p>\n\n<p>O índice DXY, que mede o desempenho do dólar diante de uma cesta de seis moedas fortes, avançava 0,41%, aos 105,920 pontos, por volta das 17h.</p>\n\n<p>No cenário doméstico, o mercado acompanhou a <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-financeiro-eleva-previsao-da-inflacao-para-52-este-ano\" target=\"_blank\" rel=\"noopener nofollow\">divulgação do boletim Focus</a>, do Banco Central. A mediana das projeções para o dólar permaneceu em R$ 5,60 para o encerramento de 2026 e em R$ 5,50 para o fim de 2027.</p>\n\n<p>O relatório também manteve a projeção de déficit primário de 0,50% do Produto Interno Bruto (PIB) em 2026. Para 2027, a estimativa passou de 0,40% para 0,31% do PIB.</p>\n\nIbovespa renova mínima\n\n<p><strong>O Ibovespa fechou em queda de 0,98%, aos 163.550,43 pontos, no terceiro pregão consecutivo de perdas. O índice chegou a 163.294,22 pontos na mínima do dia e atingiu 165.145,05 pontos na máxima.</strong></p>\n\n<p><strong>Com o resultado, a bolsa brasileira registrou o menor fechamento desde 13 de janeiro. </strong>Em dezembro, a desvalorização acumulada chegou a 8,30%. O ganho no ano caiu para 1,51%.</p>\n\n<p>O volume financeiro somou R$ 24,41 bilhões, abaixo da média diária de R$ 28 bilhões registrada em dezembro e dos R$ 41 bilhões de novembro.</p>\n\n<p>Entre os principais destaques negativos estiveram ações de mineradoras, afetadas pela queda de 3,05% dos contratos futuros de minério de ferro negociados na Bolsa de Commodities de Dalian, na China.</p>\n\n<p><strong>Os papéis de bancos e da Petrobras também terminaram pressionados, contribuindo para o desempenho negativo do índice.</strong></p>\n\n<p>No cenário internacional, a perspectiva de juros elevados nos Estados Unidos também esteve no radar dos investidores, após o Federal Reserve (Fed, Banco Central estadunidense) indicar a possibilidade de novos aumentos das taxas em 2027.</p>\n\nPetróleo tem leve alta\n\n<p>Os contratos futuros de petróleo fecharam em alta ou estáveis nesta segunda, recuperando parte das perdas expressivas registradas na sessão anterior.</p>\n\n<p>Os preços foram influenciados pelas novas tensões no Oriente Médio e pelos riscos à navegação no Estreito de Ormuz.</p>\n\n<p>Referência para as negociações internacionais, o barril do tipo Brent para janeiro ficou estável, avançando apenas 0,01%, para US$ 84,78.</p>\n\n<p>O petróleo WTI para janeiro, referência nos Estados Unidos subiu 0,41%, fechando a US$ 77,52 por barril.</p>\n\n<p>A movimentação ocorreu após os <em>houthis</em> reivindicarem ataques contra a Arábia Saudita durante o fim de semana, incluindo instalações de petróleo e gás. Nesta segunda, o Irã atacou uma base aérea no Kuwait usada por forças estadunidenses.</p>\n\n<p>Em relação à oferta e à demanda, a Organização dos Países Exportadores de Petróleo (Opep) reduziu a projeção de crescimento da demanda global pela <em>commodity</em> em 2026. A estimativa passou de 200 mil para 100 mil barris por dia.</p>\n\n<p><em>*Com informações da Reuters</em></p>",
-   "imagem": "dados/imagens/dolar-sobe-040-e-fecha-r-577-com-pressao-externa.jpg",
-   "autor": "Wellton Máximo* – Repórter da Agência Brasil",
-   "data_iso": "2026-12-14T19:44:00-03:00",
-   "editoria": "Economia",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-040-e-fecha-r-577-com-pressao-externa",
-   "tags": [
-    "Mercado Financeiro",
-    "Bolsa de Valores",
-    "Câmbio",
-    "Cotação",
-    "Dólar",
-    "B3"
-   ]
-  },
-  {
-   "id": "setor-de-livros-movimentou-r-4-bi-de-massa-salarial-em-2025-diz-cbl",
-   "titulo": "Setor de livros movimentou R$ 4 bi de massa salarial em 2025, diz CBL",
-   "resumo": "A segunda edição do estudo Relevância e Impacto do Setor do Livro no Brasil, divulgada pela Câmara Brasileira do Livro (CBL), mostrou que o setor editorial e livreiro gerava 73.818 empregos formais ativos com carteira assinada (CLT) em...",
-   "corpo_html": "<p>A segunda edição do estudo Relevância e Impacto do Setor do Livro no Brasil, divulgada pela Câmara Brasileira do Livro (CBL), mostrou que <strong>o setor editorial e livreiro gerava 73.818 empregos formais ativos com carteira assinada (CLT) em 2025, movimentando R$ 4 bilhões em massa salarial.</strong></p>\n\n<p><strong>No mesmo ano, o setor era composto por 56.976 empresas e estabelecimentos (matrizes e filiais) em todas as etapas da cadeia, como editoras de livros, livreiros, distribuidores e gráficas e empresas de edição integrada. </strong>O número representa um aumento de cerca de 6 mil em relação a 2024, quando eram 51.064 empresas e estabelecimentos.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/mec-livros-libera-retrospectiva-para-usuario-rever-leituras-do-ano\" target=\"_blank\" rel=\"noopener nofollow\">MEC Livros libera retrospectiva para usuário rever leituras do ano.</a></li></ul>Segundo a CBL, a atualização dos dados referentes a 2025 nesta segunda edição do estudo, em relação ao divulgado na primeira edição, se deu por conta do acesso a novas bases de dados mais detalhadas, disponibilizadas pelo Ministério do Trabalho e Emprego (MTE).</p>\n\n<p>De acordo com os dados da CBL, divulgados na última quinta-feira (10), esse aumento na comparação com os dados da primeira edição se deu por conta do acesso a novas bases de dados mais detalhadas, disponibilizadas pelo Ministério do Trabalho e Emprego (MTE).</p>\n\n<p><a href=\"https://cbl.org.br/wp-content/uploads/2026/12/Ecossistema-do-Livro-no-Brasil-2025_divulgacao-1.pdf?utm_medium=email&amp;amp;utm_campaign=cbl_lanca_segunda_edicao_do_estudo_relevancia_e_impacto_do_setor_do_livro_no_brasil&amp;amp;utm_source=RD+Station\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Clique aqui e acesse a íntegra do estudo</a></p>\n\n<p>Em relação ao tamanho e porte das empresas do setor, o estudo aponta que a maior representatividade é de microempresas (84%), seguidas por empresas de pequeno porte (8%) e de médio e grande porte (8%).</p>\n\n<p>A Região Sudeste concentra a cadeia produtiva do livro no país, com um total de 33.012 estabelecimentos ativos. Na sequência, vem a Região Sul, com 10.738; a região Nordeste, com 7.749; a região Centro-Oeste, com 3.811 empresas; e a Região Norte, com 1.666.</p>\n\n<blockquote>\n<p>“Esse diagnóstico sobre o ecossistema do livro nos permite compreender com mais precisão a dimensão e a relevância do setor no Brasil”, afirmou Sevani Matos, presidente da CBL.</p>\n</blockquote>\n\n<p><strong>Ela acrescenta que a pesquisa fornece informações essenciais para orientar ações de fortalecimento da cadeia produtiva e ampliar o reconhecimento da contribuição do livro para o desenvolvimento econômico, social e cultural do país.</strong></p>\n\n<p>O comércio varejista de livros é o segmento que mais gerou empregos no setor, responsável por 37% dos postos de trabalho, com concentração na Região Sudeste. Já a edição de livros representou 22% e a impressão de livros, 21% dos postos de trabalho.</p>\n\n<p>Só a Região Sudeste concentra 47.240 empregos formais no setor do livro, representando 64% do total do Brasil. Na sequência, vêm a Região Sul, com 11.758 carteiras assinadas, ou 16% do total; e a região Nordeste, com 8.812 postos, ou 12% do total.</p>\n\n<p>A região Centro-Oeste tem 4.463 empregos formais no setor (6%); e a região Norte, com 1.545 empregos formais (2%).</p>",
-   "imagem": "dados/imagens/setor-de-livros-movimentou-r-4-bi-de-massa-salarial-em-2025-diz-cbl.jpg",
-   "autor": "Camila Boehm – Repórter da Agência Brasil",
-   "data_iso": "2026-12-14T19:07:00-03:00",
-   "editoria": "Economia",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-de-livros-movimentou-r-4-bi-de-massa-salarial-em-2025-diz-cbl",
-   "tags": [
-    "Livro",
-    "Câmara Brasileira do Livro",
-    "setor editorial"
-   ]
-  },
-  {
    "id": "solicitacao-de-passaporte-passa-ser-feita-pelo-govbr",
    "titulo": "Solicitação de passaporte passará a ser feita pelo Gov.br",
    "resumo": "A partir desta segunda-feira (14), a solicitação do passaporte brasileiro passa a ser feita também pela plataforma Gov.br. A ferramenta agiliza o processo de preenchimento dos dados já cadastrados, já que parte das informações são...",
@@ -1251,24 +1365,6 @@ window.GM_DADOS = {
     "passaporte",
     "GOV.BR",
     "Polícia Federal"
-   ]
-  },
-  {
-   "id": "solucao-definitiva-para-brb-sai-em-poucos-dias-diz-governadora-do-df",
-   "titulo": "Solução definitiva para BRB sai em poucos dias, diz governadora do DF",
-   "resumo": "Uma solução definitiva para o Banco de Brasília (BRB) sairá em poucos dias, disse nesta segunda-feira (14) a governadora do Distrito Federal, Celina Leão. Após se reunir com o ministro da Fazenda, Dario Durigan, ela disse que nenhuma...",
-   "corpo_html": "<p><strong>Uma solução definitiva para o Banco de Brasília (BRB) sairá em poucos dias, disse nesta segunda-feira (14) a governadora do Distrito Federal, Celina Leão.</strong> Após se reunir com o ministro da Fazenda, Dario Durigan, ela disse que nenhuma decisão foi tomada, mas afirmou que há \"convergência\" no diálogo.</p>\n\n<blockquote>\n<p>\"Nós estamos encaminhando uma solução definitiva em poucos dias. Nós estamos estabelecendo um diálogo onde há uma convergência entre todas as pessoas envolvidas\", declarou a governadora ao deixar o Ministério da Fazenda.</p>\n</blockquote>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dario-durigan-descarta-compra-do-brb-pela-caixa\" target=\"_blank\" rel=\"noopener nofollow\">Dario Durigan descarta compra do BRB pela Caixa.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-do-df-propoe-federalizacao-ou-privatizacao-do-brb\" target=\"_blank\" rel=\"noopener nofollow\">Governo do DF propõe federalização ou privatização do BRB .</a></li></ul><strong>Sem dar detalhes sobre o encontro, que durou cerca de uma hora e 20 minutos, Celina informou que medidas poderão ser anunciadas nesta terça-feira (15).</strong></p>\n\n<p>\"É isso que posso falar. Minha fala é de agradecimento. Amanhã teremos um novo desdobramento disso\", continuou a governadora.</p>\n\n<p>Inicialmente, a assessoria do Governo do Distrito Federal anunciou que Celina não falaria com a imprensa. A governadora, no entanto, disse que decidiu falar brevemente para \"tranquilizar os correntistas\", sem falar nada sobre os funcionários.</p>\n\n<p><a href=\"http://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da Agência Brasil no WhatsApp</a></p>\n\n<p>Celina anunciou que haverá uma nova reunião com o governo federal, mas não mencionou detalhes.</p>\n\n<p>Além de Celina e Durigan, participaram do encontro o deputado Dr. Luizinho (PP-RJ), líder do partido de Celina na Câmara, e o secretário-executivo do Ministério da Fazenda, Rogério Ceron. Segundo Celina, o futuro ministro da Fazenda, Luiz Carlos Trabuco, participou do encontro por videoconferência.</p>\n\nProtesto\n\n<p>Durante a reunião, funcionários do BRB estenderam uma faixa na portaria do Ministério da Fazenda com a frase: \"Federalização sim! Privatização não!\"</p>\n\n<p>A federalização pela Caixa, no entanto, foi rejeitada pela equipe econômica, <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dario-durigan-descarta-compra-do-brb-pela-caixa\" target=\"_blank\" rel=\"noopener nofollow\">como anunciado mais cedo pelo ministro da Fazenda</a>, Dario Durigan.</p>\n\nCrise com Master\n\n<p><strong>A crise do BRB está relacionada a operações realizadas com o Banco Master, <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2025-11/banco-central-oficializa-liquidacao-da-master-corretora\" target=\"_blank\" rel=\"noopener nofollow\">liquidado pelo Banco Central em novembro de 2025</a>. O banco de Brasília comprou ativos ligados à instituição privada que passaram a ser investigados por suspeitas de irregularidades.</strong></p>\n\n<p>Segundo a Polícia Federal, o BRB movimentou R$ 16,7 bilhões em operações com o Master. Desse total, pelo menos R$ 12,2 bilhões apresentam indícios de irregularidades, de acordo com a investigação.</p>\n\n<p>O prejuízo relacionado às operações foi estimado em R$ 6,6 bilhões no início de 2026. A crise também comprometeu a situação financeira do banco, que está com o registro suspenso na Comissão de Valores Mobiliários (CVM) e impedido de negociar ações na B3.</p>\n\n<p>As investigações da <a href=\"https://agenciabrasil.ebc.com.br/tags/operacao-compliance-zero\" target=\"_blank\" rel=\"noopener nofollow\">Operação Compliance Zero</a> avançaram sobre os negócios entre as duas instituições. Em abril deste ano, uma nova fase da operação levou à <a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-04/policia-federal-prende-ex-presidente-do-brb\" target=\"_blank\" rel=\"noopener nofollow\">prisão do ex-presidente do BRB Paulo Henrique Costa</a>. Segundo a PF, ele teria permitido operações sem lastro e sem observar práticas adequadas de governança.</p>\n\n<p>O banco também enfrenta questionamentos sobre sua gestão antes das operações com o Master. A ausência de informações financeiras e patrimoniais atualizadas amplia as dificuldades para avaliar sua situação e definir uma solução para a crise.</p>",
-   "imagem": "dados/imagens/solucao-definitiva-para-brb-sai-em-poucos-dias-diz-governadora-do-df.jpg",
-   "autor": "Wellton Máximo – Repórter da Agência Brasil",
-   "data_iso": "2026-12-14T18:28:00-03:00",
-   "editoria": "Economia",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/solucao-definitiva-para-brb-sai-em-poucos-dias-diz-governadora-do-df",
-   "tags": [
-    "Caso Master",
-    "BRB",
-    "Ministério da Fazenda",
-    "Celina Leão"
    ]
   },
   {
@@ -1442,26 +1538,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "dino-vota-para-20manter-inicio-da-escala-5x2-nesta-quarta",
-   "titulo": "Dino vota para manter início da escala 5x2 nesta quarta",
-   "resumo": "O ministro do Supremo Tribunal Federal (STF) Flávio Dino decidiu antecipar o voto no julgamento das quatro ações diretas de inconstitucionalidade que questionam a regra de transição para a escala de trabalho 5×2. Entre as considerações, o...",
-   "corpo_html": "<p><strong>O ministro do Supremo Tribunal Federal (STF) Flávio Dino decidiu antecipar o voto no julgamento das quatro ações diretas de inconstitucionalidade que questionam a regra de transição para a escala de trabalho 5×2. </strong>Entre as considerações, o ministro manteve o início do regime de transição para esta quarta-feira (16).</p>\n\n<p>A votação oficial inicia nesta segunda-feira (14) em plenário virtual e vai analisar principalmente o prazo de 60 dias, que encerra nesta quarta-feira, para o início da primeira etapa de transição que prevê a redução de 44 para 42 horas semanais de trabalho. <strong>Os ministros terão até as 23h55 de terça (15) para concluir a votação.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-pedidos-de-adiamento-da-escala-5x2\" target=\"_blank\" rel=\"noopener nofollow\">Lula contesta pedidos de adiamento da escala 5x2.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-portaria-estende-compensacao-de-folgas-mais-categorias\" target=\"_blank\" rel=\"noopener nofollow\">Escala 5x2: portaria estende compensação de folgas a mais categorias.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-marca-retomada-de-julgamento-de-acoes-sobre-escala-5x2\" target=\"_blank\" rel=\"noopener nofollow\">Fachin marca retomada de julgamento de ações sobre escala 5x2.</a></li></ul>As <strong>ações movidas pela Confederação Nacional do Comércio de Bens, Serviços e Turismo (CNC), a Confederação Nacional da Indústria (CNI) e os sindicatos patronais pedem mais tempo</strong>.</p>\n\n<p>Já o <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/dino-mantem-prazo-inicial-da-5x2-mas-flexibiliza-regra-de-transicao\" target=\"_blank\" rel=\"noopener nofollow\">ministro Flávio Dino </a>reafirmou a decisão de liminar anterior que prevê que as 42 horas semanais sejam distribuídas em jornadas diárias de 8h e 24 minutos, levando em consideração que a Consolidação das Leis do Trabalho (CLT) permite jornadas diárias de até 10 horas, com a adição de duas horas extras.</p>\n\n<p><a href=\"http://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\"><strong>&gt;&gt; Siga o canal da Agência Brasil no WhatsApp</strong></a></p>\n\n<p><strong>No caso do período de transição, Dino propõe que os 24 minutos diários sejam acrescidos à jornada de 8 horas em 5 dias semanais, sem que sejam pagos como hora extra.</strong></p>\n\n<blockquote>\n<p>“Não há obstáculo constitucional à distribuição não uniforme da carga horária semanal, observado o limite diário previsto no art. 59, parágrafo 2o, da CLT, sem incidência do adicional de horas extraordinárias sobre as horas regularmente compensadas”, destaca o ministro.</p>\n</blockquote>\n\n<p>Em 15 de dezembro de 2027, a transição entre as escalas 6x1 e 5x2 será concluída e a jornada de 40 horas passa a vigorar no dia 16 com 8 horas diárias de trabalho, conforme prevê a <a href=\"https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm\" target=\"_blank\" rel=\"noopener nofollow\">Emenda Constitucional 141/2026</a>, que extinguiu a escala 6x1 e determinou dois dias de repouso semanal remunerado.</p>\n\nFlexibilização\n\n<p>Em linhas gerais, o ministro manteve outras autorizações previstas na liminar que tratava do assunto, como a flexibilização da emenda constitucional para casos excepcionais que exijam a realização de uma escala 6x1, desde que a segunda folga semanal seja compensada ainda no mesmo mês da semana em que foi suprimida.</p>\n\n<p>Segundo o ministro, a folga poderá ser compensada em prazos mais longos, desde que isso seja negociado em acordo coletivo.</p>\n\n<p><strong>Dino manteve ainda o prazo de 90 dias iniciado em 16 de dezembro para negociação das contrapartidas previstas em acordos e convenções coletivas que precisem ser ajustadas à nova jornada.</strong></p>\n\n<p>“Na ausência de novo ajuste coletivo, subsistirão, até o término da vigência dos respectivos instrumentos coletivos, as contrapartidas anteriormente pactuadas e as demais cláusulas compatíveis com a emenda constitucional”, destaca.</p>\n\n<p>Já as cláusulas incompatíveis perderão a eficácia automaticamente no dia 16 de dezembro.</p>",
-   "imagem": "dados/imagens/dino-vota-para-20manter-inicio-da-escala-5x2-nesta-quarta.jpg",
-   "autor": "Fabíola Sinimbú - Repórter da Agência Brasil",
-   "data_iso": "2026-12-14T10:20:00-03:00",
-   "editoria": "Justiça",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-vota-para%20manter-inicio-da-escala-5x2-nesta-quarta",
-   "tags": [
-    "ministro do STF",
-    "Flávio Dino",
-    "Emenda Constitucional 141/2026",
-    "CNC",
-    "CNI",
-    "Escala 5x2"
-   ]
-  },
-  {
    "id": "terremoto-na-china-mata-pelo-menos-61-pessoas-e-danifica-casas",
    "titulo": "Terremoto na China mata pelo menos 61 pessoas e danifica casas",
    "resumo": "Um terremoto de magnitude 5,8 matou pelo menos 61 pessoas, feriu mais de 100 e danificou milhares de casas no noroeste da China nesta segunda-feira (14), informou a mídia estatal. O terremoto atingiu uma área rural e montanhosa na...",
@@ -1478,45 +1554,6 @@ window.GM_DADOS = {
     "Mortes",
     "casas destruídas"
    ]
-  },
-  {
-   "id": "1855165",
-   "titulo": "El Niño muito forte coloca mais de 2 milhões de crianças em risco no Burundi",
-   "resumo": "Evento climático extremo já está causando risco de inundações e deslizamentos de terra, comprometendo o acesso das crianças a água potável, serviços de saúde, nutrição, educação e proteção.&nbsp;",
-   "corpo_html": "Evento climático extremo já está causando risco de inundações e deslizamentos de terra, comprometendo o acesso das crianças a água potável, serviços de saúde, nutrição, educação e proteção.&nbsp;",
-   "imagem": "dados/imagens/1855165.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-14T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855165",
-   "tags": []
-  },
-  {
-   "id": "1855160",
-   "titulo": "Brasil mostra como prevenir a violência contra mulheres e meninas",
-   "resumo": "Banco Mundial destaca o exemplo de São Paulo, onde o metrô passou a ter um canal padronizado para denunciar assédio sexual; violência de género pode custar até 3,7% do PIB por ano; prevenir exige leis, escolas, serviços de saúde,...",
-   "corpo_html": "Banco Mundial destaca o exemplo de São Paulo, onde o metrô passou a ter um canal padronizado para denunciar assédio sexual; violência de género pode custar até 3,7% do PIB por ano; prevenir exige leis, escolas, serviços de saúde, transportes e empresas a trabalhar juntos.",
-   "imagem": "dados/imagens/1855160.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-14T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855160",
-   "tags": []
-  },
-  {
-   "id": "1855155",
-   "titulo": "Turismo internacional cresceu 1,3% nos primeiros nove meses de 2026",
-   "resumo": "Dados do Barômetro Mundial do Turismo da ONU mostram que mesmo em meio a tensões geopolíticas e desafios econômicos, setor teve alta em todas as regiões, com exceção do Oriente Médio; os três países que registraram maior aumento de...",
-   "corpo_html": "Dados do Barômetro Mundial do Turismo da ONU mostram que mesmo em meio a tensões geopolíticas e desafios econômicos, setor teve alta em todas as regiões, com exceção do Oriente Médio; os três países que registraram maior aumento de chegadas internacionais foram El Salvador, Butão e Palau.",
-   "imagem": "dados/imagens/1855155.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-14T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855155",
-   "tags": []
   },
   {
    "id": "predio-em-chamas-esta-sob-risco-de-desabamento-proximo-25-de-marco",
@@ -1627,23 +1664,6 @@ window.GM_DADOS = {
     "Banco Master",
     "Congresso Nacional",
     "escala 6x1"
-   ]
-  },
-  {
-   "id": "operacao-verao-no-rio-criticas-de-trabalhadores-elogios-de-turistas",
-   "titulo": "Operação Verão no Rio: críticas de trabalhadores, elogios de turistas",
-   "resumo": "O tempo nublado, apesar do calor úmido, afastou banhistas das praias neste domingo (13), primeiro dia da Operação Tolerância Zero Contra o Crime no Verão nas Praias, da prefeitura do Rio de Janeiro. Desde as 7h, agentes de segurança...",
-   "corpo_html": "<p>O tempo nublado, apesar do calor úmido, afastou banhistas das praias neste domingo (13), primeiro dia da Operação Tolerância Zero Contra o Crime no Verão nas Praias, da prefeitura do Rio de Janeiro. <strong>Desde as 7h, agentes de segurança estavam posicionados nos acessos às praias das zonas sul e sudoeste para fiscalizar a entrada e a saída de pessoas. O objetivo da ação, prevista para durar até fevereiro de 2027, é reduzir furtos e roubos.</strong></p>\n\n<p><strong>As abordagens foram realizadas em cerca de 60 pontos de checagem por guardas municipais e policiais militares, com o apoio de trabalhadores terceirizados que utilizaram detectores de metal. A fiscalização busca apreender armas de fogo, facas, outros objetos perfurocortantes, drogas ilícitas, fogos de artifício e caixas de som, cujo uso é proibido nas praias.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/oscar-do-turismo-rio-e-eleito-melhor-destino-de-praia-sul-americano\" target=\"_blank\" rel=\"noopener nofollow\">Oscar do Turismo: Rio é eleito melhor destino de praia sul-americano.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mais-de-500-celulares-sao-recuperados-em-operacao-no-rio\" target=\"_blank\" rel=\"noopener nofollow\">Mais de 500 celulares são recuperados em operação no Rio.</a></li></ul>A operação inclui ainda blitzes de trânsito e fiscalização do comércio ambulante e da cobrança de estacionamento irregulares na orla, que foi dividida em dez regiões:</p>\n\n<ul>\n\t<li>Flamengo, Botafogo e Urca;</li>\n\t<li>Leme e Copacabana;</li>\n\t<li>Arpoador, Ipanema e Leblon;</li>\n\t<li>São Conrado;</li>\n\t<li>Joatinga, Jardim Oceânico e Pepê;</li>\n\t<li>Barra da Tijuca e Reserva;</li>\n\t<li>Recreio;</li>\n\t<li>Prainha e Grumari;</li>\n\t<li>Barra de Guaratiba;</li>\n\t<li>Praia da Engenhoca.</li>\n</ul>\n\n<p><strong><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da Agência Brasil no WhatsApp</a></strong></p>\n\nTrabalhadores criticam\n\n<p><strong>Com cercas e barreiras instaladas, a Operação Verão divide opiniões entre moradores, turistas e trabalhadores. </strong>Na Praia de Botafogo, por exemplo, as intervenções afetam o acesso a trechos da orla que integram a paisagem cultural do Rio, reconhecida como Patrimônio Mundial pela Organização das Nações Unidas para a Educação, a Ciência e a Cultura (Unesco) em 2012.</p><!-- scald=482876:cheio_8colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=482876 -->\n<!--copyright=482876-->Rio de Janeiro (RJ), 13/12/2026 - Operação Tolerância Zero da prefeitura do Rio de Janeiro instala grades e promove revistas nas calçadas de acesso à praia de Copacabana.<strong> Foto: Rovena Rosa/Agência Brasi</strong>l<!--END copyright=482876-->\n\n<p><strong>Entre os trabalhadores da praia, uma das principais críticas é a de discriminação nas abordagens</strong>, que, segundo eles, dificultam a circulação de quem transita entre o calçadão e a areia e precisa atravessar as barreiras policiais.</p>\n\n<p>Jefferson* faz entregas tanto para barraqueiros quanto para turistas e afirma que a fiscalização prejudica o trabalho. “Está atrapalhando muito a gente. Eles param para ‘orientar’ sobre o uso de capacete, mas, mesmo estando com capacete, eles param também”, reclamou. Para ele, os trabalhadores são abordados com mais frequência do que outras pessoas que circulam pela orla.</p>\n\n<p>Há 15 anos empregado em uma barraca na Praia de Copacabana, Nivaldo* também considera insuficiente o policiamento nos acessos para impedir os crimes. Ele diz que a segurança na areia é garantida, em grande parte, pelos próprios camelôs e barraqueiros, que recorrem a \"acordos\" para inibir a ação de ladrões.</p>\n\n<p>“A polícia, infelizmente, não traz paz, só traz guerra, só atrapalha a gente a passar”, disse Nivaldo, enquanto atravessava a Rua Rodolfo Dantas carregando três pacotes de cerveja nas costas.</p>\n\n<p>“São os trabalhadores da areia que fazem a segurança da praia. Cansei de ver furto de celular e a polícia não faz nada”, afirmou. Segundo ele, policiais evitam registrar ocorrências e encaminhar detidos à delegacia. Procurada, a Polícia Militar não comentou as declarações.</p>\n\n<p>Carlos*, camelô que trabalha há quatro anos em Copacabana, compartilha dessa avaliação. Ele afirma que, na Praia, os arrastões — ações em que grupos abordam banhistas para cometer roubos e furtos em sequência — deixaram de ocorrer graças à própria atuação de camelôs e barraqueiros.</p>\n\n<p>“Se não fossem os camelôs aqui na praia, não ia ter segurança para banhista e turista”, disse o jovem vendedor de biscoito. “Infelizmente, aqui foi na força da mão: quem vinha roubar aqui, a gente metia a porrada. Agora, quem vem curtir conhece o melhor da orla”.</p>\n\n<p><strong>O camelô também defende que a prefeitura amplie a concessão de licenças para trabalhadores informais nas areias e evite apreender mercadorias de carrocinhas que vendem queijo e milho, por exemplo</strong>. “A areia tem espaço para todo mundo”, avaliou.</p>\n\n<p>Vendedora de marmitas, Paula* ressalta que muitos trabalhadores dependem das vendas para sustentar a família. “Eles [agentes de segurança] atrasam nosso trabalho. Querem pegar nossas coisas, esculachar. Essa operação é tolerância zero só com trabalhador, que eu vejo eles pararem”, reclamou.</p>\n\nTuristas e moradores aprovam\n\n<p><strong>No calçadão, a avaliação é diferente. Turistas e moradores elogiaram a iniciativa, por considerar que o policiamento pode inibir crimes e aumentar a sensação de segurança, especialmente após a circulação de imagens de episódios de violência nos meios de comunicação.</strong></p>\n\n<p>“Essa operação passa uma segurança, sim, porque a gente fica receoso de vir, não sabe se pode ou não andar com celular na mão, com bijuteria. Então, eu acho importante”, disse a turista Suelen Cristina Francisco Leite, de 29 anos, que mora no interior de São Paulo e está de férias no Rio.</p>\n\n<p>Também do interior paulista, Clara Lessa de Jesus, de 51 anos, afirmou que se sente mais tranquila com a presença dos agentes. “A gente, que vem do interior, tem medo de acontecer alguma coisa, como vemos nos jornais, mas estamos gostando e sentindo tranquilidade”, disse. “Nós vimos muita polícia desde que chegamos”.</p>\n\n<p>Moradora do bairro, a estudante Mariana Fernanda, de 24 anos, avalia que a presença policial pode ajudar a controlar o fluxo de pessoas e inibir assaltos e furtos, principalmente no fim da tarde, quando a orla fica mais movimentada.</p>\n\nDiscriminação não pode ser critério de abordagem\n\n<p>Nas redes sociais, a deputada estadual eleita Luciana Boiteux (PSOL), que faz oposição à prefeitura, criticou a ação e sugeriu uma discussão mais ampla sobre a medida, citando racismo nas abordagens e defendendo o direito à cidade. Advogada e professora de Direito da Universidade Federal do Rio de Janeiro (UFRJ), ela questiona o risco de as revistas serem orientadas pela cor da pele e pelo local de moradia.</p>\n\n<p>“Não podemos aceitar que o endereço de alguém, a cor ou condição social sejam transformados em justificativa para o constrangimento”, afirmou Boiteux, que foi vereadora do Rio até 2024.</p>\n\n<p>Os dados apresentados pela prefeitura também são objeto de questionamento. Segundo os números divulgados, apenas 11% das ocorrências registradas nos bairros abrangidos pela operação aconteceram nas praias. Ao todo, foram contabilizadas 2.635 ocorrências, das quais 2.108 foram furtos (80%) e 527, roubos (20%).</p>\n\n<p><strong>Na sexta-feira (11), ao apresentar a iniciativa, o prefeito do Rio, Eduardo Cavaliere, afirmou que a intenção é tratar o verão como um grande evento, “independentemente de chuva ou sol”</strong>. “Todo grande evento exige um planejamento especial de trânsito, transporte público, Guarda Municipal, ordem pública e Força Municipal. E o verão é um momento totalmente atípico do funcionamento da cidade”, disse.</p>\n\n<p>Cavaliere também citou as férias escolares e o aumento de turistas estrangeiros como justificativas para intensificar a fiscalização. Segundo ele, o total de visitantes estrangeiros passou de 500 mil, em 2023, para 2,2 milhões neste ano. A expectativa é de que a cidade receba ainda mais turistas durante o Réveillon, em 31 de dezembro.</p>\n\n<p>De acordo com a prefeitura, o planejamento da operação levou em conta registros de roubos e furtos, além de ocorrências de vandalismo em linhas de ônibus.</p>\n\n<p><em>*Nome alterado para preservar a identidade.</em></p>",
-   "imagem": "dados/imagens/operacao-verao-no-rio-criticas-de-trabalhadores-elogios-de-turistas.jpg",
-   "autor": "Isabela Vieira - repórter da Agência Brasil",
-   "data_iso": "2026-12-13T18:44:00-03:00",
-   "editoria": "Geral",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/operacao-verao-no-rio-criticas-de-trabalhadores-elogios-de-turistas",
-   "tags": [
-    "Operação Tolerância Zero",
-    "Orla",
-    "Praias"
    ]
   },
   {
@@ -1882,45 +1902,6 @@ window.GM_DADOS = {
     "EUA",
     "censo",
     "migrantes ilegais"
-   ]
-  },
-  {
-   "id": "jogador-de-basquete-palestino-esta-entre-mortos-em-ataques-israelenses",
-   "titulo": "Jogador de basquete palestino está entre mortos em ataques israelenses",
-   "resumo": "Ataques aéreos israelenses mataram pelo menos 10 pessoas, incluindo um jogador da seleção palestina de basquete, em incidentes separados em toda a Faixa de Gaza nessa sexta-feira (11), informaram autoridades de saúde. Equipes médicas...",
-   "corpo_html": "<p>Ataques aéreos israelenses mataram pelo menos 10 pessoas, incluindo um jogador da seleção palestina de basquete, em incidentes separados em toda a Faixa de Gaza nessa sexta-feira (11), informaram autoridades de saúde.</p>\n\n<p>Equipes médicas disseram que Musa Khaled Musa, que também jogava pelo time local de basquete Khadamat Al-Maghazi, em Gaza, foi morto em um ataque aéreo no campo de refugiados de Maghazi.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/ira-proibe-navegacao-em-ormuz-de-navios-com-escala-em-israel\" target=\"_blank\" rel=\"noopener nofollow\">Irã proíbe navegação em Ormuz de navios com escala em Israel.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/exercito-israelense-mata-lider-da-ala-armada-do-hamas-em-gaza\" target=\"_blank\" rel=\"noopener nofollow\">Exército israelense mata líder da ala armada do Hamas em Gaza.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/medicos-sem-fronteiras-condena-ataque-que-matou-2-funcionarios-em-gaza\" target=\"_blank\" rel=\"noopener nofollow\">Médicos Sem Fronteiras condena ataque que matou 2 funcionários em Gaza.</a></li></ul><strong>A morte de Musa elevou para 1.023 o número de mortos entre membros de movimentos esportivos, juvenis e escoteiros palestinos em Gaza desde o início da guerra, informou o Comitê Olímpico da Palestina.</strong></p>\n\n<p>As Forças Armadas israelenses não se pronunciaram imediatamente sobre a morte de Musa.</p>\n\n<p><strong>As mortes ocorreram no dia em que Gadi Eisenkot tomou posse como novo primeiro-ministro de Israel.</strong> A expectativa é que o ex-chefe do Exército adote um tom mais brando do que Benjamin Netanyahu em relação à questão palestina, coibindo os ataques de colonos israelenses na Cisjordânia ocupada por Israel, embora continue se opondo a um Estado palestino independente.</p>\n\nAtaques\n\n<p><strong>As mortes de sexta-feira foram registradas em ataques em todo o enclave desde o amanhecer.</strong></p>\n\n<p>No bairro de Zeitoun, na cidade de Gaza, um homem e sua esposa foram mortos quando um ataque aéreo atingiu uma barraca que abrigava pessoas deslocadas. Mais sete pessoas foram mortas em ataques separados em Khan Younis, no sul de Gaza, em Nuseirat, no centro, e no norte da Cidade de Gaza.</p>\n\n<p><strong>Um dos ataques matou dois irmãos no bairro de Satawi, na Cidade de Gaza, enquanto outro matou duas pessoas em uma escola que abrigava deslocados no subúrbio vizinho de Darraj, segundo equipes médicas.</strong></p>\n\n<p>Não houve comentário imediato das Forças Armadas israelenses sobre nenhum dos incidentes.</p>\n\n<p>Um cessar-fogo, em outubro de 2025, apoiado pelos Estados Unidos interrompeu os principais combates no território devastado, mas não impediu os ataques israelenses a Gaza nem garantiu o desarmamento do Hamas.</p>\n\n<p><strong>Israel, que acusa o Hamas de tentar se reagrupar e se rearmar, intensificou os ataques em Gaza nos últimos meses.</strong> O Hamas nega as alegações israelenses, afirmando que está comprometido com o acordo de cessar-fogo e acusa Israel de tentar sabotá-lo.</p>\n\n<p>Mais de 1.700 palestinos e cinco soldados israelenses foram mortos desde o início do cessar-fogo, de acordo com os respectivos balanços palestino e israelense.</p>\n\n<p><em><strong>*É proibida a reprodução deste conteúdo.</strong></em></p>",
-   "imagem": "dados/imagens/jogador-de-basquete-palestino-esta-entre-mortos-em-ataques-israelenses.jpg",
-   "autor": "Nidal al-Mughrabi - Repórter da Reuters*",
-   "data_iso": "2026-12-12T15:42:00-03:00",
-   "editoria": "Internacional",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/jogador-de-basquete-palestino-esta-entre-mortos-em-ataques-israelenses",
-   "tags": [
-    "Conflito no Oriente Médio",
-    "Israel",
-    "ataques",
-    "Gaza",
-    "morte",
-    "jogador de basquete"
-   ]
-  },
-  {
-   "id": "servia-decreta-luto-nacional-de-tres-dias-apos-explosao-em-fabrica",
-   "titulo": "Sérvia decreta luto nacional de três dias após explosão em fábrica",
-   "resumo": "A Sérvia decretou luto nacional de três dias após violenta explosão, ocorrida na madrugada de hoje (11), numa fábrica de explosivos perto de Belgrado, que deixou pelo menos 11 mortos, anunciou o primeiro-ministro interino. \"Decidimos...",
-   "corpo_html": "<p> A Sérvia decretou luto nacional de três dias após violenta explosão, ocorrida na madrugada de hoje (11), numa fábrica de explosivos perto de Belgrado, que deixou pelo menos 11 mortos, anunciou o primeiro-ministro interino.</p>\n\n<p>\"Decidimos decretar três dias de luto nacional, de 13 a 15 de dezembro\", declarou Djuro Macut, em entrevista coletiva.</p>\n\n<p><strong>Pelo menos 11 pessoas mortas e cerca de 1.800 feridos é o mais recente balanço da explosão na fábrica, informaram as autoridades.</strong></p>\n\n<p>O responsável pelo setor de emergência do Ministério do Interior, Luka Causic, informou que o último balanço é de 1.772 feridos.</p>\n\n<p><strong>A explosão ocorreu num complexo fabril que produz explosivos para a indústria de defesa sérvia.</strong></p>\n\n<p>Durante a madrugada, foi registada uma forte explosão, seguida de uma série de detonações, na fábrica \"Prva Iskra\", situada na pequena localidade de Baric, cerca de 30 quilómetros a sudoeste de Belgrado.</p>\n\n<p><strong>O ministro da Defesa, Bratislav Gasic, disse que um \"pequeno número\" de trabalhadores estava na fábrica quando ocorreu a explosão</strong>.</p>\n\n<p>A causa da explosão ainda não é conhecida e uma investigação é feita pelas autoridades do país. Bratislav Gasic disse a jornalistas que não está excluída a possibilidade de sabotagem.</p>\n\n<p><strong>A explosão provocou danos em edifícios e habitações da região. As autoridades determinaram a evacuação de Baric e arredores, devido ao receio de novas explosões e propagação de incêndios, tendo sido declarado estado de emergência na área.</strong></p>\n\n<p>O complexo fabril, situado às margens do Rio Sava, parece ter sido completamente destruído, restando apenas os escombros das instalações.</p>\n\n<p><strong>Vídeos de meios de comunicação social locais mostram uma grande explosão e cenas de devastação. Uma reportagem de televisão mostra casas sem janelas e telhados.</strong></p>\n\n<p>As autoridades avisam que não deve ser ingerida água da região devido a possível contaminação.</p>\n\n<p><strong>Vários países próximos da Sérvia disponibilizaram ajuda. A presidente da Comissão Europeia, Ursula von der Leyen, disse pelas redes sociais que a União Europeia oferecerá \"toda a ajuda necessária\" ao país dos Balcãs.</strong></p>\n\n<p><em><strong>* É proibida a reprodução deste conteúdo.</strong></em></p>",
-   "imagem": "dados/imagens/servia-decreta-luto-nacional-de-tres-dias-apos-explosao-em-fabrica.jpg",
-   "autor": "Lusa",
-   "data_iso": "2026-12-12T14:48:00-03:00",
-   "editoria": "Internacional",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/servia-decreta-luto-nacional-de-tres-dias-apos-explosao-em-fabrica",
-   "tags": [
-    "Sérvia",
-    "explosão",
-    "fábrica",
-    "mortos",
-    "feridos"
    ]
   },
   {
@@ -2233,45 +2214,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "brasil-luta-mas-e-eliminado-nas-quartas-do-mundial-de-vela-no-rj",
-   "titulo": "Brasil luta, mas é eliminado nas quartas do Mundial de Vela no RJ",
-   "resumo": "A seleção brasileira foi incansável na regata decisiva (Golden Race) por vaga nas semifinais da Copa do Mundo de Vela, no Rio de Janeiro, mas na reta final foi ultrapassada pela Espanha e acabou eliminada da competição, ao chegar em...",
-   "corpo_html": "<p>A seleção brasileira foi incansável na regata decisiva (Golden Race) por vaga nas semifinais da Copa do Mundo de Vela, no Rio de Janeiro, mas na reta final foi ultrapassada pela Espanha e acabou eliminada da competição, ao chegar em terceiro lugar do Grupo C. Os vencedores foram os espanhóis, seguidos pelos franceses – ambos avançaram de fase. A equipe italiana terminou em quarto lugar e também se despediu da competição.</p>\n\n<p>Liderada pelo bicampeão olímpico Robert Scheidt, a equipe Amarelinha ocupava o quarto lugar na chave C, com cinco pontos, antes de começar a regata final, que valia pontuação dobrada. A prova na Baía de Guanabara decorreu com mudanças de posição durante o percurso. Quem brilhou foi a Espanha, que passou boa parte da prova em último lugar. Perto do fim, os espanhóis reagiram e deixaram para trás italianos, brasileiros e franceses.</p>\n\n<blockquote>\n\n \n\n \n\n \n\n \n\n<a href=\"https://www.instagram.com/reel/Dg0UjHARCdv/?utm_source=ig_embed&amp;amp;utm_campaign=loading\" target=\"_blank\" rel=\"noopener nofollow\"><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/brasil-conhece-rivais-da-1a-fase-da-copa-do-mundo-feminina-de-2027\" target=\"_blank\" rel=\"noopener nofollow\">Brasil conhece rivais da 1ª fase da Copa do Mundo Feminina de 2027.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/conheca-os-adversarios-do-brasil-na-1a-fase-da-copa-do-mundo-feminina\" target=\"_blank\" rel=\"noopener nofollow\">Conheça os adversários do Brasil na 1ª fase da Copa do Mundo Feminina.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/fifa-reabre-venda-de-ingressos-para-copa-feminina-na-segunda-feira\" target=\"_blank\" rel=\"noopener nofollow\">Fifa reabre venda de ingressos para Copa Feminina na segunda-feira.</a></li></ul></a>\n\n<a href=\"https://www.instagram.com/reel/Dg0UjHARCdv/?utm_source=ig_embed&amp;amp;utm_campaign=loading\" target=\"_blank\" rel=\"noopener nofollow\">Ver esse post no Instagram</a>\n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n<p><a href=\"https://www.instagram.com/reel/Dg0UjHARCdv/?utm_source=ig_embed&amp;amp;utm_campaign=loading\" target=\"_blank\" rel=\"noopener nofollow\">Um post compartilhado por CBVela | Confederação Brasileira de Vela (@cbvelaoficial)</a></p>\n\n</blockquote>\n\n<p>“Fizemos um bom trabalho, fomos evoluindo regata a regata, desde as oitavas até agora. Entramos para vencer e tivemos chances de sair com vaga na próxima fase. Faz parte do esporte e a pontuação dobrada nos colocou vivos com chances na regata final, mesmo estando em quarto. É um projeto grande e que vai deixar legado para o futuro para a vela brasileira. Não sei se estarei no próximo, mas a equipe tem um caminho a seguir”, analisou Scheidt.</p>\n\n<p>As quartas de final da Copa tiveram início na última segunda (7), sob chuva. A seleção encerrou em quarto lugar a primeira regata, somando apenas um ponto. A França liderou, seguida por Itália e Espanha. As equipes do Grupo C voltaram a competir na quarta (9). Os brasileiros finalizaram em terceiro lugar, depois de Espanha (1º) e Itália (2º). Os franceses terminaram em último lugar.</p>\n\nDemais classificados\n\n<p>Na chave D, a Lituânia carimbou a vaga nas semifinais ao vencer a Golden Race, seguida pelos Estados Unidos, que também avançou. Já Alemanha e Malásia foram eliminados.</p>\n\n<p>As últimas vagas seguem em disputa. Apenas dos dois primeiros colocados em cada chave selam a classificação. No grupo A estão, Dinamarca, Grã-Bretanha, Argentina e Suíça. Já o grupo B reúnde Austrália, Portugal, Países Baixos e Canadá.</p>\n\n<p>As semifinais da Copa do Mundo de Vela ocorrerão neste sábado (12), com oito seleções divididas em dois grupos de quatro países. Os dois primeiros colocados de cada chave lutarão pelo título mundial na final no domingo (13).</p>",
-   "imagem": "dados/imagens/brasil-luta-mas-e-eliminado-nas-quartas-do-mundial-de-vela-no-rj.jpeg",
-   "autor": "Agência Brasil",
-   "data_iso": "2026-12-11T18:44:00-03:00",
-   "editoria": "Esporte",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/brasil-luta-mas-e-eliminado-nas-quartas-do-mundial-de-vela-no-rj",
-   "tags": [
-    "Esportes",
-    "seleção brasileira",
-    "copa do mundo de vela",
-    "Robert Scheidt",
-    "Baía de Guanabara",
-    "quartas de final"
-   ]
-  },
-  {
-   "id": "homem-morre-apos-ser-atingido-por-raio-em-praia-grande-litoral-de-sp",
-   "titulo": "Homem morre após ser atingido por raio em Praia Grande, litoral de SP",
-   "resumo": "A queda de um raio durante um temporal fez três vítimas na manhã desta sexta-feira (11) em Praia Grande (SP), na Praia do Boqueirão. Após ser atingido, um homem, de 32 anos, teve uma parada cardiorrespiratória e morreu. Mesmo com...",
-   "corpo_html": "<p><strong>A queda de um raio durante um temporal fez três vítimas na manhã desta sexta-feira (11) em Praia Grande (SP), na Praia do Boqueirão. Após ser atingido, um homem, de 32 anos, teve uma parada cardiorrespiratória e morreu. Mesmo com atendimento dos socorristas, que fizeram tentativas de reanimação, não foi possível salvá-lo.</strong></p>\n\n<p><strong>Mais duas pessoas que estavam na faixa de areia ficaram feridas, aparentemente sem gravidade</strong>. Elas já estavam conscientes quando foram atendidas pelos bombeiros.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/raio-atinge-plataforma-da-petrobras-200-quilometros-da-costa-do-rio\" target=\"_blank\" rel=\"noopener nofollow\">Raio atinge plataforma da Petrobras a 200 quilômetros da costa do Rio.</a></li></ul><strong>A região foi atingida por um temporal com ventos fortes, de 60 quilômetros por hora, e raios</strong>. Um alerta por celular foi enviado às 11h pela Defesa Civil, avisando do perigo. Até as 15h de hoje, o estado teve 21 alertas, dos quais 11 por celulares. Segundo a Defesa Civil estadual, Praia Grande registrou 363 raios nesta sexta-feira.</p>\n\n<p><strong>Em outra praia próxima, a da Guilhermina, duas pessoas ficaram feridas durante o vendaval.</strong> Uma mulher foi atingida por um carrinho que vendia produtos na praia e que tombou com a força dos ventos. Ela sofreu queimaduras em 20% do corpo. A segunda vítima tinha um ferimento na altura da tíbia e recebeu uma sutura. Ambas foram atendidas no Pronto-Socorro Central e não estão em risco.</p>",
-   "imagem": "dados/imagens/homem-morre-apos-ser-atingido-por-raio-em-praia-grande-litoral-de-sp.jpg",
-   "autor": "Guilherme Jeronymo - Repórter da Agência Brasil",
-   "data_iso": "2026-12-11T17:38:00-03:00",
-   "editoria": "Meio Ambiente",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/homem-morre-apos-ser-atingido-por-raio-em-praia-grande-litoral-de-sp",
-   "tags": [
-    "litoral de São Paulo",
-    "Praia Grande",
-    "raios",
-    "chuvas",
-    "emergência ambiental"
-   ]
-  },
-  {
    "id": "quatro-estados-est-c3-a3o-em-nivel-de-alerta-para-alta-de-covid-19",
    "titulo": "Quatro estados estão em nível de alerta para alta de covid-19",
    "resumo": "Os casos de Síndrome Respiratória Aguda Grave (SRAG) por covid-19 mantêm sinal de crescimento no país nas últimas seis semanas. Alguns estados entraram recentemente no nível de alerta: Distrito Federal, Rio de Janeiro, Espírito Santo e...",
@@ -2307,24 +2249,6 @@ window.GM_DADOS = {
     "coxinha contaminada",
     "Tomix",
     "Tutti Quitute"
-   ]
-  },
-  {
-   "id": "dino-envia-fachin-pedido-da-pf-para-investigar-instituto-de-mendonca",
-   "titulo": "Dino envia a Fachin pedido da PF para investigar instituto de Mendonça",
-   "resumo": "O ministro Flávio Dino, do Supremo Tribunal Federal (STF), enviou ao presidente da Corte, ministro Edson Fachin, um pedido da Polícia Federal (PF) para investigar suspeitas de exploração de prestígio envolvendo o nome do ministro André...",
-   "corpo_html": "<p><strong>O ministro Flávio Dino, do Supremo Tribunal Federal (STF), enviou ao presidente da Corte, ministro Edson Fachin, um pedido da Polícia Federal (PF) para investigar suspeitas de exploração de prestígio envolvendo o nome do ministro André Mendonça, do próprio STF.</strong></p>\n\n<p>O pedido da PF recebeu parecer favorável da Procuradoria-Geral da República (PGR), que viu necessidade de se prosseguirem as investigações sobre as ligações entre Mendonça e o deputado federal Cezinha de Madureira (PL-SP) com o ex-banqueiro Daniel Vorcaro.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-manda-pf-complementar-relatorios-sobre-ministros-e-master\" target=\"_blank\" rel=\"noopener nofollow\">Fachin manda PF complementar relatórios sobre ministros e Master.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/gonet-pede-pf-complemento-de-relatorios-sobre-ministros-e-master\" target=\"_blank\" rel=\"noopener nofollow\">Gonet pede à PF complemento de relatórios sobre ministros e Master.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/pf-diz-que-nao-ha-conversas-de-mendonca-com-vorcaro\" target=\"_blank\" rel=\"noopener nofollow\">PF diz que não há conversas de Mendonça com Vorcaro .</a></li></ul>Os investigadores também querem avançar na investigação do Instituto Iter, do qual Mendonça já foi sócio-majoritário.</p>\n\n<p>André Mendonça é o relator dos casos relacionados à Operação Compliance Zero, da qual Vorcaro é o principal alvo, suspeito de corrupção de agentes públicos e fraudes financeiras bilionárias supostamente praticadas no Banco Master.<br>\n<br>\n<a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da Agência Brasil no WhatsApp</a></p>\n\n<p>Devido a um pedido anterior de investigação sobre suas ligações com Vorcaro, o ministro André Mendonça ficou meses sem poder relatar o caso, que teve os autos remetidos ao gabinete do presidente do STF, ministro Edson Fachin.</p>\n\n<p>A partir de mensagens extraídas dos aparelhos de Vorcaro, a PF já havia descoberto que o ex-banqueiro se reuniu com Mendonça, por intermediação de Cezinha, na sede do Instituto Iter, em 14 de março de 2025.</p>\n\n<p>Na quinta-feira (10), Fachin decidiu devolver o caso para a relatoria de Mendonça, alegando não mais subsistirem as razões que haviam motivado a remessa dos autos para a presidência.</p>\n\n<p>A medida foi tomada depois que relatórios recentes da PF, pedidos pela presidência do STF enviados diretamente a Fachin, <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/pf-diz-que-nao-ha-conversas-de-mendonca-com-vorcaro\" target=\"_blank\" rel=\"noopener nofollow\">reduziram as suspeitas</a> sobre Mendonça.</p>\n\n<p><strong>Com o novo pedido de Dino, Fachin terá agora de decidir se leva o caso para apreciação do plenário. </strong>Isso porque, pela regra constitucional, o único órgão competente para processar e julgar ministros do STF é o próprio plenário da Corte.</p>\n\nEntenda\n\n<p>Dino é relator de um processo que tem como alvo o deputado Cezinha de Madureira, no âmbito do qual a PF informou ter encontrado indícios de um suposto esquema para comercializar a influência sobre decisões de Mendonça.</p>\n\n<p>A PF diz querer investigar “correlações” entre um encontro entre Vorcaro e Mendonça e a entrada de Cezinha como sócio com uma participação de 4% no Instituto Iter, um mês após a reunião.</p>\n\n<p>Outros pontos a serem investigados, indica a PF, é a contratação por R$ 5 milhões de Valéria Linhares, esposa de Cezinha, para atuar exatamente no caso Master. Os investigadores querem comprovar se houve de fato algum serviço prestado, após não encontrarem nenhum ato processual praticado pelo escritório da advogada.</p>\n\n<p>Uma outra suspeita diz respeito a transferências de R$ 750 mil para o escritório de Valéria feitas pelo escritório de advocacia que representava o ex-governador do Rio Cláudio Castro. Após os repasses, processos ligados ao político tiveram o andamento suspenso por Mendonça, aponta a PF.</p>\n\nRessalva\n\n<p>Em sua manifestação, a PF explicou que buscou atender à exigência da PGR, que determinou o relato de toda informação com “potencialidade de interesse penal”. <strong>O relatório parcial de investigação alerta ter encontrado apenas menções a ministro do Supremo.</strong></p>\n\n<p>A PF disse que maior parte das inferências diz respeito a declarações de terceiros, e que “não há, nos elementos reunidos, notícia de solicitação, de aceitação ou de recebimento de vantagem indevida por integrante do Poder Judiciário”.</p>",
-   "imagem": "dados/imagens/dino-envia-fachin-pedido-da-pf-para-investigar-instituto-de-mendonca.jpg",
-   "autor": "Felipe Pontes - Repórter da Agência Brasil",
-   "data_iso": "2026-12-11T16:23:00-03:00",
-   "editoria": "Justiça",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-envia-fachin-pedido-da-pf-para-investigar-instituto-de-mendonca",
-   "tags": [
-    "stf",
-    "André Mendonça",
-    "Edson Fachin",
-    "Polícia Federal"
    ]
   },
   {
@@ -2384,24 +2308,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "golpistas-simulam-audiencias-judiciais-para-roubar-dados-bancarios",
-   "titulo": "Golpistas simulam audiências judiciais para roubar dados bancários",
-   "resumo": "Golpistas têm se passado por defensores públicos federais para aplicar golpes por meio de videochamadas que simulam audiências em tribunais superiores. Segundo a Defensoria Pública da União, foram registradas pelo menos 137 tentativas de...",
-   "corpo_html": "<p><strong>Golpistas têm se passado por defensores públicos federais para aplicar golpes por meio de videochamadas que simulam audiências em tribunais superiores. </strong></p>\n\n<p>Segundo a Defensoria Pública da União,<strong> foram registradas pelo menos 137 tentativas de golpes utilizando nomes de defensores públicos federais em 2026.</strong> Em pelo menos três casos, as vítimas tiveram prejuízos financeiros.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inss-alerta-para-golpes-relacionados-prova-de-vida\" target=\"_blank\" rel=\"noopener nofollow\">INSS alerta para golpes relacionados à prova de vida.</a></li></ul>Durante o contato, feito por mensagens de WhatsApp ou ligações telefônicas, os criminosos tentam obter dados de biometria facial, senhas bancárias e documentos pessoais das vítimas. </p>\n\n<p>Nos casos de falsas audiências, as vítimas receberam <em>links</em> para participar das videochamadas.</p>\n\n<p>&gt;&gt; Siga o canal da Agência Brasil no <a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">WhatsApp</a></p>\n\n<p><strong>Para dar credibilidade à abordagem, os criminosos utilizam nomes e imagens de defensores públicos, além da logomarca da instituição e de informações verdadeiras sobre processos judiciais. </strong></p>\n\n<p>Em geral, anunciam decisões favoráveis e exigem pagamentos ou dados bancários para liberar supostos valores.</p>\n\nCasos registrados\n\n<p>Em Caruaru (PE), um homem recebeu uma mensagem de alguém que se passava pela defensora responsável por seu processo. O golpista apresentou informações verdadeiras sobre a ação e enviou um <em>link</em> para uma suposta audiência em um tribunal superior, na qual seria anunciada uma decisão favorável.</p>\n\n<p>Durante a videochamada, um falso procurador solicitou uma transferência por Pix, alegando que o procedimento seria necessário para garantir a \"isenção e congelamento de saldo\".</p>\n\n<p>O homem recusou o pagamento e procurou a DPU, que confirmou a tentativa de golpe.</p>\n\n<p>Em Campinas (SP), uma mulher foi abordada de maneira semelhante, em novembro. Após receber uma mensagem sobre uma suposta vitória judicial, participou de uma falsa audiência do Superior Tribunal de Justiça (STJ) e forneceu dados pessoais, incluindo sua senha bancária.</p>\n\n<p>Ao procurar a Caixa Econômica Federal, foi alertada sobre a possibilidade de fraude. A DPU orientou a mulher a alterar suas senhas e registrar boletim de ocorrência. Até a data do atendimento, ela não havia sofrido prejuízo financeiro.</p>\n\nOrientações\n\n<p><strong>A DPU recomenda que pessoas que recebam mensagens suspeitas em nome da instituição confirmem as informações diretamente com a Defensoria, por telefone ou presencialmente, antes de fornecer dados pessoais.</strong></p>\n\n<p>Os contatos oficiais das unidades da DPU em todo o país podem ser <a href=\"https://www.dpu.def.br/contatos-dpu \" target=\"_blank\" rel=\"noopener nofollow\">acessados pela internet</a>. </p>\n\n<p><strong>A instituição reforça que todos os seus serviços são gratuitos, em qualquer fase do processo. </strong>Alerta também que não é necessário realizar pagamentos por Pix, boleto, depósito ou cartão de crédito para receber precatórios, que são valores devidos pelo poder público após decisões judiciais definitivas.</p>\n\n<p>A liberação desses recursos ocorre em bancos credenciados, mediante alvará judicial, presencialmente pelo beneficiário ou por advogado com procuração.</p>\n\n<p><strong>A Defensoria também recomenda atenção a possíveis sinais de falsificação em documentos e mensagens, como erros de português, logomarcas incorretas e problemas de formatação.</strong></p>",
-   "imagem": "dados/imagens/golpistas-simulam-audiencias-judiciais-para-roubar-dados-bancarios.jpg",
-   "autor": "Pedro Peduzzi – Repórter da Agência Brasil",
-   "data_iso": "2026-12-11T11:47:00-03:00",
-   "editoria": "Justiça",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/golpistas-simulam-audiencias-judiciais-para-roubar-dados-bancarios",
-   "tags": [
-    "DPU",
-    "golpe",
-    "tentativa de golpe",
-    "Defensoria Pública da União"
-   ]
-  },
-  {
    "id": "censo-54-dos-alunos-na-pos-graduacao-sao-mulheres",
    "titulo": "Censo: 54% dos alunos na pós-graduação são mulheres",
    "resumo": "Na paisagem seca e típica da Caatinga, a geógrafa potiguar Larissa Queiroz, de 28 anos, enxerga luzes e rochas por onde passa. As pedras aparecem em formatos de rostos, casas, plantas e memórias. Dos tempos que estudava para ser mestra e...",
@@ -2439,45 +2345,6 @@ window.GM_DADOS = {
     "big techs",
     "Gastos Públicos"
    ]
-  },
-  {
-   "id": "1855158",
-   "titulo": "Enviado da ONU pede diálogo e ordem para superar crises na Guiné-Bissau",
-   "resumo": "Representante especial do secretário-geral esteve na capital guineense para acompanhar transição que agora se estende até novembro de 2027; na visita, Leonardo Simão falou de saídas para romper o ciclo de crises e garantir uma transição...",
-   "corpo_html": "Representante especial do secretário-geral esteve na capital guineense para acompanhar transição que agora se estende até novembro de 2027; na visita, Leonardo Simão falou de saídas para romper o ciclo de crises e garantir uma transição estável no país africano.",
-   "imagem": "dados/imagens/1855158.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-11T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855158",
-   "tags": []
-  },
-  {
-   "id": "1855156",
-   "titulo": "Unicef celebra 80 anos ouvindo as gerações que vão moldar o futuro",
-   "resumo": "Agência organizou encontro na Assembleia Geral com crianças e jovens com reflexões sobre desafios encontrados pelas crianças e uma grande ausculta de seus sonhos e anseios; evento contou com representantes de governos e da sociedade civil,...",
-   "corpo_html": "Agência organizou encontro na Assembleia Geral com crianças e jovens com reflexões sobre desafios encontrados pelas crianças e uma grande ausculta de seus sonhos e anseios; evento contou com representantes de governos e da sociedade civil, artistas e celebridades e embaixadores da Boa Vontade.&nbsp;",
-   "imagem": "dados/imagens/1855156.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-11T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855156",
-   "tags": []
-  },
-  {
-   "id": "1855151",
-   "titulo": "Acnur lança apelo para apoiar deslocados internos em inverno extremo",
-   "resumo": "Em casas destruídas e abrigos improvisados, milhões de pessoas em países como Afeganistão, Síria, Ucrânia e Líbano enfrentam temperaturas extremamente baixas; Acnur busca US$ 50 milhões para proteger os afetados.",
-   "corpo_html": "Em casas destruídas e abrigos improvisados, milhões de pessoas em países como Afeganistão, Síria, Ucrânia e Líbano enfrentam temperaturas extremamente baixas; Acnur busca US$ 50 milhões para proteger os afetados.",
-   "imagem": "dados/imagens/1855151.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-11T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855151",
-   "tags": []
   },
   {
    "id": "camara-comeca-analisar-pec-do-ajuste-fiscal",
@@ -2586,26 +2453,6 @@ window.GM_DADOS = {
     "big techs",
     "bancos",
     "mercado financeiro"
-   ]
-  },
-  {
-   "id": "caminhos-da-reportagem-vence-1o-premio-cofen-de-jornalismo",
-   "titulo": "Caminhos da Reportagem vence 1º Prêmio Cofen de Jornalismo",
-   "resumo": "O Caminhos da Reportagem, programa da TV Brasil, foi vencedor do 1º Prêmio Cofen de Jornalismo, no Eixo I – Jornalismo Profissional, categoria Televisão. O programa conquistou o prêmio com o episódio Covid-19: entre ausências e memórias....",
-   "corpo_html": "<p><strong>O Caminhos da Reportagem, programa da TV Brasil, foi vencedor do 1º Prêmio Cofen de Jornalismo, no Eixo I – Jornalismo Profissional, categoria Televisão.</strong> <strong>O programa conquistou o prêmio com o episódio <em>Covid-19: entre ausências e memórias. </em>Esta foi a primeira edição do prêmio oferecido pelo Conselho Federal de Enfermagem (Cofen), que valorizou reportagens que reconhecem o papel da enfermagem no país.</strong></p>\n\n<p>O episódio revisitou um momento que marcou a história mundial: a pandemia de covid-19, que teve início há 5 anos. O programa abordou desde a chegada do vírus e os primeiros óbitos até o colapso do sistema de saúde, marcado pela escassez de equipamentos, a crise de oxigênio em Manaus e a sobrecarga extrema de profissionais da saúde e sepultadores.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-09/caminhos-da-reportagem-da-tv-brasil-vence-premio-vladimir-herzog\" target=\"_blank\" rel=\"noopener nofollow\">Caminhos da Reportagem, da TV Brasil, leva Prêmio Vladimir Herzog.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/agencia-brasil-ganha-o-primeiro-lugar-no-premio-caudf-de-jornalismo\" target=\"_blank\" rel=\"noopener nofollow\">Agência Brasil ganha o primeiro lugar no Prêmio CAU/DF de Jornalismo.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/agencia-brasil-conquista-1o-lugar-no-premio-einstein-admirados\" target=\"_blank\" rel=\"noopener nofollow\">Agência Brasil conquista 1º lugar no Prêmio Einstein +Admirados.</a></li></ul>Através de relatos pessoais de familiares enlutados, trabalhadores da linha de frente e especialistas, a reportagem também destaca o avanço científico histórico na produção nacional da vacina pela Fiocruz em contraponto aos impactos duradouros da desinformação, que até hoje compromete a adesão vacinal entre crianças e idosos.</p>\n\n<p>O episódio <em>Covid-19: entre ausências e memórias </em> foi feito pela equipe de São Paulo, composta por Ana Graziela Aguiar na reportagem, produção e edição; Acácio Barros, na produção; JM Barboza, na reportagem cinematográfica; auxílio técnico de Eduardo Domingues, João Batista de Lima, Jone Ferreira e Rafael Carvalho; colaboração técnica de Caio Araújo; edição e finalização de imagens de Rodrigo Botosso; pesquisa de Acervo EBC de Fábio Albuquerque; e artes de Aleixo Leite, Caroline Ramos e Wagner Maia.</p>\n\n&gt;&gt; Assista <em>Covid-19: entre ausências e memórias</em>:",
-   "imagem": "dados/imagens/caminhos-da-reportagem-vence-1o-premio-cofen-de-jornalismo.jpg",
-   "autor": "Agência Brasil",
-   "data_iso": "2026-12-10T16:44:00-03:00",
-   "editoria": "Saúde",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/caminhos-da-reportagem-vence-1o-premio-cofen-de-jornalismo",
-   "tags": [
-    "caminhos da reportagem",
-    "1º Prêmio Cofen de Jornalismo",
-    "TV Brasil",
-    "covid-19",
-    "EBC",
-    "multimídia"
    ]
   }
  ]
