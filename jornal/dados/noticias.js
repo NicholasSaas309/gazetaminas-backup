@@ -8,7 +8,7 @@ window.GM_DADOS = {
   "Brasil de Fato"
  ],
  "credito_fonte": "Agência Brasil • ONU News • Agência Pública • Brasil de Fato",
- "atualizado_em": "2026-12-17T01:10:31.457235+00:00",
+ "atualizado_em": "2026-12-17T07:50:50.700369+00:00",
  "editorias": [
   "Política",
   "Economia",
@@ -23,6 +23,26 @@ window.GM_DADOS = {
   "Geral"
  ],
  "noticias": [
+  {
+   "id": "nova-resolucao-amplia-participacao-da-sociedade-civil-na-escolha-da-ouvidoria-geral-da-dpe",
+   "titulo": "Nova resolução amplia participação da sociedade civil na escolha da Ouvidoria-Geral da DPE-RS",
+   "resumo": "Entidades habilitadas passam a ter direito a até três votos na formação da lista tríplice que será encaminhada ao Conselho Superior da instituição Fonte",
+   "corpo_html": "Entidades habilitadas passam a ter direito a até três votos na formação da lista tríplice que será encaminhada ao Conselho Superior da instituição\n<p><a href=\"https://www.brasildefato.com.br/2026/12/16/nova-resolucao-amplia-participacao-da-sociedade-civil-na-escolha-da-ouvidoria-geral-da-dpe-rs/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Fabiana Reinholz",
+   "data_iso": "2026-12-17T01:32:05+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/16/nova-resolucao-amplia-participacao-da-sociedade-civil-na-escolha-da-ouvidoria-geral-da-dpe-rs/",
+   "tags": [
+    "Direitos Humanos",
+    "aperfeiçoamento institucional",
+    "autonomia da sociedade civil",
+    "conselho consultivo de participação social",
+    "Conselho Superior da DPE-RS",
+    "defensoria pública"
+   ]
+  },
   {
    "id": "intercambio-teatral-entre-brasil-e-russia-pode-inspirar-novos-projetos-culturais-no-brics",
    "titulo": "Intercâmbio teatral entre Brasil e Rússia pode inspirar novos projetos culturais no Brics",
@@ -462,21 +482,6 @@ window.GM_DADOS = {
     "Hugo Motta",
     "Presidência da Câmara",
     "Congresso Nacional"
-   ]
-  },
-  {
-   "id": "plenaria-nacional-vai-reunir-mulheres-negras-de-todo-o-pais-no-dia-4-de-janeiro-em-brasili",
-   "titulo": "Plenária nacional vai reunir mulheres negras de todo o país no dia 4 de janeiro, em Brasília",
-   "resumo": "Organizações de mulheres negras de diferentes regiões do país se reúnem em Brasília, no dia 4 de janeiro de 2027, para discutir a conjuntura política nacional e fortalecer a mobilização pela indicação de uma mulher negra ao Supremo...",
-   "corpo_html": "Organizações de mulheres negras de diferentes regiões do país se reúnem em Brasília, no dia 4 de janeiro de 2027, para discutir a conjuntura política nacional e fortalecer a mobilização pela indicação de uma mulher negra ao Supremo Tribunal Federal (STF). A Plenária Nacional das Mulheres Negras também terá como pauta a definição dos próximos […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/16/plenaria-nacional-vai-reunir-mulheres-negras-de-todo-o-pais-no-dia-4-de-janeiro-em-brasilia/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-16T21:45:10+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/16/plenaria-nacional-vai-reunir-mulheres-negras-de-todo-o-pais-no-dia-4-de-janeiro-em-brasilia/",
-   "tags": [
-    "Direitos"
    ]
   },
   {
@@ -998,6 +1003,71 @@ window.GM_DADOS = {
     "trabalho de cuidado",
     "Trabalho Voluntário"
    ]
+  },
+  {
+   "id": "1855193",
+   "titulo": "Guterres concede última entrevista a jornalistas citando “década de extremos”",
+   "resumo": "Secretário-geral da ONU realizou nesta quarta-feira sua última conversa com jornalistas; ele antecipou um cenário multipolar, no qual o poder vai continuar saindo das mãos de governos e pessoas para as corporações e passando dos seres...",
+   "corpo_html": "Secretário-geral da ONU realizou nesta quarta-feira sua última conversa com jornalistas; ele antecipou um cenário multipolar, no qual o poder vai continuar saindo das mãos de governos e pessoas para as corporações e passando dos seres humanos para as máquinas.",
+   "imagem": "dados/imagens/1855193.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-16T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855193",
+   "tags": []
+  },
+  {
+   "id": "1855185",
+   "titulo": "Conselho de Segurança analisa sanções aos que financiam gangues no Haiti",
+   "resumo": "Ofensiva em Carrefour com tropas salvadorenhas deixa ao menos 297 mortos e 16 mil deslocados; alto comissário da ONU Volker Turk pede investigação independente e rigor no embargo de armas lembrando que “nenhum armamento é fabricado no...",
+   "corpo_html": "Ofensiva em Carrefour com tropas salvadorenhas deixa ao menos 297 mortos e 16 mil deslocados; alto comissário da ONU Volker Turk pede investigação independente e rigor no embargo de armas lembrando que “nenhum armamento é fabricado no país”.",
+   "imagem": "dados/imagens/1855185.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-16T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855185",
+   "tags": []
+  },
+  {
+   "id": "1855179",
+   "titulo": "Podcast ONU News: como educação e cultura podem transformar vidas",
+   "resumo": "Valcides de Araújo Silva é diretor regional do Sesc-DF, em Brasília; em 2028, a entidade deve inaugurar o Sesc Cultural, um dos maiores complexos do setor na capital brasileira; nesta entrevista, ele fala de ações de apoio social a...",
+   "corpo_html": "Valcides de Araújo Silva é diretor regional do Sesc-DF, em Brasília; em 2028, a entidade deve inaugurar o Sesc Cultural, um dos maiores complexos do setor na capital brasileira; nesta entrevista, ele fala de ações de apoio social a comerciários e suas famílias no Brasil; proposta é tornar a cultura mais acessível.",
+   "imagem": "dados/imagens/1855179.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-16T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855179",
+   "tags": []
+  },
+  {
+   "id": "1855186",
+   "titulo": "Violência no Sudão força fuga de mais de 130 mil crianças no Nilo Azul",
+   "resumo": "ONU segue dando auxílio sob bombardeios e falta de combustível; Ocha registra 11 mil consultas médicas em nove dias; Unicef vacina mais de 250 mil crianças contra a pólio; OMS entrega 28 toneladas de insumos médicos em 13 estados.",
+   "corpo_html": "ONU segue dando auxílio sob bombardeios e falta de combustível; Ocha registra 11 mil consultas médicas em nove dias; Unicef vacina mais de 250 mil crianças contra a pólio; OMS entrega 28 toneladas de insumos médicos em 13 estados.",
+   "imagem": "dados/imagens/1855186.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-16T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855186",
+   "tags": []
+  },
+  {
+   "id": "1855181",
+   "titulo": "Investimento em saúde nos países ricos é 300 vezes maior que nos de renda baixa",
+   "resumo": "Enquanto economias desenvolvidas alocam US$ 2.814 por pessoa, nações mais pobres destinam apenas US$ 9; em muitos contextos, dívida pública limita capacidade de investimento na saúde.",
+   "corpo_html": "Enquanto economias desenvolvidas alocam US$ 2.814 por pessoa, nações mais pobres destinam apenas US$ 9; em muitos contextos, dívida pública limita capacidade de investimento na saúde.",
+   "imagem": "dados/imagens/1855181.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-16T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855181",
+   "tags": []
   },
   {
    "id": "incendio-em-marina-atinge-dez-barcos-e-deixa-ferido-em-caraguatatuba",
@@ -1720,6 +1790,84 @@ window.GM_DADOS = {
    ]
   },
   {
+   "id": "1855178",
+   "titulo": "Fórum de Governança da Internet aborda rápido avanço da IA",
+   "resumo": "Encontro em Nairobi reúne mais de 11 mil participantes; na abertura, secretário-geral da ONU disse que nenhum governo ou empresa consegue governar a rede digital global sozinho.",
+   "corpo_html": "Encontro em Nairobi reúne mais de 11 mil participantes; na abertura, secretário-geral da ONU disse que nenhum governo ou empresa consegue governar a rede digital global sozinho.",
+   "imagem": "dados/imagens/1855178.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-15T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855178",
+   "tags": []
+  },
+  {
+   "id": "1855173",
+   "titulo": "Regime russo em escolas da Ucrânia foi crime contra humanidade, diz Comissão",
+   "resumo": "Segundo especialistas em direitos humanos, autoridades teriam praticado perseguição ao impor seu sistema pedagógico e uma educação patriótico-militar nas áreas ucranianas.",
+   "corpo_html": "Segundo especialistas em direitos humanos, autoridades teriam praticado perseguição ao impor seu sistema pedagógico e uma educação patriótico-militar nas áreas ucranianas.",
+   "imagem": "dados/imagens/1855173.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-15T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855173",
+   "tags": []
+  },
+  {
+   "id": "1855170",
+   "titulo": "Timor-Leste na linha de frente contra o El Niño no Sudeste Asiático",
+   "resumo": "Fenômeno climático já ameaça colheitas de 2027; rios secam e safras de milho e arroz estão em risco; famílias chegam a caminhar 3km por água potável; FAO adverte que se deve agir antes do agravamento da crise para salvar vidas e lavouras.",
+   "corpo_html": "Fenômeno climático já ameaça colheitas de 2027; rios secam e safras de milho e arroz estão em risco; famílias chegam a caminhar 3km por água potável; FAO adverte que se deve agir antes do agravamento da crise para salvar vidas e lavouras.",
+   "imagem": "dados/imagens/1855170.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-15T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855170",
+   "tags": []
+  },
+  {
+   "id": "1855167",
+   "titulo": "América Latina tem três vezes média global de homicídios de crianças e jovens",
+   "resumo": "Somente no Brasil foram 2.079 assassinatos nesta faixa etária, em 2025; Unicef enfatiza que nenhuma criança deve crescer sob a sombra do medo em meio à violência armada que rouba infâncias e ameaça escolas.",
+   "corpo_html": "Somente no Brasil foram 2.079 assassinatos nesta faixa etária, em 2025; Unicef enfatiza que nenhuma criança deve crescer sob a sombra do medo em meio à violência armada que rouba infâncias e ameaça escolas.",
+   "imagem": "dados/imagens/1855167.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-15T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855167",
+   "tags": []
+  },
+  {
+   "id": "1855166",
+   "titulo": "Brasil deve investir ainda mais na descentralização e inclusão da cultura",
+   "resumo": "Diretor regional do Sesc-DF, Valcides de Araújo Silva, diz à ONU News que criações brasileiras no setor precisam chegar a outras pessoas fora do eixo Rio-São Paulo e ainda ao exterior; delegação da entidade lança livro na Universidade de...",
+   "corpo_html": "Diretor regional do Sesc-DF, Valcides de Araújo Silva, diz à ONU News que criações brasileiras no setor precisam chegar a outras pessoas fora do eixo Rio-São Paulo e ainda ao exterior; delegação da entidade lança livro na Universidade de Nova Iorque refletindo sobre outras culturas que formaram nação enquanto preparam complexo cultural para 2028.",
+   "imagem": "dados/imagens/1855166.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-15T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855166",
+   "tags": []
+  },
+  {
+   "id": "1855149",
+   "titulo": "Exposição na ONU mostra roupas de mulheres assassinadas por parceiros",
+   "resumo": "Exibição “Ela se Foi” mostra as vestimentas das vítimas e levanta um clamor contra a violência de gênero; evento fez parte dos 16 Dias de Ativismo contra o problema que atinge pelo menos uma em cada três mulheres no mundo; campanha...",
+   "corpo_html": "Exibição “Ela se Foi” mostra as vestimentas das vítimas e levanta um clamor contra a violência de gênero; evento fez parte dos 16 Dias de Ativismo contra o problema que atinge pelo menos uma em cada três mulheres no mundo; campanha terminou em 10 de dezembro, Dia dos Direitos Humanos.",
+   "imagem": "dados/imagens/1855149.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-15T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855149",
+   "tags": []
+  },
+  {
    "id": "sao-paulo-tem-primeira-morte-por-mpox-em-2026",
    "titulo": "São Paulo tem primeira morte por Mpox em 2026",
    "resumo": "O estado de São Paulo confirmou a primeira morte por mpox em 2026. A vítima é um homem de 30 anos, que morava na cidade de São Paulo, com histórico de viagem ao exterior, segundo informa a Secretaria de Estado da Saúde de São Paulo. O...",
@@ -1997,6 +2145,19 @@ window.GM_DADOS = {
     "Mortes",
     "casas destruídas"
    ]
+  },
+  {
+   "id": "1855165",
+   "titulo": "El Niño muito forte coloca mais de 2 milhões de crianças em risco no Burundi",
+   "resumo": "Evento climático extremo já está causando risco de inundações e deslizamentos de terra, comprometendo o acesso das crianças a água potável, serviços de saúde, nutrição, educação e proteção.&nbsp;",
+   "corpo_html": "Evento climático extremo já está causando risco de inundações e deslizamentos de terra, comprometendo o acesso das crianças a água potável, serviços de saúde, nutrição, educação e proteção.&nbsp;",
+   "imagem": "dados/imagens/1855165.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-14T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855165",
+   "tags": []
   },
   {
    "id": "doutor-cria-quer-ser-professor-e-ajudar-mais-pessoas-das-quebradas",
