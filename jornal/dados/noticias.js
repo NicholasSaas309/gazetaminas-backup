@@ -8,7 +8,7 @@ window.GM_DADOS = {
   "Brasil de Fato"
  ],
  "credito_fonte": "Agência Brasil • ONU News • Agência Pública • Brasil de Fato",
- "atualizado_em": "2026-12-18T20:11:13.241595+00:00",
+ "atualizado_em": "2026-12-18T23:57:38.360250+00:00",
  "editorias": [
   "Política",
   "Economia",
@@ -23,6 +23,440 @@ window.GM_DADOS = {
   "Geral"
  ],
  "noticias": [
+  {
+   "id": "ministerio-da-saude-entrega-sp-3-mil-frascos-de-vacina-contra-mpox",
+   "titulo": "Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox",
+   "resumo": "O Ministério da Saúde entregou nesta sexta-feira (18) três mil frascos da vacina contra a mpox ao estado de São Paulo, que concentra o maior número de casos confirmados no país. Com a aplicação intradérmica, cada frasco permite até cinco...",
+   "corpo_html": "<p><strong>O Ministério da Saúde entregou nesta sexta-feira (18) três mil frascos da vacina contra a mpox ao estado de São Paulo, que concentra o maior número de casos confirmados no país. </strong>Com a aplicação intradérmica, cada frasco permite até cinco aplicações, segundo a pasta.</p>\n\n<p>As doses entregues fazem parte de um novo lote de 25 mil doses da vacina contra a mpox, quantitativo total que o fabricante do imunizante havia disponibilizado ao Brasil. As primeiras remessas estão sendo destinadas a 18 estados que concentram o maior número de casos da doença ou necessitam reforçar seus estoques locais. </p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mpox-entenda-sintomas-transmissao-vacinacao-e-tratamento\" target=\"_blank\" rel=\"noopener nofollow\">Mpox: entenda sintomas, transmissão, vacinação e tratamento.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-confirma-segunda-morte-por-mpox-em-2026\" target=\"_blank\" rel=\"noopener nofollow\">São Paulo confirma segunda morte por mpox em 2026.</a></li></ul><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no WhatsApp</a></p>\n\n<p>“A mpox é uma doença diferente e exige uma estratégia diferente, pois não há recomendação da Organização Mundial da Saúde para a vacinação em massa. Então, a estratégia precisa ser muito bem integrada e bem comunicada. Estamos em contato direto com as autoridades de saúde dos estados para fazer esse enfrentamento”, explicou o secretário-executivo do Ministério da Saúde, Adriano Massuda Massuda.</p>\n\nCenário epidemiológico\n\n<p><strong>Em 2026, o Brasil registrou 3.185 casos de mpox e 5 óbitos decorrentes da doença. </strong>No ano passado, foram 1.081 casos e 2 óbitos. Em 2022, quando houve o pico da doença no país, foram contabilizados 10.591 casos e 14 óbitos.</p>\n\n<p>No estado de São Paulo, em 2026, foram registrados 993 casos e dois óbitos. Neste ano, o estado aplicou 3.120 doses da vacina contra a mpox, das quais 959 foram administradas em dezembro, até o dia 16.</p>\n\nQuem pode se vacinar\n\n<p>A Organização Mundial da Saúde (OMS) não recomenda a vacinação em massa e sim dos grupos de pessoas mais vulneráveis. A mpox é uma doença que evolui para casos graves em pessoas com baixíssima imunidade, especialmente pessoas com HIV/aids com baixa contagem de linfócitos CD4.</p>\n\n<p><strong>Segundo o Ministério da Saúde, para o público mais vulnerável, é fundamental a manutenção do seu tratamento para preservar a imunidade e evitar formas graves de mpox. </strong></p>\n\n<p>Desde ontem (17), o Sistema Único de Saúde (SUS) passou a recomendar a aplicação via subcutânea, prioritariamente, para pessoas vivendo com HIV/aids (PVHA) com contagem de linfócitos T-CD4+ inferior a 200 células/mm³. </p>\n\n<p>A vacinação também é recomendada ao grupo de todas as PVHA com CD4 acima de 200, usuários da profilaxia pré-exposição ao HIV (PrEP), profissionais de laboratório, que manipulam amostras de mpox, e pessoas de 18 a 49 anos após exposição de médio ou alto risco a casos suspeitos, prováveis ou confirmados. </p>\n\n<p>“As pessoas que fazem parte dos grupos elegíveis à vacinação devem procurar o serviço de saúde onde já são acompanhadas. A vacinação não substitui as demais medidas de prevenção”, destacou o ministério, em nota.</p>\n\nComo a mpox é transmitida\n\n<p><strong>A principal forma de transmissão é o contato direto com a pele, com as lesões ou as secreções de uma pessoa infectada. </strong></p>\n\n<p>O vírus também pode passar por contato íntimo, inclusive em relações sexuais; por beijos e abraços que envolvam áreas com lesões; pelo compartilhamento de roupas, toalhas, lençóis e utensílios; por gotículas respiratórias em contato próximo e prolongado; e por animais infectados.</p>\n\nComo se prevenir\n\n<ul>\n\t<li>Evite contato físico próximo com pessoas com suspeita ou confirmação de mpox;</li>\n\t<li>Não toque em lesões, feridas ou crostas de pessoas infectadas;</li>\n\t<li>Não compartilhe roupas, toalhas, lençóis, escovas de dente, talheres e outros objetos pessoais;</li>\n\t<li>Lave as mãos com frequência, com água e sabão, ou use álcool em gel; evite contato com objetos e superfícies que possam estar contaminados;</li>\n\t<li>Procure atendimento ao apresentar sintomas e siga as orientações dos profissionais e</li>\n\t<li>Vacine-se, se fizer parte dos grupos indicados.</li>\n</ul>",
+   "imagem": "dados/imagens/ministerio-da-saude-entrega-sp-3-mil-frascos-de-vacina-contra-mpox.jpeg",
+   "autor": "Agência Brasil",
+   "data_iso": "2026-12-18T20:42:00-03:00",
+   "editoria": "Saúde",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-entrega-sp-3-mil-frascos-de-vacina-contra-mpox",
+   "tags": [
+    "mpox",
+    "Ministério da Saúde",
+    "vacinas"
+   ]
+  },
+  {
+   "id": "governo-lanca-projeto-para-ampliar-cidadania-digital-em-favelas",
+   "titulo": "Governo lança projeto para ampliar cidadania digital em favelas",
+   "resumo": "Moradores de favelas de Fortaleza (CE) vão participar da criação e do aprimoramento de serviços públicos digitais do governo federal. O Ministério da Gestão e da Inovação em Serviços Públicos (MGI) firmou parceria com a Universidade...",
+   "corpo_html": "<p><strong>Moradores de favelas de Fortaleza (CE) vão participar da criação e do aprimoramento de serviços públicos digitais do governo federal. </strong></p>\n\n<p>O Ministério da Gestão e da Inovação em Serviços Públicos (MGI) firmou parceria com a Universidade Federal do Ceará (UFC) e a Central Única das Favelas (Cufa) para desenvolver o projeto-piloto Favelab Gov, que terá investimento de R$ 1 milhão e duração de 12 meses.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/nova-plataforma-vai-facilitar-o-reaproveitamento-de-bens-publicos\" target=\"_blank\" rel=\"noopener nofollow\">Nova plataforma vai facilitar o reaproveitamento de bens públicos.</a></li></ul>A iniciativa será realizada na comunidade do Poço da Draga e, de forma complementar, no bairro do Barroso.<strong> A proposta é incorporar experiências, conhecimentos e soluções desenvolvidas nos territórios periféricos à transformação digital do Estado.</strong></p>\n\n<p>O projeto prevê a criação de um laboratório de cidadania digital, com atividades de pesquisa, formação e desenvolvimento colaborativo de soluções.<strong> A estrutura utilizará o Favelab, hub criativo localizado no Poço da Draga, e reunirá a atuação da Cufa na mobilização comunitária, da UFC em pesquisa e inovação e do MGI na transformação digital do governo.</strong></p>\n\n<p>Para o presidente da Cufa, Preto Zezé, a parceria permite incluir os saberes das comunidades desde a concepção dos serviços públicos.</p>\n\n<blockquote>\n<p>“Historicamente, as soluções tecnológicas de Estado são pensadas longe desses lugares. E depois a gente leva para lá, e o território tem que se virar para entender. Mas não vai existir um projeto de um país moderno, de um país eficiente, de um país democrático, se a gente deixar de fora a inteligência, a força econômica e a criatividade desses territórios”, disse.</p>\n</blockquote>\n\nFormação e desenvolvimento\n\n<p><strong>O Favelab Gov prevê a seleção e formação de 15 multiplicadores comunitários, todos estudantes da UFC oriundos de comunidades periféricas. </strong>Eles receberão bolsas para atuar no projeto. Ao todo, 300 pessoas deverão participar das atividades de formação e criação colaborativa.</p>\n\n<p>A primeira etapa inclui pesquisas, entrevistas e oficinas de escuta para identificar necessidades e dificuldades enfrentadas pelos moradores no acesso aos serviços públicos digitais. A partir desse diagnóstico, será definido, em conjunto com as comunidades, um desafio prioritário de cidadania digital.</p>\n\n<p>Na etapa seguinte, moradores, pesquisadores, lideranças comunitárias e agentes públicos participarão de um Laboratório de Inovação Cidadã. A proposta é desenvolver e testar cinco protótipos de soluções. Os resultados serão reunidos em um portfólio de propostas e recomendações para as equipes responsáveis pelos serviços e plataformas digitais do governo federal.</p>\n\nOutros territórios\n\n<p>Além das soluções desenvolvidas, o projeto pretende formar uma rede territorial de cidadãos e organizações comunitárias e estruturar o Favelab Gov como espaço permanente de pesquisa, consultas e testes de serviços públicos digitais.</p>\n\n<p>Ao fim dos 12 meses, a experiência será avaliada e a metodologia sistematizada em um guia que poderá orientar a aplicação da iniciativa em outros territórios brasileiros, respeitando as particularidades de cada comunidade.</p>\n\n<p>O projeto está alinhado à Estratégia Federal de Governo Digital, que estabelece, entre seus princípios, a construção de serviços centrados no cidadão e a ampliação da transparência e da participação social.</p>",
+   "imagem": "dados/imagens/governo-lanca-projeto-para-ampliar-cidadania-digital-em-favelas.jpeg",
+   "autor": "Agência Brasil",
+   "data_iso": "2026-12-18T20:23:00-03:00",
+   "editoria": "Economia",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-lanca-projeto-para-ampliar-cidadania-digital-em-favelas",
+   "tags": [
+    "MGI",
+    "Cufa",
+    "Favelab"
+   ]
+  },
+  {
+   "id": "agu-processa-meta-e-tiktok-por-lucros-com-anuncios-de-bets",
+   "titulo": "AGU processa Meta e TikTok por lucros com anúncios de bets",
+   "resumo": "A Advocacia-Geral da União (AGU) moveu, nesta sexta-feira (18), uma ação civil pública contra as empresas multinacionais Meta e TikTok por causa da veiculação de anúncios pagos para impulsionar sites de bets após a proibição da atividade....",
+   "corpo_html": "<p><strong>A Advocacia-Geral da União (AGU) moveu, nesta sexta-feira (18), uma ação civil pública contra as empresas multinacionais Meta e TikTok por causa da veiculação de anúncios pagos para impulsionar sites de <em>bets </em>após a proibição da atividade. </strong></p>\n\n<p>A ação argumenta que as empresas não poderiam lucrar com a propaganda de um setor banido por lei, o que configuraria enriquecimento sem causa “à custa da coletividade”. </p>\n\nAnúncios\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-pode-devolver-outorgas-para-facilitar-fim-das-bets\" target=\"_blank\" rel=\"noopener nofollow\">Governo pode devolver outorgas para facilitar fim das bets.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/servicos-caem-03-em-outubro-afetados-pelo-fim-de-propaganda-de-bets\" target=\"_blank\" rel=\"noopener nofollow\">Serviços caem 0,3% em outubro, afetados pelo fim de propaganda de bets.</a></li></ul><strong>A AGU pede pagamento de, ao menos, R$ 3,14 milhões em relação aos lucros obtidos com os anúncios identificados </strong>(R$ 1,77 milhão da Meta e R$ 1,37 milhão do TikTok). Outras indenizações por danos morais coletivos podem ser fixadas pela Justiça. </p>\n\n<p>Os valores, segundo o governo, devem ser destinados ao Fundo de Defesa de Direitos Difusos (FDD), voltado a projetos em benefício da sociedade.</p>\n\nFerramentas\n\n<p>O órgão pediu também à Justiça Federal do Distrito Federal, de forma urgente, que obrigue as empresas a adotar ferramentas automatizadas que impeçam qualquer atividade relacionada a novas propagandas de <em>bets </em>e cassinos online voltadas ao público brasileiro.</p>\n\n<p>Em caso de descumprimento, a União pede multa diária mínima de R$ 1 mil por anúncio irregular.</p>\n\n<p>As apostas de quota fixa, conhecidas como bets, foram proibidas no Brasil em setembro de 2026.</p>\n\nLevantamentos \n\n<p>O processo tem como base levantamentos realizados pela Secretaria Nacional de Direitos Digitais do Ministério da Justiça e Segurança Pública (Sedigi/MJSP) nas bibliotecas de anúncios do TikTok e da Meta (das redes Facebook, Instagram, Threads, WhatsApp, Messenger e Audience Network).</p>\n\n<p>Entre 13 de outubro e 30 de novembro de 2026, cinco rodadas de monitoramento na Meta identificaram 1.770 anúncios de jogos ilegais.  Já no TikTok, o monitoramento de novembro identificou diretamente 1.372 ocorrências de publicidade de apostas</p>\n\n<p>A <strong>Agência Brasil </strong>entrou em contato com as assessorias de imprensa da Meta e do Tiktok e aguarda posicionamento em relação à decisão da AGU. </p>",
+   "imagem": "dados/imagens/agu-processa-meta-e-tiktok-por-lucros-com-anuncios-de-bets.jpg",
+   "autor": "Agência Brasil",
+   "data_iso": "2026-12-18T20:14:00-03:00",
+   "editoria": "Justiça",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/agu-processa-meta-e-tiktok-por-lucros-com-anuncios-de-bets",
+   "tags": [
+    "AGU",
+    "bets",
+    "meta",
+    "tik tok"
+   ]
+  },
+  {
+   "id": "deus-nos-honra-celina-leao-e-diplomada-governadora-do-df",
+   "titulo": "‘Deus nos honra’: Celina Leão é diplomada governadora do DF",
+   "resumo": "A governadora do Distrito Federal, Celina Leão (PP), foi diplomada nesta sexta-feira (18) pelo Tribunal Regional Eleitoral do Distrito Federal (TRE-DF), em uma cerimônia marcada por manifestações políticas e declarações sobre a situação...",
+   "corpo_html": "A governadora do Distrito Federal, Celina Leão (PP), foi diplomada nesta sexta-feira (18) pelo Tribunal Regional Eleitoral do Distrito Federal (TRE-DF), em uma cerimônia marcada por manifestações políticas e declarações sobre a situação financeira do governo. Em seu discurso, a chefe do Executivo falou sobre sua trajetória política, a relação com aliadas e os desafios […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/18/deus-nos-honra-celina-leao-e-diplomada-governadora-do-df/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Kennedy Cruz",
+   "data_iso": "2026-12-18T22:58:43+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/18/deus-nos-honra-celina-leao-e-diplomada-governadora-do-df/",
+   "tags": [
+    "distrito federal"
+   ]
+  },
+  {
+   "id": "inscricoes-para-o-sisu-2027-estarao-abertas-de-19-23-de-janeiro",
+   "titulo": "Inscrições para o Sisu 2027 estarão abertas de 19 a 23 de janeiro",
+   "resumo": "O Ministério da Educação (MEC) publicou nesta sexta-feira (18) o edital do processo seletivo do Sistema de Seleção Unificada (Sisu) 2027. As inscrições são gratuitas e deverão ser feitas de 19 a 23 de janeiro, exclusivamente pela internet,...",
+   "corpo_html": "<p>O Ministério da Educação (MEC) publicou nesta sexta-feira (18) o <a href=\"https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=530&amp;amp;pagina=64&amp;amp;data=18/12/2026\" target=\"_blank\" rel=\"noopener nofollow\">edital</a> do processo seletivo do Sistema de Seleção Unificada (Sisu) 2027.<strong> As inscrições são gratuitas e deverão ser feitas de 19 a 23 de janeiro, exclusivamente pela internet, no <a href=\"https://acessounico.mec.gov.br/sisu\" target=\"_blank\" rel=\"noopener nofollow\">Portal Único de Acesso ao Ensino Superior</a>.</strong></p>\n\n<p>Segundo o edital, participam da oferta de vagas de graduação apenas as instituições públicas de educação superior que aderiram ao processo seletivo. O ingresso é previsto para o primeiro ou o segundo semestre de 2027.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/bolsistas-do-prouni-e-cotistas-lideram-desempenho-no-enamed-2026\" target=\"_blank\" rel=\"noopener nofollow\">Bolsistas do ProUni e cotistas lideram desempenho no Enamed 2026.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/enamed-1-em-cada-6-cursos-de-medicina-tem-conceito-insatisfatorio\" target=\"_blank\" rel=\"noopener nofollow\">Um em cada 6 cursos de medicina tem conceito insatisfatório .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/enamed-49-cursos-de-medicina-ficam-com-nota-maxima-no-exame\" target=\"_blank\" rel=\"noopener nofollow\">Enamed: 49 cursos de medicina ficam com nota máxima no exame .</a></li></ul><strong>Podem participar do Sisu os candidatos que tenham realizado pelo menos uma das edições de 2024, 2025 ou 2026 do Exame Nacional do Ensino Médio (Enem). </strong>A condição é ter obtido nota superior a zero na redação e não ter participado da respectiva edição na condição de treineiro.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil </strong>no WhatsApp</a></p>\n\n<p>“Para os candidatos com notas válidas em mais de uma dessas edições do Enem, o Sisu selecionará automaticamente aquela que resultar na melhor média ponderada para cada opção de curso. Dessa forma, a edição do Enem utilizada na classificação poderá variar conforme o curso escolhido”, informou o MEC.</p>\n\n<p><strong>Pelas regras, cada candidato poderá escolher até duas opções de curso, em ordem de preferência. A classificação considerará as notas do Enem, os pesos atribuídos pela instituição de ensino para cada oferta de curso, as opções registradas pelo candidato, o número de vagas ofertadas e as modalidades de concorrência.</strong></p>\n\n<p>As inscrições deverão ser feitas por meio do sistema do Sisu, com a conta Gov.br do participante. Quem ainda não tiver cadastro precisará criar uma conta. Durante a inscrição, será necessário preencher o questionário socioeconômico, selecionar as opções de curso, turno, instituição e local de oferta, além de indicar as modalidades de concorrência para as quais atende aos requisitos.</p>\n\n<p><strong>As opções de curso poderão ser alteradas ou canceladas durante o período de inscrições</strong>. Além disso, a classificação será realizada com base na última alteração efetuada e confirmada pelo candidato no sistema. Não há cobrança de taxa de inscrição.</p>\n\n<p>Veja o calendário:</p>\n\n<ul>\n\t<li>18 de janeiro de 2027: divulgação do resultado do Enem 2026;</li>\n\t<li>19 a 23 de janeiro de 2027: período de inscrições no Sisu 2027, até as 23h59 do último dia, no horário de Brasília;</li>\n\t<li>29 de janeiro de 2027: divulgação do resultado da chamada regular;</li>\n\t<li>29 de janeiro a 2 de fevereiro de 2027: período para manifestação de interesse na lista de espera, até as 23h59 do último dia, no horário de Brasília.</li>\n</ul>\n\n<p><strong>O MEC destacou que cada candidato poderá ser selecionado em apenas uma das opções de curso, conforme a ordem de preferência indicada na inscrição</strong>. A seleção na segunda opção ocorrerá somente se o candidato não for selecionado na primeira e estiver classificado dentro do número de vagas disponíveis na segunda opção.</p>\n\n<p>“Nas ofertas com vagas previstas para o primeiro e o segundo semestres de 2027, a definição do semestre de ingresso obedecerá à ordem de classificação dos candidatos, não sendo possível escolher o semestre de ingresso”, disse o MEC.</p>\n\n<p>Vale lembrar que os candidatos selecionados deverão comprovar, junto à instituição de ensino, o atendimento aos requisitos legais e regulamentares aplicáveis à vaga. Caberá ao candidato acompanhar o edital próprio da instituição para verificar os prazos, a documentação exigida e os procedimentos de matrícula.</p>\n\nLista de espera\n\n<p>Aqueles que não foram selecionados na chamada regular ficarão na lista de espera. Esses candidatos terão o prazo entre 29 de janeiro e 2 de fevereiro para manifestar interesse em participar da lista. A opção deverá ser realizada no Portal Único de Acesso ao Ensino Superior, para apenas uma das opções de curso registradas na inscrição.</p>\n\n<p>“O candidato selecionado em qualquer uma das opções de curso na chamada regular não poderá participar da lista de espera, independentemente de ter efetuado a matrícula”, alertou o MEC.</p>\n\n<p>A lista de espera será utilizada pelas instituições participantes para o preenchimento das vagas eventualmente não ocupadas na chamada regular. As convocações e os procedimentos para ocupação dessas vagas serão definidos em editais próprios de cada instituição. Caberá ao candidato acompanhar as publicações, os prazos e as orientações divulgados pela instituição de ensino.</p>\n\nCotas\n\n<p>Em relação às cotas o MEC lembrou que inicialmente todos os candidatos concorrerão inicialmente nas vagas de ampla concorrência. Aqueles que atenderem aos requisitos das modalidades de reserva de vagas e das ações afirmativas também poderão concorrer às vagas destinadas a esses públicos, observadas as regras aplicáveis a cada modalidade.</p>\n\n<p>“No momento da inscrição, o candidato deverá preencher o questionário socioeconômico e indicar as modalidades de concorrência para as quais atende aos requisitos. Caso seja selecionado em uma modalidade de reserva de vagas ou de ação afirmativa, deverá comprovar o atendimento aos respectivos requisitos junto à instituição de ensino, conforme a documentação e os procedimentos estabelecidos em edital próprio”, informou o MEC.</p>",
+   "imagem": "dados/imagens/inscricoes-para-o-sisu-2027-estarao-abertas-de-19-23-de-janeiro.jpg",
+   "autor": "Luciano Nascimento - Repórter da Agência Brasil",
+   "data_iso": "2026-12-18T19:57:00-03:00",
+   "editoria": "Educação",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/inscricoes-para-o-sisu-2027-estarao-abertas-de-19-23-de-janeiro",
+   "tags": [
+    "Sisu",
+    "ensino superior",
+    "MEC",
+    "Enem"
+   ]
+  },
+  {
+   "id": "stf-homologa-acordo-para-salvar-brb-que-mantem-banco-publico",
+   "titulo": "STF homologa acordo para salvar BRB que mantém banco público",
+   "resumo": "O ministro Luiz Fux, do Supremo Tribunal Federal (STF), homologou nesta sexta-feira (18) o acordo para reestruturar financeiramente o Banco de Brasília (BRB). O acordo com a União mantém o banco 100% público. A instituição controlada pelo...",
+   "corpo_html": "O ministro Luiz Fux, do Supremo Tribunal Federal (STF), homologou nesta sexta-feira (18) o acordo para reestruturar financeiramente o Banco de Brasília (BRB). O acordo com a União mantém o banco 100% público. A instituição controlada pelo Distrito Federal enfrenta uma crise após operações com o Banco Master. Para preservar o banco, o acordo prevê […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/18/stf-homologa-acordo-para-salvar-brb-que-mantem-banco-publico/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-18T22:52:16+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/18/stf-homologa-acordo-para-salvar-brb-que-mantem-banco-publico/",
+   "tags": [
+    "Economia"
+   ]
+  },
+  {
+   "id": "bc-limita-repasses-de-dinheiro-noite-e-nos-fins-de-semana",
+   "titulo": "BC limita repasses de dinheiro à noite e nos fins de semana",
+   "resumo": "A partir de março, a movimentação de dinheiro durante o período noturno, nos fins de semana e nos feriados terá restrições para prevenir fraudes em transações de pagamento no Brasil. O Banco Central (BC) aprovou resolução com limites para...",
+   "corpo_html": "<p><strong>A partir de março, a movimentação de dinheiro durante o período noturno, nos fins de semana e nos feriados terá restrições para prevenir fraudes em transações de pagamento no Brasil. </strong>O Banco Central (BC) <a href=\"https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&amp;amp;numero=639\" target=\"_blank\" rel=\"noopener nofollow\">aprovou resolução</a> com limites para a transferência de recursos recebidos nesses horários.</p>\n\n<p><strong>Pelas novas regras, as transações realizadas com dinheiro nesses períodos terão limite acumulado de R$ 7 mil para pessoas físicas, incluindo empresários individuais, e de R$ 30 mil para pessoas jurídicas </strong>não autorizadas a funcionar pelo Banco Central (empresas que não sejam instituições financeiras reguladas pelo BC).</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-reduz-de-14-para-07-previsao-de-crescimento-do-pib-em-2027\" target=\"_blank\" rel=\"noopener nofollow\">BC reduz de 1,4% para 0,7% previsão de crescimento do PIB em 2027.</a></li></ul>Os valores que ultrapassarem esses limites só poderão ser movimentados a partir das 6h do primeiro dia útil seguinte.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no WhatsApp</a></p>\n\n<p>Em nota, o BC informou que a medida pretende dificultar a transferência rápida de valores obtidos por meio de golpes e aumentar as chances de identificação de operações suspeitas e recuperação dos recursos.</p>\n\nComo funcionarão os limites?\n\n<p><strong>A restrição será aplicada exclusivamente ao dinheiro recebido entre 20h e 6h e também durante fins de semana e feriados.</strong></p>\n\n<p>O limite não representa um teto geral para todas as transferências realizadas pelo cliente. A regra considera apenas os valores que entrarem na conta durante os períodos estabelecidos.</p>\n\n<p>Veja como ficam os limites:</p>\n\n<ul>\n\t<li>Pessoas físicas: até R$ 7 mil em transações com recursos recebidos nos períodos abrangidos pela norma.</li>\n\t<li>Empresários individuais: também terão limite de R$ 7 mil.</li>\n\t<li>Pessoas jurídicas não autorizadas pelo BC: poderão movimentar até R$ 30 mil.</li>\n\t<li>Valores excedentes: ficarão disponíveis para movimentação a partir das 6h do próximo dia útil.</li>\n</ul>\n\n<p>A medida busca impedir que criminosos movimentem rapidamente grandes quantias recebidas por meio de golpes, transferindo o dinheiro entre diferentes contas e instituições financeiras antes que a fraude seja identificada.</p>\n\nO que entra no cálculo?\n\n<p>O Banco Central também estabeleceu critérios para evitar que os limites sejam driblados por meio de operações fracionadas.<strong> O cálculo deverá considerar o valor total das transações de pagamento, incluindo aquelas que foram agendadas.</strong></p>\n\n<p>Além disso, limites de crédito pré-aprovados, como cheque especial e conta garantida não serão considerados saldo preexistente para efeito da regulamentação.</p>\n\n<p>As instituições financeiras deverão intensificar o monitoramento das operações nas duas horas anteriores e nas duas horas posteriores aos períodos definidos pela norma.</p>\n\nLimite ajustável\n\n<p><strong>Clientes que precisarem movimentar valores superiores aos limites estabelecidos poderão pedir a ampliação à instituição financeira.</strong></p>\n\n<p>A liberação, entretanto, não será automática. O banco ou instituição de pagamento deverá realizar uma avaliação de risco antes de autorizar o aumento.</p>\n\n<p>Entre os critérios a serem considerados estão:</p>\n\n<ul>\n\t<li>Perfil e histórico do cliente;</li>\n\t<li>Atividade econômica exercida;</li>\n\t<li>Padrão de movimentação financeira;</li>\n\t<li>Informações sobre possíveis indícios de fraude.</li>\n</ul>\n\n<p>As instituições também deverão registrar os motivos que justificaram a concessão de limites superiores e revisar essas decisões pelo menos uma vez por ano.</p>\n\nPunições\n\n<p><strong>A regulamentação prevê medidas de fiscalização para garantir que bancos e instituições de pagamento cumpram as novas exigências.</strong></p>\n\n<p>Caso sejam identificadas falhas nos mecanismos de prevenção a fraudes, o Banco Central poderá:</p>\n\n<ul>\n\t<li>Determinar a adoção de medidas corretivas;</li>\n\t<li>Exigir procedimentos adicionais de verificação de segurança;</li>\n\t<li>Suspender a possibilidade de concessão de limites superiores aos previstos na norma.</li>\n</ul>\n\n<p>A intenção é responsabilizar as instituições que apresentarem deficiências nos controles de segurança e fortalecer a proteção dos usuários do sistema financeiro.</p>\n\nEtapas\n\n<p>A implementação ocorrerá em duas etapas. Inicialmente, as instituições financeiras deverão preparar os clientes para as mudanças.</p>\n\n<p><strong>Confira o cronograma:</strong></p>\n\n<p>De 1º de janeiro a 28 de fevereiro de 2027: período em que as instituições deverão comunicar os clientes sobre os novos •    limites e permitir que eles sejam adotados antecipadamente.</p>\n\n<p>1º de março de 2027: início da aplicação obrigatória das novas regras.</p>\n\n<p>A iniciativa integra a Agenda BC e busca tornar o sistema de pagamentos brasileiro mais seguro, reduzindo as oportunidades de movimentação rápida de dinheiro proveniente de fraudes, especialmente em períodos nos quais o monitoramento e a recuperação dos valores podem ser mais difíceis.</p>",
+   "imagem": "dados/imagens/bc-limita-repasses-de-dinheiro-noite-e-nos-fins-de-semana.jpg",
+   "autor": "Wellton Máximo – Repórter da Agência Brasil",
+   "data_iso": "2026-12-18T19:46:00-03:00",
+   "editoria": "Economia",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-limita-repasses-de-dinheiro-noite-e-nos-fins-de-semana",
+   "tags": [
+    "banco central",
+    "movimentação bancária"
+   ]
+  },
+  {
+   "id": "dolar-cai-031-e-fecha-semana-cotado-r-565",
+   "titulo": "Dólar cai 0,31% e fecha a semana cotado a R$ 5,65",
+   "resumo": "O mercado financeiro brasileiro encerrou a sexta-feira (18) com movimentos moderados. O dólar caiu cerca de 0,3%, para perto de R$ 5,66, apesar da valorização da moeda estadunidense no exterior. Na bolsa, o Ibovespa ficou praticamente...",
+   "corpo_html": "<p>O mercado financeiro brasileiro encerrou a sexta-feira (18) com movimentos moderados. <strong>O dólar caiu cerca de 0,3%, para perto de R$ 5,66, apesar da valorização da moeda estadunidense no exterior. Na bolsa, o Ibovespa ficou praticamente estável, com leve alta de 0,02%, sustentado principalmente pelas ações da Petrobras.</strong></p>\n\n<p>No mercado internacional, o petróleo fechou sem direção única, mas o Brent avançou mais de 6% na semana e voltou a superar US$ 90 por barril.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/divida-publica-federal-pode-alcancar-ate-r-115-trilhoes-em-2027\" target=\"_blank\" rel=\"noopener nofollow\">Dívida Pública Federal pode alcançar até R$ 11,5 trilhões em 2027.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/salario-minimo-deve-chegar-r-1743-em-2027\" target=\"_blank\" rel=\"noopener nofollow\">Salário mínimo deve chegar a R$ 1.743 em 2027.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/arrecadacao-federal-bate-recorde-de-r-2539-bilhoes-em-novembro\" target=\"_blank\" rel=\"noopener nofollow\">Arrecadação federal bate recorde de R$ 253,9 bilhões em novembro.</a></li></ul><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da<strong> Agência Brasil</strong> no WhatsApp</a></p>\n\nPrincipais números\n\n<ul>\n\t<li>Dólar à vista: R$ 5,659 (-0,31%);</li>\n\t<li>Ibovespa: 165.061,41 pontos (+0,02%);</li>\n\t<li>Dólar na semana: -1,58%;</li>\n\t<li>Ibovespa na semana: -0,07%;</li>\n\t<li>Petróleo Brent: US$ 90,02 (+0,40%);</li>\n\t<li>Petróleo WTI: US$ 80,69 (+0,27%);</li>\n\t<li>Brent na semana: +6,19%;</li>\n\t<li>WTI na semana: +4,52%.</li>\n</ul>\n\nCâmbio\n\n<p><strong>O dólar comercial encerrou a sessão em queda de 0,31%, cotado a R$ 5,659. Na semana, a moeda acumulou desvalorização de 1,58%. No ano, porém, ainda registra alta de 3,1%.</strong></p>\n\n<p>Durante a manhã, a divisa apresentou oscilações moderadas, mas ganhou força no exterior ao longo do dia. No Brasil, o movimento foi diferente: a moeda estadunidense passou a registrar perdas mais firmes à tarde, em uma sessão sem grandes fatores capazes de direcionar as cotações.</p>\n\n<p>Às 17h23, o índice DXY, que mede o desempenho do dólar diante de uma cesta de seis moedas fortes, subia 0,26%, aos 106,310 pontos.</p>\n\n<p>Entre os acontecimentos acompanhados pelos investidores esteve a decisão do Banco do Japão de elevar a taxa básica de juros em 0,25 ponto percentual, para 1,5%, maior nível em 31 anos.</p>\n\n<p>No cenário doméstico, o Congresso aprovou as propostas da Lei de Diretrizes Orçamentárias (LDO) e do <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-orcamento-para-2027-com-despesas-de-r-75-trilhoes\" target=\"_blank\" rel=\"noopener nofollow\">Orçamento de 2027</a>. O orçamento prevê despesas de R$ 7,5 trilhões e superávit primário (economia para pagar os juros da dívida pública) de R$ 108,5 bilhões. Ao desconsiderar os abatimentos permitidos pelo arcabouço fiscal, a previsão de superávit efetivo está em R$ 43,2 bilhões.</p>\n\nIbovespa fica estável\n\n<p><strong>O Ibovespa fechou em leve alta de 0,02%, aos 165.061,41 pontos. Durante o pregão, o índice chegou à mínima de 163.721,63 pontos e à máxima de 165.255,08 pontos.</strong></p>\n\n<p>O volume financeiro somou R$ 36,97 bilhões. Na semana, o principal indicador da B3 acumulou queda de 0,07%.</p>\n\n<p>A Bolsa passou boa parte do dia no campo negativo, em movimento de ajuste após as altas recentes e diante da proximidade do fim do ano. Os ganhos das ações da Petrobras, os papéis mais negociados na bolsa ajudaram a sustentar o índice e evitar uma queda mais expressiva.</p>\n\n<p>No exterior, as principais bolsas de Nova York fecharam em alta. O S&amp;P 500 (das 500 maiores empresas) avançou mais de 1%, O Dow Jones (das empresas industriais) subiu 1,23%. O Nasdaq (das empresas de tecnologia) ganhou 1,92%.</p>\n\nPetróleo tem alta semanal\n\n<p>Os contratos futuros do petróleo fecharam sem direção única nesta sexta-feira, mas o Brent voltou a superar US$ 90 por barril. O mercado acompanhou o aumento dos ataques contra embarcações comerciais no Golfo Pérsico e no Mar Negro.</p>\n\n<p>Referência nas negociações internacionais, o barril do tipo Brent subiu 0,4%, para US$ 90,02. O WTI, referência nos Estados Unidos, avançou 0,27%, a US$ 80,69 por barril.</p>\n\n<p>Na semana, os contratos acumularam altas de 4,52% e 6,19%, respectivamente.</p>\n\n<p>Entre os episódios acompanhados pelo mercado esteve o incêndio em um petroleiro ligado à Arábia Saudita, no Golfo de Áden, próximo a Djibuti. A situação aumentou as preocupações com a segurança das rotas marítimas e possíveis impactos sobre o transporte de petróleo.</p>\n\n<p><em>* com informações da Reuters</em></p>",
+   "imagem": "dados/imagens/dolar-cai-031-e-fecha-semana-cotado-r-565.jpg",
+   "autor": "Wellton Máximo - Repórter da Agência Brasil*",
+   "data_iso": "2026-12-18T19:20:00-03:00",
+   "editoria": "Economia",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-031-e-fecha-semana-cotado-r-565",
+   "tags": [
+    "dólar",
+    "câmbio",
+    "Ibovespa",
+    "mercado financeiro"
+   ]
+  },
+  {
+   "id": "homicidio-e-feminicidio-registram-queda-em-2026-aponta-ministerio",
+   "titulo": "Homicídio e feminicídio registram queda em 2026, aponta ministério",
+   "resumo": "Entre janeiro e novembro de 2016 o Brasil registrou 25.936 homicídios dolosos, quando há intenção de matar. De acordo com o levantamento do Ministérios da Justiça e da Segurança Pública, o índice é 10,3% menor que o mesmo período do ano...",
+   "corpo_html": "<p><strong>Entre janeiro e novembro de 2016 o Brasil registrou 25.936 homicídios dolosos, quando há intenção de matar. De acordo com o levantamento do Ministérios da Justiça e da Segurança Pública, o índice é 10,3% menor que o mesmo período do ano passado</strong>, quando foram contabilizados 28.907 crimes desse tipo. Ao todo, foram 2.971 vítimas a menos.</p>\n\n<p>De acordo com o governo, o acumulado de 2026 é o menor número da série histórica, iniciada em 2015. O ano com maior número de crimes desse tipo foi em 2017, quando foram registrados 51.136 homicídios no país. </p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-aprova-proposta-que-torna-feminicidio-e-estupro-imprescritiveis\" target=\"_blank\" rel=\"noopener nofollow\">Senado aprova proposta que torna feminicídio e estupro imprescritíveis.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/ibge-4-milhoes-de-brasileiras-sofreram-violencia-sexual-ate-os-9-anos\" target=\"_blank\" rel=\"noopener nofollow\">IBGE: 4 milhões de brasileiras sofreram violência sexual até os 9 anos.</a></li></ul><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no WhatsApp</a></p>\n\n<p><strong>Apesar da redução, a taxa de homicídios no Brasil ainda é alta comparada com países vizinhos</strong>. Aqui, a taxa de homicídios intencionais é de 12,11 vítimas por 100 mil habitantes. Dados das Nações Unidas de 2024 apontam que o índice brasileiro é maior que nações como Bolívia (4,4 por 100 mil habitantes), Argentina (4,5), Paraguai (6,8) e Peru (8,6). </p>\n\nFeminicídios em queda\n\n<p>O levantamento também indicou uma redução no número de feminicídios em 2026. Entre janeiro e novembro deste ano, o Brasil registrou 1.335 vítimas de feminicídio, contra 1.419 no mesmo período de 2025 - uma redução de 5,9%. É também o menor número para o período desde 2022.  </p>\n\n<p>O secretário nacional de segurança pública, Chico Lucas, diz que um dos fatores que ajudou na redução da criminalidade foi a integração entre as forças de segurança.</p>\n\n<blockquote>\n<p>“Estamos trabalhando para enfrentar o crime organizado de forma estruturada, atacando sua capacidade financeira, retirando armas de circulação, prendendo lideranças criminosas e fortalecendo a inteligência policial”, disse.</p>\n</blockquote>",
+   "imagem": "dados/imagens/homicidio-e-feminicidio-registram-queda-em-2026-aponta-ministerio.jpg",
+   "autor": "Iara Balduino - Repórter da Agência Brasil",
+   "data_iso": "2026-12-18T19:12:00-03:00",
+   "editoria": "Justiça",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/homicidio-e-feminicidio-registram-queda-em-2026-aponta-ministerio",
+   "tags": [
+    "homicídio",
+    "feminicídio",
+    "ministério da Justiça e Segurança Pública",
+    "violência",
+    "violência contra a mulher"
+   ]
+  },
+  {
+   "id": "reducao-da-maioridade-e-uma-falsa-solucao-afirma-ariel-de-castro-alves",
+   "titulo": "‘Redução da maioridade é uma falsa solução’, afirma Ariel de Castro Alves",
+   "resumo": "A votação da proposta de redução da maioridade penal de 18 para 16 anos foi adiada para 2027, segundo o presidente da Câmara, deputado federal Hugo Motta (Republicanos-PB). Isso se deu pela falta de acordo entre os líderes partidários...",
+   "corpo_html": "A votação da proposta de redução da maioridade penal de 18 para 16 anos foi adiada para 2027, segundo o presidente da Câmara, deputado federal Hugo Motta (Republicanos-PB). Isso se deu pela falta de acordo entre os líderes partidários antes do recesso parlamentar, que começa na próxima semana. Em entrevista ao podcast Conversa Bem Viver, […]\n<p><a href=\"https://www.brasildefato.com.br/podcast/bem-viver/2026/12/18/reducao-da-maioridade-e-uma-falsa-solucao-afirma-ariel-de-castro-alves/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Conversa Bem Viver",
+   "data_iso": "2026-12-18T22:08:21+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/podcast/bem-viver/2026/12/18/reducao-da-maioridade-e-uma-falsa-solucao-afirma-ariel-de-castro-alves/",
+   "tags": [
+    "adolescentes",
+    "adolescentes infratores",
+    "Ariel de Castro Alves",
+    "assistência social",
+    "big techs",
+    "Conselho Federal da OAB"
+   ]
+  },
+  {
+   "id": "casos-de-srag-por-covid-19-estao-em-alta-em-todo-o-pais-diz-fiocruz",
+   "titulo": "Casos de SRAG por covid-19 estão em alta em todo o país, diz Fiocruz",
+   "resumo": "Os casos de Síndrome Respiratória Aguda Grave (SRAG) por covid-19 estão em alta em todo o país. Também foi registrado um leve crescimento dos casos de SRAG por influenza A, impulsionado pelo crescimento das hospitalizações pela doença no...",
+   "corpo_html": "<p><strong>Os casos de Síndrome Respiratória Aguda Grave (SRAG) por covid-19 estão em alta em todo o país. Também foi registrado um leve crescimento dos casos de SRAG por influenza A, impulsionado pelo crescimento das hospitalizações pela doença no Rio de Janeiro.</strong></p>\n\n<p>Os demais vírus respiratórios, como influenza B, vírus sincicial respiratório (VSR), rinovírus e metapneumovírus, apresentam tendência de queda ou estabilidade em níveis muito baixos. Os dados são do boletim InfoGripe divulgado nesta quinta-feira (17) pela Fundação Oswaldo Cruz (Fiocruz).</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mortes-de-bebes-por-virus-sincicial-cai-38-entre-2025-e-2026\" target=\"_blank\" rel=\"noopener nofollow\">Mortes de bebês por vírus sincicial cai 38% entre 2025 e 2026.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-distribuira-25-mil-doses-da-vacina-contra-mpox-partir-de-sexta\" target=\"_blank\" rel=\"noopener nofollow\">Saúde distribuirá 25 mil doses da vacina contra mpox a partir de sexta.</a></li></ul>De acordo com o Ministério da Saúde (MS), em um ano, o Sistema Único de Saúde (SUS) <a href=\"http://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mortes-de-bebes-por-virus-sincicial-cai-38-entre-2025-e-2026\" target=\"_blank\" rel=\"noopener nofollow\">vacinou mais de 2 milhões de gestantes</a> contra o vírus VSR.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no WhatsApp</a></p>\n\nRegiões \n\n<p><strong>De acordo com dados da Fiocruz referentes à semana epidemiológica 49 (6/12 a 12/12), o crescimento de casos de SRAG por covid-19 segue na região Centro-Sul e em parte da região Nordeste</strong>. O boletim não aponta risco de cenário similar ao período de pandemia.</p>\n\n<p>Os estados do Maranhão, Mato Grosso do Sul, Minas Gerais, Rio de Janeiro e Tocantins apresentam incidência de SRAG em nível de alerta, risco ou alto risco, com sinal de crescimento na tendência de longo prazo.</p>\n\n<p>Com relação a SRAG por covid-19, seis estados apresentam níveis moderados a altos de incidência, são eles:  Distrito Federal, Espírito Santo, Mato Grosso do Sul, Minas Gerais, Paraná e Rio de Janeiro.</p>\n\n<p>O aumento de SRAG em Minas Gerais, Mato Grosso do Sul e Rio de Janeiro continua sendo impulsionado pela covid-19. </p>\n\nIncidência e mortalidade \n\n<p><strong>A incidência de SRAG tem maior impacto nas crianças até 2 anos. Já a mortalidade é maior para a população a partir de 65 anos. </strong></p>\n\n<p>Nas crianças, está associada principalmente ao rinovírus e metapneumovírus. Já nos idosos, a principal causa é a covid-19.</p>\n\nImunização\n\n<p><strong>A Fiocruz alerta para a importância de toda as pessoas dos grupos especiais estarem em dia com as doses periódicas da vacina contra a covid-19. </strong></p>\n\n<p>Os grupos especiais abrangem não só idosos e pessoas com comorbidade, mas também população indígena, ribeirinha, profissionais da saúde, pessoas privadas de liberdade, entre outros</p>\n\n<p>As crianças entre seis meses e menores de cinco anos devem tomar três doses da vacina. </p>\n\n<p>“Estamos observando uma incidência muito importante de hospitalizações pelo vírus em crianças pequenas. É essencial que os pais levem seus filhos para se vacinar”, alerta a pesquisadora do Boletim InfoGripe, Tatiana Portella.</p>\n\nDados epidemiológicos\n\n<p>Em 2026, já foram notificados 189.694 casos de SRAG, sendo 99.988 (52,7%) com resultado laboratorial positivo para algum vírus respiratório, 71.115 (37,5%) negativos e ao menos 8.135 (4,3%) aguardando resultado laboratorial.</p>\n\n<p>Ao longo do ano já foram registrados 8.546 óbitos de SRAG, sendo 3.824 (44,7%) com resultado laboratorial positivo para algum vírus respiratório, 3.872 (45,3%) negativos e ao menos 144 (1,7%) aguardando resultado laboratorial. </p>\n\n<p>Entre os óbitos positivos de 2026, observou-se 31% por influenza A; 24,2% por rinovírus; 16,8% por Sars-CoV-2 (covid-19); 15,4% por VSR; e 9,2% por influenza B. </p>",
+   "imagem": "dados/imagens/casos-de-srag-por-covid-19-estao-em-alta-em-todo-o-pais-diz-fiocruz.jpg",
+   "autor": "Douglas Corrêa - Repórter da Agência Brasil",
+   "data_iso": "2026-12-18T19:04:00-03:00",
+   "editoria": "Saúde",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/casos-de-srag-por-covid-19-estao-em-alta-em-todo-o-pais-diz-fiocruz",
+   "tags": [
+    "SRAG",
+    "Fiocruz",
+    "covid-19"
+   ]
+  },
+  {
+   "id": "apesar-de-cenario-global-conturbado-lula-tem-sido-bem-sucedido-na-diplomacia-avalia-analis",
+   "titulo": "Apesar de cenário global conturbado, Lula tem sido bem sucedido na diplomacia, avalia analista internacional",
+   "resumo": "O presidente Luiz Inácio Lula da Silva (PT) vai chegar ao quarto mandato diante de um mundo em conflagração, com a crise do multilateralismo e o questionamento das instituições internacionais. A diplomacia no governo Lula 3 foi bastante...",
+   "corpo_html": "O presidente Luiz Inácio Lula da Silva (PT) vai chegar ao quarto mandato diante de um mundo em conflagração, com a crise do multilateralismo e o questionamento das instituições internacionais. A diplomacia no governo Lula 3 foi bastante eficiente, considerando que herdou um Brasil colocado como pária no cenário mundial, após a gestão do ex-presidente […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/18/apesar-de-cenario-global-conturbado-lula-tem-sido-bem-sucedido-na-diplomacia-avalia-analista-internacional/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Gabriela Carvalho",
+   "data_iso": "2026-12-18T21:53:14+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/18/apesar-de-cenario-global-conturbado-lula-tem-sido-bem-sucedido-na-diplomacia-avalia-analista-internacional/",
+   "tags": [
+    "Rádio Brasil de Fato",
+    "alianças internacionais",
+    "Ana Carolina Marson",
+    "autodeterminação",
+    "Brasil e China",
+    "brasil e eua"
+   ]
+  },
+  {
+   "id": "russia-alega-que-otan-pode-mobilizar-ate-300-mil-tropas-perto-das-fronteiras-russas-em-um-",
+   "titulo": "Rússia alega que Otan pode mobilizar até 300 mil tropas perto das fronteiras russas em um mês",
+   "resumo": "O chefe do Estado-Maior das Forças Armadas da Rússia, Valery Gerasimov, afirmou nesta sexta-feira (18) que os países da Organização do Tratado do Atlântico Norte (Otan) podem mobilizar até 300 mil soldados ao longo das fronteiras...",
+   "corpo_html": "O chefe do Estado-Maior das Forças Armadas da Rússia, Valery Gerasimov, afirmou nesta sexta-feira (18) que os países da Organização do Tratado do Atlântico Norte (Otan) podem mobilizar até 300 mil soldados ao longo das fronteiras ocidentais da Rússia em um mês, e até 800 mil em seis meses. De acordo com o militar, a […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/18/russia-alega-que-otan-pode-mobilizar-ate-300-mil-tropas-perto-das-fronteiras-russas-em-um-mes/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Serguei Monin",
+   "data_iso": "2026-12-18T21:45:19+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/18/russia-alega-que-otan-pode-mobilizar-ate-300-mil-tropas-perto-das-fronteiras-russas-em-um-mes/",
+   "tags": [
+    "Internacional",
+    "aliança militar",
+    "Andrei Belousov",
+    "armas nucleares",
+    "artico",
+    "ataques ucranianos"
+   ]
+  },
+  {
+   "id": "novas-manchas-de-oleo-devem-chegar-ao-litoral-da-paraiba",
+   "titulo": "Novas manchas de óleo devem chegar ao litoral da Paraíba",
+   "resumo": "O ministro do Meio Ambiente e Mudança do Clima, João Paulo Capobianco, alertou nesta sexta-feira (18) que novas manchas de óleo devem chegar ao litoral sul da Paraíba nas próximas horas. A informação foi divulgada pelo ministro durante uma...",
+   "corpo_html": "<p>O ministro do Meio Ambiente e Mudança do Clima, João Paulo Capobianco, alertou nesta sexta-feira (18) que <strong>novas manchas de óleo devem chegar ao litoral sul da Paraíba nas próximas horas</strong>.</p>\n\n<p>A informação foi divulgada pelo ministro durante uma entrevista coletiva à imprensa para apresentar as providências que estão sendo tomadas para monitorar e coletar o material e identificar o agente causador dessa poluição.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/satelites-indicam-mais-duas-manchas-de-oleo-no-litoral-do-nordeste\" target=\"_blank\" rel=\"noopener nofollow\">Satélites indicam mais duas manchas de óleo no litoral do Nordeste.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-11/eolicas-e-avanco-do-mar-desafiam-reserva-ambiental-no-litoral-potiguar\" target=\"_blank\" rel=\"noopener nofollow\">Eólicas e avanço do mar desafiam reserva ambiental no litoral potiguar.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-05/estudo-acha-microplastico-em-93-de-amostra-de-peixes-no-litoral-do-pr\" target=\"_blank\" rel=\"noopener nofollow\">Estudo acha microplástico em 93% de amostra de peixes no litoral do PR.</a></li></ul>“O registro, por monitoramento de satélites, [identificou] uma mancha de óleo que deve atingir o litoral nas próximas horas ou neste final de semana”, disse o ministro.</p>\n\n<p>Até este momento, informou Capobianco, quase cinco toneladas de óleo foram recolhidos em Pitimbu, na Paraíba, local mais atingido pelas manchas.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no WhatsApp</a></p>\n\n<p><strong>Segundo o governo da Paraíba, as manchas de óleo começaram a aparecer em Pitimbu no dia 13 de dezembro, mas também foram identificados registros em praias de outros seis municípios do litoral paraibano: Conde, João Pessoa, Mataraca, Cabedelo, Lucena e Rio Tinto</strong>.</p>\n\n<p>Amostras da substância já foram recolhidas e encaminhadas para análise laboratorial, com o objetivo de identificar a composição e a possível origem da substância.</p>\n\n<p><a href=\"https://agenciabrasil.ebc.com.br/radioagencia-nacional/meio-ambiente/audio/2026-12/manchas-de-oleo-atingem-praias-de-tres-estados-do-nordeste\" target=\"_blank\" rel=\"noopener nofollow\">Também foram identificados resíduos de óleo em cidades como Natal e Extremoz, no Rio Grande do Norte; e Goiana, em Pernambuco</a>.</p>\n\n<p>Segundo Marcelo Neiva de Amorim, coordenador-geral de Emergências Ambientais e Climáticas do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama), o órgão está monitorando, desde o dia 4 de dezembro, uma mancha de óleo de 4,5 quilômetros de comprimento que se dividiu em pedaços menores.</p>\n\n<p>“O Ibama localizou manchas de feições suspeitas no mar logo depois que recebeu os primeiros comunicados [sobre o surgimento de mancha na praia]. Identificamos uma mancha no dia 4, e manchas também no dia 16, que chamamos de feições suspeitas”, explicou ele, durante a coletiva.</p>\n\n<blockquote>\n<p>“O material que está chegando na praia tem todo todo indício de [ser] petróleo, mas [o material] foi levado para o laboratório para essa confirmação”.</p>\n</blockquote>\n\n \n\n<!-- scald=483402:cheio_8colunas -->\n            \n        \n    <!-- END scald=483402 -->\n<!--copyright=483402-->Ibama monitora manchas de óleo no litoral de Pernambuco, Paraíba e Rio Grande do Norte - <strong>Mapa Ibama</strong><!--END copyright=483402-->\n\nOrigem da mancha\n\n<p>Segundo a Marinha, ainda não foi possível identificar de onde surgiu essa mancha. Uma das possibilidades é que ela tenha sido provocada pelo derramamento de combustível de alguma embarcação.</p>\n\n<p>Por isso, <strong>a Marinha já recolheu amostras de duas embarcações consideradas suspeitas</strong>, entre 30 navios que passaram por aquela região, informou o superintendente de Meio Ambiente da Diretoria de Portos e Costas (DPC) da Marinha do Brasil, o contra-almirante Jonatas Magalhães Porto.</p>\n\n<p>No entanto, alertou o contra-almirante, não há ainda “nenhum indício de que esses navios, efetivamente, tenham sido os responsáveis pelos derramamentos”. Há ainda a possibilidade de que navios piratas possam ter provocado esse desastre.</p>\n\n<p>A Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) também investiga se houve algum incidente durante trabalhos de exploração de petróleo, embora não tenha sido confirmado, até este momento, nada de anormal nas instalações que se encontram na região.</p>\n\nReunião\n\n<p>Nesta tarde, o ministro se reuniu com o Grupo de Acompanhamento e Avaliação, composto por representantes do Ibama, da Marinha e da ANP. Segundo Capobianco, o grupo avaliou que, neste momento, não há necessidade de que seja implantado o Plano Nacional de Contingência para Incidentes de Poluição por Óleo em Águas sob Jurisdição Nacional, que é acionado em caso de acidentes de maiores proporções.</p>\n\n<p>“A dimensão parece ser bem mais reduzida do que nós já enfrentamos no passado”, disse o ministro. “Nossa expectativa, pelas informações do momento, é de que este é um evento de dimensões muito menores do que em 2019, muito menores. Mas estamos monitorando”, acrescentou.</p>\n\n<p>De acordo com o ministro, não foram ainda identificados indícios de contaminação dos peixes ou de risco às pessoas, mas os ministérios da Saúde e da Pesca foram acionados para fazer esse monitoramento.</p>\n\nManchas de 2019\n\n<p>Em agosto de 2019, manchas de óleo de origem ainda desconhecida começaram a surgir no litoral da Paraíba. Depois atingiram toda a costa nordestina, além dos estados do Rio de Janeiro e Espírito Santo.</p>\n\n<p>Naquela ocasião, quase 5 mil toneladas de óleo cru se espalharam por quase 3 mil km, no que ainda hoje é considerado o maior desastre ambiental no litoral brasileiro.</p>\n\nOrientação\n\n<p><strong>A Secretaria Estadual da Saúde da Paraíba orienta às pessoas para que não encostem nas manchas e não entrem no mar em locais onde há presença visível desse material.</strong></p>\n\n<p>Segundo a secretaria, o contato com esse material, que ainda não foi identificado, pode provocar coceira, vermelhidão, irritação na pele, ardência nos olhos, tosse, dor de cabeça, enjoo e até desconforto respiratório.</p>\n\n<p>Caso alguém tenha encostado nessas manchas por acidente, a recomendação da secretaria é para que a pessoa remova o excesso do material com cuidado, sem esfregar, lavando a região com água corrente e sabão neutro. Se houver ingestão acidental, é necessário procurar o atendimento médico imediatamente</p>",
+   "imagem": "dados/imagens/novas-manchas-de-oleo-devem-chegar-ao-litoral-da-paraiba.jpg",
+   "autor": "Elaine Patricia Cruz – Repórter da Agência Brasil",
+   "data_iso": "2026-12-18T18:43:00-03:00",
+   "editoria": "Meio Ambiente",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/novas-manchas-de-oleo-devem-chegar-ao-litoral-da-paraiba",
+   "tags": [
+    "mancha de óleo",
+    "Paraíba",
+    "Ministério do Meio Ambiente e Mudança do Clima",
+    "Ibama",
+    "Marinha"
+   ]
+  },
+  {
+   "id": "pao-dos-pobres-apresenta-resultado-de-projeto-de-preservacao-da-memoria-em-porto-alegre",
+   "titulo": "Pão dos Pobres apresenta resultado de projeto de preservação da memória em Porto Alegre",
+   "resumo": "De telha em telha, de papel em papel. Além da restauração do edifício histórico tombado, iniciada em 2015, a Fundação O Pão dos Pobres de Santo Antônio entregou à comunidade nesta semana o resultado do trabalho da preservação de um legado...",
+   "corpo_html": "De telha em telha, de papel em papel. Além da restauração do edifício histórico tombado, iniciada em 2015, a Fundação O Pão dos Pobres de Santo Antônio entregou à comunidade nesta semana o resultado do trabalho da preservação de um legado construído ao longo de quase 132 anos de atuação social. Em sua sede, em […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/18/pao-dos-pobres-apresenta-resultado-de-projeto-de-preservacao-da-memoria-em-porto-alegre/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Carol Zatt",
+   "data_iso": "2026-12-18T21:42:19+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/18/pao-dos-pobres-apresenta-resultado-de-projeto-de-preservacao-da-memoria-em-porto-alegre/",
+   "tags": [
+    "Cultura",
+    "acervo documental",
+    "acervo histórico",
+    "acolhimento de crianças",
+    "Borges de Medeiros",
+    "conservação de acervo"
+   ]
+  },
+  {
+   "id": "stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027",
+   "titulo": "STF mantém início da reforma tributária em janeiro de 2027",
+   "resumo": "Por 7 votos a 3, o Supremo Tribunal Federal (STF) decidiu manter o início da reforma tributária em 1º de janeiro de 2027. O julgamento foi concluído nesta sexta-feira (18), no plenário virtual, e rejeitou o pedido de confederações...",
+   "corpo_html": "<p><strong>Por 7 votos a 3, o Supremo Tribunal Federal (STF) decidiu manter o início da reforma tributária em 1º de janeiro de 2027.</strong> O julgamento foi concluído nesta sexta-feira (18), no plenário virtual, e rejeitou o pedido de confederações empresariais que buscavam adiar a cobrança dos novos tributos.</p>\n\n<p><strong>Com a decisão, fica mantido o cronograma de implementação do novo sistema tributário, que prevê a entrada em vigor da Contribuição sobre Bens e Serviços (CBS), em substituição ao PIS e à Cofins, e do Imposto sobre Bens e Serviços (IBS). </strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/toffoli-nega-liminar-para-adiar-implementacao-de-reforma-tributaria\" target=\"_blank\" rel=\"noopener nofollow\">Toffoli nega liminar para adiar implementação de reforma tributária .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/reforma-tributaria-senado-aprova-cbs-de-105-para-2027\" target=\"_blank\" rel=\"noopener nofollow\">Reforma tributária: Senado aprova CBS de 10,5% para 2027.</a></li></ul>A transição será gradual e deverá ser concluída em 2033.</p>\n\n<p>&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no <a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">WhatsApp</a></p>\n\n<p><strong>As ações foram apresentadas por entidades representativas dos setores de agricultura e pecuária, comércio, transporte e serviços. </strong>As confederações alegaram que a definição das regras e alíquotas pouco antes do início da cobrança comprometeria a segurança jurídica e o planejamento financeiro das empresas.</p>\n\nMaioria do STF\n\n<p>Prevaleceu o voto do ministro Dias Toffoli, relator do caso, que já havia rejeitado os pedidos na quarta-feira (16). Para ele, embora as preocupações dos setores econômicos sejam legítimas, não foram apresentados elementos suficientes para justificar a suspensão do cronograma.</p>\n\n<p><strong>Toffoli argumentou que a reforma preservou uma proteção mínima aos contribuintes ao estabelecer que as alíquotas de referência seriam definidas no exercício anterior à cobrança.</strong></p>\n\n<p>O entendimento foi acompanhado pelos ministros Flávio Dino, Cristiano Zanin, Cármen Lúcia, Alexandre de Moraes, Gilmar Mendes e Edson Fachin.</p>\n\nDivergência sobre prazo\n\n<p>O ministro Luiz Fux abriu divergência e defendeu o adiamento da cobrança da CBS para março de 2027. Ele argumentou que deveria ser respeitada a chamada noventena, regra constitucional que estabelece prazo mínimo de 90 dias entre a publicação da norma que institui ou aumenta um tributo e o início de sua cobrança.</p>\n\n<p>Segundo Fux, a alíquota de referência da CBS, fixada em 10,5%, foi publicada em 10 de dezembro, apenas 21 dias antes do início previsto da cobrança.</p>\n\n<p>O ministro considerou que esse intervalo compromete a garantia constitucional de proteção dos contribuintes contra surpresas tributárias.</p>\n\n<p>A posição foi acompanhada por André Mendonça e Nunes Marques, formando a corrente vencida.</p>\n\nO que muda?\n\n<p>A decisão mantém o calendário previsto para a reforma tributária. A partir de janeiro de 2027, começa a cobrança dos novos tributos, conforme as regras de transição.</p>\n\n<p><strong>Entre as principais mudanças estão:</strong></p>\n\n<ul>\n\t<li>CBS: substituirá o Programa de Integração Social (PIS) e a Contribuição para o Financiamento da Seguridade Social (Cofins), contribuições federais;</li>\n\t<li>IBS: substituirá gradualmente o Imposto sobre a Circulação de Mercadorias e Serviços (ICMS), estadual, e o Imposto sobre Serviços (ISS), municipal;</li>\n\t<li>Transição: ocorrerá de forma progressiva até 2033.</li>\n</ul>\n\n<p>O julgamento analisou apenas os pedidos de medidas cautelares para adiar a implementação. Portanto, não representa uma decisão definitiva sobre o mérito das ações e os questionamentos constitucionais apresentados pelas entidades empresariais.</p>",
+   "imagem": "dados/imagens/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027.jpg",
+   "autor": "Wellton Máximo – Repórter da Agência Brasil",
+   "data_iso": "2026-12-18T18:42:00-03:00",
+   "editoria": "Justiça",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027",
+   "tags": [
+    "reforma tributária",
+    "stf"
+   ]
+  },
+  {
+   "id": "natal-sem-despejo-familias-da-ocupacao-dos-queixadas-fazem-ato-e-confraternizacao-em-cajam",
+   "titulo": "Natal sem despejo: famílias da Ocupação dos Queixadas fazem ato e confraternização em Cajamar",
+   "resumo": "As famílias da Ocupação dos Queixadas, em Cajamar, na Grande São Paulo, realizam neste sábado (19) o ato “Natal sem despejo e confraternização do Luta Popular”. A atividade acontece na própria ocupação, no bairro de Panorama. A programação...",
+   "corpo_html": "As famílias da Ocupação dos Queixadas, em Cajamar, na Grande São Paulo, realizam neste sábado (19) o ato “Natal sem despejo e confraternização do Luta Popular”. A atividade acontece na própria ocupação, no bairro de Panorama. A programação começa às 13h, com assembleia. Às 14h, tem a confraternização do movimento Luta Popular, com churrasco coletivo, […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/18/natal-sem-despejo-familias-da-ocupacao-dos-queixadas-fazem-ato-e-confraternizacao-em-cajamar/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-18T21:35:25+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/18/natal-sem-despejo-familias-da-ocupacao-dos-queixadas-fazem-ato-e-confraternizacao-em-cajamar/",
+   "tags": [
+    "Direitos",
+    "ameaça de despejo",
+    "Assembleia Popular",
+    "Bambas SP",
+    "brasil de fato",
+    "cajamar"
+   ]
+  },
+  {
+   "id": "beneficios-sociais-estao-protegidos-mas-ldo-dificultara-estado-investidor-afirma-cientista",
+   "titulo": "Benefícios sociais estão protegidos, mas LDO dificultará ‘Estado investidor’, afirma cientista político",
+   "resumo": "O Congresso Nacional aprovou, no final desta quinta-feira (17), a Lei Orçamentária Anual (LOA) para o próximo ano, estabelecendo uma meta de superávit primário de 0,5% do Produto Interno Bruto (PIB). Na prática, a meta poderá ser um...",
+   "corpo_html": "O Congresso Nacional aprovou, no final desta quinta-feira (17), a Lei Orçamentária Anual (LOA) para o próximo ano, estabelecendo uma meta de superávit primário de 0,5% do Produto Interno Bruto (PIB). Na prática, a meta poderá ser um empecilho para que o governo Lula consiga atender as necessidades da população. Essa é a análise do […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/18/beneficios-sociais-estao-protegidos-mas-ldo-dificultara-estado-investidor-afirma-cientista-politico/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Larissa Bohrer",
+   "data_iso": "2026-12-18T21:27:49+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/18/beneficios-sociais-estao-protegidos-mas-ldo-dificultara-estado-investidor-afirma-cientista-politico/",
+   "tags": [
+    "Rádio Brasil de Fato",
+    "análise política",
+    "austeridade",
+    "Benefícios sociais",
+    "brasil de fato",
+    "coalizão extrativista"
+   ]
+  },
+  {
+   "id": "deputados-distritais-eleitos-sao-diplomados-na-cldf-veja-composicao-para-2027",
+   "titulo": "Deputados distritais eleitos são diplomados na Câmara Legislativa do DF; veja composição para 2027",
+   "resumo": "Nesta sexta-feira (18), os 24 deputados distritais eleitos em outubro foram diplomados para a 10ª legislatura (2027–2030) da Câmara Legislativa do Distrito Federal (CLDF). O evento foi marcado por manifestações políticas do público que...",
+   "corpo_html": "Nesta sexta-feira (18), os 24 deputados distritais eleitos em outubro foram diplomados para a 10ª legislatura (2027–2030) da Câmara Legislativa do Distrito Federal (CLDF). O evento foi marcado por manifestações políticas do público que acompanhou a entrega no auditório Planalto do Ulysses Centro de Convenções, e também dos parlamentares. A deputada eleita Estefane Sampaio (Republicanos) […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/18/deputados-distritais-eleitos-sao-diplomados-na-cldf-veja-composicao-para-2027/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-18T21:21:14+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/18/deputados-distritais-eleitos-sao-diplomados-na-cldf-veja-composicao-para-2027/",
+   "tags": []
+  },
+  {
+   "id": "nova-plataforma-vai-facilitar-o-reaproveitamento-de-bens-publicos",
+   "titulo": "Nova plataforma vai facilitar o reaproveitamento de bens públicos",
+   "resumo": "O governo federal criou uma nova plataforma para o reaproveitamento de equipamentos como computadores, móveis, livros e até mesmo veículos. Lançada nesta sexta-feira (18), a plataforma CirculaGov vai possibilitar que os equipamentos que já...",
+   "corpo_html": "<p><strong>O governo federal criou uma nova plataforma para o reaproveitamento de equipamentos como computadores, móveis, livros e até mesmo veículos.</strong></p>\n\n<p><strong>Lançada nesta sexta-feira (18), a plataforma <a href=\"https://circulagov.sistema.gov.br/\" target=\"_blank\" rel=\"noopener nofollow\">CirculaGov</a> vai possibilitar que os equipamentos que já atendem às demandas de órgãos federais possam ser utilizados, por exemplo, por escolas, hospitais e projetos sociais, entre outros.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/reuso-de-computadores-pelo-governo-brasileiro-gera-economia-de-agua\" target=\"_blank\" rel=\"noopener nofollow\">Reúso de computadores pelo governo brasileiro gera economia de água.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mgi-autoriza-nomeacao-adicional-de-124-aprovados-no-cpnu-2\" target=\"_blank\" rel=\"noopener nofollow\">MGI autoriza nomeação adicional de 124 aprovados no CPNU 2.</a></li></ul><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil </strong>no WhatsApp</a></p>\n\n<p>Segundo o Ministério da Gestão e da Inovação em Serviços Públicos (MGI), o objetivo é facilitar o reaproveitamento desses bens e reduzir a necessidade de novas compras governamentais e os gastos com armazenamento de bens sem uso. A nova plataforma substituirá o Doações.gov.br. </p>\n\n<p>Além disso, a medida incentiva a destinação social e ambientalmente adequada desses itens. Na plataforma, órgãos públicos federais podem anunciar bens que já não atendem às suas necessidades. A plataforma ainda contribui para fortalecer projetos sociais, atividades comunitárias e iniciativas de reciclagem. </p>\n\n<p>“Órgãos da União, dos estados, do Distrito Federal e dos municípios, assim como as Organizações da Sociedade Civil (OSCs) habilitadas, podem manifestar interesse em receber os itens disponíveis, observadas as regras de destinação. No caso das organizações da sociedade civil, é preciso ter cadastro no Instituto de Pesquisa Econômica Aplicada (Ipea)”, informou o MGI.  </p>\n\nComo funciona\n\n<p>Órgãos do governo federal participam doando e recebendo equipamentos dentro do sistema.</p>\n\n<p>Pessoas físicas e empresas podem contribuir doando bens privados e serviços para o sistema CirculaGov, que serão recebidos por órgãos do governo federal.</p>\n\n<p>Organizações da sociedade civil e cooperativas, bem como estados, municípios e o Distrito Federal poderão participar recebendo itens anunciados.</p>\n\nFluxo\n\n<ul>\n\t<li>Inclusão do item anunciado na plataforma pelo governo federal, </li>\n\t<li>Manifestação de interesse por parte de quem quer o item, </li>\n\t<li>Autorização de doação, </li>\n\t<li>Confirmação da doação do item. </li>\n</ul>\n\n<p>Qualquer pessoa pode consultar os anúncios sem precisar de cadastro ou <em>login</em>. </p>\n\n<p>Na página da plataforma, o anúncio mostra em que lugar o item está disponível e a autorização de doação é feita por quem ofertou o item, que também define a quantidade máxima disponível.</p>\n\nCatadores \n\n<p><strong>Para participar, as associações de catadores precisam constar no Sistema Nacional de Informações sobre a Gestão dos Resíduos Sólidos (Sinir).  </strong></p>\n\n<p>Segundo o MGI, mesas, armários e estantes que deixaram de ser utilizados por órgãos federais, por exemplo, podem ser úteis às organizações de catadores.</p>\n\n<p>No caso de bens antieconômicos ou irrecuperáveis, as cooperativas e associações de catadoras e catadores de materiais reutilizáveis e recicláveis têm preferência para recebê-los em doação. </p>\n\n<p>Se os bens forem considerados inservíveis – aqueles apontados como antieconômicos ou irrecuperáveis – a prioridade será das Organizações da Sociedade Civil de Interesse Público (Oscips) e cooperativas.</p>",
+   "imagem": "dados/imagens/nova-plataforma-vai-facilitar-o-reaproveitamento-de-bens-publicos.jpeg",
+   "autor": "Luciano Nascimento - Repórter da Agência Brasil",
+   "data_iso": "2026-12-18T18:18:00-03:00",
+   "editoria": "Geral",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/nova-plataforma-vai-facilitar-o-reaproveitamento-de-bens-publicos",
+   "tags": [
+    "CirculaGov",
+    "MGI"
+   ]
+  },
+  {
+   "id": "lula-pede-uniao-e-mobilizacao-dos-movimentos-populares-durante-seu-ultimo-mandato",
+   "titulo": "Lula pede união e mobilização dos movimentos populares durante seu último mandato",
+   "resumo": "O presidente da República, Luiz Inácio Lula da Silva (PT), pediu nesta sexta-feira (18) que os movimentos populares se unam e intensifiquem a mobilização pela conquista de direitos durante os próximos quatro anos. Em discurso na...",
+   "corpo_html": "O presidente da República, Luiz Inácio Lula da Silva (PT), pediu nesta sexta-feira (18) que os movimentos populares se unam e intensifiquem a mobilização pela conquista de direitos durante os próximos quatro anos. Em discurso na ExpoCatadores, em São Paulo (SP), Lula defendeu que seu último mandato seja marcado por “um salto de qualidade maior” […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/18/lula-pede-uniao-e-mobilizacao-dos-movimentos-populares-durante-seu-ultimo-mandato/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Pietra Alcântara",
+   "data_iso": "2026-12-18T21:14:13+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/18/lula-pede-uniao-e-mobilizacao-dos-movimentos-populares-durante-seu-ultimo-mandato/",
+   "tags": [
+    "acesso a educação",
+    "bndes",
+    "brasil",
+    "Caixa Econômica Federal",
+    "catadores",
+    "catadores de recicláveis"
+   ]
+  },
+  {
+   "id": "fux-homologa-acordo-para-salvar-o-brb-e-manter-banco-publico",
+   "titulo": "Fux homologa acordo para salvar o BRB e manter banco público",
+   "resumo": "O ministro Luiz Fux, do Supremo Tribunal Federal (STF), homologou nesta sexta-feira (18) o acordo firmado entre o Governo do Distrito Federal (GDF) e a União para reestruturar financeiramente o Banco de Brasília (BRB). A instituição...",
+   "corpo_html": "<p><strong>O ministro Luiz Fux, do Supremo Tribunal Federal (STF), homologou nesta sexta-feira (18) o acordo firmado entre o Governo do Distrito Federal (GDF) e a União para reestruturar financeiramente o Banco de Brasília (BRB). </strong>A instituição enfrenta uma crise bilionária após operações com o Banco Master.</p>\n\n<p><strong>Com a decisão, o BRB <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brb-continuara-publico-apos-acordo-para-enfrentar-crise-diz-celina\" target=\"_blank\" rel=\"noopener nofollow\">permanecerá público</a> e sob controle do governo distrital. A solução afasta, neste momento, a possibilidade de federalização do banco.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/caso-master-mendonca-determina-o-bloqueio-de-bens-de-ibaneis-e-rueda\" target=\"_blank\" rel=\"noopener nofollow\">Caso Master: Mendonça determina o bloqueio de bens de Ibaneis e Rueda.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-arquiva-inquerito-sobre-interferencia-de-bolsonaro-na-pf\" target=\"_blank\" rel=\"noopener nofollow\">Moraes arquiva inquérito sobre interferência de Bolsonaro na PF.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-envia-proposta-de-novo-codigo-de-conduta-ministros-do-stf\" target=\"_blank\" rel=\"noopener nofollow\">Fachin envia proposta de novo código de conduta a ministros do STF.</a></li></ul><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no WhatsApp</a></p>\n\n<p>O acordo prevê a separação da parte sadia da parte ruim do BRB. As obrigações e os ativos relacionados às operações com o Master serão retirados do balanço do BRB, com a transferência dos valores para uma estrutura específica (uma nova estatal),  que ficará sob responsabilidade do GDF.</p>\n\nEmpréstimo da Caixa\n\n<p><strong>Um dos principais pontos da negociação é a concessão de um empréstimo de R$ 3 bilhões da Caixa Econômica Federal diretamente ao BRB.</strong></p>\n\n<p>O financiamento terá prazo de dez anos, com juros limitados a 100% do Certificado de Depósito Interbancário (CDI). O pagamento será realizado por meio da cessão de direitos creditórios ou de outros ativos financeiros pertencentes ao governo distrital.</p>\n\nFundo de reserva\n\n<p><strong>O acordo também prevê a criação de um fundo de reserva para honrar os depósitos judiciais de tribunais estaduais no BRB. Esse fundo será formado pelo aumento nominal a cada ano do Fundo Constitucional do DF (FCDF).</strong></p>\n\n<p>Caso os recursos do fundo de reserva sejam insuficientes para pagar os depósitos judiciais, está prevista uma segunda linha de crédito ao GDF, ainda sem valor definido e sem garantias do Tesouro Nacional. </p>\n\n<p>Para esse segundo empréstimo, o GDF deverá oferecer garantias à Caixa por meio de parcelas de receitas dos Fundos de Participação dos Estados e dos Municípios.</p>\n\nNova estrutura\n\n<p><strong>O acordo estabelece a criação de uma empresa pública não financeira pelo GDF. A estatal assumirá <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plano-para-brb-preve-repasse-de-divida-de-r-24-bi-ao-distrito-federal\" target=\"_blank\" rel=\"noopener nofollow\">obrigações relacionadas a R$ 24 bilhões</a> em depósitos judiciais e administrativos, precatórios, requisições de pequeno valor (RPVs) e fianças.</strong></p>\n\n<p>A Caixa ficará responsável pela administração dos pagamentos e deverá participar da estrutura de governança da nova empresa.</p>\n\n<p>O modelo também prevê um comitê gestor com representantes do Conselho Nacional de Justiça (CNJ), da Caixa e do Executivo distrital, para acompanhar a execução das medidas.</p>\n\nAdesão dos tribunais\n\n<p>Apesar da homologação, o acordo ainda depende da adesão integral de cinco tribunais de Justiça que mantêm depósitos judiciais no BRB:</p>\n\n<ul>\n\t<li>Distrito Federal;</li>\n\t<li>Alagoas;</li>\n\t<li>Bahia;</li>\n\t<li>Maranhão;</li>\n\t<li>Paraíba.</li>\n</ul>\n\n<p>As cortes deverão celebrar novos contratos com a Caixa, com prazo mínimo de 15 anos e remuneração limitada a 75% da taxa Selic.</p>\n\n<p>Até a decisão, Alagoas, Maranhão e Paraíba haviam manifestado concordância. O tribunal baiano pediu mais prazo, e o TJDFT ainda não respondeu.</p>\n\nCrise bilionária\n\n<p>A situação do BRB agravou-se após operações financeiras envolvendo o <a href=\"https://agenciabrasil.ebc.com.br/tags/daniel-vorcaro\" target=\"_blank\" rel=\"noopener nofollow\">Banco Master, de Daniel Vorcaro</a>.</p>\n\n<p>Em março de 2025, o banco público anunciou a intenção de adquirir parte da instituição privada. A negociação foi interrompida após o avanço das investigações sobre suspeitas de fraudes financeiras.</p>\n\n<p>Segundo o Ministério da Fazenda, o rombo do BRB está em torno de R$ 30 bilhões. A Polícia Federal aponta que, dos R$ 16,7 bilhões movimentados em operações relacionadas ao Master, pelo menos R$ 12,2 bilhões apresentam indícios de irregularidades.</p>\n\n<p>As investigações também alcançaram antigos dirigentes do banco e o ex-governador Ibaneis Rocha, alvo de mandados de busca e apreensão na 12ª fase da Operação Compliance Zero.</p>\n\nO que muda?\n\n<p>Na quinta-feira (17), a governadora Celina Leão (PP) afirmou que o acordo garante a <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brb-continuara-publico-apos-acordo-para-enfrentar-crise-diz-celina\" target=\"_blank\" rel=\"noopener nofollow\">continuidade da parte saudável do BRB como banco público</a>. Segundo ela, o acerto final busca proteger os correntistas e os depósitos judiciais.</p>\n\n<p>Na prática, a medida pretende retirar parte dos compromissos financeiros que pressionam o balanço da instituição, permitindo a reorganização das contas e a retomada da capacidade de captar recursos no mercado.</p>\n\n<p>A homologação representa um avanço nas negociações entre União e GDF. Entretanto, a recuperação efetiva do BRB dependerá da adesão dos tribunais e da execução das medidas financeiras previstas no acordo.</p>",
+   "imagem": "dados/imagens/fux-homologa-acordo-para-salvar-o-brb-e-manter-banco-publico.jpg",
+   "autor": "Wellton Máximo - Repórter da Agência Brasil",
+   "data_iso": "2026-12-18T18:03:00-03:00",
+   "editoria": "Justiça",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-homologa-acordo-para-salvar-o-brb-e-manter-banco-publico",
+   "tags": [
+    "BRB",
+    "Brasília",
+    "DF",
+    "Ibaneis Rocha",
+    "Operação Compliance Zero",
+    "Banco Master"
+   ]
+  },
+  {
+   "id": "o-supremo-e-o-futuro-da-democracia",
+   "titulo": "O Supremo e o futuro da democracia",
+   "resumo": "A relação entre os Poderes Legislativo, Executivo e Judiciário em torno da Lei da Dosimetria evidencia os atuais caminhos da democracia no país. A trajetória da lei escancara os limites aos quais estão expostas as instituições políticas...",
+   "corpo_html": "A relação entre os Poderes Legislativo, Executivo e Judiciário em torno da Lei da Dosimetria evidencia os atuais caminhos da democracia no país. A trajetória da lei escancara os limites aos quais estão expostas as instituições políticas responsáveis pela democracia na Constituição Federal de 1988. Se é um truísmo afirmar que o Supremo Tribunal Federal […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/18/o-supremo-e-o-futuro-da-democracia/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Arthur Roberto Capella Giannattasio",
+   "data_iso": "2026-12-18T20:59:29+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/18/o-supremo-e-o-futuro-da-democracia/",
+   "tags": [
+    "Opinião",
+    "ajustes políticos",
+    "anistia a manifestações políticas",
+    "Arthur Roberto Capella Giannattasio",
+    "atos de 8 de janeiro de 2023",
+    "autocratizante"
+   ]
+  },
+  {
+   "id": "memorial-ze-martins-recebe-o-show-tributo-clube-da-esquina-neste-sabado-19-na-lomba-grande",
+   "titulo": "Memorial Zé Martins recebe o show Tributo Clube da Esquina neste sábado (19) na Lomba Grande",
+   "resumo": "“Vamos precisar de todo mundo. Um mais um é sempre mais que dois. Pra melhor juntar as nossas forças. É só repartir melhor o pão. Recriar o paraíso agora. Para merecer quem vem depois.” O Sal da Terra, composta por Beto Guedes e Ronaldo...",
+   "corpo_html": "“Vamos precisar de todo mundo. Um mais um é sempre mais que dois. Pra melhor juntar as nossas forças. É só repartir melhor o pão. Recriar o paraíso agora. Para merecer quem vem depois.” O Sal da Terra, composta por Beto Guedes e Ronaldo Bastos. A poesia e as canções inesquecíveis de Milton Nascimento, Beto […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/18/memorial-ze-martins-recebe-o-show-tributo-clube-da-esquina-neste-sabado-19-na-lomba-grande/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Katia Marko",
+   "data_iso": "2026-12-18T20:57:20+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/18/memorial-ze-martins-recebe-o-show-tributo-clube-da-esquina-neste-sabado-19-na-lomba-grande/",
+   "tags": [
+    "Cultura",
+    "agroecologia",
+    "André Luzardo",
+    "arte e natureza",
+    "arte plástica",
+    "arte-educador"
+   ]
+  },
   {
    "id": "futuro-ministro-da-seguranca-alckmin-garante-firmeza-contra-o-crime",
    "titulo": "Futuro ministro da Segurança, Alckmin garante firmeza contra o crime",
@@ -40,66 +474,6 @@ window.GM_DADOS = {
     "Segurança Pública",
     "Polícia Federal"
    ]
-  },
-  {
-   "id": "cortejo-de-bicicletas-leva-espetaculo-sobre-a-memoria-do-frevo-a-espacos-culturais-do-reci",
-   "titulo": "Cortejo de bicicletas leva espetáculo sobre a memória do frevo a espaços culturais do Recife",
-   "resumo": "Apresentações percorrem locais como a Escola de Frevo, Casa da Cultura, Museu do Trem e Torre Malakoff Fonte",
-   "corpo_html": "Apresentações percorrem locais como a Escola de Frevo, Casa da Cultura, Museu do Trem e Torre Malakoff\n<p><a href=\"https://www.brasildefato.com.br/2026/12/18/cortejo-de-bicicletas-leva-espetaculo-sobre-a-memoria-do-frevo-a-espacos-culturais-do-recife/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Fátima Pereira",
-   "data_iso": "2026-12-18T19:31:00+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/18/cortejo-de-bicicletas-leva-espetaculo-sobre-a-memoria-do-frevo-a-espacos-culturais-do-recife/",
-   "tags": [
-    "Cultura",
-    "ciclofrevo",
-    "frevo",
-    "pernambuco",
-    "recife"
-   ]
-  },
-  {
-   "id": "scarpa-reinaldo-socrates-e-o-prestigio-como-ferramenta-de-transformacao",
-   "titulo": "Scarpa, Reinaldo, Sócrates e o prestígio como ferramenta de transformação",
-   "resumo": "Preto no branco: verba movent, exempla trahunt. A frase remete à expressão que atravessou gerações com o significado de que a tinta preta sobre o papel branco representa aquilo que está escrito e registrado com clareza. Preto e branco...",
-   "corpo_html": "Preto no branco: verba movent, exempla trahunt. A frase remete à expressão que atravessou gerações com o significado de que a tinta preta sobre o papel branco representa aquilo que está escrito e registrado com clareza. Preto e branco também são cores de dois clubes com grande história no futebol brasileiro: Atlético Mineiro e Corinthians. […]\n<p><a href=\"https://www.brasildefato.com.br/colunista/marco-tulio-da-silva/2026/12/18/scarpa-reinaldo-socrates-e-o-prestigio-como-ferramenta-de-transformacao/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Marco Túlio da Silva",
-   "data_iso": "2026-12-18T19:20:11+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/colunista/marco-tulio-da-silva/2026/12/18/scarpa-reinaldo-socrates-e-o-prestigio-como-ferramenta-de-transformacao/",
-   "tags": []
-  },
-  {
-   "id": "o-menino-na-manjedoura-deus-escolheu-nascer-pobre-e-entre-os-pobres",
-   "titulo": "O menino na manjedoura: Deus escolheu nascer pobre e entre os pobres",
-   "resumo": "Por Denilson Mariano “Ela deu à luz o seu filho primogênito, envolveu-o em faixas e o deitou numa manjedoura, porque não havia lugar para eles na hospedaria” (Lc 2,7). O povo de Israel passou gerações alimentando a esperança da chegada do...",
-   "corpo_html": "Por Denilson Mariano “Ela deu à luz o seu filho primogênito, envolveu-o em faixas e o deitou numa manjedoura, porque não havia lugar para eles na hospedaria” (Lc 2,7). O povo de Israel passou gerações alimentando a esperança da chegada do Messias. Em meio às dificuldades, às dominações estrangeiras, à pobreza e às injustiças, permanecia […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/18/o-menino-na-manjedoura-deus-escolheu-nascer-pobre-e-entre-os-pobres/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Denilson Mariano",
-   "data_iso": "2026-12-18T19:13:49+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/18/o-menino-na-manjedoura-deus-escolheu-nascer-pobre-e-entre-os-pobres/",
-   "tags": [
-    "Opinião"
-   ]
-  },
-  {
-   "id": "terras-raras-e-os-caminhos-para-um-projeto-de-desenvolvimento-nacional",
-   "titulo": "Terras raras e os caminhos para um projeto de desenvolvimento nacional",
-   "resumo": "A disputa entre Estados Unidos e China pelo controle dos minerais estratégicos se tornou um dos eixos centrais da geopolítica atual. Esses minerais são indispensáveis para a produção de armamentos, drones e aviões, para as tecnologias...",
-   "corpo_html": "A disputa entre Estados Unidos e China pelo controle dos minerais estratégicos se tornou um dos eixos centrais da geopolítica atual. Esses minerais são indispensáveis para a produção de armamentos, drones e aviões, para as tecnologias digitais, a inteligência artificial e para a transição energética. Controlar suas reservas, sua extração e seu processamento significa, portanto, […]\n<p><a href=\"https://www.brasildefato.com.br/colunista/movimento-pela-soberania-popular-na-mineracao/2026/12/18/terras-raras-e-os-caminhos-para-um-projeto-de-desenvolvimento-nacional/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Movimento pela Soberania Popular na Mineração (MAM)",
-   "data_iso": "2026-12-18T19:05:20+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/colunista/movimento-pela-soberania-popular-na-mineracao/2026/12/18/terras-raras-e-os-caminhos-para-um-projeto-de-desenvolvimento-nacional/",
-   "tags": []
   },
   {
    "id": "divida-publica-federal-pode-alcancar-ate-r-115-trilhoes-em-2027",
@@ -158,30 +532,10 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "e-se-o-mundo-nao-acabar",
-   "titulo": "E se o mundo não acabar",
-   "resumo": "Corria os séculos do final da Idade Média na Europa… Aliás, acho que Idade Média só existiu por lá mesmo. Eu nunca ouvi falar de Idade Média na Polinésia, nos Estados Unidos, no Japão ou Amazônia! E parece mesmo que a datação da história,...",
-   "corpo_html": "Corria os séculos do final da Idade Média na Europa… Aliás, acho que Idade Média só existiu por lá mesmo. Eu nunca ouvi falar de Idade Média na Polinésia, nos Estados Unidos, no Japão ou Amazônia! E parece mesmo que a datação da história, que tem cara de ser mundial, de tudo ter acontecido da […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/18/e-se-o-mundo-nao-acabar/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Thomas Kundera",
-   "data_iso": "2026-12-18T18:57:38+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/18/e-se-o-mundo-nao-acabar/",
-   "tags": [
-    "Opinião",
-    "antropoceno",
-    "Apocalipse",
-    "arte",
-    "capitaloceno",
-    "catástrofe"
-   ]
-  },
-  {
    "id": "lula-participa-de-natal-dos-catadores-e-catadoras-em-sao-paulo",
    "titulo": "Lula participa de Natal dos Catadores e Catadoras em São Paulo",
    "resumo": "A categoria dos catadores de materiais recicláveis se reuniu para a tradicional comemoração de Natal nesta sexta-feira (18) em São Paulo. Compareceram o presidente Luiz Inácio Lula da Silva, além de ministros e parlamentares. Promovido...",
-   "corpo_html": "<p>A categoria dos catadores de materiais recicláveis se reuniu para a tradicional comemoração de Natal nesta sexta-feira (18) em São Paulo. Compareceram o presidente Luiz Inácio Lula da Silva, além de ministros e parlamentares.</p>\n\n<p>Promovido pela Associação Nacional dos Catadores e Catadoras de Materiais Recicláveis (Ancat), o Movimento Nacional dos Catadores de Materiais Recicláveis (MNCR) e a Unicatadores, o evento encerra a <a href=\"https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2026-12/sao-paulo-recebe-13a-edicao-da-expocatadores-ate-sexta-feira\" target=\"_blank\" rel=\"noopener nofollow\">13ª Expocatadores</a>, iniciada no último dia 16. O evento apresentou debates sobre reciclagem popular, distribuição de renda para quem coleta, separa e vende materiais. Neste ano foram comemorados também os 25 anos do MNCR.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/salario-minimo-deve-chegar-r-1743-em-2027\" target=\"_blank\" rel=\"noopener nofollow\">Salário mínimo deve chegar a R$ 1.743 em 2027.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-entrega-2254-moradias-em-dez-cidades-de-oito-estados\" target=\"_blank\" rel=\"noopener nofollow\">Governo entrega 2.254 moradias em dez cidades de oito estados.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/contas-externas-tem-deficit-de-us-44-bilhoes-em-novembro\" target=\"_blank\" rel=\"noopener nofollow\">Contas externas têm déficit de US$ 4,4 bilhões em novembro.</a></li></ul>O presidente participa do Natal com os catadores e catadoras desde 2003. No palco, ele destacou a importância de políticas públicas que façam a diferença para garantir cidadania e melhoria real de vida para os trabalhadores do setor. </p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no WhatsApp</a></p>\n\n<p>“O que nós estamos fazendo aqui é dar a vocês a possibilidade de virar cidadãos e cidadãs de primeira classe no país. A cada reunião que eu participo, desde 2003, dá a impressão que a gente não avançou, mesmo sabendo da quantidade de coisas que nós fazemos. Está na hora da gente dar um salto de qualidade maior para resolver de vez a situação em que vocês estão”, destacou o presidente.</p>\n\n<p>Lula  criticou o aumento de entidades que representam a categoria, e pediu de suas lideranças o compromisso de não deixarem de atender as reivindicações dos trabalhadores para se dividirem questões menores, que só interessam para as lideranças.</p>\n\n<p>O presidente também ouviu pedidos lidos em cartas no evento, entre eles, políticas de apoio às cooperativas, habitação, creches próximas aos locais de trabalho, investimentos concretos para dar qualidade de trabalho aos catadores anônimos. Pediram, ainda, uma secretaria nacional de reciclagem popular, para articular políticas, iniciativas e o diálogo com estados e municípios.</p>\n\n<p>“Se somos nós na Presidência da República (se referindo aos discursos de Lula em sua campanha), queremos também estar no governo e assumir responsabilidades. Em 25 anos de realização aprendemos a administrar empreendimentos, desenvolver tecnologias, produzir conhecimento e políticas públicas. Estamos prontos para assumir nosso lugar e participar da democracia, de forma direta”, pediu o documento.</p>\n\nAnúncios de governo\n\n<p>Durante o evento, o presidente reforçou compromisso de apoiar estados e municípios para o cumprimento da Política Nacional de Resíduos Sólidos e o encerramento definitivo dos lixões, anunciado como um programa nacional de encerramento humanizado de lixões, assim como a proibição da incineração como prática de saneamento para lixo comum, medida amplamente apoiada pelos trabalhadores presentes.</p>\n\n<p><strong>Também foi feita a assinatura da Portaria Conjunta entre o Ministério da Gestão e da Inovação em Serviços Públicos e a Secretaria-Geral da Presidência da República, que oficializa a habilitação e seleção de associações e cooperativas de catadores para utilizarem imóveis públicos da União para desenvolver suas atividades.</strong></p>\n\n<p><strong>Outra Portaria, da Secretaria Geral da PR, estabeleceu um Grupo de Trabalho Técnico que vai propor Lei para reconhecimento dos catadores e catadoras como agentes ambientais, propondo pagamento a eles por serviços ambientais urbanos. A expectativa, segundo o ministro Guilherme Boulos, é de que os trabalhos durem entre 30 e 60 dias.</strong></p>\n\n<p>Boulos também destacou que o governo está finalizando um PL de isenção fiscal para catadores e de benefícios fiscais para empresas que comprarem de cooperativas e associações. A medida, que foi destacada ainda no discurso de Lula, busca representar um reforço de renda para a categoria.</p>\n\n<p>Medidas de parceria com empresas públicas, como Petrobras, Itaipú e Finep, que estavam com suas direções presentes, somadas a parcerias com a Ambev e o Instituto Heineken, somarão cerca de R$ 270 milhões em programas de apoio aos catadores, seja com compra de equipamentos para coleta de resíduos, principalmente óleo de cozinha usado, e seu beneficiamento, seja no desenvolvimento de tecnologias, caso do edital de seleção pública Soluções Tecnológicas para Cooperativas de Reciclagem, publicado hoje pelo Ministério da Ciência, Tecnologia e Inovação (MCTI) e pela FINEP.</p>\n\n<p>Na quarta-feira, primeiro dia da Expocatadores, foi assinado um termo de cooperação entre a Ancat e a Defensoria Pública da União (DPU), que lançou uma cartilha com informações sobre direitos destes trabalhadores.</p>\n\n<p>Também houve, na quarta-feira, anúncio pela Fundação Nacional de Saúde (Funasa), que anunciou um aporte de mais de R$ 20 milhões, em parceria com o Ministério das Cidades, que será destinado a cooperativas de catadores.</p>",
+   "corpo_html": "<p>A categoria dos catadores de materiais recicláveis se reuniu para a tradicional comemoração de Natal nesta sexta-feira (18) em São Paulo. Compareceram o presidente Luiz Inácio Lula da Silva, além de ministros e parlamentares.</p>\n\n<p>Promovido pela Associação Nacional dos Catadores e Catadoras de Materiais Recicláveis (Ancat), o Movimento Nacional dos Catadores de Materiais Recicláveis (MNCR) e a Unicatadores, o evento encerra a <a href=\"https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2026-12/sao-paulo-recebe-13a-edicao-da-expocatadores-ate-sexta-feira\" target=\"_blank\" rel=\"noopener nofollow\">13ª Expocatadores</a>, iniciada no último dia 16. O evento apresentou debates sobre reciclagem popular, distribuição de renda para quem coleta, separa e vende materiais. Neste ano foram comemorados também os 25 anos do MNCR.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/salario-minimo-deve-chegar-r-1743-em-2027\" target=\"_blank\" rel=\"noopener nofollow\">Salário mínimo deve chegar a R$ 1.743 em 2027.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-entrega-2254-moradias-em-dez-cidades-de-oito-estados\" target=\"_blank\" rel=\"noopener nofollow\">Governo entrega 2.254 moradias em dez cidades de oito estados.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/contas-externas-tem-deficit-de-us-44-bilhoes-em-novembro\" target=\"_blank\" rel=\"noopener nofollow\">Contas externas têm déficit de US$ 4,4 bilhões em novembro.</a></li></ul>O presidente participa do Natal com os catadores e catadoras desde 2003. No palco, ele destacou a importância de políticas públicas que façam a diferença para garantir cidadania e melhoria real de vida para os trabalhadores do setor. </p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no WhatsApp</a></p>\n\n<p>“O que nós estamos fazendo aqui é dar a vocês a possibilidade de virar cidadãos e cidadãs de primeira classe no país. A cada reunião que eu participo, desde 2003, dá a impressão que a gente não avançou, mesmo sabendo da quantidade de coisas que nós fazemos. Está na hora da gente dar um salto de qualidade maior para resolver de vez a situação em que vocês estão”, destacou o presidente.</p>\n\n<p>Lula  criticou o aumento de entidades que representam a categoria, e pediu de suas lideranças o compromisso de não deixarem de atender as reivindicações dos trabalhadores para se dividirem questões menores, que só interessam para as lideranças.</p>\n\n<p>O presidente também ouviu pedidos lidos em cartas no evento, entre eles, políticas de apoio às cooperativas, habitação, creches próximas aos locais de trabalho, investimentos concretos para dar qualidade de trabalho aos catadores anônimos. Pediram, ainda, uma secretaria nacional de reciclagem popular, para articular políticas, iniciativas e o diálogo com estados e municípios.</p>\n\n<p>“Se somos nós na Presidência da República (se referindo aos discursos de Lula em sua campanha), queremos também estar no governo e assumir responsabilidades. Em 25 anos de realização aprendemos a administrar empreendimentos, desenvolver tecnologias, produzir conhecimento e políticas públicas. Estamos prontos para assumir nosso lugar e participar da democracia, de forma direta”, pediu o documento.</p>\n\nAnúncios de governo\n\n<p>Durante o evento, o presidente reforçou compromisso de apoiar estados e municípios para o cumprimento da Política Nacional de Resíduos Sólidos e o encerramento definitivo dos lixões, anunciado como um programa nacional de encerramento humanizado de lixões, assim como a proibição da incineração como prática de saneamento para lixo comum, medida amplamente apoiada pelos trabalhadores presentes.</p>\n\n<p><strong>Também foi feita a assinatura da Portaria Conjunta entre o Ministério da Gestão e da Inovação em Serviços Públicos e a Secretaria-Geral da Presidência da República, que oficializa a habilitação e seleção de associações e cooperativas de catadores para utilizarem imóveis públicos da União para desenvolver suas atividades.</strong></p>\n\n<p><strong>Outra Portaria, da Secretaria Geral da PR, estabeleceu um Grupo de Trabalho Técnico que vai propor Lei para reconhecimento dos catadores e catadoras como agentes ambientais, propondo pagamento a eles por serviços ambientais urbanos. A expectativa, segundo o ministro Guilherme Boulos, é de que os trabalhos durem entre 30 e 60 dias.</strong></p>\n\n<p>Boulos também destacou que o governo está finalizando um PL de isenção fiscal para catadores e de benefícios fiscais para empresas que comprarem de cooperativas e associações. A medida, que foi destacada ainda no discurso de Lula, busca representar um reforço de renda para a categoria.</p>\n\n<p>Medidas de parceria com empresas públicas, como Petrobras, Itaipu e Finep, que estavam com suas direções presentes, somadas a parcerias com a Ambev e o Instituto Heineken, somarão cerca de R$ 270 milhões em programas de apoio aos catadores, seja com compra de equipamentos para coleta de resíduos, principalmente óleo de cozinha usado, e seu beneficiamento, seja no desenvolvimento de tecnologias, caso do edital de seleção pública Soluções Tecnológicas para Cooperativas de Reciclagem, publicado hoje pelo Ministério da Ciência, Tecnologia e Inovação (MCTI) e pela FINEP.</p>\n\n<p>Na quarta-feira, primeiro dia da Expocatadores, foi assinado um termo de cooperação entre a Ancat e a Defensoria Pública da União (DPU), que lançou uma cartilha com informações sobre direitos destes trabalhadores.</p>\n\n<p>Também houve, na quarta-feira, anúncio pela Fundação Nacional de Saúde (Funasa), que anunciou um aporte de mais de R$ 20 milhões, em parceria com o Ministério das Cidades, que será destinado a cooperativas de catadores.</p>",
    "imagem": "dados/imagens/lula-participa-de-natal-dos-catadores-e-catadoras-em-sao-paulo.jpg",
    "autor": "Guilherme Jeronymo - Repórter da Agência Brasil",
    "data_iso": "2026-12-18T15:43:00-03:00",
@@ -211,57 +565,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "stf-bloqueia-bens-e-contas-de-ibaneis-em-investigacao-sobre-suposta-propina-de-vorcaro",
-   "titulo": "STF bloqueia bens e contas de Ibaneis em investigação sobre suposta propina de Vorcaro",
-   "resumo": "O ministro André Mendonça, do Supremo Tribunal Federal (STF), determinou o bloqueio de contas bancárias, aplicações financeiras e bens do ex-governador do Distrito Federal Ibaneis Rocha (MDB) e de Antonio Rueda, presidente nacional do...",
-   "corpo_html": "O ministro André Mendonça, do Supremo Tribunal Federal (STF), determinou o bloqueio de contas bancárias, aplicações financeiras e bens do ex-governador do Distrito Federal Ibaneis Rocha (MDB) e de Antonio Rueda, presidente nacional do União Brasil. A decisão, tomada nesta terça-feira (15), faz parte da investigação sobre suspeitas de corrupção, fraudes financeiras, lavagem de dinheiro […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/18/stf-bloqueia-bens-e-contas-de-ibaneis-em-investigacao-sobre-suposta-propina-de-vorcaro/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Kennedy Cruz",
-   "data_iso": "2026-12-18T18:33:13+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/18/stf-bloqueia-bens-e-contas-de-ibaneis-em-investigacao-sobre-suposta-propina-de-vorcaro/",
-   "tags": [
-    "Brasília",
-    "distrito federal"
-   ]
-  },
-  {
-   "id": "obra-de-reparacao-paralisada-na-lmg-762-dificulta-transporte-na-zona-rural-de-abaete-mg",
-   "titulo": "Obra de reparação paralisada na LMG-762 dificulta transporte na zona rural de Abaeté (MG)",
-   "resumo": "Moradores das comunidades rurais de Abaeté (MG) têm enfrentado dificuldades cada vez maiores relacionadas ao transporte. A pavimentação da LMG-762 – estrada que dá acesso à cidade – foi um dos projetos priorizados pelos moradores no Anexo...",
-   "corpo_html": "Moradores das comunidades rurais de Abaeté (MG) têm enfrentado dificuldades cada vez maiores relacionadas ao transporte. A pavimentação da LMG-762 – estrada que dá acesso à cidade – foi um dos projetos priorizados pelos moradores no Anexo 1.3, mas a obra, que deveria ser entregue em dezembro deste ano, foi paralisada em outubro. O anexo […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/18/obra-de-reparacao-paralisada-na-lmg-762-dificulta-transporte-na-zona-rural-de-abaete-mg/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Laura Garcia/Instituto Guaicuy",
-   "data_iso": "2026-12-18T17:52:50+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/18/obra-de-reparacao-paralisada-na-lmg-762-dificulta-transporte-na-zona-rural-de-abaete-mg/",
-   "tags": [
-    "Socioambiental"
-   ]
-  },
-  {
-   "id": "festival-de-oxum-celebra-ancestralidade-e-fortalece-a-cultura-afro-gaucha-em-porto-alegre",
-   "titulo": "Festival de Oxum celebra ancestralidade e fortalece a cultura afro-gaúcha em Porto Alegre",
-   "resumo": "Segunda edição do evento encerrou nesta quinta-feira (17), com cortejo da Ponte de Pedra até a Orla do Gasômetro e homenagem à idealizadora, Iyá Itanajara de Oxum Fonte",
-   "corpo_html": "Segunda edição do evento encerrou nesta quinta-feira (17), com cortejo da Ponte de Pedra até a Orla do Gasômetro e homenagem à idealizadora, Iyá Itanajara de Oxum\n<p><a href=\"https://www.brasildefato.com.br/2026/12/18/festival-de-oxum-celebra-ancestralidade-e-fortalece-a-cultura-afro-gaucha-em-porto-alegre/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Fabiana Reinholz",
-   "data_iso": "2026-12-18T17:50:25+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/18/festival-de-oxum-celebra-ancestralidade-e-fortalece-a-cultura-afro-gaucha-em-porto-alegre/",
-   "tags": [
-    "Bem Viver",
-    "ancestralidade negra",
-    "arte afro-brasileira",
-    "arte e natureza",
-    "arte e religião",
-    "arte e religião afro-brasileira"
-   ]
-  },
-  {
    "id": "ex-presidente-jose-sarney-e-transferido-para-hospital-em-sao-paulo",
    "titulo": "Ex-presidente José Sarney é transferido para hospital em São Paulo",
    "resumo": "O ex-presidente José Sarney, de 96 anos, foi transferido de São Luís, no Maranhão, para São Paulo. Ele chegou à meia-noite desta sexta-feira (18) ao Hospital Sírio-Libanês, na capital paulista, onde seguirá tratando um quadro de pneumonia...",
@@ -278,21 +581,6 @@ window.GM_DADOS = {
     "São Paulo",
     "pneumonia",
     "insuficiência cardíaca"
-   ]
-  },
-  {
-   "id": "mpf-pede-suspensao-de-mineracao-na-serra-do-cipo-mg-por-riscos-ambientais-e-arqueologicos",
-   "titulo": "MPF pede suspensão de mineração na Serra do Cipó (MG) por riscos ambientais e arqueológicos",
-   "resumo": "O Ministério Público Federal (MPF) manifestou-se favorável à suspensão das licenças ambientais concedidas à mineradora WL Mineração Ltda., que pretende explorar manganês na Fazenda Mangabeiras, zona rural de Santana de Pirapama, na região...",
-   "corpo_html": "O Ministério Público Federal (MPF) manifestou-se favorável à suspensão das licenças ambientais concedidas à mineradora WL Mineração Ltda., que pretende explorar manganês na Fazenda Mangabeiras, zona rural de Santana de Pirapama, na região Central de Minas Gerais. O empreendimento está localizado na região da Serra do Cipó, a cerca de 300 metros de um córrego […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/18/mpf-pede-suspensao-de-mineracao-na-serra-do-cipo-mg-por-riscos-ambientais-e-arqueologicos/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Jean Silva",
-   "data_iso": "2026-12-18T17:23:48+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/18/mpf-pede-suspensao-de-mineracao-na-serra-do-cipo-mg-por-riscos-ambientais-e-arqueologicos/",
-   "tags": [
-    "Socioambiental"
    ]
   },
   {
@@ -314,26 +602,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "elas-em-rede-forma-jovens-multiplicadoresas-para-enfrentar-a-violencia-de-genero-nas-escol",
-   "titulo": "Como uma escola de Porto Alegre enfrenta a misoginia que chega pelas telas",
-   "resumo": "Como enfrentar o machismo em uma sociedade patriarcal como a brasileira? Ainda mais quando considerarmos que esse machismo poderá redundar, na idade adulta, em violência verbal e física contra as mulheres e, no limite, em feminicídio? Em...",
-   "corpo_html": "Como enfrentar o machismo em uma sociedade patriarcal como a brasileira? Ainda mais quando considerarmos que esse machismo poderá redundar, na idade adulta, em violência verbal e física contra as mulheres e, no limite, em feminicídio? Em Porto Alegre, uma experiência parece apontar o caminho: é preciso começar o combate ainda na infância e na […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/18/elas-em-rede-forma-jovens-multiplicadoresas-para-enfrentar-a-violencia-de-genero-nas-escolas/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-18T17:09:47+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/18/elas-em-rede-forma-jovens-multiplicadoresas-para-enfrentar-a-violencia-de-genero-nas-escolas/",
-   "tags": [
-    "Entrevistas",
-    "abordagem crítica ao machismo",
-    "combate à violência escolar",
-    "combate ao machismo",
-    "direitos humanos na escola",
-    "educação e direitos humanos"
-   ]
-  },
-  {
    "id": "caso-master-mendonca-determina-o-bloqueio-de-bens-de-ibaneis-e-rueda",
    "titulo": "Caso Master: Mendonça determina o bloqueio de bens de Ibaneis e Rueda",
    "resumo": "O ministro André Mendonça, relator do caso Master no Supremo Tribunal Federal (STF), determinou o bloqueio de bens do ex-governador do Distrito Federal Ibaneis Rocha, bem como do presidente do partido União Brasil, Antônio Rueda. Os dois...",
@@ -350,45 +618,6 @@ window.GM_DADOS = {
     "Antônio Rueda",
     "BRB",
     "corrupção"
-   ]
-  },
-  {
-   "id": "jornalistas-do-grupo-rbs-protestam-contra-ampliacao-da-jornada-e-cobram-retomada-das-negoc",
-   "titulo": "Jornalistas do Grupo RBS protestam contra ampliação da jornada e cobram retomada das negociações",
-   "resumo": "Jornalistas do Grupo RBS estão mobilizados contra a decisão da empresa de ampliar a jornada de trabalho da categoria de oito para nove horas diárias efetivas a partir de 4 de janeiro de 2027. A mudança, comunicada aos funcionários e ao...",
-   "corpo_html": "Jornalistas do Grupo RBS estão mobilizados contra a decisão da empresa de ampliar a jornada de trabalho da categoria de oito para nove horas diárias efetivas a partir de 4 de janeiro de 2027. A mudança, comunicada aos funcionários e ao Sindicato dos Jornalistas Profissionais do Rio Grande do Sul (SindJoRS), tem como justificativa a […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/18/jornalistas-do-grupo-rbs-protestam-contra-ampliacao-da-jornada-e-cobram-retomada-das-negociacoes/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Clara Aguiar",
-   "data_iso": "2026-12-18T16:36:33+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/18/jornalistas-do-grupo-rbs-protestam-contra-ampliacao-da-jornada-e-cobram-retomada-das-negociacoes/",
-   "tags": [
-    "Direitos",
-    "ampliação jornada trabalho",
-    "assistentes de conteúdo",
-    "clt jornalistas",
-    "Condições de Trabalho",
-    "direitos conquistados jornalistas"
-   ]
-  },
-  {
-   "id": "catalogo-sobre-mestre-azulejista-luiz-domingues-tem-lancamento-neste-sabado-19-no-recife",
-   "titulo": "Catálogo sobre mestre azulejista Luiz Domingues tem lançamento neste sábado (19) no Recife",
-   "resumo": "Legado do emblemático artista e sua produção espalhada pelo Recife são reunidos em publicação Fonte",
-   "corpo_html": "Legado do emblemático artista e sua produção espalhada pelo Recife são reunidos em publicação\n<p><a href=\"https://www.brasildefato.com.br/2026/12/18/catalogo-sobre-mestre-azulejista-luiz-domingues-tem-lancamento-neste-sabado-19-no-recife/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Fátima Pereira",
-   "data_iso": "2026-12-18T16:31:07+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/18/catalogo-sobre-mestre-azulejista-luiz-domingues-tem-lancamento-neste-sabado-19-no-recife/",
-   "tags": [
-    "Cultura",
-    "azulejista",
-    "azulejo",
-    "luiz domingues",
-    "pernambuco"
    ]
   },
   {
@@ -633,58 +862,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "1855209",
-   "titulo": "RD Congo: Ataques em hospitais fazem ebola se espalhar ainda mais",
-   "resumo": "Atuação de grupos armados gera medo aos moradores e aos profissionais de saúde; pacientes e pessoas com suspeita de infecção fogem em busca de segurança, mas levam consigo a doença, dificultando ações de controle e rastreamento; violência...",
-   "corpo_html": "Atuação de grupos armados gera medo aos moradores e aos profissionais de saúde; pacientes e pessoas com suspeita de infecção fogem em busca de segurança, mas levam consigo a doença, dificultando ações de controle e rastreamento; violência impede congoleses de chegar a unidades de saúde.&nbsp;",
-   "imagem": "dados/imagens/1855209.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-18T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855209",
-   "tags": []
-  },
-  {
-   "id": "1855175",
-   "titulo": "Índia precisa efetivar direitos de pessoas com deficiência, diz relatora da ONU",
-   "resumo": "Recomendações da especialista independente sobre o tema incluem dados confiáveis, autonomia e independência, emprego em áreas como IA e foco em mulheres e meninas; relatora especial da ONU defende ainda o reforço de direitos do grupo.&nbsp;",
-   "corpo_html": "Recomendações da especialista independente sobre o tema incluem dados confiáveis, autonomia e independência, emprego em áreas como IA e foco em mulheres e meninas; relatora especial da ONU defende ainda o reforço de direitos do grupo.&nbsp;",
-   "imagem": "dados/imagens/1855175.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-18T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855175",
-   "tags": []
-  },
-  {
-   "id": "1855163",
-   "titulo": "ONU: Tráfico de drogas ameaça paz na África Ocidental e corrói instituições",
-   "resumo": "Enviado especial das Nações Unidas na região e no Sahel diz que com avanço, as transações deixaram de ser apenas uma questão de trânsito internacional para se tornar uma ameaça direta à estabilidade política, saúde pública e segurança...",
-   "corpo_html": "Enviado especial das Nações Unidas na região e no Sahel diz que com avanço, as transações deixaram de ser apenas uma questão de trânsito internacional para se tornar uma ameaça direta à estabilidade política, saúde pública e segurança regional.&nbsp;",
-   "imagem": "dados/imagens/1855163.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-18T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855163",
-   "tags": []
-  },
-  {
-   "id": "1855204",
-   "titulo": "Em Dia Internacional, ONU diz que migração bem gerida é força para o bem",
-   "resumo": "São 168 milhões de trabalhadores vivendo fora de seus países de origem em movimento que impulsiona desenvolvimento de diversas formas; para secretário-geral, migração traz prosperidade e faz parte de mundo interconectado; remessas impactam...",
-   "corpo_html": "São 168 milhões de trabalhadores vivendo fora de seus países de origem em movimento que impulsiona desenvolvimento de diversas formas; para secretário-geral, migração traz prosperidade e faz parte de mundo interconectado; remessas impactam 1 bilhão de pessoas.",
-   "imagem": "dados/imagens/1855204.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-18T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855204",
-   "tags": []
-  },
-  {
    "id": "procon-rj-encontra-irregularidades-na-venda-de-bacalhau",
    "titulo": "Procon-RJ encontra irregularidades na venda de bacalhau",
    "resumo": "Várias irregularidades na venda de bacalhau e de outros produtos comercializados com prazo de validade vencido foram encontradas pelo Programa de Proteção e Defesa do Consumidor (Procon-RJ) nessa quinta-feira (17), durante operação de...",
@@ -816,26 +993,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "fux-manda-restabelecer-validade-de-diplomacao-de-deltan-dallagnol",
-   "titulo": "Fux manda restabelecer validade de diplomação de Deltan Dallagnol",
-   "resumo": "O ministro do Supremo Tribunal Federal (STF) Luiz Fux determinou que o Tribunal Regional Eleitoral (TRE) do Paraná restabeleça a validade da diplomação do senador eleito do Paraná Deltan Dallagnol. Na decisão, Fux afirma que a decisão do...",
-   "corpo_html": "<p><strong>O ministro do Supremo Tribunal Federal (STF) Luiz Fux determinou que o Tribunal Regional Eleitoral (TRE) do Paraná restabeleça a validade da diplomação do senador eleito do Paraná Deltan Dallagnol. </strong></p>\n\n<p><strong>Na decisão, Fux afirma que a decisão do também ministro Flávio Dino suspendendo a diplomação não tem validade porque contraria uma medida cautelar anterior e viola o princípio de juíz natural.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tse-suspende-diplomacao-de-deltan-dallagnol\" target=\"_blank\" rel=\"noopener nofollow\">TSE suspende diplomação de Deltan Dallagnol .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-explicacoes-ao-tre-do-parana-sobre-diplomacao-de-dallagnol\" target=\"_blank\" rel=\"noopener nofollow\">Dino pede explicações ao TRE do Paraná sobre diplomação de Dallagnol.</a></li></ul>Diante disso, Luiz Fux determina que o TRE-PR revalide a diplomação de Dallagnol até que o julgamento do caso no Tribunal Superior Eleitoral (TSE) termine. </p>\n\nGuerra de liminares\n\n<p><strong>Na quarta-feira (16), o ministro <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-suspende-diplomacao-de-deltan-dallagnol-como-senador-pelo-pr\" target=\"_blank\" rel=\"noopener nofollow\">Flávio Dino suspendeu a diplomação</a> de Dallagnol e dos dois suplentes dele, </strong>Wilson Picler (PL) e Markenson Marques dos Santos (Novo), até que o caso do senador eleito fosse julgado pelo Tribunal Superior Eleitoral. </p>\n\n<p>No mesmo dia, horas depois,<strong> o ministro Luiz <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-manda-tre-do-parana-diplomar-deltan-dallagnol-como-senador\" target=\"_blank\" rel=\"noopener nofollow\">Fux derrubou a liminar</a></strong> de Flávio Dino e determinou a diplomação de Deltan Dallagnol. </p>\n\n<p>A decisão de Flávio Dino, porém, foi confirmada nesta quinta-feira por decisão colegiada da Primeira Turma do Supremo. O Tribunal Superior Eleitoral também<a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tse-maioria-vota-contra-candidatura-de-dallagnol-mendonca-pede-vista\" target=\"_blank\" rel=\"noopener nofollow\"> formou maioria hoje </a>(17)  para negar o registro de candidatura de Dallagnol. O julgamento, porém, foi adiado após um pedido de vista do ministro André Mendonça. </p>\n\n<p><strong>No fim do dia, o ministro do TSE Floriano de Azevedo Marques <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tse-suspende-diplomacao-de-deltan-dallagnol\" target=\"_blank\" rel=\"noopener nofollow\">havia tornado sem efeito a diplomação de Dallagnol</a>. </strong></p>\n\nLimites para atuação dos ministros\n\n<p>Para tentar acabar com situações como esta, o ministro do STF Gilmar Mendes apresentou hoje (17) uma questão de ordem <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/gilmar-pede-sess%C3%A3o-urgente-para-limitar-decisoes-individuais-no-stf\" target=\"_blank\" rel=\"noopener nofollow\">para evitar que os magistrados suspendam</a> ou modifiquem, individualmente, decisões de outros ministros. </p>\n\n<p>Em seu pedido, Gilmar Mendes solicita ao presidente do STF, Edson Fachin, que convoque uma sessão extraordinária do plenário com urgência para analisar a proposta.</p>\n\n<p>No documento, o ministro argumenta que a interferência de um magistrado em decisões de outro não deveria ser permitida e defende que divergências devem ser resolvidas pelo colegiado, ou seja, pelas turmas ou pelo plenário.  </p>",
-   "imagem": "dados/imagens/fux-manda-restabelecer-validade-de-diplomacao-de-deltan-dallagnol.jpg",
-   "autor": "Iara Balduino - Repórter da Agência Brasil",
-   "data_iso": "2026-12-17T21:34:00-03:00",
-   "editoria": "Justiça",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-manda-restabelecer-validade-de-diplomacao-de-deltan-dallagnol",
-   "tags": [
-    "Deltan Dallagnol",
-    "TSE",
-    "paraná",
-    "Lei da Ficha Limpa",
-    "stf",
-    "Luiz Fux"
-   ]
-  },
-  {
    "id": "mortes-de-bebes-por-virus-sincicial-cai-38-entre-2025-e-2026",
    "titulo": "Mortes de bebês por vírus sincicial cai 38% entre 2025 e 2026",
    "resumo": "As mortes de bebês menores de seis meses associadas ao vírus sincicial respiratório (VSR) caiu 38,6% entre 2025 e 2026. De acordo com o Ministério da Saúde, até a semana epidemiológica 47 de 2026, o país registrou 113 mortes de bebês pelo...",
@@ -921,24 +1078,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "dino-pede-explicacoes-ao-tre-do-parana-sobre-diplomacao-de-dallagnol",
-   "titulo": "Dino pede explicações ao TRE do Paraná sobre diplomação de Dallagnol",
-   "resumo": "O ministro do Supremo Tribunal Federal Flávio Dino deu um prazo de 24 horas para que o Tribunal Regional Eleitoral (TRE) do Paraná explique porque diplomou o ex-procurador e senador eleito do estado Deltan Dallagnol. No documento, o...",
-   "corpo_html": "<p><strong>O ministro do Supremo Tribunal Federal Flávio Dino deu um prazo de 24 horas para que o Tribunal Regional Eleitoral (TRE) do Paraná explique porque diplomou o ex-procurador e senador eleito do estado Deltan Dallagnol. </strong></p>\n\n<p>No documento, o ministro afirmou que o TRE-PR foi informado nesta quinta-feira, antes da diplomação, sobre a decisão da Primeira Turma do Supremo que, por unanimidade, confirmou a decisão do próprio Flávio Dino suspendendo a diplomação do senador eleito. </p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tse-suspende-diplomacao-de-deltan-dallagnol\" target=\"_blank\" rel=\"noopener nofollow\">TSE suspende diplomação de Deltan Dallagnol .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/gilmar-pede-sess%C3%A3o-urgente-para-limitar-decisoes-individuais-no-stf\" target=\"_blank\" rel=\"noopener nofollow\">Gilmar pede sessão urgente para limitar decisões individuais no STF.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-inicia-revisao-de-penas-de-condenados-pelo-8-de-janeiro\" target=\"_blank\" rel=\"noopener nofollow\">Moraes inicia revisão de penas de condenados pelo 8 de janeiro.</a></li></ul>Mesmo assim, afirma Dino, “há notícia de que teria ocorrido a entrega de um documento ao Sr. Deltan Martinazzo Dallagnol em evento do TRE do Paraná, na data de hoje”. Dino diz ainda que “não há vontade individual que esteja acima de uma decisão do colegiado competente do STF, no caso a 1ª Turma, onde tramita regularmente processo sobre a matéria”. </p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no WhatsApp</a></p>\n\nTroca de decisões\n\n<p>Na quarta-feira (16), o ministro Flávio<a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-suspende-diplomacao-de-deltan-dallagnol-como-senador-pelo-pr\" target=\"_blank\" rel=\"noopener nofollow\"> Dino suspendeu a diplomação de Dallagnol</a> e dos dois suplentes dele, Wilson Picler (PL) e Markenson Marques dos Santos (Novo), até que o caso do senador eleito fosse julgado pelo Tribunal Superior Eleitoral. </p>\n\n<p>No mesmo dia, horas depois, <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-manda-tre-do-parana-diplomar-deltan-dallagnol-como-senador\" target=\"_blank\" rel=\"noopener nofollow\">o ministro Luiz Fux derrubou a liminar de Flávio Dino</a> e determinou a diplomação de Deltan Dallagnol. </p>\n\n<p>A decisão de Flávio Dino, porém, foi confirmada nesta quinta-feira por decisão colegiada da Primeira Turma do Supremo. O <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tse-maioria-vota-contra-candidatura-de-dallagnol-mendonca-pede-vista\" target=\"_blank\" rel=\"noopener nofollow\">Tribunal Superior Eleitoral também formou maioria hoje</a>  para negar o registro de candidatura de Dallagnol. O julgamento, porém, foi adiado após um pedido de vista do ministro André Mendonça. </p>\n\n<p>No fim do dia, o ministro do TSE Floriano de Azevedo Marques tornou sem efeito a diplomação de Dallagnol até que o julgamento seja finalizado no Tribunal. </p>",
-   "imagem": "dados/imagens/dino-pede-explicacoes-ao-tre-do-parana-sobre-diplomacao-de-dallagnol.jpg",
-   "autor": "Iara Balduino – Repórter da Agência Brasil",
-   "data_iso": "2026-12-17T19:59:00-03:00",
-   "editoria": "Justiça",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-explicacoes-ao-tre-do-parana-sobre-diplomacao-de-dallagnol",
-   "tags": [
-    "Flávio Dino",
-    "Deltan Dallagnol",
-    "TSE",
-    "paraná"
-   ]
-  },
-  {
    "id": "o-que-a-gente-faz-e-o-medo-precisamos-falar-sobre-a-mpox",
    "titulo": "‘O que a gente faz? E o medo?’: precisamos falar sobre a mpox",
    "resumo": "Ele chegou ao hospital com uma queixa bastante comum: “corpo ruim” e dor de garganta. Eram aqueles dias logo após o segundo turno das eleições de 2026, quando a apreensão pela possível vitória de Flávio Bolsonaro deu lugar à euforia pela...",
@@ -994,24 +1133,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "operacao-da-pf-e-do-mprj-mira-nucleo-financeiro-de-milicia-no-rio",
-   "titulo": "Operação da PF e do MPRJ mira núcleo financeiro de milícia no Rio",
-   "resumo": "A Polícia Federal e o Ministério Público do Rio de Janeiro (MPRJ) deflagraram nesta quinta-feira (17) a Operação Casta, para desarticular o núcleo financeiro de uma milícia que atua na zona oeste do Rio de Janeiro. O Grupo de Atuação...",
-   "corpo_html": "<p><strong>A Polícia Federal e o Ministério Público do Rio de Janeiro (MPRJ) deflagraram nesta quinta-feira (17) a Operação Casta, para desarticular o núcleo financeiro de uma milícia que atua na zona oeste do Rio de Janeiro.</strong></p>\n\n<p>O Grupo de Atuação Especializada de Combate ao Crime Organizado do Ministério Público do Estado do Rio de Janeiro (Gaeco) denunciou nove integrantes da milícia Tropa do Mais pelos crimes de lavagem de dinheiro e favorecimento ao domínio social estruturado.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stm-mantem-penas-de-militares-por-furto-de-armas-do-exercito-em-sp\" target=\"_blank\" rel=\"noopener nofollow\">STM mantém penas de militares por furto de armas do Exército em SP.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-inicia-revisao-de-penas-de-condenados-pelo-8-de-janeiro\" target=\"_blank\" rel=\"noopener nofollow\">Moraes inicia revisão de penas de condenados pelo 8 de janeiro.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tse-suspende-diplomacao-de-deltan-dallagnol\" target=\"_blank\" rel=\"noopener nofollow\">TSE suspende diplomação de Deltan Dallagnol .</a></li></ul><strong>A Polícia Federal cumpriu cinco mandados de prisão e dez de busca e apreensão contra os denunciados, expedidos pela 2ª Vara Especializada em Organização Criminosa do Tribunal de Justiça do Rio.</strong></p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da A<strong>gência Brasil</strong> no WhatsApp</a></p>\n\n<p>Para ocultar a origem do dinheiro, os investigados teriam misturado valores obtidos com as extorsões à receita de estabelecimentos comerciais. A Polícia Federal também identificou transferências bancárias fracionadas e indícios de que veículos foram registrados em nome de terceiros.</p>\n\n<p><strong>De acordo com o Gaeco, os denunciados integram o núcleo financeiro da organização criminosa e são responsáveis por operar negócios destinados à lavagem de dinheiro da milícia, recolher valores provenientes da cobrança de taxas, financiar o grupo por meio da prática de agiotagem e controlar clandestinamente a distribuição de gás, além de utilizar empresas de fachada para viabilizar as atividades ilícitas.</strong></p>\n\n<p>O grupo adota mecanismos de lavagem de dinheiro para dissimular a origem dos recursos obtidos com a cobrança de taxas extorsivas de “segurança” e a exploração de atividades comerciais.</p>\n\n<p>A denúncia aponta que a Tropa do Mais atua principalmente nos bairros de Campo Grande, Santa Cruz e Paciência, além de áreas vizinhas. Segundo o documento, o grupo surgiu após a prisão do miliciano Luis Antônio da Silva Braga, o Zinho, episódio que desencadeou uma série de mudanças no comando da milícia na zona oeste.</p>\n\n<p>A pedido do Gaeco, a Justiça também determinou a suspensão das atividades de quatro empresas e o afastamento de um policial penal estadual de suas funções.</p>",
-   "imagem": "dados/imagens/operacao-da-pf-e-do-mprj-mira-nucleo-financeiro-de-milicia-no-rio.jpg",
-   "autor": "Douglas Corrêa - Repórter da Agência Brasil",
-   "data_iso": "2026-12-17T19:21:00-03:00",
-   "editoria": "Justiça",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/operacao-da-pf-e-do-mprj-mira-nucleo-financeiro-de-milicia-no-rio",
-   "tags": [
-    "Operação Casta",
-    "Milícia",
-    "Rio de Janeiro",
-    "Tropa do Mais"
-   ]
-  },
-  {
    "id": "mpox-entenda-sintomas-transmissao-vacinacao-e-tratamento",
    "titulo": "Mpox: entenda sintomas, transmissão, vacinação e tratamento",
    "resumo": "O aumento do número de casos de mpox no Brasil em 2026 despertou alerta. Apesar de estar sob controle, a doença vitimou cinco pessoas no Rio de Janeiro e em São Paulo e obrigou autoridades a reforçarem ações de vigilância. De acordo com o...",
@@ -1028,24 +1149,6 @@ window.GM_DADOS = {
     "vacina",
     "Ministério da Saúde",
     "Fiocruz"
-   ]
-  },
-  {
-   "id": "tse-suspende-diplomacao-de-deltan-dallagnol",
-   "titulo": "TSE suspende diplomação de Deltan Dallagnol",
-   "resumo": "O ministro Floriano de Azevedo Marques, do Tribunal Superior Eleitoral (TSE), tornou sem efeito a diplomação do ex-procurador e senador eleito pelo Paraná Deltan Dallagnol (Novo) e dos suplentes Wilson Picler (PL) e Markenson Marques dos...",
-   "corpo_html": "<p><strong>O ministro Floriano de Azevedo Marques, do Tribunal Superior Eleitoral (TSE), tornou sem efeito a diplomação do ex-procurador e senador eleito pelo Paraná Deltan Dallagnol (Novo) e dos suplentes Wilson Picler (PL) e Markenson Marques dos Santos (Novo).</strong> O ministro atendeu a um pedido das coligações Paraná Para Todos e Federação Brasil da Esperança.  </p>\n\n<p>Dallagnol foi diplomado nesta quinta-feira (17) pelo Tribunal Regional Eleitoral (TRE) do Paraná. No mesmo dia, porém, o TSE já havia formado maioria para negar o registro de candidatura do ex-procurador. O julgamento, no entanto, foi adiado após um pedido de vista do ministro André Mendonça. </p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/gilmar-pede-sess%C3%A3o-urgente-para-limitar-decisoes-individuais-no-stf\" target=\"_blank\" rel=\"noopener nofollow\">Gilmar pede sessão urgente para limitar decisões individuais no STF.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pgr-tem-15-dias-para-dar-parecer-sobre-julgamento-de-ministros-do-stf\" target=\"_blank\" rel=\"noopener nofollow\">PGR tem 15 dias para dar parecer sobre julgamento de ministros do STF.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tse-maioria-vota-contra-candidatura-de-dallagnol-mendonca-pede-vista\" target=\"_blank\" rel=\"noopener nofollow\">TSE: maioria vota contra candidatura de Dallagnol; Mendonça pede vista.</a></li></ul><strong>Na decisão, o ministro do TSE Floriano Marques argumenta que, mesmo com o pedido de vista, a Corte “<a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tse-maioria-vota-contra-candidatura-de-dallagnol-mendonca-pede-vista\" target=\"_blank\" rel=\"noopener nofollow\">formou maioria</a> para, pela terceira vez, declarar a inelegibilidade do Sr. Deltan Martinazzo Dallagnol, por violação à Lei da Ficha Limpa”. </strong></p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no WhatsApp</a></p>\n\n<p>O magistrado afirma ainda que a decisão vale até que o julgamento no TSE seja concluído e autoriza a diplomação posterior caso a Corte mude de opinião. Votaram pela inelegibilidade de Dellagnol o próprio Floriano Marques, além de Estela Aranha, Sebastião Reis Júnior e Ricardo Villas Bôas Cueva. </p>\n\nLei da Ficha Limpa\n\n<p>A discussão sobre a candidatura de Deltan Dallagnol começou nas eleições de 2022. Em 2023, o TSE cassou o registro do ex-procurador, o que levou à perda de seu mandato de deputado federal.</p>\n\n<p>À época, os ministros entenderam que Dallagnol havia cometido fraude à Lei da Ficha Limpa já que, em 2021, ele pediu exoneração do cargo de procurador da República apenas 16 dias depois de o Conselho Nacional do Ministério Público (CNMP) aplicar pena de demissão a outro procurador da Lava Jato.</p>\n\n<p>A Justiça entendeu que o pedido de exoneração foi uma forma de tentar fraudar a legislação e evitar que ele recebesse punições que o tornassem inelegível. </p>",
-   "imagem": "dados/imagens/tse-suspende-diplomacao-de-deltan-dallagnol.jpg",
-   "autor": "Iara Balduino – Repórter da Agência Brasil",
-   "data_iso": "2026-12-17T18:54:00-03:00",
-   "editoria": "Justiça",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tse-suspende-diplomacao-de-deltan-dallagnol",
-   "tags": [
-    "Deltan Dallagnol",
-    "TSE",
-    "paraná",
-    "Lei da Ficha Limpa"
    ]
   },
   {
@@ -1105,24 +1208,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "brb-continuara-publico-apos-acordo-para-enfrentar-crise-diz-celina",
-   "titulo": "BRB continuará público após acordo para enfrentar crise, diz Celina",
-   "resumo": "O Banco de Brasília (BRB) continuará sob controle público e não será privatizado, segundo a governadora do Distrito Federal, Celina Leão. O anúncio foi feito nesta quinta-feira (17), após uma rodada de negociações com o governo federal...",
-   "corpo_html": "<p><strong>O Banco de Brasília (BRB) continuará sob controle público e não será privatizado, segundo a governadora do Distrito Federal, Celina Leão.</strong> O anúncio foi feito nesta quinta-feira (17), após uma rodada de negociações com o governo federal para construir uma solução para a crise financeira da instituição, agravada pelas operações envolvendo o <a href=\"https://agenciabrasil.ebc.com.br/tags/banco-master\" target=\"_blank\" rel=\"noopener nofollow\">Banco Master</a>.</p>\n\n<p>O acordo, que prevê a reorganização de parte dos ativos e passivos do banco, será submetido à análise do ministro Luiz Fux, do Supremo Tribunal Federal (STF).</p>\n\n<blockquote>\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fazenda-defende-limitar-verbas-indenizatorias-20-acima-do-teto\" target=\"_blank\" rel=\"noopener nofollow\">Fazenda defende limitar verbas indenizatórias a 20% acima do teto.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/galipolo-ve-risco-em-punir-bancos-por-recusarem-servicos-politicos\" target=\"_blank\" rel=\"noopener nofollow\">Galípolo vê risco em punir bancos por recusarem serviços a políticos.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ministro-da-fazenda-preve-deficit-de-ate-r-60-bi-nas-contas-de-2026\" target=\"_blank\" rel=\"noopener nofollow\">Ministro da Fazenda prevê déficit de até R$ 60 bi nas contas de 2026.</a></li></ul>“Eu quero falar aqui, aos trabalhadores do BRB, que nosso banco continuará 100% público”, declarou Celina após reunião no Ministério da Fazenda, em Brasília.</p>\n</blockquote>\n\n<p>Funcionários do banco que compareceram à portaria do ministério comemoraram a decisão, afirmando que a instituição financeira é patrimônio do Distrito Federal.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no WhatsApp</a></p>\n\nFormalização\n\n<p>O encontro contou com a participação do ministro da Fazenda, Dario Durigan, de representantes jurídicos do governo federal e do Distrito Federal e de autoridades do sistema financeiro. Fux e o futuro ministro da Fazenda, Luiz Carlos Trabuco, participaram por videoconferência.</p>\n\n<p>A governadora afirmou que existe consenso entre as partes e que a Advocacia-Geral da União (AGU) e a Procuradoria-Geral do Distrito Federal (PGDF) vão trabalhar na formalização do pedido de homologação do entendimento.</p>\n\n<blockquote>\n<p>“Hoje nós fizemos uma reunião com o Supremo para homologarmos o acordo. Temos um pedido ao ministro Fux para que ele analise o acordo, que tem consenso entre todas as partes. Não é um acordo em divergência, é um acordo em que há convergência de todos os atores”, afirmou.</p>\n</blockquote>\n\nDepósitos garantidos\n\n<p>Embora não tenha apresentado os detalhes da negociação, Celina assegurou que os correntistas e os depósitos judiciais não serão prejudicados.</p>\n\n<blockquote>\n<p>“O que posso antecipar é que 100% dos depósitos judiciais [estão] garantidos, com pagamento dos correntistas, sem prejuízo de ninguém. O banco continua público”, declarou.</p>\n</blockquote>\n\n<p><strong>A governadora também fez um apelo aos clientes que deixaram a instituição durante a crise para que voltem a utilizar os serviços do banco.</strong></p>\n\n<p>“Nós vamos fazer de tudo, chamar os correntistas que saíram para retornar [ao banco]”, afirmou.</p>\n\n<p>Emocionada, Celina agradeceu ao presidente Luiz Inácio Lula da Silva, ao ministro da Fazenda, Dario Durigan, e ao futuro titular da pasta, Luiz Carlos Trabuco. Ela também agradeceu às instituições que participaram das negociações.</p>\n\n<blockquote>\n<p>“Quero agradecer. Acho que o país carece de pessoas que têm a capacidade de sentar à mesa e discutir os grandes problemas. E foi isso que nós fizemos aqui”, disse.</p>\n</blockquote>\n\nComo será solução\n\n<p><strong>A proposta em discussão busca retirar do balanço do BRB ativos e passivos relacionados às operações com o Banco Master e aos depósitos judiciais. </strong>Os valores seriam transferidos para uma estrutura específica a ser criada pelo Governo do Distrito Federal (GDF).</p>\n\n<p>Mais cedo, em café da manhã com jornalistas, o ministro Durigan explicou que a <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plano-para-brb-preve-repasse-de-divida-de-r-24-bi-ao-distrito-federal\" target=\"_blank\" rel=\"noopener nofollow\">segregação patrimonial permitiria aliviar o balanço</a> da instituição e recuperar a capacidade de operação no mercado financeiro.</p>\n\n<p>Entre os principais pontos do modelo estão:</p>\n\n<ul>\n\t<li>Segregação patrimonial: retirada de parte dos depósitos judiciais e dos passivos relacionados ao Master do balanço do BRB.</li>\n\t<li>Nova estrutura: criação de uma entidade pelo GDF, como estatal, autarquia, fundação ou fundo, para administrar os valores e as obrigações transferidas.</li>\n\t<li>Recuperação financeira: reorganização do balanço para permitir que o banco volte a publicar suas demonstrações financeiras e captar recursos no mercado.</li>\n\t<li>Apoio institucional: participação do governo federal na estruturação da solução, sem necessidade de federalização pela Caixa Econômica Federal.</li>\n</ul>\n\n<p><strong>A proposta também envolve a administração de um passivo estimado em aproximadamente R$ 24 bilhões, segundo Durigan.</strong></p>\n\n<p>Segundo o ministro, o Fundo Garantidor de Créditos (FGC) poderia fornecer um empréstimo para o BRB ampliar a liquidez durante um período e continuar em operação. A Caixa pode ajudar na operacionalização do acordo, sem assumir ativos e passivos do BRB.</p>\n\nFederalização descartada\n\n<p><strong>A construção do acordo ganhou força depois que o governo federal descartou a possibilidade de a Caixa Econômica Federal assumir o BRB.</strong></p>\n\n<p>Na segunda-feira (14), Celina Leão e Durigan já haviam se reunido no Ministério da Fazenda para discutir alternativas. Na ocasião, o ministro afastou a possibilidade de federalização pela Caixa.</p>\n\n<p>A solução agora negociada busca preservar o BRB sob controle do Distrito Federal, enquanto os passivos relacionados à crise são tratados separadamente.</p>\n\n<p><strong>Embora Celina tenha afirmado que o banco permanecerá público, é importante destacar que o BRB é uma companhia de capital aberto, com ações negociadas em bolsa e participação de acionistas privados. O governo distrital é o acionista controlador.</strong></p>\n\nEntenda a crise\n\n<p>A crise do BRB está relacionada às operações realizadas com o Banco Master, instituição que foi <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-01/entenda-liquidacoes-do-banco-master-e-da-reag\" target=\"_blank\" rel=\"noopener nofollow\">liquidada extrajudicialmente</a> pelo Banco Central.</p>\n\n<p>Em março de 2025, o banco do Distrito Federal anunciou a intenção de comprar parte do Master. A operação previa a aquisição de 49% das ações ordinárias e de 100% das ações preferenciais da instituição privada.</p>\n\n<p>As negociações passaram a ser investigadas pela Polícia Federal na Operação Compliance Zero, que apura suspeitas de fraudes financeiras envolvendo o banco de Daniel Vorcaro.</p>\n\n<p>Segundo a investigação, o BRB adquiriu ativos ligados ao Master que apresentam indícios de irregularidades. O banco distrital teria movimentado R$ 16,7 bilhões em operações com a instituição privada, dos quais pelo menos R$ 12,2 bilhões apresentam suspeitas, conforme informações da Polícia Federal.</p>\n\n<p>A crise também alcançou a cúpula política do Distrito Federal. Na terça-feira (15), o ex-governador <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/ibaneis-rocha-e-alvo-de-nova-fase-da-operacao-compliance-zero\" target=\"_blank\" rel=\"noopener nofollow\">Ibaneis Rocha (MDB) foi alvo de mandados</a> de busca e apreensão na 12ª fase da Operação Compliance Zero, por determinação do STF.</p>\n\n<p>A estimativa do governo federal é de que o rombo financeiro do BRB possa chegar a R$ 30 bilhões.</p>\n\nAcordo vai ao STF\n\n<p>Com o entendimento construído entre o GDF e o governo federal, a próxima etapa será a análise de Luiz Fux, relator do processo no Supremo.</p>\n\n<p>A expectativa é que a AGU e a PGDF formalizem o pedido de homologação. A validação judicial será importante para dar segurança jurídica ao modelo e permitir o avanço das medidas necessárias à recuperação financeira do banco.</p>",
-   "imagem": "dados/imagens/brb-continuara-publico-apos-acordo-para-enfrentar-crise-diz-celina.jpg",
-   "autor": "Wellton Máximo - Repórter da Agência Brasil",
-   "data_iso": "2026-12-17T16:48:00-03:00",
-   "editoria": "Economia",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brb-continuara-publico-apos-acordo-para-enfrentar-crise-diz-celina",
-   "tags": [
-    "Operação Compliance Zero",
-    "Banco Master",
-    "BRB",
-    "Celina Leão"
-   ]
-  },
-  {
    "id": "saude-distribuira-25-mil-doses-da-vacina-contra-mpox-partir-de-sexta",
    "titulo": "Saúde distribuirá 25 mil doses da vacina contra mpox a partir de sexta",
    "resumo": "O Ministério da Saúde vai distribuir mais 25 mil doses da vacina contra a mpox. Em um primeiro momento, serão encaminhadas 13.120 doses para 18 estados, a partir desta sexta-feira (18). As doses serão distribuídas de acordo com o número de...",
@@ -1156,24 +1241,6 @@ window.GM_DADOS = {
     "CMO",
     "Congresso Nacional",
     "Orçamento"
-   ]
-  },
-  {
-   "id": "fazenda-defende-limitar-verbas-indenizatorias-20-acima-do-teto",
-   "titulo": "Fazenda defende limitar verbas indenizatórias a 20% acima do teto",
-   "resumo": "O ministro da Fazenda, Dario Durigan, propôs estabelecer um limite adicional de 20% sobre o teto constitucional para restringir os pagamentos de verbas indenizatórias a servidores públicos e autoridades dos Três Poderes. Chamada por ele de...",
-   "corpo_html": "<p>O ministro da Fazenda, Dario Durigan, propôs estabelecer um limite adicional de 20% sobre o teto constitucional para restringir os pagamentos de verbas indenizatórias a servidores públicos e autoridades dos Três Poderes.</p>\n\n<p>Chamada por ele de “regra de segunda ordem”, <strong>a medida busca impedir que benefícios e penduricalhos sejam utilizados para elevar os salários acima do limite previsto na Constituição</strong>. Pela sugestão do ministro, apenas rendimentos como férias e diárias de viagens, de natureza indenizatória, ficariam acima do teto.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/durigan-elogia-decisao-da-omc-sobre-tarifas-dos-eua-ao-brasil\" target=\"_blank\" rel=\"noopener nofollow\">Durigan elogia decisão da OMC sobre tarifas dos EUA ao Brasil.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ministro-da-fazenda-preve-deficit-de-ate-r-60-bi-nas-contas-de-2026\" target=\"_blank\" rel=\"noopener nofollow\">Ministro da Fazenda prevê déficit de até R$ 60 bi nas contas de 2026.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/durigan-estima-impacto-de-r-100-bi-de-aumento-do-teto-do-simples\" target=\"_blank\" rel=\"noopener nofollow\">Durigan estima impacto de R$ 100 bi de aumento do teto do Simples.</a></li></ul>Durigan apresentou a proposta em café da manhã com jornalistas para o balanço de sua gestão. Na quarta-feira (16), o presidente do Senado, Davi Alcolumbre, desistiu de pautar a discussão dos supersalários na Casa.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no WhatsApp</a></p>\n\nRegra alternativa\n\n<p>Durigan defendeu que a criação de uma regra geral seria uma alternativa mais simples do que discutir individualmente cada benefício recebido pelas diferentes carreiras do funcionalismo. <strong>A ideia é que, além do teto constitucional, o conjunto das verbas indenizatórias não ultrapasse 20% desse limite</strong>.</p>\n\n<p>“Tudo considerado, pode pagar férias e diárias de viagens, mas você não pode superar 20% do teto. Seria uma regra de segunda ordem mais simples do que ficar discutindo para cada carreira qual seria a regra”, explicou.</p>\n\nTeto constitucional\n\n<p>O ministro argumentou que a Constituição já estabelece, no artigo 37, inciso XI, o limite máximo de remuneração no serviço público como o salário dos ministros do Supremo Tribunal Federal. O problema, segundo ele, está na classificação de determinados pagamentos como verbas indenizatórias, o que permite que esses valores fiquem fora do cálculo do teto.</p>\n\n<p>Na avaliação de Durigan, a dificuldade está na diversidade de benefícios e nas regras específicas criadas por diferentes categorias.</p>\n\n<p>“Agora, existe um pormenor que é quais as verbas que não são verbas remuneratórias e são verbas indenizatórias que são aprovadas em colegiados das categorias. E isso é um emaranhado, é bastante complexo”, disse.</p>\n\n<p><strong>O Ministério da Fazenda identificou cerca de 50 tipos de verbas indenizatórias e benefícios em diferentes carreiras do funcionalismo</strong>. O levantamento envolveu estruturas do Judiciário, Ministério Público, Forças Armadas, Polícia Federal, Advocacia-Geral da União, Defensoria Pública e Congresso Nacional, entre outras instituições.</p>\n\n<p>A proposta de uma trava global de 20% foi apresentada como alternativa para evitar que a regulamentação dependesse de uma negociação sobre cada uma dessas rubricas.</p>\n\nAlcolumbre recuou\n\n<p>A discussão sobre os supersalários perdeu espaço na agenda do Senado após a desistência de Davi Alcolumbre. A decisão ocorreu diante da falta de consenso político para avançar com a proposta e das resistências em torno das mudanças que poderiam atingir diferentes carreiras do funcionalismo público.</p>\n\n<p>O recuo representou mais um obstáculo à tentativa de estabelecer limites efetivos para os pagamentos que ultrapassam o teto constitucional por meio de verbas indenizatórias. Sem acordo entre as lideranças, a votação não avançou.</p>\n\n<p>A dificuldade política também foi mencionada por Durigan durante a entrevista coletiva. Segundo o ministro, o governo recebeu sinais de que não havia ambiente favorável para aprovar as mudanças naquele momento.</p>\n\n<p>“O que nós ouvimos no Congresso é que não daria para votar isso agora”, afirmou.</p>\n\n<p>O ministro lamentou a falta de avanço e defendeu que o tema volte à agenda legislativa o mais rapidamente possível, como um dos temas prioritários para a gestão do futuro ministro Luiz Carlos Trabuco.</p>\n\n<p>“Mas eu lamento que a gente não tenha conseguido aprovar, lamento de fato e acho que é um tema que tem que ser retomado o quanto antes”, declarou.</p>\n\nPrivilégios ocultos\n\n<p>Durigan também relacionou o combate aos supersalários à responsabilidade fiscal. Para ele, <strong>não é coerente exigir controle rigoroso das despesas públicas enquanto permanecem mecanismos que permitem remunerações acima do limite constitucional</strong>.</p>\n\n<p>“É um tema que me incomoda muito. Tenho falado disso desde 2024. Não adianta a gente pedir, fazer súmula vinculante no Supremo, colocar LRF [Lei de Responsabilidade Fiscal] na Constituição, se a gente não falar de supersalário, não falar de aposentadorias especialíssimas que existem no país e endereçar esse tema”, afirmou.</p>\n\n<p>O ministro criticou ainda o que classificou como uma estrutura de benefícios pouco transparente dentro da administração pública.</p>\n\n<blockquote>\n<p>“Nós não podemos ter no Brasil uma espécie de comunhão de privilégios ocultos. Isso não pode acontecer. Nós temos que enfrentar esses privilégios à luz do dia e tratar deles”, disse.</p>\n</blockquote>\n\nTema fica pendente\n\n<p>Apesar da proposta alternativa apresentada por Durigan, o governo não conseguiu viabilizar a aprovação de uma medida para limitar os supersalários durante sua gestão.</p>\n\n<p>O ministro encerrou o balanço lamentando a falta de avanço e reforçando que a discussão precisa ser retomada pelo governo e pelo Congresso Nacional.</p>\n\n<p>“Então, aqui, lamento a gente não ter conseguido avançar com esse tema, apesar de todo esse debate que eu fiz e sugeri ainda uma regra mais simples para tentar destravar isso no fim da linha”, avaliou.</p>",
-   "imagem": "dados/imagens/fazenda-defende-limitar-verbas-indenizatorias-20-acima-do-teto.jpg",
-   "autor": "Wellton Máximo – Repórter da Agência Brasil",
-   "data_iso": "2026-12-17T16:07:00-03:00",
-   "editoria": "Economia",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fazenda-defende-limitar-verbas-indenizatorias-20-acima-do-teto",
-   "tags": [
-    "penduricalhos",
-    "Dario Durigan",
-    "Ministério da Fazenda",
-    "supersalários"
    ]
   },
   {
@@ -1245,26 +1312,6 @@ window.GM_DADOS = {
     "EBC",
     "caminhos da reportagem",
     "violência contra a mulher"
-   ]
-  },
-  {
-   "id": "ministro-da-fazenda-preve-deficit-de-ate-r-60-bi-nas-contas-de-2026",
-   "titulo": "Ministro da Fazenda prevê déficit de até R$ 60 bi nas contas de 2026",
-   "resumo": "Influenciadas pelos gastos com a guerra no Oriente Médio, as contas do governo federal devem encerrar 2026 com déficit primário de R$ 50 bilhões a R$ 60 bilhões, disse nesta quinta-feira (17) o ministro da Fazenda, Dario Durigan. A quantia...",
-   "corpo_html": "<p>Influenciadas pelos gastos com a guerra no Oriente Médio, as contas do governo federal devem encerrar 2026 com déficit primário de R$ 50 bilhões a R$ 60 bilhões, disse nesta quinta-feira (17) o ministro da Fazenda, Dario Durigan. A quantia equivale a 0,4% do Produto Interno Bruto (PIB, a soma dos bens e serviços produzidos).</p>\n\n<p>Em café da manhã de fim de ano com jornalistas, o ministro afirmou que <strong>as contas públicas poderiam fechar o ano no azul se não tivessem sido necessários os gastos extraordinários com subsídios aos combustíveis para conter os efeitos do conflito entre Estados Unidos e Irã</strong>.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/durigan-elogia-decisao-da-omc-sobre-tarifas-dos-eua-ao-brasil\" target=\"_blank\" rel=\"noopener nofollow\">Durigan elogia decisão da OMC sobre tarifas dos EUA ao Brasil.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-pode-devolver-outorgas-para-facilitar-fim-das-bets\" target=\"_blank\" rel=\"noopener nofollow\">Governo pode devolver outorgas para facilitar fim das bets.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/durigan-estima-impacto-de-r-100-bi-de-aumento-do-teto-do-simples\" target=\"_blank\" rel=\"noopener nofollow\">Durigan estima impacto de R$ 100 bi de aumento do teto do Simples.</a></li></ul>“Estruturalmente, quando você tira a guerra, a gente teria um resultado muito mais próximo do zero, talvez positivo, claro que a depender de outros fatores”, declarou.</p>\n\n<p>De acordo com o ministro, <strong>as subvenções aos combustíveis somaram aproximadamente R$ 60 bilhões ao longo do ano</strong>, sem incluir as despesas de dezembro. Os recursos foram utilizados para amenizar a alta dos preços de produtos como o diesel, diante do aumento do preço do petróleo causado pelo conflito internacional.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil </strong>no WhatsApp</a></p>\n\n<p>O resultado mencionado por Durigan considera o saldo primário efetivo, que corresponde à diferença entre receitas e despesas do governo, sem incluir o pagamento de juros da dívida pública. O cálculo também considera despesas que ficam fora da apuração da meta fiscal.</p>\n\nAjuste fiscal\n\n<p>Durigan afirmou que <strong>o governo espera alcançar resultados primários positivos a partir de 2027</strong>. Para isso, defendeu a continuidade do ajuste fiscal e o controle do crescimento das despesas públicas.</p>\n\n<p>Segundo o ministro, o esforço fiscal realizado desde 2023 superou 2% do PIB. Caso o próximo governo mantenha o mesmo ritmo nos quatro anos seguintes, o país poderá avançar no equilíbrio das contas e estabilizar a dívida pública até o fim do mandato.</p>\n\n<blockquote>\n<p>“Se, nos próximos quatro anos, for feito o esforço que foi feito nesses quatro anos em que eu estive com o ministro [Fernando] Haddad no Ministério da Fazenda, nós resolveríamos o problema fiscal do país”, afirmou.</p>\n</blockquote>\n\n<p>Entre as prioridades apontadas por Durigan estão:</p>\n\n<ul>\n\t<li>alcançar resultados primários positivos a partir de 2027;</li>\n\t<li>conter o crescimento das despesas públicas;</li>\n\t<li>estabilizar a trajetória da dívida;</li>\n\t<li>criar condições para reduzir os juros e recuperar o grau de investimento do país.</li>\n</ul>\n\n<p>O ministro também afirmou que as regras atuais permitem que as despesas cresçam até 1,8% acima da inflação ao longo dos próximos quatro anos.</p>\n\n \n\n<!-- scald=483235:cheio_8colunas -->\n            \n        \n    <!-- END scald=483235 -->\nO ministro da Fazenda, Dario Durigan, durante café da manhã com jornalistas setoristas Foto: <strong>Fabio Rodrigues-Pozzebom/ Agência Brasil</strong><!--END copyright=483235-->\n\nNovos cortes\n\n<p>Ao comentar o trabalho que caberá ao futuro ministro da Fazenda, Luiz Carlos Trabuco, Durigan defendeu novas medidas de ajuste e disse que nenhuma possibilidade deve ser descartada.</p>\n\n<p>“Nada está fora da mesa”, afirmou.</p>\n\n<p><strong>O atual ministro ressaltou que o controle dos gastos precisa preservar direitos e políticas sociais. </strong></p>\n\n<blockquote>\n<p>“Ser austero sem compaixão é ser burro. Ter compaixão sem o mínimo de austeridade é não entregar nada. Ou, pelo menos, nada de maneira sustentável”, declarou.</p>\n</blockquote>\n\n<p>Durigan defendeu ainda a revisão de programas públicos para identificar fraudes, reduzir desperdícios e melhorar a eficiência do Estado, sem interromper o atendimento à população.</p>\n\nSubsídios e crédito\n\n<p>O ministro também avaliou que o governo precisa rever a política de subsídios aos combustíveis e às linhas de crédito. Segundo ele, incentivos de caráter temporário devem ser encerrados, enquanto financiamentos voltados a objetivos estruturais podem ser mantidos e fortalecidos.</p>\n\n<p>Ao fazer um balanço da passagem pela Fazenda, Durigan reconheceu que gostaria de ter avançado mais rapidamente na revisão das despesas obrigatórias, mas disse deixar o cargo com a consciência tranquila sobre o trabalho realizado.</p>\n\nFuturo\n\n<p>Nesta sexta-feira (18), Durigan entra de férias. Na prática, esta quinta é o último dia efetivo de trabalho do ministro. Pelos próximos seis meses, cumprirá a quarentena obrigatória a agentes públicos.</p>\n\n<p>Durigan contou que pretende usar esse período para se dedicar a estudos e decidir os próximos passos da carreira. O ministro disse estar disponível, após a quarentena, para discutir um eventual retorno ao próximo governo, em outra função, mas descartou assumir, neste momento, o comando de um outro ministério ou banco público.</p>\n\n<p>“Sigo à disposição para voltar a conversar depois, com o próprio presidente, evidentemente, e com outras pessoas. Provavelmente, vocês ficarão sabendo no momento certo”, concluiu.</p><!-- scald=483225:cheio_8colunas -->\n            \n        \n    <!-- END scald=483225 -->\nO ministro da Fazenda, Dario Durigan, durante café da manhã com jornalistas setoristas Foto: <strong>Fabio Rodrigues-Pozzebom/ Agência Brasil</strong><!--END copyright=483225-->",
-   "imagem": "dados/imagens/ministro-da-fazenda-preve-deficit-de-ate-r-60-bi-nas-contas-de-2026.jpg",
-   "autor": "Wellton Máximo - Repórter da Agência Brasil",
-   "data_iso": "2026-12-17T15:17:00-03:00",
-   "editoria": "Economia",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ministro-da-fazenda-preve-deficit-de-ate-r-60-bi-nas-contas-de-2026",
-   "tags": [
-    "Dario Durigan",
-    "Ministério da Fazenda",
-    "contas públicas",
-    "Ajuste fiscal",
-    "subsídio aos combustíveis",
-    "Conflito no Oriente Médio"
    ]
   },
   {
@@ -1438,71 +1485,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "1855203",
-   "titulo": "Com 1 milhão de civis sob cerco no Iêmen, ONU fala em catástrofe humanitária",
-   "resumo": "População da cidade de Taiz está retida em zona de guerra e isolada de suprimentos essenciais; tráfego de caminhões caiu 80% e custo da cesta básica subiu 75%; chefe de Direitos Humanos pediu reabertura de rotas e entrada de ajuda...",
-   "corpo_html": "População da cidade de Taiz está retida em zona de guerra e isolada de suprimentos essenciais; tráfego de caminhões caiu 80% e custo da cesta básica subiu 75%; chefe de Direitos Humanos pediu reabertura de rotas e entrada de ajuda humanitária.",
-   "imagem": "dados/imagens/1855203.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-17T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855203",
-   "tags": []
-  },
-  {
-   "id": "1855200",
-   "titulo": "Brasil tem que enfrentar desigualdades estruturais para vencer pobreza, diz relatora",
-   "resumo": "Especialista em direitos humanos encerrou visita de nove dias ao país; Elena Díaz Galán lembra que mais de 52 milhões de brasileiros são pobres enquanto 9,8 milhões vivem em extrema pobreza; violência, discriminação e acesso desigual a...",
-   "corpo_html": "Especialista em direitos humanos encerrou visita de nove dias ao país; Elena Díaz Galán lembra que mais de 52 milhões de brasileiros são pobres enquanto 9,8 milhões vivem em extrema pobreza; violência, discriminação e acesso desigual a serviços agravam situação.",
-   "imagem": "dados/imagens/1855200.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-17T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855200",
-   "tags": []
-  },
-  {
-   "id": "1855196",
-   "titulo": "Pequenos agricultores, em Moçambique, já sentem efeitos de um forte El Niño",
-   "resumo": "Plantio já está sendo adiado devido à falta de chuvas; Fundo Internacional para o Desenvolvimento Agrícola, Ifad, atua no país para fortalecer a resiliência dos agricultores aos choques climáticos.",
-   "corpo_html": "Plantio já está sendo adiado devido à falta de chuvas; Fundo Internacional para o Desenvolvimento Agrícola, Ifad, atua no país para fortalecer a resiliência dos agricultores aos choques climáticos.",
-   "imagem": "dados/imagens/1855196.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-17T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855196",
-   "tags": []
-  },
-  {
-   "id": "1855198",
-   "titulo": "Deepfakes: quando provar a verdade se torna mais difícil",
-   "resumo": "Em evento da ONU, especialistas debatem como a inteligência artificial está se tornando cada vez mais sofisticada, tornando mais difícil provar o que é real.",
-   "corpo_html": "Em evento da ONU, especialistas debatem como a inteligência artificial está se tornando cada vez mais sofisticada, tornando mais difícil provar o que é real.",
-   "imagem": "dados/imagens/1855198.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-17T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855198",
-   "tags": []
-  },
-  {
-   "id": "1855191",
-   "titulo": "Convenção da Europa adota diretrizes para reduzir poluição do ar por transporte",
-   "resumo": "Reunião, em Genebra, com representantes de mais de 40 países divulgou recomendações para a região substituindo versão adotada em 2016; veículos, equipamentos de construção, aeronaves, transporte ferroviários e barcos devem melhorar níveis...",
-   "corpo_html": "Reunião, em Genebra, com representantes de mais de 40 países divulgou recomendações para a região substituindo versão adotada em 2016; veículos, equipamentos de construção, aeronaves, transporte ferroviários e barcos devem melhorar níveis de emissões na atmosfera.",
-   "imagem": "dados/imagens/1855191.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-17T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855191",
-   "tags": []
-  },
-  {
    "id": "ocupacao-luiz-gonzaga-e-aberta-ao-publico-nesta-quinta-feira-em-sp",
    "titulo": "Ocupação Luiz Gonzaga é aberta ao público nesta quinta-feira em SP",
    "resumo": "A Ocupação Luiz Gonzaga está aberta à visitação a partir desta quinta-feira (17), no Itaú Cultural, localizado na capital paulista. O público terá acesso a fotografias, documentos, discos de 78 rotações, LPs, indumentárias, registros de...",
@@ -1645,23 +1627,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "anvisa-proibe-importacao-de-insumos-para-canetas-emagrecedoras",
-   "titulo": "Anvisa proíbe importação de insumos para canetas emagrecedoras",
-   "resumo": "A Agência Nacional de Vigilância Sanitária (Anvisa) suspendeu por 270 dias a importação de insumos farmacêuticos ativos (IFAs) usados por farmácias de manipulação para fabricar medicamentos que imitam a ação do hormônio GP-1. Esses...",
-   "corpo_html": "<p><strong>A Agência Nacional de Vigilância Sanitária (Anvisa) suspendeu por 270 dias a importação de insumos farmacêuticos ativos (IFAs) usados por farmácias de manipulação para fabricar medicamentos que imitam a ação do hormônio GP-1. </strong></p>\n\n<p>Esses fármacos são usados nas canetas emagrecedoras e incluem substâncias como semaglutida e tirzepatida. </p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/anvisa-manda-recolher-lotes-de-insumos-para-canetas-emagrecedoras\" target=\"_blank\" rel=\"noopener nofollow\">Anvisa manda recolher lotes de insumos para canetas emagrecedoras .</a></li></ul><strong>Na mesma decisão, a Anvisa rejeitou uma proposta que criava novas regras para a manipulação dessas substâncias. </strong>A maioria dos diretores da Agência entenderam que as regras propostas não eram suficientes para reduzir os riscos sanitários associados à manipulação dos produtos.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no WhatsApp</a></p>\n\n<p><strong>As canetas industrializadas continuam a ser vendidas normalmente. </strong></p>\n\n<p>A associação que representa as farmácias de manipulação de preparações estéreis (Anme) criticou a decisão da Anvisa e disse que defende o rigor na fiscalização e no controle de qualidade, mas afirma que a medida “penaliza indistintamente empresas regulares e irregulares\".</p>\n\n<p>A entidade diz ainda que a decisão coloca em risco a continuidade do tratamento de pacientes, pode favorecer a concentração de mercado e estimular o comércio clandestino de medicamentos, produzindo um efeito contrário ao pretendido pela Anvisa.</p>",
-   "imagem": "dados/imagens/anvisa-proibe-importacao-de-insumos-para-canetas-emagrecedoras.jpg",
-   "autor": "Iara Balduino - Repórter da Agência Brasil",
-   "data_iso": "2026-12-16T20:04:00-03:00",
-   "editoria": "Saúde",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-proibe-importacao-de-insumos-para-canetas-emagrecedoras",
-   "tags": [
-    "Anvisa",
-    "canetas emagrecedoras",
-    "tirzepatida"
-   ]
-  },
-  {
    "id": "chuva-bloqueia-marginal-tiete-e-prefeitura-suspende-rodizio-em-sp",
    "titulo": "Chuva bloqueia Marginal Tietê e prefeitura suspende rodízio em SP",
    "resumo": "A chuva que atinge a capital paulista desde a manhã desta quarta-feira (16) causa o transbordamento de rios e o alagamento de ruas e avenidas da cidade. O congestionamento de veículos ultrapassava 1,2 mil quilômetros às 18h30. Em razão das...",
@@ -1715,40 +1680,6 @@ window.GM_DADOS = {
     "esqui cross-country",
     "Copa do Mundo",
     "etapa"
-   ]
-  },
-  {
-   "id": "sao-paulo-confirma-segunda-morte-por-mpox-em-2026",
-   "titulo": "São Paulo confirma segunda morte por mpox em 2026",
-   "resumo": "A Secretaria estadual da Saúde de São Paulo confirmou nesta quarta-feira (16) a segunda morte por mpox ocorrida neste ano. A vítima é um homem de 41 anos, morador da cidade de Mogi Guaçu e que tinha uma doença autoimune preexistente, sem...",
-   "corpo_html": "<p><strong>A Secretaria estadual da Saúde de São Paulo confirmou nesta quarta-feira (16) a segunda morte por mpox ocorrida neste ano. </strong>A vítima é um homem de 41 anos, morador da cidade de Mogi Guaçu e que tinha uma doença autoimune preexistente, sem histórico de viagem ao exterior.</p>\n\n<p>Ele deu entrada em hospital particular no dia 5 de dezembro e morreu no último sábado (12).</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-chega-quase-3-mil-casos-de-mpox-em-2026\" target=\"_blank\" rel=\"noopener nofollow\">Brasil chega a quase 3 mil casos de mpox em 2026.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-tem-primeira-morte-por-mpox-em-2026\" target=\"_blank\" rel=\"noopener nofollow\">São Paulo tem primeira morte por Mpox em 2026.</a></li></ul><strong>Na segunda-feira (14), a pasta já havia <a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-tem-primeira-morte-por-mpox-em-2026\" target=\"_blank\" rel=\"noopener nofollow\">confirmado o primeiro óbito pela doença no ano</a>:</strong> um homem de 30 anos, morador da capital paulista, sem imunossupressão e com histórico de viagem ao exterior. Ele morreu no dia 11 de dezembro.</p>\n\n<p>Segundo nota da Secretaria, as análises laboratoriais feitas em ambos oa pacientes identificaram o subclado Ib do vírus da mpox nas amostras.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil </strong>no WhatsApp</a></p>\n\n<p>O vírus causador da mpox é classificado em dois grupos genéticos, chamados clados I e II. Segundo a Organização Mundial da Saúde (OMS), o clado I tem sido historicamente associado a formas mais graves da doença.</p>\n\n<blockquote>\n<p>“A maioria das pessoas com mpox se recupera entre duas e quatro semanas. O tratamento é voltado ao controle dos sintomas e à prevenção de complicações. Por isso, é importante que as pessoas procurem atendimento ao identificar os primeiros sinais da doença e sigam as orientações dos profissionais de saúde”, explicou, em nota, Regiane de Paula, coordenadora de Vigilância em Saúde da secretaria.</p>\n</blockquote>\n\nCenário epidemiológico\n\n<p>Na última terça-feira (15), o Ministério da Saúde divulgou que o<a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-chega-quase-3-mil-casos-de-mpox-em-2026\" target=\"_blank\" rel=\"noopener nofollow\"> Brasil chegou a 2.932 casos confirmados</a> de mpox em 2026 e, com os 97 casos prováveis, pode já ter superado os 3 mil. </p>\n\n<p>No Brasil, circulam os subclados IIb, identificado no país em 2022, e Ib, com os primeiros registros em 2025. Dos 932 casos confirmados no estado de São Paulo em 2026, cerca de 58,7% correspondem ao subclado Ib.</p>\n\n<p>Em 2022, ano em que foi identificado o primeiro caso da doença, o estado de São Paulo registrou 4.283 casos de mpox, com 3 óbitos. No ano seguinte, foram 150 casos, com nenhum óbito. Em 2024 foram confirmados 1.134 casos, sem mortes. E, no ano passado, a secretaria confirmou 423 casos da doença, com nenhuma morte.</p>\n\nTransmissão\n\n<p>A mpox é uma doença infecciosa causada por um vírus. A transmissão entre pessoas ocorre principalmente pelo contato direto com lesões na pele, mucosas e secreções de pessoas infectadas, inclusive durante relações sexuais. O compartilhamento de objetos contaminados, como roupas de cama, toalhas e itens de uso pessoal, também pode transmitir o vírus.</p>\n\n<p>A doença pode provocar lesões na pele e nas mucosas, inclusive na região genital, que podem ser acompanhadas de febre, fraqueza, inchaço dos linfonodos (ínguas), dores musculares, nas costas e na cabeça.</p>\n\n<p>Para reduzir o risco de infecção, a secretaria orienta que a população evite contato próximo ou íntimo com pessoas que apresentem sintomas suspeitos e não compartilhe objetos pessoais. Além disso, é importante higienizar frequentemente as mãos com água e sabão ou álcool em gel.</p>\n\n<p>Em caso de suspeita da doença, a orientação é procurar uma unidade de saúde para avaliação.</p>\n\nVacinação\n\n<p>A vacinação contra a mpox é destinada a grupos específicos, definidos pelo Ministério da Saúde, por meio do Programa Nacional de Imunizações (PNI), considerando o risco de exposição ao vírus e a possibilidade de evolução para formas graves da doença.</p>\n\n<p>A vacinação pré-exposição contempla pessoas que vivem com HIV/aids a partir dos 18 anos, com prioridade para aquelas que apresentam maior comprometimento do sistema imunológico. Também são contemplados usuários da profilaxia pré-exposição ao HIV (PrEP) e profissionais de laboratório que manipulam amostras do vírus.</p>\n\n<p>Pessoas que tiveram contato direto de médio ou alto risco com casos suspeitos ou confirmados também podem receber a vacina, após avaliação da vigilância em saúde. Nesses casos, a imunização deve ocorrer preferencialmente nos primeiros quatro dias após a exposição, podendo ser considerada até 14 dias, desde que não haja sinais ou sintomas da doença.</p>\n\n<p>O esquema vacinal é composto por duas doses, com intervalo de 28 dias, conforme as orientações do PNI. A vacinação está disponível nos Serviços de Atenção Especializada em HIV/Aids (SAEs) de todo o estado e, na capital paulista, também no Centro de Referência e Treinamento IST/Aids-SP (CRT).</p>\n\n<p>A estratégia segue as recomendações da Organização Mundial da Saúde (OMS), que não indica a vacinação em massa contra a mpox. A distribuição das doses considera os critérios técnicos de elegibilidade e a disponibilidade do imunizante.</p>",
-   "imagem": "dados/imagens/sao-paulo-confirma-segunda-morte-por-mpox-em-2026.jpg",
-   "autor": "Elaine Patricia Cruz – Repórter da Agência Brasil",
-   "data_iso": "2026-12-16T16:22:00-03:00",
-   "editoria": "Saúde",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-confirma-segunda-morte-por-mpox-em-2026",
-   "tags": [
-    "mpox"
-   ]
-  },
-  {
-   "id": "defesa-civil-de-sp-emite-alerta-extremo-apos-fortes-chuvas-e-mortes",
-   "titulo": "Defesa Civil de SP emite alerta extremo após fortes chuvas e mortes",
-   "resumo": "Moradores da capital paulista receberam por volta das 12h30 desta quarta-feira (16) um alerta extremo de chuva para as zonas leste e norte de São Paulo, além de municípios vizinhos. O alerta extremo é o nível máximo de aviso da Defesa...",
-   "corpo_html": "<p><strong>Moradores da capital paulista receberam por volta das 12h30 desta quarta-feira (16) um alerta extremo de chuva para as zonas leste e norte de São Paulo, além de municípios vizinhos. </strong></p>\n\n<p>O alerta extremo é o nível máximo de aviso da Defesa Civil do estado de São Paulo e tem um sinal sonoro mais longo e semelhante ao de uma sirene. Ele é diferente do alerta severo que emite um toque mais curto. </p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/ibge-mostra-como-estao-ruas-iluminacao-e-arborizacao-no-seu-bairro\" target=\"_blank\" rel=\"noopener nofollow\">IBGE mostra como estão ruas, iluminação e arborização no seu bairro.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/conservacao-em-areas-privadas-no-cerrado-e-mata-atlantica-e-ampliada\" target=\"_blank\" rel=\"noopener nofollow\">Conservação em áreas privadas no Cerrado e Mata Atlântica é ampliada.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/com-temperatura-de-39oc-rio-entra-em-protocolo-de-calor-nivel-3\" target=\"_blank\" rel=\"noopener nofollow\">Com temperatura de 39ºC, Rio entra em protocolo de calor nível 3 .</a></li></ul>Os alertas são enviados à população pelo Centro de Gerenciamento de Emergências (CGE) estadual em parceria com as defesas civis municipais. O aviso de hoje gerou dúvida, por não ser rotineiro. Além disso, o sistema da Defesa Civil já foi vítima de <a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-06/sistema-da-defesa-civil-e-suspenso-apos-invasao-e-disparo-falso\" target=\"_blank\" rel=\"noopener nofollow\">ataque hacker</a>, o que confundiu a população. </p>\n\n<p>O porta-voz da Defesa Civil do Estado de São Paulo, capitão Maxwell Souza, explicou que a medida foi tomada em decorrência do volume de chuva registrado na cidade de São Paulo, que atingiu 123 milímetros (mm) em 72 horas. Esse índice representa o acumulado de 20 dias de chuva para o mês de dezembro. </p>\n\n<blockquote>\n<p>\"Na manhã desta quarta-feira temos 21 pontos de alagamento na cidade, duas regiões que entraram em alerta para extravasamento e temos em todo o estado 12 rios e córregos que já estão extravasados e outros que estão em estado de emergência para o mesmo risco”, disse Souza. </p>\n</blockquote>\n\n<p><strong>De acordo com o porta-voz, desde o início da operação da Defesa Civil, em 15 de outubro, foram registradas 22 mortes no estado.</strong> As duas vítimas mais recentes foram registradas na última noite, na capital, onde <a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/duas-mulheres-morrem-em-enxurrada-em-sao-paulo\" target=\"_blank\" rel=\"noopener nofollow\">duas mulheres perderam a vida</a> após serem arrastadas pelas águas. </p>\n\n<blockquote>\n<p>“A chuva não vai parar, teremos um cenário de chuva permanente pelos próximos dias, até pelo menos sexta-feira. Por isso, todos devem tomar muito cuidado. Não atravessem ruas alagadas, não passem por áreas com enxurradas, não fiquem perto de árvores”, recomendou. </p>\n</blockquote>\n\n<p>A Defesa Civil orienta ainda que, caso o cidadão esteja em um local de risco, saia imediatamente e acione a Defesa Civil pelo número 199 ou o Corpo de Bombeiros pelo telefone 193. Alertas e atualizações em tempo real também são disponibilizados nas redes sociais do órgão, pelo perfil @defesacivilsp. </p>\n\n<p>O balanço do Corpo de Bombeiros indica que entre 00h00 às 14h20, na Capital e Região Metropolitana, foram registradas 35 chamadas para quedas de árvores, uma chamada para desabamento, 57 chamadas para enchentes e inundações</p>",
-   "imagem": "dados/imagens/defesa-civil-de-sp-emite-alerta-extremo-apos-fortes-chuvas-e-mortes.jpg",
-   "autor": "Flávia Albuquerque - Repórter da Agência Brasil",
-   "data_iso": "2026-12-16T16:21:00-03:00",
-   "editoria": "Meio Ambiente",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-de-sp-emite-alerta-extremo-apos-fortes-chuvas-e-mortes",
-   "tags": [
-    "alerta da Defesa Civil",
-    "Defesa Civil",
-    "Chuvas",
-    "São Paulo",
-    "meteorologia"
    ]
   },
   {
@@ -1885,45 +1816,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "1855193",
-   "titulo": "Guterres concede última entrevista a jornalistas citando “década de extremos”",
-   "resumo": "Secretário-geral da ONU realizou nesta quarta-feira sua última conversa com jornalistas; ele antecipou um cenário multipolar, no qual o poder vai continuar saindo das mãos de governos e pessoas para as corporações e passando dos seres...",
-   "corpo_html": "Secretário-geral da ONU realizou nesta quarta-feira sua última conversa com jornalistas; ele antecipou um cenário multipolar, no qual o poder vai continuar saindo das mãos de governos e pessoas para as corporações e passando dos seres humanos para as máquinas.",
-   "imagem": "dados/imagens/1855193.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-16T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855193",
-   "tags": []
-  },
-  {
-   "id": "1855185",
-   "titulo": "Conselho de Segurança analisa sanções aos que financiam gangues no Haiti",
-   "resumo": "Ofensiva em Carrefour com tropas salvadorenhas deixa ao menos 297 mortos e 16 mil deslocados; alto comissário da ONU Volker Turk pede investigação independente e rigor no embargo de armas lembrando que “nenhum armamento é fabricado no...",
-   "corpo_html": "Ofensiva em Carrefour com tropas salvadorenhas deixa ao menos 297 mortos e 16 mil deslocados; alto comissário da ONU Volker Turk pede investigação independente e rigor no embargo de armas lembrando que “nenhum armamento é fabricado no país”.",
-   "imagem": "dados/imagens/1855185.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-16T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855185",
-   "tags": []
-  },
-  {
-   "id": "1855179",
-   "titulo": "Podcast ONU News: como educação e cultura podem transformar vidas",
-   "resumo": "Valcides de Araújo Silva é diretor regional do Sesc-DF, em Brasília; em 2028, a entidade deve inaugurar o Sesc Cultural, um dos maiores complexos do setor na capital brasileira; nesta entrevista, ele fala de ações de apoio social a...",
-   "corpo_html": "Valcides de Araújo Silva é diretor regional do Sesc-DF, em Brasília; em 2028, a entidade deve inaugurar o Sesc Cultural, um dos maiores complexos do setor na capital brasileira; nesta entrevista, ele fala de ações de apoio social a comerciários e suas famílias no Brasil; proposta é tornar a cultura mais acessível.",
-   "imagem": "dados/imagens/1855179.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-16T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855179",
-   "tags": []
-  },
-  {
    "id": "incendio-em-marina-atinge-dez-barcos-e-deixa-ferido-em-caraguatatuba",
    "titulo": "Incêndio em marina atinge dez barcos e deixa ferido em Caraguatatuba",
    "resumo": "Um incêndio em uma marina no município de Caraguatatuba, no litoral norte paulista, deixou uma pessoa ferida com gravidade, na noite dessa terça-feira (15). De acordo com o Corpo de Bombeiros, o fogo, iniciado por volt das 19h, atingiu dez...",
@@ -1959,26 +1851,6 @@ window.GM_DADOS = {
     "São Paulo",
     "Rua 25 de Março",
     "bombeiros"
-   ]
-  },
-  {
-   "id": "mp-e-policia-civil-combatem-trafico-de-animais-silvestres-no-rio",
-   "titulo": "MP e Polícia Civil combatem tráfico de animais silvestres no Rio",
-   "resumo": "O Ministério Público do Estado do Rio de Janeiro (MPRJ) e a Delegacia de Proteção ao Meio Ambiente (DPMA) da Polícia Civil realizaram, nessa terça-feira (15), uma ação para o cumprimento de 21 mandados de busca e apreensão, que resultou na...",
-   "corpo_html": "<p>O Ministério Público do Estado do Rio de Janeiro (MPRJ) e a Delegacia de Proteção ao Meio Ambiente (DPMA) da Polícia Civil realizaram, nessa terça-feira (15), uma ação para o cumprimento de 21 mandados de busca e apreensão, que resultou na prisão em flagrante de duas pessoas e na apreensão de diversos animais silvestres. <strong>A Operação Bestiarii é resultado de investigações sobre uma rede de tráfico de animais silvestres com ramificações nos estados do Rio de Janeiro, de Minas Gerais e São Paulo.</strong></p>\n\n<p>As diligências foram feitas em nove municípios do Rio de Janeiro - Maricá, Duque de Caxias, São Gonçalo e São João de Meriti -, em São Paulo e Guarulhos e em Belo Horizonte e Betim (MG).</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/pf-faz-operacao-contra-captura-e-trafico-de-macacos-prego-na-tijuca\" target=\"_blank\" rel=\"noopener nofollow\">PF faz operação contra captura e tráfico de macacos-prego na Tijuca.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-06/lista-de-fauna-ameacada-tem-180-animais-incluidos-e-150-retirados\" target=\"_blank\" rel=\"noopener nofollow\">Lista de fauna ameaçada tem 180 animais incluídos e 150 retirados.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-06/manifestantes-protestam-na-paulista-contra-exportacao-de-animais-vivos\" target=\"_blank\" rel=\"noopener nofollow\">Manifestantes protestam na Paulista contra exportação de animais vivos.</a></li></ul><strong>Entre os animais apreendidos estão pássaros, serpentes, iguanas e lagartos, incluindo duas serpentes provenientes dos Estados Unidos, cuja origem reforça os indícios de introdução irregular de espécies exóticas no país.</strong> Também foram apreendidos aparelhos celulares. Um dos presos em flagrante é apontado como responsável pela falsificação de anilhas de identificação de aves. O outro mantinha serpentes, lagartos e iguanas em sua posse.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da Agência Brasil no WhatsApp</a></p>\n\n<p>Os animais são comercializados tanto na Feira Livre de Duque de Caxias, na Baixada Fluminense, quanto por meio de aplicativos de mensagens, sendo identificados cerca de 50 grupos virtuais relacionados à atividade. Entre os registros analisados estão negociações envolvendo aves, primatas e répteis, incluindo uma arara-azul pelo valor de R$ 26 mil. As apurações apontam indícios de falsificação de documentos e clonagem de anilhas de identificação de aves para conferir aparência de legalidade a espécimes de origem irregular.</p>\n\n<p><strong>A ação teve a finalidade de reunir provas que permitam identificar organizações criminosas envolvidas no comércio ilegal de animais, bem como esclarecer sua estrutura e abrangência.</strong></p>\n\n<p>A operação contou com a participação do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama) e com o apoio do Instituto Vida Livre no recebimento e nos cuidados com os animais apreendidos.</p>",
-   "imagem": "dados/imagens/mp-e-policia-civil-combatem-trafico-de-animais-silvestres-no-rio.jpg",
-   "autor": "Douglas Corrêa - Repórter da Agência Brasil",
-   "data_iso": "2026-12-16T07:28:00-03:00",
-   "editoria": "Geral",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mp-e-policia-civil-combatem-trafico-de-animais-silvestres-no-rio",
-   "tags": [
-    "Operação Bestiarii",
-    "tráfico",
-    "animais silvestres",
-    "Rio de Janeiro",
-    "MPRJ",
-    "polícia civil"
    ]
   },
   {
@@ -2570,22 +2442,6 @@ window.GM_DADOS = {
     "São Paulo Super Match 2026",
     "Guto Melo",
     "Alcaraz\\"
-   ]
-  },
-  {
-   "id": "presenca-de-negros-na-pos-graduacao-chega-35-brancos-sao-maioria",
-   "titulo": "Presença de negros na pós-graduação chega a 35%; brancos são maioria",
-   "resumo": "O primeiro Censo da Pós-Graduação, divulgado nesta sexta-feira (11), aponta que a participação de pessoas pretas e pardas no mestrado e no doutorado brasileiro chegou a 35%, considerando alunos e professores. No entanto, seis em cada dez...",
-   "corpo_html": "<p><strong>O <a href=\"https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/pos-graduacao-brasileira-quase-triplica-em-pouco-mais-de-duas-decadas\" target=\"_blank\" rel=\"noopener nofollow\">primeiro Censo da Pós-Graduação</a>, divulgado nesta sexta-feira (11), aponta que a participação de pessoas pretas e pardas no mestrado e no doutorado brasileiro chegou a 35%, considerando alunos e professores. No entanto, seis em cada dez alunos e sete em cada dez professores são brancos. </strong></p>\n\n<p>O levantamento foi realizado pela Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (Capes), vinculada ao Ministério da Educação (MEC) e principal financiadora da pós-graduação brasileira.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/pos-graduacao-brasileira-quase-triplica-em-pouco-mais-de-duas-decadas\" target=\"_blank\" rel=\"noopener nofollow\">Pós-graduação brasileira quase triplica em pouco mais de duas décadas.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/censo-54-dos-alunos-na-pos-graduacao-sao-mulheres\" target=\"_blank\" rel=\"noopener nofollow\">Censo: 54% dos alunos na pós-graduação são mulheres.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/mec-anuncia-mais-135-mil-vagas-para-professor-e-tecnico-de-federais\" target=\"_blank\" rel=\"noopener nofollow\">MEC anuncia mais 13,5 mil vagas para professor e técnico de federais.</a></li></ul>A pós-graduação <em>stricto sensu</em><!--TgQPHd||||[]--> é a modalidade voltada à formação científica, acadêmica e à docência no ensino superior, composta pelos programas de mestrado e doutorado<!--TgQPHd||||[]--><!--TgQPHd|||kB0Yic|[[[null,null,null,null,null,null,null,null,null,null,null,null,[247864,null,0]]]]-->.</p>\n\n<p>Entre os 431.189 que responderam ao censo, <strong>35,3% se autodeclararam pessoas negras</strong>, sendo 26,7% pardas e 8,6% pretas. As <strong>pessoas brancas continuam sendo a maioria: seis em cada dez (60,7%). Menos de 1% (0,5%) são pessoas indígenas e 1,3%; amarelos. </strong>Pouco mais de 2% não responderam ao item.</p>\n\n<p>Quando separados os discentes (estudantes) e docentes, os dados revelam que o corpo de alunos é mais diverso.</p>\n\n<p><strong>Entre os estudantes, 39,2% são pretos e pardos. Entre os docentes, o percentual é de 21,8%. A maior fatia da docência (73,1%) é de pessoas brancas.</strong></p>\n\nDiversidade\n\n<p><strong>No doutorado, a participação de pretos e pardos chega a 36,9% dos estudantes, cerca de três vezes os 12% registrados entre os titulados em 1996</strong>, segundo levantamento realizado à época pelo Centro de Gestão e Estudos Estratégicos (CGEE). Como as bases de dados são diferentes, a comparação é indicativa, explica a Capes.</p>\n\n<p>Outros dados sobre origem e pertencimento indicam diversidade nas cadeiras da pós: 6.820 pessoas declararam pertencer a povos ou comunidades tradicionais, cerca de 2% entre todos os participantes do censo. Os destaques são os povos de matriz africana (1.929, 28,3%), indígenas (1.515, 22,2%) e quilombolas (1.081, 15,9%).</p>\n\n<p>Os programas de Pós-Graduação (PPGs) avaliados pela Capes ainda reuniram, em 2025, 723 camponeses (10,6%); 459 ribeirinhos (6,7%); 103 extrativistas (1,5%) e 49 ciganos (0,7%).</p>\n\n<p><strong>A composição racial varia entre áreas de estudo na pós. </strong>Há mais pessoas brancas (66,2%) em Ciências da Saúde – medicina, odontologia – e Sociais Aplicadas (66,1%) – arquitetura, direito e economia. Enquanto a presença de pessoas pretas é maior nas Humanidades: serviço social (19%), antropologia (17%) e sociologia (14%).</p>\n\nAções afirmativas\n\n<p>O Censo também mede o alcance das ações afirmativas. Q<strong>uando comparados os dados da graduação e da pós-graduação, mostra-se um afunilamento no acesso às políticas de cotas entre as etapas.</strong></p>\n\n<p>Enquanto na graduação as cotas alcançaram 17,4% do público (74.843), sendo 93% deles em instituições públicas, na pós-graduação, 8% dos pós-graduandos ou 34.699 pessoas relatam terem sido beneficiados por reserva de vagas (cotas ou outras ações afirmativas).</p>\n\n<p>Entre os coordenadores dos programas, 77,9% afirmam que todos os programas sob sua responsabilidade adotam ações afirmativas.</p>\n\n<p>No entanto, um dado crítico apontado pelo levantamento é que 7,1% do total (30.522 pessoas) precisavam de benefício na pós-graduação, mas não tiveram acesso porque a instituição não o possuía ou, se possuía, o interessado não foi contemplado.</p>\n\nAcessibilidade\n\n<p>Ainda é baixo o número de pessoas com deficiência (PCD) na pós-graduação. <strong>O levantamento identificou 15.079 alunos e professores PCDs, o que representa apenas 3,5%.</strong></p>\n\n<p>Entre os participantes com deficiência, 71,2% avaliam que ao menos um dos programas de inclusão atende às suas necessidades: 51,8% dizem que todos os programas atendem plenamente, e 19,4%, que parcialmente atendem.</p>\n\n<p>Entre os coordenadores dos programas de pós que disseram contar com ações afirmativas, 68,2% afirmaram haver ações de acessibilidade, com foco em acessibilidade arquitetônica (87,8%) e metodológica/pedagógica (55,1%).</p>\n\nElas são a maioria<!-- scald=464121:cheio_8colunas -->\n            \n        \n    <!-- END scald=464121 -->\n<!--copyright=464121-->O predomínio feminino é observado em áreas de cuidado/saúde como nutrição (83,4%) e enfermagem (80,4%). - <strong>Valter Campanato/Agência Brasil</strong><!--END copyright=464121-->\n\n<p><strong>As<a href=\"https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/censo-54-dos-alunos-na-pos-graduacao-sao-mulheres\" target=\"_blank\" rel=\"noopener nofollow\"> mulheres são maioria na pós-graduação</a> e a participação delas é crescente.</strong></p>\n\n<p>Entre os 349.980 pós-graduandos e pós-doutorandos que responderam ao censo, 52,4% são mulheres (225.856); 46,2%, homens (199.360). Há ainda 1.861 que se declaram não binárias.</p>\n\n<p>Quando analisados somente os discentes, as mulheres são maioria entre os matriculados (54,4%). A alta da participação segue uma tendência. As mulheres são maioria entre os titulados de mestrado, desde 1997. Em 1996, elas eram 49,8% no mestrado e, em 2021, 56,8%.</p>\n\n<p>As pessoas do sexo feminino com título de doutora são a maioria desde meados dos anos 2000, quando avançaram de 44,3%, em 1996, para 55,6%, em 2021. Este percentual de doutoras coloca o Brasil em posição de liderança entre os países comparados pelo Centro de Gestão e Estudos Estratégicos (CGEE).  </p>\n\n<p><strong>Apesar dos avanços, o Censo 2025 constata que elas ainda são a minoria entre os docentes (44,1% contra 54,6% de homens).</strong></p>\n\n<p>O predomínio feminino é observado em áreas de cuidado/saúde como nutrição (83,4%) e enfermagem (80,4%). Enquanto os homens são a maioria em exatas/tecnologia, a exemplo das engenharias (79,6%) e da computação (77,9%).</p>\n\nTransformação social \n\n<p>A transformação na pós-graduação é também social, segundo o levantamento da Capes. Mais da metade (55%) são a primeira geração da família a concluir o ensino superior. <strong>E nove em cada 10 são os primeiros da família na pós<em> stricto sensu</em>, que considera cursos de mestrado e doutorado</strong>. O dado, indica a Capes, aponta para mobilidade social.</p>\n\n<p><strong>Entre os pós-graduandos e pós-doutorandos, 51,8% têm pais que chegaram no máximo à educação básica, e 2,6% deles têm pais sem nenhuma escolaridade. Apenas 6,7% têm pais com mestrado ou doutorado.</strong></p>\n\n<p>Antes da pós-graduação atual, 68% cursaram o ensino médio em escola pública ou em escola privada com bolsa de estudo. </p>\n\nQuem estuda ainda trabalha e cuida\n\n<p>O censo da Capes revela também as condições em que a pós-graduação é feita no Brasil.</p>\n\n<p>Considerando todos os participantes do censo, inclusive os docentes, 46,1% eram solteiros, 35,7% eram casados, 10,3% estavam em união estável e 6,4% eram divorciados. Os alunos são majoritariamente solteiros (53,7%), enquanto os docentes são majoritariamente casados (56,5%).</p>\n\n<p>Quatro em cada dez (39,9%) têm filhos, 50% não possuem dependentes financeiros e 8,9% deles têm filhos com deficiência. Entre os pós-graduandos e pós-doutorandos, predominam filhos de até 12 anos.</p>\n\n<p>Em relação à moradia, 45,9% residem em imóvel próprio, 41,1%, em alugado, 7,0% cedido e apenas 0,4% em moradia estudantil. </p>\n\n<p><strong>Dois em cada três pós-graduandos e pós-doutorandos (66,8%) exercem atividade remunerada, e 36,2% trabalham em jornada integral, com mais de 30 horas semanais.</strong></p>\n\n<p>A metade ainda sustenta financeiramente outra pessoa. <strong>Nos cursos profissionais, 93,7% trabalham, contra 61,5% nos cursos acadêmicos.</strong></p>\n\n<p>Quando observada a renda familiar por pessoa, 60,4% ganham até cinco salários mínimos, sendo 23,3% com até dois mínimos. Pouco mais de 30,8% têm renda acima de cinco salários. </p>\n\n<p>A renda aumenta com os anos de estudo. Os pós-docs (pós-doutorandos ou pós-doutorados) têm renda maior: quase 50% acima de cinco salários mínimos. </p>\n\nEstrangeiros\n\n<p>O grupo é formado majoritariamente por brasileiros natos, que somam 96,4% (415.834) dos participantes do levantamento censitário.</p>\n\n<p>Os estrangeiros eram 10.234, vindos de 141 países, o que representa 2,4% dos participantes do censo. A maior presença dos nascidos fora do Brasil é no pós-doutorado (4,1%) e no doutorado (3,2%). Eles são, sobretudo, nativos da América Latina (Colômbia, Peru, Argentina) e de países africanos de língua portuguesa, como Moçambique e Angola.</p>",
-   "imagem": "dados/imagens/presenca-de-negros-na-pos-graduacao-chega-35-brancos-sao-maioria.jpg",
-   "autor": "Daniella Almeida - Repórter da Agência Brasil",
-   "data_iso": "2026-12-11T19:04:00-03:00",
-   "editoria": "Educação",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/presenca-de-negros-na-pos-graduacao-chega-35-brancos-sao-maioria",
-   "tags": [
-    "Capes",
-    "Pós-Graduação"
    ]
   }
  ]
