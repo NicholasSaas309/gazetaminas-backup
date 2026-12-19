@@ -8,7 +8,7 @@ window.GM_DADOS = {
   "Brasil de Fato"
  ],
  "credito_fonte": "Agência Brasil • ONU News • Agência Pública • Brasil de Fato",
- "atualizado_em": "2026-12-18T23:57:38.360250+00:00",
+ "atualizado_em": "2026-12-19T03:28:07.845850+00:00",
  "editorias": [
   "Política",
   "Economia",
@@ -24,6 +24,63 @@ window.GM_DADOS = {
  ],
  "noticias": [
   {
+   "id": "lula-critica-orcamento-de-r-68-bilhoes-para-emendas-parlamentares",
+   "titulo": "Lula critica orçamento de R$ 68 bilhões para emendas parlamentares",
+   "resumo": "O presidente Luiz Inácio Lula da Silva criticou na noite desta sexta-feira (18) o orçamento para 2027, aprovado ontem (17) pelo Congresso Nacional, que prevê verbas de R$ 68,7 bilhões destinadas aos próprios parlamentares. Desse total, R$...",
+   "corpo_html": "<p><strong>O presidente Luiz Inácio Lula da Silva criticou na noite desta sexta-feira (18) o <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-orcamento-para-2027-com-despesas-de-r-75-trilhoes\" target=\"_blank\" rel=\"noopener nofollow\">orçamento para 2027, aprovado ontem </a>(17) pelo Congresso Nacional, que prevê verbas de R$ 68,7 bilhões destinadas aos próprios parlamentares. </strong></p>\n\n<p>Desse total, R$ 57,4 bilhões são de emendas individuais e R$ 11,3 bilhões de recursos que poderão ser negociados pelos parlamentares.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-orcamento-para-2027-com-despesas-de-r-75-trilhoes\" target=\"_blank\" rel=\"noopener nofollow\">Congresso aprova orçamento para 2027 com despesas de R$ 7,5 trilhões.</a></li></ul>\"Eu fiquei sabendo agora que o Congresso aprovou R$ 68 bilhões de emendas. Como é possível governar esse país? É o Congresso ter mais dinheiro do que o governo. Essa é uma coisa que nós vamos ter que enfrentar”, disse Lula ao discursar na sede do Sindicato dos Metalúrgicos de São Bernardo do Campo, em evento de filiação de novos membros do Partido dos Trabalhadores (PT).</p>\n\n<blockquote>\n<p>“Eu tenho certeza que vocês, junto com o general [deputado federal André] Janones, vão fazer essa briga [contra o orçamento aprovado], que tem que ser feita. Eu, quando voltar [à Brasília], vou conversar com a liderança do PT para saber o que aconteceu. Porque a gente tinha votado para tirar 30% das emendas parlamentares e foi aumentado para R$ 68 bilhões”, acrescentou.</p>\n</blockquote>\n\n<p><strong>O presidente comparou os recursos destinados às emendas com as medidas de contenção de gastos do governo e elevou o tom das críticas: </strong></p>\n\n<p>“Enquanto a gente está levando o povo ao sacrifício, cortando algumas coisas, para sobrar dinheiro para investir, eles aumentam para R$ 68 bilhões de emendas. É quase que um assalto. E a gente não pode aceitar isso. Essa pode ser a primeira briga nossa no novo mandato”, disse.</p>\n\n<p>Lula disse também que pretende trabalhar em harmonia com o Senado e com a Câmara dos Deputados, mas que espera ser presidente em um regime presidencialista, “em que quem governa é o governo, quem legisla é o poder legislativo e quem julga é o judiciário”, disse.</p>\n\nFundos eleitoral e partidário\n\n<p><strong>O presidente criticou também os fundos partidário e eleitoral e disse ser contra os recursos públicos destinados aos partidos políticos. </strong></p>\n\n<blockquote>\n<p>“Eu agora sou contra fundo partidário, eu agora sou contra fundo eleitoral, porque isso está promiscuindo os partidos. Quero que vocês saibam: não é esquerdismo da minha parte, é a gente não permitir que a gente tenha uma relação promíscua com dinheiro”, disse.</p>\n</blockquote>\n\n<p>Lula lembrou que no início do PT, os próprios membros do partido tinham de vender itens para financiar os comícios.</p>\n\n<p>“Eu tinha que subir no caminhão e vender camiseta, vender macacão, vender bola, vender fita métrica para arrumar dinheiro para ir fazer o comício em outra cidade. Eu tinha muito orgulho disso\", disse.</p>\n\n<p>“O dinheiro do fundo eleitoral fica a maior parte com os deputados que já têm gabinete, que já têm passagem de avião, que já ganham um bom salário. E o sindicalista ou uma associação de bairro ou o líder que quer entrar, não tem dinheiro. Então cadê a igualdade?”, questionou.</p>",
+   "imagem": "dados/imagens/lula-critica-orcamento-de-r-68-bilhoes-para-emendas-parlamentares.jpg",
+   "autor": "Bruno Bocchini - Repórter da Agência Brasil",
+   "data_iso": "2026-12-18T22:59:00-03:00",
+   "editoria": "Política",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-orcamento-de-r-68-bilhoes-para-emendas-parlamentares",
+   "tags": [
+    "Lula",
+    "orçamento",
+    "Lei Orçamentária Anual"
+   ]
+  },
+  {
+   "id": "presidente-colombiano-e-subordinado-aos-eua-de-donald-trump-afirma-analista-internacional",
+   "titulo": "Presidente colombiano é ‘subordinado aos EUA de Donald Trump’, afirma analista internacional",
+   "resumo": "O presidente da Colômbia, Abelardo de La Espriella, rompeu oficialmente as relações diplomáticas com Cuba e Nicarágua e deu um prazo de 24 horas para que os diplomatas dos dois países deixassem o território colombiano. Ao justificar a...",
+   "corpo_html": "O presidente da Colômbia, Abelardo de La Espriella, rompeu oficialmente as relações diplomáticas com Cuba e Nicarágua e deu um prazo de 24 horas para que os diplomatas dos dois países deixassem o território colombiano. Ao justificar a decisão, o presidente de extrema-direita afirmou que ambas as nações são governadas por regimes que descreveu como […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/18/presidente-colombiano-e-subordinado-aos-eua-de-donald-trump-afirma-analista-internacional/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Larissa Bohrer",
+   "data_iso": "2026-12-19T00:55:58+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/18/presidente-colombiano-e-subordinado-aos-eua-de-donald-trump-afirma-analista-internacional/",
+   "tags": [
+    "Rádio Brasil de Fato",
+    "Abelardo De la Espriella",
+    "alinhamento com Trump",
+    "análise internacional",
+    "audiência em Nova York",
+    "brasil de fato"
+   ]
+  },
+  {
+   "id": "boulos-e-erika-hilton-confirmam-filiacao-ao-pt-em-evento-com-lula",
+   "titulo": "Boulos e Erika Hilton confirmam filiação ao PT em evento com Lula",
+   "resumo": "O Sindicato dos Metalúrgicos do ABC, em São Bernardo do Campo (SP), foi o palco para a confirmação da filiação ao PT de membros da Revolução Solidária, corrente do Psol, na noite desta sexta-feira (18), com a presença do presidente Luiz...",
+   "corpo_html": "O Sindicato dos Metalúrgicos do ABC, em São Bernardo do Campo (SP), foi o palco para a confirmação da filiação ao PT de membros da Revolução Solidária, corrente do Psol, na noite desta sexta-feira (18), com a presença do presidente Luiz Inácio Lula da Silva. O grupo, liderado por Guilherme Boulos, ministro da Secretaria-Geral da […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/18/boulos-e-erika-hilton-confirmam-filiacao-ao-pt-em-evento-com-lula/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Igor Carvalho",
+   "data_iso": "2026-12-19T00:36:08+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/18/boulos-e-erika-hilton-confirmam-filiacao-ao-pt-em-evento-com-lula/",
+   "tags": [
+    "alianças políticas",
+    "apoio a lula",
+    "célia xakriabá",
+    "conciliação política",
+    "deputados estaduais",
+    "deputados federais"
+   ]
+  },
+  {
    "id": "ministerio-da-saude-entrega-sp-3-mil-frascos-de-vacina-contra-mpox",
    "titulo": "Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox",
    "resumo": "O Ministério da Saúde entregou nesta sexta-feira (18) três mil frascos da vacina contra a mpox ao estado de São Paulo, que concentra o maior número de casos confirmados no país. Com a aplicação intradérmica, cada frasco permite até cinco...",
@@ -38,6 +95,41 @@ window.GM_DADOS = {
     "mpox",
     "Ministério da Saúde",
     "vacinas"
+   ]
+  },
+  {
+   "id": "gesto-de-lula-com-catadores-tem-peso-politico-importante-diz-cientista-politica",
+   "titulo": "Gesto de Lula com catadores ‘tem peso político importante’, diz cientista política",
+   "resumo": "O presidente da República, Luiz Inácio Lula da Silva (PT), sancionou, nesta sexta-feira (18), o Projeto de Lei Complementar (PLP) 321/2026, que amplia incentivos fiscais da reforma tributária para a cadeia da reciclagem e beneficia...",
+   "corpo_html": "O presidente da República, Luiz Inácio Lula da Silva (PT), sancionou, nesta sexta-feira (18), o Projeto de Lei Complementar (PLP) 321/2026, que amplia incentivos fiscais da reforma tributária para a cadeia da reciclagem e beneficia catadores e cooperativas. O anúncio foi feito por ele durante o tradicional Natal dos Catadores, na 13ª ExpoCatadores, realizada em […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/18/gesto-de-lula-com-catadores-tem-peso-politico-importante-diz-cientista-politica/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Larissa Bohrer",
+   "data_iso": "2026-12-18T23:32:06+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/18/gesto-de-lula-com-catadores-tem-peso-politico-importante-diz-cientista-politica/",
+   "tags": [
+    "Rádio Brasil de Fato",
+    "atuação social",
+    "brasil de fato",
+    "catadores de materiais",
+    "catadores de recicláveis",
+    "Coleta Seletiva"
+   ]
+  },
+  {
+   "id": "df-natal-carinhoso-acolhe-populacao-em-situacao-de-rua-e-contraria-invisibilidade",
+   "titulo": "DF: Natal Carinhoso acolhe população em situação de rua e contraria invisibilidade",
+   "resumo": "Ter uma refeição de qualidade, cuidar da aparência, fazer uma fotografia ou participar de uma atividade cultural são experiências que fazem parte do cotidiano de muitas pessoas, mas nem sempre estão ao alcance de quem vive em situação de...",
+   "corpo_html": "Ter uma refeição de qualidade, cuidar da aparência, fazer uma fotografia ou participar de uma atividade cultural são experiências que fazem parte do cotidiano de muitas pessoas, mas nem sempre estão ao alcance de quem vive em situação de rua. No Setor Comercial Sul (SCS), em Brasília, uma mobilização realizada nesta sexta-feira (18) buscou reunir […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/18/df-natal-carinhoso-acolhe-populacao-em-situacao-de-rua-e-contraria-invisibilidade/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Ana Gonçalves",
+   "data_iso": "2026-12-18T23:25:32+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/18/df-natal-carinhoso-acolhe-populacao-em-situacao-de-rua-e-contraria-invisibilidade/",
+   "tags": [
+    "Direitos Humanos"
    ]
   },
   {
@@ -76,6 +168,46 @@ window.GM_DADOS = {
    ]
   },
   {
+   "id": "erika-hilton-diz-que-quer-disputar-prefeitura-de-sp-coloco-meu-nome-a-disposicao-do-pt",
+   "titulo": "Erika Hilton diz que quer disputar prefeitura de SP: ‘coloco meu nome à disposição do PT’",
+   "resumo": "A deputada federal Érika Hilton (ex-Psol-SP) anunciou, nesta sexta-feira (18), que pretende disputar as prévias do PT para a prefeitura de São Paulo, em 2028. A declaração foi dada pela deputada em sua chegada ao Sindicato dos Metalúrgicos...",
+   "corpo_html": "A deputada federal Érika Hilton (ex-Psol-SP) anunciou, nesta sexta-feira (18), que pretende disputar as prévias do PT para a prefeitura de São Paulo, em 2028. A declaração foi dada pela deputada em sua chegada ao Sindicato dos Metalúrgicos do ABC, em São Bernardo do Campo (SP), para o ato que confirmará sua filiação ao PT. […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/18/erika-hilton-diz-que-quer-disputar-prefeitura-de-sp-coloco-meu-nome-a-disposicao-do-pt/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Igor Carvalho",
+   "data_iso": "2026-12-18T23:10:06+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/18/erika-hilton-diz-que-quer-disputar-prefeitura-de-sp-coloco-meu-nome-a-disposicao-do-pt/",
+   "tags": [
+    "2028",
+    "ato político",
+    "candidatas à prefeitura",
+    "candidatura",
+    "candidatura ao governo",
+    "deputada federal"
+   ]
+  },
+  {
+   "id": "o-capitalismo-roubou-o-natal",
+   "titulo": "O capitalismo roubou o Natal",
+   "resumo": "O capitalismo roubou o Natal. Fez dele um aniversário sem aniversariante. Aliás, o capitalismo tem uma capacidade danada de sequestrar as festas. A Páscoa virou coelho e ovo de chocolate. O Dia Internacional das Mulheres, dia de luta por...",
+   "corpo_html": "O capitalismo roubou o Natal. Fez dele um aniversário sem aniversariante. Aliás, o capitalismo tem uma capacidade danada de sequestrar as festas. A Páscoa virou coelho e ovo de chocolate. O Dia Internacional das Mulheres, dia de luta por direitos, virou promoção de flores e perfumes. E o menino deitado numa manjedoura em Belém, na […]\n<p><a href=\"https://www.brasildefato.com.br/colunista/fabio-potiguar/2026/12/18/o-capitalismo-roubou-o-natal/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Fabio Potiguar",
+   "data_iso": "2026-12-18T23:02:15+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/colunista/fabio-potiguar/2026/12/18/o-capitalismo-roubou-o-natal/",
+   "tags": [
+    "capitalismo",
+    "comercialização do natal",
+    "natal e presentes",
+    "pernambuco",
+    "recife",
+    "shopping centers"
+   ]
+  },
+  {
    "id": "deus-nos-honra-celina-leao-e-diplomada-governadora-do-df",
    "titulo": "‘Deus nos honra’: Celina Leão é diplomada governadora do DF",
    "resumo": "A governadora do Distrito Federal, Celina Leão (PP), foi diplomada nesta sexta-feira (18) pelo Tribunal Regional Eleitoral do Distrito Federal (TRE-DF), em uma cerimônia marcada por manifestações políticas e declarações sobre a situação...",
@@ -110,7 +242,7 @@ window.GM_DADOS = {
   },
   {
    "id": "stf-homologa-acordo-para-salvar-brb-que-mantem-banco-publico",
-   "titulo": "STF homologa acordo para salvar BRB que mantém banco público",
+   "titulo": "Crise do BRB: como vai funcionar o acordo homologado pelo STF para socorrer o banco público",
    "resumo": "O ministro Luiz Fux, do Supremo Tribunal Federal (STF), homologou nesta sexta-feira (18) o acordo para reestruturar financeiramente o Banco de Brasília (BRB). O acordo com a União mantém o banco 100% público. A instituição controlada pelo...",
    "corpo_html": "O ministro Luiz Fux, do Supremo Tribunal Federal (STF), homologou nesta sexta-feira (18) o acordo para reestruturar financeiramente o Banco de Brasília (BRB). O acordo com a União mantém o banco 100% público. A instituição controlada pelo Distrito Federal enfrenta uma crise após operações com o Banco Master. Para preservar o banco, o acordo prevê […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/18/stf-homologa-acordo-para-salvar-brb-que-mantem-banco-publico/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
    "imagem": "",
@@ -309,59 +441,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "natal-sem-despejo-familias-da-ocupacao-dos-queixadas-fazem-ato-e-confraternizacao-em-cajam",
-   "titulo": "Natal sem despejo: famílias da Ocupação dos Queixadas fazem ato e confraternização em Cajamar",
-   "resumo": "As famílias da Ocupação dos Queixadas, em Cajamar, na Grande São Paulo, realizam neste sábado (19) o ato “Natal sem despejo e confraternização do Luta Popular”. A atividade acontece na própria ocupação, no bairro de Panorama. A programação...",
-   "corpo_html": "As famílias da Ocupação dos Queixadas, em Cajamar, na Grande São Paulo, realizam neste sábado (19) o ato “Natal sem despejo e confraternização do Luta Popular”. A atividade acontece na própria ocupação, no bairro de Panorama. A programação começa às 13h, com assembleia. Às 14h, tem a confraternização do movimento Luta Popular, com churrasco coletivo, […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/18/natal-sem-despejo-familias-da-ocupacao-dos-queixadas-fazem-ato-e-confraternizacao-em-cajamar/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-18T21:35:25+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/18/natal-sem-despejo-familias-da-ocupacao-dos-queixadas-fazem-ato-e-confraternizacao-em-cajamar/",
-   "tags": [
-    "Direitos",
-    "ameaça de despejo",
-    "Assembleia Popular",
-    "Bambas SP",
-    "brasil de fato",
-    "cajamar"
-   ]
-  },
-  {
-   "id": "beneficios-sociais-estao-protegidos-mas-ldo-dificultara-estado-investidor-afirma-cientista",
-   "titulo": "Benefícios sociais estão protegidos, mas LDO dificultará ‘Estado investidor’, afirma cientista político",
-   "resumo": "O Congresso Nacional aprovou, no final desta quinta-feira (17), a Lei Orçamentária Anual (LOA) para o próximo ano, estabelecendo uma meta de superávit primário de 0,5% do Produto Interno Bruto (PIB). Na prática, a meta poderá ser um...",
-   "corpo_html": "O Congresso Nacional aprovou, no final desta quinta-feira (17), a Lei Orçamentária Anual (LOA) para o próximo ano, estabelecendo uma meta de superávit primário de 0,5% do Produto Interno Bruto (PIB). Na prática, a meta poderá ser um empecilho para que o governo Lula consiga atender as necessidades da população. Essa é a análise do […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/18/beneficios-sociais-estao-protegidos-mas-ldo-dificultara-estado-investidor-afirma-cientista-politico/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Larissa Bohrer",
-   "data_iso": "2026-12-18T21:27:49+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/18/beneficios-sociais-estao-protegidos-mas-ldo-dificultara-estado-investidor-afirma-cientista-politico/",
-   "tags": [
-    "Rádio Brasil de Fato",
-    "análise política",
-    "austeridade",
-    "Benefícios sociais",
-    "brasil de fato",
-    "coalizão extrativista"
-   ]
-  },
-  {
-   "id": "deputados-distritais-eleitos-sao-diplomados-na-cldf-veja-composicao-para-2027",
-   "titulo": "Deputados distritais eleitos são diplomados na Câmara Legislativa do DF; veja composição para 2027",
-   "resumo": "Nesta sexta-feira (18), os 24 deputados distritais eleitos em outubro foram diplomados para a 10ª legislatura (2027–2030) da Câmara Legislativa do Distrito Federal (CLDF). O evento foi marcado por manifestações políticas do público que...",
-   "corpo_html": "Nesta sexta-feira (18), os 24 deputados distritais eleitos em outubro foram diplomados para a 10ª legislatura (2027–2030) da Câmara Legislativa do Distrito Federal (CLDF). O evento foi marcado por manifestações políticas do público que acompanhou a entrega no auditório Planalto do Ulysses Centro de Convenções, e também dos parlamentares. A deputada eleita Estefane Sampaio (Republicanos) […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/18/deputados-distritais-eleitos-sao-diplomados-na-cldf-veja-composicao-para-2027/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-18T21:21:14+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/18/deputados-distritais-eleitos-sao-diplomados-na-cldf-veja-composicao-para-2027/",
-   "tags": []
-  },
-  {
    "id": "nova-plataforma-vai-facilitar-o-reaproveitamento-de-bens-publicos",
    "titulo": "Nova plataforma vai facilitar o reaproveitamento de bens públicos",
    "resumo": "O governo federal criou uma nova plataforma para o reaproveitamento de equipamentos como computadores, móveis, livros e até mesmo veículos. Lançada nesta sexta-feira (18), a plataforma CirculaGov vai possibilitar que os equipamentos que já...",
@@ -375,26 +454,6 @@ window.GM_DADOS = {
    "tags": [
     "CirculaGov",
     "MGI"
-   ]
-  },
-  {
-   "id": "lula-pede-uniao-e-mobilizacao-dos-movimentos-populares-durante-seu-ultimo-mandato",
-   "titulo": "Lula pede união e mobilização dos movimentos populares durante seu último mandato",
-   "resumo": "O presidente da República, Luiz Inácio Lula da Silva (PT), pediu nesta sexta-feira (18) que os movimentos populares se unam e intensifiquem a mobilização pela conquista de direitos durante os próximos quatro anos. Em discurso na...",
-   "corpo_html": "O presidente da República, Luiz Inácio Lula da Silva (PT), pediu nesta sexta-feira (18) que os movimentos populares se unam e intensifiquem a mobilização pela conquista de direitos durante os próximos quatro anos. Em discurso na ExpoCatadores, em São Paulo (SP), Lula defendeu que seu último mandato seja marcado por “um salto de qualidade maior” […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/18/lula-pede-uniao-e-mobilizacao-dos-movimentos-populares-durante-seu-ultimo-mandato/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Pietra Alcântara",
-   "data_iso": "2026-12-18T21:14:13+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/18/lula-pede-uniao-e-mobilizacao-dos-movimentos-populares-durante-seu-ultimo-mandato/",
-   "tags": [
-    "acesso a educação",
-    "bndes",
-    "brasil",
-    "Caixa Econômica Federal",
-    "catadores",
-    "catadores de recicláveis"
    ]
   },
   {
@@ -415,46 +474,6 @@ window.GM_DADOS = {
     "Ibaneis Rocha",
     "Operação Compliance Zero",
     "Banco Master"
-   ]
-  },
-  {
-   "id": "o-supremo-e-o-futuro-da-democracia",
-   "titulo": "O Supremo e o futuro da democracia",
-   "resumo": "A relação entre os Poderes Legislativo, Executivo e Judiciário em torno da Lei da Dosimetria evidencia os atuais caminhos da democracia no país. A trajetória da lei escancara os limites aos quais estão expostas as instituições políticas...",
-   "corpo_html": "A relação entre os Poderes Legislativo, Executivo e Judiciário em torno da Lei da Dosimetria evidencia os atuais caminhos da democracia no país. A trajetória da lei escancara os limites aos quais estão expostas as instituições políticas responsáveis pela democracia na Constituição Federal de 1988. Se é um truísmo afirmar que o Supremo Tribunal Federal […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/18/o-supremo-e-o-futuro-da-democracia/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Arthur Roberto Capella Giannattasio",
-   "data_iso": "2026-12-18T20:59:29+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/18/o-supremo-e-o-futuro-da-democracia/",
-   "tags": [
-    "Opinião",
-    "ajustes políticos",
-    "anistia a manifestações políticas",
-    "Arthur Roberto Capella Giannattasio",
-    "atos de 8 de janeiro de 2023",
-    "autocratizante"
-   ]
-  },
-  {
-   "id": "memorial-ze-martins-recebe-o-show-tributo-clube-da-esquina-neste-sabado-19-na-lomba-grande",
-   "titulo": "Memorial Zé Martins recebe o show Tributo Clube da Esquina neste sábado (19) na Lomba Grande",
-   "resumo": "“Vamos precisar de todo mundo. Um mais um é sempre mais que dois. Pra melhor juntar as nossas forças. É só repartir melhor o pão. Recriar o paraíso agora. Para merecer quem vem depois.” O Sal da Terra, composta por Beto Guedes e Ronaldo...",
-   "corpo_html": "“Vamos precisar de todo mundo. Um mais um é sempre mais que dois. Pra melhor juntar as nossas forças. É só repartir melhor o pão. Recriar o paraíso agora. Para merecer quem vem depois.” O Sal da Terra, composta por Beto Guedes e Ronaldo Bastos. A poesia e as canções inesquecíveis de Milton Nascimento, Beto […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/18/memorial-ze-martins-recebe-o-show-tributo-clube-da-esquina-neste-sabado-19-na-lomba-grande/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Katia Marko",
-   "data_iso": "2026-12-18T20:57:20+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/18/memorial-ze-martins-recebe-o-show-tributo-clube-da-esquina-neste-sabado-19-na-lomba-grande/",
-   "tags": [
-    "Cultura",
-    "agroecologia",
-    "André Luzardo",
-    "arte e natureza",
-    "arte plástica",
-    "arte-educador"
    ]
   },
   {
@@ -860,6 +879,58 @@ window.GM_DADOS = {
     "Deltan Dallagnol",
     "Edson Fachin"
    ]
+  },
+  {
+   "id": "1855209",
+   "titulo": "RD Congo: Ataques em hospitais fazem ebola se espalhar ainda mais",
+   "resumo": "Atuação de grupos armados gera medo aos moradores e aos profissionais de saúde; pacientes e pessoas com suspeita de infecção fogem em busca de segurança, mas levam consigo a doença, dificultando ações de controle e rastreamento; violência...",
+   "corpo_html": "Atuação de grupos armados gera medo aos moradores e aos profissionais de saúde; pacientes e pessoas com suspeita de infecção fogem em busca de segurança, mas levam consigo a doença, dificultando ações de controle e rastreamento; violência impede congoleses de chegar a unidades de saúde.&nbsp;",
+   "imagem": "dados/imagens/1855209.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-18T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855209",
+   "tags": []
+  },
+  {
+   "id": "1855175",
+   "titulo": "Índia precisa efetivar direitos de pessoas com deficiência, diz relatora da ONU",
+   "resumo": "Recomendações da especialista independente sobre o tema incluem dados confiáveis, autonomia e independência, emprego em áreas como IA e foco em mulheres e meninas; relatora especial da ONU defende ainda o reforço de direitos do grupo.&nbsp;",
+   "corpo_html": "Recomendações da especialista independente sobre o tema incluem dados confiáveis, autonomia e independência, emprego em áreas como IA e foco em mulheres e meninas; relatora especial da ONU defende ainda o reforço de direitos do grupo.&nbsp;",
+   "imagem": "dados/imagens/1855175.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-18T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855175",
+   "tags": []
+  },
+  {
+   "id": "1855163",
+   "titulo": "ONU: Tráfico de drogas ameaça paz na África Ocidental e corrói instituições",
+   "resumo": "Enviado especial das Nações Unidas na região e no Sahel diz que com avanço, as transações deixaram de ser apenas uma questão de trânsito internacional para se tornar uma ameaça direta à estabilidade política, saúde pública e segurança...",
+   "corpo_html": "Enviado especial das Nações Unidas na região e no Sahel diz que com avanço, as transações deixaram de ser apenas uma questão de trânsito internacional para se tornar uma ameaça direta à estabilidade política, saúde pública e segurança regional.&nbsp;",
+   "imagem": "dados/imagens/1855163.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-18T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855163",
+   "tags": []
+  },
+  {
+   "id": "1855204",
+   "titulo": "Em Dia Internacional, ONU diz que migração bem gerida é força para o bem",
+   "resumo": "São 168 milhões de trabalhadores vivendo fora de seus países de origem em movimento que impulsiona desenvolvimento de diversas formas; para secretário-geral, migração traz prosperidade e faz parte de mundo interconectado; remessas impactam...",
+   "corpo_html": "São 168 milhões de trabalhadores vivendo fora de seus países de origem em movimento que impulsiona desenvolvimento de diversas formas; para secretário-geral, migração traz prosperidade e faz parte de mundo interconectado; remessas impactam 1 bilhão de pessoas.",
+   "imagem": "dados/imagens/1855204.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-18T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855204",
+   "tags": []
   },
   {
    "id": "procon-rj-encontra-irregularidades-na-venda-de-bacalhau",
@@ -1280,23 +1351,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "governo-institucionaliza-forca-nacional-do-sus-e-premia-cientistas",
-   "titulo": "Governo institucionaliza Força Nacional do SUS e premia cientistas",
-   "resumo": "O presidente Luiz Inácio Lula da Silva sancionou, nesta quinta-feira (17), a lei que incorpora oficialmente a Força Nacional do SUS ao Sistema Único de Saúde. A iniciativa dá mais segurança jurídica ao programa de resposta a emergências...",
-   "corpo_html": "<p><strong>O presidente Luiz Inácio Lula da Silva sancionou, nesta quinta-feira (17), a lei que incorpora oficialmente a Força Nacional do SUS ao Sistema Único de Saúde.</strong> A iniciativa dá mais segurança jurídica ao programa de resposta a emergências sanitárias e desastres criado em 2011, por meio de decreto presidencial.</p>\n\n<p><strong>Na prática, a nova legislação transforma o programa em uma ação permanente de Estado. Dessa forma, futuros governantes só poderão extinguir ou modificar o caráter da Força Nacional do SUS com a aprovação do Congresso Nacional.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/medicos-do-sus-poderao-usar-receitas-com-desenhos-partir-de-janeiro\" target=\"_blank\" rel=\"noopener nofollow\">Médicos do SUS poderão usar receitas com desenhos a partir de janeiro.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/pa-forca-nacional-do-sus-amplia-assistencia-atingidos-por-queimadas\" target=\"_blank\" rel=\"noopener nofollow\">PA: Força Nacional do SUS amplia assistência a atingidos por queimadas.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fundo-amazonia-destina-r-96-milhoes-para-projetos-sustentaveis\" target=\"_blank\" rel=\"noopener nofollow\">Fundo Amazônia destina R$ 96 milhões para projetos sustentáveis.</a></li></ul><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no WhatsApp</a></p>\n\n<p>Segundo o governo federal, desde que foi criado como resposta ao desastre de 2011 na Região Serrana do Rio de Janeiro, o programa já realizou mais de 170 missões em todo o país, incluindo o rompimento de barragens em Mariana e Brumadinho, em Minas Gerais; o incêndio na Boate Kiss, em Santa Maria (RS), e tragédias climáticas como as enchentes no Rio Grande do Sul, em 2023 e em 2024. No período, aproximadamente 3 mil voluntários mobilizados participaram de cerca de 80 mil atendimentos.</p>\n\n<p>A sanção presidencial foi realizada no Palácio do Planalto, durante a cerimônia de entrega da Medalha de Mérito Oswaldo Cruz a 137 personalidades e instituições que se destacaram na defesa da saúde pública e da ciência, evento em que <a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/lula-anuncia-que-padilha-permanecera-frente-do-ministerio-da-saude\" target=\"_blank\" rel=\"noopener nofollow\">Lula também confirmou a permanência de Alexandre Padilha no comando do Ministério da Saúde a partir de janeiro de 2027</a>.</p>\n\n<p>Ao discursar durante a cerimônia, Lula defendeu a importância do Sistema Único de Saúde e elogiou a atuação da Força Nacional do SUS.</p><!-- scald=483301:cheio_8colunas -->\n            \n        \n    <!-- END scald=483301 -->\n<p>Presidente Luiz Inácio Lula da Silva, participa das cerimônias de entrega da Medalha Oswaldo Cruz e de homenagem aos 15 anos da Força Nacional do SUS <strong>Foto:</strong> <strong>Fabio Rodrigues-Pozzebom/Agência Brasil</strong><!--END copyright=483301--></p>\n\n<p><strong>“Tem gente que diz que eu falo do SUS como se não houvesse problemas na saúde pública. Eu sei que tem. Sei que precisamos trabalhar muito, mas o importante é que cada um de nós, ao deitarmos a cabeça no travesseiro, [saibamos que] fizemos o melhor para evitar o sofrimento das pessoas que precisam da saúde pública neste país”, comentou Lula ao repetir que o Brasil é o único país com mais de 200 milhões de habitantes a contar com um sistema de saúde gratuito e universal.</strong></p>\n\n<blockquote>\n<p>“Quero que todo mundo tenha direito ao que eu tenho”, acrescentou o presidente, referindo-se aos cuidados de saúde e atendimento hospitalar que recebe nos hospitais de excelência onde se trata. “A máquina que serve para o Lula tem que servir para o catador de material reciclável. E só quem pode garantir isso é o Estado. Não estou querendo muito.”</p>\n</blockquote>\n\n<p>Ao destacar que, com a sanção da lei, a Força Nacional do SUS passa a integrar o Sistema Único de Saúde oficialmente, o ministro da Saúde, Alexandre Padilha, citou vários episódios em que considera que o programa foi “decisivo”. Padilha também lembrou que, atualmente, os integrantes da força estão atuando no Pará, atendendo a população afetada pelas consequências dos grandes incêndios.</p>\n\n<p>Padilha também resumiu o significado da condecoração às 137 personalidades e instituições agraciadas com a Medalha de Mérito Oswaldo Cruz.</p><!-- scald=483306:cheio_8colunas -->\n            \n        \n    <!-- END scald=483306 -->\n<p>Ministro da Saúde Alexandre Padilha, participa das cerimônias de entrega da Medalha Oswaldo Cruz e da homenagem aos 15 anos da Força Nacional do SUS <strong>Foto:</strong> <strong>Fabio Rodrigues-Pozzebom/Agência Brasil</strong><!--END copyright=483306--></p>\n\n<p>“Estamos tendo a oportunidade de condecorar, reconhecer, profissionais de saúde, instituições, pesquisadores, trabalhadores e trabalhadoras que ajudam a construir o SUS”, disse o ministro, referindo-se aos condecorados: profissionais que atuam na linha de frente do SUS, cientistas, pesquisadores, atletas, artistas, influenciadores digitais e outros.</p>\n\n<p>Entre os agraciados estão a biomédica Jaqueline Góes de Jesus, que liderou a equipe que sequenciou o genoma do coronavírus após a confirmação do primeiro caso de covid-19 no Brasil; a assistente social e técnica em enfermagem Vanuza Kaimbé, primeira pessoa indígena a ser vacinada contra a covid-19; e a chef de cozinha e apresentadora de TV Bela Gil, reconhecida pelo seu ativismo em relação ao direito à alimentação saudável, entre outros.</p>\n\n<p>Escolhida para representar o grupo, a médica infectologista e secretária estadual de Saúde do Ceará, Tânia Mara Coelho, homenageou as mulheres - “maioria na força de trabalho da saúde” - e a memória dos profissionais que perderam suas vidas no exercício de suas funções, especialmente durante a pandemia.</p>\n\n<blockquote>\n<p>“Nestes tempos em que precisamos defender a ciência, enfrentar a desinformação e preservar a confiança da população nas vacinas, receber uma medalha que leva o nome de Oswaldo Cruz tem um significado ainda mais especial”, disse Tânia em seu discurso.</p>\n</blockquote>\n\n<p>“Sei o quanto ainda precisamos avançar para garantir que todos os brasileiros tenham acesso ao cuidado de que necessitam, no tempo certo e com dignidade. Para isso, precisamos fortalecer o diálogo e a cooperação entre a União, estados e municípios; ampliar os investimentos na saúde pública, ciência e inovação; valorizar os trabalhadores e assegurar um financiamento adequado e sustentável para o SUS, uma das maiores conquistas sociais e democráticas do nosso país”, concluiu a médica, que preside o Conselho Nacional de Secretários de Saúde.</p>\n\n<!-- scald=483318:cheio_8colunas -->\n      <a href=\"https://imagens.ebc.com.br/UTE8IC7lbwnNWNWcZlruszsJtJo=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/17/img_0349.jpg_1.jpg?itok=vbY-GWGh\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/vZBvIRcYSLKt6ZzBXjE1_OKMcGY=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/17/img_0355.jpg_1.jpg?itok=0z-L7HjC\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/WCHxr2CBCD7j5w5egW-JaAeQyM0=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/17/img_0351.jpg_1.jpg?itok=cdR_qMd8\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/yPxxB-uIeCyMQwOmtoEyKVyvgWM=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/17/img_0362.jpg_1.jpg?itok=_J5GyIR6\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/rdx67PLnwpJK7Aulnluk7BQgWbs=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/17/img_0370.jpg_1.jpg?itok=X0OZ_ZjX\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/PsLlBwCdGPZryjj8lg43tlcKHLI=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/17/img_0368.jpg_1.jpg?itok=-_xKcMSJ\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/bGyaUBUUabFTYjA57iGABPZqRvo=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/17/solenidade03.jpg?itok=NebTlLMN\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/y5TzBGPdArOgQr713qNMZLkV6sU=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/17/solenidade01.jpg?itok=NjGR8MiH\" target=\"_blank\" rel=\"noopener nofollow\"></a>  \n<!-- END scald=483318 -->\n<!--copyright=483318-->Galeria de fotos - Entrega da Medalha Oswaldo Cruz e homenagem aos 15 anos da Força Nacional do SUS. - bruno.fernandes<!--END copyright=483318-->",
-   "imagem": "dados/imagens/governo-institucionaliza-forca-nacional-do-sus-e-premia-cientistas.jpg",
-   "autor": "Alex Rodrigues - Repórter da Agência Brasil",
-   "data_iso": "2026-12-17T15:50:00-03:00",
-   "editoria": "Política",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-institucionaliza-forca-nacional-do-sus-e-premia-cientistas",
-   "tags": [
-    "Força Nacional do SUS",
-    "presidente Luiz Inácio Lula da Silva",
-    "Congresso Nacional"
-   ]
-  },
-  {
    "id": "programa-caminhos-da-reportagem-vence-premio-de-tvs-latinoamericanas",
    "titulo": "Programa Caminhos da Reportagem vence prêmio de TVs latinoamericanas",
    "resumo": "O programa Caminhos da Reportagem, da TV Brasil, venceu na noite de terça-feira (15) o Prêmio TAL 2026, na categoria Conteúdo com perspectiva de Gênero e Diversidade. O programa vencedor foi A Nova Roupa do Machismo, veiculado em março de...",
@@ -1483,6 +1537,71 @@ window.GM_DADOS = {
     "inteligência artificial",
     "IA"
    ]
+  },
+  {
+   "id": "1855203",
+   "titulo": "Com 1 milhão de civis sob cerco no Iêmen, ONU fala em catástrofe humanitária",
+   "resumo": "População da cidade de Taiz está retida em zona de guerra e isolada de suprimentos essenciais; tráfego de caminhões caiu 80% e custo da cesta básica subiu 75%; chefe de Direitos Humanos pediu reabertura de rotas e entrada de ajuda...",
+   "corpo_html": "População da cidade de Taiz está retida em zona de guerra e isolada de suprimentos essenciais; tráfego de caminhões caiu 80% e custo da cesta básica subiu 75%; chefe de Direitos Humanos pediu reabertura de rotas e entrada de ajuda humanitária.",
+   "imagem": "dados/imagens/1855203.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-17T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855203",
+   "tags": []
+  },
+  {
+   "id": "1855200",
+   "titulo": "Brasil tem que enfrentar desigualdades estruturais para vencer pobreza, diz relatora",
+   "resumo": "Especialista em direitos humanos encerrou visita de nove dias ao país; Elena Díaz Galán lembra que mais de 52 milhões de brasileiros são pobres enquanto 9,8 milhões vivem em extrema pobreza; violência, discriminação e acesso desigual a...",
+   "corpo_html": "Especialista em direitos humanos encerrou visita de nove dias ao país; Elena Díaz Galán lembra que mais de 52 milhões de brasileiros são pobres enquanto 9,8 milhões vivem em extrema pobreza; violência, discriminação e acesso desigual a serviços agravam situação.",
+   "imagem": "dados/imagens/1855200.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-17T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855200",
+   "tags": []
+  },
+  {
+   "id": "1855196",
+   "titulo": "Pequenos agricultores, em Moçambique, já sentem efeitos de um forte El Niño",
+   "resumo": "Plantio já está sendo adiado devido à falta de chuvas; Fundo Internacional para o Desenvolvimento Agrícola, Ifad, atua no país para fortalecer a resiliência dos agricultores aos choques climáticos.",
+   "corpo_html": "Plantio já está sendo adiado devido à falta de chuvas; Fundo Internacional para o Desenvolvimento Agrícola, Ifad, atua no país para fortalecer a resiliência dos agricultores aos choques climáticos.",
+   "imagem": "dados/imagens/1855196.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-17T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855196",
+   "tags": []
+  },
+  {
+   "id": "1855198",
+   "titulo": "Deepfakes: quando provar a verdade se torna mais difícil",
+   "resumo": "Em evento da ONU, especialistas debatem como a inteligência artificial está se tornando cada vez mais sofisticada, tornando mais difícil provar o que é real.",
+   "corpo_html": "Em evento da ONU, especialistas debatem como a inteligência artificial está se tornando cada vez mais sofisticada, tornando mais difícil provar o que é real.",
+   "imagem": "dados/imagens/1855198.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-17T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855198",
+   "tags": []
+  },
+  {
+   "id": "1855191",
+   "titulo": "Convenção da Europa adota diretrizes para reduzir poluição do ar por transporte",
+   "resumo": "Reunião, em Genebra, com representantes de mais de 40 países divulgou recomendações para a região substituindo versão adotada em 2016; veículos, equipamentos de construção, aeronaves, transporte ferroviários e barcos devem melhorar níveis...",
+   "corpo_html": "Reunião, em Genebra, com representantes de mais de 40 países divulgou recomendações para a região substituindo versão adotada em 2016; veículos, equipamentos de construção, aeronaves, transporte ferroviários e barcos devem melhorar níveis de emissões na atmosfera.",
+   "imagem": "dados/imagens/1855191.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-17T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855191",
+   "tags": []
   },
   {
    "id": "ocupacao-luiz-gonzaga-e-aberta-ao-publico-nesta-quinta-feira-em-sp",
@@ -1814,6 +1933,45 @@ window.GM_DADOS = {
     "trabalho de cuidado",
     "Trabalho Voluntário"
    ]
+  },
+  {
+   "id": "1855193",
+   "titulo": "Guterres concede última entrevista a jornalistas citando “década de extremos”",
+   "resumo": "Secretário-geral da ONU realizou nesta quarta-feira sua última conversa com jornalistas; ele antecipou um cenário multipolar, no qual o poder vai continuar saindo das mãos de governos e pessoas para as corporações e passando dos seres...",
+   "corpo_html": "Secretário-geral da ONU realizou nesta quarta-feira sua última conversa com jornalistas; ele antecipou um cenário multipolar, no qual o poder vai continuar saindo das mãos de governos e pessoas para as corporações e passando dos seres humanos para as máquinas.",
+   "imagem": "dados/imagens/1855193.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-16T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855193",
+   "tags": []
+  },
+  {
+   "id": "1855185",
+   "titulo": "Conselho de Segurança analisa sanções aos que financiam gangues no Haiti",
+   "resumo": "Ofensiva em Carrefour com tropas salvadorenhas deixa ao menos 297 mortos e 16 mil deslocados; alto comissário da ONU Volker Turk pede investigação independente e rigor no embargo de armas lembrando que “nenhum armamento é fabricado no...",
+   "corpo_html": "Ofensiva em Carrefour com tropas salvadorenhas deixa ao menos 297 mortos e 16 mil deslocados; alto comissário da ONU Volker Turk pede investigação independente e rigor no embargo de armas lembrando que “nenhum armamento é fabricado no país”.",
+   "imagem": "dados/imagens/1855185.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-16T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855185",
+   "tags": []
+  },
+  {
+   "id": "1855179",
+   "titulo": "Podcast ONU News: como educação e cultura podem transformar vidas",
+   "resumo": "Valcides de Araújo Silva é diretor regional do Sesc-DF, em Brasília; em 2028, a entidade deve inaugurar o Sesc Cultural, um dos maiores complexos do setor na capital brasileira; nesta entrevista, ele fala de ações de apoio social a...",
+   "corpo_html": "Valcides de Araújo Silva é diretor regional do Sesc-DF, em Brasília; em 2028, a entidade deve inaugurar o Sesc Cultural, um dos maiores complexos do setor na capital brasileira; nesta entrevista, ele fala de ações de apoio social a comerciários e suas famílias no Brasil; proposta é tornar a cultura mais acessível.",
+   "imagem": "dados/imagens/1855179.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-16T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855179",
+   "tags": []
   },
   {
    "id": "incendio-em-marina-atinge-dez-barcos-e-deixa-ferido-em-caraguatatuba",
