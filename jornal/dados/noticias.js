@@ -8,7 +8,7 @@ window.GM_DADOS = {
   "Brasil de Fato"
  ],
  "credito_fonte": "Agência Brasil • ONU News • Agência Pública • Brasil de Fato",
- "atualizado_em": "2026-12-19T19:23:07.056962+00:00",
+ "atualizado_em": "2026-12-19T22:37:14.249716+00:00",
  "editorias": [
   "Política",
   "Economia",
@@ -23,6 +23,158 @@ window.GM_DADOS = {
   "Geral"
  ],
  "noticias": [
+  {
+   "id": "setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo",
+   "titulo": "Setor produtivo elogia adiamento da reforma tributária pelo governo",
+   "resumo": "As entidades representativas dos principais setores da economia elogiaram o governo neste sábado (19) por aceitar o adiamento da implementação da reforma tributária. Mais cedo, o Ministério da Fazenda informou que concordou em postergar o...",
+   "corpo_html": "<p>As entidades representativas dos principais setores da economia elogiaram o governo neste sábado (19) por aceitar o adiamento da implementação da reforma tributária. Mais cedo, <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria\" target=\"_blank\" rel=\"noopener nofollow\">o Ministério da Fazenda informou que concordou em postergar o cronograma de implementação em 60 dias</a>.</p>\n\n<p><strong>“Um gesto responsável e de atenção às reivindicações do setor produtivo”, disseram em nota conjunta as confederações nacionais da Indústria (CNI), do Comércio de Bens, Serviços e Turismo (CNC), da Agricultura e Pecuária do Brasil (CNA) e do Transporte (CNT)</strong>.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria\" target=\"_blank\" rel=\"noopener nofollow\">Governo aceita aumentar período de testes da reforma tributária.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/erros-de-boa-fe-na-reforma-tributaria-nao-terao-multa-diz-receita\" target=\"_blank\" rel=\"noopener nofollow\">Erros de boa-fé na reforma tributária não terão multa, diz Receita.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/reforma-tributaria-senado-aprova-cbs-de-105-para-2027\" target=\"_blank\" rel=\"noopener nofollow\">Reforma tributária: Senado aprova CBS de 10,5% para 2027.</a></li></ul>A medida foi tomada pelo governo após o Supremo Tribunal Federal (STF) ter rejeitado um pedido das mesmas confederações para que o início da reforma, previsto para 1º de janeiro de 2027, fosse adiado.</p>\n\n<p>Por 7 votos a 3, <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027\" target=\"_blank\" rel=\"noopener nofollow\">os ministros do STF mantiveram o cronograma original</a> para o início da cobrança da Contribuição sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS).</p>\n\n<p>Neste sábado, <strong>o governo informou ter comunicado ao STF que concorda em deixar o início da cobrança dos novos tributos para 1º de março de 2027</strong>. A transição completa para o novo modelo tributário deve ocorrer de forma progressiva até 2033.</p>\n\n<p>“Na avaliação das confederações, a decisão contribui para mitigar riscos e evitar prejuízos às atividades produtivas já nos primeiros dias de 2027”, diz o texto publicado pelas entidades.</p>\n\n<p>O comunicado acrescenta que “parte da cadeia produtiva não teve tempo suficiente para se preparar para o cumprimento das novas exigências fiscais”.</p>\n\n<p><strong>As confederações dizem que o ideal seria um adiamento por seis meses</strong>, mas que o prazo de 60 dias a mais “reduz riscos e permite que mais empresas possam se ajustar ao cumprimento das novas obrigações tributárias”.  </p>\n\n<p>Em nota, o Comitê Gestor do IBS disse que, havendo a homologação do acordo, os testes permanecerão nos meses de janeiro e fevereiro, e o Programa de Integração Social (PIS), a Contribuição para o Financiamento da Seguridade Social (Cofins), o Imposto sobre Produtos Industrializados (IPI) e o IOF-Seguros seguirão em vigor até 28 de fevereiro de 2027.</p>\n\n<p>Ou seja, o acordo não suspende a exigibilidade de tributos antigos.</p>\n\nSubstituição de tributos\n\n<p>Caso o STF dê o aval ao acordo proposto pelo governo, fica adiada a cobrança da CBS, do IBS e do Imposto Seletivo, o chamado imposto do pecado, que será aplicado no consumo ou produção de bens e serviços considerados nocivos à saúde ou ao meio ambiente.</p>\n\n<p>A CBS substituirá o PIS e a Cofins, que são contribuições federais; bem como parte do IPI.</p>\n\n<p>Já o IBS substituirá gradualmente o Imposto sobre a Circulação de Mercadorias e Serviços (ICMS), estadual, e o Imposto sobre Serviços (ISS), municipal.</p>\n\n<p>A cobrança efetiva poderá variar conforme o produto ou serviço, em razão das reduções e dos regimes diferenciados previstos na Reforma Tributária.</p>",
+   "imagem": "dados/imagens/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo.jpg",
+   "autor": "Felipe Pontes - repórter da Agência Brasil",
+   "data_iso": "2026-12-19T18:20:00-03:00",
+   "editoria": "Economia",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo",
+   "tags": [
+    "CNA",
+    "CNI",
+    "CNC",
+    "CNT",
+    "Reforma Tributária",
+    "Ministério da Fazenda"
+   ]
+  },
+  {
+   "id": "aviao-monomotor-com-propaganda-cai-no-mar-e-piloto-se-salva-no-rio",
+   "titulo": "Avião monomotor com propaganda cai no mar e piloto se salva no Rio",
+   "resumo": "Um avião monomotor caiu no mar no início da tarde deste sábado (19) perto do Forte de Copacabana, na orla da zona sul do Rio de Janeiro. A aeronave voava na região com anúncios publicitários direcionados aos banhistas e frequentadores das...",
+   "corpo_html": "<p>Um avião monomotor caiu no mar no início da tarde deste sábado (19) perto do Forte de Copacabana, na orla da zona sul do Rio de Janeiro. A aeronave voava na região com anúncios publicitários direcionados aos banhistas e frequentadores das praias.</p>\n\n<p>O Corpo de Bombeiros informou que foi acionado pouco depois das 12h para atender à ocorrência, que foi nas proximidades da Praia do Diabo, no Arpoador.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/crea-rj-fiscaliza-preparativos-do-reveillon-na-praia-de-copacabana\" target=\"_blank\" rel=\"noopener nofollow\">Crea-RJ fiscaliza preparativos do réveillon na Praia de Copacabana.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/oscar-do-turismo-rio-e-eleito-melhor-destino-de-praia-sul-americano\" target=\"_blank\" rel=\"noopener nofollow\">Oscar do Turismo: Rio é eleito melhor destino de praia sul-americano.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/prefeitura-do-rio-inicia-neste-domingo-operacao-tolerancia-zero\" target=\"_blank\" rel=\"noopener nofollow\">Acesso às praias do Rio terá controle e revista a partir de domingo.</a></li></ul>Equipes do 3º GMAR e do 17º GBM, ambos de Copacabana, atuaram com recursos terrestres e marítimos.</p>\n\n<p>O piloto, de 28 anos, estava sozinho na aeronave, pulou no mar e saiu nadando até as proximidades do Forte de Copacabana. Em seguida, recebeu atendimento dos bombeiros e foi liberado no local, sem ferimentos.</p>\n\n<p>O avião foi resgatado do mar e trazido pelos bombeiros para a areia da Praia de Copacabana.</p>",
+   "imagem": "dados/imagens/aviao-monomotor-com-propaganda-cai-no-mar-e-piloto-se-salva-no-rio.jpg",
+   "autor": "Douglas Corrêa - repórter da Agência Brasil",
+   "data_iso": "2026-12-19T18:06:00-03:00",
+   "editoria": "Geral",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/aviao-monomotor-com-propaganda-cai-no-mar-e-piloto-se-salva-no-rio",
+   "tags": [
+    "Acidente Aéreo",
+    "Rio de Janeiro",
+    "Corpo de Bombeiros",
+    "avião monomotor"
+   ]
+  },
+  {
+   "id": "fachin-cria-colegiado-com-poder-de-suspender-pagamento-de-precatorios",
+   "titulo": "Fachin cria colegiado com poder de suspender pagamento de precatórios",
+   "resumo": "O presidente do Conselho Nacional de Justiça (CNJ) e do Supremo Tribunal Federal (STF), ministro Edson Fachin, criou nesta sexta-feira (18) a Câmara de Conformidade de Precatórios, novo órgão que resolverá controvérsias a respeito desses...",
+   "corpo_html": "<p>O presidente do Conselho Nacional de Justiça (CNJ) e do Supremo Tribunal Federal (STF), ministro Edson Fachin, criou nesta sexta-feira (18) a Câmara de Conformidade de Precatórios, novo órgão que resolverá controvérsias a respeito desses pagamentos.</p>\n\n<p><strong>Em alguns casos,</strong> <strong>o novo colegiado terá o poder para suspender a inclusão no orçamento ou o desembolso de um precatório, que sairá da fila cronológica de quitação</strong>.  </p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-10/cnj-e-bc-assinam-acordo-para-disciplinar-pagamento-de-precatorios\" target=\"_blank\" rel=\"noopener nofollow\">CNJ e BC assinam acordo para disciplinar pagamento de precatórios.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-09/dino-defende-investigacao-sobre-precatorios-pagos-irregularmente\" target=\"_blank\" rel=\"noopener nofollow\">Dino defende investigação sobre precatórios pagos irregularmente .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ajuste-fiscal-eleva-previsao-de-receitas-no-orcamento-em-r-151-bi\" target=\"_blank\" rel=\"noopener nofollow\">Ajuste fiscal eleva previsão de receitas no Orçamento em R$ 15,1 bi .</a></li></ul>Isso pode ser feito se o relator do caso decidir abrir um incidente de conformidade, novo procedimento criado para apurar indícios de irregularidades em precatórios. A abertura do processo provoca a imediata suspensão do crédito, de acordo com <a href=\"https://www.cnj.jus.br/wp-content/uploads/2026/12/resolucao-716-2026.pdf\" target=\"_blank\" rel=\"noopener nofollow\">a resolução assinada por Fachin</a>.</p>\n\n<p>Precatórios são dívidas de órgãos públicos reconhecidas em processos já concluídos pela Justiça. Os credores são pessoas físicas e jurídicas que cobraram esses débitos nos tribunais e obtiveram decisões favoráveis definitivas.</p>\n\nGoverno prevê economizar\n\n<p>A criação da câmara e do incidente de conformidade são determinações da <a href=\"https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm\" target=\"_blank\" rel=\"noopener nofollow\">Emenda Constitucional 143/2026</a>, que contém medidas de ajuste fiscal e foi promulgada na semana passada.</p>\n\n<p>Pela justificativa apresentada ao Congresso, <strong>a ideia do governo é que a fiscalização mais acirrada sobre os precatórios possa trazer uma economia de ao menos R$ 15 bilhões no ano que vem</strong>, somente com o que deixaria de ser desembolsado.</p>\n\n<p>Os órgãos públicos devedores poderão apresentar na Câmara de Conformidade reclamações sobre suspeitas envolvendo precatórios, incluindo indícios de fraude, irregularidade com a lei, erro material e erros na identificação do beneficiário.</p>\n\n<p>Ouvidos o beneficiário e o órgão devedor, o relator poderá decidir se há embasamento o bastante para abrir o processo e verificar a conformidade do precatório.</p>\n\n<p><strong>A suspensão no pagamento perdura até que o processo tenha um desfecho na Câmara de Conformidade, que deverá votar sobre o caso após uma \"breve instrução\"</strong>.</p>\n\nComposição\n\n<p><strong>Pela norma de criação,</strong> <strong>Fachin, como presidente do CNJ, presidirá também o novo colegiado, que conta com mais seis integrantes</strong>:</p>\n\n<ul>\n\t<li>o corregedor nacional de Justiça;</li>\n\t<li>um ministro do Tribunal Superior do Trabalho (TST);</li>\n\t<li>um desembargador da Justiça Federal;</li>\n\t<li>um desembargador representando a Justiça Estadual;</li>\n\t<li>um representante do Executivo Federal; e</li>\n\t<li>um representante dos executivos estaduais. </li>\n</ul>\n\nOAB contesta medida\n\n<p>Após a aprovação das novas regras, a Ordem dos Advogados do Brasil (OAB) protocolou uma ação direta de inconstitucionalidade (ADI), alegando que a criação de um novo processo para julgar a regularidade do precatório, a ser instaurado depois da decisão judicial definitiva, apenas tem o efeito de postergar o pagamento de um crédito já reconhecido.</p>\n\n<p><strong>Para a OAB, impor um novo processo administrativo para revisar decisões judiciais viola a Constituição</strong>. A entidade critica, ainda, o fato de o Executivo ter assento na Câmara de Conformidade.</p>\n\n<p>Dessa maneira, a União poderá opinar a respeito da regularidade de precatórios que ela mesma deve e “obstar o cumprimento da ordem expedida contra ela”, reclamou a OAB.</p>\n\n<p>A ação questiona uma série de outros pontos da emenda do pacote fiscal e tramita sob relatoria do ministro André Mendonça. Não há prazo predefinido para que as questões sejam esclarecidas pelo STF.</p>\n\nEntenda\n\n<p><strong>Por regra constitucional, o pagamento dos precatórios segue uma ordem cronológica a partir da decisão final sobre o caso, o chamado trânsito em julgado, quando não há mais recursos a fazer</strong>.</p>\n\n<p>A alta nas disputas de cidadãos com o governo tem elevado o estoque de precatórios nos últimos anos, pressionando o balanço das contas públicas.</p>\n\n<p><strong>Atualmente, há 1,15 milhão de precatórios na fila para pagamento, somando um saldo de R$ 319 bilhões a pagar</strong>. Isso inclui créditos que remontam aos anos 1970, segundo os dados mais recentes divulgados pelo CNJ.  </p>\n\n<p>Os altos valores a receber resultaram em um mercado secundário de títulos judiciais, que se tornam ativos financeiros comercializados por quantias bilionárias.</p>\n\n<p>As medidas do CNJ para disciplinar os precatórios são tomadas na esteira do caso Master, escândalo financeiro que tem os precatórios no centro de uma engenharia financeira para inflar artificialmente o patrimônio de fundos de investimento.</p>",
+   "imagem": "dados/imagens/fachin-cria-colegiado-com-poder-de-suspender-pagamento-de-precatorios.jpg",
+   "autor": "Felipe Pontes - repórter da Agência Brasil",
+   "data_iso": "2026-12-19T17:54:00-03:00",
+   "editoria": "Economia",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fachin-cria-colegiado-com-poder-de-suspender-pagamento-de-precatorios",
+   "tags": [
+    "Conselho Nacional de Justiça",
+    "stf",
+    "Edson Fachin",
+    "Precatórios",
+    "OAB",
+    "CNJ"
+   ]
+  },
+  {
+   "id": "governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria",
+   "titulo": "Governo aceita aumentar período de testes da reforma tributária",
+   "resumo": "O Ministério da Fazenda informou neste sábado (19) que acolheu o pedido das confederações nacionais representativas de todos os setores econômicos do país para propor ao Supremo Tribunal Federal (STF) um acordo nos processos que questionam...",
+   "corpo_html": "<p>O Ministério da Fazenda informou neste sábado (19) que acolheu o pedido das confederações nacionais representativas de todos os setores econômicos do país para propor ao Supremo Tribunal Federal (STF) um acordo nos processos que questionam o início da reforma tributária, marcado para 1º de janeiro de 2027.</p>\n\n<p>A decisão foi tomada em conjunto com a Advocacia-Geral da União e o Comitê Gestor do Imposto sobre Bens e Serviços (IBS), representante dos estados.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027\" target=\"_blank\" rel=\"noopener nofollow\">STF mantém início da reforma tributária em janeiro de 2027.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/reforma-tributaria-senado-aprova-cbs-de-105-para-2027\" target=\"_blank\" rel=\"noopener nofollow\">Reforma tributária: Senado aprova CBS de 10,5% para 2027.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/erros-de-boa-fe-na-reforma-tributaria-nao-terao-multa-diz-receita\" target=\"_blank\" rel=\"noopener nofollow\">Erros de boa-fé na reforma tributária não terão multa, diz Receita.</a></li></ul><strong>Caso o acordo seja acolhido pelo STF, o período de testes da reforma será prorrogado em dois meses, até 1º de março de 2027. </strong>A transição para o novo modelo tributário ocorrerá de forma progressiva até 2033.</p>\n\nSubstituição de tributos\n\n<p><strong>A data deve marcar o início pleno da cobrança da Contribuição sobre Bens e Serviços (CBS), do Imposto sobre Bens e Serviços (IBS) e do Imposto Seletivo</strong>, o chamado imposto do pecado, que será aplicado no consumo ou produção de bens e serviços considerados nocivos à saúde ou ao meio ambiente.</p>\n\n<p>A CBS substituirá o Programa de Integração Social (PIS) e a Contribuição para o Financiamento da Seguridade Social (Cofins), contribuições federais; além de parte do Imposto sobre Produtos Industrializados (IPI).</p>\n\n<p>Já o IBS substituirá gradualmente o Imposto sobre a Circulação de Mercadorias e Serviços (ICMS), estadual, e o Imposto sobre Serviços (ISS), municipal.</p>\n\n<p>A cobrança efetiva poderá variar conforme o produto ou serviço, em razão das reduções e dos regimes diferenciados previstos na reforma tributária.</p>\n\nMais tempo para adaptação\n\n<p>Em nota, <strong>o Comitê Gestor do IBS disse que, havendo a homologação do acordo, os testes permanecerão nos meses de janeiro e fevereiro, e PIS, Cofins, IPI e IOF-Seguros seguirão em vigor até 28 de fevereiro de 2027</strong>. Ou seja, o acordo não suspende a exigibilidade de tributos.</p>\n\n<blockquote>\n<p>“Até que o acordo seja eventualmente aprovado pelo Supremo Tribunal Federal, permanece valendo o calendário de início da reforma em 1º de janeiro de 2027. As empresas, portanto, precisam continuar se preparando para essa data”, diz a nota do comitê.</p>\n</blockquote>\n\n<p>Na hipótese de confirmação do acordo, a prorrogação servirá para as empresas se adaptarem às novas normas e concluírem os ajustes nos seus sistemas operacionais. A União e o Comitê Gestor do IBS continuarão dando as bases para a adaptação.</p>\n\n<p>“Além disso, o acordo reitera a posição já adotada pelo Fisco: em 2027, serão priorizadas a orientação e a regularização de inconsistências”, finaliza a nota.</p>\n\nPedidos de adiamento\n\n<p>A postergação foi pedida pelas confederações nacionais da Agricultura e Pecuária do Brasil (CNA), do Comércio de Bens, Serviços e Turismo (CNC), do Transporte (CNT) e de Serviços (CNS).</p>\n\n<p><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/reforma-tributaria-senado-aprova-cbs-de-105-para-2027\" target=\"_blank\" rel=\"noopener nofollow\">A solicitação foi feita após o Senado aprovar a alíquota de referência de 10,5% para a CBS</a>.</p>\n\n<p>Na sexta-feira (18), <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027\" target=\"_blank\" rel=\"noopener nofollow\">o STF decidiu, por 7 votos a 3, manter o início da reforma tributária em 1º de janeiro de 2027</a>. O julgamento foi concluído no plenário virtual e rejeitou o pedido das confederações que buscavam adiar a cobrança dos novos tributos para março.</p>\n\n<p>Prevaleceu o voto do ministro Dias Toffoli, relator do caso, que já havia rejeitado os pedidos na quarta-feira (16). Para ele, embora as preocupações dos setores econômicos sejam legítimas, não foram apresentados elementos suficientes para justificar a suspensão do cronograma.</p>\n\n<p>Toffoli argumentou que a reforma preservou uma proteção mínima aos contribuintes, ao estabelecer que as alíquotas de referência seriam definidas no exercício anterior à cobrança.</p>\n\n<p>O entendimento foi acompanhado pelos ministros Flávio Dino, Cristiano Zanin, Cármen Lúcia, Alexandre de Moraes, Gilmar Mendes e Edson Fachin.</p>",
+   "imagem": "dados/imagens/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria.jpg",
+   "autor": "Luciano Nascimento - repórter da Agência Brasil",
+   "data_iso": "2026-12-19T17:26:00-03:00",
+   "editoria": "Economia",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria",
+   "tags": [
+    "Reformas Tributária",
+    "Ministério das Fazenda",
+    "CNA",
+    "CNC",
+    "IBS",
+    "CBS"
+   ]
+  },
+  {
+   "id": "defesa-civil-do-rio-alerta-para-possivel-chuva-forte-na-capital",
+   "titulo": "Defesa Civil do Rio alerta para possível chuva forte na capital",
+   "resumo": "A Defesa Civil da cidade do Rio de Janeiro enviou na tarde deste sábado (19) um alerta severo, via SMS, aos cidadãos, sobre a previsão de chuva moderada a forte com raios na capital fluminense. A recomendação também pede que a população...",
+   "corpo_html": "<p>A Defesa Civil da cidade do Rio de Janeiro enviou na tarde deste sábado (19) um alerta severo, via SMS, aos cidadãos, sobre a previsão de chuva moderada a forte com raios na capital fluminense.<strong> A recomendação também pede que a população evite áreas alagadas. </strong></p><!-- scald=483531:cheio_8colunas -->\n            \n        \n    <!-- END scald=483531 -->\n<!--copyright=483531-->Alerta da Defesa Civil em celulares do Rio de Janeiro neste sábado (19). Foto: <strong>Print Defesa Cívil - RJ</strong><!--END copyright=483531-->\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/sao-paulo-tem-mais-de-21-mil-pessoas-desalojadas-pelas-chuvas\" target=\"_blank\" rel=\"noopener nofollow\">São Paulo tem mais de 2,1 mil pessoas desalojadas pelas chuvas.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-alerta-para-temporais-em-mogi-piracicaba-e-campinas\" target=\"_blank\" rel=\"noopener nofollow\">Defesa Civil alerta para temporais em Mogi, Piracicaba e Campinas.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/inmet-emite-alerta-laranja-para-tempestades-em-quatro-estados\" target=\"_blank\" rel=\"noopener nofollow\">Inmet emite alerta laranja para tempestades em quatro estados.</a></li></ul>Em um sábado abafado, o município do Rio de Janeiro teve o Nível 3 de Calor acionado às 13h, pelo Centro de Operações e Resiliência da prefeitura do Rio (COR-Rio).O patamar indica temperatura entre 36 graus Celsius (º C) e 40º C, com previsão de permanência ou aumento por, pelo menos, três dias seguidos.</p>\n\n<p>O tempo neste sábado será influenciado por áreas de instabilidades em diferentes níveis da atmosfera, em conjunto com o calor e umidade.<strong> Rajadas de vento moderado a forte podem ocorrer, com a possibilidade de serem pontualmente muito fortes no período da noite</strong>.</p>\n\n<p>No domingo (20), a previsão é de céu nublado a parcialmente nublado, com pancadas de chuva a partir da tarde, acompanhadas de raios e rajadas de vento moderado. As temperaturas estarão elevadas, variando entre a mínima de 24º C e a máxima de 38º C.</p>\n\n<p>A Defesa Civil de Petrópolis, na Região Serrana do estado Rio, também divulgou um alerta, às 13h deste sábado (19), para previsão de chuva moderada a ocasionalmente forte, com raios e rajadas de vento.</p>\n\nRecomendações da Defesa Civil\n\n<ul>\n\t<li>Não trafegar em áreas inundadas;</li>\n\t<li>Ficar atento aos sinais de deslizamento.</li>\n\t<li>Em caso de raios: desligar aparelhos elétricos, ficar longe de tomadas e não ficar em áreas descampadas.</li>\n\t<li>Em caso de rajadas de vento: evitar áreas abertas e ficar longe de árvores, estruturas metálicas ou objetos soltos.</li>\n\t<li>Números de emergência: 199 (Defesa Civil) ou 193 (Corpo de Bombeiros).</li>\n\t<li>Acompanhar os comunicados oficiais da Defesa Civil.</li>\n</ul>",
+   "imagem": "dados/imagens/defesa-civil-do-rio-alerta-para-possivel-chuva-forte-na-capital.jpg",
+   "autor": "Douglas Corrêa - repórter da Agência Brasil",
+   "data_iso": "2026-12-19T17:05:00-03:00",
+   "editoria": "Meio Ambiente",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-do-rio-alerta-para-possivel-chuva-forte-na-capital",
+   "tags": [
+    "temporal",
+    "Defesa Civil",
+    "chuva forte",
+    "Rio de Janeiro"
+   ]
+  },
+  {
+   "id": "brasil-deve-registrar-menor-numero-de-casos-de-malaria-em-48-anos",
+   "titulo": "Brasil deve registrar menor número de casos de malária em 48 anos",
+   "resumo": "O Brasil deve encerrar 2026 com o menor número de casos de malária dos últimos 48 anos, segundo balanço apresentado durante a Reunião Nacional de Malária, realizada em Brasília nos dias 17 e 18 de dezembro. Até 8 de dezembro, foram...",
+   "corpo_html": "<p>O Brasil deve encerrar 2026 com o menor número de casos de malária dos últimos 48 anos, segundo balanço apresentado durante a Reunião Nacional de Malária, realizada em Brasília nos dias 17 e 18 de dezembro. Até 8 de dezembro, foram contabilizados cerca de 95,6 mil casos. O número indica a possibilidade de o país fechar o ano com menos de 100 mil notificações.</p>\n\n<p><strong>Em 2025, o país registrou aproximadamente 118 mil casos, uma queda de 15% em relação ao ano anterior e o menor número dos últimos 47 anos. Caso a tendência de redução continue, o Brasil poderá alcançar a eliminação da doença até 2035.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-alerta-para-mudanca-na-circulacao-do-virus-da-influenza-a\" target=\"_blank\" rel=\"noopener nofollow\">Rio alerta para mudança na circulação do vírus da Influenza A .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-entrega-sp-3-mil-frascos-de-vacina-contra-mpox\" target=\"_blank\" rel=\"noopener nofollow\">Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/casos-de-srag-por-covid-19-estao-em-alta-em-todo-o-pais-diz-fiocruz\" target=\"_blank\" rel=\"noopener nofollow\">Casos de SRAG por covid-19 estão em alta em todo o país, diz Fiocruz.</a></li></ul>O Ministério da Saúde (MS) destaca que os resultados são fruto de um conjunto de iniciativas do Programa Nacional de Prevenção, Controle e Eliminação da Malária (PNCEM), desenvolvido em parceria com estados e municípios.</p>\n\n<p>“Entre as principais ações estão a ampliação do acesso aos testes rápidos, a implementação da tafenoquina para adultos e da formulação pediátrica, o fortalecimento do diagnóstico oportuno, a busca ativa direcionada de casos e a qualificação dos profissionais de saúde”, informou o MS.</p>\n\n<p><strong>Os resultados também apontam avanços em áreas historicamente afetadas pela doença, como o Alto Rio Negro e o Distrito Sanitário Especial Indígena (DSEI) Yanomami. Os dados mostram uma redução de 34% dos casos entre a população indígena no período de 2023 a 2026, além de uma queda expressiva nos óbitos nesse grupo.</strong></p>\n\n<p>Para alcançar esse resultado, foi fundamental a parceria entre a Secretaria de Vigilância em Saúde e Ambiente (SVSA) e a Secretaria de Saúde Indígena (Sesai). A articulação envolveu o planejamento das atividades, a disponibilidade de medicamentos e insumos, a qualificação permanente dos profissionais e o aprimoramento do diagnóstico, respeitando as particularidades culturais e administrativas dos Distritos Sanitários Especiais Indígenas.</p>\n\n<p>A pasta destaca que, apesar dos avanços, ainda existem muitos desafios para a eliminação da doença. <strong>Entre os fatores que favorecem a transmissão estão a ocorrência de casos em áreas de garimpo, especialmente nas proximidades de territórios indígenas, as dificuldades de acesso a comunidades remotas, a mobilidade das populações e os efeitos das mudanças climáticas.</strong></p>\n\n<p>Segundo o Ministério, é necessário manter os resultados alcançados e ampliar a resposta à malária nos territórios onde a transmissão persiste para que o país consiga eliminar a doença até 2035.</p>\n\n<p>Para o diretor do Departamento de Doenças Transmissíveis do ministério, Francisco Edilson, os resultados demonstram a importância da atuação conjunta e da continuidade das estratégias, especialmente nas regiões mais afetadas.</p>\n\n<blockquote>\n<p>“Os resultados mostram um avanço importante na redução dos casos, mas não podemos baixar a guarda. A interrupção das ações pode favorecer o retorno da transmissão e comprometer todo o trabalho realizado até aqui”, afirmou.</p>\n</blockquote>",
+   "imagem": "dados/imagens/brasil-deve-registrar-menor-numero-de-casos-de-malaria-em-48-anos.jpeg",
+   "autor": "Luciano Nascimento - Repórter da Agência Brasil",
+   "data_iso": "2026-12-19T16:51:00-03:00",
+   "editoria": "Saúde",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-deve-registrar-menor-numero-de-casos-de-malaria-em-48-anos",
+   "tags": [
+    "Malária",
+    "Ministério da Saúde",
+    "Tafenoquina"
+   ]
+  },
+  {
+   "id": "gabriel-medina-conquista-tetracampeonato-mundial-de-surfe-no-havai",
+   "titulo": "Gabriel Medina conquista tetracampeonato mundial de surfe no Havaí",
+   "resumo": "Pela nona vez nas últimas 12 temporadas, o Brasil está no topo do surfe mundial. Na tarde deste sábado (19), Gabriel Medina garantiu matematicamente o quarto título mundial da carreira no Havaí, nos Estados Unidos. O brasileiro derrotou o...",
+   "corpo_html": "<p>Pela nona vez nas últimas 12 temporadas, o Brasil está no topo do surfe mundial. <strong>Na tarde deste sábado (19), Gabriel Medina garantiu matematicamente o quarto título mundial da carreira no Havaí, nos Estados Unidos</strong>.</p>\n\n<p>O brasileiro derrotou o australiano Ethan Ewing, pelas quartas de final da etapa de <em>Pipeline</em>, e <strong>se tornou o terceiro surfista com mais títulos da história</strong>. Acima dele estão Mark Richards, com cinco, e Kelly Slater, com 11.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-10/surfe-medina-e-vice-campeao-em-peniche-e-sobe-para-4o-no-ranking\" target=\"_blank\" rel=\"noopener nofollow\">Surfe: Medina é vice-campeão em Peniche e sobe para 4º no ranking.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-11/medina-vence-etapa-nas-filipinas-e-assume-vice-lideranca-da-wsl\" target=\"_blank\" rel=\"noopener nofollow\">Medina vence etapa nas Filipinas e assume vice-liderança da WSL.</a></li></ul>Medina foi o primeiro brasileiro a vencer o Circuito Mundial de Surfe, em 2014, e foi campeão também em 2018, 2021 e 2026. Depois dele, Adriano de Souza, Ítalo Ferreira, Filipe Toledo e Yago Dora também conquistaram o troféu. </p>\n\nFinais no Havaí\n\n<p>O dia das finais no Havaí, programado para encerrar a etapa e a temporada, começou logo com a bateria de Medina, que sabia que uma vitória garantiria o título.</p>\n\n<p>Contra Ewing, Medina conseguiu uma nota 7,83 logo em sua primeira onda. No entanto, num mar que não estava nas melhores condições, achar uma boa onda se mostrou uma tarefa difícil.</p>\n\n<p>Ewing conseguiu a melhor nota da bateria (9,00), mas cada surfista só pontuou em três ondas, com Medina mantendo a liderança praticamente desde o começo, com vantagem de 12,50 contra 10,27, que acabou sendo a margem final. Ewing chegou ao minuto final precisando de 3,50 para vencer a bateria, pegou uma onda, mas não conseguiu a pontuação necessária.</p>",
+   "imagem": "dados/imagens/gabriel-medina-conquista-tetracampeonato-mundial-de-surfe-no-havai.jpg",
+   "autor": "Igor Santos - repórter da EBC",
+   "data_iso": "2026-12-19T16:49:00-03:00",
+   "editoria": "Esporte",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/gabriel-medina-conquista-tetracampeonato-mundial-de-surfe-no-havai",
+   "tags": [
+    "Esportes",
+    "Gabriel Medina",
+    "Surfe",
+    "campeonato mundial de surfe",
+    "Havaí"
+   ]
+  },
+  {
+   "id": "eua-impoem-novas-sancoes-a-setores-financeiro-industrial-e-energetico-de-cuba",
+   "titulo": "EUA impõem novas sanções a setores financeiro, industrial e energético de Cuba",
+   "resumo": "O secretário de Estado dos Estados Unidos, Marco Rubio, anunciou nesta sexta-feira (18) uma nova rodada de sanções contra Cuba, direcionada a cinco pessoas e 11 entidades ligadas aos setores financeiro, industrial e energético do país. Em...",
+   "corpo_html": "O secretário de Estado dos Estados Unidos, Marco Rubio, anunciou nesta sexta-feira (18) uma nova rodada de sanções contra Cuba, direcionada a cinco pessoas e 11 entidades ligadas aos setores financeiro, industrial e energético do país. Em publicação na rede social X, Rubio acusou novamente sem provas o governo cubano de utilizar empresas estatais e […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/19/eua-impoem-novas-sancoes-a-setores-financeiro-industrial-e-energetico-de-cuba/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Renato Santana",
+   "data_iso": "2026-12-19T19:05:07+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/19/eua-impoem-novas-sancoes-a-setores-financeiro-industrial-e-energetico-de-cuba/",
+   "tags": [
+    "Internacional",
+    "comércio internacional",
+    "controle financeiro",
+    "cooperação internacional",
+    "crise cubana",
+    "crise política"
+   ]
+  },
   {
    "id": "putin-no-g20-qual-o-peso-da-participacao-russa-no-cenario-diplomatico-entre-moscou-e-ocide",
    "titulo": "Putin no G20: qual o peso da participação russa no cenário diplomático entre Moscou e Ocidente?",
@@ -62,7 +214,7 @@ window.GM_DADOS = {
    "id": "stf-condena-ex-assessor-de-moraes-11-anos-de-prisao",
    "titulo": "STF condena ex-assessor de Moraes a 11 anos de prisão",
    "resumo": "A Primeira Turma do Supremo Tribunal Federal (STF) decidiu condenar Eduardo Tagliaferro, ex-assessor do Tribunal Superior Eleitoral (TSE), a 11 anos e 4 meses de prisão, no processo que apura o vazamento de informações judiciais sigilosas....",
-   "corpo_html": "<p>A Primeira Turma do Supremo Tribunal Federal (STF) decidiu condenar Eduardo Tagliaferro, ex-assessor do Tribunal Superior Eleitoral (TSE), a 11 anos e 4 meses de prisão, no processo que apura o vazamento de informações judiciais sigilosas.</p>\n\n<p><strong>O ex-assessor foi condenado por quatro crimes: violação de sigilo funcional, coação no curso do processo, obstrução de investigações sobre organização criminosa e tentativa de abolição do Estado Democrático de Direito.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-revoga-prisao-de-ex-chefe-da-policia-civil-do-rio\" target=\"_blank\" rel=\"noopener nofollow\">Moraes revoga prisão de ex-chefe da Polícia Civil do Rio.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dosimetria-ja-reduziu-penas-de-107-condenados-por-atos-golpistas\" target=\"_blank\" rel=\"noopener nofollow\">Dosimetria já reduziu penas de 107 condenados por atos golpistas.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-voltara-ao-caso-brumadinho-no-dia-em-que-o-desatre-fara-8-anos\" target=\"_blank\" rel=\"noopener nofollow\">STF voltará ao caso Brumadinho no dia em que o desastre fará 8 anos.</a></li></ul>Tagliaferro foi chefe da Assessoria Especial de Enfrentamento à Desinformação do TSE durante as eleições de 2022, quando o ministro Alexandre de Moraes, integrante da Primeira Turma, presidiu a Corte Eleitoral.</p>\n\n<p>No ano passado, o ex-servidor foi denunciado pela Procuradoria-Geral da República (PGR) por ter vazado para a imprensa, entre 2023 e 2024, informações sigilosas às quais tinha acesso em razão do cargo. Entre os dados divulgados estavam conversas privadas entre funcionários dos gabinetes de Moraes no STF e no TSE.</p>\n\n<p>Na época, o caso gerou questionamentos sobre a legalidade de decisões tomadas por Moraes em inquéritos que apuravam ataques de uma milícia digital contra o STF. O gabinete do ministro negou qualquer irregularidade, e ele recebeu o apoio dos demais integrantes da Corte.</p>\n\n<p>Após ser identificado como fonte das reportagens, Tagliaferro foi para a Itália, país do qual é cidadão. Desde a apresentação da denúncia pela PGR, o governo brasileiro solicita a extradição do acusado. Até o momento, porém, a Justiça italiana não autorizou o procedimento.</p>\n\n<p><strong>No voto pela condenação do ex-assessor, Moraes destacou que, mesmo fora do país, Tagliaferro voltou a ameaçar divulgar outras informações sigilosas sobre a atuação de magistrados, o que representaria uma “grave ameaça” ao livre exercício da atividade judicial.</strong></p>\n\n<blockquote>\n<p>“A liberdade de expressão constitui garantia fundamental indispensável ao regime democrático. Todavia, não protege a utilização de ameaças dirigidas a autoridades públicas nem autoriza a instrumentalização de informações sigilosas para constranger a atuação jurisdicional e investigativa do Estado”, escreveu o ministro.</p>\n</blockquote>\n\n<p>O voto de Moraes foi acompanhado integralmente pelos ministros Flávio Dino e Cristiano Zanin. A ministra Cármen Lúcia divergiu apenas em relação ao crime de violação de sigilo funcional.</p>\n\n<p>A ministra observou que, segundo o Código Penal, a punição por esse crime fica afastada quando o ato também configura outro delito com pena mais grave. Ela ficou vencida nesse ponto.</p>\n\n<p><strong>Em entrevistas e nas redes sociais, Tagliaferro sustenta que é perseguido por Moraes por possuir provas de irregularidades na condução de processos sob a relatoria do ministro. O ex-assessor se recusou a apresentar defesa no processo e acabou sendo representado pela Defensoria Pública da União (DPU).</strong></p>",
+   "corpo_html": "<p>A Primeira Turma do Supremo Tribunal Federal (STF) decidiu condenar Eduardo Tagliaferro, ex-assessor do Tribunal Superior Eleitoral (TSE), a 11 anos e 4 meses de prisão, no processo que apura o vazamento de informações judiciais sigilosas.</p>\n\n<p><strong>O ex-assessor foi condenado por quatro crimes: violação de sigilo funcional, coação no curso do processo, obstrução de investigações sobre organização criminosa e tentativa de abolição do Estado Democrático de Direito.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-revoga-prisao-de-ex-chefe-da-policia-civil-do-rio\" target=\"_blank\" rel=\"noopener nofollow\">Moraes revoga prisão de ex-chefe da Polícia Civil do Rio.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dosimetria-ja-reduziu-penas-de-107-condenados-por-atos-golpistas\" target=\"_blank\" rel=\"noopener nofollow\">Dosimetria já reduziu penas de 107 condenados por atos golpistas.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-voltara-ao-caso-brumadinho-no-dia-em-que-o-desatre-fara-8-anos\" target=\"_blank\" rel=\"noopener nofollow\">STF fará audiência para discutir reparação a vítimas de Brumadinho.</a></li></ul>Tagliaferro foi chefe da Assessoria Especial de Enfrentamento à Desinformação do TSE durante as eleições de 2022, quando o ministro Alexandre de Moraes, integrante da Primeira Turma, presidiu a Corte Eleitoral.</p>\n\n<p>No ano passado, o ex-servidor foi denunciado pela Procuradoria-Geral da República (PGR) por ter vazado para a imprensa, entre 2023 e 2024, informações sigilosas às quais tinha acesso em razão do cargo. Entre os dados divulgados estavam conversas privadas entre funcionários dos gabinetes de Moraes no STF e no TSE.</p>\n\n<p>Na época, o caso gerou questionamentos sobre a legalidade de decisões tomadas por Moraes em inquéritos que apuravam ataques de uma milícia digital contra o STF. O gabinete do ministro negou qualquer irregularidade, e ele recebeu o apoio dos demais integrantes da Corte.</p>\n\n<p>Após ser identificado como fonte das reportagens, Tagliaferro foi para a Itália, país do qual é cidadão. Desde a apresentação da denúncia pela PGR, o governo brasileiro solicita a extradição do acusado. Até o momento, porém, a Justiça italiana não autorizou o procedimento.</p>\n\n<p><strong>No voto pela condenação do ex-assessor, Moraes destacou que, mesmo fora do país, Tagliaferro voltou a ameaçar divulgar outras informações sigilosas sobre a atuação de magistrados, o que representaria uma “grave ameaça” ao livre exercício da atividade judicial.</strong></p>\n\n<blockquote>\n<p>“A liberdade de expressão constitui garantia fundamental indispensável ao regime democrático. Todavia, não protege a utilização de ameaças dirigidas a autoridades públicas nem autoriza a instrumentalização de informações sigilosas para constranger a atuação jurisdicional e investigativa do Estado”, escreveu o ministro.</p>\n</blockquote>\n\n<p>O voto de Moraes foi acompanhado integralmente pelos ministros Flávio Dino e Cristiano Zanin. A ministra Cármen Lúcia divergiu apenas em relação ao crime de violação de sigilo funcional.</p>\n\n<p>A ministra observou que, segundo o Código Penal, a punição por esse crime fica afastada quando o ato também configura outro delito com pena mais grave. Ela ficou vencida nesse ponto.</p>\n\n<p><strong>Em entrevistas e nas redes sociais, Tagliaferro sustenta que é perseguido por Moraes por possuir provas de irregularidades na condução de processos sob a relatoria do ministro. O ex-assessor se recusou a apresentar defesa no processo e acabou sendo representado pela Defensoria Pública da União (DPU).</strong></p>",
    "imagem": "dados/imagens/stf-condena-ex-assessor-de-moraes-11-anos-de-prisao.jpg",
    "autor": "Luciano Nascimento - Repórter da Agência Brasil",
    "data_iso": "2026-12-19T14:51:00-03:00",
@@ -100,7 +252,7 @@ window.GM_DADOS = {
    "id": "moraes-revoga-prisao-de-ex-chefe-da-policia-civil-do-rio",
    "titulo": "Moraes revoga prisão de ex-chefe da Polícia Civil do Rio",
    "resumo": "O delegado Marcos Vinicius Amim, ex-secretário de Polícia Civil do Rio de Janeiro, teve a prisão revogada por decisão do ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF). Ele deixou a Cadeia Pública Constantino Cokotós, em...",
-   "corpo_html": "<p>O delegado Marcos Vinicius Amim, ex-secretário de Polícia Civil do Rio de Janeiro, teve a prisão revogada por decisão do ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF). Ele deixou a Cadeia Pública Constantino Cokotós, em Niterói, na Região Metropolitana do Rio, neste sábado (19) pela manhã.</p>\n\n<p>O alvará de soltura foi expedido na sexta-feira (18), convertendo a prisão preventiva em liberdade provisória com medidas cautelares, como o uso de tornozeleira eletrônica.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-voltara-ao-caso-brumadinho-no-dia-em-que-o-desatre-fara-8-anos\" target=\"_blank\" rel=\"noopener nofollow\">STF voltará ao caso Brumadinho no dia em que o desastre fará 8 anos.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dosimetria-ja-reduziu-penas-de-107-condenados-por-atos-golpistas\" target=\"_blank\" rel=\"noopener nofollow\">Dosimetria já reduziu penas de 107 condenados por atos golpistas.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027\" target=\"_blank\" rel=\"noopener nofollow\">STF mantém início da reforma tributária em janeiro de 2027.</a></li></ul><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-07/ex-prefeito-e-ex-secretario-de-policia-civil-sao-alvos-da-pf-no-rio\" target=\"_blank\" rel=\"noopener nofollow\">Amim estava com a prisão preventiva decretada desde 15 de outubro de 2026, na 8ª fase da Operação Unha e Carne</a>, deflagrada pela Polícia Federal contra o envolvimento de agentes públicos e políticos com uma organização criminosa que usava uma rede de postos de combustíveis na Região Metropolitana do Rio para lavar dinheiro.</p>\n\n<p>As investigações apontam que o grupo é suspeito de movimentar mais de R$ 7,6 bilhões em seis anos, e o delegado Marcos Amim teria usado o cargo para oferecer proteção institucional.</p>",
+   "corpo_html": "<p>O delegado Marcos Vinicius Amim, ex-secretário de Polícia Civil do Rio de Janeiro, teve a prisão revogada por decisão do ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF). Ele deixou a Cadeia Pública Constantino Cokotós, em Niterói, na Região Metropolitana do Rio, neste sábado (19) pela manhã.</p>\n\n<p>O alvará de soltura foi expedido na sexta-feira (18), convertendo a prisão preventiva em liberdade provisória com medidas cautelares, como o uso de tornozeleira eletrônica.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-voltara-ao-caso-brumadinho-no-dia-em-que-o-desatre-fara-8-anos\" target=\"_blank\" rel=\"noopener nofollow\">STF fará audiência para discutir reparação a vítimas de Brumadinho.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dosimetria-ja-reduziu-penas-de-107-condenados-por-atos-golpistas\" target=\"_blank\" rel=\"noopener nofollow\">Dosimetria já reduziu penas de 107 condenados por atos golpistas.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027\" target=\"_blank\" rel=\"noopener nofollow\">STF mantém início da reforma tributária em janeiro de 2027.</a></li></ul><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-07/ex-prefeito-e-ex-secretario-de-policia-civil-sao-alvos-da-pf-no-rio\" target=\"_blank\" rel=\"noopener nofollow\">Amim estava com a prisão preventiva decretada desde 15 de outubro de 2026, na 8ª fase da Operação Unha e Carne</a>, deflagrada pela Polícia Federal contra o envolvimento de agentes públicos e políticos com uma organização criminosa que usava uma rede de postos de combustíveis na Região Metropolitana do Rio para lavar dinheiro.</p>\n\n<p>As investigações apontam que o grupo é suspeito de movimentar mais de R$ 7,6 bilhões em seis anos, e o delegado Marcos Amim teria usado o cargo para oferecer proteção institucional.</p>",
    "imagem": "dados/imagens/moraes-revoga-prisao-de-ex-chefe-da-policia-civil-do-rio.jpg",
    "autor": "Douglas Corrêa - Repórter da Agência Brasil",
    "data_iso": "2026-12-19T14:08:00-03:00",
@@ -137,7 +289,7 @@ window.GM_DADOS = {
    "id": "dosimetria-ja-reduziu-penas-de-107-condenados-por-atos-golpistas",
    "titulo": "Dosimetria já reduziu penas de 107 condenados por atos golpistas",
    "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), despachou neste sábado (19) a revisão das penas de mais 40 condenados pelos atos golpistas de 8 de janeiro de 2023, quando apoiadores do ex-presidente Jair Bolsonaro...",
-   "corpo_html": "<p>O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), despachou neste sábado (19) a revisão das penas de mais 40 condenados pelos atos golpistas de 8 de janeiro de 2023, quando apoiadores do ex-presidente Jair Bolsonaro invadiram e depredaram as sedes dos Três Poderes, em Brasília. </p>\n\n<p>Somados aos 30 processos despachados na sexta-feira (18) e aos 37 na quinta-feira (17), <strong>chegam a 107 as penas revisadas para baixo por Moraes</strong>. A análise é feita com prioridade para condenados presos e aqueles com as menores penas, informou o gabinete do ministro. <a href=\"https://noticias.stf.jus.br/postsnoticias/8-de-janeiro-confira-o-recalculo-das-penas-dos-condenados/\" target=\"_blank\" rel=\"noopener nofollow\">Todas as decisões podem ser encontradas no portal do STF</a>.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/ao-validar-lei-da-dosimetria-stf-abre-caminho-para-reducoes-de-pena\" target=\"_blank\" rel=\"noopener nofollow\">Ao validar Lei da Dosimetria, STF abre caminho para reduções de pena .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-voltara-ao-caso-brumadinho-no-dia-em-que-o-desatre-fara-8-anos\" target=\"_blank\" rel=\"noopener nofollow\">STF voltará ao caso Brumadinho no dia em que o desastre fará 8 anos.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027\" target=\"_blank\" rel=\"noopener nofollow\">STF mantém início da reforma tributária em janeiro de 2027.</a></li></ul>Uma das beneficiadas foi Débora Rodrigues dos Santos, conhecida como \"Débora do Batom\", por ter usado o acessório para pichar a estátua da Justiça, em frente ao STF, com os dizeres \"Perdeu, mané!\". Ela teve a pena reduzida de 14 anos para 9 anos e 6 meses de reclusão. </p>\n\nPunições mais brandas\n\n<p>O novo cálculo tem por base os critérios definidos no julgamento que validou a Lei da Dosimetria. <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/ao-validar-lei-da-dosimetria-stf-abre-caminho-para-reducoes-de-pena\" target=\"_blank\" rel=\"noopener nofollow\">A análise foi encerrada na terça-feira (15) pelo plenário do STF</a>. Prevaleceu o voto do relator, o próprio Moraes, que validou parcialmente os novos critérios relativos aos crimes contra o Estado Democrático de Direito. </p>\n\n<p><strong>Pelas novas regras, quando mais de um crime tiver sido cometido a partir de um mesmo ato, prevalece apenas a pena do crime mais grave, sem a necessidade de se somar as penas de cada crime, entre outras mudanças</strong>. </p>\n\n<p>Isso permite aglutinar os crimes de tentativa de abolir o Estado Democrático de Direito e o de golpe de Estado, se tiverem sido praticados em um mesmo contexto. </p>\n\n<p><strong>Outra mudança diz respeito aos crimes cometidos no contexto de multidão:</strong> pela decisão do plenário, fica aberta a possibilidade de que, nesses casos, haja atenuante e uma consequente redução de pena. A hipótese, contudo, deve ser analisada caso a caso. </p>\n\n<p>A legislação também alterou os critérios para a progressão de regime de todos os presos. Uma das principais mudanças foi a retirada dos crimes contra o Estado Democrático de Direito do rol de delitos praticados mediante violência e grave ameaça, o que reduziu de um quarto para um sexto o tempo mínimo de cumprimento de pena para a concessão do benefício. </p>\n\n<p><strong>A decisão do plenário do STF tem o potencial de beneficiar diretamente 454 condenados pelos atos golpistas de 8 de janeiro, além dos condenados pela trama golpista que tentou manter Bolsonaro no poder</strong>. </p>\n\n<p>Para que a nova legislação tenha efeito, porém, é preciso que cada condenado apresente recurso ao juiz responsável por supervisionar sua execução penal. No caso do 8 de janeiro e da trama golpista, esse magistrado é o próprio Alexandre de Moraes. </p><!-- scald=315063:cheio_8colunas -->\n            \n        \n    <!-- END scald=315063 -->\nGolpistas invadiram prédios públicos na praça dos Três Poderes em 8 de janeiro de 2023 - <strong>Joedson Alves/Agencia Brasil</strong><!--END copyright=315063-->\n\nJair Bolsonaro\n\n<p>A defesa do ex-presidente Jair Bolsonaro também pediu a Moraes o recálculo da pena pela qual ele foi condenado por liderar a trama golpista. <strong>Os advogados pediram a redução dos 27 anos e 3 meses de prisão para 22 anos, 1 mês e 10 dias</strong>. </p>\n\n<p>No momento, Bolsonaro cumpre a pena em casa, por razões médico-humanitárias. <strong>Caso a punição seja reduzida, ele pode ser beneficiado com a progressão de regime antes de atingir os quatro anos de reclusão</strong>. </p>\n\n<p>Em nota, o STF lembrou que o novo entendimento não abre brecha para concessão futura de anistia, perdão ou clemência pelos crimes contra o Estado Democrático de Direito, por isso ser proibido pela Constituição. </p>",
+   "corpo_html": "<p>O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), despachou neste sábado (19) a revisão das penas de mais 40 condenados pelos atos golpistas de 8 de janeiro de 2023, quando apoiadores do ex-presidente Jair Bolsonaro invadiram e depredaram as sedes dos Três Poderes, em Brasília. </p>\n\n<p>Somados aos 30 processos despachados na sexta-feira (18) e aos 37 na quinta-feira (17), <strong>chegam a 107 as penas revisadas para baixo por Moraes</strong>. A análise é feita com prioridade para condenados presos e aqueles com as menores penas, informou o gabinete do ministro. <a href=\"https://noticias.stf.jus.br/postsnoticias/8-de-janeiro-confira-o-recalculo-das-penas-dos-condenados/\" target=\"_blank\" rel=\"noopener nofollow\">Todas as decisões podem ser encontradas no portal do STF</a>.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/ao-validar-lei-da-dosimetria-stf-abre-caminho-para-reducoes-de-pena\" target=\"_blank\" rel=\"noopener nofollow\">Ao validar Lei da Dosimetria, STF abre caminho para reduções de pena .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-voltara-ao-caso-brumadinho-no-dia-em-que-o-desatre-fara-8-anos\" target=\"_blank\" rel=\"noopener nofollow\">STF fará audiência para discutir reparação a vítimas de Brumadinho.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027\" target=\"_blank\" rel=\"noopener nofollow\">STF mantém início da reforma tributária em janeiro de 2027.</a></li></ul>Uma das beneficiadas foi Débora Rodrigues dos Santos, conhecida como \"Débora do Batom\", por ter usado o acessório para pichar a estátua da Justiça, em frente ao STF, com os dizeres \"Perdeu, mané!\". Ela teve a pena reduzida de 14 anos para 9 anos e 6 meses de reclusão. </p>\n\nPunições mais brandas\n\n<p>O novo cálculo tem por base os critérios definidos no julgamento que validou a Lei da Dosimetria. <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/ao-validar-lei-da-dosimetria-stf-abre-caminho-para-reducoes-de-pena\" target=\"_blank\" rel=\"noopener nofollow\">A análise foi encerrada na terça-feira (15) pelo plenário do STF</a>. Prevaleceu o voto do relator, o próprio Moraes, que validou parcialmente os novos critérios relativos aos crimes contra o Estado Democrático de Direito. </p>\n\n<p><strong>Pelas novas regras, quando mais de um crime tiver sido cometido a partir de um mesmo ato, prevalece apenas a pena do crime mais grave, sem a necessidade de se somar as penas de cada crime, entre outras mudanças</strong>. </p>\n\n<p>Isso permite aglutinar os crimes de tentativa de abolir o Estado Democrático de Direito e o de golpe de Estado, se tiverem sido praticados em um mesmo contexto. </p>\n\n<p><strong>Outra mudança diz respeito aos crimes cometidos no contexto de multidão:</strong> pela decisão do plenário, fica aberta a possibilidade de que, nesses casos, haja atenuante e uma consequente redução de pena. A hipótese, contudo, deve ser analisada caso a caso. </p>\n\n<p>A legislação também alterou os critérios para a progressão de regime de todos os presos. Uma das principais mudanças foi a retirada dos crimes contra o Estado Democrático de Direito do rol de delitos praticados mediante violência e grave ameaça, o que reduziu de um quarto para um sexto o tempo mínimo de cumprimento de pena para a concessão do benefício. </p>\n\n<p><strong>A decisão do plenário do STF tem o potencial de beneficiar diretamente 454 condenados pelos atos golpistas de 8 de janeiro, além dos condenados pela trama golpista que tentou manter Bolsonaro no poder</strong>. </p>\n\n<p>Para que a nova legislação tenha efeito, porém, é preciso que cada condenado apresente recurso ao juiz responsável por supervisionar sua execução penal. No caso do 8 de janeiro e da trama golpista, esse magistrado é o próprio Alexandre de Moraes. </p><!-- scald=315063:cheio_8colunas -->\n            \n        \n    <!-- END scald=315063 -->\nGolpistas invadiram prédios públicos na praça dos Três Poderes em 8 de janeiro de 2023 - <strong>Joedson Alves/Agencia Brasil</strong><!--END copyright=315063-->\n\nJair Bolsonaro\n\n<p>A defesa do ex-presidente Jair Bolsonaro também pediu a Moraes o recálculo da pena pela qual ele foi condenado por liderar a trama golpista. <strong>Os advogados pediram a redução dos 27 anos e 3 meses de prisão para 22 anos, 1 mês e 10 dias</strong>. </p>\n\n<p>No momento, Bolsonaro cumpre a pena em casa, por razões médico-humanitárias. <strong>Caso a punição seja reduzida, ele pode ser beneficiado com a progressão de regime antes de atingir os quatro anos de reclusão</strong>. </p>\n\n<p>Em nota, o STF lembrou que o novo entendimento não abre brecha para concessão futura de anistia, perdão ou clemência pelos crimes contra o Estado Democrático de Direito, por isso ser proibido pela Constituição. </p>",
    "imagem": "dados/imagens/dosimetria-ja-reduziu-penas-de-107-condenados-por-atos-golpistas.jpg",
    "autor": "Felipe Pontes - repórter da Agência Brasil",
    "data_iso": "2026-12-19T13:35:00-03:00",
@@ -155,7 +307,7 @@ window.GM_DADOS = {
   },
   {
    "id": "stf-voltara-ao-caso-brumadinho-no-dia-em-que-o-desatre-fara-8-anos",
-   "titulo": "STF voltará ao caso Brumadinho no dia em que o desastre fará 8 anos",
+   "titulo": "STF fará audiência para discutir reparação a vítimas de Brumadinho",
    "resumo": "O ministro Gilmar Mendes, do Supremo Tribunal Federal (STF), marcou uma audiência sobre a reparação às vítimas do rompimento de barragens de rejeitos da Vale, em Brumadinho (MG), para 25 de janeiro, quando o crime ambiental completa oito...",
    "corpo_html": "<p>O ministro Gilmar Mendes, do Supremo Tribunal Federal (STF), marcou uma audiência sobre a reparação às vítimas do rompimento de barragens de rejeitos da Vale, em Brumadinho (MG), para 25 de janeiro, quando o crime ambiental completa oito anos.</p>\n\n<p>Um dos maiores desastres ambientais do país, o colapso das barragens do Córrego do Feijão é também considerado o maior acidente de trabalho já registrado no Brasil. <strong>De acordo com os números oficiais, 272 pessoas morreram, incluindo dois bebês e duas grávidas</strong>.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-04/brumadinho-stj-autoriza-retomada-de-acao-contra-ex-presidente-da-vale\" target=\"_blank\" rel=\"noopener nofollow\">Brumadinho: STJ autoriza retomada de ação contra ex-presidente da Vale.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-07/relatorio-anual-de-barragens-indica-213-estruturas-em-situacao-critica\" target=\"_blank\" rel=\"noopener nofollow\">Relatório anual de barragens indica 213 estruturas em situação crítica.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/saude-de-atingidos-por-crime-da-samarco-sera-monitorada-por-15-anos\" target=\"_blank\" rel=\"noopener nofollow\">Saúde de atingidos por crime da Samarco será monitorada por 15 anos.</a></li></ul>Cerca de 12 milhões de metros cúbicos de rejeitos de mineração foram despejados, destruindo bairros inteiros de Brumadinho e escoando pelo Rio Paraopeba. O rastro de destruição ambiental atingiu ao menos 20 municípios mineiros.</p>\n\n<blockquote>\n<p>“Por trás desses números, há famílias que perderam pais, filhos e companheiros, trabalhadores que viram desaparecer seus meios de subsistência e comunidades rurais, ribeirinhas e tradicionais cuja relação com o território foi profundamente alterada”, lembrou Gilmar Mendes.</p>\n</blockquote>\n\nAuxílio emergencial\n\n<p>O ministro é relator de uma ação de descumprimento de preceito fundamental (ADPF) sobre a tragédia. Nesse processo, <strong>o Instituto Brasileiro de Mineração (Ibram) questiona decisões da Justiça de Minas Gerais que obrigaram a mineradora Vale a manter pagamentos mensais a 160 mil atingidos pela tragédia</strong>.</p>\n\n<p>O Ibram pediu que os pagamentos fossem interrompidos por uma decisão liminar, provisória. O ministro, contudo, disse ser preciso cautela ao julgar o assunto, uma vez que os recursos são voltados ao próprio sustento dos atingidos.</p>\n\n<p>“Em meu sentir, a natureza alimentar da verba paga mensalmente pela Vale recomenda que qualquer alteração no regime dos pagamentos seja precedida de transição planejada e comunicada com antecedência razoável, a fim de que seus beneficiários possam organizar a própria vida e, se for o caso, buscar alternativas de subsistência”, escreveu o relator.</p>\n\nControvérsia\n\n<p>Em 2025, o TJMG respaldou decisão de primeira instância que mandou a Vale manter o pagamento de auxílio emergencial aos atingidos mesmo após o esgotamento dos recursos previstos em um acordo de reparação de danos homologado em 2021.</p>\n\n<p>Pelo chamado acordo de reparação integral, a Vale depositou judicialmente R$ 4,4 bilhões para financiar um programa de transferência de renda aos atingidos.</p>\n\n<p>O objetivo era proporcionar, enquanto durassem os recursos, uma renda mensal para a população que ficou sem sustento diante do impacto da tragédia sobre a atividade econômica da região.</p>\n\n<p><strong>Quando os recursos acabaram, porém, a Justiça mineira entendeu que os reflexos negativos do desastre “continuavam se materializando ao longo do tempo”</strong>.</p>\n\n<p>Por isso, o tribunal ordenou que a Vale continuasse a pagar o auxílio “até que a população atingida alcance condições equivalentes às precedentes ao rompimento”.</p>\n\n<p>A Vale recorreu ao Superior Tribunal de Justiça (STJ), alegando que a decisão judicial mineira viola o acordo homologado, e que a empresa teria esgotado sua responsabilidade de manter pagamentos mensais aos atingidos quando fez o depósito integral da quantia acordada.</p>\n\n<p>O STJ chegou a dar razão à empresa, mas uma decisão do presidente do STF, ministro Edson Fachin, tomada em novembro, suspendeu a liminar favorável à Vale. A suspensão segue válida até que o Supremo resolva a controvérsia. </p>\n\n<p>Por meio de seus representantes, <strong>os atingidos afirmam também que o auxílio precisa continuar a ser pago porque muitos ainda não conseguiram na Justiça o direito à indenização individual pelos danos materiais causados</strong>.</p>\n\n<p>“Está em jogo o direito das vítimas à reparação integral e à manutenção do padrão socioeconômico anterior à tragédia, que, inegavelmente, ainda não foi alcançado, sobretudo em virtude da não conclusão dos processos destinados à indenização dos danos individuais”, escreveu Gilmar ao convocar a audiência.</p>",
    "imagem": "dados/imagens/stf-voltara-ao-caso-brumadinho-no-dia-em-que-o-desatre-fara-8-anos.jpg",
@@ -165,11 +317,11 @@ window.GM_DADOS = {
    "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-voltara-ao-caso-brumadinho-no-dia-em-que-o-desatre-fara-8-anos",
    "tags": [
-    "brumadinho",
+    "Brumadinho",
     "Vale",
     "Minas Gerais",
     "stf",
-    "barragem",
+    "Barragem",
     "mineração"
    ]
   },
@@ -658,26 +810,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "presidente-colombiano-e-subordinado-aos-eua-de-donald-trump-afirma-analista-internacional",
-   "titulo": "Presidente colombiano é ‘subordinado aos EUA de Donald Trump’, afirma analista internacional",
-   "resumo": "O presidente da Colômbia, Abelardo de La Espriella, rompeu oficialmente as relações diplomáticas com Cuba e Nicarágua e deu um prazo de 24 horas para que os diplomatas dos dois países deixassem o território colombiano. Ao justificar a...",
-   "corpo_html": "O presidente da Colômbia, Abelardo de La Espriella, rompeu oficialmente as relações diplomáticas com Cuba e Nicarágua e deu um prazo de 24 horas para que os diplomatas dos dois países deixassem o território colombiano. Ao justificar a decisão, o presidente de extrema-direita afirmou que ambas as nações são governadas por regimes que descreveu como […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/18/presidente-colombiano-e-subordinado-aos-eua-de-donald-trump-afirma-analista-internacional/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Larissa Bohrer",
-   "data_iso": "2026-12-19T00:55:58+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/18/presidente-colombiano-e-subordinado-aos-eua-de-donald-trump-afirma-analista-internacional/",
-   "tags": [
-    "Rádio Brasil de Fato",
-    "Abelardo De la Espriella",
-    "alinhamento com Trump",
-    "análise internacional",
-    "audiência em Nova York",
-    "brasil de fato"
-   ]
-  },
-  {
    "id": "ministerio-da-saude-entrega-sp-3-mil-frascos-de-vacina-contra-mpox",
    "titulo": "Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox",
    "resumo": "O Ministério da Saúde entregou nesta sexta-feira (18) três mil frascos da vacina contra a mpox ao estado de São Paulo, que concentra o maior número de casos confirmados no país. Com a aplicação intradérmica, cada frasco permite até cinco...",
@@ -887,25 +1019,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "divida-publica-federal-pode-alcancar-ate-r-115-trilhoes-em-2027",
-   "titulo": "Dívida Pública Federal pode alcançar até R$ 11,5 trilhões em 2027",
-   "resumo": "Atualmente acima de R$ 9,5 trilhões e em nível recorde, a Dívida Pública Federal (DPF) deverá somar entre R$ 10,9 trilhões e R$ 11,5 trilhões ao fim do ano de 2027. Os números foram divulgados nesta sexta-feira (18) pelo Tesouro Nacional,...",
-   "corpo_html": "<p>Atualmente acima de <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/divida-publica-sobe-125-em-outubro-e-chega-r-95-trilhoes\" target=\"_blank\" rel=\"noopener nofollow\">R$ 9,5 trilhões</a> e em nível recorde, a Dívida Pública Federal (DPF) deverá somar entre R$ 10,9 trilhões e R$ 11,5 trilhões ao fim do ano de 2027.</p>\n\n<p>Os números foram divulgados nesta sexta-feira (18) pelo Tesouro Nacional, que apresentou <strong>o Plano Anual de Financiamento (PAF) da dívida pública para 2027</strong>.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-e-centrais-sindicais-criticam-manutencao-da-taxa-selic\" target=\"_blank\" rel=\"noopener nofollow\">Setor produtivo e centrais sindicais criticam manutenção da Taxa Selic.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-mantem-juros-basicos-em-1375-ao-ano-por-segunda-vez-seguida\" target=\"_blank\" rel=\"noopener nofollow\">Copom mantém juros básicos em 13,75% ao ano pela segunda vez seguida.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tesouro-anuncia-primeira-oferta-de-titulos-da-divida-no-mercado-chines\" target=\"_blank\" rel=\"noopener nofollow\">Tesouro anuncia primeira oferta de títulos da dívida no mercado chinês.</a></li></ul>O documento apresenta metas para a dívida pública no próximo ano. Tradicionalmente divulgado no fim de janeiro do ano de referência, o PAF passou a ser divulgado em dezembro do ano anterior.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil </strong>no WhatsApp</a></p>\n\n<p><strong>O novo PAF pretende manter estável a composição da dívida pública, com leve redução do peso dos papéis corrigidos pela Taxa Selic (juros básicos da economia)</strong>.</p>\n\n<p>A opção difere de 2025 e 2026, quando o governo aumentou a participação dos papeis atrelados à Selic e diminuiu a fatia de títulos prefixados (com taxas de juros fixas e definidas antecipadamente). </p>\n\n<p><strong>Para 2026, o Tesouro projeta que a Dívida Pública Federal encerre o ano em R$ 9,896 trilhões</strong>. O plano original deste ano previa que o indicador fechasse dezembro entre R$ 9,3 trilhões e R$ 10,3 trilhões.</p>\n\n<p>O resultado deste ano só será divulgado no fim de janeiro de 2027.</p>\n\nComposição\n\n<p>Segundo o documento, a DPF deverá encerrar o ano que vem com a seguinte composição:</p>\n\n<ul>\n\t<li>Títulos vinculados à Selic: de 47% a 51%, projeção para 2026 está em 51,3%;</li>\n\t<li>Títulos corrigidos pela inflação: de 22% a 26%, projeção para 2026 está em 23,1%;</li>\n\t<li>Títulos prefixados: de 22% a 26%, projeção para 2026 está em 23,1%;</li>\n\t<li>Títulos vinculados ao câmbio: de 3% a 7%, projeção para 2026 está em 3,8%.</li>\n</ul>\n\n<p>Os números não levam em conta as operações de compra e venda de dólares no mercado futuro pelo Banco Central, que interferem no resultado.</p>\n\nEntenda o impacto de cada título\n\n<p>Os títulos corrigidos por taxas flutuantes aumentam o risco da dívida pública, porque a Selic pressiona mais o endividamento do governo quando os juros básicos da economia sobem.</p>\n\n<p>Quando o Banco Central reajusta os juros básicos, a parte da dívida interna corrigida pela Selic aumenta imediatamente.</p>\n\n<p>Em tese, os papéis prefixados trazem mais previsibilidade, porque os juros desses títulos são definidos no momento da emissão e não variam ao longo do tempo.</p>\n\n<p>Dessa forma, o Tesouro sabe exatamente quanto pagará de juros daqui a vários anos, quando os papéis vencerem e os investidores tiverem de ser reembolsados.</p>\n\n<p>No entanto, os títulos prefixados têm taxas mais altas que a Selic e aumentam o custo da dívida pública em momentos de instabilidade econômica.</p>\n\nPrazo\n\n<p>O Plano Anual de Financiamento também abriu uma margem para aumentar ou diminuir o prazo da DPF. O PAF estipulou que ficará entre 3,7 e 4,1 anos no fim de 2027, contra projeção de 3,9 anos para o fim de 2026. O Tesouro divulga as estimativas em anos, não em meses.</p>\n\n<p>Já a parcela da dívida que vence nos próximos 12 meses encerrará 2027 entre 15% e 19%. A previsão para o fim de 2026 está em 20,1%.</p>\n\n<p>Segundo o Tesouro, o governo tem dois mecanismos de segurança para garantir a capacidade de financiamento em caso de crise econômica que impeça o lançamento de títulos no mercado.</p>\n\n<p>Em primeiro lugar, o governo tem reservas internacionais suficientes para pagar os vencimentos da dívida pública externa em 2027, que totalizam R$ 27,6 bilhões. Além disso, o governo tem um colchão de R$ 1,217 trilhão para cobrir 6,6 meses dos vencimentos da dívida pública interna.</p>\n\n<p>Por meio da dívida pública, o Tesouro Nacional emite títulos e pega dinheiro emprestado dos investidores para honrar compromissos.</p>\n\n<p>Em troca, o governo compromete-se a devolver os recursos com alguma correção, que pode seguir a taxa Selic, a inflação, o câmbio ou ser prefixada, definida com antecedência.</p>",
-   "imagem": "dados/imagens/divida-publica-federal-pode-alcancar-ate-r-115-trilhoes-em-2027.jpg",
-   "autor": "Wellton Máximo - Repórter da Agência Brasil",
-   "data_iso": "2026-12-18T16:05:00-03:00",
-   "editoria": "Economia",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/divida-publica-federal-pode-alcancar-ate-r-115-trilhoes-em-2027",
-   "tags": [
-    "Tesouro Nacional",
-    "Dívida Pública Federal",
-    "Plano Anual de Financiamento",
-    "taxa Selic",
-    "Tesouro Selic"
-   ]
-  },
-  {
    "id": "raoni-uma-vida-de-vitorias-sobre-a-selvageria-dos-brasileiros",
    "titulo": "Raoni: uma vida de vitórias sobre a selvageria dos brasileiros",
    "resumo": "Toda a imprensa divulgou, nos últimos dias, que Raoni morreu com 94 anos, mas, segundo a biografia apresentada no site oficial Raoni.com e no livro Memórias do Cacique, lançado em 2025, estimou-se, mais recentemente, que o líder kayapó...",
@@ -996,22 +1109,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "salario-minimo-deve-chegar-r-1743-em-2027",
-   "titulo": "Salário mínimo deve chegar a R$ 1.743 em 2027",
-   "resumo": "O salário mínimo de 2027 deve ficar em R$ 1.743, considerando as regras de reajuste usadas para o piso brasileiro. A projeção leva em conta o Índice Nacional de Preços ao Consumidor (INPC) acumulado de 12 meses até novembro (4,89%),...",
-   "corpo_html": "<p>O salário mínimo de 2027 deve ficar em R$ 1.743, considerando as regras de reajuste usadas para o piso brasileiro.</p>\n\n<p>A projeção leva em conta o Índice Nacional de Preços ao Consumidor (INPC) <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inpc-inflacao-que-corrige-salarios-acumula-489-em-12-meses\" target=\"_blank\" rel=\"noopener nofollow\">acumulado de 12 meses até novembro (4,89%)</a>, divulgado na semana passada pelo Instituto Brasileiro de Geografia e Estatística (IBGE), somado ao índice de crescimento real do Produto Interno Bruto (PIB) de dois anos antes.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-orcamento-para-2027-com-despesas-de-r-75-trilhoes\" target=\"_blank\" rel=\"noopener nofollow\">Congresso aprova orçamento para 2027 com despesas de R$ 7,5 trilhões.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/cmo-aprova-orcamento-de-2027-texto-sera-votado-ainda-hoje-no-plenario\" target=\"_blank\" rel=\"noopener nofollow\">CMO aprova Orçamento de 2027; texto será votado ainda hoje no plenário.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inpc-inflacao-que-corrige-salarios-acumula-489-em-12-meses\" target=\"_blank\" rel=\"noopener nofollow\">INPC: inflação que corrige salários acumula 4,89% em 12 meses.</a></li></ul>Atualmente, o salário mínimo está em R$ 1.621. Se confirmado, o reajuste será de 7,5% ou R$ 122.</p>\n\n<p>Apesar da estimativa técnica, o Ministério do Planejamento e Orçamento ressaltou que o valor ainda não é oficial. A definição do salário mínimo no país ocorre por meio de decreto presidencial, publicado pela Casa Civil da Presidência da República. Por isso, a confirmação do novo valor depende da edição do ato oficial que deve ocorrer na próxima semana. </p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da Agência Brasil no WhatsApp</a></p>",
-   "imagem": "dados/imagens/salario-minimo-deve-chegar-r-1743-em-2027.jpg",
-   "autor": "Agência Brasil",
-   "data_iso": "2026-12-18T12:43:00-03:00",
-   "editoria": "Economia",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/salario-minimo-deve-chegar-r-1743-em-2027",
-   "tags": [
-    "salário mínimo",
-    "salário mínimo 2027"
-   ]
-  },
-  {
    "id": "governo-entrega-2254-moradias-em-dez-cidades-de-oito-estados",
    "titulo": "Governo entrega 2.254 moradias em dez cidades de oito estados",
    "resumo": "O governo federal vai entregar, ao longo desta sexta-feira (18), as chaves de 2.254 novas unidades habitacionais a beneficiários dos programas Minha Casa, Minha Vida e Periferia Viva. A cerimônia principal contará com as participações do...",
@@ -1048,25 +1145,6 @@ window.GM_DADOS = {
     "meio ambiente",
     "política",
     "religião"
-   ]
-  },
-  {
-   "id": "arrecadacao-federal-bate-recorde-de-r-2539-bilhoes-em-novembro",
-   "titulo": "Arrecadação federal bate recorde de R$ 253,9 bilhões em novembro",
-   "resumo": "A arrecadação federal somou R$ 253,923 bilhões em novembro, com crescimento real de 6,84% em relação ao mesmo mês de 2025, descontada a inflação. O resultado é o maior registrado para meses de novembro desde o início da série histórica, em...",
-   "corpo_html": "<p><strong>A arrecadação federal somou R$ 253,923 bilhões em novembro, com crescimento real de 6,84% em relação ao mesmo mês de 2025, descontada a inflação. </strong>O resultado é o maior registrado para meses de novembro desde o início da série histórica, em 1995, segundo dados divulgados nesta sexta-feira (18) pela Receita Federal.</p>\n\n<p><strong>No acumulado de janeiro a novembro, a arrecadação alcançou R$ 2,899 trilhões, alta real de 6,99% na comparação com o mesmo período do ano passado. O resultado também é recorde para os 11 primeiros meses do ano.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/arrecadacao-federal-atinge-r-294-bilhoes-e-bate-recorde-para-outubro\" target=\"_blank\" rel=\"noopener nofollow\">Arrecadação federal atinge R$ 294 bilhões e bate recorde para outubro.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fazenda-trabuco-mantera-chefes-da-receita-federal-e-da-pgfn\" target=\"_blank\" rel=\"noopener nofollow\">Fazenda: Trabuco manterá chefes da Receita Federal e da PGFN.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-10/arrecadacao-federal-cresce-562-em-setembro-e-soma-r-2394-bilhoes\" target=\"_blank\" rel=\"noopener nofollow\">Arrecadação federal cresce 5,62% em setembro e soma R$ 239,4 bilhões.</a></li></ul><strong>As receitas administradas pela Receita Federal somaram R$ 242,634 bilhões em novembro, crescimento real de 7,97%. No acumulado do ano, chegaram a R$ 2,766 trilhões, alta de 6,88%.</strong></p>\n\n<p>O desempenho mensal foi influenciado por R$ 11,605 bilhões em receitas relacionadas a fatores não recorrentes e alterações na legislação tributária. Desse total, R$ 8 bilhões vieram de pagamentos extraordinários de Imposto de Renda da Pessoa Jurídica (IRPJ) e Contribuição Social sobre o Lucro Líquido (CSLL); e R$ 3,605 bilhões da cobrança do imposto de exportação sobre petróleo bruto.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da Agência Brasil no WhatsApp</a></p>\n\nTributos\n\n<p>A arrecadação de IRPJ e CSLL somou R$ 44,058 bilhões, crescimento real de 31,37%, impulsionado por pagamentos extraordinários e pelo aumento dos recolhimentos por estimativa mensal.</p>\n\n<p>A arrecadação do Imposto de Importação e do IPI vinculado às importações alcançou R$ 13,812 bilhões, alta real de 26,99%.</p>\n\n<p>O Imposto de Renda Retido na Fonte sobre rendimentos de capital somou R$ 13,558 bilhões, com crescimento de 18,53%, influenciado pela tributação de aplicações financeiras e dividendos.</p>\n\n<p><strong>A receita previdenciária chegou a R$ 63,090 bilhões em novembro, alta real de 3,14%. O resultado ocorreu em um contexto de crescimento de 6,08% da massa salarial nominal em outubro, na comparação com o mesmo mês de 2025.</strong></p>\n\n<p>Em contrapartida, a arrecadação do Imposto sobre Operações Financeiras (IOF) caiu 5,74%, enquanto a do PIS/Cofins recuou 1,22%.</p>\n\nSetores\n\n<p><strong>A extração de petróleo e gás natural apresentou o maior crescimento absoluto da arrecadação em novembro, alcançando R$ 22,798 bilhões, alta real de 2.631,91% em relação ao mesmo mês de 2025.</strong></p>\n\n<p>No acumulado do ano, a arrecadação do setor chegou a R$ 147,710 bilhões, crescimento real de 621,14%. Já o setor de jogos de azar e apostas recolheu R$ 12,825 bilhões, representando alta de 38,74%.</p>",
-   "imagem": "dados/imagens/arrecadacao-federal-bate-recorde-de-r-2539-bilhoes-em-novembro.jpg",
-   "autor": "Pedro Peduzzi - Repórter da Agência Brasil",
-   "data_iso": "2026-12-18T11:52:00-03:00",
-   "editoria": "Economia",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/arrecadacao-federal-bate-recorde-de-r-2539-bilhoes-em-novembro",
-   "tags": [
-    "Receita Federal",
-    "crescimento real",
-    "IPI",
-    "IRPJ",
-    "CSLL"
    ]
   },
   {
@@ -1142,6 +1220,71 @@ window.GM_DADOS = {
     "Nordeste",
     "Ministério do Meio Ambiente"
    ]
+  },
+  {
+   "id": "1855214",
+   "titulo": "Conselho de Segurança quer mais rigor para punir assassinatos de boinas-azuis",
+   "resumo": "Órgão da ONU debateu desafios para responsabilizar autores de ataques contra forças de paz; relatório do secretário-geral aponta que desde 2013, apenas 127 pessoas foram condenadas pelas mortes de 35 soldados das Nações Unidas.&nbsp;",
+   "corpo_html": "Órgão da ONU debateu desafios para responsabilizar autores de ataques contra forças de paz; relatório do secretário-geral aponta que desde 2013, apenas 127 pessoas foram condenadas pelas mortes de 35 soldados das Nações Unidas.&nbsp;",
+   "imagem": "dados/imagens/1855214.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-18T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855214",
+   "tags": []
+  },
+  {
+   "id": "1855209",
+   "titulo": "RD Congo: Ataques em hospitais fazem ebola se espalhar ainda mais",
+   "resumo": "Atuação de grupos armados gera medo aos moradores e aos profissionais de saúde; pacientes e pessoas com suspeita de infecção fogem em busca de segurança, mas levam consigo a doença, dificultando ações de controle e rastreamento; violência...",
+   "corpo_html": "Atuação de grupos armados gera medo aos moradores e aos profissionais de saúde; pacientes e pessoas com suspeita de infecção fogem em busca de segurança, mas levam consigo a doença, dificultando ações de controle e rastreamento; violência impede congoleses de chegar a unidades de saúde.&nbsp;",
+   "imagem": "dados/imagens/1855209.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-18T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855209",
+   "tags": []
+  },
+  {
+   "id": "1855175",
+   "titulo": "Índia precisa efetivar direitos de pessoas com deficiência, diz relatora da ONU",
+   "resumo": "Recomendações da especialista independente sobre o tema incluem dados confiáveis, autonomia e independência, emprego em áreas como IA e foco em mulheres e meninas; relatora especial da ONU defende ainda o reforço de direitos do grupo.&nbsp;",
+   "corpo_html": "Recomendações da especialista independente sobre o tema incluem dados confiáveis, autonomia e independência, emprego em áreas como IA e foco em mulheres e meninas; relatora especial da ONU defende ainda o reforço de direitos do grupo.&nbsp;",
+   "imagem": "dados/imagens/1855175.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-18T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855175",
+   "tags": []
+  },
+  {
+   "id": "1855163",
+   "titulo": "ONU: Tráfico de drogas ameaça paz na África Ocidental e corrói instituições",
+   "resumo": "Enviado especial das Nações Unidas na região e no Sahel diz que com avanço, as transações deixaram de ser apenas uma questão de trânsito internacional para se tornar uma ameaça direta à estabilidade política, saúde pública e segurança...",
+   "corpo_html": "Enviado especial das Nações Unidas na região e no Sahel diz que com avanço, as transações deixaram de ser apenas uma questão de trânsito internacional para se tornar uma ameaça direta à estabilidade política, saúde pública e segurança regional.&nbsp;",
+   "imagem": "dados/imagens/1855163.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-18T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855163",
+   "tags": []
+  },
+  {
+   "id": "1855204",
+   "titulo": "Em Dia Internacional, ONU diz que migração bem gerida é força para o bem",
+   "resumo": "São 168 milhões de trabalhadores vivendo fora de seus países de origem em movimento que impulsiona desenvolvimento de diversas formas; para secretário-geral, migração traz prosperidade e faz parte de mundo interconectado; remessas impactam...",
+   "corpo_html": "São 168 milhões de trabalhadores vivendo fora de seus países de origem em movimento que impulsiona desenvolvimento de diversas formas; para secretário-geral, migração traz prosperidade e faz parte de mundo interconectado; remessas impactam 1 bilhão de pessoas.",
+   "imagem": "dados/imagens/1855204.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-18T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855204",
+   "tags": []
   },
   {
    "id": "procon-rj-encontra-irregularidades-na-venda-de-bacalhau",
@@ -1596,24 +1739,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "presenca-insatisfatoria-de-agrotoxico-em-vegetais-e-menor-desde-2013",
-   "titulo": "Presença insatisfatória de agrotóxico em vegetais é a menor desde 2013",
-   "resumo": "O índice de alimentos de origem vegetal com níveis insatisfatórios de resíduos de agrotóxicos chegou a 18,6% em 2025, o menor percentual já detectado desde 2013, segundo estudo divulgado na quarta-feira (16) pela Agência Nacional de...",
-   "corpo_html": "<p>O índice de alimentos de origem vegetal com níveis insatisfatórios de resíduos de agrotóxicos chegou a 18,6% em 2025, <strong>o menor percentual já detectado desde 2013</strong>, segundo <a href=\"https://www.gov.br/anvisa/pt-br/assuntos/agrotoxicos/programa-de-analise-de-residuos-em-alimentos/relatorios-do-programa/relatorio-para-ciclo-2025_v4_14-12-26_final-2.pdf/@@display-file/file\" target=\"_blank\" rel=\"noopener nofollow\">estudo</a> divulgado na quarta-feira (16) pela Agência Nacional de Vigilância Sanitária (Anvisa).</p>\n\n<p>O trabalho do Programa de Análise de Resíduos de Agrotóxicos em Alimentos traz os resultados das análises realizadas em 3.213 amostras de 13 alimentos de origem vegetal, que representam 41% do consumo no país. São eles:</p>\n\n<ul>\n\t<li>abacaxi;</li>\n\t<li>amendoim;</li>\n\t<li>batata;</li>\n\t<li>brócolis;</li>\n\t<li>café;</li>\n\t<li>feijão;</li>\n\t<li>laranja;</li>\n\t<li>farinha de mandioca;</li>\n\t<li>maracujá;</li>\n\t<li>morango;</li>\n\t<li>quiabo;</li>\n\t<li>repolho;</li>\n\t<li>farinha de trigo.</li>\n</ul>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-07/sete-dos-dez-agrotoxicos-mais-vendidos-no-brasil-sao-proibidos-na-ue\" target=\"_blank\" rel=\"noopener nofollow\">Sete dos dez agrotóxicos mais vendidos no Brasil são proibidos na UE.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-05/governo-vai-monitorar-presenca-de-agrotoxico-em-bacias-hidrograficas\" target=\"_blank\" rel=\"noopener nofollow\">Governo vai monitorar presença de agrotóxico em bacias hidrográficas.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/brasileiros-estao-gastando-mais-com-alimentacao-e-saude-aponta-ibge\" target=\"_blank\" rel=\"noopener nofollow\">Brasileiros estão gastando mais com alimentação e saúde, aponta IBGE.</a></li></ul><strong>Desse total, pouco mais de a metade (51,3%), ou 1.648 amostras, não teve resíduos de agrotóxicos detectados</strong>. Outras 967 amostras (30,1%) tinham resíduos, mas estavam dentro do limite máximo permitido.</p>\n\n<p>As 598 amostras que apresentaram resultados insatisfatórios representam 18,6% das que foram analisadas.</p>\n\n<p><strong>Entre elas, 387 foram reprovadas por apresentarem resíduos de produtos não permitidos para a cultura</strong>. Outras 112 estavam com a presença de agrotóxico acima do limite admitido e três amostras apresentavam ambos os problemas.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da Agência Brasil no WhatsApp</a></p>\n\nRisco agudo\n\n<p><strong>Nove amostras apresentavam risco agudo para os resíduos de agrotóxicos</strong> <strong>─ eram alimentos que passaram por alta exposição de uma ou mais substâncias</strong>.</p>\n\n<p>Foram quatro amostras de abacaxi, três de morango e duas de laranja que apresentaram resíduos de quatro agrotóxicos distintos acima da dose de referência aguda.</p>\n\n<p>De acordo com nota divulgada pela Anvisa, a análise é uma estimativa de risco potencial, mas não representa casos comprovados de intoxicação, devido à baixa possibilidade de exposição nos níveis considerados.</p>\n\n<p>Seria necessário um indivíduo consumir uma grande quantidade daquele mesmo alimento paras apresentar uma intoxicação imediata.</p>\n\nExposição crônica\n\n<p>A avaliação da exposição crônica utilizou os resultados do monitoramento realizado entre 2017 e 2025, abrangendo 19.275 amostras de 36 alimentos e 340 ingredientes ativos de agrotóxicos pesquisados.</p>\n\n<p>Três agrotóxicos apresentaram maior exposição crônica calculada. Foram eles tolfenpirade, bixafem e fipronil, encontrados principalmente em maçã, tomate e cana-de-açúcar.</p>\n\n<p>Apesar dos resultados, a conclusão foi de que “a exposição dietética aos resíduos dos agrotóxicos pesquisados no período de 2017 a 2025 não representa risco crônico apreciável à saúde da população avaliada”.</p>\n\n<p>Nesse caso, a avaliação foi baseada em pessoas acima de 10 anos de idade, não tendo sido calculada a exposição de crianças a resíduos de agrotóxicos na dieta.</p>",
-   "imagem": "dados/imagens/presenca-insatisfatoria-de-agrotoxico-em-vegetais-e-menor-desde-2013.jpg",
-   "autor": "Fabíola Sinimbú - repórter da Agência Brasil",
-   "data_iso": "2026-12-17T13:16:00-03:00",
-   "editoria": "Saúde",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/presenca-insatisfatoria-de-agrotoxico-em-vegetais-e-menor-desde-2013",
-   "tags": [
-    "Anvisa",
-    "agrotóxico",
-    "alimentação",
-    "alimentação saudável"
-   ]
-  },
-  {
    "id": "caatinga-pampa-e-pantanal-60-da-flora-analisada-esta-sob-ameaca",
    "titulo": "Caatinga, Pampa e Pantanal: 60% da flora analisada está sob ameaça",
    "resumo": "O risco de extinção ameaça seis em cada dez (59,5%) espécies, subespécies e variedades de plantas da Caatinga, do Pampa e do Pantanal analisadas pelo Centro Nacional de Conservação da Flora (CNCFlora) e pelo Instituto de Pesquisas Jardim...",
@@ -1674,22 +1799,69 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "premio-jovem-cientista-mulheres-vencem-nas-tres-categorias",
-   "titulo": "Prêmio Jovem Cientista: mulheres vencem nas três categorias",
-   "resumo": "As pesquisadoras Amanda Ambriola, de 38 anos (no doutorado), Manuela Antonelli, de 20 (no ensino superior) e Eloá da Silva, de 17 (no ensino médio) conquistaram o primeiro lugar, em suas categorias, na 32ª edição Prêmio Jovem Cientista. O...",
-   "corpo_html": "<p>As pesquisadoras <strong>Amanda Ambriola,</strong> de 38 anos (no doutorado),  <strong>Manuela Antonell</strong>i, de 20 (no ensino superior) e <strong>Eloá da Silva</strong>, de 17 (no ensino médio) conquistaram o primeiro lugar, em suas categorias, na 32ª edição Prêmio Jovem Cientista. O reconhecimento foi entregue nessa quarta-feira (16), em Brasília. As pesquisas tiveram como tema principal o uso da inteligência artificial para o bem comum.  </p>\n\n<p><strong>Amanda, por exemplo, desenvolveu a pesquisa no curso de doutorado em engenharia da informação na Universidade Federal do ABC (UFABC), em São Paulo</strong>. Ela explica que a pesquisa associou modelos matemáticos e de inteligência artificial (IA) a uma técnica que mede a oxigenação do cérebro de duas ou mais pessoas e o nível de interatividade entre elas durante uma aula.</p>\n\n<blockquote>\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/educacao/noticia/2026-10/docentes-usam-inteligencia-artificial-para-inovar-e-engajar-alunos\" target=\"_blank\" rel=\"noopener nofollow\">Docentes usam inteligência artificial para inovar e engajar alunos.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-08/rn-vai-abrigar-supercomputador-brasileiro-de-inteligencia-artificial\" target=\"_blank\" rel=\"noopener nofollow\">RN vai abrigar supercomputador brasileiro de Inteligência Artificial.</a></li></ul>“A minha pesquisa mostrou que há maior quantidade de conexões na região pré-frontal do cérebro do aluno, junto com a região ligada à interação social do professor, em aulas mais interativas”. Por isso, conforme argumenta, a metodologia ativa vai além dos benefícios de socialização do aluno e professor. </p>\n</blockquote>\n\n<p>“Estimula mais conexões ligadas à atenção e ao planejamento”, diz Amanda. Segundo ela,  no campo da neurociência e da educação, o trabalho representa avanço na compreensão das atividades cerebrais de quem ensina e de quem aprende durante uma atividade educacional. </p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da Agência Brasil no WhatsApp</a></p>\n\nAplicativo\n\n<p><strong>Na categoria para estudante do ensino superior, a universitária Manuela Antonelli, do curso de análise de sistemas do Instituto Federal de São Paulo (IFSP), no campus Jacareí (SP), desenvolveu um aplicativo gratuito (o Papuguinho) com inteligência artificial brasileira que auxilia crianças com transtorno do espectro autista (TEA) e outras pessoas com dificuldades de comunicação.</strong></p>\n\n<p>A ferramenta utiliza imagens e recursos sonoros para ajudar os usuários a expressar sentimentos, comunicar necessidades e formar frases.</p>\n\n<blockquote>\n<p>“O projeto passou a atender um público mais amplo. Temos recebido mensagens por e-mail de pessoas que estão usando o Papuguinho com familiares que tiveram AVC”, ressaltou a pesquisadora.</p>\n</blockquote>\n\n<p>Manuela também estuda pedagogia. Ela conta que apresentou sua experiência em estágios na rede de ensino de Jacareí com crianças com TEA ou algum tipo de neurodivergência.</p>\n\nPara pessoas cegas\n\n<p><strong>A estudante Eloá da Silva, da Escola Técnica Estadual Ariano Vilar Suassuna, em Garanhuns (PE), foi reconhecida pelo trabalho “BrailleCode: Linguagem de Programação Acessível e Tátil para Pessoas Cegas Mediada por Inteligência Artificial”</strong>. Na pesquisa, apresenta ferramenta que combina peças táteis com a escrita Braille. Eloá utiliza inteligência artificial para facilitar o aprendizado de programação por estudantes cegos ou com baixa visão. </p>\n\n<p>Segundo ela, um efeito prático do projeto é a agilidade que o estudante com deficiência visual ganha no aprendizado de lógica da programação. Para a etapa de validação pedagógica, foi testado o uso da primeira versão da ferramenta com 49 jovens matriculados na rede pública em Garanhuns. Para 93,9% dos participantes, o sistema facilitou o entendimento de algoritmos.</p>\n\n<blockquote>\n<p>“O projeto começa com o contato da pessoa com deficiência com as peças, que a auxiliam a montar sua lógica de programação, com assistência de voz”, diz Eloá.</p>\n</blockquote>\n\nReconhecimento\n\n<p>A premiação é uma iniciativa do Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq), vinculado ao Ministério da Ciência, Tecnologia e Inovação (MCTI), em parceria com a Fundação Roberto Marinho. </p>\n\n<p><strong>A ministra da Ciência, Tecnologia e Inovação, Luciana Santos, destacou que o prêmio possibilita condições para que a ciência brasileira avance e para que os talentos floresçam.</strong></p>\n\n<blockquote>\n<p>“Queremos mais jovens fazendo ciência, ampliando as fronteiras do conhecimento e contribuindo para o desenvolvimento do país”, destacou.</p>\n</blockquote>\n\n<p>Na edição de 2026, foram registradas 367 inscrições na categoria mestre e doutor, 273 no ensino superior e 367 no ensino médio. Os três primeiros colocados de cada categoria recebem computadores portáteis, bolsas de pesquisa do CNPq e valores de R$ 5 mil a R$ 40 mil. </p>\n\n<p>A cerimônia também reconheceu instituições de ensino pelo desempenho de seus estudantes. Na categoria mérito institucional, os vencedores foram a Universidade Federal de Mato Grosso do Sul (UFMS) e o Colégio Paraíso, de Juazeiro do Norte (CE).</p>",
-   "imagem": "dados/imagens/premio-jovem-cientista-mulheres-vencem-nas-tres-categorias.jpg",
-   "autor": "Luiz Claudio Ferreira - Repórter da Agência Brasil",
-   "data_iso": "2026-12-17T09:02:00-03:00",
-   "editoria": "Geral",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/premio-jovem-cientista-mulheres-vencem-nas-tres-categorias",
-   "tags": [
-    "Prêmio Jovem Cientista",
-    "pesquisas",
-    "inteligência artificial",
-    "IA"
-   ]
+   "id": "1855203",
+   "titulo": "Com 1 milhão de civis sob cerco no Iêmen, ONU fala em catástrofe humanitária",
+   "resumo": "População da cidade de Taiz está retida em zona de guerra e isolada de suprimentos essenciais; tráfego de caminhões caiu 80% e custo da cesta básica subiu 75%; chefe de Direitos Humanos pediu reabertura de rotas e entrada de ajuda...",
+   "corpo_html": "População da cidade de Taiz está retida em zona de guerra e isolada de suprimentos essenciais; tráfego de caminhões caiu 80% e custo da cesta básica subiu 75%; chefe de Direitos Humanos pediu reabertura de rotas e entrada de ajuda humanitária.",
+   "imagem": "dados/imagens/1855203.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-17T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855203",
+   "tags": []
+  },
+  {
+   "id": "1855200",
+   "titulo": "Brasil tem que enfrentar desigualdades estruturais para vencer pobreza, diz relatora",
+   "resumo": "Especialista em direitos humanos encerrou visita de nove dias ao país; Elena Díaz Galán lembra que mais de 52 milhões de brasileiros são pobres enquanto 9,8 milhões vivem em extrema pobreza; violência, discriminação e acesso desigual a...",
+   "corpo_html": "Especialista em direitos humanos encerrou visita de nove dias ao país; Elena Díaz Galán lembra que mais de 52 milhões de brasileiros são pobres enquanto 9,8 milhões vivem em extrema pobreza; violência, discriminação e acesso desigual a serviços agravam situação.",
+   "imagem": "dados/imagens/1855200.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-17T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855200",
+   "tags": []
+  },
+  {
+   "id": "1855196",
+   "titulo": "Pequenos agricultores, em Moçambique, já sentem efeitos de um forte El Niño",
+   "resumo": "Plantio já está sendo adiado devido à falta de chuvas; Fundo Internacional para o Desenvolvimento Agrícola, Ifad, atua no país para fortalecer a resiliência dos agricultores aos choques climáticos.",
+   "corpo_html": "Plantio já está sendo adiado devido à falta de chuvas; Fundo Internacional para o Desenvolvimento Agrícola, Ifad, atua no país para fortalecer a resiliência dos agricultores aos choques climáticos.",
+   "imagem": "dados/imagens/1855196.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-17T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855196",
+   "tags": []
+  },
+  {
+   "id": "1855198",
+   "titulo": "Deepfakes: quando provar a verdade se torna mais difícil",
+   "resumo": "Em evento da ONU, especialistas debatem como a inteligência artificial está se tornando cada vez mais sofisticada, tornando mais difícil provar o que é real.",
+   "corpo_html": "Em evento da ONU, especialistas debatem como a inteligência artificial está se tornando cada vez mais sofisticada, tornando mais difícil provar o que é real.",
+   "imagem": "dados/imagens/1855198.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-17T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855198",
+   "tags": []
+  },
+  {
+   "id": "1855191",
+   "titulo": "Convenção da Europa adota diretrizes para reduzir poluição do ar por transporte",
+   "resumo": "Reunião, em Genebra, com representantes de mais de 40 países divulgou recomendações para a região substituindo versão adotada em 2016; veículos, equipamentos de construção, aeronaves, transporte ferroviários e barcos devem melhorar níveis...",
+   "corpo_html": "Reunião, em Genebra, com representantes de mais de 40 países divulgou recomendações para a região substituindo versão adotada em 2016; veículos, equipamentos de construção, aeronaves, transporte ferroviários e barcos devem melhorar níveis de emissões na atmosfera.",
+   "imagem": "dados/imagens/1855191.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-17T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855191",
+   "tags": []
   },
   {
    "id": "ocupacao-luiz-gonzaga-e-aberta-ao-publico-nesta-quinta-feira-em-sp",
@@ -1724,24 +1896,6 @@ window.GM_DADOS = {
    "tags": [
     "Palácio Tiradentes",
     "Rio de Janeiro"
-   ]
-  },
-  {
-   "id": "sao-paulo-tem-mais-de-21-mil-pessoas-desalojadas-pelas-chuvas",
-   "titulo": "São Paulo tem mais de 2,1 mil pessoas desalojadas pelas chuvas",
-   "resumo": "A Defesa Civil em São Paulo informou que cerca de 2,1 mil pessoas estão desalojadas por causa das chuvas que atingem o estado. Essas pessoas tiveram que deixar suas casas e estão nas residências de amigos e parentes. Além disso, mais de 80...",
-   "corpo_html": "<p>A Defesa Civil em São Paulo informou que cerca de 2,1 mil pessoas estão desalojadas por causa das chuvas que atingem o estado. Essas pessoas tiveram que deixar suas casas e estão nas residências de amigos e parentes. Além disso, mais de 80 estão desabrigadas, ou seja, recorrendo a abrigos públicos.</p>\n\n<p><strong>Nessa quarta-feira (16), foram registradas ocorrências relacionadas às chuvas em vários municípios paulistas. Em São Caetano do Sul, na Grande São Paulo, por exemplo, uma pessoa ficou ferida devido ao desabamento do forro do teto de um restaurante. O local teve que ser interditado. </strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-de-sp-emite-alerta-extremo-apos-fortes-chuvas-e-mortes\" target=\"_blank\" rel=\"noopener nofollow\">Defesa Civil de SP emite alerta extremo após fortes chuvas e mortes.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/parana-confirma-duas-mortes-em-acidentes-relacionados-chuvas\" target=\"_blank\" rel=\"noopener nofollow\">Paraná confirma duas mortes em acidentes relacionados às chuvas.</a></li></ul>Em Itapevi, também na região metropolitana da capital, a vítima foi um cachorro, que ficou soterrado depois de um deslizamento, mas que acabou sendo socorrido pelos bombeiros.</p>\n\n<p><strong>Na capital paulista, as chuvas provocaram vários pontos de alagamento</strong>. O Centro de Gerenciamento de Emergências (CGE) da capital decretou estado de atenção para toda a cidade na manhã de quarta-feira. Ao todo, foram identificados 80 pontos de alagamento, dos quais 50 foram considerados intransitáveis, incluindo trechos na pista expressa da Marginal Tietê (sentido Castello Branco).</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da Agência Brasil no WhatsApp</a></p>\n\n<p>Monte Mor, Mogi das Cruzes, Itaquaquecetuba, Cajamar e Guarulhos foram os municípios onde a chuva mais desalojou pessoas nessa quarta-feira. Em Mogi das Cruzes, 60 famílias tiveram que deixar suas casas, das quais dez precisaram recorrer a abrigos públicos. Itaquaquecetuba tem 50 pessoas abrigadas em uma escola municipal. Em Monte Mor, foram 96 pessoas desalojadas, em Guarulhos, 80, e em Cajamar, 44.</p>\n\n<p>Caieiras teve 48 inundações de residências, com o transbordamento do Rio Juquery, além de deslizamento de terra, desabamento e alagamento de vias. A Defesa Civil Estadual informou que pelo menos nove pessoas foram desalojadas. A prefeitura abriu dois abrigos públicos para receber desabrigados.</p>\n\n<p><strong>Também foram registrados desalojados e/ou desabrigados nas cidades de Hortolândia, Itupeva, Franco da Rocha, Boituva e Tietê</strong>.</p>",
-   "imagem": "dados/imagens/sao-paulo-tem-mais-de-21-mil-pessoas-desalojadas-pelas-chuvas.jpg",
-   "autor": "Vitor Abdala - Repórter da Agência Brasil",
-   "data_iso": "2026-12-17T07:30:00-03:00",
-   "editoria": "Meio Ambiente",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/sao-paulo-tem-mais-de-21-mil-pessoas-desalojadas-pelas-chuvas",
-   "tags": [
-    "Chuvas",
-    "São Paulo",
-    "Desalojados",
-    "Desabrigados"
    ]
   },
   {
@@ -1913,6 +2067,32 @@ window.GM_DADOS = {
     "Nota Máxima",
     "MEC"
    ]
+  },
+  {
+   "id": "1855193",
+   "titulo": "Guterres concede última entrevista a jornalistas citando “década de extremos”",
+   "resumo": "Secretário-geral da ONU realizou nesta quarta-feira sua última conversa com jornalistas; ele antecipou um cenário multipolar, no qual o poder vai continuar saindo das mãos de governos e pessoas para as corporações e passando dos seres...",
+   "corpo_html": "Secretário-geral da ONU realizou nesta quarta-feira sua última conversa com jornalistas; ele antecipou um cenário multipolar, no qual o poder vai continuar saindo das mãos de governos e pessoas para as corporações e passando dos seres humanos para as máquinas.",
+   "imagem": "dados/imagens/1855193.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-16T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855193",
+   "tags": []
+  },
+  {
+   "id": "1855185",
+   "titulo": "Conselho de Segurança analisa sanções aos que financiam gangues no Haiti",
+   "resumo": "Ofensiva em Carrefour com tropas salvadorenhas deixa ao menos 297 mortos e 16 mil deslocados; alto comissário da ONU Volker Turk pede investigação independente e rigor no embargo de armas lembrando que “nenhum armamento é fabricado no...",
+   "corpo_html": "Ofensiva em Carrefour com tropas salvadorenhas deixa ao menos 297 mortos e 16 mil deslocados; alto comissário da ONU Volker Turk pede investigação independente e rigor no embargo de armas lembrando que “nenhum armamento é fabricado no país”.",
+   "imagem": "dados/imagens/1855185.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-16T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855185",
+   "tags": []
   },
   {
    "id": "apos-g20-lula-diz-que-nenhum-pais-deve-buscar-supremacia-sobre-outros",
@@ -2449,25 +2629,6 @@ window.GM_DADOS = {
     "EUA",
     "censo",
     "migrantes ilegais"
-   ]
-  },
-  {
-   "id": "alcaraz-enfrenta-guto-melo-em-jogo-de-exibicao-neste-sabado",
-   "titulo": "Alcaraz enfrenta Guto Miguel em jogo de exibição neste sábado",
-   "resumo": "Um dos principais tenistas do mundo, ex-número um e atual terceiro colocado no ranking da Associação dos Tenistas Profissionais (ATP), o espanhol Carlos Alcaraz, enfrenta neste sábado (12) o tenista brasileiro Guto Miguel. A partida faz...",
-   "corpo_html": "<p><strong>Um dos principais tenistas do mundo, ex-número um e atual terceiro colocado no ranking da Associação dos Tenistas Profissionais</strong> (<strong>ATP), o espanhol Carlos Alcaraz, enfrenta neste sábado (12) o tenista brasileiro Guto Miguel</strong>. A partida faz parte do São Paulo Super Match 2026, evento de exibição de tênis que ocorre no Nubank Park, na capital paulista.</p>\n\n<p><strong>No duelo feminino, a brasileira Nauhany Silva, a Naná, uma das promessas da modalidade, vai enfrentar a veterana multicampeã e lenda do esporte Venus Williams, também ex-número um do mundo no ranking da Associação de Tênis Feminino (WTA, na sigla em inglês).</strong> Enquanto Naná Silva tem apenas 16 anos e é uma promessa do tênis brasileiro, Venus Williams, 46 anos, acumula sete títulos de Grand Slam em simples, além de conquistas em duplas femininas e nas mistas e quatro medalhas de ouro e uma prata em Jogos Olímpicos.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-04/interesse-feminino-em-esportes-tem-skate-em-alta-e-avanco-do-futebol\" target=\"_blank\" rel=\"noopener nofollow\">Interesse feminino em esportes tem skate em alta e avanço do futebol.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/tv-brasil-transmite-final-da-copinha-f-entre-fluminense-e-ferroviaria\" target=\"_blank\" rel=\"noopener nofollow\">TV Brasil transmite final da Copinha F entre Fluminense e Ferroviária.</a></li></ul>Inicialmente, Alcaraz iria jogar contra João Fonseca, melhor brasileiro ranqueado, mas devido a uma lesão, ele foi substituído por Guto Miguel. A partida entre eles terá início às 20h. O duelo feminino está marcado para as 17h.</p>\n\n<p>A partida será realizada em formato de melhor de três sets, com um <em>tie break</em> de 10 pontos jogado no terceiro set.</p>",
-   "imagem": "dados/imagens/alcaraz-enfrenta-guto-melo-em-jogo-de-exibicao-neste-sabado.jpg",
-   "autor": "Elaine Patrícia Cruz - Repórter da Agência Brasil",
-   "data_iso": "2026-12-12T12:24:00-03:00",
-   "editoria": "Esporte",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/alcaraz-enfrenta-guto-melo-em-jogo-de-exibicao-neste-sabado",
-   "tags": [
-    "Esportes",
-    "basquete",
-    "São Paulo Super Match 2026",
-    "Guto Melo",
-    "Alcaraz\\"
    ]
   }
  ]
