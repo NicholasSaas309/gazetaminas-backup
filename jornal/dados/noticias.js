@@ -8,7 +8,7 @@ window.GM_DADOS = {
   "Brasil de Fato"
  ],
  "credito_fonte": "Agência Brasil • ONU News • Agência Pública • Brasil de Fato",
- "atualizado_em": "2026-12-19T15:13:50.471619+00:00",
+ "atualizado_em": "2026-12-19T19:23:07.056962+00:00",
  "editorias": [
   "Política",
   "Economia",
@@ -24,10 +24,260 @@ window.GM_DADOS = {
  ],
  "noticias": [
   {
+   "id": "putin-no-g20-qual-o-peso-da-participacao-russa-no-cenario-diplomatico-entre-moscou-e-ocide",
+   "titulo": "Putin no G20: qual o peso da participação russa no cenário diplomático entre Moscou e Ocidente?",
+   "resumo": "A participação de Vladimir Putin na cúpula do G20, realizada nos EUA, foi interpretada por Moscou como um sinal de recuperação de seu espaço diplomático internacional. Além do convite do presidente dos EUA, Donald Trump, a ausência de...",
+   "corpo_html": "A participação de Vladimir Putin na cúpula do G20, realizada nos EUA, foi interpretada por Moscou como um sinal de recuperação de seu espaço diplomático internacional. Além do convite do presidente dos EUA, Donald Trump, a ausência de menção direta à guerra na Ucrânia na declaração final do encontro foi apontada pelo Kremlin como um […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/19/putin-no-g20-qual-o-peso-da-participacao-russa-no-cenario-diplomatico-entre-moscou-e-ocidente/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Serguei Monin",
+   "data_iso": "2026-12-19T18:41:04+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/19/putin-no-g20-qual-o-peso-da-participacao-russa-no-cenario-diplomatico-entre-moscou-e-ocidente/",
+   "tags": [
+    "Internacional"
+   ]
+  },
+  {
+   "id": "lei-da-dosimetria-chega-a-107-o-numero-de-penas-recalculadas-apos-decisao-do-stf",
+   "titulo": "Lei da Dosimetria: chega a 107 o número de penas recalculadas após decisão do STF",
+   "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), alcançou neste sábado (19) a marca de 107 penas recalculadas para condenados por atos golpistas e crimes contra o Estado Democrático de Direito, relacionados à trama...",
+   "corpo_html": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), alcançou neste sábado (19) a marca de 107 penas recalculadas para condenados por atos golpistas e crimes contra o Estado Democrático de Direito, relacionados à trama golpista e aos atos de janeiro de 2023. O novo balanço inclui mais 40 decisões assinadas neste final de […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/19/lei-da-dosimetria-chega-a-107-o-numero-de-penas-recalculadas-apos-decisao-do-stf/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-19T18:32:43+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/19/lei-da-dosimetria-chega-a-107-o-numero-de-penas-recalculadas-apos-decisao-do-stf/",
+   "tags": [
+    "abolição do Estado democrático",
+    "alexandre de moraes",
+    "anderson torres",
+    "aplicação da pena",
+    "aumento máximo de pena",
+    "casos analisados pelo STF"
+   ]
+  },
+  {
+   "id": "stf-condena-ex-assessor-de-moraes-11-anos-de-prisao",
+   "titulo": "STF condena ex-assessor de Moraes a 11 anos de prisão",
+   "resumo": "A Primeira Turma do Supremo Tribunal Federal (STF) decidiu condenar Eduardo Tagliaferro, ex-assessor do Tribunal Superior Eleitoral (TSE), a 11 anos e 4 meses de prisão, no processo que apura o vazamento de informações judiciais sigilosas....",
+   "corpo_html": "<p>A Primeira Turma do Supremo Tribunal Federal (STF) decidiu condenar Eduardo Tagliaferro, ex-assessor do Tribunal Superior Eleitoral (TSE), a 11 anos e 4 meses de prisão, no processo que apura o vazamento de informações judiciais sigilosas.</p>\n\n<p><strong>O ex-assessor foi condenado por quatro crimes: violação de sigilo funcional, coação no curso do processo, obstrução de investigações sobre organização criminosa e tentativa de abolição do Estado Democrático de Direito.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-revoga-prisao-de-ex-chefe-da-policia-civil-do-rio\" target=\"_blank\" rel=\"noopener nofollow\">Moraes revoga prisão de ex-chefe da Polícia Civil do Rio.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dosimetria-ja-reduziu-penas-de-107-condenados-por-atos-golpistas\" target=\"_blank\" rel=\"noopener nofollow\">Dosimetria já reduziu penas de 107 condenados por atos golpistas.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-voltara-ao-caso-brumadinho-no-dia-em-que-o-desatre-fara-8-anos\" target=\"_blank\" rel=\"noopener nofollow\">STF voltará ao caso Brumadinho no dia em que o desastre fará 8 anos.</a></li></ul>Tagliaferro foi chefe da Assessoria Especial de Enfrentamento à Desinformação do TSE durante as eleições de 2022, quando o ministro Alexandre de Moraes, integrante da Primeira Turma, presidiu a Corte Eleitoral.</p>\n\n<p>No ano passado, o ex-servidor foi denunciado pela Procuradoria-Geral da República (PGR) por ter vazado para a imprensa, entre 2023 e 2024, informações sigilosas às quais tinha acesso em razão do cargo. Entre os dados divulgados estavam conversas privadas entre funcionários dos gabinetes de Moraes no STF e no TSE.</p>\n\n<p>Na época, o caso gerou questionamentos sobre a legalidade de decisões tomadas por Moraes em inquéritos que apuravam ataques de uma milícia digital contra o STF. O gabinete do ministro negou qualquer irregularidade, e ele recebeu o apoio dos demais integrantes da Corte.</p>\n\n<p>Após ser identificado como fonte das reportagens, Tagliaferro foi para a Itália, país do qual é cidadão. Desde a apresentação da denúncia pela PGR, o governo brasileiro solicita a extradição do acusado. Até o momento, porém, a Justiça italiana não autorizou o procedimento.</p>\n\n<p><strong>No voto pela condenação do ex-assessor, Moraes destacou que, mesmo fora do país, Tagliaferro voltou a ameaçar divulgar outras informações sigilosas sobre a atuação de magistrados, o que representaria uma “grave ameaça” ao livre exercício da atividade judicial.</strong></p>\n\n<blockquote>\n<p>“A liberdade de expressão constitui garantia fundamental indispensável ao regime democrático. Todavia, não protege a utilização de ameaças dirigidas a autoridades públicas nem autoriza a instrumentalização de informações sigilosas para constranger a atuação jurisdicional e investigativa do Estado”, escreveu o ministro.</p>\n</blockquote>\n\n<p>O voto de Moraes foi acompanhado integralmente pelos ministros Flávio Dino e Cristiano Zanin. A ministra Cármen Lúcia divergiu apenas em relação ao crime de violação de sigilo funcional.</p>\n\n<p>A ministra observou que, segundo o Código Penal, a punição por esse crime fica afastada quando o ato também configura outro delito com pena mais grave. Ela ficou vencida nesse ponto.</p>\n\n<p><strong>Em entrevistas e nas redes sociais, Tagliaferro sustenta que é perseguido por Moraes por possuir provas de irregularidades na condução de processos sob a relatoria do ministro. O ex-assessor se recusou a apresentar defesa no processo e acabou sendo representado pela Defensoria Pública da União (DPU).</strong></p>",
+   "imagem": "dados/imagens/stf-condena-ex-assessor-de-moraes-11-anos-de-prisao.jpg",
+   "autor": "Luciano Nascimento - Repórter da Agência Brasil",
+   "data_iso": "2026-12-19T14:51:00-03:00",
+   "editoria": "Justiça",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-condena-ex-assessor-de-moraes-11-anos-de-prisao",
+   "tags": [
+    "stf",
+    "Alexandre de Moraes",
+    "Eduardo Tagliaferro",
+    "TSE",
+    "vazamento de dados"
+   ]
+  },
+  {
+   "id": "brasil-adere-carta-internacional-de-dados-abertos",
+   "titulo": "Brasil adere à Carta Internacional de Dados Abertos",
+   "resumo": "O Brasil aderiu à Carta Internacional de Dados Abertos, iniciativa voltada à ampliação do acesso a registros governamentais e ao fortalecimento das ações de transparência pública. Com a adesão, o país passa a ser o 30º integrante formal de...",
+   "corpo_html": "<p>O Brasil aderiu à Carta Internacional de Dados Abertos, iniciativa voltada à ampliação do acesso a registros governamentais e ao fortalecimento das ações de transparência pública. Com a adesão, o país passa a ser o 30º integrante formal de uma comunidade de nações e especialistas que trabalham para melhorar a disponibilidade, o acesso, a qualidade e o reúso de dados, abrindo espaço para projetos de colaboração internacional entre governos e sociedade civil.</p>\n\n<p><strong>Segundo a Secretaria de Comunicação da Presidência da República, a decisão reforça o compromisso do governo federal de avançar na Política de Dados Abertos (Decreto nº 8.777/2016), conjunto de princípios, diretrizes, instrumentos e iniciativas voltados à disponibilização de dados públicos em formato aberto.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/finep-lanca-edital-de-r-50-milhoes-para-cooperativas-de-reciclagem\" target=\"_blank\" rel=\"noopener nofollow\">Finep lança edital de R$ 50 milhões para cooperativas de reciclagem.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/inmet-emite-alerta-laranja-para-tempestades-em-quatro-estados\" target=\"_blank\" rel=\"noopener nofollow\">Inmet emite alerta laranja para tempestades em quatro estados.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/nova-plataforma-vai-facilitar-o-reaproveitamento-de-bens-publicos\" target=\"_blank\" rel=\"noopener nofollow\">Nova plataforma vai facilitar o reaproveitamento de bens públicos.</a></li></ul>A adesão também fortalece os mecanismos de transparência estabelecidos pelo Decreto nº 11.529/2023, pela Lei de Acesso à Informação (LAI) e pela Estratégia Federal de Governo Digital (Decreto nº 12.198/2024).</p>\n\n<p>Para formalizar a adesão à Carta Internacional, o país teve que apresentar um plano de ação que estabelece as atividades a serem realizadas para aprimorar sua política nacional. O documento determina que a Controladoria-Geral da União (CGU), por meio da Secretaria Nacional de Transparência e Acesso à Informação, será responsável pela implementação.</p>\n\n<p>Para isso, o governo terá que adotar novas medidas para assegurar que a disponibilização de dados públicos siga os seguintes princípios:</p>\n\n<ul>\n\t<li>    Abertos por padrão, com a publicidade como preceito geral e o sigilo como exceção;</li>\n\t<li>    Oportunos e compreensíveis;</li>\n\t<li>    Acessíveis e utilizáveis;</li>\n\t<li>    Comparáveis e interoperáveis;</li>\n\t<li>    Voltados à melhoria da governança e à participação social;</li>\n\t<li>    Direcionados ao desenvolvimento inclusivo e à inovação.</li>\n</ul>\n\n<p><strong>A exceção se aplica às hipóteses legais de sigilo e de restrição de acesso, previstas em lei e reconhecidas pela própria Carta.</strong></p>\n\n<p>Para o ministro da CGU, Vinicius Marques de Carvalho, a iniciativa facilitará a reutilização dos dados por todos os setores da sociedade, contribuindo para melhorar o acesso aos serviços públicos, o controle das contas públicas, a participação social, a ciência, a pesquisa e a inovação.</p>\n\n<blockquote>\n<p>“O objetivo dos esforços realizados na disponibilização de dados governamentais abertos é facilitar a reutilização dos dados por todos os setores da sociedade, para melhorar o acesso aos serviços públicos, o controle das contas públicas, a participação social, a ciência, pesquisa e inovação, além do desenvolvimento social e econômico brasileiro”, ressaltou.</p>\n</blockquote>",
+   "imagem": "dados/imagens/brasil-adere-carta-internacional-de-dados-abertos.jpg",
+   "autor": "Luciano Nascimento - Repórter da Agência Brasil",
+   "data_iso": "2026-12-19T14:31:00-03:00",
+   "editoria": "Geral",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/brasil-adere-carta-internacional-de-dados-abertos",
+   "tags": [
+    "Carta Internacional de Dados Abertos",
+    "Transparência pública",
+    "Secom",
+    "LAI",
+    "CGU"
+   ]
+  },
+  {
+   "id": "moraes-revoga-prisao-de-ex-chefe-da-policia-civil-do-rio",
+   "titulo": "Moraes revoga prisão de ex-chefe da Polícia Civil do Rio",
+   "resumo": "O delegado Marcos Vinicius Amim, ex-secretário de Polícia Civil do Rio de Janeiro, teve a prisão revogada por decisão do ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF). Ele deixou a Cadeia Pública Constantino Cokotós, em...",
+   "corpo_html": "<p>O delegado Marcos Vinicius Amim, ex-secretário de Polícia Civil do Rio de Janeiro, teve a prisão revogada por decisão do ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF). Ele deixou a Cadeia Pública Constantino Cokotós, em Niterói, na Região Metropolitana do Rio, neste sábado (19) pela manhã.</p>\n\n<p>O alvará de soltura foi expedido na sexta-feira (18), convertendo a prisão preventiva em liberdade provisória com medidas cautelares, como o uso de tornozeleira eletrônica.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-voltara-ao-caso-brumadinho-no-dia-em-que-o-desatre-fara-8-anos\" target=\"_blank\" rel=\"noopener nofollow\">STF voltará ao caso Brumadinho no dia em que o desastre fará 8 anos.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dosimetria-ja-reduziu-penas-de-107-condenados-por-atos-golpistas\" target=\"_blank\" rel=\"noopener nofollow\">Dosimetria já reduziu penas de 107 condenados por atos golpistas.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027\" target=\"_blank\" rel=\"noopener nofollow\">STF mantém início da reforma tributária em janeiro de 2027.</a></li></ul><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-07/ex-prefeito-e-ex-secretario-de-policia-civil-sao-alvos-da-pf-no-rio\" target=\"_blank\" rel=\"noopener nofollow\">Amim estava com a prisão preventiva decretada desde 15 de outubro de 2026, na 8ª fase da Operação Unha e Carne</a>, deflagrada pela Polícia Federal contra o envolvimento de agentes públicos e políticos com uma organização criminosa que usava uma rede de postos de combustíveis na Região Metropolitana do Rio para lavar dinheiro.</p>\n\n<p>As investigações apontam que o grupo é suspeito de movimentar mais de R$ 7,6 bilhões em seis anos, e o delegado Marcos Amim teria usado o cargo para oferecer proteção institucional.</p>",
+   "imagem": "dados/imagens/moraes-revoga-prisao-de-ex-chefe-da-policia-civil-do-rio.jpg",
+   "autor": "Douglas Corrêa - Repórter da Agência Brasil",
+   "data_iso": "2026-12-19T14:08:00-03:00",
+   "editoria": "Justiça",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-revoga-prisao-de-ex-chefe-da-policia-civil-do-rio",
+   "tags": [
+    "stf",
+    "polícia civil",
+    "Alexandre de Moraes"
+   ]
+  },
+  {
+   "id": "china-entrega-primeiro-navio-do-mundo-que-usa-vento-e-metanol-para-transportar-minerio-bra",
+   "titulo": "China entrega primeiro navio do mundo que usa vento e metanol para transportar minério brasileiro",
+   "resumo": "Nesta edição, a China reafirma a soberania e a cooperação Sul-Sul como eixos de sua inserção internacional, com a defesa de Xi Jinping no G20, a ferrovia construída pela China na Malásia e o balanço do Ano de Intercâmbio China-África....",
+   "corpo_html": "Nesta edição, a China reafirma a soberania e a cooperação Sul-Sul como eixos de sua inserção internacional, com a defesa de Xi Jinping no G20, a ferrovia construída pela China na Malásia e o balanço do Ano de Intercâmbio China-África. Geopolítica Xi pede que G20 preserve a soberania das políticas nacionais enquanto a Declaração da […]\n<p><a href=\"https://www.brasildefato.com.br/colunista/noticias-da-china/2026/12/19/china-entrega-primeiro-navio-do-mundo-que-usa-vento-e-metanol-para-transportar-minerio-brasileiro/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Notícias da China",
+   "data_iso": "2026-12-19T16:55:49+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/colunista/noticias-da-china/2026/12/19/china-entrega-primeiro-navio-do-mundo-que-usa-vento-e-metanol-para-transportar-minerio-brasileiro/",
+   "tags": [
+    "china",
+    "China e meio ambiente",
+    "China-Brasil",
+    "comércio internacional",
+    "economia global",
+    "economia verde"
+   ]
+  },
+  {
+   "id": "dosimetria-ja-reduziu-penas-de-107-condenados-por-atos-golpistas",
+   "titulo": "Dosimetria já reduziu penas de 107 condenados por atos golpistas",
+   "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), despachou neste sábado (19) a revisão das penas de mais 40 condenados pelos atos golpistas de 8 de janeiro de 2023, quando apoiadores do ex-presidente Jair Bolsonaro...",
+   "corpo_html": "<p>O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), despachou neste sábado (19) a revisão das penas de mais 40 condenados pelos atos golpistas de 8 de janeiro de 2023, quando apoiadores do ex-presidente Jair Bolsonaro invadiram e depredaram as sedes dos Três Poderes, em Brasília. </p>\n\n<p>Somados aos 30 processos despachados na sexta-feira (18) e aos 37 na quinta-feira (17), <strong>chegam a 107 as penas revisadas para baixo por Moraes</strong>. A análise é feita com prioridade para condenados presos e aqueles com as menores penas, informou o gabinete do ministro. <a href=\"https://noticias.stf.jus.br/postsnoticias/8-de-janeiro-confira-o-recalculo-das-penas-dos-condenados/\" target=\"_blank\" rel=\"noopener nofollow\">Todas as decisões podem ser encontradas no portal do STF</a>.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/ao-validar-lei-da-dosimetria-stf-abre-caminho-para-reducoes-de-pena\" target=\"_blank\" rel=\"noopener nofollow\">Ao validar Lei da Dosimetria, STF abre caminho para reduções de pena .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-voltara-ao-caso-brumadinho-no-dia-em-que-o-desatre-fara-8-anos\" target=\"_blank\" rel=\"noopener nofollow\">STF voltará ao caso Brumadinho no dia em que o desastre fará 8 anos.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027\" target=\"_blank\" rel=\"noopener nofollow\">STF mantém início da reforma tributária em janeiro de 2027.</a></li></ul>Uma das beneficiadas foi Débora Rodrigues dos Santos, conhecida como \"Débora do Batom\", por ter usado o acessório para pichar a estátua da Justiça, em frente ao STF, com os dizeres \"Perdeu, mané!\". Ela teve a pena reduzida de 14 anos para 9 anos e 6 meses de reclusão. </p>\n\nPunições mais brandas\n\n<p>O novo cálculo tem por base os critérios definidos no julgamento que validou a Lei da Dosimetria. <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/ao-validar-lei-da-dosimetria-stf-abre-caminho-para-reducoes-de-pena\" target=\"_blank\" rel=\"noopener nofollow\">A análise foi encerrada na terça-feira (15) pelo plenário do STF</a>. Prevaleceu o voto do relator, o próprio Moraes, que validou parcialmente os novos critérios relativos aos crimes contra o Estado Democrático de Direito. </p>\n\n<p><strong>Pelas novas regras, quando mais de um crime tiver sido cometido a partir de um mesmo ato, prevalece apenas a pena do crime mais grave, sem a necessidade de se somar as penas de cada crime, entre outras mudanças</strong>. </p>\n\n<p>Isso permite aglutinar os crimes de tentativa de abolir o Estado Democrático de Direito e o de golpe de Estado, se tiverem sido praticados em um mesmo contexto. </p>\n\n<p><strong>Outra mudança diz respeito aos crimes cometidos no contexto de multidão:</strong> pela decisão do plenário, fica aberta a possibilidade de que, nesses casos, haja atenuante e uma consequente redução de pena. A hipótese, contudo, deve ser analisada caso a caso. </p>\n\n<p>A legislação também alterou os critérios para a progressão de regime de todos os presos. Uma das principais mudanças foi a retirada dos crimes contra o Estado Democrático de Direito do rol de delitos praticados mediante violência e grave ameaça, o que reduziu de um quarto para um sexto o tempo mínimo de cumprimento de pena para a concessão do benefício. </p>\n\n<p><strong>A decisão do plenário do STF tem o potencial de beneficiar diretamente 454 condenados pelos atos golpistas de 8 de janeiro, além dos condenados pela trama golpista que tentou manter Bolsonaro no poder</strong>. </p>\n\n<p>Para que a nova legislação tenha efeito, porém, é preciso que cada condenado apresente recurso ao juiz responsável por supervisionar sua execução penal. No caso do 8 de janeiro e da trama golpista, esse magistrado é o próprio Alexandre de Moraes. </p><!-- scald=315063:cheio_8colunas -->\n            \n        \n    <!-- END scald=315063 -->\nGolpistas invadiram prédios públicos na praça dos Três Poderes em 8 de janeiro de 2023 - <strong>Joedson Alves/Agencia Brasil</strong><!--END copyright=315063-->\n\nJair Bolsonaro\n\n<p>A defesa do ex-presidente Jair Bolsonaro também pediu a Moraes o recálculo da pena pela qual ele foi condenado por liderar a trama golpista. <strong>Os advogados pediram a redução dos 27 anos e 3 meses de prisão para 22 anos, 1 mês e 10 dias</strong>. </p>\n\n<p>No momento, Bolsonaro cumpre a pena em casa, por razões médico-humanitárias. <strong>Caso a punição seja reduzida, ele pode ser beneficiado com a progressão de regime antes de atingir os quatro anos de reclusão</strong>. </p>\n\n<p>Em nota, o STF lembrou que o novo entendimento não abre brecha para concessão futura de anistia, perdão ou clemência pelos crimes contra o Estado Democrático de Direito, por isso ser proibido pela Constituição. </p>",
+   "imagem": "dados/imagens/dosimetria-ja-reduziu-penas-de-107-condenados-por-atos-golpistas.jpg",
+   "autor": "Felipe Pontes - repórter da Agência Brasil",
+   "data_iso": "2026-12-19T13:35:00-03:00",
+   "editoria": "Justiça",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dosimetria-ja-reduziu-penas-de-107-condenados-por-atos-golpistas",
+   "tags": [
+    "Atos Golpistas",
+    "trama golpista",
+    "Lei da Dosimetria",
+    "Alexandre de Moraes",
+    "stf",
+    "Golpe de Estado"
+   ]
+  },
+  {
+   "id": "stf-voltara-ao-caso-brumadinho-no-dia-em-que-o-desatre-fara-8-anos",
+   "titulo": "STF voltará ao caso Brumadinho no dia em que o desastre fará 8 anos",
+   "resumo": "O ministro Gilmar Mendes, do Supremo Tribunal Federal (STF), marcou uma audiência sobre a reparação às vítimas do rompimento de barragens de rejeitos da Vale, em Brumadinho (MG), para 25 de janeiro, quando o crime ambiental completa oito...",
+   "corpo_html": "<p>O ministro Gilmar Mendes, do Supremo Tribunal Federal (STF), marcou uma audiência sobre a reparação às vítimas do rompimento de barragens de rejeitos da Vale, em Brumadinho (MG), para 25 de janeiro, quando o crime ambiental completa oito anos.</p>\n\n<p>Um dos maiores desastres ambientais do país, o colapso das barragens do Córrego do Feijão é também considerado o maior acidente de trabalho já registrado no Brasil. <strong>De acordo com os números oficiais, 272 pessoas morreram, incluindo dois bebês e duas grávidas</strong>.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-04/brumadinho-stj-autoriza-retomada-de-acao-contra-ex-presidente-da-vale\" target=\"_blank\" rel=\"noopener nofollow\">Brumadinho: STJ autoriza retomada de ação contra ex-presidente da Vale.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-07/relatorio-anual-de-barragens-indica-213-estruturas-em-situacao-critica\" target=\"_blank\" rel=\"noopener nofollow\">Relatório anual de barragens indica 213 estruturas em situação crítica.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/saude-de-atingidos-por-crime-da-samarco-sera-monitorada-por-15-anos\" target=\"_blank\" rel=\"noopener nofollow\">Saúde de atingidos por crime da Samarco será monitorada por 15 anos.</a></li></ul>Cerca de 12 milhões de metros cúbicos de rejeitos de mineração foram despejados, destruindo bairros inteiros de Brumadinho e escoando pelo Rio Paraopeba. O rastro de destruição ambiental atingiu ao menos 20 municípios mineiros.</p>\n\n<blockquote>\n<p>“Por trás desses números, há famílias que perderam pais, filhos e companheiros, trabalhadores que viram desaparecer seus meios de subsistência e comunidades rurais, ribeirinhas e tradicionais cuja relação com o território foi profundamente alterada”, lembrou Gilmar Mendes.</p>\n</blockquote>\n\nAuxílio emergencial\n\n<p>O ministro é relator de uma ação de descumprimento de preceito fundamental (ADPF) sobre a tragédia. Nesse processo, <strong>o Instituto Brasileiro de Mineração (Ibram) questiona decisões da Justiça de Minas Gerais que obrigaram a mineradora Vale a manter pagamentos mensais a 160 mil atingidos pela tragédia</strong>.</p>\n\n<p>O Ibram pediu que os pagamentos fossem interrompidos por uma decisão liminar, provisória. O ministro, contudo, disse ser preciso cautela ao julgar o assunto, uma vez que os recursos são voltados ao próprio sustento dos atingidos.</p>\n\n<p>“Em meu sentir, a natureza alimentar da verba paga mensalmente pela Vale recomenda que qualquer alteração no regime dos pagamentos seja precedida de transição planejada e comunicada com antecedência razoável, a fim de que seus beneficiários possam organizar a própria vida e, se for o caso, buscar alternativas de subsistência”, escreveu o relator.</p>\n\nControvérsia\n\n<p>Em 2025, o TJMG respaldou decisão de primeira instância que mandou a Vale manter o pagamento de auxílio emergencial aos atingidos mesmo após o esgotamento dos recursos previstos em um acordo de reparação de danos homologado em 2021.</p>\n\n<p>Pelo chamado acordo de reparação integral, a Vale depositou judicialmente R$ 4,4 bilhões para financiar um programa de transferência de renda aos atingidos.</p>\n\n<p>O objetivo era proporcionar, enquanto durassem os recursos, uma renda mensal para a população que ficou sem sustento diante do impacto da tragédia sobre a atividade econômica da região.</p>\n\n<p><strong>Quando os recursos acabaram, porém, a Justiça mineira entendeu que os reflexos negativos do desastre “continuavam se materializando ao longo do tempo”</strong>.</p>\n\n<p>Por isso, o tribunal ordenou que a Vale continuasse a pagar o auxílio “até que a população atingida alcance condições equivalentes às precedentes ao rompimento”.</p>\n\n<p>A Vale recorreu ao Superior Tribunal de Justiça (STJ), alegando que a decisão judicial mineira viola o acordo homologado, e que a empresa teria esgotado sua responsabilidade de manter pagamentos mensais aos atingidos quando fez o depósito integral da quantia acordada.</p>\n\n<p>O STJ chegou a dar razão à empresa, mas uma decisão do presidente do STF, ministro Edson Fachin, tomada em novembro, suspendeu a liminar favorável à Vale. A suspensão segue válida até que o Supremo resolva a controvérsia. </p>\n\n<p>Por meio de seus representantes, <strong>os atingidos afirmam também que o auxílio precisa continuar a ser pago porque muitos ainda não conseguiram na Justiça o direito à indenização individual pelos danos materiais causados</strong>.</p>\n\n<p>“Está em jogo o direito das vítimas à reparação integral e à manutenção do padrão socioeconômico anterior à tragédia, que, inegavelmente, ainda não foi alcançado, sobretudo em virtude da não conclusão dos processos destinados à indenização dos danos individuais”, escreveu Gilmar ao convocar a audiência.</p>",
+   "imagem": "dados/imagens/stf-voltara-ao-caso-brumadinho-no-dia-em-que-o-desatre-fara-8-anos.jpg",
+   "autor": "Felipe Pontes - repórter da Agência Brasil",
+   "data_iso": "2026-12-19T13:16:00-03:00",
+   "editoria": "Justiça",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-voltara-ao-caso-brumadinho-no-dia-em-que-o-desatre-fara-8-anos",
+   "tags": [
+    "brumadinho",
+    "Vale",
+    "Minas Gerais",
+    "stf",
+    "barragem",
+    "mineração"
+   ]
+  },
+  {
+   "id": "houthis-ampliam-cerco-a-taiz-e-reivindicam-ataques-contra-energia-na-arabia-saudita",
+   "titulo": "Houthis ampliam cerco a Taiz e reivindicam ataques contra energia na Arábia Saudita",
+   "resumo": "O grupo rebelde Houthi, do Iêmen, ampliou o cerco à cidade de Taiz, neste sábado (19), e afirmou ter atacado instalações de petróleo, gás e energia na Arábia Saudita na sexta-feira (18), segundo agências internacionais. A escalada ocorre...",
+   "corpo_html": "O grupo rebelde Houthi, do Iêmen, ampliou o cerco à cidade de Taiz, neste sábado (19), e afirmou ter atacado instalações de petróleo, gás e energia na Arábia Saudita na sexta-feira (18), segundo agências internacionais. A escalada ocorre em meio a bombardeios da coalizão liderada por Riad, que agravam a falta de água, comida e […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/19/houthis-ampliam-cerco-a-taiz-e-reivindicam-ataques-contra-energia-na-arabia-saudita/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-19T16:02:03+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/19/houthis-ampliam-cerco-a-taiz-e-reivindicam-ataques-contra-energia-na-arabia-saudita/",
+   "tags": [
+    "Internacional",
+    "arábia saudita",
+    "ataques a instalações de energia",
+    "ataques a Jazan",
+    "ataques a refinarias",
+    "ataques aéreos"
+   ]
+  },
+  {
+   "id": "e-a-minha-geracao-em-cuba-diz-leonardo-padura-sobre-novo-romance-que-chega-ao-brasil-em-20",
+   "titulo": "‘É a minha geração em Cuba’, diz Leonardo Padura sobre novo romance que chega ao Brasil em 2027",
+   "resumo": "“Falo de uma geração que nadou, nadou, nadou e, quando chegou à margem — à areia —, avançou e acabou afundando nela. É a minha geração em Cuba.” É assim que o escritor Leonardo Padura, um dos principais nomes da literatura latino-americana...",
+   "corpo_html": "“Falo de uma geração que nadou, nadou, nadou e, quando chegou à margem — à areia —, avançou e acabou afundando nela. É a minha geração em Cuba.” É assim que o escritor Leonardo Padura, um dos principais nomes da literatura latino-americana contemporânea, define o tema de seu novo romance, “Morrer na Praia” (“Morir en […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/19/e-a-minha-geracao-em-cuba-diz-leonardo-padura-sobre-novo-romance-que-chega-ao-brasil-em-2027/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Gabriel Vera Lopes",
+   "data_iso": "2026-12-19T16:00:00+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/19/e-a-minha-geracao-em-cuba-diz-leonardo-padura-sobre-novo-romance-que-chega-ao-brasil-em-2027/",
+   "tags": [
+    "Bem Viver",
+    "bem viver",
+    "brasil de fato",
+    "capoeira",
+    "cinema brasileiro",
+    "cuba"
+   ]
+  },
+  {
+   "id": "transposicao-do-velho-chico-agiu-como-seguro-durante-seca-diz-estudo",
+   "titulo": "Transposição do Velho Chico agiu como seguro durante seca, diz estudo",
+   "resumo": "O Projeto de Integração do Rio São Francisco (PISF), considerado a maior obra de infraestrutura hídrica do país, funcionou como uma espécie de seguro durante momentos de seca mais intensa, nas primeiras cidades beneficiadas. Além do...",
+   "corpo_html": "O Projeto de Integração do Rio São Francisco (PISF), considerado a maior obra de infraestrutura hídrica do país, funcionou como uma espécie de seguro durante momentos de seca mais intensa, nas primeiras cidades beneficiadas. Além do reforço no abastecimento da população, a chegada da transposição proporcionou aos municípios redução da evasão escolar e das internações […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/19/transposicao-do-velho-chico-agiu-como-seguro-durante-seca-diz-estudo/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Bruno de Freitas Moura",
+   "data_iso": "2026-12-19T15:47:49+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/19/transposicao-do-velho-chico-agiu-como-seguro-durante-seca-diz-estudo/",
+   "tags": [
+    "Socioambiental",
+    "análise de impactos",
+    "eficácia da transposição",
+    "estudo ambiental",
+    "estudo de caso de transposição",
+    "estudo de eficácia"
+   ]
+  },
+  {
+   "id": "defesa-civil-alerta-para-temporais-em-mogi-piracicaba-e-campinas",
+   "titulo": "Defesa Civil alerta para temporais em Mogi, Piracicaba e Campinas",
+   "resumo": "A Defesa Civil do estado de São Paulo emitiu um alerta vermelho neste sábado (19) para a região que vai de Mogi das Cruzes a Piracicaba, incluindo Campinas. Segundo o órgão, a combinação de calor e umidade poderá favorecer episódios de...",
+   "corpo_html": "<p><strong>A Defesa Civil do estado de São Paulo emitiu um alerta vermelho neste sábado (19) para a região que vai de Mogi das Cruzes a Piracicaba, incluindo Campinas</strong>. Segundo o órgão, a combinação de calor e umidade poderá favorecer episódios de chuva forte localizada, acompanhados de raios e rajadas de vento.</p>\n\n<p>“O cenário exige atenção, especialmente em razão dos <a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/sao-paulo-tem-mais-de-21-mil-pessoas-desalojadas-pelas-chuvas\" target=\"_blank\" rel=\"noopener nofollow\">acumulados de chuva registrados nos últimos dias</a>, que mantêm o solo encharcado em diversas áreas. Essa condição aumenta a vulnerabilidade de locais suscetíveis a alagamentos, enxurradas e deslizamentos de terra”, diz o comunicado.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/sao-paulo-tem-mais-de-21-mil-pessoas-desalojadas-pelas-chuvas\" target=\"_blank\" rel=\"noopener nofollow\">São Paulo tem mais de 2,1 mil pessoas desalojadas pelas chuvas.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/chuva-bloqueia-marginal-tiete-e-prefeitura-suspende-rodizio-em-sp\" target=\"_blank\" rel=\"noopener nofollow\">Chuva bloqueia Marginal Tietê e prefeitura suspende rodízio em SP.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/chuva-e-ventos-fortes-provocam-transtornos-em-municipios-do-rio\" target=\"_blank\" rel=\"noopener nofollow\">Chuva e ventos fortes provocam transtornos em municípios do Rio.</a></li></ul><strong>Diante da previsão e da condição de umidade do solo, a Defesa Civil orienta a população a redobrar os cuidados, principalmente nas áreas mais vulneráveis</strong>. </p>\n\nRecomendações da Defesa Civil\n\n<ul>\n\t<li><strong>Deslizamentos de terra:</strong> fique atento a sinais de movimentação do solo, como rachaduras em paredes e terrenos, inclinação de árvores e postes, deformações no terreno e estalos. Ao identificar esses sinais, deixe o local e procure abrigo em uma área segura.</li>\n\t<li><strong>Alagamentos e enxurradas: </strong>não atravesse ruas, pontes ou vias alagadas, a pé ou de veículo. A água pode esconder buracos, bueiros abertos e outros obstáculos, além de apresentar correnteza capaz de arrastar pessoas e veículos.</li>\n</ul>\n\n<p>Para receber avisos de risco por SMS, é necessário enviar o CEP da localidade para o número 40199. Em caso de emergência, a Defesa Civil pode ser acionada pelo número 199, e o Corpo de Bombeiros, pelo 193.</p>\n\nResposta aos temporais\n\n<p>O governador de São Paulo, Tarcísio de Freitas, se reúne neste sábado (19) com prefeitos de municípios afetados pelas <a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-de-sp-emite-alerta-extremo-apos-fortes-chuvas-e-mortes\" target=\"_blank\" rel=\"noopener nofollow\">fortes chuvas que atingiram o estado nos últimos dias</a>, para definir ações de resposta aos impactos do mau tempo. Está previsto que o governador visite Mogi das Cruzes, Suzano e Itaquaquecetuba, no Alto Tietê.</p>\n\n<p>Segundo o governo do estado, as reuniões vão definir o atendimento à população afetada, incluindo ajuda humanitária, e medidas para reduzir os efeitos dos temporais na região.</p>\n\n<p>No dia 10, Tarcísio de Freitas assinou um decreto que declara situação de emergência em dez municípios que foram afetados por fortes chuvas nos dias 6 e 7 de dezembro.</p>\n\n<p>A medida tem validade de 180 dias e contempla as cidades de Americana, Capivari, Corumbataí, Mombuca, Monte Mor, Nova Odessa, Piracicaba, Rafard, Santa Bárbara d’Oeste e Sumaré. </p>\n\nFamílias atingidas\n\n<p>O governo de São Paulo enviou 10 mil kits de linha branca, cada um com um fogão e uma geladeira, para famílias das regiões de Campinas e Piracicaba que perderam as casas nas enchentes de 6 e 7 de dezembro. Também foram liberados um auxílio de R$ 1 mil para as famílias atingidas e repasses de mais de R$ 7,7 milhões às prefeituras.</p>\n\n<p>No total, segundo o Palácio dos Bandeirantes, já foram destinados cerca de 17 mil itens de ajuda humanitária aos municípios afetados pelas fortes chuvas desde o início de dezembro.</p>\n\n<p>Nesta sexta-feira (18), a Defesa Civil estadual entregou kits dormitório, cestas básicas, kits de higiene, itens de limpeza e paletes de água a moradores do Jardim Pantanal, na zona leste da capital, região historicamente afetada pelas chuvas. </p>",
+   "imagem": "dados/imagens/defesa-civil-alerta-para-temporais-em-mogi-piracicaba-e-campinas.jpeg",
+   "autor": "Bruno Bocchini - repórter da Agência Brasil",
+   "data_iso": "2026-12-19T12:45:00-03:00",
+   "editoria": "Meio Ambiente",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-alerta-para-temporais-em-mogi-piracicaba-e-campinas",
+   "tags": [
+    "emergência ambiental",
+    "temporal",
+    "Defesa Civil",
+    "São Paulo",
+    "chuvas",
+    "mau tempo"
+   ]
+  },
+  {
+   "id": "moraes-concede-prisao-domiciliar-humanitaria-rodrigo-bacellar",
+   "titulo": "Moraes concede prisão domiciliar humanitária a Rodrigo Bacellar",
+   "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), autorizou que o ex-presidente da Assembleia Legislativa do Rio de Janeiro (Alerj) Rodrigo Bacellar (União Brasil) passe a cumprir prisão domiciliar humanitária. A decisão...",
+   "corpo_html": "<p>O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), autorizou que o ex-presidente da Assembleia Legislativa do Rio de Janeiro (Alerj) Rodrigo Bacellar (União Brasil) passe a cumprir prisão domiciliar humanitária. <strong>A decisão considera a necessidade de acompanhamento médico regular após uma cirurgia bariátrica.</strong></p>\n\n<p>Segundo relatório de uma junta médica apresentado no processo, Bacellar precisa monitorar regularmente os níveis de eletrólitos, vitaminas e lipídios no sangue, além de receber acompanhamento nas áreas de endocrinologia, cirurgia bariátrica e psiquiatria. Para Moraes, o estado de saúde do réu justifica a prisão domiciliar, desde que sejam mantidas as medidas de controle determinadas pela Justiça.</p>\n\nEntenda o caso\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mpf-processa-influenciador-e-redes-sociais-por-ataques-ana-elisa\" target=\"_blank\" rel=\"noopener nofollow\">MPF processa influenciador e redes sociais por ataques a Ana Elisa .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/receita-recupera-r-30-bilhoes-em-negociacoes-tributarias\" target=\"_blank\" rel=\"noopener nofollow\">Receita recupera R$ 30 bilhões em negociações tributárias .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/agu-processa-meta-e-tiktok-por-lucros-com-anuncios-de-bets\" target=\"_blank\" rel=\"noopener nofollow\">AGU processa Meta e TikTok por lucros com anúncios de bets.</a></li></ul><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2025-12/deputado-e-preso-no-rio-pela-pf-que-investiga-vazamento-de-operacao-0\" target=\"_blank\" rel=\"noopener nofollow\">Rodrigo Bacellar foi preso pela primeira vez em 3 de dezembro de 2025, durante a Operação Unha e Carne, da Polícia Federal. Na ocasião, ele ainda presidia a Alerj.</a></p>\n\n<p>A investigação apura o vazamento de informações sigilosas da Operação Zargun, que levou à prisão do então deputado estadual Thiego Raimundo de Oliveira Santos, conhecido como TH Joias, em setembro daquele ano. Ele é acusado de envolvimento com o Comando Vermelho (CV) e permanece à disposição da Justiça em um presídio federal fora do Rio de Janeiro.</p>\n\n<p>De acordo com a Polícia Federal, Bacellar teria avisado TH Joias sobre a operação na véspera do cumprimento dos mandados judiciais e o orientado a se desfazer de provas. Ele chegou a obter liberdade provisória, mas voltou a ser preso preventivamente em 27 de março deste ano.<br>\nMedidas</p>\n\n<p><strong>Bacellar deverá cumprir a prisão em seu endereço residencial e usar tornozeleira eletrônica. Ele também está proibido de manter contato com os demais envolvidos no processo, acessar redes sociais e deixar o país.</strong></p>\n\n<p>O ministro determinou ainda a suspensão dos documentos que autorizam o porte de armas e dos registros de colecionador, atirador desportivo e caçador (CACs). As visitas ficam restritas a advogados constituídos no processo e a pessoas previamente autorizadas pelo STF.</p>\n\n<p>Na decisão, Moraes destacou que “o descumprimento de qualquer uma das condições poderá levar à revogação da prisão domiciliar e ao retorno à prisão preventiva ou, se necessário, à transferência para um hospital penitenciário”.<br>\n<br>\n </p>",
+   "imagem": "dados/imagens/moraes-concede-prisao-domiciliar-humanitaria-rodrigo-bacellar.jpg",
+   "autor": "Douglas Corrêa - Repórter da Agência Brasil",
+   "data_iso": "2026-12-19T12:34:00-03:00",
+   "editoria": "Justiça",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-concede-prisao-domiciliar-humanitaria-rodrigo-bacellar",
+   "tags": [
+    "stf",
+    "Rodrigo Bacellar",
+    "Prisão domiciliar",
+    "Alexandre de Moraes",
+    "TH Joias",
+    "Alerj"
+   ]
+  },
+  {
    "id": "turistas-estrangeiros-gastam-recorde-de-r-555-bi-no-brasil-em-2026",
    "titulo": "Turistas estrangeiros gastaram recorde de R$ 55,5 bi no Brasil em 2026",
-   "resumo": "Os gastos de turistas internacionais no Brasil injetaram R$ 55,5 bilhões (US$ 10,1 bilhões) na economia brasileira entre janeiro e novembro de 2026, segundo dados divulgados pelo Ministério do Turismo na sexta-feira (18). O valor é o maior...",
-   "corpo_html": "<p>Os gastos de turistas internacionais no Brasil injetaram R$ 55,5 bilhões (US$ 10,1 bilhões) na economia brasileira entre janeiro e novembro de 2026, segundo dados divulgados pelo Ministério do Turismo na sexta-feira (18).</p>\n\n<p><strong>O valor é o maior já registrado para o período e representa um crescimento de 7,88% frente aos R$ 51,7 bilhões (US$ 9,4 bilhões) registrados no mesmo intervalo de 2025</strong>.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/operacao-verao-no-rio-criticas-de-trabalhadores-elogios-de-turistas\" target=\"_blank\" rel=\"noopener nofollow\">Operação Verão no Rio: críticas de trabalhadores, elogios de turistas.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/oscar-do-turismo-rio-e-eleito-melhor-destino-de-praia-sul-americano\" target=\"_blank\" rel=\"noopener nofollow\">Oscar do Turismo: Rio é eleito melhor destino de praia sul-americano.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasileiros-viajaram-mais-em-2025-e-gasto-com-turismo-bateu-recorde\" target=\"_blank\" rel=\"noopener nofollow\">Brasileiros viajaram mais em 2025; gasto com turismo bateu recorde.</a></li></ul>Com o resultado, o Brasil ultrapassou, com um ano de antecedência, as metas estipuladas pelo Plano Nacional de Turismo (PNT) para 2024 a 2027.</p>\n\n<p>A um mês do encerramento do ano, o ingresso de divisas superou tanto a meta de US$ 7,7 bilhões estabelecida para 2026 quanto a de US$ 8,2 bilhões prevista para 2027.</p>\n\nMais visitantes\n\n<p>Segundo a pasta, o avanço na movimentação econômica ganha ainda mais peso quando se observa que o país não superou apenas a meta de receita, mas também a de chegada de visitantes internacionais.</p>\n\n<p><strong>Entre janeiro e novembro, o país recebeu 8.269.124 turistas internacionais — o mesmo patamar de todo o ano de 2025</strong>.</p>\n\n<p>Com isso, a meta de 2026 (7,5 milhões) foi superada em 10,3%, e o objetivo para 2027 (8,1 milhões) também foi alcançado. </p>\n\n<p>Somente em novembro, o país recebeu 674.699 turistas internacionais, o segundo maior volume da série histórica para o mês, segundo dados do Ministério do Turismo.</p>\n\nVoos internacionais\n\n<p>​Segundo o Ministério do Turismo, <strong>o avanço do modal aéreo e a diversificação de mercados foram os motivos principais do aumento no gasto médio por visitante</strong>.</p>\n\n<p>Do total de estrangeiros, 71,8% desembarcaram de avião, somando um montante recorde de quase 6 milhões de passageiros, com alta de 7,8% sobre o observado em 2025.</p><!-- scald=481314:cheio_8colunas -->\n            \n        \n    <!-- END scald=481314 -->\nAlta movimentação na áera de embarque do Aeroporto Internacional do Recife. Foto: <strong>Rafa Neddermeyer/Agência Brasil</strong><!--END copyright=481314-->\n\n<p>Entre os turistas sul-americanos, as chegadas aéreas cresceram 5,3%, puxadas pela Argentina (+5,5%).</p>\n\n<p>​Paralelamente, o Brasil avançou em 20 mercados estratégicos, com destaque para a China, que saltou 82,6% no ano e superou a marca de 172 mil viajantes.</p>\n\nNordeste em alta\n\n<p>​Os números de 2026 mostram ainda que houve uma diversificação maior nos destinos buscados pelos estrangeiros, com o Nordeste liderando o crescimento percentual.</p>\n\n<p><strong>A região obteve um salto de 30,3% frente a 2025, registrando 561.013 visitantes (alta de 29,9% por via aérea)</strong>.</p>\n\n<p>O Rio Grande do Norte mais que dobrou o fluxo de estrangeiros (65.708 chegadas), enquanto Pernambuco (150.056) e Ceará (126.925) consolidaram os maiores volumes.</p><!-- scald=480800:cheio_8colunas -->\n            \n        \n    <!-- END scald=480800 -->\nVista da praia de Ponta Negra, em Natal, no Rio Grande do Norte. Foto: <strong>Fernando Frazão/Agência Brasil</strong><!--END copyright=480800-->\n\n<p>​O Sudeste seguiu como a principal porta de entrada, concentrando 57,9% do total nacional: São Paulo liderou o ranking, com 2.555.564 chegadas (30,9% do país; com acréscimo de 2,4%), seguido pelo Rio de Janeiro, com 2.185.576 visitantes (26,4% do total e alta de 10,8%).</p>\n\n<p>​Já na Região Norte, o Pará registrou 36.802 entradas internacionais, e o Acre contabilizou 22.499 no acumulado do ano.</p>",
+   "resumo": "Os gastos de turistas internacionais no Brasil injetaram R$ 55,5 bilhões (US$ 10,1 bilhões) na economia brasileira entre janeiro e novembro de 2026, segundo dados divulgados pelo Ministério do Turismo neste sábado (19). O valor é o maior...",
+   "corpo_html": "<p>Os gastos de turistas internacionais no Brasil injetaram R$ 55,5 bilhões (US$ 10,1 bilhões) na economia brasileira entre janeiro e novembro de 2026, segundo dados divulgados pelo Ministério do Turismo neste sábado (19).</p>\n\n<p><strong>O valor é o maior já registrado para o período e representa um crescimento de 7,88% frente aos R$ 51,7 bilhões (US$ 9,4 bilhões) registrados no mesmo intervalo de 2025</strong>.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/operacao-verao-no-rio-criticas-de-trabalhadores-elogios-de-turistas\" target=\"_blank\" rel=\"noopener nofollow\">Operação Verão no Rio: críticas de trabalhadores, elogios de turistas.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/oscar-do-turismo-rio-e-eleito-melhor-destino-de-praia-sul-americano\" target=\"_blank\" rel=\"noopener nofollow\">Oscar do Turismo: Rio é eleito melhor destino de praia sul-americano.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasileiros-viajaram-mais-em-2025-e-gasto-com-turismo-bateu-recorde\" target=\"_blank\" rel=\"noopener nofollow\">Brasileiros viajaram mais em 2025; gasto com turismo bateu recorde.</a></li></ul>Com o resultado, o Brasil ultrapassou, com um ano de antecedência, as metas estipuladas pelo Plano Nacional de Turismo (PNT) para 2024 a 2027.</p>\n\n<p>A um mês do encerramento do ano, o ingresso de divisas superou tanto a meta de US$ 7,7 bilhões estabelecida para 2026 quanto a de US$ 8,2 bilhões prevista para 2027.</p>\n\nMais visitantes\n\n<p>Segundo a pasta, o avanço na movimentação econômica ganha ainda mais peso quando se observa que o país não superou apenas a meta de receita, mas também a de chegada de visitantes internacionais.</p>\n\n<p><strong>Entre janeiro e novembro, o país recebeu 8.269.124 turistas internacionais — o mesmo patamar de todo o ano de 2025</strong>.</p>\n\n<p>Com isso, a meta de 2026 (7,5 milhões) foi superada em 10,3%, e o objetivo para 2027 (8,1 milhões) também foi alcançado. </p>\n\n<p>Somente em novembro, o país recebeu 674.699 turistas internacionais, o segundo maior volume da série histórica para o mês, segundo dados do Ministério do Turismo.</p>\n\nVoos internacionais\n\n<p>​Segundo o Ministério do Turismo, <strong>o avanço do modal aéreo e a diversificação de mercados foram os motivos principais do aumento no gasto médio por visitante</strong>.</p>\n\n<p>Do total de estrangeiros, 71,8% desembarcaram de avião, somando um montante recorde de quase 6 milhões de passageiros, com alta de 7,8% sobre o observado em 2025.</p><!-- scald=481314:cheio_8colunas -->\n            \n        \n    <!-- END scald=481314 -->\nAlta movimentação na áera de embarque do Aeroporto Internacional do Recife. Foto: <strong>Rafa Neddermeyer/Agência Brasil</strong><!--END copyright=481314-->\n\n<p>Entre os turistas sul-americanos, as chegadas aéreas cresceram 5,3%, puxadas pela Argentina (+5,5%).</p>\n\n<p>​Paralelamente, o Brasil avançou em 20 mercados estratégicos, com destaque para a China, que saltou 82,6% no ano e superou a marca de 172 mil viajantes.</p>\n\nNordeste em alta\n\n<p>​Os números de 2026 mostram ainda que houve uma diversificação maior nos destinos buscados pelos estrangeiros, com o Nordeste liderando o crescimento percentual.</p>\n\n<p><strong>A região obteve um salto de 30,3% frente a 2025, registrando 561.013 visitantes (alta de 29,9% por via aérea)</strong>.</p>\n\n<p>O Rio Grande do Norte mais que dobrou o fluxo de estrangeiros (65.708 chegadas), enquanto Pernambuco (150.056) e Ceará (126.925) consolidaram os maiores volumes.</p><!-- scald=480800:cheio_8colunas -->\n            \n        \n    <!-- END scald=480800 -->\nVista da praia de Ponta Negra, em Natal, no Rio Grande do Norte. Foto: <strong>Fernando Frazão/Agência Brasil</strong><!--END copyright=480800-->\n\n<p>​O Sudeste seguiu como a principal porta de entrada, concentrando 57,9% do total nacional: São Paulo liderou o ranking, com 2.555.564 chegadas (30,9% do país; com acréscimo de 2,4%), seguido pelo Rio de Janeiro, com 2.185.576 visitantes (26,4% do total e alta de 10,8%).</p>\n\n<p>​Já na Região Norte, o Pará registrou 36.802 entradas internacionais, e o Acre contabilizou 22.499 no acumulado do ano.</p>",
    "imagem": "dados/imagens/turistas-estrangeiros-gastam-recorde-de-r-555-bi-no-brasil-em-2026.jpg",
    "autor": "Luciano Nascimento - repórter da Agência Brasil",
    "data_iso": "2026-12-19T12:05:00-03:00",
@@ -36,17 +286,17 @@ window.GM_DADOS = {
    "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/turistas-estrangeiros-gastam-recorde-de-r-555-bi-no-brasil-em-2026",
    "tags": [
     "turismo",
-    "turismo internacional",
+    "Turismo Internacional",
     "Nordeste",
     "Ministério do Turismo",
-    "voos internacionais"
+    "Voos Internacionais"
    ]
   },
   {
    "id": "putin-volta-a-falar-ao-g20-depois-de-tres-anos-enquanto-a-ucrania-sai-da-declaracao-final",
    "titulo": "Putin volta a falar ao G20 depois de três anos, enquanto a Ucrânia sai da declaração final | No. 4",
-   "resumo": "A cúpula do G20 se reuniu nos dias 14 e 15 no Trump National Doral, o clube de golfe do presidente dos Estados Unidos, nos arredores de Miami. O encontro das vinte maiores economias do mundo aconteceu numa propriedade particular do...",
-   "corpo_html": "A cúpula do G20 se reuniu nos dias 14 e 15 no Trump National Doral, o clube de golfe do presidente dos Estados Unidos, nos arredores de Miami. O encontro das vinte maiores economias do mundo aconteceu numa propriedade particular do anfitrião, uma privatização inaceitável das relações internacionais. Para os jornalistas credenciados, não havia sequer […]\n<p><a href=\"https://www.brasildefato.com.br/colunista/leituras-moscovitas/2026/12/19/putin-volta-a-falar-ao-g20-depois-de-tres-anos-enquanto-a-ucrania-sai-da-declaracao-final/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "resumo": "Por vídeo, Putin falou de sanções e das condições para a paz numa cúpula no clube de golfe de Trump, cuja declaração final, por veto estadunidense, deixou de fora a guerra na Ucrânia pela primeira vez desde 2022. Em Moscou, o Banco Central...",
+   "corpo_html": "Por vídeo, Putin falou de sanções e das condições para a paz numa cúpula no clube de golfe de Trump, cuja declaração final, por veto estadunidense, deixou de fora a guerra na Ucrânia pela primeira vez desde 2022. Em Moscou, o Banco Central manteve os juros em 14% e pôs uma alta em discussão. Shoigu […]\n<p><a href=\"https://www.brasildefato.com.br/colunista/leituras-moscovitas/2026/12/19/putin-volta-a-falar-ao-g20-depois-de-tres-anos-enquanto-a-ucrania-sai-da-declaracao-final/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
    "imagem": "",
    "autor": "Leituras Moscovitas",
    "data_iso": "2026-12-19T14:46:34+00:00",
@@ -238,16 +488,16 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "especial-da-tv-brasil-celebra-leny-andrade-no-programa-cena-music",
-   "titulo": "Especial da TV Brasil celebra Leny Andrade no programa Cena Music",
+   "id": "tv-brasil-celebra-leny-andrade-no-programa-cena-musical",
+   "titulo": "TV Brasil celebra Leny Andrade no programa Cena Musical",
    "resumo": "Para homenagear a saudosa cantora Leny Andrade, ícone da música nacional e do jazz que deixou um legado inesquecível, marcado por sua voz inconfundível e interpretações memoráveis, o programa Cena Musical apresenta o show exclusivo \"Leny...",
    "corpo_html": "<p><strong>Para homenagear a saudosa cantora Leny Andrade, ícone da música nacional e do jazz que deixou um legado inesquecível, marcado por sua voz inconfundível e interpretações memoráveis, o programa <em>Cena Musical</em> apresenta o <em>show</em> exclusivo <em>\"Leny Sempre Presente\" </em>neste sábado (19), às 23h, na TV Brasil. </strong></p>\n\n<p><strong>O projeto inédito reúne três grandes amigos da artista, de diferentes gerações, para celebrar sua trajetória e a influência da estrela que atravessa o tempo. O espetáculo traz Áurea Martins e Gilson Peranzzetta, contemporâneos de Leny Andrade, ao lado do jovem João Maia, afilhado das divas.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2023-07/morre-no-rio-cantora-leny-andrade-aos-80-anos\" target=\"_blank\" rel=\"noopener nofollow\">Morre, no Rio, a cantora Leny Andrade, aos 80 anos.</a></li></ul>No palco do Espaço Cultural BNDES, o trio revisita canções do vasto repertório interpretado por Leny Andrade. Entre as músicas, destaque para clássicos como <em>Estamos aí</em>, <em>As Rosas Não Falam</em>, <em>O Sol Nascerá</em>, <em>Alvorada</em>, <em>Wave</em> e<em> Rio</em>, entre outras canções.</p>\n\n<p>A<strong> performance combina emoção, alegria, saudade e histórias que mantêm viva a memória de uma das grandes vozes da música brasileira.</strong> Com apresentação de Bia Aparecida e direção artística de Waldecir de Oliveira, a produção foi gravada em novembro pela equipe da emissora pública.</p>\n\n<p><strong>Além de Áurea Martins e João Maia (vozes) e Gilson Peranzzetta (piano), o especial produzido para reverenciar a obra de Leny Andrade tem a participação dos artistas Ricardo Costa (bateria) e Alexandre Ribeiro Cavallo (baixo).</strong></p>\n\n<p>O conteúdo inédito fica disponível no app <strong>TV Brasil Play</strong> e no <strong>Youtube</strong> do canal. Na nova temporada, o Cena Musical traz depoimentos dos convidados e bastidores das gravações. A sequência este ano ainda reúne <em>shows</em> de Hercule Gomes e Moyseis Marques entre outros nomes do cancioneiro nacional.</p>\n\nSobre a produção\n\n<p>Lançado em 2007, o Cena Musical é um programa da <strong>TV Brasil</strong> que leva ao público performances inéditas da música nacional. <strong>Desde 2017, os <em>shows </em>são gravados no Espaço Cultural BNDES, no Rio de Janeiro.</strong> Os <em>shows</em> podem ser acompanhados no <em>app</em><strong><em> </em>TV Brasil Play</strong> e no <strong>Youtube</strong> da emissora pública. <strong>A atração tem horário alternativo aos sábados, às 23h.</strong></p>\n\n<p>A produção exibe espetáculos que revelam e celebram a diversidade e a riqueza da sonoridade brasileira.<strong> O comando da atual temporada é de Bia Aparecida, cantora, jornalista e apresentadora do canal público.</strong> Na nova leva de episódios, a atração exibe performances exclusivas de personalidades de vários gêneros. Waldecir de Oliveira faz a direção artística do programa.</p>\n\n<blockquote>\n<p>\"Estou muito feliz em celebrar a estreia de uma nova temporada do Cena Musical na TV Brasil. É muito especial apresentar um programa que acredita na força e na diversidade da música nacional e abre espaço, de forma democrática, para diferentes sons, sotaques, histórias e gerações\", conta Bia Aparecida.</p>\n</blockquote>\n\n<p><strong>A apresentadora considera a música uma das maiores riquezas culturais do país. </strong></p>\n\n<blockquote>\n<p>\"Ela é sofisticada, inventiva e profundamente conectada com quem somos. Os convidados mostram a grandeza e a diversidade desse cenário. O programa Cena Musical é esse lugar de encontro, descoberta e celebração da nossa cultura e estou bem animada para dividir essa nova temporada com o público\", completa.</p>\n</blockquote>\n\n<p>Diretor artístico da atração, Waldecir de Oliveira explica a proposta da nova temporada.</p>\n\n<blockquote>\n<p>\"O Cena Musical reafirma a sua importância como um espaço plural e necessário para a música brasileira. O programa amplia a visibilidade de artistas de diferentes regiões, estilos e trajetórias para valorizar a riqueza cultural do país e fortalecer a circulação da produção nacional para novos públicos\", afirma.</p>\n</blockquote>\n\nAo vivo e <em>on demand</em>\n\n<p>Acompanhe a programação da <strong>TV Brasil</strong> pelo canal aberto, <strong>TV </strong>por assinatura e parabólica. <strong>Sintonize</strong>: <a href=\"https://tvbrasil.ebc.com.br/comosintonizar\" target=\"_blank\" rel=\"noopener nofollow\">https://tvbrasil.ebc.com.br/comosintonizar</a>.</p>",
-   "imagem": "dados/imagens/especial-da-tv-brasil-celebra-leny-andrade-no-programa-cena-music.jpg",
+   "imagem": "dados/imagens/tv-brasil-celebra-leny-andrade-no-programa-cena-musical.jpg",
    "autor": "Agência Brasil",
    "data_iso": "2026-12-19T09:04:00-03:00",
    "editoria": "Cultura",
    "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/especial-da-tv-brasil-celebra-leny-andrade-no-programa-cena-music",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-celebra-leny-andrade-no-programa-cena-musical",
    "tags": [
     "Especial da TV Brasil",
     "Leny Andrade",
@@ -313,21 +563,21 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "transposicao-do-velho-chico-agiu-como-seguro-durante-seca-diz-estudo",
-   "titulo": "Transposição do Velho Chico agiu como seguro durante seca, diz estudo",
+   "id": "transposicao-do-velho-chico-protegeu-cidades-durante-seca-diz-estudo",
+   "titulo": "Transposição do Velho Chico protegeu cidades durante seca, diz estudo",
    "resumo": "O Projeto de Integração do Rio São Francisco (PISF), considerado a maior obra de infraestrutura hídrica do país, funcionou como uma espécie de seguro durante momentos de seca mais intensa nas primeiras cidades beneficiadas. Além do reforço...",
    "corpo_html": "<p>O Projeto de Integração do Rio São Francisco (PISF), considerado a maior obra de infraestrutura hídrica do país, funcionou como uma espécie de seguro durante momentos de seca mais intensa nas primeiras cidades beneficiadas.</p>\n\n<p><strong>Além do reforço no abastecimento da população, a chegada da transposição proporcionou aos municípios redução da evasão escolar e das internações de crianças e evitou perdas na agricultura em momentos de piora da estiagem</strong>.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2025-07/vale-do-sao-francisco-e-desque-do-caminhos-da-reportagem-desta-segunda\" target=\"_blank\" rel=\"noopener nofollow\"> Caminhos da Reportagem: Vale do São Francisco, o sertão tecnológico.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-06/bacia-do-sao-francisco-petroleira-tera-de-recuperar-pocos-abandonados\" target=\"_blank\" rel=\"noopener nofollow\">Bacia do São Francisco: petroleira terá de recuperar poços abandonados.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-08/risco-de-desertificacao-no-brasil-ameaca-seguranca-hidrica-e-alimentar\" target=\"_blank\" rel=\"noopener nofollow\">Desertificação no Brasil ameaça segurança hídrica e alimentar.</a></li></ul>A constatação está no estudo <a href=\"https://blogdoibre.fgv.br/posts/projeto-de-integracao-do-rio-sao-francisco-e-resiliencia-seca-no-semiarido-brasileiro-uma\" target=\"_blank\" rel=\"noopener nofollow\"><em>Projeto de Integração do Rio São Francisco e resiliência à seca no Semiárido brasileiro: uma avaliação de impacto</em></a>. Publicado na última quarta-feira (16) pelo Instituto Brasileiro de Economia (Ibre) da Fundação Getulio Vargas (FGV), o artigo é de autoria dos pesquisadores Ramon Lima Ribeiro, Christiano Penna e Flávio Ataliba Barreto.</p>\n\nComparação com 2017\n\n<p>Para chegar aos resultados, os autores acompanharam dados dos 156 municípios que foram os primeiros a receber os recursos hídricos da transposição, em 2017.</p>\n\n<p>Eles foram comparados com 241 cidades que viriam a ser beneficiadas pelas obras em datas futuras, de acordo com o cronograma do PISF.</p>\n\n<p>Nos períodos em que a seca se intensificou, os pesquisadores identificaram:</p>\n\n<ul>\n\t<li><strong>Educação:</strong> 6,2 abandonos a menos no ensino médio a cada 1 mil alunos de escolas públicas.</li>\n\t<li><strong>Saúde:</strong> 2,77 internações a menos por desidratação para cada 10 mil crianças menores de 5 anos.</li>\n\t<li><strong>Mortalidade:</strong> mortes de crianças menores de 5 anos por doenças infecciosas e parasitárias ficaram cerca de 3,1% abaixo do esperado. O resultado foi semelhante para os óbitos pós-neonatais, em torno de 2,8% abaixo do esperado.</li>\n\t<li><strong>Agricultura:</strong> valor da produção agrícola ficou cerca de 16% acima (já descontada a inflação) do que ficaria se a cidade não tivesse tido acesso à transposição.</li>\n\t<li><strong>Economia:</strong> emprego agrícola formal ficou cerca de 9% acima do esperado sem o acesso antecipado à água.</li>\n</ul>\n\n<p>Em relação à agricultura, o estudo mostrou também que a garantia de água permitiu manter ou diversificar o que se plantava, isto é, os campos ficaram menos “reféns” de uma única cultura agrícola.</p>\n\n<p>A pesquisa utilizou as seguintes janelas de tempo para coletar os dados:</p>\n\n<ul>\n\t<li>Agricultura e mortalidade infantil: 1998 a 2019</li>\n\t<li>Internações por desidratação: 2011 a 2019</li>\n\t<li>Abandono no ensino médio: 2007 a 2019</li>\n</ul><!-- scald=425420:cheio_8colunas -->\n            \n        \n    <!-- END scald=425420 -->\nEstação de bombeamento EBI-I, no município de Cabrobó, marca o início da transposição do rio São Francisco no eixo norte. Foto: <strong>Marcelo Camargo/Agência Brasil</strong><!--END copyright=425420-->\n\nBeneficiados somente na seca\n\n<p>Os pesquisadores ressaltam que os resultados mostram o efeito da transposição especificamente em época de seca, ou seja, não significa que, em períodos chuvosos, os 156 municípios apresentariam indicadores melhores que os dos não beneficiados pelo PISF.</p>\n\n<p>\"Considere dois municípios submetidos à mesma redução de chuva. Antes do acesso à água transferida, uma seca mais intensa reduz o valor agrícola, eleva o risco de desfechos graves de saúde ou aumenta o abandono escolar. Depois da conexão funcional, o município continua sujeito à mesma redução de chuva, mas o dano associado pode ser menor\", explica o estudo.</p>\n\n<p>Para explicar os resultados, o estudo aponta que, quando a chuva falha, o município com acesso funcional ao PISF não depende apenas da precipitação local.</p>\n\n<p>A água transferida pode estabilizar reservatórios, rios receptores e redes de abastecimento, atenuando a escassez que, sem a obra, se espalharia pela economia e pela vida doméstica.</p>\n\nBenefícios da água\n\n<ul>\n\t<li>Na agricultura, com maior segurança de água, produtores conseguem preservar parte da atividade, diversificar culturas e manter emprego formal durante a seca.</li>\n\t<li>Na saúde infantil, a oferta de água mais confiável reduz a exposição ao estresse hídrico e a ambientes favoráveis a doenças.</li>\n\t<li>Na educação, ao atenuar a perda de renda e a instabilidade doméstica, a obra de transposição reduz a pressão para o adolescente deixar o ensino médio para trabalhar, migrar ou ajudar nas tarefas e cuidados da família.</li>\n</ul>\n\n<blockquote>\n<p>“Reduções de chuva de intensidade semelhante podem produzir consequências muito diferentes conforme famílias e economias locais disponham, ou não, de infraestrutura capaz de amortecer a escassez hídrica”, afirmam os autores.</p>\n</blockquote>\n\n \n\n<!-- scald=39423:cheio_8colunas -->\n            \n        \n    <!-- END scald=39423 -->\n<!--copyright=39423-->Transposição do Rio São Francisco - <strong>Divulgação/Ministério da Integração Nacional</strong><!--END copyright=39423-->\n\nConjunto de infraestrutura\n\n<p>Os pesquisadores recomendam que o monitoramento do PISF combine indicadores físicos e operacionais com \"medidas de resiliência condicionadas à intensidade da seca\".</p>\n\n<p>Eles acrescentam que o planejamento não pode se limitar aos canais hídricos principais.</p>\n\n<p>\"Reservatórios, adutoras, redes locais, monitoramento da qualidade da água, governança da irrigação, vigilância em saúde e ações de permanência escolar em anos secos são componentes necessários para transformar conectividade hidráulica em proteção efetiva\", escrevem.</p>\n\n<p>\"Em regiões sujeitas a choques climáticos recorrentes, o valor da infraestrutura hídrica reside tanto na água entregue quanto nas perdas econômicas e humanas que ela evita\", concluem.</p>\n\n<p>Para fazer o levantamento, os acadêmicos buscaram dados do Instituto Brasileiro de Geografia e Estatística (IBGE) e dos ministérios da Saúde, da Educação e do Trabalho e Emprego.</p><!-- scald=425408:cheio_8colunas -->\n            \n        \n    <!-- END scald=425408 -->\nEstação de bombeamento EBI-I, no município de Cabrobó, marca o início da transposição do Rio São Francisco no eixo norte. Foto: <strong>Marcelo Camargo/Agência Brasil</strong><!--END copyright=425408-->\n\nTransposição\n\n<p><a href=\"https://www12.senado.leg.br/noticias/materias/2017/06/05/senado-do-imperio-estudou-transposicao-do-rio-sao-francisco\" target=\"_blank\" rel=\"noopener nofollow\">Idealizada e sonhada desde os anos 1800</a>, a transposição do Rio São Francisco foi iniciada em 2007. </p>\n\n<p>As obras principais são compostas por 477 quilômetros (km) de canais, túneis, barragens e estações de bombeamento em dois eixos, Norte (260 km) e Leste (217 km).</p>\n\n<p>A intervenção na natureza foi projetada para garantir a segurança hídrica a 12 milhões de habitantes, em 390 municípios, nos estados de Pernambuco, Ceará, Paraíba e Rio Grande do Norte.</p>\n\n<p>A Agência Nacional de Águas e Saneamento Básico (ANA), vinculada ao Ministério da Integração e do Desenvolvimento Regional, determina que, a partir de 2027, o Plano de Integração do Rio São Francisco reserve 87% das águas para consumo humano.</p><!-- scald=483445:sem_processamento {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483445 -->\nProjeto de Integração do Rio São Francisco . Foto: <strong>Arte/ EBC</strong><!--END copyright=483445-->\n\nAndamento\n\n<p>De acordo com o ministério, os eixos Norte e Leste da transposição e o Ramal do Agreste já estão em operação. As obras em andamento são de expansão.</p>\n\n<p>O Ramal do Apodi, com cerca de 97% de execução, passa por ajustes finais e tem entrega prevista para 2027; o Ramal do Salgado, com cerca de 70%, deve ser concluído em 2027; e a ampliação do bombeamento do Eixo Norte só deve ficar pronta em 2028.</p>\n\n<p>O Ramal do Piancó ainda está em licitação, e o do Entremontes, em fase de estudos.</p>",
-   "imagem": "dados/imagens/transposicao-do-velho-chico-agiu-como-seguro-durante-seca-diz-estudo.jpg",
+   "imagem": "dados/imagens/transposicao-do-velho-chico-protegeu-cidades-durante-seca-diz-estudo.jpg",
    "autor": "Bruno de Freitas Moura ─ Repórter da Agência Brasil",
    "data_iso": "2026-12-19T08:09:00-03:00",
    "editoria": "Meio Ambiente",
    "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/transposicao-do-velho-chico-agiu-como-seguro-durante-seca-diz-estudo",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/transposicao-do-velho-chico-protegeu-cidades-durante-seca-diz-estudo",
    "tags": [
     "Rio São Francisco",
     "Transposição do Rio São Francisco",
     "Segurança hídrica",
-    "Saneamento Básico"
+    "saneamento básico"
    ]
   },
   {
@@ -428,26 +678,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "boulos-e-erika-hilton-confirmam-filiacao-ao-pt-em-evento-com-lula",
-   "titulo": "Boulos e Erika Hilton confirmam filiação ao PT em evento com Lula",
-   "resumo": "O Sindicato dos Metalúrgicos do ABC, em São Bernardo do Campo (SP), foi o palco para a confirmação da filiação ao PT de membros da Revolução Solidária, corrente do Psol, na noite desta sexta-feira (18), com a presença do presidente Luiz...",
-   "corpo_html": "O Sindicato dos Metalúrgicos do ABC, em São Bernardo do Campo (SP), foi o palco para a confirmação da filiação ao PT de membros da Revolução Solidária, corrente do Psol, na noite desta sexta-feira (18), com a presença do presidente Luiz Inácio Lula da Silva. O grupo, liderado por Guilherme Boulos, ministro da Secretaria-Geral da […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/18/boulos-e-erika-hilton-confirmam-filiacao-ao-pt-em-evento-com-lula/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Igor Carvalho",
-   "data_iso": "2026-12-19T00:36:08+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/18/boulos-e-erika-hilton-confirmam-filiacao-ao-pt-em-evento-com-lula/",
-   "tags": [
-    "alianças políticas",
-    "apoio a lula",
-    "célia xakriabá",
-    "conciliação política",
-    "deputados estaduais",
-    "deputados federais"
-   ]
-  },
-  {
    "id": "ministerio-da-saude-entrega-sp-3-mil-frascos-de-vacina-contra-mpox",
    "titulo": "Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox",
    "resumo": "O Ministério da Saúde entregou nesta sexta-feira (18) três mil frascos da vacina contra a mpox ao estado de São Paulo, que concentra o maior número de casos confirmados no país. Com a aplicação intradérmica, cada frasco permite até cinco...",
@@ -462,41 +692,6 @@ window.GM_DADOS = {
     "mpox",
     "Ministério da Saúde",
     "vacinas"
-   ]
-  },
-  {
-   "id": "gesto-de-lula-com-catadores-tem-peso-politico-importante-diz-cientista-politica",
-   "titulo": "Gesto de Lula com catadores ‘tem peso político importante’, diz cientista política",
-   "resumo": "O presidente da República, Luiz Inácio Lula da Silva (PT), sancionou, nesta sexta-feira (18), o Projeto de Lei Complementar (PLP) 321/2026, que amplia incentivos fiscais da reforma tributária para a cadeia da reciclagem e beneficia...",
-   "corpo_html": "O presidente da República, Luiz Inácio Lula da Silva (PT), sancionou, nesta sexta-feira (18), o Projeto de Lei Complementar (PLP) 321/2026, que amplia incentivos fiscais da reforma tributária para a cadeia da reciclagem e beneficia catadores e cooperativas. O anúncio foi feito por ele durante o tradicional Natal dos Catadores, na 13ª ExpoCatadores, realizada em […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/18/gesto-de-lula-com-catadores-tem-peso-politico-importante-diz-cientista-politica/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Larissa Bohrer",
-   "data_iso": "2026-12-18T23:32:06+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/18/gesto-de-lula-com-catadores-tem-peso-politico-importante-diz-cientista-politica/",
-   "tags": [
-    "Rádio Brasil de Fato",
-    "atuação social",
-    "brasil de fato",
-    "catadores de materiais",
-    "catadores de recicláveis",
-    "Coleta Seletiva"
-   ]
-  },
-  {
-   "id": "df-natal-carinhoso-acolhe-populacao-em-situacao-de-rua-e-contraria-invisibilidade",
-   "titulo": "DF: Natal Carinhoso acolhe população em situação de rua e contraria invisibilidade",
-   "resumo": "Ter uma refeição de qualidade, cuidar da aparência, fazer uma fotografia ou participar de uma atividade cultural são experiências que fazem parte do cotidiano de muitas pessoas, mas nem sempre estão ao alcance de quem vive em situação de...",
-   "corpo_html": "Ter uma refeição de qualidade, cuidar da aparência, fazer uma fotografia ou participar de uma atividade cultural são experiências que fazem parte do cotidiano de muitas pessoas, mas nem sempre estão ao alcance de quem vive em situação de rua. No Setor Comercial Sul (SCS), em Brasília, uma mobilização realizada nesta sexta-feira (18) buscou reunir […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/18/df-natal-carinhoso-acolhe-populacao-em-situacao-de-rua-e-contraria-invisibilidade/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Ana Gonçalves",
-   "data_iso": "2026-12-18T23:25:32+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/18/df-natal-carinhoso-acolhe-populacao-em-situacao-de-rua-e-contraria-invisibilidade/",
-   "tags": [
-    "Direitos Humanos"
    ]
   },
   {
@@ -532,61 +727,6 @@ window.GM_DADOS = {
     "bets",
     "meta",
     "tik tok"
-   ]
-  },
-  {
-   "id": "erika-hilton-diz-que-quer-disputar-prefeitura-de-sp-coloco-meu-nome-a-disposicao-do-pt",
-   "titulo": "Erika Hilton diz que quer disputar prefeitura de SP: ‘coloco meu nome à disposição do PT’",
-   "resumo": "A deputada federal Érika Hilton (ex-Psol-SP) anunciou, nesta sexta-feira (18), que pretende disputar as prévias do PT para a prefeitura de São Paulo, em 2028. A declaração foi dada pela deputada em sua chegada ao Sindicato dos Metalúrgicos...",
-   "corpo_html": "A deputada federal Érika Hilton (ex-Psol-SP) anunciou, nesta sexta-feira (18), que pretende disputar as prévias do PT para a prefeitura de São Paulo, em 2028. A declaração foi dada pela deputada em sua chegada ao Sindicato dos Metalúrgicos do ABC, em São Bernardo do Campo (SP), para o ato que confirmará sua filiação ao PT. […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/18/erika-hilton-diz-que-quer-disputar-prefeitura-de-sp-coloco-meu-nome-a-disposicao-do-pt/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Igor Carvalho",
-   "data_iso": "2026-12-18T23:10:06+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/18/erika-hilton-diz-que-quer-disputar-prefeitura-de-sp-coloco-meu-nome-a-disposicao-do-pt/",
-   "tags": [
-    "2028",
-    "ato político",
-    "candidatas à prefeitura",
-    "candidatura",
-    "candidatura ao governo",
-    "deputada federal"
-   ]
-  },
-  {
-   "id": "o-capitalismo-roubou-o-natal",
-   "titulo": "O capitalismo roubou o Natal",
-   "resumo": "O capitalismo roubou o Natal. Fez dele um aniversário sem aniversariante. Aliás, o capitalismo tem uma capacidade danada de sequestrar as festas. A Páscoa virou coelho e ovo de chocolate. O Dia Internacional das Mulheres, dia de luta por...",
-   "corpo_html": "O capitalismo roubou o Natal. Fez dele um aniversário sem aniversariante. Aliás, o capitalismo tem uma capacidade danada de sequestrar as festas. A Páscoa virou coelho e ovo de chocolate. O Dia Internacional das Mulheres, dia de luta por direitos, virou promoção de flores e perfumes. E o menino deitado numa manjedoura em Belém, na […]\n<p><a href=\"https://www.brasildefato.com.br/colunista/fabio-potiguar/2026/12/18/o-capitalismo-roubou-o-natal/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Fabio Potiguar",
-   "data_iso": "2026-12-18T23:02:15+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/colunista/fabio-potiguar/2026/12/18/o-capitalismo-roubou-o-natal/",
-   "tags": [
-    "capitalismo",
-    "comercialização do natal",
-    "natal e presentes",
-    "pernambuco",
-    "recife",
-    "shopping centers"
-   ]
-  },
-  {
-   "id": "deus-nos-honra-celina-leao-e-diplomada-governadora-do-df",
-   "titulo": "‘Deus nos honra’: Celina Leão é diplomada governadora do DF",
-   "resumo": "A governadora do Distrito Federal, Celina Leão (PP), foi diplomada nesta sexta-feira (18) pelo Tribunal Regional Eleitoral do Distrito Federal (TRE-DF), em uma cerimônia marcada por manifestações políticas e declarações sobre a situação...",
-   "corpo_html": "A governadora do Distrito Federal, Celina Leão (PP), foi diplomada nesta sexta-feira (18) pelo Tribunal Regional Eleitoral do Distrito Federal (TRE-DF), em uma cerimônia marcada por manifestações políticas e declarações sobre a situação financeira do governo. Em seu discurso, a chefe do Executivo falou sobre sua trajetória política, a relação com aliadas e os desafios […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/18/deus-nos-honra-celina-leao-e-diplomada-governadora-do-df/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Kennedy Cruz",
-   "data_iso": "2026-12-18T22:58:43+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/18/deus-nos-honra-celina-leao-e-diplomada-governadora-do-df/",
-   "tags": [
-    "distrito federal"
    ]
   },
   {
@@ -729,26 +869,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "fux-homologa-acordo-para-salvar-o-brb-e-manter-banco-publico",
-   "titulo": "Fux homologa acordo para salvar o BRB e manter banco público",
-   "resumo": "O ministro Luiz Fux, do Supremo Tribunal Federal (STF), homologou nesta sexta-feira (18) o acordo firmado entre o Governo do Distrito Federal (GDF) e a União para reestruturar financeiramente o Banco de Brasília (BRB). A instituição...",
-   "corpo_html": "<p><strong>O ministro Luiz Fux, do Supremo Tribunal Federal (STF), homologou nesta sexta-feira (18) o acordo firmado entre o Governo do Distrito Federal (GDF) e a União para reestruturar financeiramente o Banco de Brasília (BRB). </strong>A instituição enfrenta uma crise bilionária após operações com o Banco Master.</p>\n\n<p><strong>Com a decisão, o BRB <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brb-continuara-publico-apos-acordo-para-enfrentar-crise-diz-celina\" target=\"_blank\" rel=\"noopener nofollow\">permanecerá público</a> e sob controle do governo distrital. A solução afasta, neste momento, a possibilidade de federalização do banco.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/caso-master-mendonca-determina-o-bloqueio-de-bens-de-ibaneis-e-rueda\" target=\"_blank\" rel=\"noopener nofollow\">Caso Master: Mendonça determina o bloqueio de bens de Ibaneis e Rueda.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-arquiva-inquerito-sobre-interferencia-de-bolsonaro-na-pf\" target=\"_blank\" rel=\"noopener nofollow\">Moraes arquiva inquérito sobre interferência de Bolsonaro na PF.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-envia-proposta-de-novo-codigo-de-conduta-ministros-do-stf\" target=\"_blank\" rel=\"noopener nofollow\">Fachin envia proposta de novo código de conduta a ministros do STF.</a></li></ul><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no WhatsApp</a></p>\n\n<p>O acordo prevê a separação da parte sadia da parte ruim do BRB. As obrigações e os ativos relacionados às operações com o Master serão retirados do balanço do BRB, com a transferência dos valores para uma estrutura específica (uma nova estatal),  que ficará sob responsabilidade do GDF.</p>\n\nEmpréstimo da Caixa\n\n<p><strong>Um dos principais pontos da negociação é a concessão de um empréstimo de R$ 3 bilhões da Caixa Econômica Federal diretamente ao BRB.</strong></p>\n\n<p>O financiamento terá prazo de dez anos, com juros limitados a 100% do Certificado de Depósito Interbancário (CDI). O pagamento será realizado por meio da cessão de direitos creditórios ou de outros ativos financeiros pertencentes ao governo distrital.</p>\n\nFundo de reserva\n\n<p><strong>O acordo também prevê a criação de um fundo de reserva para honrar os depósitos judiciais de tribunais estaduais no BRB. Esse fundo será formado pelo aumento nominal a cada ano do Fundo Constitucional do DF (FCDF).</strong></p>\n\n<p>Caso os recursos do fundo de reserva sejam insuficientes para pagar os depósitos judiciais, está prevista uma segunda linha de crédito ao GDF, ainda sem valor definido e sem garantias do Tesouro Nacional. </p>\n\n<p>Para esse segundo empréstimo, o GDF deverá oferecer garantias à Caixa por meio de parcelas de receitas dos Fundos de Participação dos Estados e dos Municípios.</p>\n\nNova estrutura\n\n<p><strong>O acordo estabelece a criação de uma empresa pública não financeira pelo GDF. A estatal assumirá <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plano-para-brb-preve-repasse-de-divida-de-r-24-bi-ao-distrito-federal\" target=\"_blank\" rel=\"noopener nofollow\">obrigações relacionadas a R$ 24 bilhões</a> em depósitos judiciais e administrativos, precatórios, requisições de pequeno valor (RPVs) e fianças.</strong></p>\n\n<p>A Caixa ficará responsável pela administração dos pagamentos e deverá participar da estrutura de governança da nova empresa.</p>\n\n<p>O modelo também prevê um comitê gestor com representantes do Conselho Nacional de Justiça (CNJ), da Caixa e do Executivo distrital, para acompanhar a execução das medidas.</p>\n\nAdesão dos tribunais\n\n<p>Apesar da homologação, o acordo ainda depende da adesão integral de cinco tribunais de Justiça que mantêm depósitos judiciais no BRB:</p>\n\n<ul>\n\t<li>Distrito Federal;</li>\n\t<li>Alagoas;</li>\n\t<li>Bahia;</li>\n\t<li>Maranhão;</li>\n\t<li>Paraíba.</li>\n</ul>\n\n<p>As cortes deverão celebrar novos contratos com a Caixa, com prazo mínimo de 15 anos e remuneração limitada a 75% da taxa Selic.</p>\n\n<p>Até a decisão, Alagoas, Maranhão e Paraíba haviam manifestado concordância. O tribunal baiano pediu mais prazo, e o TJDFT ainda não respondeu.</p>\n\nCrise bilionária\n\n<p>A situação do BRB agravou-se após operações financeiras envolvendo o <a href=\"https://agenciabrasil.ebc.com.br/tags/daniel-vorcaro\" target=\"_blank\" rel=\"noopener nofollow\">Banco Master, de Daniel Vorcaro</a>.</p>\n\n<p>Em março de 2025, o banco público anunciou a intenção de adquirir parte da instituição privada. A negociação foi interrompida após o avanço das investigações sobre suspeitas de fraudes financeiras.</p>\n\n<p>Segundo o Ministério da Fazenda, o rombo do BRB está em torno de R$ 30 bilhões. A Polícia Federal aponta que, dos R$ 16,7 bilhões movimentados em operações relacionadas ao Master, pelo menos R$ 12,2 bilhões apresentam indícios de irregularidades.</p>\n\n<p>As investigações também alcançaram antigos dirigentes do banco e o ex-governador Ibaneis Rocha, alvo de mandados de busca e apreensão na 12ª fase da Operação Compliance Zero.</p>\n\nO que muda?\n\n<p>Na quinta-feira (17), a governadora Celina Leão (PP) afirmou que o acordo garante a <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brb-continuara-publico-apos-acordo-para-enfrentar-crise-diz-celina\" target=\"_blank\" rel=\"noopener nofollow\">continuidade da parte saudável do BRB como banco público</a>. Segundo ela, o acerto final busca proteger os correntistas e os depósitos judiciais.</p>\n\n<p>Na prática, a medida pretende retirar parte dos compromissos financeiros que pressionam o balanço da instituição, permitindo a reorganização das contas e a retomada da capacidade de captar recursos no mercado.</p>\n\n<p>A homologação representa um avanço nas negociações entre União e GDF. Entretanto, a recuperação efetiva do BRB dependerá da adesão dos tribunais e da execução das medidas financeiras previstas no acordo.</p>",
-   "imagem": "dados/imagens/fux-homologa-acordo-para-salvar-o-brb-e-manter-banco-publico.jpg",
-   "autor": "Wellton Máximo - Repórter da Agência Brasil",
-   "data_iso": "2026-12-18T18:03:00-03:00",
-   "editoria": "Justiça",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-homologa-acordo-para-salvar-o-brb-e-manter-banco-publico",
-   "tags": [
-    "BRB",
-    "Brasília",
-    "DF",
-    "Ibaneis Rocha",
-    "Operação Compliance Zero",
-    "Banco Master"
-   ]
-  },
-  {
    "id": "futuro-ministro-da-seguranca-alckmin-garante-firmeza-contra-o-crime",
    "titulo": "Futuro ministro da Segurança, Alckmin garante firmeza contra o crime",
    "resumo": "Indicado pelo presidente da República, Luiz Inácio Lula da Silva, para comandar o Ministério da Segurança Pública a partir de 2027, o vice-presidente Geraldo Alckmin sinalizou a intenção de agir com firmeza contra o crime organizado,...",
@@ -783,23 +903,6 @@ window.GM_DADOS = {
     "Plano Anual de Financiamento",
     "taxa Selic",
     "Tesouro Selic"
-   ]
-  },
-  {
-   "id": "moraes-arquiva-inquerito-sobre-interferencia-de-bolsonaro-na-pf",
-   "titulo": "Moraes arquiva inquérito sobre interferência de Bolsonaro na PF",
-   "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), determinou nesta sexta-feira (18) o arquivamento do inquérito em que o ex-presidente Jair Bolsonaro era investigado por suposta interferência na Polícia Federal (PF)....",
-   "corpo_html": "<p><strong>O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), determinou nesta sexta-feira (18) o arquivamento do inquérito em que o ex-presidente Jair Bolsonaro era investigado por suposta interferência na Polícia Federal (PF). </strong></p>\n\n<p><strong>Moraes seguiu parecer da Procuradoria-Geral da República (PGR), que disse não haver provas suficientes para embasar uma denúncia contra o ex-presidente. </strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2025-10/moraes-autoriza-investigacao-sobre-interferencia-de-bolsonaro-na-pf\" target=\"_blank\" rel=\"noopener nofollow\">Moraes autoriza investigação sobre interferência de Bolsonaro na PF.</a></li></ul>O caso está relacionado ao episódio de 2020 que resultou na saída do então ministro da Justiça Sergio Moro do governo de Jair Bolsonaro, a quem acusou de tentar interferir na PF por meio da troca de diretores e da manipulação de investigações sobre seus familiares. </p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no WhatsApp</a></p>\n\nEntenda\n\n<p><strong>Após as acusações de Moro, a PF abriu um inquérito, mas em 2022 <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2022-03/pf-conclui-que-nao-houve-interferencia-do-presidente-na-corporacao\" target=\"_blank\" rel=\"noopener nofollow\">disse não ter encontrado “nenhuma prova consistente”</a> de conduta criminosa por parte de Bolsonaro. </strong>Na ocasião, os investigadores também descartaram indiciar o ex-ministro da Justiça por denunciação caluniosa. </p>\n\n<p>O processo, no entanto, <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2025-10/pgr-pede-retomada-de-inquerito-sobre-interferencia-de-bolsonaro-na-pf\" target=\"_blank\" rel=\"noopener nofollow\">foi retomado em outubro de 2025, a pedido do procurador-geral da República, Paulo Gonet</a>. Na ocasião, o PGR disse ter tido acesso a conversas no aplicativo de mensagens WhatsApp entre Moro e Bolsonaro, sugestivas de que o ex-presidente de fato teria interferido na PF.  </p>\n\n<p>As mensagens foram reveladas pelo próprio Moro, que criticou as conclusões da PF ainda em 2022, quando afirmou que “as quatro trocas de diretoria falam mais” que o relatório policial. </p>\n\n<p>Antigo juiz responsável pela Operação Lava Jato, Moro deixou a magistratura para fazer parte do governo de Bolsonaro, mas rompeu com o político depois que o então presidente demitiu seu indicado para a chefia da PF, o delegado Maurício Valeixo. </p>\n\n<p>Moro deixou o governo e se elegeu senador pelo Paraná. Nas últimas eleições, em outubro, ele foi eleito novo governador do estado, com posse marcada para 6 de janeiro. </p>",
-   "imagem": "dados/imagens/moraes-arquiva-inquerito-sobre-interferencia-de-bolsonaro-na-pf.jpg",
-   "autor": "Felipe Pontes - Repórter da Agência Brasil",
-   "data_iso": "2026-12-18T16:03:00-03:00",
-   "editoria": "Justiça",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-arquiva-inquerito-sobre-interferencia-de-bolsonaro-na-pf",
-   "tags": [
-    "Alexandre de Moraes",
-    "Jair Bolsonaro",
-    "Polícia Federal"
    ]
   },
   {
@@ -890,62 +993,6 @@ window.GM_DADOS = {
     "cultura",
     "política",
     "São Paulo"
-   ]
-  },
-  {
-   "id": "caso-master-mendonca-determina-o-bloqueio-de-bens-de-ibaneis-e-rueda",
-   "titulo": "Caso Master: Mendonça determina o bloqueio de bens de Ibaneis e Rueda",
-   "resumo": "O ministro André Mendonça, relator do caso Master no Supremo Tribunal Federal (STF), determinou o bloqueio de bens do ex-governador do Distrito Federal Ibaneis Rocha, bem como do presidente do partido União Brasil, Antônio Rueda. Os dois...",
-   "corpo_html": "<p><strong>O ministro André Mendonça, relator do caso Master no Supremo Tribunal Federal (STF), determinou o bloqueio de bens do ex-governador do Distrito Federal Ibaneis Rocha, bem como do presidente do partido União Brasil, Antônio Rueda. </strong></p>\n\n<p>Os dois estão na mira da Polícia Federal (PF), que apura crimes de corrupção e fraude numa negociação fracassada de compra do antigo Banco Master pelo BRB, banco público controlado pelo governo do Distrito Federal. </p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-reduz-mais-30-penas-de-condenados-por-atos-golpistas-de-81\" target=\"_blank\" rel=\"noopener nofollow\">Moraes reduz mais 30 penas de condenados por atos golpistas de 8/1.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-envia-proposta-de-novo-codigo-de-conduta-ministros-do-stf\" target=\"_blank\" rel=\"noopener nofollow\">Fachin envia proposta de novo código de conduta a ministros do STF.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/caso-master-pf-prende-empresario-ligado-ibaneis-e-vorcaro\" target=\"_blank\" rel=\"noopener nofollow\">PF prende Leonardo Valverde, apontado como elo entre Ibaneis e Vorcaro.</a></li></ul><strong>De acordo com relatórios parciais da PF, Rueda teria atuado para colocar em contato direto o executivo Paulo Henrique Costa, presidente do BRB à época da negociação, e Daniel Vorcaro, então dono do Master. </strong></p>\n\n<p>Movimentações financeiras do escritório de advocacia de Rueda estão sob investigação, bem como possíveis recebimentos de quantias em espécie por parte de Ibaneis. Preso preventivamente, Costa foi indiciado pela PF em outubro, sob a suspeita de ter recebido propina na forma de imóveis de luxo. </p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da Agência Brasil no WhatsApp</a></p>\n\n<p>O dinheiro vivo supostamente repassado ao ex-governador seria viabilizado pelo empresário Antônio Carlos Freixo Júnior, conhecido como Mineiro. Ele fechou acordo de colaboração premiada e auxilia nas investigações. </p>\n\n<p>Segundo a PF, o dinheiro era obtido por Mineiro por intermédio de uma empresa de pagamentos e de uma rede de casas lotéricas. O empresário mantinha uma estrutura para o transporte ilegal de valores, com um motorista e um piloto de avião dedicados à tarefa. </p>\n\n<p>Na última terça (15), <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/ibaneis-rocha-e-alvo-de-nova-fase-da-operacao-compliance-zero\" target=\"_blank\" rel=\"noopener nofollow\">Ibaneis foi alvo de mandado de busca e apreensão</a>, na 12ª fase da Operação Compliance Zero, que apura as fraudes no Master. Ele teve carros, joias, relógios e outros objetos de luxo apreendidos. </p>\n\n<p>Além do bloqueio de contas, o ex-governador foi proibido de deixar o país e teve o passaporte apreendido. </p>\n\n<p>A <strong>Agência Brasil</strong> busca contato com a defesa dos citados para posicionamento. </p>\n\n<p>Em nota divulgada na terça, o advogado Antônio Carlos de Almeida Castro, o Kakay, que representa Ibaneis, disse que “o resultado da busca e apreensão somente confirmará o que o governador afirma desde o primeiro momento, ou seja, ele não tem nenhuma responsabilidade nas decisões referentes ao BRB neste caso do Master”. </p>",
-   "imagem": "dados/imagens/caso-master-mendonca-determina-o-bloqueio-de-bens-de-ibaneis-e-rueda.jpg",
-   "autor": "Felipe Pontes - Repórter da Agência Brasil",
-   "data_iso": "2026-12-18T14:00:00-03:00",
-   "editoria": "Justiça",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/caso-master-mendonca-determina-o-bloqueio-de-bens-de-ibaneis-e-rueda",
-   "tags": [
-    "Banco Master",
-    "Ibaneis Rocha",
-    "Antônio Rueda",
-    "BRB",
-    "corrupção"
-   ]
-  },
-  {
-   "id": "moraes-reduz-mais-30-penas-de-condenados-por-atos-golpistas-de-81",
-   "titulo": "Moraes reduz mais 30 penas de condenados por atos golpistas de 8/1",
-   "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), despachou nesta sexta-feira (18) a revisão das penas de mais 30 condenados pelos atos golpistas de 8 de janeiro de 2023, quando apoiadores do ex-presidente Jair Bolsonaro...",
-   "corpo_html": "<p>O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), despachou nesta sexta-feira (18) a revisão das penas de mais 30 condenados pelos atos golpistas de 8 de janeiro de 2023, quando apoiadores do ex-presidente Jair Bolsonaro invadiram e depredaram as sedes dos Três Poderes, em Brasília. </p>\n\n<p><strong>A análise <a href=\"https://noticias.stf.jus.br/postsnoticias/stf-determina-recalculo-de-penas-em-mais-30-execucoes-penais-por-crimes-contra-a-democracia/\" target=\"_blank\" rel=\"noopener nofollow\">começou por 37 processos</a>, na quinta, com prioridade para condenados presos e aqueles com as menores penas, informou o gabinete de Moraes. Com isso, já são 67 recálculos. As novas decisões podem ser encontradas no portal do STF.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-envia-proposta-de-novo-codigo-de-conduta-ministros-do-stf\" target=\"_blank\" rel=\"noopener nofollow\">Fachin envia proposta de novo código de conduta a ministros do STF.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/caso-master-pf-prende-empresario-ligado-ibaneis-e-vorcaro\" target=\"_blank\" rel=\"noopener nofollow\">PF prende Leonardo Valverde, apontado como elo entre Ibaneis e Vorcaro.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-faz-apelo-para-tse-definir-situacao-de-dallagnol\" target=\"_blank\" rel=\"noopener nofollow\">Fachin faz apelo para TSE definir situação de Dallagnol.</a></li></ul>O novo cálculo tem por base os critérios definidos no julgamento que validou a Lei da Dosimetria. A análise foi encerrada na terça-feira (15) pelo plenário do STF. Prevaleceu ao final o voto do relator, o próprio Moraes, <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/ao-validar-lei-da-dosimetria-stf-abre-caminho-para-reducoes-de-pena\" target=\"_blank\" rel=\"noopener nofollow\">que validou parcialmente as novas regras</a> para o cálculo das penas para crimes contra o Estado Democrático de Direito. </p>\n\n<p><strong>Pelas novas regras, por exemplo, quando mais de um crime tiver sido cometido a partir de um mesmo ato criminoso, prevalece apenas a pena do crime mais grave, sem a necessidade de se somar as penas de cada crime, entre outras mudanças. </strong></p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\"><strong>&gt;&gt; Siga o canal da Agência Brasil no WhatsApp</strong></a></p>\n\n<p>Isso permite, por exemplo, aglutinar os crimes de tentativa de abolir o Estado Democrático de Direito e o de golpe de Estado, se tiverem sido praticados num mesmo contexto. </p>\n\n<p>Outra mudança diz respeito aos crimes cometidos no contexto de multidão. Pela decisão do plenário, fica aberta a possibilidade de que, nesses casos, haja uma atenuante e consequente redução de pena. A hipótese, contudo, deve ser analisada caso a caso. </p>\n\n<p>A legislação também alterou a forma de progressão de regime de todos os presos, com mudanças de critérios para a concessão do benefício. Uma delas foi a retirada dos crimes contra o Estado Democrático de Direito do rol de delitos praticados mediante violência e grave ameaça, o que reduziu de 20% para 1/6 o tempo mínimo de cumprimento de pena. </p>\n\n<p><strong>A decisão do plenário do STF tem o potencial de beneficiar diretamente 454 condenados pelos atos golpistas de 8 de janeiro, além de outros 28 condenados pela trama golpista, incluindo o próprio Bolsonaro. </strong></p>\n\n<p>Para que a nova legislação tenha efeito, porém, é preciso que cada condenado apresente recurso ao juiz responsável por supervisionar sua execução penal. No caso do 8 de janeiro e da trama golpista, esse magistrado é o próprio Alexandre de Moraes. </p>\n\n<p>A defesa do ex-presidente pediu a Moraes o recálculo da pena a qual foi condenado por liderar a trama golpista. Os advogados pediram a redução de <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2025-09/stf-condena-bolsonaro-27-anos-e-tres-meses-de-prisao\" target=\"_blank\" rel=\"noopener nofollow\">27 anos e 3 meses</a> de prisão para 22 anos 1 mês e 10 dias. </p>\n\n<p>No momento, Bolsonaro cumpre a pena em casa, por razões médico-humanitárias. Caso a punição seja reduzida, ele pode ser beneficiado com a progressão de regime antes de atingir os quatro anos de reclusão. </p>\n\n<p>Em nota, o Supremo Tribunal Federal (STF) lembrou que o novo entendimento não abre brecha para concessão futura de anistia, perdão ou clemência pelos crimes contra o Estado Democrático de Direito, por isso ser proibido pela Constituição. </p>",
-   "imagem": "dados/imagens/moraes-reduz-mais-30-penas-de-condenados-por-atos-golpistas-de-81.jpg",
-   "autor": "Felipe Pontes - Repórter da Agência Brasil",
-   "data_iso": "2026-12-18T13:05:00-03:00",
-   "editoria": "Justiça",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-reduz-mais-30-penas-de-condenados-por-atos-golpistas-de-81",
-   "tags": [
-    "stf",
-    "Lei da Dosimetria",
-    "atos antidemocráticos"
-   ]
-  },
-  {
-   "id": "fachin-envia-proposta-de-novo-codigo-de-conduta-ministros-do-stf",
-   "titulo": "Fachin envia proposta de novo código de conduta a ministros do STF",
-   "resumo": "Ao encerrar o ano no Poder Judiciário, o presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, anunciou nesta sexta-feira (18) ter enviado aos pares uma proposta para o primeiro código de conduta para ministros da Corte. A...",
-   "corpo_html": "<p>Ao encerrar o ano no Poder Judiciário, o presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, anunciou nesta sexta-feira (18) ter enviado aos pares uma proposta para o primeiro código de conduta para ministros da Corte. </p>\n\n<p>A minuta foi preparada pela ministra Cármen Lúcia, que recebeu a missão diretamente de Fachin após uma série de crises institucionais em torno do envolvimento de ministros do STF com o caso do Banco Master. <strong>Os ministros terão 90 dias para analisar e fazer propostas ao novo código, afirmou Fachin. </strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/gilmar-pede-sess%C3%A3o-urgente-para-limitar-decisoes-individuais-no-stf\" target=\"_blank\" rel=\"noopener nofollow\">Gilmar pede sessão urgente para limitar decisões individuais no STF.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-faz-apelo-para-tse-definir-situacao-de-dallagnol\" target=\"_blank\" rel=\"noopener nofollow\">Fachin faz apelo para TSE definir situação de Dallagnol.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pgr-tem-15-dias-para-dar-parecer-sobre-julgamento-de-ministros-do-stf\" target=\"_blank\" rel=\"noopener nofollow\">PGR tem 15 dias para dar parecer sobre julgamento de ministros do STF.</a></li></ul>Em seu discurso nesta sexta-feira (18), Fachin disse que sua presidência “está comprometida em garantir que nós [os ministros], como tribunal, observemos os mais elevados padrões de conduta”.  </p>\n\n<p>O presidente do STF disse ainda não haver dúvidas de que a Corte passa por um período de \"asperezas\", mas que a instituição saberá atravessar os desafios. </p>\n\n<p>Em 2026, pela primeira vez na história, o STF teve que lidar com um pedido da Polícia Federal (PF) para investigar um de seus ministros. Fachin afirmou que \"ninguém está acima da lei\" e que \"ninguém está abaixo das garantias [da Constituição Federal]\".</p>\n\n<blockquote>\n<p>\"O tribunal tem um dever institucional de transparência e dele não é possível recuar\", disse o presidente da Corte. </p>\n</blockquote>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da Agência Brasil no WhatsApp</a></p>\n\n<!-- scald=483410:cheio_8colunas -->\n            \n        \n    <!-- END scald=483410 -->\n<!--copyright=483410-->Edson Fachin na sessão plenária de encerramento do Ano Judiciário. Foto: <strong>Rosinei Coutinho/STF</strong><!--END copyright=483410-->\n\nCrises institucionais \n\n<p>Neste ano, o STF mergulhou em uma crise institucional sem precedentes quando o ministro André Mendonça, na condição de relator, <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-09/mendonca-que-levar-ao-plenario-conversas-atribuidas-vorcaro-e-moraes\" target=\"_blank\" rel=\"noopener nofollow\">tornou público um relatório da PF</a> sobre supostas ligações entre o ministro Alexandre de Moraes e o ex-banqueiro Daniel Vorcaro. </p>\n\n<p>Antigo dono do Banco Master e preso preventivamente, Vorcaro é o principal alvo da <a href=\"https://agenciabrasil.ebc.com.br/tags/operacao-compliance-zero\" target=\"_blank\" rel=\"noopener nofollow\">Operação Compliance Zero</a>, que investiga a corrupção de agentes públicos e fraudes financeiras bilionárias. </p>\n\n<p>Em seguida à divulgação do relatório, <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-09/moraes-encaminha-fachin-pedido-de-investigacao-contra-mendonca\" target=\"_blank\" rel=\"noopener nofollow\">Moraes divulgou ele próprio documentos internos da PF</a>, não assinados, segundo os quais Mendonça poderia estar conduzindo a operação de modo a atingir pessoas específicas. </p>\n\n<p><strong>Tanto Moraes como Mendonça trocaram acusações e pedidos de investigação um contra o outro, que foram enviados a Fachin</strong>. O presidente do STF decidiu pautar o tema para uma sessão extraordinária em 15 de setembro. </p>\n\n<p>Dias antes do julgamento, uma guerra de liminares opôs Mendonça e o ministro Flávio Dino. Primeiro, Mendonça decidiu afastar do cargo, de forma monocrática (individual), o diretor da PF, Andrei Rodrigues. Em seguida, Dino restituiu o delegado ao cargo. Na ocasião, foi necessária uma intervenção de Fachin, suspendendo ambas as decisões. </p>\n\n<p>Em seguida, <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-09/moraes-acusa-mendonca-de-querer-incluir-seu-nome-em-delacao-de-vorcaro\" target=\"_blank\" rel=\"noopener nofollow\">o julgamento sobre o pedido de investigação contra Moraes acabou marcado por bate-bocas entre alas opostas</a>. A análise foi então interrompida por um pedido de vista do ministro Flávio Dino, e uma nova sessão para apreciar a questão ficou para 2027. </p>\n\nColegialidade\n\n<p>Nesta semana, o STF voltou a ter decisões contrárias trocadas entre dois de seus ministros. Dessa vez,<a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-suspende-diplomacao-de-deltan-dallagnol-como-senador-pelo-pr\" target=\"_blank\" rel=\"noopener nofollow\"> Dino decidiu barrar a diplomação do ex-procurador Deltan Dallagnol</a>. O antigo coordenador da Operação Lava Jato, que foi eleito senador pelo Paraná, tem a regularidade de seu registro de candidatura ainda em julgamento no Tribunal Superior Eleitoral (TSE). </p>\n\n<p><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-manda-restabelecer-validade-de-diplomacao-de-deltan-dallagnol\" target=\"_blank\" rel=\"noopener nofollow\">O ministro Luiz Fux, porém, proferiu em seguida sucessivas decisões em sentido contrário, para garantir a diplomação</a>. O impasse levou Fachin a fazer um apelo, nesta sexta, para que os ministros parem de decidir individualmente sobre o caso e prestigiem a colegialidade, isto é, as decisões tomadas em grupo. </p>\n\n<p>Também nesta sexta (18), na cerimônia de encerramento do ano judiciário, o decano do STF, ministro Gilmar Mendes, voltou a levantar uma questão de ordem para que o plenário decida em breve se um ministro da Corte tem mesmo o poder de derrubar decisão de outro.</p>\n\n<p>\"Liminares pululam. Todas liminares autofágicas, que comprometem a seriedade e a institucionalidade da Corte\", observou Mendes. \"Reputo extremamente urgente para que haja regras regimentais que salvem a institucionalidade de aventuras\".</p>",
-   "imagem": "dados/imagens/fachin-envia-proposta-de-novo-codigo-de-conduta-ministros-do-stf.jpg",
-   "autor": "Felipe Pontes - repórter da Agência Brasil",
-   "data_iso": "2026-12-18T12:59:00-03:00",
-   "editoria": "Justiça",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-envia-proposta-de-novo-codigo-de-conduta-ministros-do-stf",
-   "tags": [
-    "stf",
-    "Supremo Tribunal Federal",
-    "Edson Fachin",
-    "código de conduta do STF",
-    "Alexandre de Moraes",
-    "André Mendonça"
    ]
   },
   {
@@ -1095,58 +1142,6 @@ window.GM_DADOS = {
     "Nordeste",
     "Ministério do Meio Ambiente"
    ]
-  },
-  {
-   "id": "1855209",
-   "titulo": "RD Congo: Ataques em hospitais fazem ebola se espalhar ainda mais",
-   "resumo": "Atuação de grupos armados gera medo aos moradores e aos profissionais de saúde; pacientes e pessoas com suspeita de infecção fogem em busca de segurança, mas levam consigo a doença, dificultando ações de controle e rastreamento; violência...",
-   "corpo_html": "Atuação de grupos armados gera medo aos moradores e aos profissionais de saúde; pacientes e pessoas com suspeita de infecção fogem em busca de segurança, mas levam consigo a doença, dificultando ações de controle e rastreamento; violência impede congoleses de chegar a unidades de saúde.&nbsp;",
-   "imagem": "dados/imagens/1855209.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-18T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855209",
-   "tags": []
-  },
-  {
-   "id": "1855175",
-   "titulo": "Índia precisa efetivar direitos de pessoas com deficiência, diz relatora da ONU",
-   "resumo": "Recomendações da especialista independente sobre o tema incluem dados confiáveis, autonomia e independência, emprego em áreas como IA e foco em mulheres e meninas; relatora especial da ONU defende ainda o reforço de direitos do grupo.&nbsp;",
-   "corpo_html": "Recomendações da especialista independente sobre o tema incluem dados confiáveis, autonomia e independência, emprego em áreas como IA e foco em mulheres e meninas; relatora especial da ONU defende ainda o reforço de direitos do grupo.&nbsp;",
-   "imagem": "dados/imagens/1855175.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-18T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855175",
-   "tags": []
-  },
-  {
-   "id": "1855163",
-   "titulo": "ONU: Tráfico de drogas ameaça paz na África Ocidental e corrói instituições",
-   "resumo": "Enviado especial das Nações Unidas na região e no Sahel diz que com avanço, as transações deixaram de ser apenas uma questão de trânsito internacional para se tornar uma ameaça direta à estabilidade política, saúde pública e segurança...",
-   "corpo_html": "Enviado especial das Nações Unidas na região e no Sahel diz que com avanço, as transações deixaram de ser apenas uma questão de trânsito internacional para se tornar uma ameaça direta à estabilidade política, saúde pública e segurança regional.&nbsp;",
-   "imagem": "dados/imagens/1855163.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-18T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855163",
-   "tags": []
-  },
-  {
-   "id": "1855204",
-   "titulo": "Em Dia Internacional, ONU diz que migração bem gerida é força para o bem",
-   "resumo": "São 168 milhões de trabalhadores vivendo fora de seus países de origem em movimento que impulsiona desenvolvimento de diversas formas; para secretário-geral, migração traz prosperidade e faz parte de mundo interconectado; remessas impactam...",
-   "corpo_html": "São 168 milhões de trabalhadores vivendo fora de seus países de origem em movimento que impulsiona desenvolvimento de diversas formas; para secretário-geral, migração traz prosperidade e faz parte de mundo interconectado; remessas impactam 1 bilhão de pessoas.",
-   "imagem": "dados/imagens/1855204.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-18T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855204",
-   "tags": []
   },
   {
    "id": "procon-rj-encontra-irregularidades-na-venda-de-bacalhau",
@@ -1697,71 +1692,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "1855203",
-   "titulo": "Com 1 milhão de civis sob cerco no Iêmen, ONU fala em catástrofe humanitária",
-   "resumo": "População da cidade de Taiz está retida em zona de guerra e isolada de suprimentos essenciais; tráfego de caminhões caiu 80% e custo da cesta básica subiu 75%; chefe de Direitos Humanos pediu reabertura de rotas e entrada de ajuda...",
-   "corpo_html": "População da cidade de Taiz está retida em zona de guerra e isolada de suprimentos essenciais; tráfego de caminhões caiu 80% e custo da cesta básica subiu 75%; chefe de Direitos Humanos pediu reabertura de rotas e entrada de ajuda humanitária.",
-   "imagem": "dados/imagens/1855203.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-17T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855203",
-   "tags": []
-  },
-  {
-   "id": "1855200",
-   "titulo": "Brasil tem que enfrentar desigualdades estruturais para vencer pobreza, diz relatora",
-   "resumo": "Especialista em direitos humanos encerrou visita de nove dias ao país; Elena Díaz Galán lembra que mais de 52 milhões de brasileiros são pobres enquanto 9,8 milhões vivem em extrema pobreza; violência, discriminação e acesso desigual a...",
-   "corpo_html": "Especialista em direitos humanos encerrou visita de nove dias ao país; Elena Díaz Galán lembra que mais de 52 milhões de brasileiros são pobres enquanto 9,8 milhões vivem em extrema pobreza; violência, discriminação e acesso desigual a serviços agravam situação.",
-   "imagem": "dados/imagens/1855200.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-17T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855200",
-   "tags": []
-  },
-  {
-   "id": "1855196",
-   "titulo": "Pequenos agricultores, em Moçambique, já sentem efeitos de um forte El Niño",
-   "resumo": "Plantio já está sendo adiado devido à falta de chuvas; Fundo Internacional para o Desenvolvimento Agrícola, Ifad, atua no país para fortalecer a resiliência dos agricultores aos choques climáticos.",
-   "corpo_html": "Plantio já está sendo adiado devido à falta de chuvas; Fundo Internacional para o Desenvolvimento Agrícola, Ifad, atua no país para fortalecer a resiliência dos agricultores aos choques climáticos.",
-   "imagem": "dados/imagens/1855196.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-17T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855196",
-   "tags": []
-  },
-  {
-   "id": "1855198",
-   "titulo": "Deepfakes: quando provar a verdade se torna mais difícil",
-   "resumo": "Em evento da ONU, especialistas debatem como a inteligência artificial está se tornando cada vez mais sofisticada, tornando mais difícil provar o que é real.",
-   "corpo_html": "Em evento da ONU, especialistas debatem como a inteligência artificial está se tornando cada vez mais sofisticada, tornando mais difícil provar o que é real.",
-   "imagem": "dados/imagens/1855198.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-17T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855198",
-   "tags": []
-  },
-  {
-   "id": "1855191",
-   "titulo": "Convenção da Europa adota diretrizes para reduzir poluição do ar por transporte",
-   "resumo": "Reunião, em Genebra, com representantes de mais de 40 países divulgou recomendações para a região substituindo versão adotada em 2016; veículos, equipamentos de construção, aeronaves, transporte ferroviários e barcos devem melhorar níveis...",
-   "corpo_html": "Reunião, em Genebra, com representantes de mais de 40 países divulgou recomendações para a região substituindo versão adotada em 2016; veículos, equipamentos de construção, aeronaves, transporte ferroviários e barcos devem melhorar níveis de emissões na atmosfera.",
-   "imagem": "dados/imagens/1855191.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-17T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855191",
-   "tags": []
-  },
-  {
    "id": "ocupacao-luiz-gonzaga-e-aberta-ao-publico-nesta-quinta-feira-em-sp",
    "titulo": "Ocupação Luiz Gonzaga é aberta ao público nesta quinta-feira em SP",
    "resumo": "A Ocupação Luiz Gonzaga está aberta à visitação a partir desta quinta-feira (17), no Itaú Cultural, localizado na capital paulista. O público terá acesso a fotografias, documentos, discos de 78 rotações, LPs, indumentárias, registros de...",
@@ -1871,23 +1801,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "chuva-e-ventos-fortes-provocam-transtornos-em-municipios-do-rio",
-   "titulo": "Chuva e ventos fortes provocam transtornos em municípios do Rio",
-   "resumo": "A Secretaria de Estado de Defesa Civil (Sedec-RJ) e o Centro Estadual de Monitoramento e Alerta de Desastres Naturais (Cemaden-RJ), estão acompanhando a situação das cidades fluminenses atingidas pelo temporal que teve início na tarde...",
-   "corpo_html": "<p><strong>A Secretaria de Estado de Defesa Civil (Sedec-RJ) e o Centro Estadual de Monitoramento e Alerta de Desastres Naturais (Cemaden-RJ), estão acompanhando a situação das cidades fluminenses atingidas pelo temporal que teve início na tarde desta quarta-feira (16), com temporal, ventania e quedas de árvores em vários municípios.</strong></p>\n\n<p>Ao longo do dia, foram enviados 37 alertas de nível severo, por meio do sistema Defesa Civil Alerta a 34 municípios do estado. Também foram feitos cinco toques de aviso de chuva, com 71 sirenes acionadas.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/chuva-bloqueia-marginal-tiete-e-prefeitura-suspende-rodizio-em-sp\" target=\"_blank\" rel=\"noopener nofollow\">Chuva bloqueia Marginal Tietê e prefeitura suspende rodízio em SP.</a></li></ul>Dos alertas enviados, 21 foram de chuvas intensas, 10 de alagamento, 1 de inundação e 1 de deslizamento. </p>\n\n<p>A cidade de Guapimirim, na região metropolitana do Rio, também recebeu alertas de enxurrada e de chuvas intensas. Já Barra do Piraí, na região do Médio Paraíba, os alertas foram para alagamentos e deslizamento em todo o município. </p>\n\n<p>Em Petrópolis, na região serrana do Rio, choveu forte à tarde, com ventania e queda de árvores em vários pontos do município. Várias ruas estão interditadas e equipes da prefeitura foram acionadas para atender aos motoristas.</p>\n\n<p>Para as próximas horas, a previsão é de céu nublado a encoberto, com chuva fraca a moderada em todo o estado, podendo ocorrer pancadas de chuva fortes de forma isolada.</p>\n\nOrientações\n\n<p><strong>A Defesa Civil recomenda seguir as orientações dos municípios e do plano de contingência municipal. </strong>Em caso de emergência, ligue para o Corpo de Bombeiros (193) ou para a Defesa Civil (199). O Cemaden-RJ mantém o monitoramento 24 horas por dia. Para receber informações atualizadas, acompanhe o perfil @defesacivil_rj.</p>\n\nMunicípio do Rio\n\n<p><strong>Na capital, houve registro de chuva fraca a moderada em diversos pontos durante a tarde desta quarta-feira.</strong> Os pontos mais atingidos pela chuva foram nos bairros: da Saúde, São Cristóvão, Ilha do Governador e Grajaú.</p>\n\n<p>De acordo o Sistema Alerta Rio, nesta noite,  o deslocamento de uma frente fria manterá o tempo instável na cidade do Rio, com previsão de céu nublado e pancadas de chuva moderada/forte podendo vir acompanhadas de raios e rajadas de vento moderadas a ocasionalmente fortes.</p>",
-   "imagem": "dados/imagens/chuva-e-ventos-fortes-provocam-transtornos-em-municipios-do-rio.jpg",
-   "autor": "Douglas Corrêa - Repórter da Agência Brasil",
-   "data_iso": "2026-12-16T21:22:00-03:00",
-   "editoria": "Meio Ambiente",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/chuva-e-ventos-fortes-provocam-transtornos-em-municipios-do-rio",
-   "tags": [
-    "Chuvas",
-    "Rio de Janeiro",
-    "Emergência Ambiental"
-   ]
-  },
-  {
    "id": "cacique-raoni-e-enterrado-em-aldeia-depois-de-dois-dias-de-cerimonias",
    "titulo": "Cacique Raoni é enterrado em aldeia depois de dois dias de cerimônias",
    "resumo": "O corpo do cacique Raoni Metuktire foi enterrado nesta quarta-feira (16) na aldeia Piaraçú, na Terra Indígena Capoto/Jarinã, no estado de Mato Grosso. O líder Mẽbêngôkre (Kayapó) morreu na segunda-feira (14), aos 94 anos, depois de...",
@@ -1923,24 +1836,6 @@ window.GM_DADOS = {
     "esqui cross-country",
     "Copa do Mundo",
     "etapa"
-   ]
-  },
-  {
-   "id": "venda-exclusiva-para-o-premio-de-r-1-bi-da-mega-da-virada-comeca-hoje",
-   "titulo": "Venda exclusiva para o prêmio de R$ 1 bi da Mega da Virada começa hoje",
-   "resumo": "A partir desta quarta-feira (16), todas as apostas feitas na Mega-Sena serão exclusivas para a Mega da Virada, que prevê um prêmio de R$ 1 bilhão. O prêmio da Mega da Virada não acumula. Se não houver ganhadores na faixa principal, com...",
-   "corpo_html": "<p><strong>A partir desta quarta-feira (16), todas as apostas feitas na Mega-Sena serão exclusivas para a Mega da Virada, que prevê um prêmio de R$ 1 bilhão. </strong></p>\n\n<p><strong>O prêmio da Mega da Virada não acumula.</strong> Se não houver ganhadores na faixa principal, com acerto de seis números, o prêmio será dividido entre os apostadores que acertarem cinco números e assim por diante.</p>\n\nApostas \n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/mega-da-virada-caixa-anuncia-que-premio-deve-superar-r-1-bilhao\" target=\"_blank\" rel=\"noopener nofollow\">Mega da Virada: Caixa anuncia que prêmio deve superar R$ 1 bilhão.</a></li></ul><strong>As apostas para a Mega da Virada 2026 podem ser feitas até as 22h do dia 31 de dezembro</strong> nas lotéricas de todo o país, pelo <a href=\"https://www.caixa.gov.br/atendimento/canais-digitais/app-caixa-internet-banking/Paginas/default.aspx\" target=\"_blank\" rel=\"noopener nofollow\">Internet Banking</a>, app Loterias Caixa ou <a href=\"https://www.loteriasonline.caixa.gov.br/\" target=\"_blank\" rel=\"noopener nofollow\">portal Loterias Caixa</a>.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da Agência Brasil no WhatsApp</a></p>\n\n<p>Os Bolões Caixa poderão ser adquiridos, digitalmente, até as 9h da data do sorteio, pelo site <a href=\"https://www.loteriasonline.caixa.gov.br/silce-web/#/bolao-caixa/25921\" target=\"_blank\" rel=\"noopener nofollow\">loteriaisonline.caixa.gov.br</a>. A aposta simples custa R$ 6.</p>\n\n<p><strong>O sorteio acontecerá às 11h do dia 1º de janeiro de 2027</strong>, no Espaço da Sorte, em São Paulo (SP).</p>\n\n<p><br>\n </p>",
-   "imagem": "dados/imagens/venda-exclusiva-para-o-premio-de-r-1-bi-da-mega-da-virada-comeca-hoje.jpg",
-   "autor": "Agência Brasil",
-   "data_iso": "2026-12-16T15:54:00-03:00",
-   "editoria": "Geral",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/venda-exclusiva-para-o-premio-de-r-1-bi-da-mega-da-virada-comeca-hoje",
-   "tags": [
-    "Mega-Sena",
-    "Loterias",
-    "Caixa",
-    "mega da virada"
    ]
   },
   {
@@ -2018,45 +1913,6 @@ window.GM_DADOS = {
     "Nota Máxima",
     "MEC"
    ]
-  },
-  {
-   "id": "1855193",
-   "titulo": "Guterres concede última entrevista a jornalistas citando “década de extremos”",
-   "resumo": "Secretário-geral da ONU realizou nesta quarta-feira sua última conversa com jornalistas; ele antecipou um cenário multipolar, no qual o poder vai continuar saindo das mãos de governos e pessoas para as corporações e passando dos seres...",
-   "corpo_html": "Secretário-geral da ONU realizou nesta quarta-feira sua última conversa com jornalistas; ele antecipou um cenário multipolar, no qual o poder vai continuar saindo das mãos de governos e pessoas para as corporações e passando dos seres humanos para as máquinas.",
-   "imagem": "dados/imagens/1855193.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-16T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855193",
-   "tags": []
-  },
-  {
-   "id": "1855185",
-   "titulo": "Conselho de Segurança analisa sanções aos que financiam gangues no Haiti",
-   "resumo": "Ofensiva em Carrefour com tropas salvadorenhas deixa ao menos 297 mortos e 16 mil deslocados; alto comissário da ONU Volker Turk pede investigação independente e rigor no embargo de armas lembrando que “nenhum armamento é fabricado no...",
-   "corpo_html": "Ofensiva em Carrefour com tropas salvadorenhas deixa ao menos 297 mortos e 16 mil deslocados; alto comissário da ONU Volker Turk pede investigação independente e rigor no embargo de armas lembrando que “nenhum armamento é fabricado no país”.",
-   "imagem": "dados/imagens/1855185.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-16T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855185",
-   "tags": []
-  },
-  {
-   "id": "1855179",
-   "titulo": "Podcast ONU News: como educação e cultura podem transformar vidas",
-   "resumo": "Valcides de Araújo Silva é diretor regional do Sesc-DF, em Brasília; em 2028, a entidade deve inaugurar o Sesc Cultural, um dos maiores complexos do setor na capital brasileira; nesta entrevista, ele fala de ações de apoio social a...",
-   "corpo_html": "Valcides de Araújo Silva é diretor regional do Sesc-DF, em Brasília; em 2028, a entidade deve inaugurar o Sesc Cultural, um dos maiores complexos do setor na capital brasileira; nesta entrevista, ele fala de ações de apoio social a comerciários e suas famílias no Brasil; proposta é tornar a cultura mais acessível.",
-   "imagem": "dados/imagens/1855179.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-16T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855179",
-   "tags": []
   },
   {
    "id": "apos-g20-lula-diz-que-nenhum-pais-deve-buscar-supremacia-sobre-outros",
