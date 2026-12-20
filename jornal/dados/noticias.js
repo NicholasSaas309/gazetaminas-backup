@@ -8,7 +8,7 @@ window.GM_DADOS = {
   "Brasil de Fato"
  ],
  "credito_fonte": "Agência Brasil • ONU News • Agência Pública • Brasil de Fato",
- "atualizado_em": "2026-12-19T22:37:14.249716+00:00",
+ "atualizado_em": "2026-12-20T01:30:04.540706+00:00",
  "editorias": [
   "Política",
   "Economia",
@@ -23,6 +23,26 @@ window.GM_DADOS = {
   "Geral"
  ],
  "noticias": [
+  {
+   "id": "moro-escolhe-ex-consultor-economico-do-pl-para-comandar-agencia-de-investimentos-do-parana",
+   "titulo": "Moro escolhe ex-consultor econômico do PL para comandar agência de investimentos do Paraná",
+   "resumo": "O governador eleito do Paraná, Sergio Moro (PL), anunciou nessa sexta-feira (18) a escolha do economista Érik Alencar de Figueiredo para a presidência da Invest Paraná, agência responsável pela atração de empresas e investimentos no...",
+   "corpo_html": "O governador eleito do Paraná, Sergio Moro (PL), anunciou nessa sexta-feira (18) a escolha do economista Érik Alencar de Figueiredo para a presidência da Invest Paraná, agência responsável pela atração de empresas e investimentos no estado. Ex-consultor econômico do PL, Figueiredo presidiu o Instituto de Pesquisa Econômica Aplicada (Ipea) entre março de 2022 e janeiro […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/19/moro-escolhe-ex-consultor-economico-do-pl-para-comandar-agencia-de-investimentos-do-parana/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Bruno Soares",
+   "data_iso": "2026-12-19T22:19:24+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/19/moro-escolhe-ex-consultor-economico-do-pl-para-comandar-agencia-de-investimentos-do-parana/",
+   "tags": [
+    "abuso de poder político",
+    "Advisor Consultoria Econômica Ltda",
+    "afipea",
+    "agência de investimentos",
+    "assessoria de imprensa",
+    "Associação dos Funcionários do Ipea"
+   ]
+  },
   {
    "id": "setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo",
    "titulo": "Setor produtivo elogia adiamento da reforma tributária pelo governo",
@@ -770,26 +790,6 @@ window.GM_DADOS = {
     "Justiça",
     "meio ambiente",
     "política"
-   ]
-  },
-  {
-   "id": "don-l-os-artistas-sao-a-linha-de-frente-da-imaginacao-politica",
-   "titulo": "Don L: ‘Os artistas são a linha de frente da imaginação política’",
-   "resumo": "Ele está confirmado para o show da posse do presidente Luiz Inácio Lula da Silva (PT) na Esplanada dos Ministérios, em Brasília (DF), no próximo dia 5 de janeiro. E comemora duas décadas do trabalho que daria início a sua marca na cena do...",
-   "corpo_html": "Ele está confirmado para o show da posse do presidente Luiz Inácio Lula da Silva (PT) na Esplanada dos Ministérios, em Brasília (DF), no próximo dia 5 de janeiro. E comemora duas décadas do trabalho que daria início a sua marca na cena do hip hop. O rapper cearense Don L conta que a mixtape […]\n<p><a href=\"https://www.brasildefato.com.br/podcast/brasil-de-fato-entrevista/2026/12/19/don-l-os-artistas-sao-a-linha-de-frente-da-imaginacao-politica/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "BdF Entrevista",
-   "data_iso": "2026-12-19T09:00:00+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/podcast/brasil-de-fato-entrevista/2026/12/19/don-l-os-artistas-sao-a-linha-de-frente-da-imaginacao-politica/",
-   "tags": [
-    "\"O Céu de Sueli\"",
-    "\"RPA 3\"",
-    "artistas como linhas de frente",
-    "artistas políticos",
-    "big techs",
-    "canibalização da autoria"
    ]
   },
   {
