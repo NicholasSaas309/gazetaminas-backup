@@ -8,7 +8,7 @@ window.GM_DADOS = {
   "Brasil de Fato"
  ],
  "credito_fonte": "Agência Brasil • ONU News • Agência Pública • Brasil de Fato",
- "atualizado_em": "2026-12-20T18:00:11.149749+00:00",
+ "atualizado_em": "2026-12-20T21:08:39.040617+00:00",
  "editorias": [
   "Política",
   "Economia",
@@ -23,6 +23,132 @@ window.GM_DADOS = {
   "Geral"
  ],
  "noticias": [
+  {
+   "id": "com-seu-jorge-e-pabllo-veja-lista-final-de-shows-na-posse-de-lula",
+   "titulo": "Com Seu Jorge e Pabllo, veja lista final de shows na posse de Lula",
+   "resumo": "Os cantores Seu Jorge, Pabllo Vittar, Ney Matogrosso, Alceu Valença, Gloria Groove e Tati Quebra Barraco fazem parte da nova lista de artistas que se apresentarão em shows no Festival do Brasil, programação cultural que marcará a cerimônia...",
+   "corpo_html": "<p>Os cantores Seu Jorge, Pabllo Vittar, Ney Matogrosso, Alceu Valença, Gloria Groove e Tati Quebra Barraco fazem parte da nova lista de artistas que se apresentarão em shows no Festival do Brasil, programação cultural que marcará a cerimônia de posse do presidente Luiz Inácio Lula da Silva, no dia 5 de janeiro, em Brasília.</p>\n\n<p>A relação dos novos nomes foi divulgada neste domingo (20) pela Coordenação da Posse Presidencial 2027, durante live realizada pelo presidente.</p>\n\n<p>Com a nova relação, a lista definitiva de atrações chega a 77 nomes. Serão oito grandes shows na Esplanada dos Ministérios.</p>\n\n<p>De acordo com os organizadores, o mix de artistas inclui nomes de diferentes gerações, regiões e estilos musicais, “celebrando a diversidade e a riqueza da cultura brasileira”.</p>\n\n<p>A coordenação reforçou que nenhum artista receberá cachê para participar da programação. As despesas do festival serão viabilizadas por meio de patrocínios captados por meio de uma chamada pública da Agência Brasileira de Promoção Internacional do Turismo (Embratur).</p>\n\n<p>De acordo com a instituição pública federal, a chamada é direcionada a empresas privadas interessadas em associar as marcas delas à promoção da imagem do Brasil no exterior.</p>\n\n<p>A chamada pública termina na próxima quarta-feira (23). Na sequência, todas as marcas serão divulgadas.</p>\n\n<p>Confira a relação de atrações confirmadas no Festival do Brasil:</p>\n\n<p>Ney Matogrosso</p>\n\n<p>Marina Lima</p>\n\n<p>Liniker</p>\n\n<p>Igor Kannário</p>\n\n<p>Alceu Valença</p>\n\n<p>Zeca Pagodinho</p>\n\n<p>Jão</p>\n\n<p>Maria Rita</p>\n\n<p>Roger Waters e Mona Miari</p>\n\n<p>Daniela Mercury</p>\n\n<p>Nando Reis</p>\n\n<p>Pabllo Vittar</p>\n\n<p>Manu Chao</p>\n\n<p>Seu Jorge</p>\n\n<p>Fafá de Belém</p>\n\n<p>Tom Morello</p>\n\n<p>Geraldo Azevedo</p>\n\n<p>Margareth Menezes</p>\n\n<p>Chico César</p>\n\n<p>Priscila Senna</p>\n\n<p>Teresa Cristina</p>\n\n<p>Diogo Nogueira</p>\n\n<p>Plebe Rude</p>\n\n<p>Gloria Groove</p>\n\n<p>Luedji Luna</p>\n\n<p>Fernanda Takai</p>\n\n<p>Lia de Itamaracá</p>\n\n<p>Fernanda Abreu</p>\n\n<p>Maria Gadú</p>\n\n<p>Zélia Duncan</p>\n\n<p>Zeca Baleiro</p>\n\n<p>Gaby Amarantos</p>\n\n<p>Mc Cabelinho</p>\n\n<p>Fresno</p>\n\n<p>Baco Exu do Blues</p>\n\n<p>Duda Beat</p>\n\n<p>Paulinho Moska</p>\n\n<p>Xamã</p>\n\n<p>Black Pantera</p>\n\n<p>Nação Zumbi</p>\n\n<p>Baianasystem</p>\n\n<p>Roberta Sá</p>\n\n<p>Tati Quebra Barraco</p>\n\n<p>Johnny Hooker</p>\n\n<p>Ego Kill Talent</p>\n\n<p>Andreas Kisser</p>\n\n<p>Dead Fish</p>\n\n<p>Don L</p>\n\n<p>Rodrigo Koala</p>\n\n<p>Rappin’Hood</p>\n\n<p>Gog</p>\n\n<p>Ju Moraes</p>\n\n<p>Delacruz</p>\n\n<p>Ebony</p>\n\n<p>Tássia Reis</p>\n\n<p>Drik Barbosa</p>\n\n<p>Tasha &amp; Tracie</p>\n\n<p>Michele Andrade</p>\n\n<p>A Cor do Som</p>\n\n<p>Xênia França</p>\n\n<p>Rapadura</p>\n\n<p>Jup do Bairro</p>\n\n<p>Katú Mirim</p>\n\n<p>Kaê Guajajara</p>\n\n<p>Urias</p>\n\n<p>Ju Strassacapa</p>\n\n<p>Jessica Caitano</p>\n\n<p>Mestrinho</p>\n\n<p>Rita Benneditto</p>\n\n<p>Djuena Tikuna</p>\n\n<p>Luiza Martins</p>\n\n<p>Juliana Linhares</p>\n\n<p>Kleber Lucas</p>\n\n<p>Sophie Charlotte</p>\n\n<p>Alice Carvalho</p>\n\n<p>Cannibal (Devotos)</p>\n\n<p>Coruja</p>",
+   "imagem": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713018&o=rss",
+   "autor": "Bruno de Freitas Moura - Repórter da Agência Brasil",
+   "data_iso": "2026-12-20T18:02:00-03:00",
+   "editoria": "Política",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/com-seu-jorge-e-pabllo-veja-lista-final-de-shows-na-posse-de-lula",
+   "tags": [
+    "Presidente Lula",
+    "Posse de Lula",
+    "posse presidencial",
+    "Festival do Brasil"
+   ]
+  },
+  {
+   "id": "em-despedida-ministro-mauro-vieira-diz-que-brasil-saiu-do-isolamento",
+   "titulo": "Em despedida, ministro Mauro Vieira diz que Brasil saiu do isolamento",
+   "resumo": "Em mensagem de despedida do cargo que ocupa há quase quatro anos, o ministro das Relações Exteriores, Mauro Vieira, afirmou, neste domingo (20), que o Brasil deixou o isolamento internacional e passou a ser influente e respeitado no mundo....",
+   "corpo_html": "<p><strong>Em mensagem de despedida do cargo que ocupa há quase quatro anos, o ministro das Relações Exteriores, Mauro Vieira, afirmou, neste domingo (20), que o Brasil deixou o isolamento internacional e passou a ser influente e respeitado no mundo.</strong></p>\n\n<p>Vieira publicou o texto <a href=\"https://x.com/ItamaratyGovBr/status/2134689018403078205?a=SwGJYT_pj5cwxw82E3w&amp;amp;s=20\" target=\"_blank\" rel=\"noopener nofollow\">no perfil oficial do Itamaraty</a> pouco depois de o <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros\" target=\"_blank\" rel=\"noopener nofollow\">presidente Luiz Inácio Lula da Silva dizer que havia conversado</a> com o chanceler e que ele será substituído no próximo mandato, que se iniciará em 5 de janeiro de 2027.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros\" target=\"_blank\" rel=\"noopener nofollow\">Lula anuncia Audo Faleiro no MRE e permanência de mais três ministros.</a></li></ul><strong>Mauro Vieira cederá o posto ao embaixador Audo Araújo Faleiro.</strong></p>\n\n<p>A mensagem de despedida tem tom de gratidão e enfatiza feitos diplomáticos.</p>\n\n<blockquote>\n<p>“No momento em que concluo minha gestão à frente do Ministério das Relações Exteriores, não posso deixar de registrar minha profunda gratidão ao presidente Lula pela confiança e pelo respaldo que sempre tive dele ao longo desses quatro anos”, escreveu o chanceler.</p>\n</blockquote>\n\n<p>Além de agradecer aos colaboradores diretos e à equipe do Itamaraty, Vieira afirma que se sente honrado por ter participado “do exitoso esforço de tirar o Brasil do isolamento internacional e de resgatar nosso papel como país influente e respeitado no mundo”.</p>\n\n<p>Mauro Vieira assumiu o ministério responsável pela política externa e pela diplomacia brasileira em 1º de janeiro de 2023, início do terceiro mandato do presidente Lula. Ele já havia ocupado o posto máximo do Itamaraty de 2015 a 2016, durante o governo Dilma Rousseff.</p>\n\nIntegração e multilateralismo\n\n<p>À frente da pasta, Mauro Vieira comandou a participação brasileira em encontros dentro e fora do país, como as cúpulas do G20 (grupo que reúne as principais economias do mundo) e do Brics (grupo de países em desenvolvimento, como Brasil, Rússia, Índia, China, África do Sul e outros), ambas realizadas no Rio de Janeiro, em 2024 e 2025, respectivamente.</p>\n\n<p><strong>Durante a gestão, Vieira buscou a integração do país em fóruns e espaços multilaterais </strong>e foi crítico de <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-08/ajuda-internacional-sofre-corte-de-231-em-2025-o-maior-da-historia\" target=\"_blank\" rel=\"noopener nofollow\">iniciativas unilaterais adotadas</a> por outros países, como os Estados Unidos, país que enfraqueceu instituições multilaterais e aplicou <a href=\"https://agenciabrasil.ebc.com.br/tags/tarifaco\" target=\"_blank\" rel=\"noopener nofollow\">tarifas protecionistas</a> contra países, entre eles o Brasil. </p>\n\n<p>Em 2024, Vieira também foi porta-voz do governo ao rebater <a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2024-02/vieira-rebate-chanceler-de-israel-que-criticou-lula-revoltante\" target=\"_blank\" rel=\"noopener nofollow\">críticas do governo de Israel</a>, em reação a uma declaração do presidente Lula, que igualou a ofensiva em Gaza ao crime de genocídio. </p>\n\nNovo ministro\n\n<p><strong>O futuro ministro das Relações Exteriores, Audo Araújo Faleiro, é atualmente assessor-chefe adjunto da Assessoria Especial do Presidente da República.</strong></p>\n\n<p>Faleiro tem 61 anos e é diplomata desde 1996. Graduado em Agronomia pela Universidade Federal do Paraná (UFPR), foi ministro-conselheiro na Embaixada do Brasil em Paris e serviu em Caracas, Quito e na missão brasileira junto aos organismos internacionais em Genebra.</p>\n\n<p>Faleiro tem atuado nos últimos anos em temas estratégicos relativos à política externa e à soberania nacional. Também participa do planejamento, da preparação e da execução de encontros internacionais.</p>",
+   "imagem": "dados/imagens/em-despedida-ministro-mauro-vieira-diz-que-brasil-saiu-do-isolamento.jpeg",
+   "autor": "Bruno de Freitas Moura ─ Repórter da Agência Brasil",
+   "data_iso": "2026-12-20T17:35:00-03:00",
+   "editoria": "Política",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-despedida-ministro-mauro-vieira-diz-que-brasil-saiu-do-isolamento",
+   "tags": [
+    "MRE",
+    "Mauro Vieira"
+   ]
+  },
+  {
+   "id": "governo-federal-edita-medida-provisoria-para-proteger-depositos-no-brb",
+   "titulo": "Governo federal edita Medida Provisória para proteger depósitos no BRB",
+   "resumo": "O governo federal publicou uma Medida Provisória (MP) que estabelece um plano de emergência para proteger e garantir a disponibilidade do dinheiro oriundo de processos judiciais, órgãos públicos, dívidas com precatórios e requisições de...",
+   "corpo_html": "<p><strong>O governo federal publicou uma Medida Provisória (MP) que estabelece um plano de emergência para proteger e garantir a disponibilidade do dinheiro oriundo de processos judiciais, órgãos públicos, dívidas com precatórios e requisições de pequeno valor (RPVs) mantido no Banco de Brasília (BRB).</strong></p>\n\n<p>Assinada pelo presidente da República, Luiz Inácio Lula da Silva, e pelo secretário-executivo do Ministério da Fazenda, Rogério Ceron,<strong> a <a href=\"https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1408.htm\" target=\"_blank\" rel=\"noopener nofollow\">Medida Provisória nº 1.408/2026</a> cria uma regra provisória em consonância com o acordo que o ministro Luiz Fux, do Supremo Tribunal Federal (STF), <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-homologa-acordo-para-salvar-o-brb-e-manter-banco-publico\" target=\"_blank\" rel=\"noopener nofollow\">homologou na última sexta-feira</a> (18).</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-homologa-acordo-para-salvar-o-brb-e-manter-banco-publico\" target=\"_blank\" rel=\"noopener nofollow\">Fux homologa acordo para salvar o BRB e manter banco público.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brb-continuara-publico-apos-acordo-para-enfrentar-crise-diz-celina\" target=\"_blank\" rel=\"noopener nofollow\">BRB continuará público após acordo para enfrentar crise, diz Celina.</a></li></ul><strong>O acordo homologado por Fux foi firmado pelo Governo do Distrito Federal (GDF) - acionista controlador do banco estatal - e pela União, para tentar reestruturar financeiramente o BRB. </strong></p>\n\n<p>O banco público, fundado em 1964, enfrenta sua maior crise institucional, devido a perdas bilionárias em operações irregulares com o Banco Master, do qual comprou ativos sem valor. As perdas vieram a público após a Polícia Federal (PF) ter deflagrado a chamada Operação Compliance Zero, em maio de 2026.</p>\n\n<p><strong>Na prática, o acordo mantém o BRB sob controle do Distrito Federal, evitando a federalização ou a liquidação do banco.</strong> Em uma mensagem postada nas redes sociais, a governadora do Distrito Federal, Celina Leão, <a href=\"https://x.com/celinaleao/status/2134406450403267055\" target=\"_blank\" rel=\"noopener nofollow\">comemorou a publicação</a> da MP. Segundo ela, o texto “mantém o BRB como nosso banco” ao definir as regras do que foi pactuado.</p>\n\n<p>“É uma vitória histórica do povo do Distrito Federal”, escreveu Celina, agradecendo a “todos que colaboraram para esse desfecho”.</p>\n\nNova Estatal\n\n<p><strong>A solução encontrada estabelece que o GDF deverá criar uma empresa pública, não financeira, para a qual deverá ser transferida a totalidade dos depósitos judiciais e precatórios, bem como requisições de pequeno valor e fianças de tribunais de justiça que tenham contratos ou convênios administrativos com o BRB.</strong></p>\n\n<p>Em contrapartida, a futura estatal assumirá todas as obrigações relativas à preservação da integridade e disponibilidade dos recursos, bem como à proteção dos direitos de seus titulares e à continuidade da regular prestação jurisdicional.</p>\n\n<p>A transferência de ativos, ou “segregação patrimonial”, totaliza cerca de R$ 24 bilhões em obrigações relacionadas aos depósitos financeiros, quantia esta que será retirada do balanço do BRB, “de modo que não remanesçam no banco o saldo da carteira nem os efeitos das provisões”.</p>\n\n<p>A MP estabelece que, além de transferir os ativos de que trata o acordo homologado por Fux, “sem dedução de provisão de qualquer natureza”, o GDF deverá destinar à nova estatal bens públicos e metade (50%) dos dividendos obrigatórios que receber do BRB, a título de remuneração pelo capital investido, na condição de acionista controlador do banco.</p>\n\nEmpréstimo\n\n<p>O acordo homologado pelo ministro Luiz Fux prevê que a Caixa socorrerá o BRB com um empréstimo de R$ 3 bilhões. O financiamento terá prazo de dez anos, com juros limitados a 100% da taxa média do Certificado de Depósito Interbancário (CDI). O pagamento será realizado por meio da cessão de direitos creditórios ou de outros ativos financeiros pertencentes ao governo distrital.</p>\n\n<p>Para tanto, a Caixa integrará os órgãos de administração da futura empresa distrital que assumirá as obrigações do BRB e celebrará novos convênios ou contratos com os cinco tribunais de justiça que mantêm dinheiro depositado no BRB. A efetivação do acordo ainda depende da adesão integral desses tribunais (do Distrito Federal, Alagoas, Bahia, Maranhão e Paraíba).</p>\n\n<p>O acordo também prevê a criação de um fundo de reserva para honrar os depósitos judiciais de tribunais estaduais no BRB. Esse fundo será formado pelo aumento nominal a cada ano do Fundo Constitucional do DF (FCDF).</p>",
+   "imagem": "dados/imagens/governo-federal-edita-medida-provisoria-para-proteger-depositos-no-brb.jpg",
+   "autor": "Alex Rodrigues - Repórter da Agência Brasil",
+   "data_iso": "2026-12-20T17:19:00-03:00",
+   "editoria": "Política",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-federal-edita-medida-provisoria-para-proteger-depositos-no-brb",
+   "tags": [
+    "BRB",
+    "Banco Master",
+    "stf"
+   ]
+  },
+  {
+   "id": "leao-14-diz-ter-esperanca-em-tregua-entre-russia-e-ucrania-e-sauda-libertacao-de-presos-em",
+   "titulo": "Leão 14 diz ter esperança em trégua entre Rússia e Ucrânia e saúda libertação de presos em Cuba",
+   "resumo": "O papa Leão 14 manifestou, neste domingo (20), esperança de que os cessar-fogos anunciados para o período de Natal e Ano-Novo na guerra entre Rússia e Ucrânia abram caminho para um acordo de paz duradouro. Durante a tradicional oração do...",
+   "corpo_html": "O papa Leão 14 manifestou, neste domingo (20), esperança de que os cessar-fogos anunciados para o período de Natal e Ano-Novo na guerra entre Rússia e Ucrânia abram caminho para um acordo de paz duradouro. Durante a tradicional oração do Angelus, no Vaticano, o pontífice também saudou a decisão do governo cubano de conceder indulto […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/20/leao-14-diz-ter-esperanca-em-tregua-entre-russia-e-ucrania-e-sauda-libertacao-de-presos-em-cuba/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-20T19:30:26+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/20/leao-14-diz-ter-esperanca-em-tregua-entre-russia-e-ucrania-e-sauda-libertacao-de-presos-em-cuba/",
+   "tags": [
+    "Direitos Humanos",
+    "acordos de paz",
+    "angelus",
+    "ano novo",
+    "cessar-fogo",
+    "conflito"
+   ]
+  },
+  {
+   "id": "coordenadoras-do-mlb-sao-agredidas-pela-pm-e-presas-apos-ato-por-cestas-basicas-no-rio",
+   "titulo": "Coordenadoras do MLB são agredidas pela PM e presas após ato por cestas básicas no Rio",
+   "resumo": "As coordenadoras estaduais do Movimento de Luta nos Bairros, Vilas e Favelas (MLB), Paula Guedes e Joyce Melo, foram agredidas por policiais militares e presas após participarem de uma mobilização por doações de cestas básicas no...",
+   "corpo_html": "As coordenadoras estaduais do Movimento de Luta nos Bairros, Vilas e Favelas (MLB), Paula Guedes e Joyce Melo, foram agredidas por policiais militares e presas após participarem de uma mobilização por doações de cestas básicas no supermercado Zona Sul, em Botafogo, na zona sul do Rio de Janeiro. O episódio ocorreu no final da tarde […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/20/coordenadoras-do-mlb-sao-agredidas-pela-pm-e-presas-apos-ato-por-cestas-basicas-no-rio/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-20T19:21:57+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/20/coordenadoras-do-mlb-sao-agredidas-pela-pm-e-presas-apos-ato-por-cestas-basicas-no-rio/",
+   "tags": [
+    "Cidades",
+    "ações de natal sem fome",
+    "agressão policial",
+    "alta dos preços",
+    "cestas básicas",
+    "coordenadoras do mlb"
+   ]
+  },
+  {
+   "id": "arthur-sales-do-mamelodi-sundowns-e-internado-apos-pancada-na-cabeca",
+   "titulo": "Arthur Sales, do Mamelodi Sundowns, é internado após pancada na cabeça",
+   "resumo": "O brasileiro Arthur Sales, atleta do clube sul-africano Mamelodi Sundowns, recentemente vice-campeão do Intercontinental de clubes contra o PSG, foi internado após sofrer um choque de cabeça no treinamento do time neste sábado (19). O...",
+   "corpo_html": "<p><strong>O brasileiro Arthur Sales, atleta do clube sul-africano Mamelodi Sundowns, recentemente vice-campeão do Intercontinental de clubes contra o PSG, foi internado após sofrer um choque de cabeça no treinamento do time neste sábado (19). </strong>O clube divulgou <a href=\"https://x.com/Masandawana/status/2134649817129226374\" target=\"_blank\" rel=\"noopener nofollow\">nota em suas redes sociais</a> demonstrando que o estado de saúde do jogador gera preocupação.</p>\n\n<p><strong>Na nota, o Mamelodi Sundowns informa que Arthur segue em cuidados médicos após passar por uma cirurgia de emergência no sábado, na Cidade do Cabo. </strong>O texto também pede por privacidade para a família neste momento e solicita orações pelo jogador.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/mamelodi-sundowns-encara-psg-na-quarta-em-busca-de-titulo-inedito\" target=\"_blank\" rel=\"noopener nofollow\">Mamelodi Sundowns encara PSG na quarta em busca de título inédito .</a></li></ul>A equipe estava na cidade para o confronto contra o Stellenbosch, pela liga sul-africana, que seria realizado neste domingo. No entanto, o duelo foi adiado pela liga justamente em razão da comoção pelo caso do brasileiro.</p>\n\n<p>Na <a href=\"https://www.instagram.com/p/DhLA3QONyuX/?cnvx=MWw2NWd3M3V0cXg5ZQ%3D%3D\" target=\"_blank\" rel=\"noopener nofollow\">nota de divulgação do adiamento</a>, a PSL (liga do país) diz que a decisão foi tomada devido a circunstâncias excepcionais, levando em consideração o bem-estar emocional e mental dos atletas e staff do Mamelodi Sundowns.</p>",
+   "imagem": "dados/imagens/arthur-sales-do-mamelodi-sundowns-e-internado-apos-pancada-na-cabeca.jpg",
+   "autor": "Igor Santos - Repórter da EBC",
+   "data_iso": "2026-12-20T15:18:00-03:00",
+   "editoria": "Esporte",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/arthur-sales-do-mamelodi-sundowns-e-internado-apos-pancada-na-cabeca",
+   "tags": [
+    "Esportes",
+    "Arthur Sales",
+    "Mamelodi Sundowns"
+   ]
+  },
+  {
+   "id": "lula-reprova-submissao-lideres-estrangeiros-e-propoe-bloco-regional",
+   "titulo": "Lula reprova submissão a líderes estrangeiros e propõe bloco regional",
+   "resumo": "O presidente Luiz Inácio Lula da Silva criticou neste domingo (20) lideranças políticas que adotam uma postura submissa frente a governantes estrangeiros na expectativa de obter apoio político ou econômico externo. Durante uma transmissão...",
+   "corpo_html": "<p><strong>O presidente Luiz Inácio Lula da Silva criticou neste domingo (20) lideranças políticas que adotam uma postura submissa frente a governantes estrangeiros na expectativa de obter apoio político ou econômico externo.</strong></p>\n\n<p>Durante uma transmissão ao vivo no Youtube, mediada pelo deputado federal André Janones (Rede-MG), Lula questionou <a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-09/escudo-das-americas-usa-carteis-para-barrar-china-dizem-especialistas\" target=\"_blank\" rel=\"noopener nofollow\">o chamado Escudo das Américas</a> - uma coalizão liderada pelos Estados Unidos e que reúne mais de uma dezena de países latino-americanos com o alegado objetivo de combater cartéis de drogas – e defendeu a integração dos países da América do Sul em um bloco coeso para negociar em igualdade de condições com outras regiões do mundo.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-09/escudo-das-americas-usa-carteis-para-barrar-china-dizem-especialistas\" target=\"_blank\" rel=\"noopener nofollow\">Escudo das Américas usa cartéis para barrar China, dizem especialistas.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-reune-lideres-mundiais-no-sul-da-florida-para-cupula-do-g20\" target=\"_blank\" rel=\"noopener nofollow\">Trump reúne líderes mundiais no sul da Flórida para cúpula do G20.</a></li></ul>“Se um presidente acha que tem que lamber botas de outro presidente porque acha que [assim] vai ter ajuda, não vai ter”, disse Lula, afirmando que o reconhecimento internacional e a atração de parcerias dependem de seriedade administrativa, previsibilidade institucional e responsabilidade na condução da economia interna.</p>\n\n<blockquote>\n<p>“Quem não se respeita não merece respeito. Ficar achando que não sei quem vai ajudar, é mentira. Não vai. As pessoas vão ajudar se você tiver seriedade, se o seu país tiver previsibilidade, se você estiver cuidando seriamente da sua economia. Se não, não adianta criar Escudo de Proteção das Américas como o Trump fez com os países da América do Sul”, acrescentou o presidente</p>\n</blockquote>\n\n<p><strong>Ele também propôs a união dos países da América do Sul como instrumento de força nas negociações entre blocos regionais.</strong></p>\n\n<p>“Sou favorável a criar um bloco forte para negociarmos com outros blocos, como o asiático e o europeu. Para podermos disputar em igualdade de condições”, finalizou Lula.</p>",
+   "imagem": "dados/imagens/lula-reprova-submissao-lideres-estrangeiros-e-propoe-bloco-regional.jpg",
+   "autor": "Alex Rodrigues - Repórter da Agência Brasil",
+   "data_iso": "2026-12-20T15:12:00-03:00",
+   "editoria": "Política",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-reprova-submissao-lideres-estrangeiros-e-propoe-bloco-regional",
+   "tags": [
+    "Lula",
+    "Escudo das Américas",
+    "Estados Unidos",
+    "Donald Trump"
+   ]
+  },
   {
    "id": "maioria-dos-consumidor-deixa-compras-de-natal-para-ultima-semana",
    "titulo": "Maioria dos consumidores deixa compras de Natal para a última semana",
@@ -684,46 +810,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "houthis-ampliam-cerco-a-taiz-e-reivindicam-ataques-contra-energia-na-arabia-saudita",
-   "titulo": "Houthis ampliam cerco a Taiz e reivindicam ataques contra energia na Arábia Saudita",
-   "resumo": "O grupo rebelde Houthi, do Iêmen, ampliou o cerco à cidade de Taiz, neste sábado (19), e afirmou ter atacado instalações de petróleo, gás e energia na Arábia Saudita na sexta-feira (18), segundo agências internacionais. A escalada ocorre...",
-   "corpo_html": "O grupo rebelde Houthi, do Iêmen, ampliou o cerco à cidade de Taiz, neste sábado (19), e afirmou ter atacado instalações de petróleo, gás e energia na Arábia Saudita na sexta-feira (18), segundo agências internacionais. A escalada ocorre em meio a bombardeios da coalizão liderada por Riad, que agravam a falta de água, comida e […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/19/houthis-ampliam-cerco-a-taiz-e-reivindicam-ataques-contra-energia-na-arabia-saudita/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-19T16:02:03+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/19/houthis-ampliam-cerco-a-taiz-e-reivindicam-ataques-contra-energia-na-arabia-saudita/",
-   "tags": [
-    "Internacional",
-    "arábia saudita",
-    "ataques a instalações de energia",
-    "ataques a Jazan",
-    "ataques a refinarias",
-    "ataques aéreos"
-   ]
-  },
-  {
-   "id": "e-a-minha-geracao-em-cuba-diz-leonardo-padura-sobre-novo-romance-que-chega-ao-brasil-em-20",
-   "titulo": "‘É a minha geração em Cuba’, diz Leonardo Padura sobre novo romance que chega ao Brasil em 2027",
-   "resumo": "“Falo de uma geração que nadou, nadou, nadou e, quando chegou à margem — à areia —, avançou e acabou afundando nela. É a minha geração em Cuba.” É assim que o escritor Leonardo Padura, um dos principais nomes da literatura latino-americana...",
-   "corpo_html": "“Falo de uma geração que nadou, nadou, nadou e, quando chegou à margem — à areia —, avançou e acabou afundando nela. É a minha geração em Cuba.” É assim que o escritor Leonardo Padura, um dos principais nomes da literatura latino-americana contemporânea, define o tema de seu novo romance, “Morrer na Praia” (“Morir en […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/19/e-a-minha-geracao-em-cuba-diz-leonardo-padura-sobre-novo-romance-que-chega-ao-brasil-em-2027/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Gabriel Vera Lopes",
-   "data_iso": "2026-12-19T16:00:00+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/19/e-a-minha-geracao-em-cuba-diz-leonardo-padura-sobre-novo-romance-que-chega-ao-brasil-em-2027/",
-   "tags": [
-    "Bem Viver",
-    "bem viver",
-    "brasil de fato",
-    "capoeira",
-    "cinema brasileiro",
-    "cuba"
-   ]
-  },
-  {
    "id": "defesa-civil-alerta-para-temporais-em-mogi-piracicaba-e-campinas",
    "titulo": "Defesa Civil alerta para temporais em Mogi, Piracicaba e Campinas",
    "resumo": "A Defesa Civil do estado de São Paulo emitiu um alerta vermelho neste sábado (19) para a região que vai de Mogi das Cruzes a Piracicaba, incluindo Campinas. Segundo o órgão, a combinação de calor e umidade poderá favorecer episódios de...",
@@ -1292,25 +1378,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "ex-presidente-jose-sarney-e-transferido-para-hospital-em-sao-paulo",
-   "titulo": "Ex-presidente José Sarney é transferido para hospital em São Paulo",
-   "resumo": "O ex-presidente José Sarney, de 96 anos, foi transferido de São Luís, no Maranhão, para São Paulo. Ele chegou à meia-noite desta sexta-feira (18) ao Hospital Sírio-Libanês, na capital paulista, onde seguirá tratando um quadro de pneumonia...",
-   "corpo_html": "<p>O ex-presidente José Sarney, de 96 anos, foi transferido de São Luís, no Maranhão, para São Paulo. <strong>Ele chegou à meia-noite desta sexta-feira (18) ao Hospital Sírio-Libanês, na capital paulista, onde seguirá tratando um quadro de pneumonia e insuficiência cardíaca.</strong></p>\n\n<p><strong>Sarney foi internado nesta quinta-feira (17) no UDI Hospital, na cidade de São Luís, devido aos problemas de saúde mencionados.</strong> Segundo um primeiro boletim, logo após a internação, a saúde do ex-presidente era estável, mas não havia previsão de alta.</p>\n\n<p>O Sírio-Libanês não divulgou boletim até este momento.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da Agência Brasil no WhatsApp</a></p>\n\n<p>Sarney vem passando, nos últimos meses, por seguidas internações. No dia 13 de setembro foi diagnosticado com pneumonia pela primeira vez. Em outubro, passou por uma cirurgia abdominal e também voltou a ser internado.</p>\n\n<p>José Sarney foi o primeiro presidente da República da era da redemocratização e governou o país de 1985 a 1990. Ele foi senador por três mandatos, entre 1991 e 2015.</p>",
-   "imagem": "dados/imagens/ex-presidente-jose-sarney-e-transferido-para-hospital-em-sao-paulo.jpg",
-   "autor": "Agência Brasil",
-   "data_iso": "2026-12-18T14:24:00-03:00",
-   "editoria": "Política",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ex-presidente-jose-sarney-e-transferido-para-hospital-em-sao-paulo",
-   "tags": [
-    "ex-presidente José Sarney",
-    "Hospital Sírio-Libanês",
-    "São Paulo",
-    "pneumonia",
-    "insuficiência cardíaca"
-   ]
-  },
-  {
    "id": "o-jardim-dos-manequins-da-prefeitura-de-sao-paulo",
    "titulo": "O jardim dos manequins da Prefeitura de São Paulo",
    "resumo": "A prefeitura de São Paulo aprovou um orçamento de R$ 105 mil para uma instalação de sete manequins fantasiados no Parque Jardim da Luz, o mais antigo da cidade, vizinho à Pinacoteca do Estado. Usando roupas e perucas, os bonecos,...",
@@ -1326,26 +1393,6 @@ window.GM_DADOS = {
     "cultura",
     "política",
     "São Paulo"
-   ]
-  },
-  {
-   "id": "governo-entrega-2254-moradias-em-dez-cidades-de-oito-estados",
-   "titulo": "Governo entrega 2.254 moradias em dez cidades de oito estados",
-   "resumo": "O governo federal vai entregar, ao longo desta sexta-feira (18), as chaves de 2.254 novas unidades habitacionais a beneficiários dos programas Minha Casa, Minha Vida e Periferia Viva. A cerimônia principal contará com as participações do...",
-   "corpo_html": "<p><strong>O governo federal vai entregar, ao longo desta sexta-feira (18), as chaves de 2.254 novas unidades habitacionais a beneficiários dos programas Minha Casa, Minha Vida e Periferia Viva.</strong> <strong>A cerimônia principal contará com as participações do presidente da República, Luiz Inácio Lula da Silva, e do ministro das Cidades, Vladimir Lima, e ocorrerá esta tarde, em São Bernardo do Campo (SP).</strong></p>\n\n<p>Os imóveis foram construídos em dez cidades de oito estados brasileiros, nos seguintes empreendimentos:</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/conselho-do-fgts-eleva-limite-e-reduz-juros-do-minha-casa-minha-vida\" target=\"_blank\" rel=\"noopener nofollow\">Conselho do FGTS eleva limite e reduz juros do Minha Casa, Minha Vida.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/minha-casa-minha-vida-soma-29-milhoes-de-moradias-contratadas\" target=\"_blank\" rel=\"noopener nofollow\">Minha Casa, Minha Vida soma 2,9 milhões de moradias contratadas .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/governo-quer-industrializar-obras-do-minha-casa-minha-vida\" target=\"_blank\" rel=\"noopener nofollow\">Governo quer “industrializar” obras do Minha Casa, Minha Vida.</a></li></ul>1) Barra do Garças (MT) – Empreendimento Residencial Carvalho III (486 unidades).</p>\n\n<p>2) Ponta Grossa (PR) – Empreendimento Residencial Rio Tibagi (16 unidades).</p>\n\n<p>3) Ponta Porã (MS) – Empreendimento Residencial Professora Elfrida Winckler Antunes (186 unidades).</p>\n\n<p>4) Praia Grande (SP) – Empreendimento Residencial Esmeralda I (18 unidades).</p>\n\n<p>5) Queimados (RJ) – Empreendimento Condomínio Belmonte II (200 unidades).</p>\n\n<p>6) São Bernardo do Campo (SP) – Empreendimento Conjunto Habitacional Silvina Audi (196 unidades).</p>\n\n<p>7) São Gonçalo (RJ) – Empreendimento Residenciais Cidade Verde I e IV (520 unidades).</p>\n\n<p>8) Tabatinga (AM) – Empreendimento Residencial Tabatinga (264 unidades).</p>\n\n<p>9) Teresina (PI) – Empreendimento Residencial Santa Teresa (176 unidades)</p>\n\n<p>10) Uberaba (MG) – Empreendimento Residencial Morada das Magnólias (192 unidades)</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da Agência Brasil no WhatsApp</a></p>\n\nSonho\n\n<p><strong>O Residencial Carvalho III, em Barra do Garças (MT), será o maior conjunto habitacional da cidade de pouco mais de 70 mil habitantes do Vale do Araguaia.</strong> Segundo a prefeitura, as obras ficaram paralisadas por anos, até serem retomadas, em 2023, graças a uma parceria entre os governos municipal, estadual e federal.</p>\n\n<p><strong>No total, o empreendimento prevê a construção de 1.416 moradias, mas os lotes (ou etapas) I e II, que somam 930 unidades, ainda aguardam o envio e a validação final da lista de beneficiários pela Caixa Econômica Federal e não há data anunciada para essas entregas.</strong></p>\n\n<p>Para o prefeito Adilson Gonçalves, a entrega das chaves é a materialização de um sonho aguardado há 13 anos, fruto de um “trabalho de articulação entre as diferentes esferas de governo”.</p>\n\n<blockquote>\n<p>“Estamos falando de famílias que esperaram mais de uma década por esse momento”, afirmou Gonçalves, em nota. “Mais do que entregar casas, estamos ajudando a transformar vidas, garantindo dignidade, segurança e um novo começo para centenas de famílias”, destacou o prefeito.</p>\n</blockquote>\n\n<p><strong><a href=\"https://www.facebook.com/reel/1153494864135614/?locale=pt_BR\" target=\"_blank\" rel=\"noopener nofollow\">Em um vídeo que a prefeitura divulgou</a> nas redes sociais, uma das contempladas, Jackeline Rosa Carneiro, chora enquanto fala sobre a alegria de receber as chaves da futura casa própria.</strong></p>\n\n<blockquote>\n<p>“Chego a estar chorando de alegria”, comentou Jackeline. Atualmente, ela divide com outros parentes a casa que a mãe deixou de herança para os filhos, no bairro Vila Maria. “Moro eu, mais a família da minha irmã, dividindo o mesmo lar. Estou esperando há 13 anos uma conquista dessa e, hoje, meu sonho vai ser realizado.”</p>\n</blockquote>\n\nSocial\n\n<p><strong>Localizado no bairro Jardim Silvina, em São Bernardo do Campo (SP), o Conjunto Habitacional Silvina Audi integra os programas federais Projetos Prioritários de Investimentos em Favelas (PPI) e Urbanização de Assentamentos Precários (UAP) e Casa Paulista, do governo de São Paulo.</strong></p>\n\n<p>De acordo com a prefeitura, as 196 unidades habitacionais distribuídas em duas torres dotadas de áreas de lazer, esportiva e salão de festas, vão beneficiar famílias em vulnerabilidade social removidas de assentamentos precários e áreas de risco.</p>\n\n<p><strong>A construção das unidades custou cerca de R$ 47 milhões – recursos provenientes do governo federal, da Companhia de Desenvolvimento Habitacional e Urbano de São Paulo (CDHU) e dos cofres municipais.</strong></p>\n\n<p>O projeto também contempla futuras melhorias no sistema viário; requalificação urbanística e paisagística, incluindo recuperação ambiental de áreas naturais de preservação permanentes (APPs), e a destinação de espaços para equipamentos públicos básicos.</p>\n\n<blockquote>\n<p>“O objetivo geral do projeto é assegurar o direito a moradia adequada e a eliminação de condições de riscos à vida para as famílias residentes no complexo de assentamentos precários da <a href=\"https://www.saobernardo.sp.gov.br/web/sehab/silvina-audi\" target=\"_blank\" rel=\"noopener nofollow\">região do Jardim Silvina</a>, junto com a melhoria da qualidade de vida da região”, diz prefeitura.</p>\n</blockquote>\n\nAcompanhamento\n\n<p><strong>O maior número (520) de novas unidades habitacionais entregues nesta sexta-feira fica em São Gonçalo, cidade da região metropolitana do Rio de Janeiro. </strong>As obras do conjunto Cidade Verde, localizado no bairro Anaia, ficaram paralisadas por quase seis anos, entre 2018 e março de 2024, quando foram retomadas para a construção de um total de <a href=\"https://www.pmsg.rj.gov.br/sao-goncalo-vai-garantir-casa-propria-para-800-familias/\" target=\"_blank\" rel=\"noopener nofollow\">800 imóveis </a>divididos em três blocos – com unidades adaptadas para idosos e pessoas com deficiência. </p>\n\n<p>A prefeitura promete que, após a entrega das chaves dos imóveis, equipes de assistentes sociais vão acompanhar as famílias contempladas por, no mínimo, um ano. A ideia é promover ações voltadas à geração de trabalho e renda. Já durante o sorteio das unidades, os beneficiários contemplados que possuem filhos matriculados na rede municipal de ensino foram orientados a como proceder para rematricular as crianças para o próximo ano.</p>\n\n<blockquote>\n<p>“Nosso trabalho não termina na entrega das chaves. O acompanhamento é fundamental para garantir acolhimento, integração e melhores condições para essas famílias iniciarem essa nova etapa de vida com mais segurança”, disse, em nota, o secretário Municipal de Habitação, Sérgio de Oliveira Gevu.</p>\n</blockquote>",
-   "imagem": "dados/imagens/governo-entrega-2254-moradias-em-dez-cidades-de-oito-estados.jpg",
-   "autor": "Alex Rodrigues - Repórter da Agência Brasil",
-   "data_iso": "2026-12-18T12:41:00-03:00",
-   "editoria": "Política",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-entrega-2254-moradias-em-dez-cidades-de-oito-estados",
-   "tags": [
-    "governo",
-    "Moradias",
-    "Cidades",
-    "Estados",
-    "São Gonçalo",
-    "Rio de Janeiro"
    ]
   },
   {
@@ -1442,6 +1489,71 @@ window.GM_DADOS = {
    ]
   },
   {
+   "id": "1855214",
+   "titulo": "Conselho de Segurança quer mais rigor para punir assassinatos de boinas-azuis",
+   "resumo": "Órgão da ONU debateu desafios para responsabilizar autores de ataques contra forças de paz; relatório do secretário-geral aponta que desde 2013, apenas 127 pessoas foram condenadas pelas mortes de 35 soldados das Nações Unidas.&nbsp;",
+   "corpo_html": "Órgão da ONU debateu desafios para responsabilizar autores de ataques contra forças de paz; relatório do secretário-geral aponta que desde 2013, apenas 127 pessoas foram condenadas pelas mortes de 35 soldados das Nações Unidas.&nbsp;",
+   "imagem": "dados/imagens/1855214.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-18T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855214",
+   "tags": []
+  },
+  {
+   "id": "1855209",
+   "titulo": "RD Congo: Ataques em hospitais fazem ebola se espalhar ainda mais",
+   "resumo": "Atuação de grupos armados gera medo aos moradores e aos profissionais de saúde; pacientes e pessoas com suspeita de infecção fogem em busca de segurança, mas levam consigo a doença, dificultando ações de controle e rastreamento; violência...",
+   "corpo_html": "Atuação de grupos armados gera medo aos moradores e aos profissionais de saúde; pacientes e pessoas com suspeita de infecção fogem em busca de segurança, mas levam consigo a doença, dificultando ações de controle e rastreamento; violência impede congoleses de chegar a unidades de saúde.&nbsp;",
+   "imagem": "dados/imagens/1855209.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-18T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855209",
+   "tags": []
+  },
+  {
+   "id": "1855175",
+   "titulo": "Índia precisa efetivar direitos de pessoas com deficiência, diz relatora da ONU",
+   "resumo": "Recomendações da especialista independente sobre o tema incluem dados confiáveis, autonomia e independência, emprego em áreas como IA e foco em mulheres e meninas; relatora especial da ONU defende ainda o reforço de direitos do grupo.&nbsp;",
+   "corpo_html": "Recomendações da especialista independente sobre o tema incluem dados confiáveis, autonomia e independência, emprego em áreas como IA e foco em mulheres e meninas; relatora especial da ONU defende ainda o reforço de direitos do grupo.&nbsp;",
+   "imagem": "dados/imagens/1855175.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-18T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855175",
+   "tags": []
+  },
+  {
+   "id": "1855163",
+   "titulo": "ONU: Tráfico de drogas ameaça paz na África Ocidental e corrói instituições",
+   "resumo": "Enviado especial das Nações Unidas na região e no Sahel diz que com avanço, as transações deixaram de ser apenas uma questão de trânsito internacional para se tornar uma ameaça direta à estabilidade política, saúde pública e segurança...",
+   "corpo_html": "Enviado especial das Nações Unidas na região e no Sahel diz que com avanço, as transações deixaram de ser apenas uma questão de trânsito internacional para se tornar uma ameaça direta à estabilidade política, saúde pública e segurança regional.&nbsp;",
+   "imagem": "dados/imagens/1855163.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-18T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855163",
+   "tags": []
+  },
+  {
+   "id": "1855204",
+   "titulo": "Em Dia Internacional, ONU diz que migração bem gerida é força para o bem",
+   "resumo": "São 168 milhões de trabalhadores vivendo fora de seus países de origem em movimento que impulsiona desenvolvimento de diversas formas; para secretário-geral, migração traz prosperidade e faz parte de mundo interconectado; remessas impactam...",
+   "corpo_html": "São 168 milhões de trabalhadores vivendo fora de seus países de origem em movimento que impulsiona desenvolvimento de diversas formas; para secretário-geral, migração traz prosperidade e faz parte de mundo interconectado; remessas impactam 1 bilhão de pessoas.",
+   "imagem": "dados/imagens/1855204.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-18T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855204",
+   "tags": []
+  },
+  {
    "id": "procon-rj-encontra-irregularidades-na-venda-de-bacalhau",
    "titulo": "Procon-RJ encontra irregularidades na venda de bacalhau",
    "resumo": "Várias irregularidades na venda de bacalhau e de outros produtos comercializados com prazo de validade vencido foram encontradas pelo Programa de Proteção e Defesa do Consumidor (Procon-RJ) nessa quinta-feira (17), durante operação de...",
@@ -1536,23 +1648,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "congresso-aprova-orcamento-para-2027-com-despesas-de-r-75-trilhoes",
-   "titulo": "Congresso aprova orçamento para 2027 com despesas de R$ 7,5 trilhões",
-   "resumo": "O Congresso Nacional aprovou na noite desta quinta-feira (17), em sessão conjunta, o Projeto de Lei Orçamentária Anual (PLOA) de 2027 (PLN 24/26). A proposta será encaminhada à sanção presidencial. O texto prevê despesas de R$ 7,5 trilhões...",
-   "corpo_html": "<p><strong>O Congresso Nacional aprovou na noite desta quinta-feira (17), em sessão conjunta, o Projeto de Lei Orçamentária Anual (PLOA) de 2027 (PLN 24/26). A proposta será encaminhada à </strong><strong>sanção presidencial. </strong></p>\n\n<p><strong>O texto prevê despesas de R$ 7,5 trilhões e fixa o salário mínimo no valor atualizado de R$ 1.743. </strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ajuste-fiscal-eleva-previsao-de-receitas-no-orcamento-em-r-151-bi\" target=\"_blank\" rel=\"noopener nofollow\">Ajuste fiscal eleva previsão de receitas no Orçamento em R$ 15,1 bi .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/cmo-aprova-orcamento-de-2027-texto-sera-votado-ainda-hoje-no-plenario\" target=\"_blank\" rel=\"noopener nofollow\">CMO aprova Orçamento de 2027; texto será votado ainda hoje no plenário.</a></li></ul><strong>O orçamento do próximo ano destina R$ 57,4 bilhões para emendas parlamentares.</strong> A proposta já leva em conta as medidas de ajuste fiscal, aprovadas recentemente pelo parlamento.</p>\n\n<blockquote>\n<p>\"Sao recursos que chegarão a estados e municipios para obras, serviços e políticas públicas indicados pelos representantes da população. Este orçamento alia resposabildade fiscal com o cumprimento integral dos mínimos constitucionais e atenção às prioridades do país\", disse o relator do Orçamento, senador Eduardo Braga (MDB-AM). </p>\n</blockquote>\n\n<p>Outros R$ 11,3 bilhões em emendas estão no Orçamento em ações controladas pelo Executivo.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da Agência Brasil no WhatsApp</a></p>\n\n<p><strong>O Orçamento prevê ainda que as contas fechem com receitas maiores que as despesas em R$ 108,5 bilhões.</strong> Já a meta fiscal será de R$ 73,2 bilhões, o equivalente a 0,5% do Produto Interno Bruto (PIB), com margem de tolerância de R$ 36,61 bilhões para mais ou para menos.</p>\n\n<p>As despesas com Educação foram fixadas em R$ 214 bilhões e em R$ 283 bilhões para as despesas com Saúde.</p>\n\n<p>O relator incluiu ainda no projeto despesas de R$ 14,6 bilhões, que devem ser alocadas no programa Bolsa Família. </p>\n\n<p>O relator também incluiu R$ 5 bilhões para os desembolsos do programa Desenrola 3.0, R$ 1,75 bilhão para o programa Pé-de-Meia Universitário e R$ 1,25 bilhão para o PixMEI . Estes dois últimos programas ainda dependem da aprovação de leis específicas.</p>\n\n<p>No caso das despesas com pessoal, elas estão previstas em R$ 508 bilhões, um total um pouco menor que o indicado no projeto original. De qualquer forma, estão contados R$ 12,8 bilhões para ajustes remuneratórios e R$ 3,8 bilhões para o provimento de 50.912 cargos, funções e gratificações.</p>\n\n<p><strong>O relator da proposta disse que trabalhou para que o orçamento fosse realista e contemplasse os compromissos assumidos pelo governo reeleito em outubro. </strong></p>\n\n<p>“Esses compromissos não estavam na peça do PLOA, que foi elaborado em junho. Há anos não se construía um orçamento com um entendimento tão aprofundado com o Ministério do Planejamento do governo federal”, disse Eduardo Braga. </p>\n\nDívida\n\n<p>Do montante total de despesas do Orçamento, R$ 2,2 trilhões compõem as emissões de títulos públicos para refinanciamento da dívida. Já o pagamento dos juros e amortizações da Dívida Interna abocanhou o montante de R$ 1.262 trilhão.</p>\n\n<p>O pagamento com os serviços da dívida pública foi criticado por parlamentares. A deputada Jandira Feghali (PCdoB-RJ) defendeu a discussão sobre a política monetária adotada pelo Banco Central (BC).</p>\n\n<p>“Parece que tem algo muito intocável na LDO [Lei de Diretrizes Orçamentárias], no orçamento do Brasil, que é exatamente a taxa de juros. O quanto a gente sequestra do orçamento público para sustentar a financeirização e o lucro dos bancos. Nós estamos vendo hoje que um trilhão e quase 300 bilhões são sequestrados do orçamento para a rolagem da dívida. O Banco Central tem muita responsabilidade precisa ser enfrentada. O Conselho Monetário Nacional precisa debater nas suas competências essa taxa”, criticou.</p>",
-   "imagem": "dados/imagens/congresso-aprova-orcamento-para-2027-com-despesas-de-r-75-trilhoes.jpg",
-   "autor": "Luciano Nascimento - Repórter da Agência Brasil",
-   "data_iso": "2026-12-17T22:41:00-03:00",
-   "editoria": "Política",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-orcamento-para-2027-com-despesas-de-r-75-trilhoes",
-   "tags": [
-    "Orçamento da União",
-    "Congresso Nacional",
-    "orçamento"
-   ]
-  },
-  {
    "id": "mortes-de-bebes-por-virus-sincicial-cai-38-entre-2025-e-2026",
    "titulo": "Mortes de bebês por vírus sincicial cai 38% entre 2025 e 2026",
    "resumo": "As mortes de bebês menores de seis meses associadas ao vírus sincicial respiratório (VSR) caiu 38,6% entre 2025 e 2026. De acordo com o Ministério da Saúde, até a semana epidemiológica 47 de 2026, o país registrou 113 mortes de bebês pelo...",
@@ -1566,22 +1661,6 @@ window.GM_DADOS = {
    "tags": [
     "VSR",
     "Ministério da Saúde"
-   ]
-  },
-  {
-   "id": "congresso-derruba-18-vetos-e-restabelece-reajustes-de-servidores",
-   "titulo": "Congresso derruba 18 vetos e restabelece reajustes de servidores",
-   "resumo": "A sessão do Congresso Nacional desta quinta-feira (17) manteve 23 e derrubou 18 vetos presidenciais, dos quais seis foram integrais. Os textos restabelecidos seguem para promulgação. Os parlamentares devem votar ainda hoje o Orçamento de...",
-   "corpo_html": "<p><strong>A sessão do Congresso Nacional desta quinta-feira (17) manteve 23 e derrubou 18 vetos presidenciais, dos quais seis foram integrais. Os textos restabelecidos seguem para promulgação.</strong></p>\n\n<p>Os parlamentares devem votar ainda hoje o Orçamento de 2027, <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/cmo-aprova-orcamento-de-2027-texto-sera-votado-ainda-hoje-no-plenario\" target=\"_blank\" rel=\"noopener nofollow\">aprovado mais cedo na Comissão Mista de Orçamento</a>.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/cmo-aprova-orcamento-de-2027-texto-sera-votado-ainda-hoje-no-plenario\" target=\"_blank\" rel=\"noopener nofollow\">CMO aprova Orçamento de 2027; texto será votado ainda hoje no plenário.</a></li></ul><strong>O Congresso Nacional derrubou quatro vetos presidenciais a reajustes salariais e benefícios de servidores do Judiciário, do Ministério Público da União, do Senado e do Tribunal de Contas da União (TCU).</strong> Com a derrubada, foram restabelecidos os reajustes de 8% em julho de 2027 e de mais 8% em julho de 2028 para os servidores do Judiciário e do MPU.</p>\n\n<p>No caso dos servidores do Senado e do TCU, a derrubada foi parcial. Ficam valendo os reajustes escalonados de 2027 a 2029, mas foram mantidos os vetos aos efeitos financeiros retroativos a fevereiro de 2026, no Senado, e a janeiro de 2026, no TCU.</p>\n\n<p><strong>Também foi derrubado o veto que impedia os municípios de até 65 mil habitantes de serem dispensados de comprovar algumas exigências previstas na Lei de Responsabilidade Fiscal para receber transferências voluntárias.</strong></p>\n\n<p>O governo argumentou que a dispensa permitiria que municípios recebessem transferências voluntárias da União mesmo estando inadimplentes com tributos, contribuições da seguridade social, empréstimos ou financiamentos, ou ainda sem prestar contas de recursos já recebidos.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no WhatsApp</a></p>\n\n<p><strong>O Congresso derrubou ainda o veto que impedia a padronização em todo o país de idade limite para concorrer em concursos da polícia militar e do corpo de bombeiros militar.</strong> Com a derrubada, foi restabelecia a idade máxima de 35 anos para concorrer aos cargos de oficiais e praças e de 40 anos para oficiais médicos ou de áreas especializadas. Atualmente, cada estado define suas regras.</p>\n\n<p><strong>Os parlamentares derrubaram o veto que proibia a isenção de pedágio para os veículos usados no transporte público coletivo urbano nos contratos firmados a partir da entrada em vigor do marco legal, sancionado em junho de 2026.</strong></p>\n\n<p><strong>Também foi restabelecida a destinação de pelo menos 60% da arrecadação da Cide-Combustíveis,</strong> incidente sobre importação e comercialização de petróleo, gás natural e álcool etílico, para as áreas urbanas e derrubado o veto que proibia o uso do vale-cultura em eventos esportivos.</p>\n\n<p><strong>Além disso, os congressistas restabeleceram a distribuição de cordões de girassol pelo Sistema Único de Saúde (SUS) para identificar pessoas com deficiências ocultas</strong> e a criação de um símbolo nacional de acessibilidade para pessoas com visão monocular.</p>\n\n<p>Primeiro emprego</p>\n\n<p>Os congressistas derrubaram o veto integral do governo ao projeto de lei que flexibiliza regras para a entrada no mercado de trabalho de jovens com idades entre 18 e 29 anos que nunca tiveram carteira assinada, o chamado Programa Contrato de Primeiro Emprego. </p>\n\n<p>A proposta, votada separadamente, estabelece redução da alíquota do Fundo de Garantia do Tempo de Serviço (FGTS) e da contribuição à Previdência como incentivos para as empresas contratarem pessoas sem experiência.</p>\n\n<p><br>\n<strong><em>Matéria atualizada às 21h</em></strong></p>",
-   "imagem": "dados/imagens/congresso-derruba-18-vetos-e-restabelece-reajustes-de-servidores.jpg",
-   "autor": "Luciano Nascimento - Repórter da Agência Brasil",
-   "data_iso": "2026-12-17T20:31:00-03:00",
-   "editoria": "Política",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-derruba-18-vetos-e-restabelece-reajustes-de-servidores",
-   "tags": [
-    "Congresso Nacional",
-    "vetos presidenciais"
    ]
   },
   {
@@ -1899,6 +1978,71 @@ window.GM_DADOS = {
    ]
   },
   {
+   "id": "1855203",
+   "titulo": "Com 1 milhão de civis sob cerco no Iêmen, ONU fala em catástrofe humanitária",
+   "resumo": "População da cidade de Taiz está retida em zona de guerra e isolada de suprimentos essenciais; tráfego de caminhões caiu 80% e custo da cesta básica subiu 75%; chefe de Direitos Humanos pediu reabertura de rotas e entrada de ajuda...",
+   "corpo_html": "População da cidade de Taiz está retida em zona de guerra e isolada de suprimentos essenciais; tráfego de caminhões caiu 80% e custo da cesta básica subiu 75%; chefe de Direitos Humanos pediu reabertura de rotas e entrada de ajuda humanitária.",
+   "imagem": "dados/imagens/1855203.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-17T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855203",
+   "tags": []
+  },
+  {
+   "id": "1855200",
+   "titulo": "Brasil tem que enfrentar desigualdades estruturais para vencer pobreza, diz relatora",
+   "resumo": "Especialista em direitos humanos encerrou visita de nove dias ao país; Elena Díaz Galán lembra que mais de 52 milhões de brasileiros são pobres enquanto 9,8 milhões vivem em extrema pobreza; violência, discriminação e acesso desigual a...",
+   "corpo_html": "Especialista em direitos humanos encerrou visita de nove dias ao país; Elena Díaz Galán lembra que mais de 52 milhões de brasileiros são pobres enquanto 9,8 milhões vivem em extrema pobreza; violência, discriminação e acesso desigual a serviços agravam situação.",
+   "imagem": "dados/imagens/1855200.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-17T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855200",
+   "tags": []
+  },
+  {
+   "id": "1855196",
+   "titulo": "Pequenos agricultores, em Moçambique, já sentem efeitos de um forte El Niño",
+   "resumo": "Plantio já está sendo adiado devido à falta de chuvas; Fundo Internacional para o Desenvolvimento Agrícola, Ifad, atua no país para fortalecer a resiliência dos agricultores aos choques climáticos.",
+   "corpo_html": "Plantio já está sendo adiado devido à falta de chuvas; Fundo Internacional para o Desenvolvimento Agrícola, Ifad, atua no país para fortalecer a resiliência dos agricultores aos choques climáticos.",
+   "imagem": "dados/imagens/1855196.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-17T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855196",
+   "tags": []
+  },
+  {
+   "id": "1855198",
+   "titulo": "Deepfakes: quando provar a verdade se torna mais difícil",
+   "resumo": "Em evento da ONU, especialistas debatem como a inteligência artificial está se tornando cada vez mais sofisticada, tornando mais difícil provar o que é real.",
+   "corpo_html": "Em evento da ONU, especialistas debatem como a inteligência artificial está se tornando cada vez mais sofisticada, tornando mais difícil provar o que é real.",
+   "imagem": "dados/imagens/1855198.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-17T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855198",
+   "tags": []
+  },
+  {
+   "id": "1855191",
+   "titulo": "Convenção da Europa adota diretrizes para reduzir poluição do ar por transporte",
+   "resumo": "Reunião, em Genebra, com representantes de mais de 40 países divulgou recomendações para a região substituindo versão adotada em 2016; veículos, equipamentos de construção, aeronaves, transporte ferroviários e barcos devem melhorar níveis...",
+   "corpo_html": "Reunião, em Genebra, com representantes de mais de 40 países divulgou recomendações para a região substituindo versão adotada em 2016; veículos, equipamentos de construção, aeronaves, transporte ferroviários e barcos devem melhorar níveis de emissões na atmosfera.",
+   "imagem": "dados/imagens/1855191.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-17T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855191",
+   "tags": []
+  },
+  {
    "id": "ocupacao-luiz-gonzaga-e-aberta-ao-publico-nesta-quinta-feira-em-sp",
    "titulo": "Ocupação Luiz Gonzaga é aberta ao público nesta quinta-feira em SP",
    "resumo": "A Ocupação Luiz Gonzaga está aberta à visitação a partir desta quinta-feira (17), no Itaú Cultural, localizado na capital paulista. O público terá acesso a fotografias, documentos, discos de 78 rotações, LPs, indumentárias, registros de...",
@@ -2047,6 +2191,32 @@ window.GM_DADOS = {
     "Nota Máxima",
     "MEC"
    ]
+  },
+  {
+   "id": "1855193",
+   "titulo": "Guterres concede última entrevista a jornalistas citando “década de extremos”",
+   "resumo": "Secretário-geral da ONU realizou nesta quarta-feira sua última conversa com jornalistas; ele antecipou um cenário multipolar, no qual o poder vai continuar saindo das mãos de governos e pessoas para as corporações e passando dos seres...",
+   "corpo_html": "Secretário-geral da ONU realizou nesta quarta-feira sua última conversa com jornalistas; ele antecipou um cenário multipolar, no qual o poder vai continuar saindo das mãos de governos e pessoas para as corporações e passando dos seres humanos para as máquinas.",
+   "imagem": "dados/imagens/1855193.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-16T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855193",
+   "tags": []
+  },
+  {
+   "id": "1855185",
+   "titulo": "Conselho de Segurança analisa sanções aos que financiam gangues no Haiti",
+   "resumo": "Ofensiva em Carrefour com tropas salvadorenhas deixa ao menos 297 mortos e 16 mil deslocados; alto comissário da ONU Volker Turk pede investigação independente e rigor no embargo de armas lembrando que “nenhum armamento é fabricado no...",
+   "corpo_html": "Ofensiva em Carrefour com tropas salvadorenhas deixa ao menos 297 mortos e 16 mil deslocados; alto comissário da ONU Volker Turk pede investigação independente e rigor no embargo de armas lembrando que “nenhum armamento é fabricado no país”.",
+   "imagem": "dados/imagens/1855185.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-16T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855185",
+   "tags": []
   },
   {
    "id": "apos-g20-lula-diz-que-nenhum-pais-deve-buscar-supremacia-sobre-outros",
@@ -2403,25 +2573,6 @@ window.GM_DADOS = {
     "Cúpula do G20",
     "Miami",
     "Estados Unidos"
-   ]
-  },
-  {
-   "id": "em-partida-descontraida-alcaraz-vence-guto-miguel-pelo-super-match",
-   "titulo": "Em partida descontraída, Alcaraz vence Guto Miguel pelo Super Match",
-   "resumo": "O tenista espanhol Carlos Alcaraz, atual terceiro colocado no ranking da Associação dos Tenistas Profissionais (ATP), venceu o jogo realizado na noite deste sábado (12) contra o tenista brasileiro Guto Miguel. A partida faz parte do São...",
-   "corpo_html": "<p><strong>O tenista espanhol Carlos Alcaraz, atual terceiro colocado no <em>ranking</em> da Associação dos Tenistas Profissionais (ATP), venceu o jogo realizado na noite deste sábado (12) contra o tenista brasileiro Guto Miguel. A partida faz parte do São Paulo Super Match 2026, um jogo de exibição ocorrido no Nubank Parque, na capital paulista.</strong></p>\n\n<p>Em um jogo bastante animado, com diversos momentos de descontração e animação, <strong>Alcaraz bateu o brasileiro por 2 sets a 0, parciais de 6/4 e 6/4, e celebrou a conquista.</strong> “Há muito tempo que não jogo aqui. Mas a verdade é que tenho disfrutado muitissimo. Me alegro muito de ter voltado ao Brasil e de ter jogado diante de vocês. Tem sido uma experiência maravilhosa”, disse o tenista espanhol.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/nana-silva-vence-duelo-contra-lenda-venus-williams-em-jogo-de-exibicao\" target=\"_blank\" rel=\"noopener nofollow\">Naná Silva vence duelo contra lenda Venus Williams em jogo de exibição.</a></li></ul>Inicialmente, a competição previa que Alcaraz iria enfrentar o tenista João Fonseca, melhor brasileiro ranqueado, mas, devido a uma lesão, ele acabou sendo substituído por Guto Miguel. Apesar de não poder jogar, Fonseca esteve presente ao evento e assistiu à partida.</p>\n\n<p>Antes da disputa começar, Guto fez uma homenagem especial, entrando em quadra com uma camisa da seleção brasileira de futebol feminino que, no próximo ano,<a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/conheca-os-adversarios-do-brasil-na-1a-fase-da-copa-do-mundo-feminina\" target=\"_blank\" rel=\"noopener nofollow\"> disputa a Copa do Mundo em casa</a>. Ao final da partida, ele voltou a usar a camisa da seleção. “É difícil dizer o que estou sentindo agora. Mas é um momento de muita felicidade e de muito trabalho. Estar finalizando o ano desse jeito, com a presença da torcida, é muito gratificante”, disse Guto.</p>\n\n<p>Além do jogo entre Alcaraz e Guto Miguel, o Nubank Parque recebeu uma disputa feminina de tênis. Nesse duelo, a<a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/nana-silva-vence-duelo-contra-lenda-venus-williams-em-jogo-de-exibicao\" target=\"_blank\" rel=\"noopener nofollow\"> tenista brasileira Naná Silva bateu a lenda do tênis mundial Venus Williams</a> por 2 sets a 0, parciais de 6/3 e 6/4.</p>",
-   "imagem": "dados/imagens/em-partida-descontraida-alcaraz-vence-guto-miguel-pelo-super-match.jpg",
-   "autor": "Elaine Patricia Cruz – Repórter da Agência Brasil",
-   "data_iso": "2026-12-13T10:36:00-03:00",
-   "editoria": "Esporte",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/em-partida-descontraida-alcaraz-vence-guto-miguel-pelo-super-match",
-   "tags": [
-    "Esportes",
-    "Tênis",
-    "Carlos Alcaraz",
-    "Guto Miguel",
-    "São Paulo Super Match 2026"
    ]
   },
   {
