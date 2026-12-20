@@ -8,7 +8,7 @@ window.GM_DADOS = {
   "Brasil de Fato"
  ],
  "credito_fonte": "Agência Brasil • ONU News • Agência Pública • Brasil de Fato",
- "atualizado_em": "2026-12-20T13:51:52.787847+00:00",
+ "atualizado_em": "2026-12-20T18:00:11.149749+00:00",
  "editorias": [
   "Política",
   "Economia",
@@ -23,6 +23,249 @@ window.GM_DADOS = {
   "Geral"
  ],
  "noticias": [
+  {
+   "id": "maioria-dos-consumidor-deixa-compras-de-natal-para-ultima-semana",
+   "titulo": "Maioria dos consumidores deixa compras de Natal para a última semana",
+   "resumo": "O maior volume de vendas no varejo natalino deve ser registraado na próxima semana. Segundo pesquisa do Reclame Aqui 76,7% das pessoas que pretendem presentear ainda não fecharam a lista de compras, outros 40,9% nem começaram a pesquisar e...",
+   "corpo_html": "<p>O maior volume de vendas no varejo natalino deve ser registraado na próxima semana. <strong>Segundo pesquisa do Reclame Aqui 76,7% das pessoas que pretendem presentear ainda não fecharam a lista de compras, outros 40,9% nem começaram a pesquisar e 35,7% precisam complementar os itens já adquiridos. </strong></p>\n\n<p>De acordo com a pesquisa, apenas 23,3% anteciparam tudo e estão com a lista encerrada.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/presente-de-natal-vencedores-do-jabuti-compartilham-dicas-de-livros\" target=\"_blank\" rel=\"noopener nofollow\">Presente de Natal: vencedores do Jabuti compartilham dicas de livros.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/compras-de-natal-de-ultima-hora-exigem-atencao-contra-golpes-online\" target=\"_blank\" rel=\"noopener nofollow\">Compras de Natal de última hora exigem atenção contra golpes online.</a></li></ul><strong>Os sites, aplicativos e marketplaces lideram os canais de compra, com 64,4%, as lojas online via redes sociais têm 26,7%</strong>, superando numericamente tanto as grandes redes físicas (25,6%) quanto o comércio de bairro (25,6%).</p>\n\n<p>Os itens que lideram a lista de compras são: </p>\n\n<ul>\n\t<li>Roupas e calçados (56,9%),</li>\n\t<li>Produtos de beleza e cosméticos (25,9%)</li>\n\t<li>Brinquedos e jogos (24,1%)</li>\n\t<li>Tênis e artigos esportivos (17,9%),</li>\n\t<li>Alimentos e bebidas típicos da época (17,5%),</li>\n\t<li>Casa e decoração (14,4%) e</li>\n\t<li>Livros e papelaria (10,3%).</li>\n</ul>\n\n<p>Entre os consumidores que ainda não iniciaram as compras, 55,3% planejam comprar até o dia 20 de dezembro e 33,1% nos dias 21, 22 e 23. As compras na véspera (dia 24) ou no próprio dia 25 somam 3,1%. Já 8,4% afirmam que vão deixar para comprar após o Natal. </p>\n\n<p>“Deixar para a última semana neste ano tem menos a ver com esquecimento e mais com cautela e pesquisa. O consumidor segurou a compra para analisar, comparar preços, esperar o dinheiro de dezembro cair na conta e ajustar a lista ao orçamento antes de passar no caixa”, afirma o CEO e cofundador do Reclame Aqui, Edu Neves.</p>",
+   "imagem": "dados/imagens/maioria-dos-consumidor-deixa-compras-de-natal-para-ultima-semana.jpg",
+   "autor": "Agência Brasil",
+   "data_iso": "2026-12-20T14:16:00-03:00",
+   "editoria": "Economia",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/maioria-dos-consumidor-deixa-compras-de-natal-para-ultima-semana",
+   "tags": [
+    "compras de Natal",
+    "Reclame Aqui",
+    "consumidores"
+   ]
+  },
+  {
+   "id": "lucas-pinheiro-braathen-e-campeao-no-slalom-gigante-em-alta-badia",
+   "titulo": "Lucas Pinheiro Braathen é campeão no slalom gigante em Alta Badia",
+   "resumo": "Neste domingo (20), o brasileiro Lucas Pinheiro Braathen mostrou mais uma vez que é o nome a ser batido no esqui alpino mundial. Na etapa de Alta Badia, na Itália, da Copa do Mundo da modalidade, ele levou o ouro no slalom gigante pela...",
+   "corpo_html": "<p>Neste domingo (20), o brasileiro Lucas Pinheiro Braathen mostrou mais uma vez que é o nome a ser batido no esqui alpino mundial. </p>\n\n<p><strong>Na etapa de Alta Badia, na Itália, da Copa do Mundo da modalidade, ele levou o ouro no slalom gigante pela quarta vez em cinco oportunidades. Lucas foi o campeão fazendo o melhor tempo nas duas descidas.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/lucas-pinheiro-fatura-dobradinha-nos-alpes-franceses-no-fim-de-semana\" target=\"_blank\" rel=\"noopener nofollow\">Lucas Pinheiro fatura dobradinha nos Alpes Franceses no fim de semana.</a></li></ul><strong>O brasileiro - campeão olímpico na prova em fevereiro deste ano - registrou 53s06 na primeira descida, ficando apenas um centésimo à frente do suíço Loic Meillard. </strong>Na segunda descida, ele fez novamente o melhor tempo entre todos os competidores, com 55s22.</p>\n\n<p>No somatório geral, Lucas Pinheiro Braathen fez 1min48s28, levando o ouro, com Meillard conquistando a prata (1min48s45) e o austríaco Stefan Breensteiner ficando com o bronze (1min48s57).</p>\n\n<p>O brasileiro já havia sido campeão no slalom gigante nas etapas de Solden (Áustria), Cooper Mountain (Estados Unidos) e Val d'Isère (França). Quando não conquistou o título, levou a prata em Beaver Creek, nos Estados Unidos. </p>\n\n<p>As boas performances também se acumulam na prova do slalom, com duas vitórias, em Levi, na Finlândia e em Val d'Isère. Nesta segunda, Lucas Pinheiro volta a competir em Alta Badia justamente no slalom, podendo repetir o feito alcançado na última semana na França e conquistar mais uma dobradinha.</p>",
+   "imagem": "dados/imagens/lucas-pinheiro-braathen-e-campeao-no-slalom-gigante-em-alta-badia.jpg",
+   "autor": "Igor Santos - Repórter da EBC",
+   "data_iso": "2026-12-20T13:39:00-03:00",
+   "editoria": "Esporte",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/lucas-pinheiro-braathen-e-campeao-no-slalom-gigante-em-alta-badia",
+   "tags": [
+    "Esportes",
+    "Lucas Pinheiro Braathen",
+    "esqui alpino"
+   ]
+  },
+  {
+   "id": "lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros",
+   "titulo": "Lula anuncia Audo Faleiro no MRE e permanência de mais três ministros",
+   "resumo": "O presidente Luiz Inácio Lula da Silva anunciou neste domingo (20) os nomes de mais quatro integrantes da equipe de governo para o próximo mandato, que começa em 5 de janeiro de 2027. Os atuais ministros Esther Dweck (Gestão e Inovação em...",
+   "corpo_html": "<p><strong>O presidente Luiz Inácio Lula da Silva anunciou neste domingo (20) os nomes de mais quatro integrantes da equipe de governo para o próximo mandato, que começa em 5 de janeiro de 2027.</strong></p>\n\n<p><strong>Os atuais ministros Esther Dweck (Gestão e Inovação em Serviços Públicos), Luiz Marinho (Trabalho e Emprego) e Margareth Menezes (Cultura) permanecerão nos cargos que ocupam. Já para o Ministério das Relações Exteriores, Lula indicou o embaixador Audo Araújo Faleiro, que substituirá o também embaixador Mauro Vieira.</strong></p>\n\n<blockquote>\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/lula-anuncia-que-padilha-permanecera-frente-do-ministerio-da-saude\" target=\"_blank\" rel=\"noopener nofollow\">Lula anuncia que Padilha permanecerá à frente do Ministério da Saúde.</a></li></ul>“Conversei com o Mauro Vieira e estou indicando o Audo [Araújo Faleiro] para ser meu ministro das Relações Exteriores”, declarou Lula durante uma transmissão ao vivo no YouTube, mediada pelo deputado federal André Janones (Rede-MG).</p>\n</blockquote>\n\n<p>Segundo Lula, Faleiro, que hoje atua como assessor adjunto da Assessoria Especial do Presidente da República, é um “companheiro jovem, de muita qualidade e que nunca seria convidado para o cargo por um ministro conservador”.</p>\n\n<p>Diplomata desde 1996, Faleiro tem 61 anos. Graduado em Agronomia pela Universidade Federal do Paraná (UFPR), foi ministro-conselheiro na Embaixada em Paris, serviu na Venezuela e no Equador e também na missão do Brasil junto aos organismos internacionais em Genebra, na Suíça.</p>\n\n<p>Na Assessoria Especial, atua com o assessor-chefe, o embaixador e ex-ministro Celso Amorim, auxiliando o presidente, em especial em temas estratégicos relativos à política externa e à soberania nacional. Também participa do planejamento, da preparação e da execução de seus encontros internacionais, no País e no exterior, além de encaminhar e processar as proposições e os expedientes da área diplomática em tramitação na Presidência da República.</p>\n\n<p><strong>Ainda durante a live, Lula destacou a atuação da ministra da Cultura, Margareth Menezes, que manterá no cargo.</strong></p>\n\n<blockquote>\n<p>“Não vou mudar porque ela foi uma surpresa extraordinária. Ela cresceu muito. Entrou com quase vergonha de falar e está muito bem. Há divergências em alguns setores, mas não acredito que seja possível alguém viver sem ter divergência. Então, se houver [críticas], vamos conversar para tentar acertar”, comentou o presidente.</p>\n</blockquote>\n\n<p>Ao longo desta semana, Lula <a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/lula-anuncia-que-padilha-permanecera-frente-do-ministerio-da-saude\" target=\"_blank\" rel=\"noopener nofollow\">já tinha confirmado a permanência</a> no cargo do atual ministro da Saúde, Alexandre Padilha, e anunciado o banqueiro <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/trabuco-aceita-convite-de-lula-para-comandar-fazenda-diz-planalto\" target=\"_blank\" rel=\"noopener nofollow\">Luiz Carlos Trabuco para comandar o Ministério da Fazenda</a>.</p>\n\n<p>Além disso, o presidente já tinha revelado que convidou o atual ministro do Desenvolvimento, Indústria, Comércio e Serviços (MDIC), <a href=\"http://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-anuncia-marcio-fernando-elias-rosa-para-ministro-da-defesa\" target=\"_blank\" rel=\"noopener nofollow\">Márcio Elias Rosa, para assumir o Ministério da Defesa</a>, e o vice-presidente Geraldo Alckmin para <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/futuro-ministro-da-seguranca-alckmin-garante-firmeza-contra-o-crime\" target=\"_blank\" rel=\"noopener nofollow\">comandar o novo Ministério da Segurança Pública</a>.</p>\n\nMinistro da Fazenda\n\n<p><strong>Durante a transmissão deste domingo, Lula disse esperar que Trabuco o ajude a melhorar a economia brasileira.</strong></p>\n\n<blockquote>\n<p>“Muita gente estranhou [o fato de] eu chamar um banqueiro. Ora, se o povo brasileiro confiou em um torneiro [mecânico], por que eu não posso confiar em um banqueiro?”, comentou Lula.</p>\n</blockquote>\n\n<p>Segundo ele, a escolha do ex-presidente do Conselho de Administração do Bradesco (banco no qual Trabuco atuou por mais de 50 anos) é uma “prova para a sociedade”.</p>\n\n<p>“Porque uma coisa que temos que compreender é que ninguém vai investir no Brasil só porque o Lula é presidente. As pessoas vão investir se confiarem no país, se acreditarem que o que estamos falando vai acontecer”, comentou o presidente, explicando estar “tentando mostrar que o governo vai cumprir com sua parte”.</p>\n\n<p>“Para que o Estado possa atrair investimentos privados de dentro e de fora do país, é preciso que o governo faça a sua parte: gaste apenas aquilo que é necessário, o essencial; não jogue dinheiro pelo ralo e evite o mau uso de dinheiro público”, acrescentou Lula, defendendo que, simultaneamente, é preciso recuperar a capacidade de o Estado brasileiro investir em projetos estruturantes.</p>\n\n<p>“Precisamos tentar chegar a 20%, 21% do PIB [Produto Interno Bruto – a soma de todas as riquezas do país] de investimentos em novas fábricas, inteligência digital e nas economias digital, criativa e verde. Para que possamos dar um salto definitivo, deixando de ser um país em desenvolvimento para ser um país desenvolvido”, finalizou Lula, argumentando que só com isso o Brasil terá empregos e salários mais qualificados.</p>",
+   "imagem": "dados/imagens/lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros.jpg",
+   "autor": "Alex Rodrigues - Repórter da Agência Brasil",
+   "data_iso": "2026-12-20T13:36:00-03:00",
+   "editoria": "Política",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros",
+   "tags": [
+    "Lula",
+    "Luiz Inácio Lula da Silva",
+    "ministros",
+    "MRE",
+    "Itamaraty"
+   ]
+  },
+  {
+   "id": "pabllo-vittar-ney-matogrosso-e-seu-jorge-estao-entre-novos-artistas-confirmados-para-posse",
+   "titulo": "Pabllo Vittar, Ney Matogrosso e Seu Jorge estão entre novos artistas confirmados para posse de Lula",
+   "resumo": "A primeira-dama Janja da Silva anunciou, neste domingo (20), durante transmissão ao vivo, novos artistas que participarão da programação cultural da posse do presidente Luiz Inácio Lula da Silva (PT), marcada para 5 de janeiro de 2027, em...",
+   "corpo_html": "A primeira-dama Janja da Silva anunciou, neste domingo (20), durante transmissão ao vivo, novos artistas que participarão da programação cultural da posse do presidente Luiz Inácio Lula da Silva (PT), marcada para 5 de janeiro de 2027, em Brasília (DF). Entre os novos nomes confirmados estão Ney Matogrosso, Pabllo Vittar, Seu Jorge, Marina Lima, Alceu […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/20/pabllo-vittar-ney-matogrosso-e-seu-jorge-estao-entre-novos-artistas-confirmados-para-posse-de-lula/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Lucas Wilker",
+   "data_iso": "2026-12-20T16:35:01+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/20/pabllo-vittar-ney-matogrosso-e-seu-jorge-estao-entre-novos-artistas-confirmados-para-posse-de-lula/",
+   "tags": [
+    "Brasil",
+    "5 de janeiro de 2027",
+    "500 mil pessoas",
+    "A Cor do Som",
+    "acesso a água",
+    "artistas confirmados"
+   ]
+  },
+  {
+   "id": "exposicao-fotografica-em-sao-luis-faz-homenagem-aos-imperios-africanos",
+   "titulo": "Exposição fotográfica em São Luís faz homenagem aos impérios africanos",
+   "resumo": "Na capital maranhense, a exposição fotográfica Preto Real celebra a nobreza de reinos africanos. A exposição resgata a memória e o imaginário dos impérios africanos antes da invasão e da colonização europeia. A iniciativa reúne 19...",
+   "corpo_html": "<p><strong>Na capital maranhense, a exposição fotográfica Preto Real celebra a nobreza de reinos africanos. A exposição resgata a memória e o imaginário dos impérios africanos antes da invasão e da colonização europeia.</strong></p>\n\n<p><strong>A iniciativa reúne 19 fotografias coloridas, sendo 18 retratos de crianças e jovens negros da comunidade do Cajueiro, localizada na zona rural litorânea de São Luís.</strong> Cada um foi caracterizado com trajes e adornos étnicos.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/espetaculo-natalino-no-recife-ressalta-elementos-da-cultura-nordestina\" target=\"_blank\" rel=\"noopener nofollow\">Espetáculo natalino no Recife ressalta elementos da cultura nordestina.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/presente-de-natal-vencedores-do-jabuti-compartilham-dicas-de-livros\" target=\"_blank\" rel=\"noopener nofollow\">Presente de Natal: vencedores do Jabuti compartilham dicas de livros.</a></li></ul>As imagens homenageiam a realeza de civilizações ancestrais como Kush, Mali, Axum, Ashanti e Songhai, onde hoje é o Egito e o todo o sul do deserto do Saara.</p>\n\n<p><strong>Os trabalhos são do fotógrafo Ribamar Carvalho, que</strong> <strong>usou a arte para combater o racismo e fortalecer a autoestima dos participantes.</strong></p>\n\n<p>Antes do ensaio fotográfico, feito em um estúdio montado dentro de uma escola municipal, os jovens e os pais participaram de aulas explicando o legado e a soberania dos antigos reinos africanos.</p>\n\n<p>Segundo a curadora Patrícia Fonseca, o principal objetivo é reavaliar o ensino da História e desconstruir estereótipos.</p>\n\n<p><strong>A exposição Preto Real permanece em cartaz até fevereiro no Espaço de Artes, na Procuradoria-Geral de Justiça de São Luís.</strong></p>",
+   "imagem": "dados/imagens/exposicao-fotografica-em-sao-luis-faz-homenagem-aos-imperios-africanos.jpg",
+   "autor": "Gabriel Corrêa - repórter da Rádio Nacional",
+   "data_iso": "2026-12-20T13:16:00-03:00",
+   "editoria": "Cultura",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/exposicao-fotografica-em-sao-luis-faz-homenagem-aos-imperios-africanos",
+   "tags": [
+    "África",
+    "História africana",
+    "exposição",
+    "Maranhão"
+   ]
+  },
+  {
+   "id": "lula-confirma-permanencia-de-esther-dweck-luiz-marinho-e-margareth-menezes-no-proximo-gove",
+   "titulo": "Lula confirma permanência de Esther Dweck, Luiz Marinho e Margareth Menezes no próximo governo",
+   "resumo": "O presidente Luiz Inácio Lula da Silva (PT) confirmou, neste domingo (20), a permanência de Esther Dweck, Luiz Marinho e Margareth Menezes em seus respectivos ministérios no próximo mandato, que começa em janeiro de 2027. Lula também...",
+   "corpo_html": "O presidente Luiz Inácio Lula da Silva (PT) confirmou, neste domingo (20), a permanência de Esther Dweck, Luiz Marinho e Margareth Menezes em seus respectivos ministérios no próximo mandato, que começa em janeiro de 2027. Lula também anunciou o diplomata Audo Faleiro como novo ministro das Relações Exteriores, em substituição a Mauro Vieira. As confirmações […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/20/lula-confirma-permanencia-de-esther-dweck-luiz-marinho-e-margareth-menezes-no-proximo-governo/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-20T16:05:16+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/20/lula-confirma-permanencia-de-esther-dweck-luiz-marinho-e-margareth-menezes-no-proximo-governo/",
+   "tags": [
+    "Audo Faleiro",
+    "equipe ministerial 2027",
+    "Esther Dweck",
+    "governo Lula 2027",
+    "luiz marinho",
+    "Luiz Marinho e Margareth Menezes no próximo governo"
+   ]
+  },
+  {
+   "id": "apos-estragos-de-sabado-rio-tem-previsao-de-mais-pancadas-de-chuvas",
+   "titulo": "Após estragos de sábado, Rio tem previsão de mais pancadas de chuvas",
+   "resumo": "O estado do Rio de Janeiro tem previsão de ocorrência de mais pancadas de chuva neste domingo (20), dia seguinte ao temporal que deixou diversas regiões com árvores derrubadas, pontos de desabamento e risco de alagamentos. Desde às 17h de...",
+   "corpo_html": "<p><strong>O estado do Rio de Janeiro tem previsão de ocorrência de mais pancadas de chuva neste domingo (20), dia seguinte ao temporal que deixou diversas regiões com árvores derrubadas, pontos de desabamento e risco de alagamentos.</strong></p>\n\n<p><strong>Desde às 17h de sábado (19), a capital fluminense opera em estágio 2 de vigilância, em uma escala que vai até 5.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-do-rio-alerta-para-possivel-chuva-forte-na-capital\" target=\"_blank\" rel=\"noopener nofollow\">Defesa Civil do Rio alerta para possível chuva forte na capital.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-alerta-para-temporais-em-mogi-piracicaba-e-campinas\" target=\"_blank\" rel=\"noopener nofollow\">Defesa Civil alerta para temporais em Mogi, Piracicaba e Campinas.</a></li></ul>De acordo com o Centro de Operações e Resiliência da Prefeitura do Rio (COR-Rio), o nível 2 representa riscos de ocorrências de alto impacto na cidade.</p>\n\n<p><strong>A cidade opera também no nível 3 de calor,</strong> em uma gradação que vai até 5, o que representa índices de calor alto – de 36ºC a 40ºC ─ com previsão de permanência ou aumento por, ao menos, três dias seguidos.</p>\n\n<p>De acordo com o Sistema Alerta Rio, serviço de meteorologia da prefeitura do Rio, áreas de instabilidade em diferentes níveis em conjunto com o calor vão influenciar o tempo neste domingo.</p>\n\n<p>O resultado é a previsão de pancadas de chuva a partir da tarde, acompanhadas de raios e rajadas de vento moderado (entre 18,6 km/h a 51,9 km/h).</p>\n\n<p>O céu deve ficar de parcialmente nublado a nublado e as temperaturas devem ficar elevadas, com máxima prevista de 38ºC.</p>\n\nTemporal de sábado\n\n<p><strong>No sábado, houve registro de ventos de até 112,7 km/h na zona oeste da cidade. </strong>Acima de 76 km/h, os ventos são classificados como “muito fortes”.</p>\n\n<p>De acordo com a prefeitura, houve 50 registros de queda de árvores sobre fiação no sábado.</p>\n\n<p>O governo do estado informou que o Corpo de Bombeiros precisou atender 206 ocorrências em 24 horas, sendo 156 pedidos de corte de árvores e seis de deslizamento/desabamento.</p>\n\n<p>Até as 19h35 de sábado, a Defesa Civil Estadual emitiu 45 alertas severos para 41 cidades. Foram 31 alertas de chuvas intensas, 12 relacionados ao risco de alagamentos, um de inundação e um de enxurrada.</p>\n\n<p>As mensagens orientavam a população sobre as condições de risco e reforçavam a importância de seguir as recomendações de segurança.</p>\n\n<p>O sistema de sirenes com o aviso de chuva foi acionado em três municípios: Duque de Caxias e Magé, na região metropolitana, e Teresópolis, na região serrana.</p>\n\nRisco hidrológico\n\n<p><strong>De acordo com o governo estadual, 29 municípios apresentam risco hidrológico alto, isto é elevada probabilidade de ocorrência de alagamentos, enxurradas e transbordamentos de rios e córregos.</strong></p>\n\n<p>As cidades são: Araruama, Belford Roxo, Bom Jesus do Itabapoana, Cabo Frio, Casimiro de Abreu, Comendador Levy Gasparian, Duque de Caxias, Guapimirim, Itaboraí, Itaperuna, Japeri, Macaé, Magé, Mangaratiba, Maricá, Mesquita, Nilópolis, Nova Iguaçu, Paraíba do Sul, Queimados, Rio das Ostras, Rio de Janeiro, São Gonçalo, São João de Meriti, Sapucaia, Seropédica, Trajano de Moraes, Três Rios e Varre-Sai.</p>\n\nRecomendações\n\n<p><strong>Em caso de chuvas:</strong></p>\n\n<ul>\n\t<li>Dirija com velocidade reduzida;</li>\n\t<li>Mantenha os faróis acesos;</li>\n\t<li>Evite áreas alagadas;</li>\n\t<li>Não force a travessia com o carro;</li>\n\t<li>Em caso de emergência, ligue 199 (Defesa Civil) ou 193 (Corpo de Bombeiros).</li>\n</ul>\n\n<p><strong>Em caso de raios:</strong></p>\n\n<ul>\n\t<li>Evite locais abertos e esportes ao ar livre, especialmente no mar;</li>\n\t<li>Não se abrigue debaixo de árvores ou coberturas metálicas;</li>\n\t<li>Evite ficar próximo a encostas ou lugares altos sem proteção.</li>\n</ul>\n\n<p><strong>Em caso de ventos fortes:</strong></p>\n\n<ul>\n\t<li>Feche portas e janelas;</li>\n\t<li>Não se abrigue debaixo de árvores ou coberturas metálicas;</li>\n\t<li>Não estacione perto de torres de transmissão e placas de propaganda;</li>\n\t<li>Evite contato com cabos ou redes elétricas caídas.</li>\n</ul>",
+   "imagem": "dados/imagens/apos-estragos-de-sabado-rio-tem-previsao-de-mais-pancadas-de-chuvas.jpg",
+   "autor": "Bruno de Freitas Moura ─ Repórter da Agência Brasil",
+   "data_iso": "2026-12-20T12:10:00-03:00",
+   "editoria": "Meio Ambiente",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/apos-estragos-de-sabado-rio-tem-previsao-de-mais-pancadas-de-chuvas",
+   "tags": [
+    "chuvas",
+    "Rio de Janeiro",
+    "temporais",
+    "emergência ambiental"
+   ]
+  },
+  {
+   "id": "tv-brasil-transmite-tributo-nara-leao-neste-domingo-no-recordar-tv",
+   "titulo": "TV Brasil transmite tributo a Nara Leão neste domingo, no Recordar TV",
+   "resumo": "Para homenagear a cantora e compositora Nara Leão, que faria 85 anos em janeiro, a TV Brasil resgata de seu acervo um especial produzido com a artista no programa Recordar TV deste domingo (20), às 19h. O conteúdo foge do retrato...",
+   "corpo_html": "<p>Para homenagear a cantora e compositora Nara Leão, que faria 85 anos em janeiro, a <strong>TV Brasil </strong>resgata de seu acervo um especial produzido com a artista no programa <em>Recordar TV</em> deste domingo (20), às 19h. O conteúdo foge do retrato convencional da \"Musa da Bossa Nova\".</p>\n\n<p>A produção apresenta uma edição do programa <em>Chão de Estrelas</em>, exibido pela <strong>TVE do Rio de Janeiro</strong> em 1983. Naquela ocasião, a convidada era acompanhada por sambistas do Cacique de Ramos, que daria origem ao grupo Fundo de Quintal, pela Camerata Carioca e pela cantora Teca Calazans.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/recordar-tv-resgata-apresentacao-historica-de-belchior\" target=\"_blank\" rel=\"noopener nofollow\">Recordar TV resgata apresentação histórica de Belchior .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/selecao-tv-brasil-2027-e-lancado-em-salvador-com-r-70-milhoes-do-fsa\" target=\"_blank\" rel=\"noopener nofollow\">Seleção TV Brasil 2027 é lançado em Salvador com R$ 70 milhões do FSA.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/caminhos-da-reportagem-da-tv-brasil-vence-premio-feac-de-jornalismo\" target=\"_blank\" rel=\"noopener nofollow\">Caminhos da Reportagem, da TV Brasil, vence prêmio FEAC de Jornalismo.</a></li></ul>Nara Leão canta repertório baseado no disco <em>Meu Samba Encabulado</em> (1983). Entre imagens no Arpoador, na Zona Sul carioca, e nos estúdios da <strong>TVE/RJ</strong>, a diva interpreta obras como <em>Meu Cantar</em>, <em>De Mal a Pior</em>, <em>Brasileirinho</em>, <em>Há Música no Ar</em> e <em>Firuliu</em>.</p>\n\n<p>Com imagens raras e exclusivas, o tributo tem narração de Eloá Dias e Fernando Lobo. O conteúdo da atração fica disponível no <em>app</em> <a href=\"https://tvbrasilplay.com.br/home\" target=\"_blank\" rel=\"noopener nofollow\"><strong>TV Brasil Play</strong></a>.</p><!-- scald=483453:cheio_8colunas -->\n            \n        \n    <!-- END scald=483453 -->\nNara Leão ganha tributo na programação da TV Brasil neste domingo (20/12). Foto: <strong>Acervo / TVE-RJ</strong><!--END copyright=483453-->\n\nSobre o <em>Recordar TV</em>\n\n<p>O programa <em>Recordar TV</em> leva ao telespectador conteúdos que representam momentos importantes da memória da televisão brasileira, a partir de material preservado pelo canal público com os registros feitos na época da TVE do Rio de Janeiro.</p>\n\n<p>Shows e grandes entrevistas musicais são revisitados em nova roupagem pela produção. O objetivo é tornar esses vídeos mantidos no acervo atraentes ao grande público e alvos da curiosidade daqueles que se interessam pelo panorama das mídias como um dos expoentes da cultura nacional.</p>\n\n<p>Apresentada pela jornalista Marília Arrigoni, a atração propõe uma aproximação renovada com o arquivo ao valorizar gravações históricas de produções musicais. A sequência de edições privilegia a expressiva memória musical diversa, rara e exclusiva gravada pela emissora desde os anos 1970.</p>\n\n<p>A temporada resgata apresentações de personalidades preservadas no acervo da <strong>Empresa Brasil de Comunicação</strong> (<strong>EBC</strong>) que faz a gestão da <strong>TV Brasil</strong>. O projeto reconhece nas próximas edições a obra de nomes como Luiz Gonzaga, Gal Costa, Baden Powell, Elis Regina, João Bosco, Elis Regina, Arlindo Cruz, Nara Leão, Elza Soares e Belchior, artistas que ajudaram a construir a história da música brasileira.</p><!-- scald=483456:cheio_8colunas -->\n            \n        \n    <!-- END scald=483456 -->\nNara Leão com sambistas do Cacique de Ramos em tributo na programação da TV Brasil. Foto: <strong>Acervo / TVE-RJ</strong><!--END copyright=483456-->\n\n<p>Os episódios partem de um olhar atento sobre o material para revelar o que há de singular em cada registro. O programa convida o espectador a uma viagem pela televisão de outras épocas, com seus cenários, repertórios, conversas e maneiras de apresentar a música. A proposta é preservar a atmosfera e a espontaneidade dos encontros originais.</p>\n\n<p>Oportunidade para que a memória da televisão brasileira ganhe vida e encontre o presente, o programa tem direção de Linei Lopes e roteiro de Paulo Fernandes. Nova produção semanal da emissora, o <em>Recordar TV </em>tem horário alternativo nas quintas-feiras, às 22h30, e pode ser acompanhado também no <em>app</em> <strong>TV Brasil Play</strong>.</p>\n\n<p>Para as próximas semanas, estão previstas edições temáticas do <em>Recordar TV </em>com grandes ícones da música, além de homenagens a artistas consagrados como Clara Nunes, Elis Regina, Elza Soares, Cartola, João Bosco, Paulinho da Viola e Arlindo Cruz, entre outros que fizeram história na cena da cultura brasileira.</p>\n\nAo vivo e on demand\n\n<p>Acompanhe a programação da <strong>TV Brasil </strong>pelo canal aberto, TV por assinatura e parabólica. Sintonize: <a href=\"https://tvbrasil.ebc.com.br/comosintonizar\" target=\"_blank\" rel=\"noopener nofollow\">https://tvbrasil.ebc.com.br/comosintonizar</a>.</p>",
+   "imagem": "dados/imagens/tv-brasil-transmite-tributo-nara-leao-neste-domingo-no-recordar-tv.jpg",
+   "autor": "EBC",
+   "data_iso": "2026-12-20T12:10:00-03:00",
+   "editoria": "Cultura",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-transmite-tributo-nara-leao-neste-domingo-no-recordar-tv",
+   "tags": [
+    "Recordar TV",
+    "TV Brasil",
+    "Nara Leão",
+    "bossa nova",
+    "música popular brasileira"
+   ]
+  },
+  {
+   "id": "lula-comemora-nova-escala-5x2-e-admite-possiveis-dificuldades-pontuais",
+   "titulo": "Lula comemora nova escala 5x2 e admite possíveis dificuldades pontuais",
+   "resumo": "O presidente Luiz Inácio Lula da Silva comemorou neste domingo (20) a entrada em vigor da escala 5x2, que substitui o antigo modelo de seis dias de trabalho semanais por um de folga, e admitiu que a mudança pode provocar dificuldades...",
+   "corpo_html": "<p><strong>O presidente Luiz Inácio Lula da Silva comemorou neste domingo (20) a entrada em vigor da escala 5x2, que substitui o antigo modelo de seis dias de trabalho semanais por um de folga, e admitiu que a mudança pode provocar dificuldades pontuais em alguns setores. </strong>A mudança começou a valer na última quarta-feira (16). </p>\n\n<blockquote>\n<p>“Sei que vai haver problemas em algumas categorias, mas, qualquer problema que tiver, o Ministério do Trabalho e os sindicatos estão preparados para sentar com os empresários e encontrar a solução. Não tem problema que não tenha solução\", declarou Lula neste domingo (20), durante uma transmissão ao vivo no Youtube, mediada pelo deputado federal André Janones (Rede-MG).</p>\n</blockquote>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-veja-o-que-muda-partir-desta-quarta-feira\" target=\"_blank\" rel=\"noopener nofollow\">Escala 5x2: veja o que muda a partir desta quarta-feira.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/um-dia-da-mudanca-mais-da-metade-de-acordos-preve-escala-5x2\" target=\"_blank\" rel=\"noopener nofollow\">A um dia da mudança, mais da metade de acordos prevê escala 5x2.</a></li></ul><strong>Lula classificou a escala 5x2 como uma “conquista que o povo brasileiro merece comemorar” e fruto de uma luta do movimento sindical que ganhou corpo na década de 1980, resultando na redução constitucional da carga semanal de trabalho de 48 horas para 44 horas.</strong></p>\n\n<p>“O que é desagradável é que alguns não compreenderam a necessidade das pessoas ficarem felizes”, disse Lula, criticando a iniciativa de entidades empresariais que recorreram ao Supremo Tribunal Federal (STF) para tentar retardar o fim da escala 6x1.</p>\n\n<blockquote>\n<p>“O fato de as pessoas terem um dia a mais para descansar é uma coisa extraordinária”, acrescentou o presidente.</p>\n</blockquote>\n\n<p>Segundo ele, o objetivo da medida aprovada por ampla maioria do Congresso Nacional é que as pessoas trabalhem felizes e se sintam compensadas “pelo esforço que fazem para ganhar o pão de cada dia”.</p>\n\n<p>“E o importante desta conquista é que não vai diminuir o salário [dos trabalhadores] por causa da diminuição da quantidade de horas trabalhadas”, concluiu o presidente.</p>\n\nNovo modelo\n\n<p><strong>Com a entrada em vigor da escala 5x2, <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-veja-o-que-muda-partir-desta-quarta-feira\" target=\"_blank\" rel=\"noopener nofollow\">os trabalhadores passam a ter direito</a> a dois dias de descanso remunerado por semana, e a jornada máxima semanal será reduzida de 44 para 42 horas, sem diminuição de salário.</strong></p>\n\n<p>A alteração faz parte da Emenda Constitucional 141/2026, que prevê uma segunda redução: em 16 de dezembro de 2027, o limite semanal cairá para 40 horas. </p>\n\n<p>A escala 6x1 deixa de ser o modelo geral, mas empresas poderão continuar funcionando aos fins de semana, desde que organizem as equipes de acordo com as novas regras.</p>",
+   "imagem": "dados/imagens/lula-comemora-nova-escala-5x2-e-admite-possiveis-dificuldades-pontuais.jpg",
+   "autor": "Alex Rodrigues - Repórter da Agência Brasil",
+   "data_iso": "2026-12-20T11:48:00-03:00",
+   "editoria": "Política",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-comemora-nova-escala-5x2-e-admite-possiveis-dificuldades-pontuais",
+   "tags": [
+    "Lula",
+    "Luiz Inácio Lula da Silva",
+    "Escala 5x2",
+    "fim da escala 6x1"
+   ]
+  },
+  {
+   "id": "uso-do-termo-tia-cresce-apesar-de-lei-que-reconhece-professores",
+   "titulo": "Uso do termo “tia” cresce apesar de lei que reconhece professores",
+   "resumo": "Cheia de planos e empolgada com o primeiro emprego como professora da educação infantil, Maria* trocou o sorriso por uma expressão de decepção no primeiro dia de aula, no ano passado. A diretora, desde o começo, a chama de “tia” ou...",
+   "corpo_html": "<p>Cheia de planos e empolgada com o primeiro emprego como professora da educação infantil, Maria* trocou o sorriso por uma expressão de decepção no primeiro dia de aula, no ano passado.  A diretora, desde o começo,  a chama de “tia” ou “bonitinha”.</p>\n\n<p>“Falou que eu iria brincar muito com minha turminha. Eu esperava que a escola me visse como professora”, lamenta. </p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/doutor-cria-quer-ser-professor-e-ajudar-mais-pessoas-das-quebradas\" target=\"_blank\" rel=\"noopener nofollow\">Doutor Cria quer ser professor e ajudar mais pessoas “das quebradas” .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/professores-fazem-ato-em-brasilia-contra-reducao-de-disciplinas\" target=\"_blank\" rel=\"noopener nofollow\">Professores fazem ato em Brasília contra redução de disciplinas.</a></li></ul>Como ela considera o trabalho muito gratificante, nunca reclamou do tratamento da diretora até hoje.</p>\n\n<p>“Mas não me formei para ser cuidadora. As crianças podem me chamar como quiserem, mas, quando ouço dos adultos, acho estranho”. <strong>Não é só estranho. <a href=\"https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15326.htm\" target=\"_blank\" rel=\"noopener nofollow\">Uma lei (nº 15.326)</a>, sancionada em janeiro deste ano, reconhece os profissionais dessa etapa escolar como professores.</strong></p>\n\n<p><strong>Segundo uma pesquisa da entidade Equidade.info, encomendada pela bancada da educação no Congresso Nacional, a legislação pode já estar dando resultados, que vão além do simbolismo. </strong></p>\n\n<p><strong>O estudo aponta que o uso da denominação “professor(a)”, por parte de gestores das escolas para esses profissionais, cresceu de 53,8% para 59,7% entre 2025 e 2026. O tratamento de “tia” ou “tio” também aumentou: foi de 25,3% para 32,1%. </strong></p>\n\n<p>A pesquisa ocorreu em dois momentos: antes da aprovação da lei, com 222 gestores entrevistados, e depois da legislação, com 247 diretores de todo o Brasil.</p>\n\nRiscos \n\n<p><strong>Segundo o professor Guilherme Lichand, responsável pela supervisão técnica do Equidade.info e docente da Escola de pós-graduação em educação de Stanford (Estados Unidos), a pesquisa mostra uma evolução no ambiente escolar, mas com desafios permanentes.</strong></p>\n\n<blockquote>\n<p>“A denominação de 'tio' e 'tia' também aumentou ao longo do tempo nessa etapa. Obviamente isso não prova que os professores não recebem o piso da carreira. Mas mostra que tem riscos ainda para garantir o piso da profissão e as condições adequadas”, disse o pesquisador em entrevista à <strong>Agência Brasil</strong>. </p>\n</blockquote>\n\n<p>A lei determina que os professores não sejam denominados como técnicos de desenvolvimento educacional (TDE) ou técnicos de desenvolvimento infantil (TDI). “Essas terminologias tendem a fragilizar o reconhecimento da carreira”, avalia Lichand.</p>\n\n<p>Para ele, a pesquisa mostra o poder da legislação educacional baseada em evidência de políticas públicas informadas por dados que “escutam o chão da escola”. </p>\n\nRegiões\n\n<p><strong>A pesquisa também identificou diferenças regionais. Todos os gestores entrevistados nas regiões Norte e Sul utilizaram exclusivamente a denominação “professor(a)”. </strong></p>\n\n<p><strong>No Nordeste, por outro lado, cerca de 65% dos gestores recorreram a outras nomenclaturas.</strong></p>\n\n<p>“É preciso monitorar a aplicação da legislação e garantir que os professores estejam recebendo o piso da carreira e com boas condições de fazer o seu trabalho”</p>\n\nReconhecimento profissional\n\n<p><strong>Para a deputada Luciene Cavalcante (PSOL-SP), integrante da Frente Parlamentar Mista da Educação e autora da lei “Somos Todas professoras”, o aumento do uso da denominação “professor(a)” representa um avanço importante e desafios para garantir a educação de 0 a três anos no País. </strong></p>\n\n<blockquote>\n<p>“A garantia do reconhecimento e do enquadramento na carreira do magistério das pessoas que educam na primeiríssima infância garante o direito dos bebês em terem professoras com um terço da jornada para formação”. </p>\n</blockquote>\n\n<p>Além disso, representa, segundo considera a parlamentar, justiça e valorização para as professoras mulheres, de maioria negra, que atuam na primeira etapa da educação infantil.  </p>\n\n<p>A psicopedagoga Eliane Castro considera que o reconhecimento do papel da professora nos primeiros anos da educação faz toda a diferença para a categoria e também para a sociedade. “Há um desconhecimento sobre essa atividade tão fundamental para a vida de todos nós. Trata-se, em geral, da primeira pessoa que não é da família a criança terá contato com frequência. Por isso, é necessário reconhecimento”. </p>\n\n<p><br>\n<em>*Nome fictício</em></p>",
+   "imagem": "dados/imagens/uso-do-termo-tia-cresce-apesar-de-lei-que-reconhece-professores.jpg",
+   "autor": "Luiz Claudio Ferreira - Repórter da Agência Brasil",
+   "data_iso": "2026-12-20T11:41:00-03:00",
+   "editoria": "Educação",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/uso-do-termo-tia-cresce-apesar-de-lei-que-reconhece-professores",
+   "tags": [
+    "Educação Infantil",
+    "Professores",
+    "Frente Parlamentar Mista da Educação"
+   ]
+  },
+  {
+   "id": "governo-federal-propoe-adiar-inicio-da-reforma-tributaria-apos-pressao-de-setores-economic",
+   "titulo": "Governo federal propõe adiar início da reforma tributária após pressão de setores econômicos",
+   "resumo": "O Ministério da Fazenda informou, nesse sábado (19), que vai propor ao Supremo Tribunal Federal (STF) um acordo para adiar em dois meses o início da implementação da reforma tributária. A proposta atende a um pedido de confederações...",
+   "corpo_html": "O Ministério da Fazenda informou, nesse sábado (19), que vai propor ao Supremo Tribunal Federal (STF) um acordo para adiar em dois meses o início da implementação da reforma tributária. A proposta atende a um pedido de confederações nacionais que representam diferentes setores da economia e prevê a extensão do período de testes até 1º […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/20/governo-federal-propoe-adiar-inicio-da-reforma-tributaria-apos-pressao-de-setores-economicos/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-20T14:22:15+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/20/governo-federal-propoe-adiar-inicio-da-reforma-tributaria-apos-pressao-de-setores-economicos/",
+   "tags": [
+    "Brasil",
+    "5",
+    "adaptação empresas",
+    "adiamento implementação",
+    "adiamento reforma tributária",
+    "Advocacia-Geral da União"
+   ]
+  },
+  {
+   "id": "sonoridades-de-brasilia-embalam-programa-meu-pedaco-do-brasil",
+   "titulo": "Sonoridades de Brasília embalam programa Meu Pedaço do Brasil",
+   "resumo": "O sétimo programa inédito da nova temporada de Meu Pedaço do Brasil, que vai ao ar neste domingo (20), às 18h30, na TV Brasil, mostra que Brasília ainda vibra ao som do rock dos anos 1980, mas aprendeu a cultuar outros ritmos. Choro,...",
+   "corpo_html": "<p>O sétimo programa inédito da nova temporada de <em>Meu Pedaço do Brasil</em>, que vai ao ar neste domingo (20), às 18h30, na <strong>TV Brasil</strong>, mostra que Brasília ainda vibra ao som do rock dos anos 1980, mas aprendeu a cultuar outros ritmos.</p>\n\n<p>Choro, forró, funk, piseiro e música eletrônica completam a<em> playlist </em>no episódio <em>Brasília Musical</em>.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-passa-exibir-caminhos-da-reportagem-aos-sabados\" target=\"_blank\" rel=\"noopener nofollow\">TV Brasil passa a exibir Caminhos da Reportagem aos sábados.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/selecao-tv-brasil-2027-e-lancado-em-salvador-com-r-70-milhoes-do-fsa\" target=\"_blank\" rel=\"noopener nofollow\">Seleção TV Brasil 2027 é lançado em Salvador com R$ 70 milhões do FSA.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/caminhos-da-reportagem-da-tv-brasil-vence-premio-feac-de-jornalismo\" target=\"_blank\" rel=\"noopener nofollow\">Caminhos da Reportagem, da TV Brasil, vence prêmio FEAC de Jornalismo.</a></li></ul>A produção documental apresentada por Bruno Barros na emissora pública revela por que Brasília é a capital do rock. De lá, vieram nomes que mudaram para sempre a trilha sonora do país.</p>\n\n<p>O episódio deste domingo de <em>Meu Pedaço do Brasil</em> vai rodar por lugares históricos para o rock nacional, mas também visita a meca do choro brasiliense, o maior polo dedicado ao ritmo no Brasil.</p>\n\n<p>O programa vai atrás ainda de outras sonoridades da capital, do eletrônico ao piseiro, do forró ao funk, e mostra que todos os ritmos cabem na <em>playlist</em> do Planalto Central.</p>\n\n<p>Durante a atração, Bruno Barros entrevista Philippe Seabra, integrante da Plebe Rude e um dos fundadores da cena roqueira de Brasília; Ian Coury, músico bandolinista que dedica a carreira ao choro; e Bya Alves, cantora da noite, conhecida como a Diva do Piseiro.</p>\n\nSobre a série\n\n<p>A quarta temporada da produção documental <em>Meu Pedaço do Brasil</em> traz sete episódios em Brasília. Com apresentação de Bruno Barros, a atração do canal público embarca para o Distrito Federal e destaca as principais características e curiosidades da unidade federativa que abriga a capital brasileira.</p>\n\n<p>A série original da <strong>TV Brasil</strong> acompanha o desenho arrojado das superquadras do Plano Piloto e desliza pelas curvas características do trabalho de Oscar Niemeyer e Lúcio Costa. </p>\n\n<p>O programa destaca a arquitetura e o urbanismo da capital e também mostra as atividades ao ar livre realizadas nos espaços públicos.</p>\n\n<p>Os pontos turísticos cívicos de Brasília, as artes e a música também marcam o Distrito Federal, e outro foco são as regiões administrativas.</p>\n\n<p>Com direção de João Borsani, os episódios da nova temporada do seriado <em>Meu Pedaço do Brasil</em> ficam disponíveis no <em>app</em> <strong>TV Brasil Play</strong>. A produção ainda conta com horário alternativo na telinha da emissora às quintas, no horário nobre, às 22h.</p>\n\nAo vivo e on demand\n\n<p>Acompanhe a programação da <strong>TV Brasil </strong>pelo canal aberto, TV por assinatura e parabólica. Sintonize: <a href=\"https://tvbrasil.ebc.com.br/comosintonizar\" target=\"_blank\" rel=\"noopener nofollow\">https://tvbrasil.ebc.com.br/comosintonizar</a>.</p>",
+   "imagem": "dados/imagens/sonoridades-de-brasilia-embalam-programa-meu-pedaco-do-brasil.jpg",
+   "autor": "EBC",
+   "data_iso": "2026-12-20T11:16:00-03:00",
+   "editoria": "Cultura",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/sonoridades-de-brasilia-embalam-programa-meu-pedaco-do-brasil",
+   "tags": [
+    "TV Brasil",
+    "Meu Pedaço de Brasil",
+    "Brasília",
+    "EBC",
+    "Rock",
+    "Choro"
+   ]
+  },
+  {
+   "id": "cuba-denuncia-ameacas-de-invasao-dos-eua-e-promete-resistir-a-qualquer-agressao",
+   "titulo": "Cuba denuncia ameaças de invasão dos EUA e promete resistir a qualquer agressão",
+   "resumo": "O governo de Cuba voltou a denunciar as ameaças de intervenção dos Estados Unidos contra a ilha e afirmou que está preparado para defender sua soberania diante de uma eventual agressão militar. Nesse sábado (19), o presidente cubano,...",
+   "corpo_html": "O governo de Cuba voltou a denunciar as ameaças de intervenção dos Estados Unidos contra a ilha e afirmou que está preparado para defender sua soberania diante de uma eventual agressão militar. Nesse sábado (19), o presidente cubano, Miguel Díaz-Canel, declarou que uma invasão estadunidense se transformaria em um “inferno na Terra” para as forças […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/20/cuba-denuncia-ameacas-de-invasao-dos-eua-e-promete-resistir-a-qualquer-agressao/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-20T13:23:05+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/20/cuba-denuncia-ameacas-de-invasao-dos-eua-e-promete-resistir-a-qualquer-agressao/",
+   "tags": [
+    "Internacional",
+    "ameaça militar",
+    "bloqueio econômico",
+    "China e Cuba",
+    "cooperação internacional",
+    "crise cubana"
+   ]
+  },
   {
    "id": "espetaculo-natalino-no-recife-ressalta-elementos-da-cultura-nordestina",
    "titulo": "Espetáculo natalino no Recife ressalta elementos da cultura nordestina",
@@ -41,10 +284,30 @@ window.GM_DADOS = {
    ]
   },
   {
+   "id": "de-norte-a-sul-el-nino",
+   "titulo": "De Norte a Sul, El Niño",
+   "resumo": "O El Niño é um fenômeno natural de aquecimento das águas do Oceano Pacífico que acontece há milhares de anos, de tempos e tempos, e provoca alterações no clima de todo planeta. Contudo, as mudanças climáticas, causadas pela ação humana,...",
+   "corpo_html": "<p>O El Niño é um fenômeno natural de aquecimento das águas do Oceano Pacífico que acontece há milhares de anos, de tempos e tempos, e provoca alterações no clima de todo planeta. Contudo, as mudanças climáticas, causadas pela ação humana, provocam episódios ainda mais fortes de chuvas, secas e calor. Isso tudo é somado à falta de ação dos governos para adaptar as cidades e a economia para enfrentar um clima cada vez mais hostil. Quem paga o preço é a população.</p>",
+   "imagem": "dados/imagens/de-norte-a-sul-el-nino.jpg",
+   "autor": "Redação",
+   "data_iso": "2026-12-20T13:00:00+00:00",
+   "editoria": "Geral",
+   "fonte": "Agência Pública",
+   "fonte_url": "https://apublica.org/hq/2026/12/de-norte-a-sul-el-nino/",
+   "tags": [
+    "Português",
+    "Amazônia",
+    "El Niño",
+    "meio ambiente",
+    "Mudanças Climáticas",
+    "povos indígenas"
+   ]
+  },
+  {
    "id": "presente-de-natal-vencedores-do-jabuti-compartilham-dicas-de-livros",
    "titulo": "Presente de Natal: vencedores do Jabuti compartilham dicas de livros",
    "resumo": "Com a chegada das festas de fim de ano, os livros ganham espaço entre as opções de presentes para o Natal e para confraternizações de amigo secreto. Com tantos títulos nas prateleiras e nas livrarias online, é difícil saber por onde...",
-   "corpo_html": "<p>Com a chegada das festas de fim de ano, os livros ganham espaço entre as opções de presentes para o Natal e para confraternizações de amigo secreto. Com tantos títulos nas prateleiras e nas livrarias online, é difícil saber por onde começar e acertar na escolha para cada perfil de leitor.</p>\n\n<p>Para ajudar nessa seleção, a <strong>Agência Brasil </strong>convidou autores brasileiros vencedores do Prêmio Jabuti 2026 para abrir suas estantes e compartilhar suas indicações de leituras.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/mec-livros-libera-retrospectiva-para-usuario-rever-leituras-do-ano\" target=\"_blank\" rel=\"noopener nofollow\">MEC Livros libera retrospectiva para usuário rever leituras do ano.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/encontro-no-rio-debate-futuro-da-literatura-indigena-no-brasil\" target=\"_blank\" rel=\"noopener nofollow\">Encontro no Rio debate futuro da literatura indígena no Brasil.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-10/ruy-castro-vence-premio-principal-do-jabuti-pela-2a-vez-consecutiva\" target=\"_blank\" rel=\"noopener nofollow\">Ruy Castro vence prêmio principal do Jabuti pela 2ª vez consecutiva.</a></li></ul>Se você está à procura de um presente ou quer iniciar uma nova e cativante leitura, descubra abaixo os motivos que levaram consagrados autores a sugerir essas obras como preferidas. </p>\n\nRuy Castro\n\n<!-- scald=342120:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=342120 -->\nO escritor Ruy Castro na abertura da exposição Rádio Sociedade: 100 anos de rádio no Brasil, na Casa da Ciência da UFRJ. Foto: <strong>Fernando Frazão/Arquivo Agência Brasil</strong><!--END copyright=342120-->\n\n<p>Ganhador na categoria livro do ano com a obra <em>Trincheira tropical: a Segunda Guerra Mundial no Rio </em>(Companhia das Letras), <a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-10/ruy-castro-vence-premio-principal-do-jabuti-pela-2a-vez-consecutiva\" target=\"_blank\" rel=\"noopener nofollow\">Ruy Castro</a> indica duas biografias: <em>Lacerda - Coração de tempestade Vol. 1</em> (1914-1955), de Mário Magalhães; e <em>Brizola Vol. 1 - Lobisomem contra o império</em>, de Karla Monteiro (ambos da Companhia das Letras).</p>\n\n<p>“A vida de Lacerda e Brizola não cabe num livro, precisa de dois. Cada qual foi decisivo na política brasileira em duas épocas diferentes. Admiro Mário e Karla por terem se disposto a enfrentar aquelas feras e estou aqui babando à espera dos segundos volumes”, destacou Ruy Castro.</p>\n\nEliana Alves Cruz\n\n<!-- scald=355761:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=355761 -->\n<!--copyright=355761-->A escritora Eliana Alves Cruz, durante gravação do programa Trilha de Letras, da TV Brasil, na biblioteca da Maison de France. Foto: <strong>Tânia Rêgo/Arquivo Agência Brasil</strong><!--END copyright=355761-->\n\n<p>Autora do premiado <em>Meridiana</em> (Companhia das Letras), a escritora Eliana Alves Cruz, primeira mulher negra a vencer o Prêmio Jabuti na categoria romance literário, indica sua atual leitura: <em>A palavra Mágica </em>(Bertrand Brasil), de Isabel Allende.</p>\n\n<p>“Ela é uma autora importante para a América Latina e agora publicou este livro onde mistura memórias e reflexões sobre o próprio ato de escrever. Lembro do impacto que A casa dos espíritos teve para mim quando era jovem e está sendo interessante entender o processo de criação da autora”, contou Eliana que foi apresentadora do programa Trilha de Letras, da <strong>TV Brasil.</strong></p>\n\nAbáz\n\n<!-- scald=483274:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483274 -->\nAbáz Reis (nome literário de Jeferson Reis Santos) é um escritor baiano conhecido pela estreia premiada com o livro de contos Massaranduba. Foto: <strong>abazreis/ Instagram</strong><!--END copyright=483274-->\n\n<p>Vencedor do Prêmio Sesc de Literatura 2025 e da categoria conto no 68º Prêmio Jabuti 2026 com o seu livro de estreia <em>Massaranduba </em>(Editora Senac RJ), o escritor baiano radicado em São Paulo Abáz recomenda <em>Durou um momento, não teve fim </em>(Todavia), de Gabriela Zambiazi.</p>\n\n<p>“É um livro de estreia que toca em temas difíceis, com uma linguagem sensível e doída. A autora consegue fugir de maniqueísmos rasos e apresenta uma anatomia da violência intergeracional e de gênero com bastante destreza. As personagens são bem amarradas em uma trama coerente e suas trajetórias nos deixam angustiados e sufocados”, relatou Abáz.</p>\n\nHumberto Werneck \n\n<!-- scald=483280:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483280 -->\n<!--copyright=483280-->Jornalista e escritor Humberto Werneck sugere o livro Massaranduba. Foto: - <strong>werneckhumberto/Instagram</strong><!--END copyright=483280-->\n\n<p>O jornalista e escritor Humberto Werneck, vencedor na categoria crônica com <em>Viagem no país da crônica </em>(Tinta-da-China), sugere como opção de presente o livro <em>Massaranduba</em>, de Abáz. </p>\n\n<p>“Um dos lançamentos de ficção brasileira que me encantaram neste ano é <em>Massaranduba </em>(Editora Senac RJ), livro de estreia do jovem contista baiano que assina Abáz. Não surpreende que tenha levado o Prêmio Sesc de 2025 e agora o Jabuti. São ótimas histórias, cada qual contada com mão de veterano dos bons”, destacou Humberto.</p>\n\n<blockquote>\n<p>“Na escrita de Abáz nada sobra e nada falta. Cada conto tem vida própria, mas há fios sutis que parecem costurar uns aos outros — e isto acende no leitor a impressão de ter nas mãos mais que um punhado de ótimas histórias.”</p>\n</blockquote>\n\nMariana Lobato Botter\n\n<!-- scald=483163:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483163 -->\n<!--copyright=483163-->Mariana Lobato Botter é diplomata, formada em direito pela USP e ganhadora da categoria estreante do Prêmio Jabuti 2026. Foto: <strong>livro.diverso/ Instagram</strong><!--END copyright=483163-->\n\n<p>Ganhadora do Jabuti na categoria estreante - romance com a obra <em>Pitangas Verdes </em>(Labrador), Mariana Lobato Botter sugere o livro <em>Clubes de leitura: Uma aposta nas pequenas revoluções </em>(Solisluna Editora e Selo Emília), de Luciana Gerbovic e Janine Durand.</p>\n\n<p>“Vou indicar um livro que ajuda a gente a encontrar outros livros. É um livro curto que me marcou na minha experiência como formadora de leitores. A proposta é que a mediadora crie condições para a conversa acontecer e dê espaço para que a leitura e as leituras de cada pessoa assumam o protagonismo”, contou Mariana.</p>\n\n<blockquote>\n<p>“Estamos vivendo um renascimento, muito necessário, da leitura no Brasil, e acredito que muito disso se deve aos clubes de leitura, um movimento encabeçado por mulheres. A pequena revolução do título está justamente aí. Quando a gente se reúne para conversar sobre um livro, descobre que outras pessoas leram coisas que a gente nem tinha notado, e isso dá vontade de continuar lendo cada vez mais.”</p>\n</blockquote>\n\nLuckas Iohanathan\n\n<!-- scald=483164:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483164 -->\nQuadrinista brasileiro, Luckas Iohanathan é bicampeão do Prêmio Jabuti na categoria histórias em quadrinhos. Foto: <strong>luckasiohanathan/ Instagram</strong><!--END copyright=483164-->\n\n<p>Natural de Mossoró (RN), o quadrinista e ilustrador Luckas Iohanathan,<strong> </strong>bicampeão do Prêmio Jabuti (2024 e 2026), sugere a história em quadrinhos<em> Todas as Pedras no Fundo do Rio </em>(Texugo Editora), de Wagner Willian.</p>\n\n<p>“Por ser uma obra em que o autor realiza a façanha de nos transportar para um país imaginário da América do Sul, no período Pós Segunda Guerra Mundial, flertando com a realidade e a ficção, com o passado e o presente, com o absurdo e o banal, construindo um verdadeiro épico dos quadrinhos, onde conseguimos reconhecer com inquietação, o Brasil em que vivemos hoje”, afirma Luckas, autor dos premiados <em>Ouroboros </em>(Comix Zone) e <em>Como Pedra </em>(Texugo Editora).</p>\n\nTathyana Viana\n\n<!-- scald=483166:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483166 -->\n<!--copyright=483166-->A escritora brasileira de literatura infantojuvenil Tathyana Viana é vencedora do Prêmio Jabuti 2026. Foto: <strong>tathyanaviana/ Instagram</strong><!--END copyright=483166-->\n\n<p>Vencedora na categoria juvenil com<em> A única da sala </em>(FTD), a escritora carioca Thatyana Viana sugere o livro <em>Eu sei por que o pássaro canta na gaiola </em>(Astral Cultural), de Maya Angelou.</p>\n\n<p>“Volto a esse livro muitas vezes. A força de suas palavras, para dar voz a uma menina que por muito tempo ficou calada, sempre emociona e me inspira a continuar escrevendo. Maya Angelou é uma voz poderosa que inspira quem quer contar histórias. Indico esse e todos os livros dela, sejam de poesia ou de prosa”, relatou Tathyana.</p>\n\nAlberto Martins\n\n<!-- scald=483165:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483165 -->\nAlberto Martins é autor de Boris e Marina. Vencedor do Prêmio Jabuti 2026 na categoria poesia, o livro parte de cartas reais trocadas no verão de 1926 por Boris Pasternak, Marina Tsvetáieva e Rainer Maria Rilke. Foto: <strong>Fósforo Editora/Divulgação</strong><!--END copyright=483165-->\n\n<p>Ganhador do Prêmio Jabuti 2026 na categoria poesia, o escritor Alberto Martins - autor de <em>Boris e Marina</em> (Companhia das Letras) - indica o livro <em>As Iluminações</em>, de Rimbaud.</p>\n\n<p>“Porque ali encontramos coisas assim: ‘Ele é a afeição e o presente já que fez a casa aberta ao inverno espumoso e ao rumor do verão —, ele que purificou as bebidas e os alimentos —, ele que é o encanto dos lugares fugidios e a delícia sobre-humana das estações’. Do poema Gênio”, lembrou Alberto.</p>",
+   "corpo_html": "<p>Com a chegada das festas de fim de ano, os livros ganham espaço entre as opções de presentes para o Natal e para confraternizações de amigo secreto. Com tantos títulos nas prateleiras e nas livrarias online, é difícil saber por onde começar e acertar na escolha para cada perfil de leitor.</p>\n\n<p>Para ajudar nessa seleção, a <strong>Agência Brasil </strong>convidou autores brasileiros vencedores do Prêmio Jabuti 2026 para abrir suas estantes e compartilhar suas indicações de leituras.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/mec-livros-libera-retrospectiva-para-usuario-rever-leituras-do-ano\" target=\"_blank\" rel=\"noopener nofollow\">MEC Livros libera retrospectiva para usuário rever leituras do ano.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/encontro-no-rio-debate-futuro-da-literatura-indigena-no-brasil\" target=\"_blank\" rel=\"noopener nofollow\">Encontro no Rio debate futuro da literatura indígena no Brasil.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-10/ruy-castro-vence-premio-principal-do-jabuti-pela-2a-vez-consecutiva\" target=\"_blank\" rel=\"noopener nofollow\">Ruy Castro vence prêmio principal do Jabuti pela 2ª vez consecutiva.</a></li></ul>Se você está à procura de um presente ou quer iniciar uma nova leitura, descubra abaixo os motivos que levaram consagrados autores a sugerir essas obras como preferidas. </p>\n\nRuy Castro\n\n<!-- scald=342120:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=342120 -->\nO escritor Ruy Castro na abertura da exposição Rádio Sociedade: 100 anos de rádio no Brasil, na Casa da Ciência da UFRJ. Foto: <strong>Fernando Frazão/Arquivo Agência Brasil</strong><!--END copyright=342120-->\n\n<p>Ganhador na categoria livro do ano com a obra <em>Trincheira tropical: a Segunda Guerra Mundial no Rio </em>(Companhia das Letras), <a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-10/ruy-castro-vence-premio-principal-do-jabuti-pela-2a-vez-consecutiva\" target=\"_blank\" rel=\"noopener nofollow\">Ruy Castro</a> indica duas biografias: <em>Lacerda - Coração de tempestade Vol. 1</em> (1914-1955), de Mário Magalhães; e <em>Brizola Vol. 1 - Lobisomem contra o império</em>, de Karla Monteiro (ambos da Companhia das Letras).</p>\n\n<p>“A vida de Lacerda e Brizola não cabe num livro, precisa de dois. Cada qual foi decisivo na política brasileira em duas épocas diferentes. Admiro Mário e Karla por terem se disposto a enfrentar aquelas feras e estou aqui babando à espera dos segundos volumes”, destacou Ruy Castro.</p>\n\nEliana Alves Cruz\n\n<!-- scald=355761:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=355761 -->\n<!--copyright=355761-->A escritora Eliana Alves Cruz, durante gravação do programa Trilha de Letras, da TV Brasil, na biblioteca da Maison de France. Foto: <strong>Tânia Rêgo/Arquivo Agência Brasil</strong><!--END copyright=355761-->\n\n<p>Autora do premiado <em>Meridiana</em> (Companhia das Letras), a escritora Eliana Alves Cruz, primeira mulher negra a vencer o Prêmio Jabuti na categoria romance literário, indica sua atual leitura: <em>A palavra Mágica </em>(Bertrand Brasil), de Isabel Allende.</p>\n\n<p>“Ela é uma autora importante para a América Latina e agora publicou este livro onde mistura memórias e reflexões sobre o próprio ato de escrever. Lembro do impacto que A casa dos espíritos teve para mim quando era jovem e está sendo interessante entender o processo de criação da autora”, contou Eliana que foi apresentadora do programa Trilha de Letras, da <strong>TV Brasil.</strong></p>\n\nAbáz\n\n<!-- scald=483274:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483274 -->\nAbáz Reis (nome literário de Jeferson Reis Santos) é um escritor baiano conhecido pela estreia premiada com o livro de contos Massaranduba. Foto: <strong>abazreis/ Instagram</strong><!--END copyright=483274-->\n\n<p>Vencedor do Prêmio Sesc de Literatura 2025 e da categoria conto no 68º Prêmio Jabuti 2026 com o seu livro de estreia <em>Massaranduba </em>(Editora Senac RJ), o escritor baiano radicado em São Paulo Abáz recomenda <em>Durou um momento, não teve fim </em>(Todavia), de Gabriela Zambiazi.</p>\n\n<p>“É um livro de estreia que toca em temas difíceis, com uma linguagem sensível e doída. A autora consegue fugir de maniqueísmos rasos e apresenta uma anatomia da violência intergeracional e de gênero com bastante destreza. As personagens são bem amarradas em uma trama coerente e suas trajetórias nos deixam angustiados e sufocados”, relatou Abáz.</p>\n\nHumberto Werneck \n\n<!-- scald=483280:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483280 -->\n<!--copyright=483280-->Jornalista e escritor Humberto Werneck sugere o livro Massaranduba. Foto: - <strong>werneckhumberto/Instagram</strong><!--END copyright=483280-->\n\n<p>O jornalista e escritor Humberto Werneck, vencedor na categoria crônica com <em>Viagem no país da crônica </em>(Tinta-da-China), sugere como opção de presente o livro <em>Massaranduba</em>, de Abáz. </p>\n\n<p>“Um dos lançamentos de ficção brasileira que me encantaram neste ano é <em>Massaranduba </em>(Editora Senac RJ), livro de estreia do jovem contista baiano que assina Abáz. Não surpreende que tenha levado o Prêmio Sesc de 2025 e agora o Jabuti. São ótimas histórias, cada qual contada com mão de veterano dos bons”, destacou Humberto.</p>\n\n<blockquote>\n<p>“Na escrita de Abáz nada sobra e nada falta. Cada conto tem vida própria, mas há fios sutis que parecem costurar uns aos outros — e isto acende no leitor a impressão de ter nas mãos mais que um punhado de ótimas histórias.”</p>\n</blockquote>\n\nMariana Lobato Botter\n\n<!-- scald=483163:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483163 -->\n<!--copyright=483163-->Mariana Lobato Botter é diplomata, formada em direito pela USP e ganhadora da categoria estreante do Prêmio Jabuti 2026. Foto: <strong>livro.diverso/ Instagram</strong><!--END copyright=483163-->\n\n<p>Ganhadora do Jabuti na categoria estreante - romance com a obra <em>Pitangas Verdes </em>(Labrador), Mariana Lobato Botter sugere o livro <em>Clubes de leitura: Uma aposta nas pequenas revoluções </em>(Solisluna Editora e Selo Emília), de Luciana Gerbovic e Janine Durand.</p>\n\n<p>“Vou indicar um livro que ajuda a gente a encontrar outros livros. É um livro curto que me marcou na minha experiência como formadora de leitores. A proposta é que a mediadora crie condições para a conversa acontecer e dê espaço para que a leitura e as leituras de cada pessoa assumam o protagonismo”, contou Mariana.</p>\n\n<blockquote>\n<p>“Estamos vivendo um renascimento, muito necessário, da leitura no Brasil, e acredito que muito disso se deve aos clubes de leitura, um movimento encabeçado por mulheres. A pequena revolução do título está justamente aí. Quando a gente se reúne para conversar sobre um livro, descobre que outras pessoas leram coisas que a gente nem tinha notado, e isso dá vontade de continuar lendo cada vez mais.”</p>\n</blockquote>\n\nLuckas Iohanathan\n\n<!-- scald=483164:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483164 -->\nQuadrinista brasileiro, Luckas Iohanathan é bicampeão do Prêmio Jabuti na categoria histórias em quadrinhos. Foto: <strong>luckasiohanathan/ Instagram</strong><!--END copyright=483164-->\n\n<p>Natural de Mossoró (RN), o quadrinista e ilustrador Luckas Iohanathan,<strong> </strong>bicampeão do Prêmio Jabuti (2024 e 2026), sugere a história em quadrinhos<em> Todas as Pedras no Fundo do Rio </em>(Texugo Editora), de Wagner Willian.</p>\n\n<p>“Por ser uma obra em que o autor realiza a façanha de nos transportar para um país imaginário da América do Sul, no período Pós Segunda Guerra Mundial, flertando com a realidade e a ficção, com o passado e o presente, com o absurdo e o banal, construindo um verdadeiro épico dos quadrinhos, onde conseguimos reconhecer com inquietação, o Brasil em que vivemos hoje”, afirma Luckas, autor dos premiados <em>Ouroboros </em>(Comix Zone) e <em>Como Pedra </em>(Texugo Editora).</p>\n\nTathyana Viana\n\n<!-- scald=483166:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483166 -->\n<!--copyright=483166-->A escritora brasileira de literatura infantojuvenil Tathyana Viana é vencedora do Prêmio Jabuti 2026. Foto: <strong>tathyanaviana/ Instagram</strong><!--END copyright=483166-->\n\n<p>Vencedora na categoria juvenil com<em> A única da sala </em>(FTD), a escritora carioca Thatyana Viana sugere o livro <em>Eu sei por que o pássaro canta na gaiola </em>(Astral Cultural), de Maya Angelou.</p>\n\n<p>“Volto a esse livro muitas vezes. A força de suas palavras, para dar voz a uma menina que por muito tempo ficou calada, sempre emociona e me inspira a continuar escrevendo. Maya Angelou é uma voz poderosa que inspira quem quer contar histórias. Indico esse e todos os livros dela, sejam de poesia ou de prosa”, relatou Tathyana.</p>\n\nAlberto Martins\n\n<!-- scald=483165:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483165 -->\nAlberto Martins é autor de Boris e Marina. Vencedor do Prêmio Jabuti 2026 na categoria poesia, o livro parte de cartas reais trocadas no verão de 1926 por Boris Pasternak, Marina Tsvetáieva e Rainer Maria Rilke. Foto: <strong>Fósforo Editora/Divulgação</strong><!--END copyright=483165-->\n\n<p>Ganhador do Prêmio Jabuti 2026 na categoria poesia, o escritor Alberto Martins - autor de <em>Boris e Marina</em> (Companhia das Letras) - indica o livro <em>As Iluminações</em>, de Rimbaud.</p>\n\n<p>“Porque ali encontramos coisas assim: ‘Ele é a afeição e o presente já que fez a casa aberta ao inverno espumoso e ao rumor do verão —, ele que purificou as bebidas e os alimentos —, ele que é o encanto dos lugares fugidios e a delícia sobre-humana das estações’. Do poema Gênio”, lembrou Alberto.</p>",
    "imagem": "dados/imagens/presente-de-natal-vencedores-do-jabuti-compartilham-dicas-de-livros.jpg",
    "autor": "Camila Boehm - Repórter da Agência Brasil",
    "data_iso": "2026-12-20T08:32:00-03:00",
@@ -52,11 +315,11 @@ window.GM_DADOS = {
    "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/presente-de-natal-vencedores-do-jabuti-compartilham-dicas-de-livros",
    "tags": [
-    "livros",
-    "literatura",
+    "Livros",
+    "Literatura",
     "Presentes de Natal",
     "amigo oculto",
-    "Presentes",
+    "presentes",
     "Prêmio Jabuti 2026"
    ]
   },
@@ -311,7 +574,7 @@ window.GM_DADOS = {
    "resumo": "A Primeira Turma do Supremo Tribunal Federal (STF) decidiu condenar Eduardo Tagliaferro, ex-assessor do Tribunal Superior Eleitoral (TSE), a 11 anos e 4 meses de prisão, no processo que apura o vazamento de informações judiciais sigilosas....",
    "corpo_html": "<p>A Primeira Turma do Supremo Tribunal Federal (STF) decidiu condenar Eduardo Tagliaferro, ex-assessor do Tribunal Superior Eleitoral (TSE), a 11 anos e 4 meses de prisão, no processo que apura o vazamento de informações judiciais sigilosas.</p>\n\n<p><strong>O ex-assessor foi condenado por quatro crimes: violação de sigilo funcional, coação no curso do processo, obstrução de investigações sobre organização criminosa e tentativa de abolição do Estado Democrático de Direito.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-revoga-prisao-de-ex-chefe-da-policia-civil-do-rio\" target=\"_blank\" rel=\"noopener nofollow\">Moraes revoga prisão de ex-chefe da Polícia Civil do Rio.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dosimetria-ja-reduziu-penas-de-107-condenados-por-atos-golpistas\" target=\"_blank\" rel=\"noopener nofollow\">Dosimetria já reduziu penas de 107 condenados por atos golpistas.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-voltara-ao-caso-brumadinho-no-dia-em-que-o-desatre-fara-8-anos\" target=\"_blank\" rel=\"noopener nofollow\">STF fará audiência para discutir reparação a vítimas de Brumadinho.</a></li></ul>Tagliaferro foi chefe da Assessoria Especial de Enfrentamento à Desinformação do TSE durante as eleições de 2022, quando o ministro Alexandre de Moraes, integrante da Primeira Turma, presidiu a Corte Eleitoral.</p>\n\n<p>No ano passado, o ex-servidor foi denunciado pela Procuradoria-Geral da República (PGR) por ter vazado para a imprensa, entre 2023 e 2024, informações sigilosas às quais tinha acesso em razão do cargo. Entre os dados divulgados estavam conversas privadas entre funcionários dos gabinetes de Moraes no STF e no TSE.</p>\n\n<p>Na época, o caso gerou questionamentos sobre a legalidade de decisões tomadas por Moraes em inquéritos que apuravam ataques de uma milícia digital contra o STF. O gabinete do ministro negou qualquer irregularidade, e ele recebeu o apoio dos demais integrantes da Corte.</p>\n\n<p>Após ser identificado como fonte das reportagens, Tagliaferro foi para a Itália, país do qual é cidadão. Desde a apresentação da denúncia pela PGR, o governo brasileiro solicita a extradição do acusado. Até o momento, porém, a Justiça italiana não autorizou o procedimento.</p>\n\n<p><strong>No voto pela condenação do ex-assessor, Moraes destacou que, mesmo fora do país, Tagliaferro voltou a ameaçar divulgar outras informações sigilosas sobre a atuação de magistrados, o que representaria uma “grave ameaça” ao livre exercício da atividade judicial.</strong></p>\n\n<blockquote>\n<p>“A liberdade de expressão constitui garantia fundamental indispensável ao regime democrático. Todavia, não protege a utilização de ameaças dirigidas a autoridades públicas nem autoriza a instrumentalização de informações sigilosas para constranger a atuação jurisdicional e investigativa do Estado”, escreveu o ministro.</p>\n</blockquote>\n\n<p>O voto de Moraes foi acompanhado integralmente pelos ministros Flávio Dino e Cristiano Zanin. A ministra Cármen Lúcia divergiu apenas em relação ao crime de violação de sigilo funcional.</p>\n\n<p>A ministra observou que, segundo o Código Penal, a punição por esse crime fica afastada quando o ato também configura outro delito com pena mais grave. Ela ficou vencida nesse ponto.</p>\n\n<p><strong>Em entrevistas e nas redes sociais, Tagliaferro sustenta que é perseguido por Moraes por possuir provas de irregularidades na condução de processos sob a relatoria do ministro. O ex-assessor se recusou a apresentar defesa no processo e acabou sendo representado pela Defensoria Pública da União (DPU).</strong></p>",
    "imagem": "dados/imagens/stf-condena-ex-assessor-de-moraes-11-anos-de-prisao.jpg",
-   "autor": "Luciano Nascimento - Repórter da Agência Brasil",
+   "autor": "Felipe Pontes - Repórter da Agência Brasil",
    "data_iso": "2026-12-19T14:51:00-03:00",
    "editoria": "Justiça",
    "fonte": "Agência Brasil",
@@ -461,26 +724,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "transposicao-do-velho-chico-agiu-como-seguro-durante-seca-diz-estudo",
-   "titulo": "Transposição do Velho Chico agiu como seguro durante seca, diz estudo",
-   "resumo": "O Projeto de Integração do Rio São Francisco (PISF), considerado a maior obra de infraestrutura hídrica do país, funcionou como uma espécie de seguro durante momentos de seca mais intensa, nas primeiras cidades beneficiadas. Além do...",
-   "corpo_html": "O Projeto de Integração do Rio São Francisco (PISF), considerado a maior obra de infraestrutura hídrica do país, funcionou como uma espécie de seguro durante momentos de seca mais intensa, nas primeiras cidades beneficiadas. Além do reforço no abastecimento da população, a chegada da transposição proporcionou aos municípios redução da evasão escolar e das internações […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/19/transposicao-do-velho-chico-agiu-como-seguro-durante-seca-diz-estudo/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Bruno de Freitas Moura",
-   "data_iso": "2026-12-19T15:47:49+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/19/transposicao-do-velho-chico-agiu-como-seguro-durante-seca-diz-estudo/",
-   "tags": [
-    "Socioambiental",
-    "análise de impactos",
-    "eficácia da transposição",
-    "estudo ambiental",
-    "estudo de caso de transposição",
-    "estudo de eficácia"
-   ]
-  },
-  {
    "id": "defesa-civil-alerta-para-temporais-em-mogi-piracicaba-e-campinas",
    "titulo": "Defesa Civil alerta para temporais em Mogi, Piracicaba e Campinas",
    "resumo": "A Defesa Civil do estado de São Paulo emitiu um alerta vermelho neste sábado (19) para a região que vai de Mogi das Cruzes a Piracicaba, incluindo Campinas. Segundo o órgão, a combinação de calor e umidade poderá favorecer episódios de...",
@@ -537,26 +780,6 @@ window.GM_DADOS = {
     "Nordeste",
     "Ministério do Turismo",
     "Voos Internacionais"
-   ]
-  },
-  {
-   "id": "putin-volta-a-falar-ao-g20-depois-de-tres-anos-enquanto-a-ucrania-sai-da-declaracao-final",
-   "titulo": "Putin volta a falar ao G20 depois de três anos, enquanto a Ucrânia sai da declaração final | No. 4",
-   "resumo": "Por vídeo, Putin falou de sanções e das condições para a paz numa cúpula no clube de golfe de Trump, cuja declaração final, por veto estadunidense, deixou de fora a guerra na Ucrânia pela primeira vez desde 2022. Em Moscou, o Banco Central...",
-   "corpo_html": "Por vídeo, Putin falou de sanções e das condições para a paz numa cúpula no clube de golfe de Trump, cuja declaração final, por veto estadunidense, deixou de fora a guerra na Ucrânia pela primeira vez desde 2022. Em Moscou, o Banco Central manteve os juros em 14% e pôs uma alta em discussão. Shoigu […]\n<p><a href=\"https://www.brasildefato.com.br/colunista/leituras-moscovitas/2026/12/19/putin-volta-a-falar-ao-g20-depois-de-tres-anos-enquanto-a-ucrania-sai-da-declaracao-final/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Leituras Moscovitas",
-   "data_iso": "2026-12-19T14:46:34+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/colunista/leituras-moscovitas/2026/12/19/putin-volta-a-falar-ao-g20-depois-de-tres-anos-enquanto-a-ucrania-sai-da-declaracao-final/",
-   "tags": [
-    "áfrica do sul",
-    "Banco Central da Rússia",
-    "bienal de veneza",
-    "Brasil e G20",
-    "brics",
-    "china"
    ]
   },
   {
@@ -618,26 +841,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "r-68-bi-em-emendas-parlamentares-sao-quase-um-assalto-diz-lula-prevendo-briga-com-o-congre",
-   "titulo": "R$ 68 bi em emendas parlamentares são ‘quase um assalto’, diz Lula, prevendo briga com o Congresso",
-   "resumo": "O presidente Luiz Inácio Lula da Silva (PT) afirmou, na noite desta sexta-feira (18), que a aprovação da destinação de R$ 68,7 bilhões em emendas parlamentares no Orçamento de 2027 pelo Congresso Nacional pode ser a “primeira briga” de seu...",
-   "corpo_html": "O presidente Luiz Inácio Lula da Silva (PT) afirmou, na noite desta sexta-feira (18), que a aprovação da destinação de R$ 68,7 bilhões em emendas parlamentares no Orçamento de 2027 pelo Congresso Nacional pode ser a “primeira briga” de seu próximo mandato, que começa em janeiro. Em discurso na sede do Sindicato dos Metalúrgicos do […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/19/r-68-bi-em-emendas-parlamentares-sao-quase-um-assalto-diz-lula-prevendo-briga-com-o-congresso/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-19T13:58:23+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/19/r-68-bi-em-emendas-parlamentares-sao-quase-um-assalto-diz-lula-prevendo-briga-com-o-congresso/",
-   "tags": [
-    "ajuste fiscal",
-    "brasil",
-    "congresso nacional",
-    "críticas ao congresso",
-    "emendas parlamentares",
-    "emendas parlamentares 2027"
-   ]
-  },
-  {
    "id": "finep-lanca-edital-de-r-50-milhoes-para-cooperativas-de-reciclagem",
    "titulo": "Finep lança edital de R$ 50 milhões para cooperativas de reciclagem",
    "resumo": "O Ministério da Ciência, Tecnologia e Inovação (MCTI) lançou uma seleção pública de Soluções Tecnológicas para Cooperativas de Reciclagem. O edital foi divulgado nesta sexta-feira (18) pela Financiadora de Estudos e Projetos (Finep),...",
@@ -653,26 +856,6 @@ window.GM_DADOS = {
     "Finep",
     "edital",
     "cooperativas de reciclagem"
-   ]
-  },
-  {
-   "id": "israel-bloqueia-cidades-na-cisjordania-e-mata-mae-e-filha-em-ataque-em-gaza",
-   "titulo": "Israel bloqueia cidades na Cisjordânia e mata mãe e filha em ataque em Gaza",
-   "resumo": "As forças militares de Israel fecharam os acessos a cinco cidades da Cisjordânia ocupada e detiveram ao menos 19 palestinos na manhã deste sábado (19), segundo a agência de notícias palestina Wafa e informações oficiais do governo...",
-   "corpo_html": "As forças militares de Israel fecharam os acessos a cinco cidades da Cisjordânia ocupada e detiveram ao menos 19 palestinos na manhã deste sábado (19), segundo a agência de notícias palestina Wafa e informações oficiais do governo israelense. Também no início deste sábado, um ataque aéreo matou uma mãe e sua filha adolescente, no centro […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/19/israel-bloqueia-cidades-na-cisjordania-e-mata-mae-e-filha-em-ataque-em-gaza/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-19T13:37:18+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/19/israel-bloqueia-cidades-na-cisjordania-e-mata-mae-e-filha-em-ataque-em-gaza/",
-   "tags": [
-    "Internacional",
-    "ajuda humanitária",
-    "Ariel",
-    "assentamentos israelenses",
-    "ataques aéreos",
-    "ataques israelenses"
    ]
   },
   {
@@ -948,24 +1131,6 @@ window.GM_DADOS = {
    "tags": [
     "banco central",
     "movimentação bancária"
-   ]
-  },
-  {
-   "id": "dolar-cai-031-e-fecha-semana-cotado-r-565",
-   "titulo": "Dólar cai 0,31% e fecha a semana cotado a R$ 5,65",
-   "resumo": "O mercado financeiro brasileiro encerrou a sexta-feira (18) com movimentos moderados. O dólar caiu cerca de 0,3%, para perto de R$ 5,66, apesar da valorização da moeda estadunidense no exterior. Na bolsa, o Ibovespa ficou praticamente...",
-   "corpo_html": "<p>O mercado financeiro brasileiro encerrou a sexta-feira (18) com movimentos moderados. <strong>O dólar caiu cerca de 0,3%, para perto de R$ 5,66, apesar da valorização da moeda estadunidense no exterior. Na bolsa, o Ibovespa ficou praticamente estável, com leve alta de 0,02%, sustentado principalmente pelas ações da Petrobras.</strong></p>\n\n<p>No mercado internacional, o petróleo fechou sem direção única, mas o Brent avançou mais de 6% na semana e voltou a superar US$ 90 por barril.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/divida-publica-federal-pode-alcancar-ate-r-115-trilhoes-em-2027\" target=\"_blank\" rel=\"noopener nofollow\">Dívida Pública Federal pode alcançar até R$ 11,5 trilhões em 2027.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/salario-minimo-deve-chegar-r-1743-em-2027\" target=\"_blank\" rel=\"noopener nofollow\">Salário mínimo deve chegar a R$ 1.743 em 2027.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/arrecadacao-federal-bate-recorde-de-r-2539-bilhoes-em-novembro\" target=\"_blank\" rel=\"noopener nofollow\">Arrecadação federal bate recorde de R$ 253,9 bilhões em novembro.</a></li></ul><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da<strong> Agência Brasil</strong> no WhatsApp</a></p>\n\nPrincipais números\n\n<ul>\n\t<li>Dólar à vista: R$ 5,659 (-0,31%);</li>\n\t<li>Ibovespa: 165.061,41 pontos (+0,02%);</li>\n\t<li>Dólar na semana: -1,58%;</li>\n\t<li>Ibovespa na semana: -0,07%;</li>\n\t<li>Petróleo Brent: US$ 90,02 (+0,40%);</li>\n\t<li>Petróleo WTI: US$ 80,69 (+0,27%);</li>\n\t<li>Brent na semana: +6,19%;</li>\n\t<li>WTI na semana: +4,52%.</li>\n</ul>\n\nCâmbio\n\n<p><strong>O dólar comercial encerrou a sessão em queda de 0,31%, cotado a R$ 5,659. Na semana, a moeda acumulou desvalorização de 1,58%. No ano, porém, ainda registra alta de 3,1%.</strong></p>\n\n<p>Durante a manhã, a divisa apresentou oscilações moderadas, mas ganhou força no exterior ao longo do dia. No Brasil, o movimento foi diferente: a moeda estadunidense passou a registrar perdas mais firmes à tarde, em uma sessão sem grandes fatores capazes de direcionar as cotações.</p>\n\n<p>Às 17h23, o índice DXY, que mede o desempenho do dólar diante de uma cesta de seis moedas fortes, subia 0,26%, aos 106,310 pontos.</p>\n\n<p>Entre os acontecimentos acompanhados pelos investidores esteve a decisão do Banco do Japão de elevar a taxa básica de juros em 0,25 ponto percentual, para 1,5%, maior nível em 31 anos.</p>\n\n<p>No cenário doméstico, o Congresso aprovou as propostas da Lei de Diretrizes Orçamentárias (LDO) e do <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-orcamento-para-2027-com-despesas-de-r-75-trilhoes\" target=\"_blank\" rel=\"noopener nofollow\">Orçamento de 2027</a>. O orçamento prevê despesas de R$ 7,5 trilhões e superávit primário (economia para pagar os juros da dívida pública) de R$ 108,5 bilhões. Ao desconsiderar os abatimentos permitidos pelo arcabouço fiscal, a previsão de superávit efetivo está em R$ 43,2 bilhões.</p>\n\nIbovespa fica estável\n\n<p><strong>O Ibovespa fechou em leve alta de 0,02%, aos 165.061,41 pontos. Durante o pregão, o índice chegou à mínima de 163.721,63 pontos e à máxima de 165.255,08 pontos.</strong></p>\n\n<p>O volume financeiro somou R$ 36,97 bilhões. Na semana, o principal indicador da B3 acumulou queda de 0,07%.</p>\n\n<p>A Bolsa passou boa parte do dia no campo negativo, em movimento de ajuste após as altas recentes e diante da proximidade do fim do ano. Os ganhos das ações da Petrobras, os papéis mais negociados na bolsa ajudaram a sustentar o índice e evitar uma queda mais expressiva.</p>\n\n<p>No exterior, as principais bolsas de Nova York fecharam em alta. O S&amp;P 500 (das 500 maiores empresas) avançou mais de 1%, O Dow Jones (das empresas industriais) subiu 1,23%. O Nasdaq (das empresas de tecnologia) ganhou 1,92%.</p>\n\nPetróleo tem alta semanal\n\n<p>Os contratos futuros do petróleo fecharam sem direção única nesta sexta-feira, mas o Brent voltou a superar US$ 90 por barril. O mercado acompanhou o aumento dos ataques contra embarcações comerciais no Golfo Pérsico e no Mar Negro.</p>\n\n<p>Referência nas negociações internacionais, o barril do tipo Brent subiu 0,4%, para US$ 90,02. O WTI, referência nos Estados Unidos, avançou 0,27%, a US$ 80,69 por barril.</p>\n\n<p>Na semana, os contratos acumularam altas de 4,52% e 6,19%, respectivamente.</p>\n\n<p>Entre os episódios acompanhados pelo mercado esteve o incêndio em um petroleiro ligado à Arábia Saudita, no Golfo de Áden, próximo a Djibuti. A situação aumentou as preocupações com a segurança das rotas marítimas e possíveis impactos sobre o transporte de petróleo.</p>\n\n<p><em>* com informações da Reuters</em></p>",
-   "imagem": "dados/imagens/dolar-cai-031-e-fecha-semana-cotado-r-565.jpg",
-   "autor": "Wellton Máximo - Repórter da Agência Brasil*",
-   "data_iso": "2026-12-18T19:20:00-03:00",
-   "editoria": "Economia",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-031-e-fecha-semana-cotado-r-565",
-   "tags": [
-    "dólar",
-    "câmbio",
-    "Ibovespa",
-    "mercado financeiro"
    ]
   },
   {
@@ -1277,71 +1442,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "1855214",
-   "titulo": "Conselho de Segurança quer mais rigor para punir assassinatos de boinas-azuis",
-   "resumo": "Órgão da ONU debateu desafios para responsabilizar autores de ataques contra forças de paz; relatório do secretário-geral aponta que desde 2013, apenas 127 pessoas foram condenadas pelas mortes de 35 soldados das Nações Unidas.&nbsp;",
-   "corpo_html": "Órgão da ONU debateu desafios para responsabilizar autores de ataques contra forças de paz; relatório do secretário-geral aponta que desde 2013, apenas 127 pessoas foram condenadas pelas mortes de 35 soldados das Nações Unidas.&nbsp;",
-   "imagem": "dados/imagens/1855214.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-18T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855214",
-   "tags": []
-  },
-  {
-   "id": "1855209",
-   "titulo": "RD Congo: Ataques em hospitais fazem ebola se espalhar ainda mais",
-   "resumo": "Atuação de grupos armados gera medo aos moradores e aos profissionais de saúde; pacientes e pessoas com suspeita de infecção fogem em busca de segurança, mas levam consigo a doença, dificultando ações de controle e rastreamento; violência...",
-   "corpo_html": "Atuação de grupos armados gera medo aos moradores e aos profissionais de saúde; pacientes e pessoas com suspeita de infecção fogem em busca de segurança, mas levam consigo a doença, dificultando ações de controle e rastreamento; violência impede congoleses de chegar a unidades de saúde.&nbsp;",
-   "imagem": "dados/imagens/1855209.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-18T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855209",
-   "tags": []
-  },
-  {
-   "id": "1855175",
-   "titulo": "Índia precisa efetivar direitos de pessoas com deficiência, diz relatora da ONU",
-   "resumo": "Recomendações da especialista independente sobre o tema incluem dados confiáveis, autonomia e independência, emprego em áreas como IA e foco em mulheres e meninas; relatora especial da ONU defende ainda o reforço de direitos do grupo.&nbsp;",
-   "corpo_html": "Recomendações da especialista independente sobre o tema incluem dados confiáveis, autonomia e independência, emprego em áreas como IA e foco em mulheres e meninas; relatora especial da ONU defende ainda o reforço de direitos do grupo.&nbsp;",
-   "imagem": "dados/imagens/1855175.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-18T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855175",
-   "tags": []
-  },
-  {
-   "id": "1855163",
-   "titulo": "ONU: Tráfico de drogas ameaça paz na África Ocidental e corrói instituições",
-   "resumo": "Enviado especial das Nações Unidas na região e no Sahel diz que com avanço, as transações deixaram de ser apenas uma questão de trânsito internacional para se tornar uma ameaça direta à estabilidade política, saúde pública e segurança...",
-   "corpo_html": "Enviado especial das Nações Unidas na região e no Sahel diz que com avanço, as transações deixaram de ser apenas uma questão de trânsito internacional para se tornar uma ameaça direta à estabilidade política, saúde pública e segurança regional.&nbsp;",
-   "imagem": "dados/imagens/1855163.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-18T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855163",
-   "tags": []
-  },
-  {
-   "id": "1855204",
-   "titulo": "Em Dia Internacional, ONU diz que migração bem gerida é força para o bem",
-   "resumo": "São 168 milhões de trabalhadores vivendo fora de seus países de origem em movimento que impulsiona desenvolvimento de diversas formas; para secretário-geral, migração traz prosperidade e faz parte de mundo interconectado; remessas impactam...",
-   "corpo_html": "São 168 milhões de trabalhadores vivendo fora de seus países de origem em movimento que impulsiona desenvolvimento de diversas formas; para secretário-geral, migração traz prosperidade e faz parte de mundo interconectado; remessas impactam 1 bilhão de pessoas.",
-   "imagem": "dados/imagens/1855204.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-18T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855204",
-   "tags": []
-  },
-  {
    "id": "procon-rj-encontra-irregularidades-na-venda-de-bacalhau",
    "titulo": "Procon-RJ encontra irregularidades na venda de bacalhau",
    "resumo": "Várias irregularidades na venda de bacalhau e de outros produtos comercializados com prazo de validade vencido foram encontradas pelo Programa de Proteção e Defesa do Consumidor (Procon-RJ) nessa quinta-feira (17), durante operação de...",
@@ -1557,23 +1657,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "lula-destaca-papel-das-forcas-armadas-na-defesa-da-democracia",
-   "titulo": "Lula destaca papel das Forças Armadas na defesa da democracia",
-   "resumo": "O presidente da República Luiz Inácio Lula da Silva participou nesta quinta-feira (17) da cerimônia de apresentação, em Brasília, dos novos oficiais generais das Forças Armadas do Brasil. Em seu discurso, Lula disse que as Forças Armadas...",
-   "corpo_html": "<p><strong>O presidente da República Luiz Inácio Lula da Silva participou nesta quinta-feira (17) da cerimônia de apresentação, em Brasília, dos novos oficiais generais das Forças Armadas do Brasil. </strong></p>\n\n<p>Em seu discurso, Lula disse que as Forças Armadas são indispensáveis para a defesa do país e destacou o papel de preservação da soberania nacional, da paz e da democracia. </p>\n\n<blockquote>\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-anuncia-marcio-fernando-elias-rosa-para-ministro-da-defesa\" target=\"_blank\" rel=\"noopener nofollow\">Governo anuncia Márcio Fernando Elias Rosa para ministro da Defesa.</a></li></ul>“As Forças Armadas cumprem papel fundamental na manutenção da soberania, na defesa territorial e sobretudo na afirmação de que somos uma nação voltada para a democracia e para a paz. As Forças Armadas têm uma longa tradição de amor ao nosso país”, afirmou.</p>\n</blockquote>\n\n<p>No evento, Lula também confirmou que o atual ministro do Desenvolvimento, Indústria, Comércio e Serviços (MDIC), Márcio Fernando Elias Rosa, <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-anuncia-marcio-fernando-elias-rosa-para-ministro-da-defesa\" target=\"_blank\" rel=\"noopener nofollow\">assumirá o comando do Ministério da Defesa</a> a partir de janeiro de 2027.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da<strong> Agência Brasil</strong> no WhatsApp</a></p>\n\n<p>O presidente ressaltou que, desde seu primeiro mandato, tem-se empenhado pessoalmente em fortalecer, reequipar e valorizar a Marinha, o Exército, e a Força Aérea. </p>\n\n<p>“É certo que enfrentamos, todos nós, dificuldades para conseguir dar passos ainda maiores. Também é certo que ainda há muito por fazer. Mas conto com os senhores e as senhoras para alcançarmos novas conquistas nos próximos quatro anos”, ressalvou. </p>\n\n<p><strong>Lula destacou também o papel das Forças Armadas na área do desenvolvimento estratégico do país. </strong></p>\n\n<p>“Hoje, entendemos o papel das forças armadas, não apenas como defensores de nossa soberania e integridade territorial, mas também como importantes instrumentos de políticas industrial e desenvolvimento tecnológico, geração de empregos qualificados e fortalecimento da capacidade produtiva nacional”.</p>\n\nJosé Múcio \n\n<p><strong>O presidente fez elogios ao atual ministro da Defesa, José Múcio,  destacou que ele assumiu uma das missões mais complexas do governo e que foi um dos maiores responsáveis pela volta da sensação de normalidade democrática no Brasil. </strong>Múcio era o ministro da Defesa quando ocorreu a tentativa de golpe em 8 de janeiro de 2023. Ele assumiu o ministério em 2 de janeiro daquele ano.</p>\n\n<p>“Por força das circunstâncias, naquele momento, podemos dizer que José Múcio assumiu uma das missões mais complexas do meu governo. Durante quatro anos, em que nos dedicamos à reconstrução institucional do Brasil, ele demonstrou grande sabedoria política”, disse Lula. </p>\n\n<blockquote>\n<p>“Foi um negociador importante na busca de recursos para projetos estratégicos das três forças. E conseguiu estabelecer, com destreza, o diálogo republicano entre o governo e os setores da vida militar”, acrescentou o presidente.</p>\n</blockquote>\n\n<p>Lula destacou as características conciliadoras de Múcio e o classificou como um dos responsáveis pela volta da sensação democrática no país.</p>\n\n<p>“Ele não é um homem de briga, muito pelo contrário, José Múcio é um exímio praticante da arte da conciliação da conciliação. E podemos dizer que ele é um dos maiores responsáveis pela volta da sensação de normalidade democrática no Brasil. As Forças Armadas voltaram a ser prioritariamente instituições de estado, essencialmente não partidárias, como acontece nas maiores democracias do mundo”, afirmou Lula.</p>",
-   "imagem": "dados/imagens/lula-destaca-papel-das-forcas-armadas-na-defesa-da-democracia.jpg",
-   "autor": "Bruno Bocchini - Repórter da Agência Brasil",
-   "data_iso": "2026-12-17T19:53:00-03:00",
-   "editoria": "Política",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-destaca-papel-das-forcas-armadas-na-defesa-da-democracia",
-   "tags": [
-    "Lula",
-    "Forças Armadas",
-    "Ministério da Defesa"
-   ]
-  },
-  {
    "id": "selecao-tv-brasil-2027-e-lancado-em-salvador-com-r-70-milhoes-do-fsa",
    "titulo": "Seleção TV Brasil 2027 é lançado em Salvador com R$ 70 milhões do FSA",
    "resumo": "As crianças brasileiras estão no centro da segunda edição do Seleção TV Brasil. O edital, lançado nesta quinta-feira (17) no NordesteLAB, em Salvador (BA), vai destinar R$ 70 milhões do Fundo Setorial do Audiovisual (FSA), via Agência...",
@@ -1645,24 +1728,6 @@ window.GM_DADOS = {
     "Ministério da Saúde",
     "vacinação",
     "vacina"
-   ]
-  },
-  {
-   "id": "cmo-aprova-orcamento-de-2027-texto-sera-votado-ainda-hoje-no-plenario",
-   "titulo": "CMO aprova Orçamento de 2027; texto será votado ainda hoje no plenário",
-   "resumo": "A Comissão Mista de Orçamento do Congresso Nacional (CMO) aprovou nesta quinta-feira (17) o relatório do Orçamento de 2027 (PLN 24/26), que prevê despesas de R$ 7,5 trilhões. O relatório final foi aprovado no começo da tarde e deve ser...",
-   "corpo_html": "<p><strong>A Comissão Mista de Orçamento do Congresso Nacional (CMO) aprovou nesta quinta-feira (17) o relatório do Orçamento de 2027 (PLN 24/26), que prevê despesas de R$ 7,5 trilhões. </strong></p>\n\n<p>O relatório final foi aprovado no começo da tarde e deve ser votado ainda hoje pelo Congresso Nacional. </p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ajuste-fiscal-eleva-previsao-de-receitas-no-orcamento-em-r-151-bi\" target=\"_blank\" rel=\"noopener nofollow\">Ajuste fiscal eleva previsão de receitas no Orçamento em R$ 15,1 bi .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/durigan-estima-impacto-de-r-100-bi-de-aumento-do-teto-do-simples\" target=\"_blank\" rel=\"noopener nofollow\">Durigan estima impacto de R$ 100 bi de aumento do teto do Simples.</a></li></ul><strong>O texto <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-08/orcamento-de-2027-preve-salario-minimo-de-r-1741\" target=\"_blank\" rel=\"noopener nofollow\">estabelece o salário mínimo no valor R$ 1.741</a>, mas o valor definitivo será fixado por decreto presidencial.</strong></p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no WhatsApp</a></p>\n\n<p><strong>Entre outros pontos, o relatório do Orçamento prevê que as contas fechem com receitas maiores que despesas em R$ 108,5 bilhões,</strong> <a href=\"http://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ajuste-fiscal-eleva-previsao-de-receitas-no-orcamento-em-r-151-bi\" target=\"_blank\" rel=\"noopener nofollow\">resultado das medidas de ajuste aprovadas</a> recentemente e de revisão de parâmetros econômicos.</p>\n\n<p>A Lei de Diretrizes Orçamentárias (LDO) indicou que a meta fiscal no próximo ano será de R$ 73,2 bilhões, o equivalente a 0,5% do Produto Interno Bruto (PIB), com margem de tolerância de R$ 36,61 bilhões para mais ou para menos.</p>\n\n<p>Do montante total de despesas do Orçamento, R$ 2,2 trilhões compõem as emissões de títulos públicos para refinanciamento da dívida. Para 2027, o limite da despesa do governo foi fixado em R$ 2,56 trilhões.</p>\n\n<p>O relatório aponta que o piso constitucional das despesas com educação em 2027 foi calculado em R$ 138,4 bilhões. Mas o projeto destina R$ 213,6 bilhões para essas despesas.</p>\n\n<p>Já o piso da saúde tinha um cálculo de R$ 275,8 bilhões, mas o relatório prevê a aplicação de R$ 282,7 bilhões.</p>\n\n<p><strong>O relator do Orçamento, senador Eduardo Braga (MDB-AM), disse que foram incluídos no projeto despesas de R$ 14,6 bilhões, que devem ser alocadas no programa Bolsa Família.</strong></p>\n\n<p>A Emenda Constitucional 143, que trata do ajuste fiscal, diminuiu o limite de crescimento das despesas acima da inflação de 2,5% para 1,8% em 2027. Portanto, todos os órgãos terão que se adaptar a esse limite durante o ano.</p>\n\n<p>As despesas com pessoal estão previstas em R$ 508 bilhões, valor menor que o indicado no projeto original. Estão contados R$ 12,8 bilhões para ajustes remuneratórios e R$ 3,8 bilhões para o provimento de 50.912 cargos, funções e gratificações.</p>\n\n<p>No relatório, também foram atendidos ofícios do Ministério do Planejamento e Orçamento que pediram:</p>\n\n<ul>\n\t<li>Aumento de R$ 16,7 bilhões nas dotações do Bolsa Família para pagar o reajuste feito neste ano;</li>\n\t<li>Corte de R$ 16 bilhões nos benefícios previdenciários e assistenciais por causa de programas de combate a fraudes e</li>\n\t<li>Corte de R$ 15,5 bilhões nas despesas de execução não obrigatória.</li>\n</ul>\n\n<p>Foram apresentadas 7.976 emendas parlamentares individuais e coletivas à despesa do Orçamento, das quais, 6.297 de deputados; 1.387 de senadores; 247 de bancadas estaduais e 45 de comissões permanentes.<strong> O relatório destinou R$ 57,4 bilhões a essas emendas.</strong></p>\n\n<p>Braga lembrou que a Emenda Constitucional do ajuste fiscal prevê um corte de 10% caso isso seja necessário para atingir o limite real de crescimento das despesas de 1,8%. Outros R$ 11,3 bilhões em emendas estão no Orçamento em ações controladas pelo Executivo.</p>\n\n<p><em>*Com informações da Agência Câmara de Notícias</em></p>",
-   "imagem": "dados/imagens/cmo-aprova-orcamento-de-2027-texto-sera-votado-ainda-hoje-no-plenario.jpeg",
-   "autor": "Luciano Nascimento - Repórter da Agência Brasil*",
-   "data_iso": "2026-12-17T16:18:00-03:00",
-   "editoria": "Política",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/cmo-aprova-orcamento-de-2027-texto-sera-votado-ainda-hoje-no-plenario",
-   "tags": [
-    "Orçamento da União",
-    "CMO",
-    "Congresso Nacional",
-    "Orçamento"
    ]
   },
   {
@@ -1834,91 +1899,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "pampa-agricultura-avanca-sobre-campos-nativos-usados-como-pastos",
-   "titulo": "Pampa: agricultura avança sobre campos nativos usados como pastos",
-   "resumo": "As áreas de vegetação natural do Pampa, transformadas em plantio da agricultura, alcançaram 30% do bioma em 2025, o equivalente a 5,8 milhões de hectares. Os campos nativos, utilizados como pasto natural, passaram a representar apenas...",
-   "corpo_html": "<p>As áreas de vegetação natural do Pampa, transformadas em plantio da agricultura, alcançaram 30% do bioma em 2025, o equivalente a 5,8 milhões de hectares. Os campos nativos, utilizados como pasto natural, passaram a representar apenas 28,7% do território do bioma e somam 5,6 milhões de hectares.</p>\n\n<p><strong>Os dados são um recorte da Coleção 11 de mapas anuais de cobertura e uso da terra do Mapbiomas e foram divulgados nesta quinta-feira (17). A data escolhida marca o Dia do Pampa, que celebra o nascimento do ambientalista José Antônio Lutzenberger, fundador da Associação Gaúcha de Proteção ao Ambiente Natural (Agapan) e da Fundação Gaia.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-11/restauracao-de-biomas-no-brasil-mais-do-que-triplica-em-cinco-anos\" target=\"_blank\" rel=\"noopener nofollow\">Restauração de biomas no Brasil mais do que triplica em cinco anos.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-10/mapbiomas-amazonia-registra-menor-nivel-de-desmatamento-em-41-anos\" target=\"_blank\" rel=\"noopener nofollow\">MapBiomas: Amazônia registra menor nível de desmatamento em 41 anos.</a></li></ul>De acordo com os dados da Coleção 11, que reúne mapas de 1985 a 2025, a inversão ocorreu nos últimos seis anos, após 2020, mas a agricultura vem avançando sobre a vegetação nativa há 40 anos.</p>\n\n<p>Em 1985, o bioma tinha 9,8 milhões de hectares de campo natural e a agricultura ocupava apenas 3,5 milhões de hectares. Na época, considerando as outras classes de vegetação, a cobertura natural do Pampa era de 12,4 milhões de hectares.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da Agência Brasil no WhatsApp</a></p>\n\n<p>Quarenta anos depois, em 2025, a vegetação natural diminuiu para 8,4 milhões de hectares, acumulando perda de 32%. A perda da formação campestre, que inclui além dos campos naturais outras coberturas, como afloramentos rochosos, foi de 40,7%, diminuindo de 10,3 milhões para 6,1 milhões de hectares.</p>\n\n<p><strong>Segundo o pesquisador do MapBiomas Pampa, Eduardo Vélez, o fato de a vegetação campestre do Pampa não ter a mesma exuberância das florestas tropicais acaba contribuindo para que a perda não tenha o mesmo impacto na percepção da sociedade que o desmatamento de florestas.</strong></p>\n\n<blockquote>\n<p>“Entretanto, a relevância ambiental dos campos é equivalente à das florestas, sendo cruciais para a conservação do solo, o controle da erosão, a infiltração da água no solo e a existência de polinizadores, dentre tantos outros serviços ecossistêmicos relevantes”, explica.  </p>\n</blockquote>\n\nMunicípios\n\n<p><strong>Há 40 anos, a formação campestre era a cobertura predominante em 107 dos municípios do Pampa. Em 2025, 62 municípios deixaram de ter o campo como principal cobertura.</strong></p>\n\n<p>Em relação ao predomínio da agricultura, enquanto em 1985 apenas 49 municípios tinham a atividade se sobrepondo aos campos naturais, em 2025, 89 municípios já estavam nessa situação.</p>\n\n<p><strong>Na comparação entre os municípios, os que mais perderam vegetação nativa no período de 40 anos foram Boa Vista do Incra, Tupanciretã e Júlio de Castilhos, com redução de 72,6%, 70,7% e 65,2%, respectivamente.</strong></p>\n\n<p>Em termos de área de vegetação nativa, as menores proporcionais ao tamanho do município estão em Campinas do Sul, com apenas 9,2% de vegetação natural, Santa Bárbara do Sul, com 10,7% e Esteio, que manteve 10,8% da sua cobertura natural.</p>\n\n<p>Soja</p>\n\n<p>No território do Pampa, a área de soja cresceu 421,7% em 40 anos e chegou a 4,3 milhões de hectares, o equivalente a 22,2% do bioma. Em 1985 eram apenas 830 mil hectares e representavam apenas 4,3% do bioma. O arroz foi a segunda cultura temporária com maior crescimento de 190,8%, no período.</p>\n\n<p><strong> A silvicultura, que planta árvores com maior permanência no solo antes da comercialização, cresceu 840%, de 77,6 mil hectares para 729,2 mil hectares.</strong></p>\n\nUnidades de conservação\n\n<p>O Pampa tem apenas 602 mil hectares sob o regime de proteção das unidades de conservação. É o bioma com a menor proporção de área protegida: apenas 3,1%.</p>\n\n<p>Essas áreas conservam 5,5% da vegetação nativa remanescente do Pampa, ou seja, 463 mil hectares.</p>\n\n<p>Dessa área, 480 mil hectares, o equivalente a 2,5%, estão em unidades de uso sustentável, onde predominam os campos. Outros 122 mil hectares, cerca de 0,6%, são de unidades de proteção integral, onde predominam as áreas pantanosas.</p>",
-   "imagem": "dados/imagens/pampa-agricultura-avanca-sobre-campos-nativos-usados-como-pastos.jpg",
-   "autor": "Fabíola Sinimbú - Repórter da Agência Brasil",
-   "data_iso": "2026-12-17T09:15:00-03:00",
-   "editoria": "Meio Ambiente",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/pampa-agricultura-avanca-sobre-campos-nativos-usados-como-pastos",
-   "tags": [
-    "Pampa",
-    "dia",
-    "MapBiomas",
-    "agricultura",
-    "campos nativos",
-    "Ocupação"
-   ]
-  },
-  {
-   "id": "1855203",
-   "titulo": "Com 1 milhão de civis sob cerco no Iêmen, ONU fala em catástrofe humanitária",
-   "resumo": "População da cidade de Taiz está retida em zona de guerra e isolada de suprimentos essenciais; tráfego de caminhões caiu 80% e custo da cesta básica subiu 75%; chefe de Direitos Humanos pediu reabertura de rotas e entrada de ajuda...",
-   "corpo_html": "População da cidade de Taiz está retida em zona de guerra e isolada de suprimentos essenciais; tráfego de caminhões caiu 80% e custo da cesta básica subiu 75%; chefe de Direitos Humanos pediu reabertura de rotas e entrada de ajuda humanitária.",
-   "imagem": "dados/imagens/1855203.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-17T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855203",
-   "tags": []
-  },
-  {
-   "id": "1855200",
-   "titulo": "Brasil tem que enfrentar desigualdades estruturais para vencer pobreza, diz relatora",
-   "resumo": "Especialista em direitos humanos encerrou visita de nove dias ao país; Elena Díaz Galán lembra que mais de 52 milhões de brasileiros são pobres enquanto 9,8 milhões vivem em extrema pobreza; violência, discriminação e acesso desigual a...",
-   "corpo_html": "Especialista em direitos humanos encerrou visita de nove dias ao país; Elena Díaz Galán lembra que mais de 52 milhões de brasileiros são pobres enquanto 9,8 milhões vivem em extrema pobreza; violência, discriminação e acesso desigual a serviços agravam situação.",
-   "imagem": "dados/imagens/1855200.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-17T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855200",
-   "tags": []
-  },
-  {
-   "id": "1855196",
-   "titulo": "Pequenos agricultores, em Moçambique, já sentem efeitos de um forte El Niño",
-   "resumo": "Plantio já está sendo adiado devido à falta de chuvas; Fundo Internacional para o Desenvolvimento Agrícola, Ifad, atua no país para fortalecer a resiliência dos agricultores aos choques climáticos.",
-   "corpo_html": "Plantio já está sendo adiado devido à falta de chuvas; Fundo Internacional para o Desenvolvimento Agrícola, Ifad, atua no país para fortalecer a resiliência dos agricultores aos choques climáticos.",
-   "imagem": "dados/imagens/1855196.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-17T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855196",
-   "tags": []
-  },
-  {
-   "id": "1855198",
-   "titulo": "Deepfakes: quando provar a verdade se torna mais difícil",
-   "resumo": "Em evento da ONU, especialistas debatem como a inteligência artificial está se tornando cada vez mais sofisticada, tornando mais difícil provar o que é real.",
-   "corpo_html": "Em evento da ONU, especialistas debatem como a inteligência artificial está se tornando cada vez mais sofisticada, tornando mais difícil provar o que é real.",
-   "imagem": "dados/imagens/1855198.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-17T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855198",
-   "tags": []
-  },
-  {
-   "id": "1855191",
-   "titulo": "Convenção da Europa adota diretrizes para reduzir poluição do ar por transporte",
-   "resumo": "Reunião, em Genebra, com representantes de mais de 40 países divulgou recomendações para a região substituindo versão adotada em 2016; veículos, equipamentos de construção, aeronaves, transporte ferroviários e barcos devem melhorar níveis...",
-   "corpo_html": "Reunião, em Genebra, com representantes de mais de 40 países divulgou recomendações para a região substituindo versão adotada em 2016; veículos, equipamentos de construção, aeronaves, transporte ferroviários e barcos devem melhorar níveis de emissões na atmosfera.",
-   "imagem": "dados/imagens/1855191.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-17T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855191",
-   "tags": []
-  },
-  {
    "id": "ocupacao-luiz-gonzaga-e-aberta-ao-publico-nesta-quinta-feira-em-sp",
    "titulo": "Ocupação Luiz Gonzaga é aberta ao público nesta quinta-feira em SP",
    "resumo": "A Ocupação Luiz Gonzaga está aberta à visitação a partir desta quinta-feira (17), no Itaú Cultural, localizado na capital paulista. O público terá acesso a fotografias, documentos, discos de 78 rotações, LPs, indumentárias, registros de...",
@@ -1938,22 +1918,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "livro-dos-herois-e-heroinas-do-rio-de-janeiro-ganha-versao-fisica",
-   "titulo": "Livro dos Heróis e Heroínas do Rio de Janeiro ganha versão física",
-   "resumo": "O Livro dos Heróis e Heroínas do Estado do Rio de Janeiro ganhou, pela primeira vez, uma versão física, que ficará em exposição permanente no Palácio Tiradentes, no centro da da cidade do Rio de Janeiro, a partir desta quinta-feira (18)....",
-   "corpo_html": "<p><strong>O Livro dos Heróis e Heroínas do Estado do Rio de Janeiro ganhou, pela primeira vez, uma versão física, que ficará em exposição permanente no Palácio Tiradentes, no centro da da cidade do Rio de Janeiro, a partir desta quinta-feira (18). </strong></p>\n\n<p>Na publicação estão os nomes de homens e mulheres que se destacaram por atos heroicos e fizeram história na construção da sociedade.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2025-05/placa-homenageia-11-escravizados-que-reflorestaram-floresta-da-tijuca\" target=\"_blank\" rel=\"noopener nofollow\">Placa homenageia 11 escravizados que reflorestaram Floresta da Tijuca.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/livros-vencedores-do-premio-sesc-de-literatura-2026-sao-lancados-no-rj\" target=\"_blank\" rel=\"noopener nofollow\">Livros vencedores do Prêmio Sesc de Literatura 2026 são lançados no RJ.</a></li></ul>O livro foi criado em 2010, por lei estadual. Ele nunca teve, no entanto, uma versão impressa. A publicação <a href=\"https://palaciotiradentes.rj.gov.br/noticias/conheca-o-livro-herois-e-heroinas-do-estado-do-rio-de-janeiro\" target=\"_blank\" rel=\"noopener nofollow\">segue também disponível online</a>. A iniciativa da impressão é da Subdiretoria-Geral de Cultura da Assembleia Legislativa do Estado do Rio de Janeiro (Alerj). </p>\n\n<p>O livro surgiu a partir da Lei Estadual 5808, de 25 de agosto de 2010, que criou no Rio de Janeiro o Livro dos Heróis do Estado. Em 2018, com uma nova lei, passou a se chamar Livro dos Heróis e Heroínas do Estado do Rio de Janeiro. <br>\n<br>\n<a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da Agência Brasil no WhatsApp</a></p>\n\nHeróis e heroínas da Pátria\n\n<p>A publicação fluminense é inspirada no Livro dos Heróis e Heroínas da Pátria, também chamado de Livro de Aço, criado em 1992.  A versão nacional é, de fato, de aço e está no Panteão da Pátria, na Praça dos Três Poderes, em Brasília.</p>\n\n<p>O livro reúne pessoas que tiveram papel fundamental na defesa da liberdade e da democracia e na construção do Brasil. A inscrição de um novo nome depende de lei aprovada no Congresso. </p>\n\n<!-- scald=483184:cheio_8colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483184 -->\nLivro reúne pessoas que tiveram papel fundamental na defesa da liberdade e da democracia do Brasil <strong>Foto: Agência Alerj/Divulgação</strong><!--END copyright=483184-->\n\n<p><strong>Confira as personalidades homenageadas no Livro dos Heróis e Heroínas do Estado do Rio de Janeiro:</strong></p>\n\n<ul>\n\t<li>Antônio Gonçalves Teixeira e Souza (1812-1861)</li>\n\t<li>Joaquim José da Silva Xavier – Tiradentes (1746-1792)</li>\n\t<li>Dom Hélder Pessoa Câmara (1909-1999)</li>\n\t<li>Bertha Maria Júlia Lutz (1894-1976)</li>\n\t<li>Leonel de Moura Brizola (1911-2004)</li>\n\t<li>João Cândido Felisberto (1880-1969)</li>\n\t<li>Nise Magalhães da Silveira (1905-1999)</li>\n\t<li>Camisas Negras do Clube de Regatas Vasco da Gama, Albanito Nascimento (1898–1944)</li>\n\t<li>Domingos Vicente Passini (1902-1970)</li>\n\t<li>Edson Luís de Lima Souto (1950-1968)</li>\n\t<li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2025-05/placa-homenageia-11-escravizados-que-reflorestaram-floresta-da-tijuca\" target=\"_blank\" rel=\"noopener nofollow\">Escravizados responsáveis pelo replantio da Floresta da Tijuca</a>: Antônio, Clemente, Constantino, Eleutério, Francisco, Leopoldo, Macário, Manoel, Maria, Mateus e Sabino.  </li>\n</ul>",
-   "imagem": "dados/imagens/livro-dos-herois-e-heroinas-do-rio-de-janeiro-ganha-versao-fisica.jpeg",
-   "autor": "Agência Brasil",
-   "data_iso": "2026-12-17T07:32:00-03:00",
-   "editoria": "Cultura",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/livro-dos-herois-e-heroinas-do-rio-de-janeiro-ganha-versao-fisica",
-   "tags": [
-    "Palácio Tiradentes",
-    "Rio de Janeiro"
-   ]
-  },
-  {
    "id": "a-luta-do-cacique-raoni-por-todos-nos",
    "titulo": "A luta do cacique Raoni por todos nós",
    "resumo": "No último episódio da temporada de 2026, o Bom dia, fim do mundo traz uma reflexão sobre a vida de Ropni Mẽtyktire, o cacique Raoni, liderança indígena reconhecida mundialmente que faleceu na última segunda-feira (14), aos 94 anos. No...",
@@ -1970,26 +1934,6 @@ window.GM_DADOS = {
     "meio ambiente",
     "política",
     "povos indígenas"
-   ]
-  },
-  {
-   "id": "agro-quem-sao-os-produtores-rurais-que-ganham-mais-de-r-600-mil",
-   "titulo": "Como é o perfil dos produtores rurais que escaparam do ajuste fiscal no Brasil",
-   "resumo": "O topo da pirâmide do agro brasileiro escapou do ajuste fiscal, aprovado pelo Congresso no último dia 10 de dezembro. Esse seleto conjunto estava na proposta inicial do Governo Federal, que pretendia criar uma porcentagem mínima do Imposto...",
-   "corpo_html": "<p>O topo da pirâmide do agro brasileiro escapou do ajuste fiscal, aprovado pelo Congresso no último dia 10 de dezembro. Esse seleto conjunto estava na proposta inicial do <a href=\"https://static.poder360.com.br/uploads/2026/12/plano-ajuste-fiscal-lula.pdf\" target=\"_blank\" rel=\"noopener nofollow\">Governo Federal</a>, que pretendia criar uma porcentagem mínima do Imposto de Renda para pessoas físicas que tivessem renda da atividade rural a partir de R$ 600 mil no ano — aproximadamente R$ 50 mil no mês. Graças às articulações na Câmara dos Deputados, essa mudança ficou de fora do ajuste final.</p>\n\n<p>A <strong>Agência Pública</strong> foi atrás dos dados disponibilizados pela Receita Federal para entender qual o tamanho desse grupo e como ele é formado. O levantamento de dados exclusivo mostra que, no Brasil, mais de 50 mil pessoas que ganharam dinheiro com produção agropecuária declararam rendimentos de R$ 600 mil ou mais em 2025.</p>\n\n<p>Esse grupo é a minoria dos que declararam rendimentos com o agro, menos de 9% do total, que passa de 574 mil pessoas. Mas eles concentram boa parte da renda: juntos, eles têm cerca de 70% dos rendimentos totais de quem declarou rendimentos com esse setor no Brasil.</p>\n\n<p>E esses produtores têm uma cara: segundo os dados, são majoritariamente homens, com idade a partir de 60 anos e concentrados principalmente nos estados de São Paulo, Minas Gerais e Paraná. Os dados de raça também apontam que 11 se declararam brancos para cada um que se declarou negro (57,8% do total não declarou raça/cor).</p>\n\n<p>No topo do topo desse grupo, estão os que declararam R$ 1,2 milhão ou mais de rendimentos no ano. Eles têm um rendimento médio anual de R$ 4,8 milhões, e um patrimônio médio que chega a R$ 14,8 milhões. E esse grupo tem crescido: entre 2025 e 2026, a quantidade de produtores nessa categoria aumentou 14%.</p>\n\n\t\t\t\n\t\t\t\t\n\t\t\t\n\t\tAmpliar a tributação agrícola no país era uma das principais apostas de arrecadação do governo pelo ajuste fiscal\n\n<strong>Quem são os produtores agropecuários de alta renda no Brasil?</strong>\n\n<p>São Paulo, Minas Gerais e Paraná concentram quase metade dos produtores rurais brasileiros que declararam rendimentos superiores a R$ 600 mil em 2026. São Paulo lidera em quantidade, com cerca de 11,3 mil pessoas nessa faixa de renda, seguido por Minas Gerais, com aproximadamente 7 mil, e Paraná, com 6,1 mil.</p>\n\n<p>Apesar da liderança de São Paulo em números absolutos, os estados do Centro-Oeste ganham destaque na concentração de renda dentro da própria categoria. No Mato Grosso do Sul, por exemplo, cerca de 15% dos declarantes possuem rendimentos superiores a R$ 600 mil, enquanto no Mato Grosso e em Goiás o percentual é de aproximadamente 13%. Nos três estados, a proporção é superior à média nacional, que é de 8,72%.</p>\n\n<p>A idade também diferencia essa categoria: até 29 anos, apenas 4,2% declararam rendimentos superiores a R$ 600 mil; entre os com 80 anos ou mais, o percentual chega a 15%.</p>\n\n<strong>Como a tributação da renda agrícola saiu do ajuste fiscal</strong>\n\n<p>O ajuste fiscal e seus possíveis impactos econômicos foram bastante discutidos não só em Brasília, mas também nas redes sociais durante o início de dezembro. As medidas buscam um equilíbrio nas contas públicas por meio da redução das despesas e, ao mesmo tempo, do aumento das receitas. Um dos objetivos é fazer com que o governo arrecade mais do que gasta, desconsiderando os juros da dívida pública, o que, no economês, é conhecido como superávit primário.</p>\n\n<p>Para alcançar esse objetivo, o governo apresentou, no dia 7 de dezembro, uma série de medidas. Entre as propostas de ampliação da receita estavam a criação de uma contribuição sobre as big techs, a tributação das altas rendas da atividade rural, o aumento da Contribuição Social sobre o Lucro Líquido (CSLL) dos bancos e a tributação de títulos financeiros incentivados.</p>\n\n\t\t\t\n\t\t\t\t\n\t\t\t\n\t\tCerca de 50 mil pessoas do agro concentram boa parte da renda rural no país\n\n<p>A alteração no imposto da renda agrícola era uma das principais apostas de arrecadação do governo, com uma previsão de R$ 6 bilhões em 2027, atrás apenas da contribuição sobre as grandes plataformas digitais, estimada em R$ 7 bilhões. Com a mudança, o governo estimava arrecadar R$ 6 bilhões em 2027, e R$ 25,4 bilhões entre 2027 e 2030.</p>\n\n<p>A proposta de ampliar a tributação da renda agrícola foi <a href=\"https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3211371&amp;filename=PL%206155/2026\" target=\"_blank\" rel=\"noopener nofollow\">apresentada</a> pelo deputado federal Paulo Pimenta (PT-RS), líder do governo na Câmara. De acordo com a justificativa do projeto, a inclusão da parcela isenta da renda agrícola na tributação mínima das altas rendas buscava aprimorar a progressividade do sistema tributário brasileiro.</p>\n\n<p>A medida, no entanto, foi retirada do projeto apenas dois dias após sua apresentação. Em 9 de dezembro, o relator do projeto, deputado federal Claudio Cajado (PP-BA), <a href=\"https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3213489&amp;filename=PRLP%202%20=%3E%20PL%206155/2026\" target=\"_blank\" rel=\"noopener nofollow\">apresentou</a> um substitutivo que retirava a ampliação da tributação da renda agrícola. Durante a sessão no plenário da Câmara, o parlamentar apresentou a tributação de títulos financeiros incentivados como contrapartida à retirada da medida, embora essa fonte de arrecadação já estivesse prevista no planejamento inicial do governo. O texto-base do substitutivo foi aprovado por 361 votos favoráveis, 122 contrários e duas abstenções.</p>\n\n<p>Cajado pode estar entre os beneficiados, já que sua declaração de patrimônio ao Tribunal Superior Eleitoral em 2026 mostrou que ele tem R$ 5,7 milhões em bens ligados à atividade rural. Cerca de R$ 3,4 milhões (60,1%) correspondem a participações em propriedades rurais e a cotas de uma empresa de empreendimentos rurais. A reportagem procurou o deputado para pedir mais esclarecimentos. Após a publicação, a assessoria do político respondeu que “como havia duas taxações no setor do Agro 10% da renda da PF ou taxação de 5% da LCA e RCA, pedimos para que a frente pudesse escolher um para dar os votos para aprovar o projeto. E foi o que aconteceu, escolheram a taxação.” Ele também disse não sobre se enquadrar no grupo beneficiado.</p>\n\n<p>De acordo com o levantamento da <strong>Pública</strong>, os produtores agropecuários com rendimentos anuais entre R$ 600 mil e R$ 1,2 milhão teriam pago um imposto de renda médio de R$ 33,6 mil no ano, o equivalente a cerca de 4% dos seus rendimentos totais. Já entre aqueles com rendimentos superiores a R$ 1,2 milhão, o imposto médio foi de R$ 147,5 mil, ainda mais baixo — equivalente a 3,1% dos rendimentos. Isto é, apesar de terem uma renda média maior, esse grupo no topo paga menos imposto em proporção.</p>\n\n<p>Em publicação no dia 8 de dezembro, a Frente Parlamentar da Agropecuária (FPA) classificou as medidas como um “Tarifaço Fiscal”. Na ocasião, a bancada argumentou que a aprovação do projeto na Câmara poderia elevar os custos de produção de alimentos. Após aprovação das ementas, a FPA atribuiu à sua articulação política a retirada da medida que ampliava a tributação das altas rendas da atividade rural.</p>\n\nMetodologia\n<p>A análise da <strong>Pública</strong> foi realizada a partir do painel Perfil do Declarante do Imposto de Renda da Pessoa Física, disponibilizado pela Receita Federal e com o último envio dos dados no dia 12/12. Foram consideradas as declarações de 2025 e 2026, referentes aos rendimentos de 2024 e 2025, respectivamente, dos contribuintes que informaram como ocupação principal a categoria “Produtor na exploração agropecuária”.</p>\n\n<p>Os percentuais de concentração de renda foram estimados a partir da quantidade de declarantes e dos rendimentos médios disponibilizados pela Receita Federal para cada faixa de renda. O levantamento não permite identificar individualmente os contribuintes que possuem rendimentos isentos da atividade rural ou que efetivamente teriam um aumento na tributação caso a proposta original fosse aprovada.</p>",
-   "imagem": "dados/imagens/agro-quem-sao-os-produtores-rurais-que-ganham-mais-de-r-600-mil.jpg",
-   "autor": "Yuli Santana",
-   "data_iso": "2026-12-17T07:00:00+00:00",
-   "editoria": "Geral",
-   "fonte": "Agência Pública",
-   "fonte_url": "https://apublica.org/2026/12/agro-quem-sao-os-produtores-rurais-que-ganham-mais-de-r-600-mil/",
-   "tags": [
-    "Português",
-    "agronegócio",
-    "ajuste fiscal",
-    "economia",
-    "empresas",
-    "Governo Lula"
    ]
   },
   {
@@ -2045,25 +1989,6 @@ window.GM_DADOS = {
     "esqui cross-country",
     "Copa do Mundo",
     "etapa"
-   ]
-  },
-  {
-   "id": "tv-brasil-passa-exibir-caminhos-da-reportagem-aos-sabados",
-   "titulo": "TV Brasil passa a exibir Caminhos da Reportagem aos sábados",
-   "resumo": "Vencedor do Prêmio Vladimir Herzog deste ano, o Caminhos da Reportagem vai ganhar mais um dia na grade da TV Brasil a partir desta semana. O programa passará a ser exibido aos sábados, às 19h, com reprise nas segundas-feiras, às 23h. Todas...",
-   "corpo_html": "<p><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-10/agencia-brasil-e-tv-brasil-recebem-premio-vladimir-herzog\" target=\"_blank\" rel=\"noopener nofollow\">Vencedor do Prêmio Vladimir Herzog deste ano</a>, o <em>Caminhos da Reportagem</em> vai ganhar mais um dia na grade da <strong>TV Brasil</strong> a partir desta semana. O programa passará a ser exibido aos sábados, às 19h, com reprise nas segundas-feiras, às 23h.</p>\n\n<p><strong>Todas as semanas, o <em>Caminhos da Reportagem </em>aborda um tema com<em> </em>uma reportagem especial de cerca de 30 minutos</strong>. Desde 2010, o programa já recebeu 111 prêmios, sendo 13 Prêmios Vladimir Herzog de Direitos Humanos, além de ter sido finalista em outras 41 disputas. Em termos de audiência, o jornalístico vive seu melhor momento desde 2019.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/caminhos-da-reportagem-da-tv-brasil-vence-premio-feac-de-jornalismo\" target=\"_blank\" rel=\"noopener nofollow\">Caminhos da Reportagem, da TV Brasil, vence prêmio FEAC de Jornalismo.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/premio-de-direitos-humanos-destaca-agencia-brasil-e-radio-nacional\" target=\"_blank\" rel=\"noopener nofollow\">Prêmio de direitos humanos destaca Agência Brasil e Rádio Nacional.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-10/agencia-brasil-e-tv-brasil-recebem-premio-vladimir-herzog\" target=\"_blank\" rel=\"noopener nofollow\">Agência Brasil e TV Brasil recebem Prêmio Vladimir Herzog.</a></li></ul>“Estamos fortalecendo o jornalismo público no horário nobre ao levar para as 19h de sábado o <em>Caminhos da Reportagem</em>, nossa maior vitrine de jornalismo investigativo e de direitos humanos. A cobertura noticiosa segue ativa em todo o ecossistema da <strong>EBC</strong>, agora com uma grade que respeita os profissionais da redação sem abrir mão da qualidade e da relevância editorial”, afirma Myrian Pereira, diretora de Jornalismo da <strong>Empresa Brasil de Comunicação</strong> (<strong>EBC</strong>).</p>\n\nAlteração da grade\n\n<p>A alteração da grade também visa garantir aos trabalhadores da <strong>EBC</strong> o direito aos dois dias de descanso semanal, como prevê a <a href=\"https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm\" target=\"_blank\" rel=\"noopener nofollow\">Emenda Constitucional 141</a>, que entrou em vigor esta semana. Com a mudança, a equipe do jornal <strong>Repórter Brasil Noite</strong> passará a folgar aos sábados e domingos, como já ocorre com a equipe do <strong>Repórter Brasil Tarde</strong>.</p>\n\n<p>“Essa é uma conquista de todos os trabalhadores do Brasil e a <strong>EBC</strong> está assegurando a todos os seus funcionários desde o primeiro dia de validade, garantindo melhor qualidade de vida a todos os profissionais que atuam nos nossos veículos”, afirma a diretora-presidente da <strong>EBC</strong>, Antonia Pellegrino.</p>",
-   "imagem": "dados/imagens/tv-brasil-passa-exibir-caminhos-da-reportagem-aos-sabados.jpg",
-   "autor": "EBC",
-   "data_iso": "2026-12-16T15:29:00-03:00",
-   "editoria": "Cultura",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-passa-exibir-caminhos-da-reportagem-aos-sabados",
-   "tags": [
-    "EBC",
-    "Empresa Brasil de Comunicação",
-    "Caminhos da Reportagem",
-    "TV Brasil",
-    "Comunicação Pública"
    ]
   },
   {
@@ -2124,32 +2049,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "1855193",
-   "titulo": "Guterres concede última entrevista a jornalistas citando “década de extremos”",
-   "resumo": "Secretário-geral da ONU realizou nesta quarta-feira sua última conversa com jornalistas; ele antecipou um cenário multipolar, no qual o poder vai continuar saindo das mãos de governos e pessoas para as corporações e passando dos seres...",
-   "corpo_html": "Secretário-geral da ONU realizou nesta quarta-feira sua última conversa com jornalistas; ele antecipou um cenário multipolar, no qual o poder vai continuar saindo das mãos de governos e pessoas para as corporações e passando dos seres humanos para as máquinas.",
-   "imagem": "dados/imagens/1855193.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-16T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855193",
-   "tags": []
-  },
-  {
-   "id": "1855185",
-   "titulo": "Conselho de Segurança analisa sanções aos que financiam gangues no Haiti",
-   "resumo": "Ofensiva em Carrefour com tropas salvadorenhas deixa ao menos 297 mortos e 16 mil deslocados; alto comissário da ONU Volker Turk pede investigação independente e rigor no embargo de armas lembrando que “nenhum armamento é fabricado no...",
-   "corpo_html": "Ofensiva em Carrefour com tropas salvadorenhas deixa ao menos 297 mortos e 16 mil deslocados; alto comissário da ONU Volker Turk pede investigação independente e rigor no embargo de armas lembrando que “nenhum armamento é fabricado no país”.",
-   "imagem": "dados/imagens/1855185.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-16T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855185",
-   "tags": []
-  },
-  {
    "id": "apos-g20-lula-diz-que-nenhum-pais-deve-buscar-supremacia-sobre-outros",
    "titulo": "Após G20, Lula diz que nenhum país deve buscar supremacia sobre outros",
    "resumo": "O presidente Lula disse nesta terça-feira (15) que nenhum país deve buscar supremacia sobre os outros. E que o Brasil precisa ser respeitado, da mesma forma como respeita países ricos como Estados Unidos e China. As declarações foram dadas...",
@@ -2201,23 +2100,6 @@ window.GM_DADOS = {
     "internacional",
     "Série B",
     "acesso"
-   ]
-  },
-  {
-   "id": "feito-pipa-fica-fora-da-lista-de-pre-selecionados-ao-oscar-2027",
-   "titulo": "Feito Pipa fica fora da lista de pré-selecionados ao Oscar 2027",
-   "resumo": "O filme brasileiro Feito Pipa ficou fora da lista de pré-selecionados na categoria de Melhor Filme Internacional no Oscar 2027. A lista traz a pré-seleção do brasileiro Adolpho Veloso, diretor de fotografia de Rainha ao Mar, ao prêmio de...",
-   "corpo_html": "<p><strong>O filme brasileiro <em>Feito Pipa </em>ficou fora da lista de pré-selecionados na categoria de Melhor Filme Internacional no Oscar 2027. </strong></p>\n\n<p><strong>A lista traz a pré-seleção do brasileiro Adolpho Veloso, diretor de fotografia de <em>Rainha ao Mar</em>, ao prêmio de melhor fotografia.</strong> No ano passado, ele <a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-01/oscar-lula-parabeniza-equipe-de-o-agente-secreto-e-adolpho-veloso\" target=\"_blank\" rel=\"noopener nofollow\">foi indicado na mesma categoria</a> pelo filme <em>Sonhos de Trem.</em><!--TgQPHd||||[]--></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-09/filme-cearense-feito-pipa-representa-brasil-na-disputa-pelo-oscar\" target=\"_blank\" rel=\"noopener nofollow\">Filme cearense Feito Pipa representa Brasil na disputa pelo Oscar.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-09/diretor-de-feito-pipa-destaca-relacoes-familiares-como-centrais-na-obr\" target=\"_blank\" rel=\"noopener nofollow\">Diretor de Feito Pipa destaca relações familiares como centro da obra.</a></li></ul>O anúncio com a lista dos filmes pré-selecionados nas 12 categorias da 99ª edição do Oscar foi divulgada nesta terça-feira (15), pela Academia de Artes e Ciências Cinematográficas.</p>\n\n<p><strong><em>Feito Pipa</em><a href=\"http://agenciabrasil.ebc.com.br/cultura/noticia/2026-09/filme-cearense-feito-pipa-representa-brasil-na-disputa-pelo-oscar\" target=\"_blank\" rel=\"noopener nofollow\">foi selecionado para representar o Brasil</a> na premiação de Melhor Filme Internacional , em setembro.</strong> O longa-metragem do diretor Allan Deberton foi rodado em Quixadá, no sertão do Ceará.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no WhatsApp</a></p>\n\n<p>O enredo acompanha a trajetória de Gugu, um menino de 11 anos apaixonado por futebol, que mora com a avó, Dilma. Quando a saúde dela se fragiliza, ele tenta esconder a situação para não ter que se mudar para a casa do pai, em Brasília.</p>\n\n<p><em>Feito Pipa </em>conquistou prêmios no Festival de Berlim e de Gramado. A estreia no Brasil está marcada para 5 de novembro, mas antes o filme será exibido no Festival do Rio, em outubro.</p>\n\n<p><strong>Confira a lista dos 15 pré-selecionados para Melhor Filme Internacional (em ordem alfabética):</strong></p>\n\n<ul>\n\t<li><em>Adult Supervision</em>, Suécia;</li>\n\t<li><em>All of a Sudden</em>, Japão;</li>\n\t<li><em>Ben’Imana</em>, Ruanda;</li>\n\t<li><em>Coward</em>, Bélgica;</li>\n\t<li><em>The Dreamed Adventure</em>, Bulgária;</li>\n\t<li><em>Fatherland</em>, Polônia;</li>\n\t<li><em>Filipiñana</em>, Filipinas;</li>\n\t<li><em>Fjord</em>, Romênia;</li>\n\t<li><em>A Bola Preta</em>, Espanha;</li>\n\t<li><em>Minotaur</em>, França;</li>\n\t<li><em>Once upon a Time in the Middle East</em>, China;</li>\n\t<li><em>Possible Love</em>, Coreia do Sul;</li>\n\t<li><em>Rehearsals for a Revolution</em>, Reino Unido;</li>\n\t<li><em>Rose</em>, Áustria; e</li>\n\t<li><em>Woman Unknown</em>, Dinamarca.</li>\n</ul>\n\n<p>A lista com todos os selecionados pode ser acessada <a href=\"https://press.oscars.org/news/99th-oscarsr-shortlists-12-award-categories-announced\" target=\"_blank\" rel=\"noopener nofollow\">no site da Academia</a>. O anúncio dos finalistas acontece em 21 de janeiro de 2027.</p>\n\n<p>A premiação do Oscar 2027 está programada para o dia 14 de março.</p>",
-   "imagem": "dados/imagens/feito-pipa-fica-fora-da-lista-de-pre-selecionados-ao-oscar-2027.jpg",
-   "autor": "Luciano Nascimento - Repórter da Agência Brasil",
-   "data_iso": "2026-12-15T17:43:00-03:00",
-   "editoria": "Cultura",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/feito-pipa-fica-fora-da-lista-de-pre-selecionados-ao-oscar-2027",
-   "tags": [
-    "Oscar 2027",
-    "Feito Pipa",
-    "Cinema Nacional"
    ]
   },
   {
@@ -2468,23 +2350,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "enade-prazo-para-preencher-questionario-do-coordenador-termina-hoje",
-   "titulo": "Enade: prazo para preencher questionário do coordenador termina hoje",
-   "resumo": "Os coordenadores das graduações avaliadas no Exame Nacional de Desempenho dos Estudantes (Enade) de 2026 têm até as 23h59 desta segunda-feira (14), no horário de Brasília, para responder o Questionário do Coordenador de Curso. Os...",
-   "corpo_html": "<p><strong>Os coordenadores das graduações avaliadas no Exame Nacional de Desempenho dos Estudantes (Enade) de 2026 têm até as 23h59 desta segunda-feira (14), no horário de Brasília, para responder o Questionário do Coordenador de Curso.</strong></p>\n\n<p>Os coordenadores foram indicados pela Instituição de Ensino Superior para responder pela organização acadêmica e pedagógica de cursos específicos, como um instrumento de avaliação do Enade.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/enade-universitarios-de-18-areas-da-graduacao-fazem-prova-nesta-tarde\" target=\"_blank\" rel=\"noopener nofollow\">Enade: universitários de 18 áreas da graduação fazem prova nesta tarde.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/doutor-cria-quer-ser-professor-e-ajudar-mais-pessoas-das-quebradas\" target=\"_blank\" rel=\"noopener nofollow\">Doutor Cria quer ser professor e ajudar mais pessoas “das quebradas” .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/censo-54-dos-alunos-na-pos-graduacao-sao-mulheres\" target=\"_blank\" rel=\"noopener nofollow\">Censo: 54% dos alunos na pós-graduação são mulheres.</a></li></ul>De acordo com edital do <a href=\"https://www.gov.br/inep/pt-br/centrais-de-conteudo/legislacao/enade\" target=\"_blank\" rel=\"noopener nofollow\">Enade 2026</a>, o preenchimento deve ser feito diretamente pelo Sistema Enade do Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (Inep), utilizando os dados da conta <a href=\"http://Gov.br\" target=\"_blank\" rel=\"noopener nofollow\">Gov.br</a>.</p>\n\n<p>O Inep explica que nesta função, os coordenadores fazem a ponte entre o cotidiano de estudantes graduandos, professores e o projeto pedagógico do curso para atender às exigências regulatórias do Sistema Nacional de Avaliação da Educação Superior.</p>\n\n<p>As informações prestadas ajudam a interpretar os resultados dos estudantes no exame.</p>\n\n<p>&gt;&gt; Siga o canal da Agência Brasil no <a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">WhatsApp</a></p>\n\nComo preencher\n\n<p>Os docentes ou gestores representantes da instituição devem selecionar o curso avaliado no Questionário do Coordenador.</p>\n\n<p>Em seguida, deve prestar as informações no Sistema Enade sobre o perfil do coordenador, a gestão acadêmica e o contexto dos processos formativos do curso.</p>\n\n<p>Após revisar todas as abas/blocos, o coordenador deve clicar em Finalizar para registrar o envio definitivo antes do encerramento do prazo, nesta segunda-feira.</p>\n\nCursos\n\n<p>O questionário fica disponível apenas para cursos com estudantes concluintes regulares inscritos na edição.</p>\n\n<p>Foram avaliados 18 cursos de graduação:</p>\n\n<ol>\n\t<li>redes de computadores.</li>\n\t<li>engenharia civil;</li>\n\t<li>​engenharia de produção;</li>\n\t<li>​arquitetura e urbanismo;</li>\n\t<li>​engenharia mecânica;</li>\n\t<li>​engenharia elétrica;</li>\n\t<li>​sistemas de informação;​</li>\n\t<li>ciência da computação;</li>\n\t<li>​ciências biológicas (biologia);</li>\n\t<li>​engenharia de computação;</li>\n\t<li>​engenharia química;</li>\n\t<li>​engenharia de controle e automação;</li>\n\t<li>​engenharia ambiental;</li>\n\t<li>​química;</li>\n\t<li>​engenharia de alimentos.</li>\n</ol>\n\n<p>Já os cursos superiores de tecnologia da lista são:</p>\n\n<ol>\n\t<li>​​análise e desenvolvimento de sistemas;</li>\n\t<li>gestão da tecnologia da informação;</li>\n\t<li>​gestão ambiental;</li>\n</ol>\n\n​Enade\n\n<p>Desde 2025, o Enade passou a ser feito em três modalidades, organizadas de acordo com as características dos cursos avaliados.</p>\n\n<ul>\n\t<li>Enade bacharelados e cursos superiores de tecnologia: avaliação teórica destinada aos estudantes concluintes dessas formações;</li>\n\t<li>Exame Nacional de Avaliação da Formação Médica (Enamed): avaliação destinada aos estudantes concluintes dos cursos de medicina;</li>\n\t<li>Enade das Licenciaturas: composto por duas etapas: avaliação teórica e avaliação prática. A avaliação teórica é realizada por meio da Prova Nacional Docente (PND), enquanto a avaliação prática verifica a formação para a docência, conforme cada área da licenciatura.</li>\n</ul>\n\n<p>O Enade é realizado anualmente pelo Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (Inep), vinculado ao Ministério da Educação, e integra o Sistema Nacional de Avaliação da Educação Superior (Sinaes) para  contribuir para a avaliação da qualidade do ensino superior no país.  .</p>\n\n<p>O exame também tem o objetivo avaliar o desenvolvimento de competências e habilidades importantes para a formação geral e profissional do concluinte.</p>",
-   "imagem": "dados/imagens/enade-prazo-para-preencher-questionario-do-coordenador-termina-hoje.jpg",
-   "autor": "Daniella Almeida - Repórter da Agência Brasil",
-   "data_iso": "2026-12-14T11:37:00-03:00",
-   "editoria": "Educação",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/enade-prazo-para-preencher-questionario-do-coordenador-termina-hoje",
-   "tags": [
-    "Enade",
-    "MEC",
-    "ensino superior"
-   ]
-  },
-  {
    "id": "terremoto-na-china-mata-pelo-menos-61-pessoas-e-danifica-casas",
    "titulo": "Terremoto na China mata pelo menos 61 pessoas e danifica casas",
    "resumo": "Um terremoto de magnitude 5,8 matou pelo menos 61 pessoas, feriu mais de 100 e danificou milhares de casas no noroeste da China nesta segunda-feira (14), informou a mídia estatal. O terremoto atingiu uma área rural e montanhosa na...",
@@ -2557,24 +2422,6 @@ window.GM_DADOS = {
     "Carlos Alcaraz",
     "Guto Miguel",
     "São Paulo Super Match 2026"
-   ]
-  },
-  {
-   "id": "nana-silva-vence-duelo-contra-lenda-venus-williams-em-jogo-de-exibicao",
-   "titulo": "Naná Silva vence duelo contra lenda Venus Williams em jogo de exibição",
-   "resumo": "A jovem tenista brasileira Naná Silva, 16 anos, venceu o duelo realizado no final da tarde deste sábado (12) contra a lenda mundial Venus Williams, 46 anos, pelo Super Match 2026. O jogo de exibição ocoreu no Nubank Parque, em São Paulo. A...",
-   "corpo_html": "<p><strong>A jovem tenista brasileira Naná Silva, 16 anos, venceu o duelo realizado no final da tarde deste sábado (12) contra a lenda mundial Venus Williams, 46 anos, pelo Super Match 2026.</strong> O jogo de exibição ocoreu no Nubank Parque, em São Paulo.</p>\n\n<p>A promessa do tênis brasileiro bateu a dona de sete títulos de Grand Slams por 2 sets a 0, parciais de 6/3 e 6/4.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/alcaraz-enfrenta-guto-melo-em-jogo-de-exibicao-neste-sabado\" target=\"_blank\" rel=\"noopener nofollow\">Alcaraz enfrenta Guto Miguel em jogo de exibição neste sábado.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/tv-brasil-transmite-final-da-copinha-f-entre-fluminense-e-ferroviaria\" target=\"_blank\" rel=\"noopener nofollow\">TV Brasil transmite final da Copinha F entre Fluminense e Ferroviária.</a></li></ul>Empolgada com sua participação na capital paulista, apesar da derrota, Venus sorriu e dançou na quadra, arrancando aplausos e gritos da torcida. Ao final da partida, ela disse que esta era sua primeira visita a São Paulo. “Obrigada por essa oportunidade de estar aqui e obrigada pelo amor que me deram. E eu quero voltar!”, disse Venus.</p><!-- scald=482826:cheio_8colunas -->\n            \n        \n    <!-- END scald=482826 -->\nTenista Venus Willians durante jogo de exibição do São Paulo Super Match de Tênis - <strong>Paulo Pinto/Agência Brasil</strong><!--END copyright=482826-->\n\n<p>Após a vitória, Naná Silva brincou que a torcida estava meio dividida, mas que, mesmo assim, estava empolgada com a vitória. “Gostei muito da energia que vocês colocaram aqui no jogo”, disse ela.</p>\n\n<blockquote>\n<p>“Quando eu entro na quadra, é sempre para ganhar. Odeio perder. Entrei aqui para dar o meu melhor. E joguei contra uma lenda, que é a Venus”, falou a brasileira.</p>\n</blockquote>\n\nAlcaraz x Guto\n\n<p>Ainda neste sábado, o tenista brasileiro Guto Miguel enfrenta o espanhol Carlos Alcaraz, atual terceiro colocado no ranking da Associação dos Tenistas Profissionais (ATP). O duelo está marcado para começar às 20h.</p>\n\n<p>Inicialmente, Alcaraz iria jogar contra João Fonseca, melhor brasileiro ranqueado, mas devido a uma lesão, ele foi substituído por Guto Miguel. Apesar de não poder participar do duelo, João Fonseca esteve presente ao evento e disse que sua participação está confirmada na próxima edição</p>",
-   "imagem": "dados/imagens/nana-silva-vence-duelo-contra-lenda-venus-williams-em-jogo-de-exibicao.jpg",
-   "autor": "Elaine Patricia Cruz – Repórter da Agência Brasil",
-   "data_iso": "2026-12-12T19:59:00-03:00",
-   "editoria": "Esporte",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/nana-silva-vence-duelo-contra-lenda-venus-williams-em-jogo-de-exibicao",
-   "tags": [
-    "Esportes",
-    "tênis",
-    "Naná Silva",
-    "Venus Williams"
    ]
   },
   {
