@@ -8,7 +8,7 @@ window.GM_DADOS = {
   "Brasil de Fato"
  ],
  "credito_fonte": "Agência Brasil • ONU News • Agência Pública • Brasil de Fato",
- "atualizado_em": "2026-12-21T13:10:33.747812+00:00",
+ "atualizado_em": "2026-12-21T16:22:08.374026+00:00",
  "editorias": [
   "Política",
   "Economia",
@@ -23,6 +23,321 @@ window.GM_DADOS = {
   "Geral"
  ],
  "noticias": [
+  {
+   "id": "mortes-violentas-intencionais-caem-94-nos-11-primeiros-meses-do-ano",
+   "titulo": "Mortes violentas intencionais caem 9,4% nos 11 primeiros meses do ano",
+   "resumo": "O número de mortes violentas intencionais no país caiu 9,4% no país, no período de janeiro a novembro de 2026, na comparação com o mesmo período do ano passado. Foram 34.185 casos nos 11 primeiros meses deste ano, ante 37.730 observados de...",
+   "corpo_html": "<p><strong>O número de mortes violentas intencionais no país caiu 9,4% no país, no período de janeiro a novembro de 2026, na comparação com o mesmo período do ano passado. </strong></p>\n\n<p><strong>Foram 34.185 casos nos 11 primeiros meses deste ano, ante 37.730 observados de janeiro a novembro de 2025, ou seja, 3.545 registros a menos.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/dois-homens-envolvidos-em-morte-de-torcedor-do-botafogo-sao-presos\" target=\"_blank\" rel=\"noopener nofollow\">Dois homens envolvidos em morte de torcedor do Botafogo são presos.</a></li></ul>Os dados são do Sistema Nacional de Informações de Segurança Pública (Sinesp), mantido pelo Ministério da Justiça e Segurança Pública.</p>\n\n<p>As mortes violentas intencionais incluem os homicídios dolosos, os latrocínios (roubos seguidos de morte), as lesões corporais seguidas de morte, os feminicídios e as mortes por intervenção policial. </p>\n\n<p><strong>Este é também o menor número de mortes violentas intencionais desde o início da série histórica do Sinesp, em 2015.</strong> Este indicador vem apresentando quedas desde 2021, quando passou de 47.270 para 45.217.</p>\n\n<p>O resultado de janeiro a novembro de 2026 é também 42,1% menor do que o ano com registro mais alto da série histórica para esse período: 2017, com 59.046 mortes violentas intencionais no mesmo período daquele ano.</p>\n\nOutros crimes\n\n<p>O Ministério da Justiça também destacou quedas nos indicadores de outros crimes, como roubo de veículos, que registrou o número de ocorrências mais baixo dos últimos 12 anos. Este tipo de crime recuou 22,1% neste ano, na comparação com 2025.</p>\n\n<p><strong>Segundo o Ministério da Justiça, o país também alcançou o maior número de cumprimento de mandados de prisão desde 2015.</strong></p>\n\n<p>Entre janeiro e novembro de 2026, o Brasil registrou 275.613 pessoas presas por cumprimento de mandados de prisão, um aumento de 1,1% em relação a 2025 (272.663 pessoas).</p>\n\n<p>De acordo com o Ministério da Justiça, os resultados ocorrem em um cenário de intensificação das ações de enfrentamento ao crime organizado pelo Governo Federal, em parceria com os estados. </p>",
+   "imagem": "dados/imagens/mortes-violentas-intencionais-caem-94-nos-11-primeiros-meses-do-ano.jpg",
+   "autor": "Vitor Abdala – Repórter da Agência Brasil",
+   "data_iso": "2026-12-21T13:09:00-03:00",
+   "editoria": "Direitos Humanos",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/direitoshumanos/noticia/2026-12/mortes-violentas-intencionais-caem-94-nos-11-primeiros-meses-do-ano",
+   "tags": [
+    "segurança pública",
+    "Ministério da Justiça",
+    "mortes violentas",
+    "Sistema Nacional de Informações de Segurança Pública",
+    "Sinesp"
+   ]
+  },
+  {
+   "id": "moraes-reduz-penas-de-mais-27-condenados-por-atos-golpistas",
+   "titulo": "Moraes reduz penas de mais 27 condenados por atos golpistas",
+   "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), revisou, nesta segunda-feira (21), as penas de mais 27 condenados pelos atos golpistas de 8 de janeiro de 2023, quando apoiadores do ex-presidente Jair Bolsonaro invadiram...",
+   "corpo_html": "<p>O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), revisou, nesta segunda-feira (21), as penas de mais 27 condenados pelos atos golpistas de 8 de janeiro de 2023, quando apoiadores do ex-presidente Jair Bolsonaro invadiram e depredaram as sedes dos Três Poderes, em Brasília.</p>\n\n<p><strong>Com isso, já são 134 os condenados que tiveram as penas revisadas para baixo por Moraes, com base na aplicação da Lei da Dosimetria (<a href=\"https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15402.htm\" target=\"_blank\" rel=\"noopener nofollow\">Lei 15.402/2026</a>)</strong>. Na quinta-feira (18), foram 37 processos despachados, seguidos de 30, na sexta-feira (19) e 40, no sábado (19).</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dosimetria-ja-reduziu-penas-de-107-condenados-por-atos-golpistas\" target=\"_blank\" rel=\"noopener nofollow\">Dosimetria já reduziu penas de 107 condenados por atos golpistas.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-reduz-mais-30-penas-de-condenados-por-atos-golpistas-de-81\" target=\"_blank\" rel=\"noopener nofollow\">Moraes reduz mais 30 penas de condenados por atos golpistas de 8/1.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/ao-validar-lei-da-dosimetria-stf-abre-caminho-para-reducoes-de-pena\" target=\"_blank\" rel=\"noopener nofollow\">Ao validar Lei da Dosimetria, STF abre caminho para reduções de pena .</a></li></ul>A análise é feita com prioridade para condenados presos e aqueles com as menores penas, informou o gabinete do ministro. Todas as decisões podem ser encontradas no <a href=\"https://noticias.stf.jus.br/postsnoticias/8-de-janeiro-confira-o-recalculo-das-penas-dos-condenados/\" target=\"_blank\" rel=\"noopener nofollow\">portal do STF</a>.</p>\n\n<p><strong>O novo cálculo tem por base os critérios definidos no julgamento que validou a Lei da Dosimetria. A análise foi encerrada na terça-feira (15) pelo plenário do STF. </strong>Prevaleceu o voto do relator, o próprio Moraes, que validou parcialmente os novos critérios relativos aos crimes contra o Estado Democrático de Direito. </p>\n\n<p><strong>Pelas novas regras, quando mais de um crime tiver sido cometido a partir de um mesmo ato, prevalece apenas a pena do crime mais grave, sem a necessidade de se somar as penas de cada crime, entre outras mudanças. </strong></p>\n\n<p>Isso permite aglutinar os crimes de tentativa de abolir o Estado Democrático de Direito e o de golpe de Estado, se tiverem sido praticados em um mesmo contexto. </p>\n\n<p>Outra mudança diz respeito aos crimes cometidos no contexto de multidão: pela decisão do plenário, fica aberta a possibilidade de que, nesses casos, haja atenuante e a consequente redução de pena. A hipótese, contudo, deve ser analisada caso a caso. </p>\n\n<p><strong>A legislação também alterou os critérios para a progressão de regime de todos os presos.</strong> Uma das principais mudanças foi a retirada dos crimes contra o Estado Democrático de Direito do rol de delitos praticados mediante violência e grave ameaça, o que reduziu de um quarto para um sexto o tempo mínimo de cumprimento de pena para a concessão do benefício. </p>\n\n<p><strong>A decisão do plenário do STF beneficia diretamente 454 condenados pelos atos golpistas de 8 de janeiro, além dos condenados pela trama golpista que tentou manter Bolsonaro no poder.</strong></p>\n\n<p>Para que a nova legislação tenha efeito, porém, é preciso que cada condenado apresente recurso ao juiz responsável por supervisionar sua execução penal. No caso do 8 de janeiro e da trama golpista, esse magistrado é o próprio Alexandre de Moraes. </p>",
+   "imagem": "dados/imagens/moraes-reduz-penas-de-mais-27-condenados-por-atos-golpistas.jpg",
+   "autor": "Luciano Nascimento - Repórter da Agência Brasil",
+   "data_iso": "2026-12-21T13:04:00-03:00",
+   "editoria": "Justiça",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-reduz-penas-de-mais-27-condenados-por-atos-golpistas",
+   "tags": [
+    "Atos Golpistas",
+    "Condenados",
+    "Revisão",
+    "Penas",
+    "Lei da Dosimetria",
+    "stf"
+   ]
+  },
+  {
+   "id": "mlb-denuncia-criminalizacao-apos-coordenadoras-presas-em-ato-por-cestas-basicas-no-rio",
+   "titulo": "MLB denuncia ‘criminalização’ após coordenadoras presas em ato por cestas básicas no Rio",
+   "resumo": "As coordenadoras do Movimento de Luta nos Bairros, Vilas e Favelas (MLB) do Rio de Janeiro, Paula Guedes e Joyce Melo, que estavam no Presídio José Frederico Marques, em Benfica, foram liberadas após audiência de custódia no domingo (20)....",
+   "corpo_html": "As coordenadoras do Movimento de Luta nos Bairros, Vilas e Favelas (MLB) do Rio de Janeiro, Paula Guedes e Joyce Melo, que estavam no Presídio José Frederico Marques, em Benfica, foram liberadas após audiência de custódia no domingo (20). Elas conquistaram o direito de responder em liberdade a uma investigação que vai apurar suposto crime […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/21/mlb-denuncia-criminalizacao-apos-coordenadoras-presas-em-ato-por-cestas-basicas-no-rio/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Clivia Mesquita",
+   "data_iso": "2026-12-21T15:56:31+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/21/mlb-denuncia-criminalizacao-apos-coordenadoras-presas-em-ato-por-cestas-basicas-no-rio/",
+   "tags": [
+    "Direitos",
+    "50 mil cestas básicas",
+    "agressão policial",
+    "balas de borracha",
+    "campanha nacional",
+    "cassetetes"
+   ]
+  },
+  {
+   "id": "exposicao-fotografica-apresenta-tradicao-do-boi-de-mascaras-do-para-no-cais-do-sertao",
+   "titulo": "Exposição fotográfica apresenta tradição do Boi de Máscaras do Pará no Cais do Sertão",
+   "resumo": "Trabalhos do fotógrafo Alexandre Baena mergulha em tradição cultural do nordeste do Pará Fonte",
+   "corpo_html": "Trabalhos do fotógrafo Alexandre Baena mergulha em tradição cultural do nordeste do Pará\n<p><a href=\"https://www.brasildefato.com.br/2026/12/21/exposicao-fotografica-apresenta-tradicao-do-boi-de-mascaras-do-para-no-cais-do-sertao/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Fátima Pereira",
+   "data_iso": "2026-12-21T15:35:44+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/21/exposicao-fotografica-apresenta-tradicao-do-boi-de-mascaras-do-para-no-cais-do-sertao/",
+   "tags": [
+    "Cultura",
+    "alexandre baena",
+    "boi de máscaras",
+    "pará",
+    "pernambuco",
+    "recife"
+   ]
+  },
+  {
+   "id": "menos-de-duas-semanas-fora-do-poder-netanyahu-segue-convocando-atos-violentos-em-israel",
+   "titulo": "Menos de duas semanas fora do poder, Netanyahu segue convocando atos violentos em Israel",
+   "resumo": "Menos de duas semanas após perder o cargo de primeiro-ministro, Benjamin Netanyahu manteve, no domingo (20), a convocação de manifestações de direita que têm terminado em violência contra cidadãos árabes, policiais e jornalistas em Israel....",
+   "corpo_html": "Menos de duas semanas após perder o cargo de primeiro-ministro, Benjamin Netanyahu manteve, no domingo (20), a convocação de manifestações de direita que têm terminado em violência contra cidadãos árabes, policiais e jornalistas em Israel. Os novos protestos ocorreram após uma semana de mobilizações contra o governo de Gadi Eisenkot, aprovado pelo Parlamento em 10 […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/21/menos-de-duas-semanas-fora-do-poder-netanyahu-segue-convocando-atos-violentos-em-israel/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-21T15:28:56+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/21/menos-de-duas-semanas-fora-do-poder-netanyahu-segue-convocando-atos-violentos-em-israel/",
+   "tags": [
+    "Internacional",
+    "benjamin netanyahu",
+    "coalizão parlamentar",
+    "coalizão política",
+    "eleições israelenses",
+    "Gadi Eisenkot"
+   ]
+  },
+  {
+   "id": "rs-tem-risco-de-temporais-e-chuva-intensa-na-semana-do-natal",
+   "titulo": "RS tem risco de temporais e chuva intensa na semana do Natal",
+   "resumo": "O verão começa nesta segunda-feira (21) com previsão de calor intenso e uma nova sequência de temporais no Rio Grande do Sul. O risco de tempestades aumenta na terça-feira (22), especialmente no Oeste, na Campanha e no Sul do estado....",
+   "corpo_html": "O verão começa nesta segunda-feira (21) com previsão de calor intenso e uma nova sequência de temporais no Rio Grande do Sul. O risco de tempestades aumenta na terça-feira (22), especialmente no Oeste, na Campanha e no Sul do estado. Segundo a Defesa Civil estadual, o volume de chuva poderá superar os 120 mm em […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/21/rs-tem-risco-de-temporais-e-chuva-intensa-na-semana-do-natal/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-21T14:54:05+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/21/rs-tem-risco-de-temporais-e-chuva-intensa-na-semana-do-natal/",
+   "tags": [
+    "Geral",
+    "alagamentos no RS",
+    "alerta de cheias RS",
+    "alerta de inundações RS",
+    "alerta de ventos RS",
+    "alerta meteorológico RS"
+   ]
+  },
+  {
+   "id": "governadores-do-nordeste-discutem-recursos-crise-climatica-com-uniao",
+   "titulo": "Governadores do Nordeste discutem recursos e crise climática com União",
+   "resumo": "Governadores, governadoras e representantes dos nove estados da região Nordeste participam, nesta segunda-feira (21), de uma reunião do Consórcio Nordeste – grupo criado em 2019 para estimular a cooperação regional, atrair investimentos e...",
+   "corpo_html": "<p><strong>Governadores, governadoras e representantes dos nove estados da região Nordeste participam, nesta segunda-feira (21), de uma reunião do Consórcio Nordeste – grupo criado em 2019 para estimular a cooperação regional, atrair investimentos e viabilizar projetos conjuntos.</strong></p>\n\n<p>O encontro deve contar com a participação da ministra da Casa Civil, Miriam Belchior, e servirá para que governadoras, governadores e seus representantes discutam investimentos estratégicos e ações de enfrentamento às emergências climáticas. O ministro do Planejamento e Orçamento, Bruno Moretti, também foi convidado, mas não pôde comparecer. </p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/conheca-governadores-senadores-eleitos-e-os-deputados-mais-votados\" target=\"_blank\" rel=\"noopener nofollow\">Conheça governadores e senadores eleitos e os deputados mais votados.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-08/saiba-quais-sao-atribuicoes-dos-governadores-e-vice-governadores\" target=\"_blank\" rel=\"noopener nofollow\">Saiba quais são as atribuições dos governadores e vice-governadores.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-11/desafio-das-mudancas-climaticas-mobiliza-setor-do-turismo-de-natureza\" target=\"_blank\" rel=\"noopener nofollow\">Desafio das mudanças climáticas mobiliza setor do turismo de natureza.</a></li></ul><strong>Segundo a assessoria participam da reunião, presencialmente, em Brasília (DF), os governadores da Bahia, Jerônimo Rodrigues; de Pernambuco, Raquel Lyra, e de Sergipe, Fabio Mitidieri, além do secretário estadual de Comunicação de Alagoas, Wendel Palhares.</strong></p>\n\n<p>Já a governadora do Rio Grande do Norte, Fátima Bezerra, e os governadores da Paraíba, Lucas Ribeiro, e do Piauí, Rafael Fonteles, bem como o vice-governador do Ceará, Jade Romero, participam virtualmente do encontro, que também deve contar com as participações de parlamentares nordestinos.</p>\n\n<p>Entre as prioridades em termos de investimentos na região, o <strong>Consórcio Nordeste defende a ampliação de linhas de transmissão e da infraestrutura logística, a atração de indústrias de matriz renovável, o adensamento tecnológico e o avanço dos projetos da Chamada Nordeste, que busca fomentar planos de negócios que contemplem a realização de investimentos estratégicos vinculados à política Nova Indústria Brasil.</strong></p>\n\n<p>Sobre ações de enfrentamento às emergências climáticas, os <strong>participantes pretendem debater e pactuar medidas conjuntas entre os estados diante dos impactos do <em>El Niño</em> e das mudanças climáticas na região.</strong></p>\n\n<p>Os integrantes do consórcio também vão eleger o novo presidente do colegiado para o ano de 2027 e trocar experiências de boas práticas em políticas públicas desenvolvidas pelos estados nordestinos, como o <a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-08/estados-do-nordeste-tentam-atrair-investimentos-para-caatinga-na-cop17\" target=\"_blank\" rel=\"noopener nofollow\">Fundo Caatinga</a> – criado para combater o desmatamento e recuperar áreas degradadas –, além de deliberar sobre resoluções internas do colegiado.</p>\n\n<p><strong>“Unidos, os estados ganham mais força para garantir investimentos e projetos que melhoram a vida do povo nordestino”, afirmou o </strong><a href=\"https://x.com/Jeronimoba13/status/2134959569382326386\" target=\"_blank\" rel=\"noopener nofollow\">governador da Bahia, Jerônimo Rodrigues</a><strong>, em uma publicação nas redes sociais.</strong></p>",
+   "imagem": "dados/imagens/governadores-do-nordeste-discutem-recursos-crise-climatica-com-uniao.jpg",
+   "autor": "Alex Rodrigues - Repórter da Agência Brasil",
+   "data_iso": "2026-12-21T11:36:00-03:00",
+   "editoria": "Política",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governadores-do-nordeste-discutem-recursos-crise-climatica-com-uniao",
+   "tags": [
+    "governadores",
+    "Nordeste",
+    "investimentos",
+    "União",
+    "mudanças climáticas"
+   ]
+  },
+  {
+   "id": "a-fe-e-o-principal-sentimento-da-favela-diz-rapper-coruja",
+   "titulo": "‘A fé é o principal sentimento da favela’, diz rapper Coruja",
+   "resumo": "Quando decidiu abrir seu novo álbum com uma oração a Ogum, o rapper paulista Coruja pensou em quem ouve música no ônibus lotado ou na baldeação do metrô, a caminho do trabalho ou da faculdade. “Eu preciso fazer um power bank musical de...",
+   "corpo_html": "Quando decidiu abrir seu novo álbum com uma oração a Ogum, o rapper paulista Coruja pensou em quem ouve música no ônibus lotado ou na baldeação do metrô, a caminho do trabalho ou da faculdade. “Eu preciso fazer um power bank musical de energia para que a galera se sustente durante o dia”, lembra de […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/21/a-fe-e-o-principal-sentimento-da-favela-diz-rapper-coruja/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Wallace Leray",
+   "data_iso": "2026-12-21T14:32:02+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/21/a-fe-e-o-principal-sentimento-da-favela-diz-rapper-coruja/",
+   "tags": [
+    "Cultura",
+    "álbum \"O que não digo também é meu\"",
+    "artistas negros",
+    "coragem",
+    "crítica social",
+    "Cultura Afro Brasileira"
+   ]
+  },
+  {
+   "id": "marica-adotara-metodo-wolbachia-para-reduzir-casos-de-dengue-e-chikungunya",
+   "titulo": "Maricá adotará método Wolbachia para reduzir casos de dengue e chikungunya",
+   "resumo": "O município de Maricá, na região metropolitana do Rio de Janeiro, adotará o método Wolbachia de combate a dengue, zika e chikungunya a partir de janeiro de 2027. A técnica utiliza uma bactéria natural presente em mais da metade dos insetos...",
+   "corpo_html": "O município de Maricá, na região metropolitana do Rio de Janeiro, adotará o método Wolbachia de combate a dengue, zika e chikungunya a partir de janeiro de 2027. A técnica utiliza uma bactéria natural presente em mais da metade dos insetos para reduzir a capacidade do mosquito Aedes aegypti de transmitir essas arboviroses. O município […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/21/marica-adotara-metodo-wolbachia-para-reduzir-casos-de-dengue-e-chikungunya/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-21T14:23:15+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/21/marica-adotara-metodo-wolbachia-para-reduzir-casos-de-dengue-e-chikungunya/",
+   "tags": [
+    "Saúde",
+    "arbovirose",
+    "bactéria Wolbachia",
+    "chicungunya",
+    "combate a dengue",
+    "controle de doenças"
+   ]
+  },
+  {
+   "id": "hezbollah-promete-protestos-sem-limites-em-ato-que-termina-com-um-morto-em-beirute",
+   "titulo": "Hezbollah promete protestos ‘sem limites’ em ato que termina com um morto em Beirute",
+   "resumo": "Um protesto convocado pelo Hezbollah contra o governo do Líbano terminou com um homem morto e vários feridos a tiros no domingo (20), em Beirute. Segundo o jornal britânico The Guardian, a manifestação reuniu cerca de 200 mil pessoas no...",
+   "corpo_html": "Um protesto convocado pelo Hezbollah contra o governo do Líbano terminou com um homem morto e vários feridos a tiros no domingo (20), em Beirute. Segundo o jornal britânico The Guardian, a manifestação reuniu cerca de 200 mil pessoas no centro da capital, de acordo com estimativa de uma fonte de segurança. Durante o ato, […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/21/hezbollah-promete-protestos-sem-limites-em-ato-que-termina-com-um-morto-em-beirute/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-21T14:17:02+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/21/hezbollah-promete-protestos-sem-limites-em-ato-que-termina-com-um-morto-em-beirute/",
+   "tags": [
+    "Internacional",
+    "acordos Líbano-Israel",
+    "ataques israelenses no Líbano",
+    "bandeira de israel",
+    "bandeira dos EUA",
+    "bandeiras do Hezbollah"
+   ]
+  },
+  {
+   "id": "presidente-da-argentina-javier-milei-espalha-fake-news-sobre-regra-do-bc-que-limita-uso-de",
+   "titulo": "Presidente da Argentina, Javier Milei espalha fake news sobre regra do BC que limita uso de dinheiro recebido à noite",
+   "resumo": "O presidente da Argentina, Javier Milei, voltou a usar as redes sociais para atacar o presidente Luiz Inácio Lula da Silva (PT), desta vez com base em uma informação falsa. No domingo (20), o líder da extrema direita argentina compartilhou...",
+   "corpo_html": "O presidente da Argentina, Javier Milei, voltou a usar as redes sociais para atacar o presidente Luiz Inácio Lula da Silva (PT), desta vez com base em uma informação falsa. No domingo (20), o líder da extrema direita argentina compartilhou uma publicação segundo a qual o governo brasileiro teria proibido transferências bancárias à noite, nos […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/21/presidente-da-argentina-javier-milei-espalha-fake-news-sobre-regra-do-bc-que-limita-uso-de-dinheiro-recebido-a-noite/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-21T14:09:08+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/21/presidente-da-argentina-javier-milei-espalha-fake-news-sobre-regra-do-bc-que-limita-uso-de-dinheiro-recebido-a-noite/",
+   "tags": [
+    "Internacional",
+    "argentina",
+    "banco central",
+    "bloqueio noturno",
+    "brasil",
+    "controle estatal"
+   ]
+  },
+  {
+   "id": "comeca-hoje-julgamento-sobre-decisoes-monocraticas-no-stf",
+   "titulo": "Começa hoje julgamento sobre decisões monocráticas no STF",
+   "resumo": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, convocou para esta segunda-feira (21) o início da sessão virtual extraordinária do plenário que vai analisar questão de ordem apresentada pelo ministro Gilmar Mendes...",
+   "corpo_html": "<p><strong>O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, convocou para esta segunda-feira (21) o início da sessão virtual extraordinária do plenário que vai analisar questão de ordem apresentada pelo ministro Gilmar Mendes sobre os limites das decisões monocráticas no âmbito da Corte.</strong></p>\n\n<p>O julgamento terá início às 12h desta segunda-feira (21/12) e término às 12h de 8 janeiro de 2027.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-condena-ex-assessor-de-moraes-11-anos-de-prisao\" target=\"_blank\" rel=\"noopener nofollow\">STF condena ex-assessor de Moraes a 11 anos de prisão.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dosimetria-ja-reduziu-penas-de-107-condenados-por-atos-golpistas\" target=\"_blank\" rel=\"noopener nofollow\">Dosimetria já reduziu penas de 107 condenados por atos golpistas.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-concede-prisao-domiciliar-humanitaria-rodrigo-bacellar\" target=\"_blank\" rel=\"noopener nofollow\">Moraes concede prisão domiciliar humanitária a Rodrigo Bacellar.</a></li></ul><strong>A decisão acolhe pedido do ministro decano da Corte, Gilmar Mendes, que apresentou questão de ordem para definir os limites de atuação dos ministros da Corte. O objetivo é evitar que os magistrados suspendam ou modifiquem, individualmente, decisões de outros ministros.</strong></p>\n\n<p>O pedido de Gilmar Mendes ocorreu depois de sequência de decisões sobre a diplomação do ex-procurador e senador eleito pelo Paraná Deltan Dallagnol (Novo).</p>\n\n<p><strong>No documento, o ministro argumenta que a interferência de um magistrado em decisões de outro não deveria ser permitida e defende que divergências devem ser resolvidas pelo colegiado, ou seja, pelas turmas ou pelo plenário.</strong>  </p>\n\n<p>A questão de ordem envolve três pontos: a possibilidade de um ministro do STF suspender ou cassar, por decisão monocrática, decisão individual de outro integrante da Corte; a definição do órgão competente para analisar o referendo ou eventual recurso contra decisão dessa natureza; e a abrangência da norma regimental que determina a submissão de medidas cautelares a referendo do colegiado.</p>\n\n<p><strong>No despacho, o presidente destacou que as questões apresentadas pelo ministro Gilmar Mendes ultrapassam os interesses do caso concreto e dizem respeito à própria organização do exercício da jurisdição no Supremo.</strong></p>\n\n<p>Fachin ressaltou que a convocação da sessão extraordinária tem como objetivo evitar uma intervenção monocrática da Presidência e para deixar ao plenário a decisão final sobre a matéria.</p>\n\n<blockquote>\n<p>“Ao convocar a sessão extraordinária, a Presidência procura não adotar solução jurisdicional individual para a controvérsia instaurada. Ao revés, intenta exercer sua atribuição convocatória precisamente para evitar intervenção monocrática e submeter ao colegiado a deliberação sobre as questões suscitadas, reservando ao Tribunal Pleno a palavra final acerca da matéria”, escreveu Fachin.</p>\n</blockquote>\n\n<p>O ministro ressaltou ainda que o acolhimento do pedido de convocação não implica adesão às premissas, aos fundamentos ou às conclusões, inclusive quanto ao cabimento, à extensão e ao mérito das proposições formuladas por Gilmar Mendes.</p>\n\n<p><strong>Ao justificar a convocação durante o recesso forense, Fachin mencionou ainda a persistência do quadro de instabilidade jurídica e a ausência, até o momento, de um desfecho conclusivo no Tribunal Superior Eleitoral (TSE) do caso envolvendo Dallagnol.</strong></p>\n\n<p>O ministro argumentou ainda que a medida não implica avaliação sobre o acerto ou desacerto das decisões judiciais já proferidas, tampouco interferência nas competências constitucionais e legais da Justiça Eleitoral.</p>",
+   "imagem": "dados/imagens/comeca-hoje-julgamento-sobre-decisoes-monocraticas-no-stf.jpg",
+   "autor": "Luciano Nascimento - Repórter da Agência Brasil",
+   "data_iso": "2026-12-21T11:07:00-03:00",
+   "editoria": "Justiça",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/comeca-hoje-julgamento-sobre-decisoes-monocraticas-no-stf",
+   "tags": [
+    "Julgamento",
+    "decisões monocráticas",
+    "stf",
+    "Edson Fachin",
+    "Gilmar Mendes"
+   ]
+  },
+  {
+   "id": "fora-do-governo-haddad-nao-descarta-disputar-a-presidencia-em-2030",
+   "titulo": "Fora do governo, Haddad não descarta disputar a Presidência em 2030",
+   "resumo": "Fora do quarto governo do presidente Luiz Inácio Lula da Silva (PT), o ex-ministro da Fazenda Fernando Haddad afirmou que não descarta disputar a Presidência da República em 2030. Em entrevista ao jornal Folha de S.Paulo publicada na...",
+   "corpo_html": "Fora do quarto governo do presidente Luiz Inácio Lula da Silva (PT), o ex-ministro da Fazenda Fernando Haddad afirmou que não descarta disputar a Presidência da República em 2030. Em entrevista ao jornal Folha de S.Paulo publicada na versão impressa de domingo (21), o ex-prefeito de São Paulo (SP) disse que projetar uma candidatura presidencial […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/21/fora-do-governo-haddad-nao-descarta-disputar-a-presidencia-em-2030/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-21T13:51:03+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/21/fora-do-governo-haddad-nao-descarta-disputar-a-presidencia-em-2030/",
+   "tags": [
+    "adolescentes infratores",
+    "banco central",
+    "bolsonaro",
+    "crescimento econômico",
+    "crise econômica",
+    "crise no Brasil"
+   ]
+  },
+  {
+   "id": "mercado-aumenta-expectativa-de-inflacao-em-2027-mas-reduz-de-juros",
+   "titulo": "Mercado aumenta expectativa de inflação em 2027 e reduz a de juros",
+   "resumo": "O mercado financeiro aumentou as projeções para a inflação e o dólar ao fim de 2027 e reduziu as estimativas de crescimento da economia e da taxa básica de juros. As previsões estão no penúltimo boletim Focus de 2026, divulgado nesta...",
+   "corpo_html": "<p>O mercado financeiro aumentou as projeções para a inflação e o dólar ao fim de 2027 e reduziu as estimativas de crescimento da economia e da taxa básica de juros.</p>\n\n<p>As previsões estão no penúltimo boletim Focus de 2026, divulgado nesta segunda-feira (21). O relatório é uma sondagem sobre os principais indicadores econômicos do país, que o Banco Central (BC) faz semanalmente com agentes do mercado financeiro, como bancos, gestoras de recursos e corretoras.</p>\n\nInflação acima do teto da meta\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-financeiro-eleva-previsao-da-inflacao-para-52-este-ano\" target=\"_blank\" rel=\"noopener nofollow\">Mercado financeiro eleva previsão da inflação para 5,2% este ano.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/el-nino-e-ciclo-do-gado-afetam-precos-e-elevam-inflacao-de-novembro\" target=\"_blank\" rel=\"noopener nofollow\">El Niño e ciclo do gado afetam preços e elevam a inflação de novembro.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inpc-inflacao-que-corrige-salarios-acumula-489-em-12-meses\" target=\"_blank\" rel=\"noopener nofollow\">INPC: inflação que corrige salários acumula 4,89% em 12 meses.</a></li></ul><strong>De acordo com o Focus, a expectativa</strong> <strong>mediana do mercado para o Índice Nacional de Preços ao Consumidor Amplo (IPCA) em 2027 passou de 5,32%, na semana passada, para 5,38%. Para 2026, o relatório manteve a projeção</strong> <strong>de 5,20%</strong></p>\n\n<p>O IPCA é o índice de inflação oficial do país. Tanto a projeção de 2026 quanto a de 2027 estão acima da meta do governo, que é de 3% no acumulado de 12 meses, com margem de tolerância de 1,5 ponto percentual (p.p.) para mais ou para menos, isto é, o teto da meta vai a 4,5%.</p>\n\n<p>A meta é considerada descumprida se o acumulado de 12 meses ficar seis meses seguidos acima do teto.</p>\n\n<p><strong>No último dia 11, o Instituto Brasileiro de Geografia e Estatística (IBGE) mostrou que o <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inflacao-oficial-fica-em-036-em-novembro-puxada-por-alimentos\" target=\"_blank\" rel=\"noopener nofollow\">IPCA até novembro </a>alcançou 4,82% em 12 meses, configurando o terceiro mês seguido acima do limite.</strong></p>\n\n<p><strong>Na próxima quarta-feira (23) o IBGE divulgará o IPCA-15 de dezembro. O índice é considerado a prévia da inflação.</strong></p>\n\n<p>De acordo com a previsão do Focus, a inflação brasileira terminará 2028 (4,07%) e 2029 (4%) dentro do intervalo de tolerância.</p>\n\nJuros\n\n<p><strong>A principal ferramenta do BC para tentar controlar a inflação é a taxa básica de juros da economia, a Selic, estabelecida pelo Comitê de Política Monetária (Copom) do BC a cada 45 dias.</strong></p>\n\n<p>Apesar de enxergar aumento na projeção de inflação, o mercado financeiro reduziu a estimativa da Selic para 2027, passando de 13% ao ano para 12,75%.</p>\n\n<p><strong>Na última reunião do Copom, em 9 de dezembro, o colegiado decidiu manter a Selic em 13,75% pela segunda vez seguida</strong>. O próximo encontro deliberativo será nos dias 26 e 27 de janeiro.</p>\n\n<p>O <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-e-centrais-sindicais-criticam-manutencao-da-taxa-selic\" target=\"_blank\" rel=\"noopener nofollow\">setor produtivo</a> reclama da Selic em patamares altos, uma vez que, quanto maior o juro, mais caro fica o crédito e menor é a propensão ao consumo e aos investimentos, o que tende a esfriar a economia e reduzir as pressões inflacionárias.</p>\n\n<p><strong>O Copom sustenta que o cenário internacional, ainda marcado pela guerra no Oriente Médio, a instabilidade no câmbio e o fenômeno climático El Niño, com reflexos na produção agrícola, justificam a <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-mantem-juros-basicos-em-1375-ao-ano-por-segunda-vez-seguida\" target=\"_blank\" rel=\"noopener nofollow\">manutenção da taxa</a>.</strong> </p>\n\n<p>O mercado manteve as estimativas para a Selic em 2028 (11%) e 2029 (10,5%).</p>\n\nCâmbio\n\n<p><strong>Os agentes do mercado financeiro consideram que o dólar terminará 2026 em R$ 5,68, patamar em linha com a cotação no início desta segunda-feira</strong>. No Focus da semana passada, a projeção era de R$ 5,60.</p>\n\n<p>Para 2027, a estimativa passou de R$ 5,50 para R$ 5,55.</p>\n\nPIB\n\n<p>O boletim Focus apresenta também estimativa de variação do Produto Interno Bruto, o PIB, que representa o valor total dos bens e serviços finais produzidos no país em determinado período.</p>\n\n<p><strong>Para 2026, o mercado acredita em crescimento de 1,69%. Na semana passada, era 1,70%. É a décima semana seguida de recuo na projeção para o ano que vem.</strong></p>\n\n<p>Para 2027, a projeção passou de 0,7% para 0,6%, o que significa desaceleração na comparação com este ano.</p>\n\n<p><strong>O <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/economia-brasileira-recua-04-no-terceiro-trimestre-mostra-ibge\" target=\"_blank\" rel=\"noopener nofollow\">resultado oficial do PIB</a> de 2026 será divulgado pelo IBGE em 2 de março</strong>. A divulgação mais recente do instituto, referente ao terceiro trimestre, mostrou alta de 2% no acumulado de quatro trimestres.</p>",
+   "imagem": "dados/imagens/mercado-aumenta-expectativa-de-inflacao-em-2027-mas-reduz-de-juros.jpg",
+   "autor": "Bruno de Freitas Moura - Repórter da Agência Brasil",
+   "data_iso": "2026-12-21T10:45:00-03:00",
+   "editoria": "Economia",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-aumenta-expectativa-de-inflacao-em-2027-mas-reduz-de-juros",
+   "tags": [
+    "Boletim Focus",
+    "banco central",
+    "bc",
+    "Inflação",
+    "PIB",
+    "Juros"
+   ]
+  },
+  {
+   "id": "tiroteio-deixa-oito-mortos-e-tres-feridos-em-salvador",
+   "titulo": "Tiroteio deixa oito mortos e três feridos em Salvador",
+   "resumo": "Um tiroteio ocorrido neste fim de semana deixou oito mortos e três feridos na cidade de Salvador. De acordo com a Polícia Civil, os oito corpos foram encontrados entre a noite de domingo (20) e a manhã desta segunda-feira (21), no bairro...",
+   "corpo_html": "<p>Um tiroteio ocorrido neste fim de semana deixou oito mortos e três feridos na cidade de Salvador. <strong>De acordo com a Polícia Civil, os oito corpos foram encontrados entre a noite de domingo (20) e a manhã desta segunda-feira (21), no bairro Pirajá. </strong></p>\n\n<p>Os três feridos estão recebendo atendimento médico. <strong>A 3ª Delegacia de Homicídios da Bahia está investigando o caso para identificar os responsáveis e a motivação do crime.</strong> Imagens de câmeras serão analisadas e os depoimentos de testemunhas serão colhidos.</p>\n\n<p>A Secretaria Estadual de Segurança Pública da Bahia classificou o episódio como um confronto entre \"faccionados\". O patrulhamento ostensivo no bairro onde ocorreu o tiroteio foi reforçado com equipes da Polícia Militar.</p>",
+   "imagem": "dados/imagens/tiroteio-deixa-oito-mortos-e-tres-feridos-em-salvador.jpg",
+   "autor": "Vitor Abdala - Repórter da Agência Brasil",
+   "data_iso": "2026-12-21T10:43:00-03:00",
+   "editoria": "Geral",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/tiroteio-deixa-oito-mortos-e-tres-feridos-em-salvador",
+   "tags": [
+    "Tiroteio",
+    "Morte",
+    "Feridos",
+    "Salvador",
+    "Facções Criminosas"
+   ]
+  },
+  {
+   "id": "chuvas-deixam-dois-mortos-e-dois-desaparecidos-em-juiz-de-fora",
+   "titulo": "Chuvas deixam dois mortos e dois desaparecidos em Juiz de Fora",
+   "resumo": "Desabamento ocorrido durante as chuvas que caíram em Juiz de Fora (MG), neste domingo (20) deixou dois mortos, segundo o Corpo de Bombeiros mineiro. As vítimas são um homem de 58 anos e uma mulher de 60 anos. Uma jovem de 25 anos, que...",
+   "corpo_html": "<p><strong>Desabamento ocorrido durante as chuvas que caíram em Juiz de Fora (MG), neste domingo (20) deixou dois mortos, segundo o Corpo de Bombeiros mineiro.</strong> As vítimas são um homem de 58 anos e uma mulher de 60 anos.</p>\n\n<p>Uma jovem de 25 anos, que seria filha do casal, foi resgatada com vida. Outra integrante da família, adolescente, não estava na casa no momento do desabamento.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/sao-paulo-suspende-rodizio-de-veiculos-partir-desta-segunda\" target=\"_blank\" rel=\"noopener nofollow\">São Paulo suspende rodízio de veículos leves a partir desta segunda.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/carro-de-prefeita-de-aracaju-e-alvo-de-tiros\" target=\"_blank\" rel=\"noopener nofollow\">Carro de prefeita de Aracaju é alvo de tiros.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/aviao-monomotor-com-propaganda-cai-no-mar-e-piloto-se-salva-no-rio\" target=\"_blank\" rel=\"noopener nofollow\">Avião monomotor com propaganda cai no mar e piloto se salva no Rio.</a></li></ul><strong>O caso ocorreu no bairro Granbery. O prédio vizinho e outra residência foram evacuados preventivamente.</strong></p>\n\n<p>No bairro Borboleta também houve um desabamento. Segundo o Corpo de Bombeiros, seis pessoas sobreviveram ao acidente, incluindo uma criança de 3 anos de idade. Quatro pessoas conseguiram sair dos escombros antes mesmo da chegada dos bombeiros. Outras duas foram retiradas pelas equipes de resgate.</p>\n\n<p><strong>Os bombeiros ainda trabalham nas buscas por dois desaparecidos, uma menina de 10 anos e um homem adulto.</strong></p>",
+   "imagem": "dados/imagens/chuvas-deixam-dois-mortos-e-dois-desaparecidos-em-juiz-de-fora.jpg",
+   "autor": "Vitor Abdala - Repórter da Agência Brasil",
+   "data_iso": "2026-12-21T10:29:00-03:00",
+   "editoria": "Geral",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/chuvas-deixam-dois-mortos-e-dois-desaparecidos-em-juiz-de-fora",
+   "tags": [
+    "chuvas",
+    "Juiz de Fora",
+    "Mortos",
+    "Desaparecidos",
+    "Minas Gerais"
+   ]
+  },
   {
    "id": "programa-pe-de-meia-paga-mais-uma-parcela-estudantes-do-ensino-medio",
    "titulo": "Programa Pé-de-Meia paga mais uma parcela a estudantes do ensino médio",
@@ -137,9 +452,9 @@ window.GM_DADOS = {
   },
   {
    "id": "sao-paulo-suspende-rodizio-de-veiculos-partir-desta-segunda",
-   "titulo": "São Paulo suspende rodízio de veículos a partir desta segunda",
-   "resumo": "A partir desta segunda-feira (21), a prefeitura de São Paulo inicia a suspensão do Rodízio Municipal de Veículos para os automóveis considerados leves. Segundo a Companhia de Engenharia de Tráfego (CET), a restrição se estende até 8 de...",
-   "corpo_html": "<p>A partir desta segunda-feira (21), a prefeitura de São Paulo inicia a suspensão do Rodízio Municipal de Veículos para os automóveis considerados leves. Segundo a Companhia de Engenharia de Tráfego (CET), a restrição se estende até 8 de janeiro de 2027.</p>\n\n<p>O rodízio permanece valendo normalmente para veículos pesados, respeitando as restrições da Zona de Máxima Restrição à Circulação de Caminhões (ZMRC) e da Zona de Máxima Restrição ao Fretamento (ZMRF).</p>\n\n<p>No período de rodízio, os veículos não podem circular no Anel Viário da cidade, das 7h às 10h e das 17h às 20h. O Anel Viário inclui as marginais Tietê e Pinheiros; as avenidas dos Bandeirantes, Afonso D’Escragnolle Taunay, Tancredo Neves, Professor Luiz Inácio de Anhaia Melo e Salim Farah Maluf; o Complexo Viário Maria Maluf; e o Viaduto Grande São Paulo.</p>\n\n<p>O Código de Trânsito Brasileiro estabelece infração média para motoristas que transitam em locais e horários não permitidos pela regulamentação. O descumprimento do código resulta em multa de R$ 130,16 e acréscimo de quatro pontos no prontuário do motorista.</p>",
+   "titulo": "São Paulo suspende rodízio de veículos leves a partir desta segunda",
+   "resumo": "A partir desta segunda-feira (21), a prefeitura de São Paulo inicia a suspensão do Rodízio Municipal de Veículos para os automóveis considerados leves. Segundo a Companhia de Engenharia de Tráfego (CET), a medida se estende até 8 de...",
+   "corpo_html": "<p>A partir desta segunda-feira (21), a prefeitura de São Paulo inicia a suspensão do Rodízio Municipal de Veículos para os automóveis considerados leves. Segundo a Companhia de Engenharia de Tráfego (CET), a medida se estende até 8 de janeiro de 2027.</p>\n\n<p>O rodízio permanece valendo normalmente para veículos pesados, respeitando as restrições da Zona de Máxima Restrição à Circulação de Caminhões (ZMRC) e da Zona de Máxima Restrição ao Fretamento (ZMRF).</p>\n\n<p>No período de rodízio, os veículos não podem circular no Anel Viário da cidade, das 7h às 10h e das 17h às 20h. O Anel Viário inclui as marginais Tietê e Pinheiros; as avenidas dos Bandeirantes, Afonso D’Escragnolle Taunay, Tancredo Neves, Professor Luiz Inácio de Anhaia Melo e Salim Farah Maluf; o Complexo Viário Maria Maluf; e o Viaduto Grande São Paulo.</p>\n\n<p>O Código de Trânsito Brasileiro estabelece infração média para motoristas que transitam em locais e horários não permitidos pela regulamentação. O descumprimento do código resulta em multa de R$ 130,16 e acréscimo de quatro pontos no prontuário do motorista.</p>",
    "imagem": "dados/imagens/sao-paulo-suspende-rodizio-de-veiculos-partir-desta-segunda.jpg",
    "autor": "Agência Brasil",
    "data_iso": "2026-12-21T08:33:00-03:00",
@@ -148,8 +463,8 @@ window.GM_DADOS = {
    "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/sao-paulo-suspende-rodizio-de-veiculos-partir-desta-segunda",
    "tags": [
     "São Paulo",
-    "Rodízio",
-    "Veículos"
+    "rodízio",
+    "veículos"
    ]
   },
   {
@@ -247,26 +562,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "em-reuniao-tensa-conselho-e-governo-de-pernambuco-aprovam-tarifa-de-onibus-a-r-525-para-20",
-   "titulo": "Em reunião tensa, conselho e Governo de Pernambuco aprovam tarifa de ônibus a R$ 5,25 para 2027",
-   "resumo": "As tarifas do anel A na região metropolitana do Recife custarão R$5,25 para quem faz o pagamento em espécie. O valor também é a referência para as empresas que carregam o VEM Trabalhador dos seus funcionários e para o poder público ao...",
-   "corpo_html": "As tarifas do anel A na região metropolitana do Recife custarão R$5,25 para quem faz o pagamento em espécie. O valor também é a referência para as empresas que carregam o VEM Trabalhador dos seus funcionários e para o poder público ao carregar o Passe Livre Estudantil para os alunos da rede pública. Já os […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/21/em-reuniao-tensa-conselho-e-governo-de-pernambuco-aprovam-tarifa-de-onibus-a-r-525-para-2027/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-21T09:48:00+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/21/em-reuniao-tensa-conselho-e-governo-de-pernambuco-aprovam-tarifa-de-onibus-a-r-525-para-2027/",
-   "tags": [
-    "Transporte",
-    "aumento da passagem de ônibus",
-    "crise do transporte público",
-    "imobilidade urbana",
-    "olinda",
-    "pernambuco"
-   ]
-  },
-  {
    "id": "com-seu-jorge-e-pabllo-veja-lista-final-de-shows-na-posse-de-lula",
    "titulo": "Com Seu Jorge e Pabllo, veja lista final de shows na posse de Lula",
    "resumo": "Os cantores Seu Jorge, Pabllo Vittar, Ney Matogrosso, Alceu Valença, Gloria Groove e Tati Quebra Barraco fazem parte da nova lista de artistas que se apresentarão em shows no Festival do Brasil, programação cultural que marcará a cerimônia...",
@@ -315,46 +610,6 @@ window.GM_DADOS = {
     "BRB",
     "Banco Master",
     "stf"
-   ]
-  },
-  {
-   "id": "leao-14-diz-ter-esperanca-em-tregua-entre-russia-e-ucrania-e-sauda-libertacao-de-presos-em",
-   "titulo": "Leão 14 diz ter esperança em trégua entre Rússia e Ucrânia e saúda libertação de presos em Cuba",
-   "resumo": "O papa Leão 14 manifestou, neste domingo (20), esperança de que os cessar-fogos anunciados para o período de Natal e Ano-Novo na guerra entre Rússia e Ucrânia abram caminho para um acordo de paz duradouro. Durante a tradicional oração do...",
-   "corpo_html": "O papa Leão 14 manifestou, neste domingo (20), esperança de que os cessar-fogos anunciados para o período de Natal e Ano-Novo na guerra entre Rússia e Ucrânia abram caminho para um acordo de paz duradouro. Durante a tradicional oração do Angelus, no Vaticano, o pontífice também saudou a decisão do governo cubano de conceder indulto […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/20/leao-14-diz-ter-esperanca-em-tregua-entre-russia-e-ucrania-e-sauda-libertacao-de-presos-em-cuba/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-20T19:30:26+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/20/leao-14-diz-ter-esperanca-em-tregua-entre-russia-e-ucrania-e-sauda-libertacao-de-presos-em-cuba/",
-   "tags": [
-    "Direitos Humanos",
-    "acordos de paz",
-    "angelus",
-    "ano novo",
-    "cessar-fogo",
-    "conflito"
-   ]
-  },
-  {
-   "id": "coordenadoras-do-mlb-sao-agredidas-pela-pm-e-presas-apos-ato-por-cestas-basicas-no-rio",
-   "titulo": "Coordenadoras do MLB são agredidas pela PM e presas após ato por cestas básicas no Rio",
-   "resumo": "As coordenadoras estaduais do Movimento de Luta nos Bairros, Vilas e Favelas (MLB), Paula Guedes e Joyce Melo, foram agredidas por policiais militares e presas após participarem de uma mobilização por doações de cestas básicas no...",
-   "corpo_html": "As coordenadoras estaduais do Movimento de Luta nos Bairros, Vilas e Favelas (MLB), Paula Guedes e Joyce Melo, foram agredidas por policiais militares e presas após participarem de uma mobilização por doações de cestas básicas no supermercado Zona Sul, em Botafogo, na zona sul do Rio de Janeiro. O episódio ocorreu no final da tarde […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/20/coordenadoras-do-mlb-sao-agredidas-pela-pm-e-presas-apos-ato-por-cestas-basicas-no-rio/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-20T19:21:57+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/20/coordenadoras-do-mlb-sao-agredidas-pela-pm-e-presas-apos-ato-por-cestas-basicas-no-rio/",
-   "tags": [
-    "Cidades",
-    "ações de natal sem fome",
-    "agressão policial",
-    "alta dos preços",
-    "cestas básicas",
-    "coordenadoras do mlb"
    ]
   },
   {
@@ -430,7 +685,7 @@ window.GM_DADOS = {
    "id": "lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros",
    "titulo": "Lula anuncia Audo Faleiro no MRE e permanência de mais três ministros",
    "resumo": "O presidente Luiz Inácio Lula da Silva anunciou neste domingo (20) os nomes de mais quatro integrantes da equipe de governo para o próximo mandato, que começa em 5 de janeiro de 2027. Os atuais ministros Esther Dweck (Gestão e Inovação em...",
-   "corpo_html": "<p><strong>O presidente Luiz Inácio Lula da Silva anunciou neste domingo (20) os nomes de mais quatro integrantes da equipe de governo para o próximo mandato, que começa em 5 de janeiro de 2027.</strong></p>\n\n<p><strong>Os atuais ministros Esther Dweck (Gestão e Inovação em Serviços Públicos), Luiz Marinho (Trabalho e Emprego) e Margareth Menezes (Cultura) permanecerão nos cargos que ocupam. Já para o Ministério das Relações Exteriores, Lula indicou o embaixador Audo Araújo Faleiro, que substituirá o também embaixador Mauro Vieira.</strong></p>\n\n<blockquote>\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/lula-anuncia-que-padilha-permanecera-frente-do-ministerio-da-saude\" target=\"_blank\" rel=\"noopener nofollow\">Lula anuncia que Padilha permanecerá à frente do Ministério da Saúde.</a></li></ul>“Conversei com o Mauro Vieira e estou indicando o Audo [Araújo Faleiro] para ser meu ministro das Relações Exteriores”, declarou Lula durante uma transmissão ao vivo no YouTube, mediada pelo deputado federal André Janones (Rede-MG).</p>\n</blockquote>\n\n<p>Segundo Lula, Faleiro, que hoje atua como assessor adjunto da Assessoria Especial do Presidente da República, é um “companheiro jovem, de muita qualidade e que nunca seria convidado para o cargo por um ministro conservador”.</p>\n\n<p>Diplomata desde 1996, Faleiro tem 61 anos. Graduado em Agronomia pela Universidade Federal do Paraná (UFPR), foi ministro-conselheiro na Embaixada em Paris, serviu na Venezuela e no Equador e também na missão do Brasil junto aos organismos internacionais em Genebra, na Suíça.</p>\n\n<p>Na Assessoria Especial, atua com o assessor-chefe, o embaixador e ex-ministro Celso Amorim, auxiliando o presidente, em especial em temas estratégicos relativos à política externa e à soberania nacional. Também participa do planejamento, da preparação e da execução de seus encontros internacionais, no País e no exterior, além de encaminhar e processar as proposições e os expedientes da área diplomática em tramitação na Presidência da República.</p>\n\n<p><strong>Ainda durante a live, Lula destacou a atuação da ministra da Cultura, Margareth Menezes, que manterá no cargo.</strong></p>\n\n<blockquote>\n<p>“Não vou mudar porque ela foi uma surpresa extraordinária. Ela cresceu muito. Entrou com quase vergonha de falar e está muito bem. Há divergências em alguns setores, mas não acredito que seja possível alguém viver sem ter divergência. Então, se houver [críticas], vamos conversar para tentar acertar”, comentou o presidente.</p>\n</blockquote>\n\n<p>Ao longo desta semana, Lula <a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/lula-anuncia-que-padilha-permanecera-frente-do-ministerio-da-saude\" target=\"_blank\" rel=\"noopener nofollow\">já tinha confirmado a permanência</a> no cargo do atual ministro da Saúde, Alexandre Padilha, e anunciado o banqueiro <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/trabuco-aceita-convite-de-lula-para-comandar-fazenda-diz-planalto\" target=\"_blank\" rel=\"noopener nofollow\">Luiz Carlos Trabuco para comandar o Ministério da Fazenda</a>.</p>\n\n<p>Além disso, o presidente já tinha revelado que convidou o atual ministro do Desenvolvimento, Indústria, Comércio e Serviços (MDIC), <a href=\"http://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-anuncia-marcio-fernando-elias-rosa-para-ministro-da-defesa\" target=\"_blank\" rel=\"noopener nofollow\">Márcio Elias Rosa, para assumir o Ministério da Defesa</a>, e o vice-presidente Geraldo Alckmin para <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/futuro-ministro-da-seguranca-alckmin-garante-firmeza-contra-o-crime\" target=\"_blank\" rel=\"noopener nofollow\">comandar o novo Ministério da Segurança Pública</a>.</p>\n\nMinistro da Fazenda\n\n<p><strong>Durante a transmissão deste domingo, Lula disse esperar que Trabuco o ajude a melhorar a economia brasileira.</strong></p>\n\n<blockquote>\n<p>“Muita gente estranhou [o fato de] eu chamar um banqueiro. Ora, se o povo brasileiro confiou em um torneiro [mecânico], por que eu não posso confiar em um banqueiro?”, comentou Lula.</p>\n</blockquote>\n\n<p>Segundo ele, a escolha do ex-presidente do Conselho de Administração do Bradesco (banco no qual Trabuco atuou por mais de 50 anos) é uma “prova para a sociedade”.</p>\n\n<p>“Porque uma coisa que temos que compreender é que ninguém vai investir no Brasil só porque o Lula é presidente. As pessoas vão investir se confiarem no país, se acreditarem que o que estamos falando vai acontecer”, comentou o presidente, explicando estar “tentando mostrar que o governo vai cumprir com sua parte”.</p>\n\n<p>“Para que o Estado possa atrair investimentos privados de dentro e de fora do país, é preciso que o governo faça a sua parte: gaste apenas aquilo que é necessário, o essencial; não jogue dinheiro pelo ralo e evite o mau uso de dinheiro público”, acrescentou Lula, defendendo que, simultaneamente, é preciso recuperar a capacidade de o Estado brasileiro investir em projetos estruturantes.</p>\n\n<p>“Precisamos tentar chegar a 20%, 21% do PIB [Produto Interno Bruto – a soma de todas as riquezas do país] de investimentos em novas fábricas, inteligência digital e nas economias digital, criativa e verde. Para que possamos dar um salto definitivo, deixando de ser um país em desenvolvimento para ser um país desenvolvido”, finalizou Lula, argumentando que só com isso o Brasil terá empregos e salários mais qualificados.</p>",
+   "corpo_html": "<p><strong>O presidente Luiz Inácio Lula da Silva anunciou neste domingo (20) os nomes de mais quatro integrantes da equipe de governo para o próximo mandato, que começa em 5 de janeiro de 2027.</strong></p>\n\n<p><strong>Os atuais ministros Esther Dweck (Gestão e Inovação em Serviços Públicos), Luiz Marinho (Trabalho e Emprego) e Margareth Menezes (Cultura) permanecerão nos cargos que ocupam. Já para o Ministério das Relações Exteriores, Lula indicou o embaixador Audo Araújo Faleiro, que substituirá o também embaixador Mauro Vieira.</strong></p>\n\n<blockquote>\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/lula-anuncia-que-padilha-permanecera-frente-do-ministerio-da-saude\" target=\"_blank\" rel=\"noopener nofollow\">Lula anuncia que Padilha permanecerá à frente do Ministério da Saúde.</a></li></ul>“Conversei com o Mauro Vieira e estou indicando o Audo [Araújo Faleiro] para ser meu ministro das Relações Exteriores”, declarou Lula durante uma transmissão ao vivo no YouTube, mediada pelo deputado federal André Janones (Rede-MG).</p>\n</blockquote>\n\n<p>Segundo Lula, Faleiro, que hoje atua como assessor adjunto da Assessoria Especial do Presidente da República, é um “companheiro jovem, de muita qualidade e que nunca seria convidado para o cargo por um governo conservador”.</p>\n\n<p>Diplomata desde 1996, Faleiro tem 61 anos. Graduado em Agronomia pela Universidade Federal do Paraná (UFPR), foi ministro-conselheiro na Embaixada em Paris, serviu na Venezuela e no Equador e também na missão do Brasil junto aos organismos internacionais em Genebra, na Suíça.</p>\n\n<p>Na Assessoria Especial, atua com o assessor-chefe, o embaixador e ex-ministro Celso Amorim, auxiliando o presidente, em especial em temas estratégicos relativos à política externa e à soberania nacional. Também participa do planejamento, da preparação e da execução de seus encontros internacionais, no País e no exterior, além de encaminhar e processar as proposições e os expedientes da área diplomática em tramitação na Presidência da República.</p>\n\n<p><strong>Ainda durante a live, Lula destacou a atuação da ministra da Cultura, Margareth Menezes, que manterá no cargo.</strong></p>\n\n<blockquote>\n<p>“Não vou mudar porque ela foi uma surpresa extraordinária. Ela cresceu muito. Entrou com quase vergonha de falar e está muito bem. Há divergências em alguns setores, mas não acredito que seja possível alguém viver sem ter divergência. Então, se houver [críticas], vamos conversar para tentar acertar”, comentou o presidente.</p>\n</blockquote>\n\n<p>Ao longo desta semana, Lula <a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/lula-anuncia-que-padilha-permanecera-frente-do-ministerio-da-saude\" target=\"_blank\" rel=\"noopener nofollow\">já tinha confirmado a permanência</a> no cargo do atual ministro da Saúde, Alexandre Padilha, e anunciado o banqueiro <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/trabuco-aceita-convite-de-lula-para-comandar-fazenda-diz-planalto\" target=\"_blank\" rel=\"noopener nofollow\">Luiz Carlos Trabuco para comandar o Ministério da Fazenda</a>.</p>\n\n<p>Além disso, o presidente já tinha revelado que convidou o atual ministro do Desenvolvimento, Indústria, Comércio e Serviços (MDIC), <a href=\"http://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-anuncia-marcio-fernando-elias-rosa-para-ministro-da-defesa\" target=\"_blank\" rel=\"noopener nofollow\">Márcio Elias Rosa, para assumir o Ministério da Defesa</a>, e o vice-presidente Geraldo Alckmin para <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/futuro-ministro-da-seguranca-alckmin-garante-firmeza-contra-o-crime\" target=\"_blank\" rel=\"noopener nofollow\">comandar o novo Ministério da Segurança Pública</a>.</p>\n\nMinistro da Fazenda\n\n<p><strong>Durante a transmissão deste domingo, Lula disse esperar que Trabuco o ajude a melhorar a economia brasileira.</strong></p>\n\n<blockquote>\n<p>“Muita gente estranhou [o fato de] eu chamar um banqueiro. Ora, se o povo brasileiro confiou em um torneiro [mecânico], por que eu não posso confiar em um banqueiro?”, comentou Lula.</p>\n</blockquote>\n\n<p>Segundo ele, a escolha do ex-presidente do Conselho de Administração do Bradesco (banco no qual Trabuco atuou por mais de 50 anos) é uma “prova para a sociedade”.</p>\n\n<p>“Porque uma coisa que temos que compreender é que ninguém vai investir no Brasil só porque o Lula é presidente. As pessoas vão investir se confiarem no país, se acreditarem que o que estamos falando vai acontecer”, comentou o presidente, explicando estar “tentando mostrar que o governo vai cumprir com sua parte”.</p>\n\n<p>“Para que o Estado possa atrair investimentos privados de dentro e de fora do país, é preciso que o governo faça a sua parte: gaste apenas aquilo que é necessário, o essencial; não jogue dinheiro pelo ralo e evite o mau uso de dinheiro público”, acrescentou Lula, defendendo que, simultaneamente, é preciso recuperar a capacidade de o Estado brasileiro investir em projetos estruturantes.</p>\n\n<p>“Precisamos tentar chegar a 20%, 21% do PIB [Produto Interno Bruto – a soma de todas as riquezas do país] de investimentos em novas fábricas, inteligência digital e nas economias digital, criativa e verde. Para que possamos dar um salto definitivo, deixando de ser um país em desenvolvimento para ser um país desenvolvido”, finalizou Lula, argumentando que só com isso o Brasil terá empregos e salários mais qualificados.</p>",
    "imagem": "dados/imagens/lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros.jpg",
    "autor": "Alex Rodrigues - Repórter da Agência Brasil",
    "data_iso": "2026-12-20T13:36:00-03:00",
@@ -443,26 +698,6 @@ window.GM_DADOS = {
     "ministros",
     "MRE",
     "Itamaraty"
-   ]
-  },
-  {
-   "id": "pabllo-vittar-ney-matogrosso-e-seu-jorge-estao-entre-novos-artistas-confirmados-para-posse",
-   "titulo": "Pabllo Vittar, Ney Matogrosso e Seu Jorge estão entre novos artistas confirmados para posse de Lula",
-   "resumo": "A primeira-dama Janja da Silva anunciou, neste domingo (20), durante transmissão ao vivo, novos artistas que participarão da programação cultural da posse do presidente Luiz Inácio Lula da Silva (PT), marcada para 5 de janeiro de 2027, em...",
-   "corpo_html": "A primeira-dama Janja da Silva anunciou, neste domingo (20), durante transmissão ao vivo, novos artistas que participarão da programação cultural da posse do presidente Luiz Inácio Lula da Silva (PT), marcada para 5 de janeiro de 2027, em Brasília (DF). Entre os novos nomes confirmados estão Ney Matogrosso, Pabllo Vittar, Seu Jorge, Marina Lima, Alceu […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/20/pabllo-vittar-ney-matogrosso-e-seu-jorge-estao-entre-novos-artistas-confirmados-para-posse-de-lula/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Lucas Wilker",
-   "data_iso": "2026-12-20T16:35:01+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/20/pabllo-vittar-ney-matogrosso-e-seu-jorge-estao-entre-novos-artistas-confirmados-para-posse-de-lula/",
-   "tags": [
-    "Brasil",
-    "5 de janeiro de 2027",
-    "500 mil pessoas",
-    "A Cor do Som",
-    "acesso a água",
-    "artistas confirmados"
    ]
   },
   {
@@ -481,26 +716,6 @@ window.GM_DADOS = {
     "História africana",
     "exposição",
     "Maranhão"
-   ]
-  },
-  {
-   "id": "lula-confirma-permanencia-de-esther-dweck-luiz-marinho-e-margareth-menezes-no-proximo-gove",
-   "titulo": "Lula confirma permanência de Esther Dweck, Luiz Marinho e Margareth Menezes no próximo governo",
-   "resumo": "O presidente Luiz Inácio Lula da Silva (PT) confirmou, neste domingo (20), a permanência de Esther Dweck, Luiz Marinho e Margareth Menezes em seus respectivos ministérios no próximo mandato, que começa em janeiro de 2027. Lula também...",
-   "corpo_html": "O presidente Luiz Inácio Lula da Silva (PT) confirmou, neste domingo (20), a permanência de Esther Dweck, Luiz Marinho e Margareth Menezes em seus respectivos ministérios no próximo mandato, que começa em janeiro de 2027. Lula também anunciou o diplomata Audo Faleiro como novo ministro das Relações Exteriores, em substituição a Mauro Vieira. As confirmações […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/20/lula-confirma-permanencia-de-esther-dweck-luiz-marinho-e-margareth-menezes-no-proximo-governo/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-20T16:05:16+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/20/lula-confirma-permanencia-de-esther-dweck-luiz-marinho-e-margareth-menezes-no-proximo-governo/",
-   "tags": [
-    "Audo Faleiro",
-    "equipe ministerial 2027",
-    "Esther Dweck",
-    "governo Lula 2027",
-    "luiz marinho",
-    "Luiz Marinho e Margareth Menezes no próximo governo"
    ]
   },
   {
@@ -576,26 +791,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "governo-federal-propoe-adiar-inicio-da-reforma-tributaria-apos-pressao-de-setores-economic",
-   "titulo": "Governo federal propõe adiar início da reforma tributária após pressão de setores econômicos",
-   "resumo": "O Ministério da Fazenda informou, nesse sábado (19), que vai propor ao Supremo Tribunal Federal (STF) um acordo para adiar em dois meses o início da implementação da reforma tributária. A proposta atende a um pedido de confederações...",
-   "corpo_html": "O Ministério da Fazenda informou, nesse sábado (19), que vai propor ao Supremo Tribunal Federal (STF) um acordo para adiar em dois meses o início da implementação da reforma tributária. A proposta atende a um pedido de confederações nacionais que representam diferentes setores da economia e prevê a extensão do período de testes até 1º […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/20/governo-federal-propoe-adiar-inicio-da-reforma-tributaria-apos-pressao-de-setores-economicos/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-20T14:22:15+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/20/governo-federal-propoe-adiar-inicio-da-reforma-tributaria-apos-pressao-de-setores-economicos/",
-   "tags": [
-    "Brasil",
-    "5",
-    "adaptação empresas",
-    "adiamento implementação",
-    "adiamento reforma tributária",
-    "Advocacia-Geral da União"
-   ]
-  },
-  {
    "id": "sonoridades-de-brasilia-embalam-programa-meu-pedaco-do-brasil",
    "titulo": "Sonoridades de Brasília embalam programa Meu Pedaço do Brasil",
    "resumo": "O sétimo programa inédito da nova temporada de Meu Pedaço do Brasil, que vai ao ar neste domingo (20), às 18h30, na TV Brasil, mostra que Brasília ainda vibra ao som do rock dos anos 1980, mas aprendeu a cultuar outros ritmos. Choro,...",
@@ -613,26 +808,6 @@ window.GM_DADOS = {
     "EBC",
     "Rock",
     "Choro"
-   ]
-  },
-  {
-   "id": "cuba-denuncia-ameacas-de-invasao-dos-eua-e-promete-resistir-a-qualquer-agressao",
-   "titulo": "Cuba denuncia ameaças de invasão dos EUA e promete resistir a qualquer agressão",
-   "resumo": "O governo de Cuba voltou a denunciar as ameaças de intervenção dos Estados Unidos contra a ilha e afirmou que está preparado para defender sua soberania diante de uma eventual agressão militar. Nesse sábado (19), o presidente cubano,...",
-   "corpo_html": "O governo de Cuba voltou a denunciar as ameaças de intervenção dos Estados Unidos contra a ilha e afirmou que está preparado para defender sua soberania diante de uma eventual agressão militar. Nesse sábado (19), o presidente cubano, Miguel Díaz-Canel, declarou que uma invasão estadunidense se transformaria em um “inferno na Terra” para as forças […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/20/cuba-denuncia-ameacas-de-invasao-dos-eua-e-promete-resistir-a-qualquer-agressao/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-20T13:23:05+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/20/cuba-denuncia-ameacas-de-invasao-dos-eua-e-promete-resistir-a-qualquer-agressao/",
-   "tags": [
-    "Internacional",
-    "ameaça militar",
-    "bloqueio econômico",
-    "China e Cuba",
-    "cooperação internacional",
-    "crise cubana"
    ]
   },
   {
@@ -676,7 +851,7 @@ window.GM_DADOS = {
    "id": "presente-de-natal-vencedores-do-jabuti-compartilham-dicas-de-livros",
    "titulo": "Presente de Natal: vencedores do Jabuti compartilham dicas de livros",
    "resumo": "Com a chegada das festas de fim de ano, os livros ganham espaço entre as opções de presentes para o Natal e para confraternizações de amigo secreto. Com tantos títulos nas prateleiras e nas livrarias online, é difícil saber por onde...",
-   "corpo_html": "<p>Com a chegada das festas de fim de ano, os livros ganham espaço entre as opções de presentes para o Natal e para confraternizações de amigo secreto. Com tantos títulos nas prateleiras e nas livrarias online, é difícil saber por onde começar e acertar na escolha para cada perfil de leitor.</p>\n\n<p>Para ajudar nessa seleção, a <strong>Agência Brasil </strong>convidou autores brasileiros vencedores do Prêmio Jabuti 2026 para abrir suas estantes e compartilhar suas indicações de leituras.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/mec-livros-libera-retrospectiva-para-usuario-rever-leituras-do-ano\" target=\"_blank\" rel=\"noopener nofollow\">MEC Livros libera retrospectiva para usuário rever leituras do ano.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/encontro-no-rio-debate-futuro-da-literatura-indigena-no-brasil\" target=\"_blank\" rel=\"noopener nofollow\">Encontro no Rio debate futuro da literatura indígena no Brasil.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-10/ruy-castro-vence-premio-principal-do-jabuti-pela-2a-vez-consecutiva\" target=\"_blank\" rel=\"noopener nofollow\">Ruy Castro vence prêmio principal do Jabuti pela 2ª vez consecutiva.</a></li></ul>Se você está à procura de um presente ou quer iniciar uma nova leitura, descubra abaixo os motivos que levaram consagrados autores a sugerir essas obras como preferidas. </p>\n\nRuy Castro\n\n<!-- scald=342120:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=342120 -->\nO escritor Ruy Castro na abertura da exposição Rádio Sociedade: 100 anos de rádio no Brasil, na Casa da Ciência da UFRJ. Foto: <strong>Fernando Frazão/Arquivo Agência Brasil</strong><!--END copyright=342120-->\n\n<p>Ganhador na categoria livro do ano com a obra <em>Trincheira tropical: a Segunda Guerra Mundial no Rio </em>(Companhia das Letras), <a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-10/ruy-castro-vence-premio-principal-do-jabuti-pela-2a-vez-consecutiva\" target=\"_blank\" rel=\"noopener nofollow\">Ruy Castro</a> indica duas biografias: <em>Lacerda - Coração de tempestade Vol. 1</em> (1914-1955), de Mário Magalhães; e <em>Brizola Vol. 1 - Lobisomem contra o império</em>, de Karla Monteiro (ambos da Companhia das Letras).</p>\n\n<p>“A vida de Lacerda e Brizola não cabe num livro, precisa de dois. Cada qual foi decisivo na política brasileira em duas épocas diferentes. Admiro Mário e Karla por terem se disposto a enfrentar aquelas feras e estou aqui babando à espera dos segundos volumes”, destacou Ruy Castro.</p>\n\nEliana Alves Cruz\n\n<!-- scald=355761:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=355761 -->\n<!--copyright=355761-->A escritora Eliana Alves Cruz, durante gravação do programa Trilha de Letras, da TV Brasil, na biblioteca da Maison de France. Foto: <strong>Tânia Rêgo/Arquivo Agência Brasil</strong><!--END copyright=355761-->\n\n<p>Autora do premiado <em>Meridiana</em> (Companhia das Letras), a escritora Eliana Alves Cruz, primeira mulher negra a vencer o Prêmio Jabuti na categoria romance literário, indica sua atual leitura: <em>A palavra Mágica </em>(Bertrand Brasil), de Isabel Allende.</p>\n\n<p>“Ela é uma autora importante para a América Latina e agora publicou este livro onde mistura memórias e reflexões sobre o próprio ato de escrever. Lembro do impacto que A casa dos espíritos teve para mim quando era jovem e está sendo interessante entender o processo de criação da autora”, contou Eliana que foi apresentadora do programa Trilha de Letras, da <strong>TV Brasil.</strong></p>\n\nAbáz\n\n<!-- scald=483274:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483274 -->\nAbáz Reis (nome literário de Jeferson Reis Santos) é um escritor baiano conhecido pela estreia premiada com o livro de contos Massaranduba. Foto: <strong>abazreis/ Instagram</strong><!--END copyright=483274-->\n\n<p>Vencedor do Prêmio Sesc de Literatura 2025 e da categoria conto no 68º Prêmio Jabuti 2026 com o seu livro de estreia <em>Massaranduba </em>(Editora Senac RJ), o escritor baiano radicado em São Paulo Abáz recomenda <em>Durou um momento, não teve fim </em>(Todavia), de Gabriela Zambiazi.</p>\n\n<p>“É um livro de estreia que toca em temas difíceis, com uma linguagem sensível e doída. A autora consegue fugir de maniqueísmos rasos e apresenta uma anatomia da violência intergeracional e de gênero com bastante destreza. As personagens são bem amarradas em uma trama coerente e suas trajetórias nos deixam angustiados e sufocados”, relatou Abáz.</p>\n\nHumberto Werneck \n\n<!-- scald=483280:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483280 -->\n<!--copyright=483280-->Jornalista e escritor Humberto Werneck sugere o livro Massaranduba. Foto: - <strong>werneckhumberto/Instagram</strong><!--END copyright=483280-->\n\n<p>O jornalista e escritor Humberto Werneck, vencedor na categoria crônica com <em>Viagem no país da crônica </em>(Tinta-da-China), sugere como opção de presente o livro <em>Massaranduba</em>, de Abáz. </p>\n\n<p>“Um dos lançamentos de ficção brasileira que me encantaram neste ano é <em>Massaranduba </em>(Editora Senac RJ), livro de estreia do jovem contista baiano que assina Abáz. Não surpreende que tenha levado o Prêmio Sesc de 2025 e agora o Jabuti. São ótimas histórias, cada qual contada com mão de veterano dos bons”, destacou Humberto.</p>\n\n<blockquote>\n<p>“Na escrita de Abáz nada sobra e nada falta. Cada conto tem vida própria, mas há fios sutis que parecem costurar uns aos outros — e isto acende no leitor a impressão de ter nas mãos mais que um punhado de ótimas histórias.”</p>\n</blockquote>\n\nMariana Lobato Botter\n\n<!-- scald=483163:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483163 -->\n<!--copyright=483163-->Mariana Lobato Botter é diplomata, formada em direito pela USP e ganhadora da categoria estreante do Prêmio Jabuti 2026. Foto: <strong>livro.diverso/ Instagram</strong><!--END copyright=483163-->\n\n<p>Ganhadora do Jabuti na categoria estreante - romance com a obra <em>Pitangas Verdes </em>(Labrador), Mariana Lobato Botter sugere o livro <em>Clubes de leitura: Uma aposta nas pequenas revoluções </em>(Solisluna Editora e Selo Emília), de Luciana Gerbovic e Janine Durand.</p>\n\n<p>“Vou indicar um livro que ajuda a gente a encontrar outros livros. É um livro curto que me marcou na minha experiência como formadora de leitores. A proposta é que a mediadora crie condições para a conversa acontecer e dê espaço para que a leitura e as leituras de cada pessoa assumam o protagonismo”, contou Mariana.</p>\n\n<blockquote>\n<p>“Estamos vivendo um renascimento, muito necessário, da leitura no Brasil, e acredito que muito disso se deve aos clubes de leitura, um movimento encabeçado por mulheres. A pequena revolução do título está justamente aí. Quando a gente se reúne para conversar sobre um livro, descobre que outras pessoas leram coisas que a gente nem tinha notado, e isso dá vontade de continuar lendo cada vez mais.”</p>\n</blockquote>\n\nLuckas Iohanathan\n\n<!-- scald=483164:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483164 -->\nQuadrinista brasileiro, Luckas Iohanathan é bicampeão do Prêmio Jabuti na categoria histórias em quadrinhos. Foto: <strong>luckasiohanathan/ Instagram</strong><!--END copyright=483164-->\n\n<p>Natural de Mossoró (RN), o quadrinista e ilustrador Luckas Iohanathan,<strong> </strong>bicampeão do Prêmio Jabuti (2024 e 2026), sugere a história em quadrinhos<em> Todas as Pedras no Fundo do Rio </em>(Texugo Editora), de Wagner Willian.</p>\n\n<p>“Por ser uma obra em que o autor realiza a façanha de nos transportar para um país imaginário da América do Sul, no período Pós Segunda Guerra Mundial, flertando com a realidade e a ficção, com o passado e o presente, com o absurdo e o banal, construindo um verdadeiro épico dos quadrinhos, onde conseguimos reconhecer com inquietação, o Brasil em que vivemos hoje”, afirma Luckas, autor dos premiados <em>Ouroboros </em>(Comix Zone) e <em>Como Pedra </em>(Texugo Editora).</p>\n\nTathyana Viana\n\n<!-- scald=483166:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483166 -->\n<!--copyright=483166-->A escritora brasileira de literatura infantojuvenil Tathyana Viana é vencedora do Prêmio Jabuti 2026. Foto: <strong>tathyanaviana/ Instagram</strong><!--END copyright=483166-->\n\n<p>Vencedora na categoria juvenil com<em> A única da sala </em>(FTD), a escritora carioca Thatyana Viana sugere o livro <em>Eu sei por que o pássaro canta na gaiola </em>(Astral Cultural), de Maya Angelou.</p>\n\n<p>“Volto a esse livro muitas vezes. A força de suas palavras, para dar voz a uma menina que por muito tempo ficou calada, sempre emociona e me inspira a continuar escrevendo. Maya Angelou é uma voz poderosa que inspira quem quer contar histórias. Indico esse e todos os livros dela, sejam de poesia ou de prosa”, relatou Tathyana.</p>\n\nAlberto Martins\n\n<!-- scald=483165:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483165 -->\nAlberto Martins é autor de Boris e Marina. Vencedor do Prêmio Jabuti 2026 na categoria poesia, o livro parte de cartas reais trocadas no verão de 1926 por Boris Pasternak, Marina Tsvetáieva e Rainer Maria Rilke. Foto: <strong>Fósforo Editora/Divulgação</strong><!--END copyright=483165-->\n\n<p>Ganhador do Prêmio Jabuti 2026 na categoria poesia, o escritor Alberto Martins - autor de <em>Boris e Marina</em> (Companhia das Letras) - indica o livro <em>As Iluminações</em>, de Rimbaud.</p>\n\n<p>“Porque ali encontramos coisas assim: ‘Ele é a afeição e o presente já que fez a casa aberta ao inverno espumoso e ao rumor do verão —, ele que purificou as bebidas e os alimentos —, ele que é o encanto dos lugares fugidios e a delícia sobre-humana das estações’. Do poema Gênio”, lembrou Alberto.</p>",
+   "corpo_html": "<p>Com a chegada das festas de fim de ano, os livros ganham espaço entre as opções de presentes para o Natal e para confraternizações de amigo secreto. Com tantos títulos nas prateleiras e nas livrarias online, é difícil saber por onde começar e acertar na escolha para cada perfil de leitor.</p>\n\n<p>Para ajudar nessa seleção, a <strong>Agência Brasil </strong>convidou autores brasileiros vencedores do Prêmio Jabuti 2026 para abrir suas estantes e compartilhar suas indicações de leituras.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/mec-livros-libera-retrospectiva-para-usuario-rever-leituras-do-ano\" target=\"_blank\" rel=\"noopener nofollow\">MEC Livros libera retrospectiva para usuário rever leituras do ano.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/encontro-no-rio-debate-futuro-da-literatura-indigena-no-brasil\" target=\"_blank\" rel=\"noopener nofollow\">Encontro no Rio debate futuro da literatura indígena no Brasil.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-10/ruy-castro-vence-premio-principal-do-jabuti-pela-2a-vez-consecutiva\" target=\"_blank\" rel=\"noopener nofollow\">Ruy Castro vence prêmio principal do Jabuti pela 2ª vez consecutiva.</a></li></ul>Se você está à procura de um presente ou quer iniciar uma nova leitura, descubra abaixo os motivos que levaram consagrados autores a sugerir essas obras como preferidas. </p>\n\nRuy Castro\n\n<!-- scald=342120:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=342120 -->\nO escritor Ruy Castro na abertura da exposição Rádio Sociedade: 100 anos de rádio no Brasil, na Casa da Ciência da UFRJ. Foto: <strong>Fernando Frazão/Arquivo Agência Brasil</strong><!--END copyright=342120-->\n\n<p>Ganhador na categoria livro do ano com a obra <em>Trincheira tropical: a Segunda Guerra Mundial no Rio </em>(Companhia das Letras), <a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-10/ruy-castro-vence-premio-principal-do-jabuti-pela-2a-vez-consecutiva\" target=\"_blank\" rel=\"noopener nofollow\">Ruy Castro</a> indica duas biografias: <em>Lacerda - Coração de tempestade Vol. 1</em> (1914-1955), de Mário Magalhães; e <em>Brizola Vol. 1 - Lobisomem contra o império</em>, de Karla Monteiro.</p>\n\n<p>“A vida de Lacerda e Brizola não cabe num livro, precisa de dois. Cada qual foi decisivo na política brasileira em duas épocas diferentes. Admiro Mário e Karla por terem se disposto a enfrentar aquelas feras e estou aqui babando à espera dos segundos volumes”, destacou Ruy Castro.</p>\n\nEliana Alves Cruz\n\n<!-- scald=355761:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=355761 -->\n<!--copyright=355761-->A escritora Eliana Alves Cruz, durante gravação do programa Trilha de Letras, da TV Brasil, na biblioteca da Maison de France. Foto: <strong>Tânia Rêgo/Arquivo Agência Brasil</strong><!--END copyright=355761-->\n\n<p>Autora do premiado <em>Meridiana</em> (Companhia das Letras), a escritora Eliana Alves Cruz, primeira mulher negra a vencer o Prêmio Jabuti na categoria romance literário, indica sua atual leitura: <em>A palavra Mágica</em>, de Isabel Allende.</p>\n\n<p>“Ela é uma autora importante para a América Latina e agora publicou este livro onde mistura memórias e reflexões sobre o próprio ato de escrever. Lembro do impacto que A casa dos espíritos teve para mim quando era jovem e está sendo interessante entender o processo de criação da autora”, contou Eliana que foi apresentadora do programa Trilha de Letras, da <strong>TV Brasil.</strong></p>\n\nAbáz\n\n<!-- scald=483274:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483274 -->\nAbáz Reis (nome literário de Jeferson Reis Santos) é um escritor baiano conhecido pela estreia premiada com o livro de contos Massaranduba. Foto: <strong>abazreis/ Instagram</strong><!--END copyright=483274-->\n\n<p>Vencedor do Prêmio Sesc de Literatura 2025 e da categoria conto no 68º Prêmio Jabuti 2026 com o seu livro de estreia <em>Massaranduba </em>(Editora Senac RJ), o escritor baiano radicado em São Paulo Abáz recomenda <em>Durou um momento, não teve fim</em>, de Gabriela Zambiazi.</p>\n\n<p>“É um livro de estreia que toca em temas difíceis, com uma linguagem sensível e doída. A autora consegue fugir de maniqueísmos rasos e apresenta uma anatomia da violência intergeracional e de gênero com bastante destreza. As personagens são bem amarradas em uma trama coerente e suas trajetórias nos deixam angustiados e sufocados”, relatou Abáz.</p>\n\nHumberto Werneck \n\n<!-- scald=483280:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483280 -->\n<!--copyright=483280-->Jornalista e escritor Humberto Werneck sugere o livro Massaranduba. Foto: - <strong>werneckhumberto/Instagram</strong><!--END copyright=483280-->\n\n<p>O jornalista e escritor Humberto Werneck, vencedor na categoria crônica com <em>Viagem no país da crônica </em>(Tinta-da-China), sugere como opção de presente o livro <em>Massaranduba</em>, de Abáz. </p>\n\n<p>“Um dos lançamentos de ficção brasileira que me encantaram neste ano é <em>Massaranduba</em>, livro de estreia do jovem contista baiano que assina Abáz. Não surpreende que tenha levado o Prêmio Sesc de 2025 e agora o Jabuti. São ótimas histórias, cada qual contada com mão de veterano dos bons”, destacou Humberto.</p>\n\n<blockquote>\n<p>“Na escrita de Abáz nada sobra e nada falta. Cada conto tem vida própria, mas há fios sutis que parecem costurar uns aos outros — e isto acende no leitor a impressão de ter nas mãos mais que um punhado de ótimas histórias.”</p>\n</blockquote>\n\nMariana Lobato Botter\n\n<!-- scald=483163:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483163 -->\n<!--copyright=483163-->Mariana Lobato Botter é diplomata, formada em direito pela USP e ganhadora da categoria estreante do Prêmio Jabuti 2026. Foto: <strong>livro.diverso/ Instagram</strong><!--END copyright=483163-->\n\n<p>Ganhadora do Jabuti na categoria estreante - romance com a obra <em>Pitangas Verdes </em>(Labrador), Mariana Lobato Botter sugere o livro <em>Clubes de leitura: Uma aposta nas pequenas revoluções</em>, de Luciana Gerbovic e Janine Durand.</p>\n\n<p>“Vou indicar um livro que ajuda a gente a encontrar outros livros. É um livro curto que me marcou na minha experiência como formadora de leitores. A proposta é que a mediadora crie condições para a conversa acontecer e dê espaço para que a leitura e as leituras de cada pessoa assumam o protagonismo”, contou Mariana.</p>\n\n<blockquote>\n<p>“Estamos vivendo um renascimento, muito necessário, da leitura no Brasil, e acredito que muito disso se deve aos clubes de leitura, um movimento encabeçado por mulheres. A pequena revolução do título está justamente aí. Quando a gente se reúne para conversar sobre um livro, descobre que outras pessoas leram coisas que a gente nem tinha notado, e isso dá vontade de continuar lendo cada vez mais.”</p>\n</blockquote>\n\nLuckas Iohanathan\n\n<!-- scald=483164:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483164 -->\nQuadrinista brasileiro, Luckas Iohanathan é bicampeão do Prêmio Jabuti na categoria histórias em quadrinhos. Foto: <strong>luckasiohanathan/ Instagram</strong><!--END copyright=483164-->\n\n<p>Natural de Mossoró (RN), o quadrinista e ilustrador Luckas Iohanathan,<strong> </strong>bicampeão do Prêmio Jabuti (2024 e 2026), sugere a história em quadrinhos<em> Todas as Pedras no Fundo do Rio</em>, de Wagner Willian.</p>\n\n<p>“Por ser uma obra em que o autor realiza a façanha de nos transportar para um país imaginário da América do Sul, no período Pós Segunda Guerra Mundial, flertando com a realidade e a ficção, com o passado e o presente, com o absurdo e o banal, construindo um verdadeiro épico dos quadrinhos, onde conseguimos reconhecer com inquietação, o Brasil em que vivemos hoje”, afirma Luckas, autor dos premiados <em>Ouroboros </em>(Comix Zone) e <em>Como Pedra</em>.</p>\n\nTathyana Viana\n\n<!-- scald=483166:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483166 -->\n<!--copyright=483166-->A escritora brasileira de literatura infantojuvenil Tathyana Viana é vencedora do Prêmio Jabuti 2026. Foto: <strong>tathyanaviana/ Instagram</strong><!--END copyright=483166-->\n\n<p>Vencedora na categoria juvenil com<em> A única da sala </em>(FTD), a escritora carioca Thatyana Viana sugere o livro <em>Eu sei por que o pássaro canta na gaiola</em>, de Maya Angelou.</p>\n\n<p>“Volto a esse livro muitas vezes. A força de suas palavras, para dar voz a uma menina que por muito tempo ficou calada, sempre emociona e me inspira a continuar escrevendo. Maya Angelou é uma voz poderosa que inspira quem quer contar histórias. Indico esse e todos os livros dela, sejam de poesia ou de prosa”, relatou Tathyana.</p>\n\nAlberto Martins\n\n<!-- scald=483165:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483165 -->\nAlberto Martins é autor de Boris e Marina. Vencedor do Prêmio Jabuti 2026 na categoria poesia, o livro parte de cartas reais trocadas no verão de 1926 por Boris Pasternak, Marina Tsvetáieva e Rainer Maria Rilke. Foto: <strong>Fósforo Editora/Divulgação</strong><!--END copyright=483165-->\n\n<p>Ganhador do Prêmio Jabuti 2026 na categoria poesia, o escritor Alberto Martins - autor de <em>Boris e Marina</em> (Companhia das Letras) - indica o livro <em>As Iluminações</em>, de Rimbaud.</p>\n\n<p>“Porque ali encontramos coisas assim: ‘Ele é a afeição e o presente já que fez a casa aberta ao inverno espumoso e ao rumor do verão —, ele que purificou as bebidas e os alimentos —, ele que é o encanto dos lugares fugidios e a delícia sobre-humana das estações’. Do poema Gênio”, lembrou Alberto.</p>",
    "imagem": "dados/imagens/presente-de-natal-vencedores-do-jabuti-compartilham-dicas-de-livros.jpg",
    "autor": "Camila Boehm - Repórter da Agência Brasil",
    "data_iso": "2026-12-20T08:32:00-03:00",
@@ -684,11 +859,11 @@ window.GM_DADOS = {
    "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/presente-de-natal-vencedores-do-jabuti-compartilham-dicas-de-livros",
    "tags": [
-    "Livros",
-    "Literatura",
+    "livros",
+    "literatura",
     "Presentes de Natal",
     "amigo oculto",
-    "presentes",
+    "Presentes",
     "Prêmio Jabuti 2026"
    ]
   },
@@ -708,46 +883,6 @@ window.GM_DADOS = {
     "Rádio MEC",
     "EBC",
     "literatura"
-   ]
-  },
-  {
-   "id": "festa-cidadania-poprua-reune-servicos-cultura-e-acolhimento-para-populacao-em-situacao-de-",
-   "titulo": "Festa Cidadania PopRua reúne serviços, cultura e acolhimento para população em situação de rua em Porto Alegre",
-   "resumo": "Atividade promovida pela Casa Rita de Cássia ocorre em 21 de dezembro, na Vila Ipiranga, e busca fortalecer vínculos entre a população atendida e a rede de proteção social Fonte",
-   "corpo_html": "Atividade promovida pela Casa Rita de Cássia ocorre em 21 de dezembro, na Vila Ipiranga, e busca fortalecer vínculos entre a população atendida e a rede de proteção social\n<p><a href=\"https://www.brasildefato.com.br/2026/12/20/festa-cidadania-poprua-reune-servicos-cultura-e-acolhimento-para-populacao-em-situacao-de-rua-em-porto-alegre/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-20T11:00:00+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/20/festa-cidadania-poprua-reune-servicos-cultura-e-acolhimento-para-populacao-em-situacao-de-rua-em-porto-alegre/",
-   "tags": [
-    "Direitos Humanos",
-    "acesso a direitos",
-    "acesso à justiça",
-    "acolhimento",
-    "acolhimento em Porto Alegre",
-    "acolhimento humanizado"
-   ]
-  },
-  {
-   "id": "moro-escolhe-ex-consultor-economico-do-pl-para-comandar-agencia-de-investimentos-do-parana",
-   "titulo": "Moro escolhe ex-consultor econômico do PL para comandar agência de investimentos do Paraná",
-   "resumo": "O governador eleito do Paraná, Sergio Moro (PL), anunciou nessa sexta-feira (18) a escolha do economista Érik Alencar de Figueiredo para a presidência da Invest Paraná, agência responsável pela atração de empresas e investimentos no...",
-   "corpo_html": "O governador eleito do Paraná, Sergio Moro (PL), anunciou nessa sexta-feira (18) a escolha do economista Érik Alencar de Figueiredo para a presidência da Invest Paraná, agência responsável pela atração de empresas e investimentos no estado. Ex-consultor econômico do PL, Figueiredo presidiu o Instituto de Pesquisa Econômica Aplicada (Ipea) entre março de 2022 e janeiro […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/19/moro-escolhe-ex-consultor-economico-do-pl-para-comandar-agencia-de-investimentos-do-parana/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Bruno Soares",
-   "data_iso": "2026-12-19T22:19:24+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/19/moro-escolhe-ex-consultor-economico-do-pl-para-comandar-agencia-de-investimentos-do-parana/",
-   "tags": [
-    "abuso de poder político",
-    "Advisor Consultoria Econômica Ltda",
-    "afipea",
-    "agência de investimentos",
-    "assessoria de imprensa",
-    "Associação dos Funcionários do Ipea"
    ]
   },
   {
@@ -1372,41 +1507,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "bc-limita-repasses-de-dinheiro-noite-e-nos-fins-de-semana",
-   "titulo": "BC limita repasses de dinheiro à noite e nos fins de semana",
-   "resumo": "A partir de março, a movimentação de dinheiro durante o período noturno, nos fins de semana e nos feriados terá restrições para prevenir fraudes em transações de pagamento no Brasil. O Banco Central (BC) aprovou resolução com limites para...",
-   "corpo_html": "<p><strong>A partir de março, a movimentação de dinheiro durante o período noturno, nos fins de semana e nos feriados terá restrições para prevenir fraudes em transações de pagamento no Brasil. </strong>O Banco Central (BC) <a href=\"https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&amp;amp;numero=639\" target=\"_blank\" rel=\"noopener nofollow\">aprovou resolução</a> com limites para a transferência de recursos recebidos nesses horários.</p>\n\n<p><strong>Pelas novas regras, as transações realizadas com dinheiro nesses períodos terão limite acumulado de R$ 7 mil para pessoas físicas, incluindo empresários individuais, e de R$ 30 mil para pessoas jurídicas </strong>não autorizadas a funcionar pelo Banco Central (empresas que não sejam instituições financeiras reguladas pelo BC).</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-reduz-de-14-para-07-previsao-de-crescimento-do-pib-em-2027\" target=\"_blank\" rel=\"noopener nofollow\">BC reduz de 1,4% para 0,7% previsão de crescimento do PIB em 2027.</a></li></ul>Os valores que ultrapassarem esses limites só poderão ser movimentados a partir das 6h do primeiro dia útil seguinte.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no WhatsApp</a></p>\n\n<p>Em nota, o BC informou que a medida pretende dificultar a transferência rápida de valores obtidos por meio de golpes e aumentar as chances de identificação de operações suspeitas e recuperação dos recursos.</p>\n\nComo funcionarão os limites?\n\n<p><strong>A restrição será aplicada exclusivamente ao dinheiro recebido entre 20h e 6h e também durante fins de semana e feriados.</strong></p>\n\n<p>O limite não representa um teto geral para todas as transferências realizadas pelo cliente. A regra considera apenas os valores que entrarem na conta durante os períodos estabelecidos.</p>\n\n<p>Veja como ficam os limites:</p>\n\n<ul>\n\t<li>Pessoas físicas: até R$ 7 mil em transações com recursos recebidos nos períodos abrangidos pela norma.</li>\n\t<li>Empresários individuais: também terão limite de R$ 7 mil.</li>\n\t<li>Pessoas jurídicas não autorizadas pelo BC: poderão movimentar até R$ 30 mil.</li>\n\t<li>Valores excedentes: ficarão disponíveis para movimentação a partir das 6h do próximo dia útil.</li>\n</ul>\n\n<p>A medida busca impedir que criminosos movimentem rapidamente grandes quantias recebidas por meio de golpes, transferindo o dinheiro entre diferentes contas e instituições financeiras antes que a fraude seja identificada.</p>\n\nO que entra no cálculo?\n\n<p>O Banco Central também estabeleceu critérios para evitar que os limites sejam driblados por meio de operações fracionadas.<strong> O cálculo deverá considerar o valor total das transações de pagamento, incluindo aquelas que foram agendadas.</strong></p>\n\n<p>Além disso, limites de crédito pré-aprovados, como cheque especial e conta garantida não serão considerados saldo preexistente para efeito da regulamentação.</p>\n\n<p>As instituições financeiras deverão intensificar o monitoramento das operações nas duas horas anteriores e nas duas horas posteriores aos períodos definidos pela norma.</p>\n\nLimite ajustável\n\n<p><strong>Clientes que precisarem movimentar valores superiores aos limites estabelecidos poderão pedir a ampliação à instituição financeira.</strong></p>\n\n<p>A liberação, entretanto, não será automática. O banco ou instituição de pagamento deverá realizar uma avaliação de risco antes de autorizar o aumento.</p>\n\n<p>Entre os critérios a serem considerados estão:</p>\n\n<ul>\n\t<li>Perfil e histórico do cliente;</li>\n\t<li>Atividade econômica exercida;</li>\n\t<li>Padrão de movimentação financeira;</li>\n\t<li>Informações sobre possíveis indícios de fraude.</li>\n</ul>\n\n<p>As instituições também deverão registrar os motivos que justificaram a concessão de limites superiores e revisar essas decisões pelo menos uma vez por ano.</p>\n\nPunições\n\n<p><strong>A regulamentação prevê medidas de fiscalização para garantir que bancos e instituições de pagamento cumpram as novas exigências.</strong></p>\n\n<p>Caso sejam identificadas falhas nos mecanismos de prevenção a fraudes, o Banco Central poderá:</p>\n\n<ul>\n\t<li>Determinar a adoção de medidas corretivas;</li>\n\t<li>Exigir procedimentos adicionais de verificação de segurança;</li>\n\t<li>Suspender a possibilidade de concessão de limites superiores aos previstos na norma.</li>\n</ul>\n\n<p>A intenção é responsabilizar as instituições que apresentarem deficiências nos controles de segurança e fortalecer a proteção dos usuários do sistema financeiro.</p>\n\nEtapas\n\n<p>A implementação ocorrerá em duas etapas. Inicialmente, as instituições financeiras deverão preparar os clientes para as mudanças.</p>\n\n<p><strong>Confira o cronograma:</strong></p>\n\n<p>De 1º de janeiro a 28 de fevereiro de 2027: período em que as instituições deverão comunicar os clientes sobre os novos •    limites e permitir que eles sejam adotados antecipadamente.</p>\n\n<p>1º de março de 2027: início da aplicação obrigatória das novas regras.</p>\n\n<p>A iniciativa integra a Agenda BC e busca tornar o sistema de pagamentos brasileiro mais seguro, reduzindo as oportunidades de movimentação rápida de dinheiro proveniente de fraudes, especialmente em períodos nos quais o monitoramento e a recuperação dos valores podem ser mais difíceis.</p>",
-   "imagem": "dados/imagens/bc-limita-repasses-de-dinheiro-noite-e-nos-fins-de-semana.jpg",
-   "autor": "Wellton Máximo – Repórter da Agência Brasil",
-   "data_iso": "2026-12-18T19:46:00-03:00",
-   "editoria": "Economia",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-limita-repasses-de-dinheiro-noite-e-nos-fins-de-semana",
-   "tags": [
-    "banco central",
-    "movimentação bancária"
-   ]
-  },
-  {
-   "id": "homicidio-e-feminicidio-registram-queda-em-2026-aponta-ministerio",
-   "titulo": "Homicídio e feminicídio registram queda em 2026, aponta ministério",
-   "resumo": "Entre janeiro e novembro de 2016 o Brasil registrou 25.936 homicídios dolosos, quando há intenção de matar. De acordo com o levantamento do Ministérios da Justiça e da Segurança Pública, o índice é 10,3% menor que o mesmo período do ano...",
-   "corpo_html": "<p><strong>Entre janeiro e novembro de 2016 o Brasil registrou 25.936 homicídios dolosos, quando há intenção de matar. De acordo com o levantamento do Ministérios da Justiça e da Segurança Pública, o índice é 10,3% menor que o mesmo período do ano passado</strong>, quando foram contabilizados 28.907 crimes desse tipo. Ao todo, foram 2.971 vítimas a menos.</p>\n\n<p>De acordo com o governo, o acumulado de 2026 é o menor número da série histórica, iniciada em 2015. O ano com maior número de crimes desse tipo foi em 2017, quando foram registrados 51.136 homicídios no país. </p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-aprova-proposta-que-torna-feminicidio-e-estupro-imprescritiveis\" target=\"_blank\" rel=\"noopener nofollow\">Senado aprova proposta que torna feminicídio e estupro imprescritíveis.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/ibge-4-milhoes-de-brasileiras-sofreram-violencia-sexual-ate-os-9-anos\" target=\"_blank\" rel=\"noopener nofollow\">IBGE: 4 milhões de brasileiras sofreram violência sexual até os 9 anos.</a></li></ul><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no WhatsApp</a></p>\n\n<p><strong>Apesar da redução, a taxa de homicídios no Brasil ainda é alta comparada com países vizinhos</strong>. Aqui, a taxa de homicídios intencionais é de 12,11 vítimas por 100 mil habitantes. Dados das Nações Unidas de 2024 apontam que o índice brasileiro é maior que nações como Bolívia (4,4 por 100 mil habitantes), Argentina (4,5), Paraguai (6,8) e Peru (8,6). </p>\n\nFeminicídios em queda\n\n<p>O levantamento também indicou uma redução no número de feminicídios em 2026. Entre janeiro e novembro deste ano, o Brasil registrou 1.335 vítimas de feminicídio, contra 1.419 no mesmo período de 2025 - uma redução de 5,9%. É também o menor número para o período desde 2022.  </p>\n\n<p>O secretário nacional de segurança pública, Chico Lucas, diz que um dos fatores que ajudou na redução da criminalidade foi a integração entre as forças de segurança.</p>\n\n<blockquote>\n<p>“Estamos trabalhando para enfrentar o crime organizado de forma estruturada, atacando sua capacidade financeira, retirando armas de circulação, prendendo lideranças criminosas e fortalecendo a inteligência policial”, disse.</p>\n</blockquote>",
-   "imagem": "dados/imagens/homicidio-e-feminicidio-registram-queda-em-2026-aponta-ministerio.jpg",
-   "autor": "Iara Balduino - Repórter da Agência Brasil",
-   "data_iso": "2026-12-18T19:12:00-03:00",
-   "editoria": "Justiça",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/homicidio-e-feminicidio-registram-queda-em-2026-aponta-ministerio",
-   "tags": [
-    "homicídio",
-    "feminicídio",
-    "ministério da Justiça e Segurança Pública",
-    "violência",
-    "violência contra a mulher"
-   ]
-  },
-  {
    "id": "casos-de-srag-por-covid-19-estao-em-alta-em-todo-o-pais-diz-fiocruz",
    "titulo": "Casos de SRAG por covid-19 estão em alta em todo o país, diz Fiocruz",
    "resumo": "Os casos de Síndrome Respiratória Aguda Grave (SRAG) por covid-19 estão em alta em todo o país. Também foi registrado um leve crescimento dos casos de SRAG por influenza A, impulsionado pelo crescimento das hospitalizações pela doença no...",
@@ -1440,38 +1540,6 @@ window.GM_DADOS = {
     "Ministério do Meio Ambiente e Mudança do Clima",
     "Ibama",
     "Marinha"
-   ]
-  },
-  {
-   "id": "stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027",
-   "titulo": "STF mantém início da reforma tributária em janeiro de 2027",
-   "resumo": "Por 7 votos a 3, o Supremo Tribunal Federal (STF) decidiu manter o início da reforma tributária em 1º de janeiro de 2027. O julgamento foi concluído nesta sexta-feira (18), no plenário virtual, e rejeitou o pedido de confederações...",
-   "corpo_html": "<p><strong>Por 7 votos a 3, o Supremo Tribunal Federal (STF) decidiu manter o início da reforma tributária em 1º de janeiro de 2027.</strong> O julgamento foi concluído nesta sexta-feira (18), no plenário virtual, e rejeitou o pedido de confederações empresariais que buscavam adiar a cobrança dos novos tributos.</p>\n\n<p><strong>Com a decisão, fica mantido o cronograma de implementação do novo sistema tributário, que prevê a entrada em vigor da Contribuição sobre Bens e Serviços (CBS), em substituição ao PIS e à Cofins, e do Imposto sobre Bens e Serviços (IBS). </strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/toffoli-nega-liminar-para-adiar-implementacao-de-reforma-tributaria\" target=\"_blank\" rel=\"noopener nofollow\">Toffoli nega liminar para adiar implementação de reforma tributária .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/reforma-tributaria-senado-aprova-cbs-de-105-para-2027\" target=\"_blank\" rel=\"noopener nofollow\">Reforma tributária: Senado aprova CBS de 10,5% para 2027.</a></li></ul>A transição será gradual e deverá ser concluída em 2033.</p>\n\n<p>&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no <a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">WhatsApp</a></p>\n\n<p><strong>As ações foram apresentadas por entidades representativas dos setores de agricultura e pecuária, comércio, transporte e serviços. </strong>As confederações alegaram que a definição das regras e alíquotas pouco antes do início da cobrança comprometeria a segurança jurídica e o planejamento financeiro das empresas.</p>\n\nMaioria do STF\n\n<p>Prevaleceu o voto do ministro Dias Toffoli, relator do caso, que já havia rejeitado os pedidos na quarta-feira (16). Para ele, embora as preocupações dos setores econômicos sejam legítimas, não foram apresentados elementos suficientes para justificar a suspensão do cronograma.</p>\n\n<p><strong>Toffoli argumentou que a reforma preservou uma proteção mínima aos contribuintes ao estabelecer que as alíquotas de referência seriam definidas no exercício anterior à cobrança.</strong></p>\n\n<p>O entendimento foi acompanhado pelos ministros Flávio Dino, Cristiano Zanin, Cármen Lúcia, Alexandre de Moraes, Gilmar Mendes e Edson Fachin.</p>\n\nDivergência sobre prazo\n\n<p>O ministro Luiz Fux abriu divergência e defendeu o adiamento da cobrança da CBS para março de 2027. Ele argumentou que deveria ser respeitada a chamada noventena, regra constitucional que estabelece prazo mínimo de 90 dias entre a publicação da norma que institui ou aumenta um tributo e o início de sua cobrança.</p>\n\n<p>Segundo Fux, a alíquota de referência da CBS, fixada em 10,5%, foi publicada em 10 de dezembro, apenas 21 dias antes do início previsto da cobrança.</p>\n\n<p>O ministro considerou que esse intervalo compromete a garantia constitucional de proteção dos contribuintes contra surpresas tributárias.</p>\n\n<p>A posição foi acompanhada por André Mendonça e Nunes Marques, formando a corrente vencida.</p>\n\nO que muda?\n\n<p>A decisão mantém o calendário previsto para a reforma tributária. A partir de janeiro de 2027, começa a cobrança dos novos tributos, conforme as regras de transição.</p>\n\n<p><strong>Entre as principais mudanças estão:</strong></p>\n\n<ul>\n\t<li>CBS: substituirá o Programa de Integração Social (PIS) e a Contribuição para o Financiamento da Seguridade Social (Cofins), contribuições federais;</li>\n\t<li>IBS: substituirá gradualmente o Imposto sobre a Circulação de Mercadorias e Serviços (ICMS), estadual, e o Imposto sobre Serviços (ISS), municipal;</li>\n\t<li>Transição: ocorrerá de forma progressiva até 2033.</li>\n</ul>\n\n<p>O julgamento analisou apenas os pedidos de medidas cautelares para adiar a implementação. Portanto, não representa uma decisão definitiva sobre o mérito das ações e os questionamentos constitucionais apresentados pelas entidades empresariais.</p>",
-   "imagem": "dados/imagens/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027.jpg",
-   "autor": "Wellton Máximo – Repórter da Agência Brasil",
-   "data_iso": "2026-12-18T18:42:00-03:00",
-   "editoria": "Justiça",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027",
-   "tags": [
-    "reforma tributária",
-    "stf"
-   ]
-  },
-  {
-   "id": "nova-plataforma-vai-facilitar-o-reaproveitamento-de-bens-publicos",
-   "titulo": "Nova plataforma vai facilitar o reaproveitamento de bens públicos",
-   "resumo": "O governo federal criou uma nova plataforma para o reaproveitamento de equipamentos como computadores, móveis, livros e até mesmo veículos. Lançada nesta sexta-feira (18), a plataforma CirculaGov vai possibilitar que os equipamentos que já...",
-   "corpo_html": "<p><strong>O governo federal criou uma nova plataforma para o reaproveitamento de equipamentos como computadores, móveis, livros e até mesmo veículos.</strong></p>\n\n<p><strong>Lançada nesta sexta-feira (18), a plataforma <a href=\"https://circulagov.sistema.gov.br/\" target=\"_blank\" rel=\"noopener nofollow\">CirculaGov</a> vai possibilitar que os equipamentos que já atendem às demandas de órgãos federais possam ser utilizados, por exemplo, por escolas, hospitais e projetos sociais, entre outros.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/reuso-de-computadores-pelo-governo-brasileiro-gera-economia-de-agua\" target=\"_blank\" rel=\"noopener nofollow\">Reúso de computadores pelo governo brasileiro gera economia de água.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mgi-autoriza-nomeacao-adicional-de-124-aprovados-no-cpnu-2\" target=\"_blank\" rel=\"noopener nofollow\">MGI autoriza nomeação adicional de 124 aprovados no CPNU 2.</a></li></ul><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil </strong>no WhatsApp</a></p>\n\n<p>Segundo o Ministério da Gestão e da Inovação em Serviços Públicos (MGI), o objetivo é facilitar o reaproveitamento desses bens e reduzir a necessidade de novas compras governamentais e os gastos com armazenamento de bens sem uso. A nova plataforma substituirá o Doações.gov.br. </p>\n\n<p>Além disso, a medida incentiva a destinação social e ambientalmente adequada desses itens. Na plataforma, órgãos públicos federais podem anunciar bens que já não atendem às suas necessidades. A plataforma ainda contribui para fortalecer projetos sociais, atividades comunitárias e iniciativas de reciclagem. </p>\n\n<p>“Órgãos da União, dos estados, do Distrito Federal e dos municípios, assim como as Organizações da Sociedade Civil (OSCs) habilitadas, podem manifestar interesse em receber os itens disponíveis, observadas as regras de destinação. No caso das organizações da sociedade civil, é preciso ter cadastro no Instituto de Pesquisa Econômica Aplicada (Ipea)”, informou o MGI.  </p>\n\nComo funciona\n\n<p>Órgãos do governo federal participam doando e recebendo equipamentos dentro do sistema.</p>\n\n<p>Pessoas físicas e empresas podem contribuir doando bens privados e serviços para o sistema CirculaGov, que serão recebidos por órgãos do governo federal.</p>\n\n<p>Organizações da sociedade civil e cooperativas, bem como estados, municípios e o Distrito Federal poderão participar recebendo itens anunciados.</p>\n\nFluxo\n\n<ul>\n\t<li>Inclusão do item anunciado na plataforma pelo governo federal, </li>\n\t<li>Manifestação de interesse por parte de quem quer o item, </li>\n\t<li>Autorização de doação, </li>\n\t<li>Confirmação da doação do item. </li>\n</ul>\n\n<p>Qualquer pessoa pode consultar os anúncios sem precisar de cadastro ou <em>login</em>. </p>\n\n<p>Na página da plataforma, o anúncio mostra em que lugar o item está disponível e a autorização de doação é feita por quem ofertou o item, que também define a quantidade máxima disponível.</p>\n\nCatadores \n\n<p><strong>Para participar, as associações de catadores precisam constar no Sistema Nacional de Informações sobre a Gestão dos Resíduos Sólidos (Sinir).  </strong></p>\n\n<p>Segundo o MGI, mesas, armários e estantes que deixaram de ser utilizados por órgãos federais, por exemplo, podem ser úteis às organizações de catadores.</p>\n\n<p>No caso de bens antieconômicos ou irrecuperáveis, as cooperativas e associações de catadoras e catadores de materiais reutilizáveis e recicláveis têm preferência para recebê-los em doação. </p>\n\n<p>Se os bens forem considerados inservíveis – aqueles apontados como antieconômicos ou irrecuperáveis – a prioridade será das Organizações da Sociedade Civil de Interesse Público (Oscips) e cooperativas.</p>",
-   "imagem": "dados/imagens/nova-plataforma-vai-facilitar-o-reaproveitamento-de-bens-publicos.jpeg",
-   "autor": "Luciano Nascimento - Repórter da Agência Brasil",
-   "data_iso": "2026-12-18T18:18:00-03:00",
-   "editoria": "Geral",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/nova-plataforma-vai-facilitar-o-reaproveitamento-de-bens-publicos",
-   "tags": [
-    "CirculaGov",
-    "MGI"
    ]
   },
   {
@@ -1526,23 +1594,6 @@ window.GM_DADOS = {
    "tags": [
     "reciclagem Natal dos Catadores",
     "expocatadores"
-   ]
-  },
-  {
-   "id": "boletim-medico-informa-que-estado-de-saude-de-sarney-e-estavel",
-   "titulo": "Boletim médico informa que estado de saúde de Sarney é estável",
-   "resumo": "O ex-presidente José Sarney está clinicamente estável na unidade de terapia intensiva do Hospital Sírio-Libanês, que divulgou na tarde desta sexta-feira (18) o primeiro boletim médico desde a transferência do paciente, realizada na última...",
-   "corpo_html": "<p>O ex-presidente José Sarney está clinicamente estável na unidade de terapia intensiva do Hospital Sírio-Libanês, que divulgou na tarde desta sexta-feira (18) o primeiro boletim médico desde a transferência do paciente, <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ex-presidente-jose-sarney-e-transferido-para-hospital-em-sao-paulo\" target=\"_blank\" rel=\"noopener nofollow\">realizada na última noite</a>.</p>\n\n<p>Sarney passa por tratamento contra broncopneumonia e infecção do trato urinário, sob os cuidados dos médicos Roberto Kalil Filho, David Uip e Raul Cutait.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ex-presidente-jose-sarney-e-transferido-para-hospital-em-sao-paulo\" target=\"_blank\" rel=\"noopener nofollow\">Ex-presidente José Sarney é transferido para hospital em São Paulo.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/jose-sarney-esta-internado-com-pneumonia-e-insuficiencia-cardiaca\" target=\"_blank\" rel=\"noopener nofollow\">José Sarney está internado com pneumonia e insuficiência cardíaca.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-10/jose-sarney-e-internado-em-uti-apos-procedimento-abdominal\" target=\"_blank\" rel=\"noopener nofollow\">José Sarney é internado em UTI após procedimento abdominal.</a></li></ul><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil </strong>no WhatsApp</a></p>\n\n<p>O ex-presidente, de 96 anos, foi transferido na madrugada desta sexta-feira do UDI Hospital, em São Luís (MA), para a cidade de São Paulo. <a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/jose-sarney-esta-internado-com-pneumonia-e-insuficiencia-cardiaca\" target=\"_blank\" rel=\"noopener nofollow\">Ele foi internado na cidade onde vive na quinta-feira (17)</a> com pneumonia e insuficiência cardíaca.</p>\n\n<p>Nos últimos meses, o ex-presidente tem passado por seguidas internações. Sua pneumonia foi diagnosticada em 13 de setembro e, em outubro, ele passou por uma cirurgia abdominal.</p>\n\n<p>José Sarney foi o primeiro presidente da República da era da redemocratização e governou o país de 1985 a 1990. Ele foi senador por três mandatos, entre 1991 e 2015.</p>",
-   "imagem": "dados/imagens/boletim-medico-informa-que-estado-de-saude-de-sarney-e-estavel.jpg",
-   "autor": "Agência Brasil",
-   "data_iso": "2026-12-18T15:36:00-03:00",
-   "editoria": "Política",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/boletim-medico-informa-que-estado-de-saude-de-sarney-e-estavel",
-   "tags": [
-    "José Sarney",
-    "São Paulo",
-    "Hospital Sírio-Libanês"
    ]
   },
   {
@@ -1654,90 +1705,6 @@ window.GM_DADOS = {
     "litoral",
     "Nordeste",
     "Ministério do Meio Ambiente"
-   ]
-  },
-  {
-   "id": "1855214",
-   "titulo": "Conselho de Segurança quer mais rigor para punir assassinatos de boinas-azuis",
-   "resumo": "Órgão da ONU debateu desafios para responsabilizar autores de ataques contra forças de paz; relatório do secretário-geral aponta que desde 2013, apenas 127 pessoas foram condenadas pelas mortes de 35 soldados das Nações Unidas.&nbsp;",
-   "corpo_html": "Órgão da ONU debateu desafios para responsabilizar autores de ataques contra forças de paz; relatório do secretário-geral aponta que desde 2013, apenas 127 pessoas foram condenadas pelas mortes de 35 soldados das Nações Unidas.&nbsp;",
-   "imagem": "dados/imagens/1855214.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-18T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855214",
-   "tags": []
-  },
-  {
-   "id": "1855209",
-   "titulo": "RD Congo: Ataques em hospitais fazem ebola se espalhar ainda mais",
-   "resumo": "Atuação de grupos armados gera medo aos moradores e aos profissionais de saúde; pacientes e pessoas com suspeita de infecção fogem em busca de segurança, mas levam consigo a doença, dificultando ações de controle e rastreamento; violência...",
-   "corpo_html": "Atuação de grupos armados gera medo aos moradores e aos profissionais de saúde; pacientes e pessoas com suspeita de infecção fogem em busca de segurança, mas levam consigo a doença, dificultando ações de controle e rastreamento; violência impede congoleses de chegar a unidades de saúde.&nbsp;",
-   "imagem": "dados/imagens/1855209.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-18T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855209",
-   "tags": []
-  },
-  {
-   "id": "1855175",
-   "titulo": "Índia precisa efetivar direitos de pessoas com deficiência, diz relatora da ONU",
-   "resumo": "Recomendações da especialista independente sobre o tema incluem dados confiáveis, autonomia e independência, emprego em áreas como IA e foco em mulheres e meninas; relatora especial da ONU defende ainda o reforço de direitos do grupo.&nbsp;",
-   "corpo_html": "Recomendações da especialista independente sobre o tema incluem dados confiáveis, autonomia e independência, emprego em áreas como IA e foco em mulheres e meninas; relatora especial da ONU defende ainda o reforço de direitos do grupo.&nbsp;",
-   "imagem": "dados/imagens/1855175.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-18T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855175",
-   "tags": []
-  },
-  {
-   "id": "1855163",
-   "titulo": "ONU: Tráfico de drogas ameaça paz na África Ocidental e corrói instituições",
-   "resumo": "Enviado especial das Nações Unidas na região e no Sahel diz que com avanço, as transações deixaram de ser apenas uma questão de trânsito internacional para se tornar uma ameaça direta à estabilidade política, saúde pública e segurança...",
-   "corpo_html": "Enviado especial das Nações Unidas na região e no Sahel diz que com avanço, as transações deixaram de ser apenas uma questão de trânsito internacional para se tornar uma ameaça direta à estabilidade política, saúde pública e segurança regional.&nbsp;",
-   "imagem": "dados/imagens/1855163.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-18T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855163",
-   "tags": []
-  },
-  {
-   "id": "1855204",
-   "titulo": "Em Dia Internacional, ONU diz que migração bem gerida é força para o bem",
-   "resumo": "São 168 milhões de trabalhadores vivendo fora de seus países de origem em movimento que impulsiona desenvolvimento de diversas formas; para secretário-geral, migração traz prosperidade e faz parte de mundo interconectado; remessas impactam...",
-   "corpo_html": "São 168 milhões de trabalhadores vivendo fora de seus países de origem em movimento que impulsiona desenvolvimento de diversas formas; para secretário-geral, migração traz prosperidade e faz parte de mundo interconectado; remessas impactam 1 bilhão de pessoas.",
-   "imagem": "dados/imagens/1855204.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-18T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855204",
-   "tags": []
-  },
-  {
-   "id": "procon-rj-encontra-irregularidades-na-venda-de-bacalhau",
-   "titulo": "Procon-RJ encontra irregularidades na venda de bacalhau",
-   "resumo": "Várias irregularidades na venda de bacalhau e de outros produtos comercializados com prazo de validade vencido foram encontradas pelo Programa de Proteção e Defesa do Consumidor (Procon-RJ) nessa quinta-feira (17), durante operação de...",
-   "corpo_html": "<p>Várias irregularidades na venda de bacalhau e de outros produtos comercializados com prazo de validade vencido foram encontradas pelo Programa de Proteção e Defesa do Consumidor (Procon-RJ) nessa quinta-feira (17), durante operação de fiscalização no Mercado Municipal  (Cadeg), em Benfica, na zona norte da cidade. </p>\n\n<p><strong>O Cadeg é conhecido pela venda de produtos de Natal e os restaurantes que fazem pratos varados de bacalhau. Dos 12 estabelecimentos fiscalizados, sete foram autuados.</strong> Em metade dos estabelecimentos vistoriados, os agentes identificaram a venda de outras espécies de pescado anunciadas como bacalhau, prática que pode induzir o consumidor a erro.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-08/procon-rj-orienta-sobre-danos-em-aparelhos-por-falta-de-luz\" target=\"_blank\" rel=\"noopener nofollow\">Procon-RJ orienta sobre danos em aparelhos por falta de luz.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-08/procon-rio-divulga-cartilha-com-orientacoes-sobre-riscos-das-bets\" target=\"_blank\" rel=\"noopener nofollow\">Procon Rio divulga cartilha com orientações sobre riscos das bets.</a></li></ul>Entre as espécies comercializadas de forma irregular estavam zarbo, polaca e sithe. Em um dos estabelecimentos, o pescado da espécie zarbo era anunciado, inclusive, como “bacalhau imperial”.</p>\n\n<p><strong>Embora possam ser comercializados como peixes salgados e secos do tipo bacalhau, esses produtos devem ser corretamente identificados, garantindo ao consumidor informações claras e precisas sobre o alimento que está adquirind</strong>o.</p>\n\n<blockquote>\n<p>“Com a proximidade das festas de fim de ano, intensificamos as fiscalizações em estabelecimentos que comercializam produtos tradicionalmente presentes nas ceias. O consumidor precisa ter a garantia de que está levando para casa exatamente aquilo pelo que pagou, o secretário de Defesa do Consumidor, Rogério Pimenta. </p>\n</blockquote>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da Agência Brasil no WhatsApp</a></p>\n\n<p><strong>Segundo ele, comercializar uma espécie de pescado como se fosse outra compromete o direito à informação e a liberdade de escolha.</strong></p>\n\n<p>Os fiscais também identificaram ausência de preços em produtos expostos à venda, armazenamento inadequado de mais de quatro quilos de mortadela e alimentos fracionados sem identificação da data de manipulação, o que impossibilitava a verificação do prazo de validade após o fracionamento. Os produtos sem a devida identificação foram descartados na presença dos agentes.</p>\n\n<p><strong>Em outro estabelecimento, foi constatada a ausência de preços em vinhos e espumantes. </strong>Em quatro estabelecimentos, não foram encontradas irregularidades.</p>\n\n<p><strong>As empresas autuadas terão 15 dias para apresentar defesa e poderão ser multadas ao fim do processo administrativo.</strong></p>\n\n<p>O Procon-RJ orienta os consumidores a observarem atentamente a identificação das espécies de pescado, compararem os preços e verificarem as condições de armazenamento e conservação dos alimentos antes da compra.  Os consumidores que identificarem irregularidades podem registrar denúncias pelo telefone 151 ou pelo <em>site</em> <a href=\"https://www.procononline.rj.gov.br/\" target=\"_blank\" rel=\"noopener nofollow\">procononline.rj.gov.br</a>.</p>",
-   "imagem": "dados/imagens/procon-rj-encontra-irregularidades-na-venda-de-bacalhau.jpg",
-   "autor": "Douglas Corrêa - Repórter da Agência Brasil",
-   "data_iso": "2026-12-18T08:48:00-03:00",
-   "editoria": "Geral",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/procon-rj-encontra-irregularidades-na-venda-de-bacalhau",
-   "tags": [
-    "Procon",
-    "Rio de Janeiro",
-    "operação",
-    "Mercado Municipal",
-    "bacalhau"
    ]
   },
   {
@@ -2038,71 +2005,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "1855203",
-   "titulo": "Com 1 milhão de civis sob cerco no Iêmen, ONU fala em catástrofe humanitária",
-   "resumo": "População da cidade de Taiz está retida em zona de guerra e isolada de suprimentos essenciais; tráfego de caminhões caiu 80% e custo da cesta básica subiu 75%; chefe de Direitos Humanos pediu reabertura de rotas e entrada de ajuda...",
-   "corpo_html": "População da cidade de Taiz está retida em zona de guerra e isolada de suprimentos essenciais; tráfego de caminhões caiu 80% e custo da cesta básica subiu 75%; chefe de Direitos Humanos pediu reabertura de rotas e entrada de ajuda humanitária.",
-   "imagem": "dados/imagens/1855203.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-17T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855203",
-   "tags": []
-  },
-  {
-   "id": "1855200",
-   "titulo": "Brasil tem que enfrentar desigualdades estruturais para vencer pobreza, diz relatora",
-   "resumo": "Especialista em direitos humanos encerrou visita de nove dias ao país; Elena Díaz Galán lembra que mais de 52 milhões de brasileiros são pobres enquanto 9,8 milhões vivem em extrema pobreza; violência, discriminação e acesso desigual a...",
-   "corpo_html": "Especialista em direitos humanos encerrou visita de nove dias ao país; Elena Díaz Galán lembra que mais de 52 milhões de brasileiros são pobres enquanto 9,8 milhões vivem em extrema pobreza; violência, discriminação e acesso desigual a serviços agravam situação.",
-   "imagem": "dados/imagens/1855200.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-17T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855200",
-   "tags": []
-  },
-  {
-   "id": "1855196",
-   "titulo": "Pequenos agricultores, em Moçambique, já sentem efeitos de um forte El Niño",
-   "resumo": "Plantio já está sendo adiado devido à falta de chuvas; Fundo Internacional para o Desenvolvimento Agrícola, Ifad, atua no país para fortalecer a resiliência dos agricultores aos choques climáticos.",
-   "corpo_html": "Plantio já está sendo adiado devido à falta de chuvas; Fundo Internacional para o Desenvolvimento Agrícola, Ifad, atua no país para fortalecer a resiliência dos agricultores aos choques climáticos.",
-   "imagem": "dados/imagens/1855196.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-17T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855196",
-   "tags": []
-  },
-  {
-   "id": "1855198",
-   "titulo": "Deepfakes: quando provar a verdade se torna mais difícil",
-   "resumo": "Em evento da ONU, especialistas debatem como a inteligência artificial está se tornando cada vez mais sofisticada, tornando mais difícil provar o que é real.",
-   "corpo_html": "Em evento da ONU, especialistas debatem como a inteligência artificial está se tornando cada vez mais sofisticada, tornando mais difícil provar o que é real.",
-   "imagem": "dados/imagens/1855198.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-17T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855198",
-   "tags": []
-  },
-  {
-   "id": "1855191",
-   "titulo": "Convenção da Europa adota diretrizes para reduzir poluição do ar por transporte",
-   "resumo": "Reunião, em Genebra, com representantes de mais de 40 países divulgou recomendações para a região substituindo versão adotada em 2016; veículos, equipamentos de construção, aeronaves, transporte ferroviários e barcos devem melhorar níveis...",
-   "corpo_html": "Reunião, em Genebra, com representantes de mais de 40 países divulgou recomendações para a região substituindo versão adotada em 2016; veículos, equipamentos de construção, aeronaves, transporte ferroviários e barcos devem melhorar níveis de emissões na atmosfera.",
-   "imagem": "dados/imagens/1855191.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-17T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855191",
-   "tags": []
-  },
-  {
    "id": "ocupacao-luiz-gonzaga-e-aberta-ao-publico-nesta-quinta-feira-em-sp",
    "titulo": "Ocupação Luiz Gonzaga é aberta ao público nesta quinta-feira em SP",
    "resumo": "A Ocupação Luiz Gonzaga está aberta à visitação a partir desta quinta-feira (17), no Itaú Cultural, localizado na capital paulista. O público terá acesso a fotografias, documentos, discos de 78 rotações, LPs, indumentárias, registros de...",
@@ -2234,32 +2136,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "1855193",
-   "titulo": "Guterres concede última entrevista a jornalistas citando “década de extremos”",
-   "resumo": "Secretário-geral da ONU realizou nesta quarta-feira sua última conversa com jornalistas; ele antecipou um cenário multipolar, no qual o poder vai continuar saindo das mãos de governos e pessoas para as corporações e passando dos seres...",
-   "corpo_html": "Secretário-geral da ONU realizou nesta quarta-feira sua última conversa com jornalistas; ele antecipou um cenário multipolar, no qual o poder vai continuar saindo das mãos de governos e pessoas para as corporações e passando dos seres humanos para as máquinas.",
-   "imagem": "dados/imagens/1855193.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-16T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855193",
-   "tags": []
-  },
-  {
-   "id": "1855185",
-   "titulo": "Conselho de Segurança analisa sanções aos que financiam gangues no Haiti",
-   "resumo": "Ofensiva em Carrefour com tropas salvadorenhas deixa ao menos 297 mortos e 16 mil deslocados; alto comissário da ONU Volker Turk pede investigação independente e rigor no embargo de armas lembrando que “nenhum armamento é fabricado no...",
-   "corpo_html": "Ofensiva em Carrefour com tropas salvadorenhas deixa ao menos 297 mortos e 16 mil deslocados; alto comissário da ONU Volker Turk pede investigação independente e rigor no embargo de armas lembrando que “nenhum armamento é fabricado no país”.",
-   "imagem": "dados/imagens/1855185.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-16T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855185",
-   "tags": []
-  },
-  {
    "id": "apos-g20-lula-diz-que-nenhum-pais-deve-buscar-supremacia-sobre-outros",
    "titulo": "Após G20, Lula diz que nenhum país deve buscar supremacia sobre outros",
    "resumo": "O presidente Lula disse nesta terça-feira (15) que nenhum país deve buscar supremacia sobre os outros. E que o Brasil precisa ser respeitado, da mesma forma como respeita países ricos como Estados Unidos e China. As declarações foram dadas...",
@@ -2386,26 +2262,6 @@ window.GM_DADOS = {
     "Canadá",
     "Comércio Internacional",
     "Diplomacia"
-   ]
-  },
-  {
-   "id": "governo-quer-industrializar-obras-do-minha-casa-minha-vida",
-   "titulo": "Governo quer “industrializar” obras do Minha Casa, Minha Vida",
-   "resumo": "O governo federal prepara uma nova etapa do Minha Casa, Minha Vida (MCMV), com foco no uso de tecnologias e processos industrializados para construir mais moradias, reduzir custos e melhorar a qualidade das habitações. A proposta inclui a...",
-   "corpo_html": "<p>O governo federal prepara uma nova etapa do Minha Casa, Minha Vida (MCMV), com foco no uso de tecnologias e processos industrializados para construir mais moradias, reduzir custos e melhorar a qualidade das habitações.</p>\n\n<p>A <strong>proposta inclui a utilização de novos materiais e métodos de construção que permitam produzir casas em maior escala, explicou nesta terça-feira (15) o ministro das Cidades, Vladimir Lima, durante café da manhã com jornalistas em Brasília.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/moradores-do-campo-terao-moradias-do-minha-casa-minha-vida\" target=\"_blank\" rel=\"noopener nofollow\">Moradores do campo receberão moradias do Minha Casa, Minha Vida.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/minha-casa-minha-vida-conselho-do-fgts-aumenta-subsidios-para-2026\" target=\"_blank\" rel=\"noopener nofollow\">Minha Casa, Minha Vida: conselho do FGTS aumenta subsídios para 2026.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-04/novas-regras-do-minha-casa-minha-vida-comecam-valer-nesta-quarta\" target=\"_blank\" rel=\"noopener nofollow\">Novas regras do Minha Casa, Minha Vida começam a valer nesta quarta .</a></li></ul>A iniciativa dá continuidade às mudanças adotadas no programa desde sua criação, em 2009. A partir de 2011, o governo passou a exigir diagnósticos sobre a necessidade de serviços públicos nas áreas dos empreendimentos, buscando melhorar as condições de vida dos moradores.</p>\n\n<p><strong>Na terceira etapa, o programa ampliou a preocupação com a integração das moradias às cidades, incluindo o acesso a escolas, postos de saúde, bibliotecas, transporte e outros serviços públicos.</strong></p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da Agência Brasil no WhatsApp</a></p>\n\nProcessos industrializados\n\n<p>Agora, de acordo com o ministro Vladimir Lima, o MCMV entrará em uma nova fase: a do uso de tecnologias e de processos industrializados para dar ganho de escala à construção de moradias do programa.</p>\n\n<!-- scald=483039:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483039 -->\nMinistro Vladimir Lima, durante café da manhã com jornalistas<strong> Foto</strong>: <strong>Fabio Rodrigues-Pozzebom/ Agência Brasil</strong><!--END copyright=483039-->\n\n<p><strong>Lima estima, com base em consultas feitas junto a representantes do setor da construção civil, que esse ganho de escala poderá reduzir entre 15% e 20% os custos das obras.</strong></p>\n\n<p>“Não se trata apenas de reduzir custos e aumentar a escala. Estamos falando também de melhorar a qualidade das moradias”, afirmou o ministro.</p>\n\n<p><strong>A proposta inclui tecnologias para melhorar o isolamento térmico e acústico das habitações, além de processos que permitam fabricar componentes das casas em larga escala, para posterior montagem nos locais das obras.</strong></p>\n\n<blockquote>\n<p>\"É como um Lego. Você produz os componentes e depois monta a casa\", comparou o ministro.</p>\n</blockquote>\n\nMais do que tijolos\n\n<p>O secretário nacional de Habitação, Augusto Rabelo, lembrou que esse processo de industrialização envolve diferentes etapas da construção, desde a elaboração dos projetos até a escolha dos materiais e equipamentos.</p>\n\n<blockquote>\n<p>“Uma obra não é só tijolo. Há muitas outras tecnologias que podem dar esse ganho de escala”, resumiu.</p>\n</blockquote>\n\n<p>Para facilitar a adoção dessas tecnologias, o Ministério das Cidades prepara uma proposta para harmonizar as exigências dos códigos municipais de obras, permitindo a utilização de tecnologias e processos construtivos padronizados em diferentes regiões do país, respeitando as características de cada localidade.</p>\n\n<p>O ministério está finalizando, em diálogo com prefeituras e representantes da construção civil, uma minuta sobre o assunto. A previsão é que o documento fique pronto nas próximas semanas e seja submetido a consulta pública.</p>\n\nDiálogo com as comunidades\n\n<p><strong>A melhoria da qualidade das moradias também passa pela retomada do diálogo com movimentos sociais e moradores de favelas e periferias, ressaltou o ministro ao afirmar que escutar a comunidade é algo “fundamental para identificar suas necessidades e orientar os investimentos públicos”.</strong></p>\n\n<p>Um exemplo dessa abordagem são as reformas de banheiros em moradias de comunidades periféricas. <strong>A proposta permite aproveitar a intervenção para realizar outras melhorias necessárias nas residências, como reparos em telhados e paredes.</strong></p>\n\n<p>De acordo com o balanço do Ministério das Cidades, mais de 30 mil reformas de banheiros já foram selecionadas.</p>\n\n<p><strong>Outra frente é o programa Periferia Viva, voltado à urbanização de favelas, com implantação de infraestrutura, saneamento e equipamentos públicos.</strong></p>\n\n<p><strong>Segundo o ministério, foram destinados R$ 16,5 bilhões a projetos de urbanização de favelas e contenção de encostas, incluindo recursos do Novo PAC e da retomada de obras anteriormente interrompidas.</strong></p>\n\n<p>O ministro destacou que essas ações buscam melhorar as condições de vida da população e permitir que as famílias permaneçam em suas comunidades, sempre que houver condições adequadas de segurança e habitabilidade.</p>\n\nObras paralisadas\n\n<p>Lima também destacou a importância da retomada das políticas habitacionais após o período de 2019 a 2022, quando o Ministério das Cidades deixou de existir como pasta independente.</p>\n\n<p>Segundo ele, a extinção do ministério, especialmente por razões ideológicas, prejudicou a continuidade das políticas públicas e o diálogo com movimentos sociais.</p>\n\n<blockquote>\n<p>“Em 2022, havia aproximadamente 87 mil obras habitacionais paralisadas. Conseguimos reduzir esse número para cerca de 17 mil”, disse o ministro.</p>\n</blockquote>\n\n<p>Das que permanecem paralisadas, aproximadamente metade enfrenta pendências judiciais. As demais apresentam problemas técnicos ou financeiros, incluindo situações em que ainda é necessário avaliar a viabilidade da retomada.</p>\n\nQualidade dos projetos\n\n<p>O secretário Augusto Rabelo destacou que a qualidade dos projetos é fundamental para evitar novas paralisações.</p>\n\n<p>Segundo o secretário, o detalhamento dos projetos, desde a escolha dos materiais até a definição dos equipamentos e serviços necessários, também pode contribuir para evitar problemas que levem à paralisação das obras.</p>",
-   "imagem": "dados/imagens/governo-quer-industrializar-obras-do-minha-casa-minha-vida.jpg",
-   "autor": "Pedro Peduzzi - Repórter da Agência Brasil",
-   "data_iso": "2026-12-15T15:32:00-03:00",
-   "editoria": "Direitos Humanos",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/governo-quer-industrializar-obras-do-minha-casa-minha-vida",
-   "tags": [
-    "Minha Casa",
-    "Minha Vida",
-    "industrializar",
-    "reduzir custos",
-    "Qualidade de Vida",
-    "Ministro das Cidades"
    ]
   },
   {
