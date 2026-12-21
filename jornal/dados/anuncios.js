@@ -1,10 +1,10 @@
 // Publicidade do GAZETA MINAS. Editável pelo Painel.
 window.GM_ANUNCIOS = {
   "superior": {
-    "imagem": "dados/anuncios/superior.jpg?v=1797436147078",
+    "imagem": "dados/anuncios/superior.jpg?v=1797857923136",
     "link": "",
     "ativo": true,
-    "legenda": "",
+    "legenda": "Confraternização dos veteranos paraquedistas de todas as épocas",
     "video": ""
   },
   "meio": {
@@ -22,10 +22,10 @@ window.GM_ANUNCIOS = {
     "video": ""
   },
   "lateral": {
-    "imagem": "",
+    "imagem": "dados/anuncios/lateral.jpg?v=1797857926603",
     "link": "",
     "ativo": true,
-    "legenda": "",
-    "video": "dados/anuncios/lateral.mp4?v=1797857120350"
+    "legenda": "Medalha Comemorativa Elvandrp Burity. Concedidada pelo Instituto Brasileiro de Cursos.",
+    "video": ""
   }
 };
