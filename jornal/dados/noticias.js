@@ -8,7 +8,7 @@ window.GM_DADOS = {
   "Brasil de Fato"
  ],
  "credito_fonte": "Agência Brasil • ONU News • Agência Pública • Brasil de Fato",
- "atualizado_em": "2026-12-21T06:32:11.944951+00:00",
+ "atualizado_em": "2026-12-21T13:10:33.747812+00:00",
  "editorias": [
   "Política",
   "Economia",
@@ -23,6 +23,249 @@ window.GM_DADOS = {
   "Geral"
  ],
  "noticias": [
+  {
+   "id": "programa-pe-de-meia-paga-mais-uma-parcela-estudantes-do-ensino-medio",
+   "titulo": "Programa Pé-de-Meia paga mais uma parcela a estudantes do ensino médio",
+   "resumo": "A parcela do Programa Pé-de-Meia, do Ministério da Educação, no valor de R$ 200, relativa ao mês de outubro, começa a ser paga nesta segunda-feira (21). Os estudantes do ensino médio regulares receberão a nona parcela mensal por frequência...",
+   "corpo_html": "<p>A parcela do Programa Pé-de-Meia, do Ministério da Educação, no valor de R$ 200, relativa ao mês de outubro, começa a ser paga nesta segunda-feira (21). Os estudantes do ensino médio regulares receberão a nona parcela mensal por frequência até o dia 28 de dezembro, de acordo com o mês de nascimento.   </p>\n\n<p><strong>No mesmo período, os estudantes da educação de jovens e adultos (EJA) que também cursam o ensino médio receberão a quarta parcela do segundo semestre por manterem a frequência acima de 80%. O valor é de R$ 225,00.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/mec-lanca-curso-de-educacao-digital-para-alunos-da-ensino-basico\" target=\"_blank\" rel=\"noopener nofollow\">MEC lança curso de educação digital para alunos do ensino básico.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/ia-na-educacao-exige-capacitacao-de-professores-dizem-especial\" target=\"_blank\" rel=\"noopener nofollow\">IA na educação exige capacitação de professores, dizem especialistas.</a></li></ul>O pagamento também será feito de forma escalonada, de acordo com o mês de nascimento, conforme as regras publicadas na <a href=\"https://mecnormas.mec.gov.br/pesquisa/detalhar/8651\" target=\"_blank\" rel=\"noopener nofollow\">Portaria 169/2026</a>.</p>\n\n<p><strong>Nascidos em janeiro e fevereiro: recebem nesta segunda-feira, 21 de dezembro;</strong></p>\n\n<p>Nascidos em março e abril: 22 de dezembro;</p>\n\n<p>Nascidos em maio e junho: 23 de dezembro;</p>\n\n<p>Nascidos em julho e agosto: 24 de dezembro;</p>\n\n<p>Nascidos em setembro e outubro: 25 de dezembro;</p>\n\n<p>Nascidos em novembro e dezembro: 28 de dezembro.</p>\n\n<p><strong>Caso o estudante beneficiário tenha mantido uma frequência abaixo de 80%, o valor da parcela fica retido até que a frequência volte a fica igual ou acima do limite mínimo exigido</strong>. O recurso bloqueado é liberado junto com o pagamento das parcelas seguintes.</p>\n\n<p><strong>Criado em 2024, o <a href=\"https://agenciabrasil.ebc.com.br/educacao/noticia/2024-01/saiba-como-funcionara-a-poupanca-para-alunos-do-ensino-medio\" target=\"_blank\" rel=\"noopener nofollow\">Programa Pé-de-Meia</a> incentiva a permanência e conclusão escolar de estudantes matriculados no ensino médio público, por meio de incentivo financeiro-educacional na modalidade poupança.</strong></p>\n\n<p>Ao realizar a matrícula e manter a frequência, o estudante do ensino médio, com idade entre 14 e 24 anos, e com inscrição ativa no Cadastro Único de Programas Sociais do governo federal (CadÚnico) pode receber até R$ 9.200 ao longo da etapa final da educação básica. O mesmo ocorre com estudantes do EJA com idade entre 19 e 24 anos.</p>\n\n<p>Para saber mais sobre o programa ou buscar informações sobre o status de pagamento das parcelas os estudantes podem consultar a <a href=\"https://estudante.pedemeia.mec.gov.br/\" target=\"_blank\" rel=\"noopener nofollow\">página do Pé-de-Meia</a> ou o <a href=\"https://www.gov.br/mec/pt-br/acesso-a-informacao/perguntas-frequentes/pe-de-meia\" target=\"_blank\" rel=\"noopener nofollow\"><em>site</em> do MEC</a>.  </p>",
+   "imagem": "dados/imagens/programa-pe-de-meia-paga-mais-uma-parcela-estudantes-do-ensino-medio.jpg",
+   "autor": "Fabíola Sinimbú - Repórter da Agência Brasil",
+   "data_iso": "2026-12-21T09:59:00-03:00",
+   "editoria": "Educação",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/programa-pe-de-meia-paga-mais-uma-parcela-estudantes-do-ensino-medio",
+   "tags": [
+    "pé-de-meia",
+    "pagamento",
+    "outubro",
+    "estudantes",
+    "ensino médio"
+   ]
+  },
+  {
+   "id": "agencia-nacional-de-protecao-de-dados-abre-concurso-com-50-vagas",
+   "titulo": "Agência Nacional de Proteção de Dados abre primeiro processo seletivo",
+   "resumo": "A Agência Nacional de Proteção de Dados (ANPD) lançou, nesta segunda-feira (21), o edital de um processo seletivo, com o objetivo de preencher 50 vagas para o cargo efetivo de especialista em regulação de proteção de dados, de nível...",
+   "corpo_html": "<p><strong>A Agência Nacional de Proteção de Dados (ANPD) lançou, nesta segunda-feira (21), o edital de um processo seletivo, com o objetivo de preencher 50 vagas para o cargo efetivo de especialista em regulação de proteção de dados, de nível superior. A remuneração inicial é de R$ 17.726,42.</strong></p>\n\n<p>As inscrições começam na próxima segunda-feira (28) e vão até 25 de janeiro de 2027, no site da organizadora do concurso, a Cebraspe [LINK: https://www.cebraspe.org.br/concursos/].  A inscrição custa R$ 160.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/brasil-adere-carta-internacional-de-dados-abertos\" target=\"_blank\" rel=\"noopener nofollow\">Brasil adere à Carta Internacional de Dados Abertos.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/carro-de-prefeita-de-aracaju-e-alvo-de-tiros\" target=\"_blank\" rel=\"noopener nofollow\">Carro de prefeita de Aracaju é alvo de tiros.</a></li></ul><strong>A seleção será feita através de provas objetivas e discursivas, no dia 18 de abril de 2027, em todas as capitais do Brasil.</strong> Também será feita avaliação de títulos e curso de formação presencial em Brasília (DF), com efeito classificatório e eliminatório.</p>\n\n<p>A agência foi criada em 2018, com o objetivo de zelar pela proteção dos dados pessoais dos brasileiros. <strong>Atualmente, a ANPD é uma agência reguladora federal que fiscaliza a Lei Geral de Proteção de Dados Pessoais (LGPD), o Estatuto Digital da Criança e do Adolescente (ECA Digital) e as regras do Marco Civil da Internet.</strong> </p>\n\n<p>A ANPD conta com mais de 500 profissionais, entre pessoas contratos temporários e servidores provenientes de outros órgãos.</p>",
+   "imagem": "dados/imagens/agencia-nacional-de-protecao-de-dados-abre-concurso-com-50-vagas.jpg",
+   "autor": "Agência Brasil",
+   "data_iso": "2026-12-21T09:50:00-03:00",
+   "editoria": "Geral",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/agencia-nacional-de-protecao-de-dados-abre-concurso-com-50-vagas",
+   "tags": [
+    "ANPD",
+    "Agência Reguladora",
+    "proteção de dados",
+    "Concurso Público"
+   ]
+  },
+  {
+   "id": "com-ancestralidade-critica-social-e-resistencia-yaya-do-cavaco-lanca-seu-segundo-ep",
+   "titulo": "Com ancestralidade, crítica social e resistência, Yayá do Cavaco lança seu segundo EP",
+   "resumo": "A sambista, instrumentista e compositora Yayá do Cavaco apresenta oficialmente seu segundo EP, De Raiz em Flor, no dia 28 de dezembro, em show no Teatro Rival, no centro do Rio de Janeiro. O trabalho reúne composições autorais que...",
+   "corpo_html": "A sambista, instrumentista e compositora Yayá do Cavaco apresenta oficialmente seu segundo EP, De Raiz em Flor, no dia 28 de dezembro, em show no Teatro Rival, no centro do Rio de Janeiro. O trabalho reúne composições autorais que percorrem a tradição do samba, a ancestralidade e a resistência política, sem deixar de dialogar com […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/21/com-ancestralidade-critica-social-e-resistencia-yaya-do-cavaco-lanca-seu-segundo-ep/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Juliana Passos",
+   "data_iso": "2026-12-21T12:42:08+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/21/com-ancestralidade-critica-social-e-resistencia-yaya-do-cavaco-lanca-seu-segundo-ep/",
+   "tags": [
+    "Cultura",
+    "Ancestralidade",
+    "Beto Sem Braço",
+    "Canto Revolução",
+    "crítica social",
+    "cultura popular"
+   ]
+  },
+  {
+   "id": "sobe-para-19-numero-de-mortos-em-inundacoes-e-deslizamentos-no-equador",
+   "titulo": "Sobe para 19 número de mortos em inundações e deslizamentos no Equador",
+   "resumo": "O número de vítimas das inundações e deslizamentos de terras que devastaram uma aldeia na costa do Oceano Pacífico, no Equador, subiu para 19 mortos e um desaparecido, informaram as autoridades. Quatro rios transbordaram na sexta-feira...",
+   "corpo_html": "<p>O número de vítimas das inundações e deslizamentos de terras que devastaram uma aldeia na costa do Oceano Pacífico, no Equador, subiu para 19 mortos e um desaparecido, informaram as autoridades.</p>\n\n<p><strong>Quatro rios transbordaram na sexta-feira (18) em San Vicente, arrastando, inclusive, túmulos de um cemitério no meio de avalanche de lama.</strong> A mesma localidade já tinha sofrido com um deslizamento 15 dias antes.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/deslizamento-de-terra-no-peru-deixa-pelo-menos-19-mortos\" target=\"_blank\" rel=\"noopener nofollow\">Deslizamento de terra no Peru deixa pelo menos 19 mortos.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/verao-sob-o-efeito-do-el-nino-tera-calor-excessivo-e-chuvas-extremas\" target=\"_blank\" rel=\"noopener nofollow\">Verão sob efeito do El Niño terá calor excessivo e chuvas extremas.</a></li></ul>Um balanço inicial, divulgado na sexta-feira, apontava nove mortos.</p>\n\n<p>A localidade, situada na foz do Rio Chone, onde, em condições normais, é possível passear pelos canais do delta, tornou-se irreconhecível.</p>\n\n<p><strong>Os rios transbordaram devido às chuvas intensas, gerando torrentes de lama que arrastaram troncos de árvores e destruíram tudo o que encontraram pelo caminho: casas, estabelecimentos comerciais, veículos e até o cemitério.</strong></p>\n\n<p>As chuvas intensas associadas ao El Niño, que começaram no final de agosto, quando foi declarado alerta vermelho no Equador, já deixaram 85 mortos, informou a Secretaria Nacional de Gestão de Riscos (SNGR).</p>\n\n<p>O El Niño é um fenômeno climático cíclico que aquece as águas do Pacífico equatorial a cada período de dois a sete anos, provocando alterações significativas nos padrões de ventos, pressão e chuvas no mundo.</p>\n\n<p><strong>O episódio atual é o mais intenso já registrado e poderá prolongar-se até meados de 2027, com elevado risco de inundações ou secas extremas.</strong></p>\n\n<p>Segundo a SNGR, há ainda três pessoas desaparecidas na província de Manabí e mais uma na província de Guayas, ambas situadas na zona costeira do país.</p>\n\n<p><strong>Um total de 150.009, das 307.746 pessoas afetadas pelo El Niño, sofreram danos graves no país.</strong></p>\n\n<p>De acordo com o último relatório da SNGR, 79.315 habitações foram afetadas e 311 foram destruídas pelas chuvas, que danificaram também estradas, pontes, instituições de ensino, unidades de saúde e milhares de hectares de plantações.</p>\n\n<p><strong>Até agora, quatro das 24 províncias do país, todas situadas na costa, estão entre as mais afetadas pelo mau tempo, entre elas Manabí, onde se situa San Vicente, e Guayas, a província mais populosa do Equador.</strong></p>\n\n<p>Enquanto prosseguem os trabalhos de limpeza, assistência e apoio nas áreas mais afetadas, as aulas mantêm-se suspensas nas unidades educativas públicas, conveniadas, municipais e privadas de toda a província de Santa Elena e em Manabí, onde está sendo adotada a modalidade virtual de ensino.</p>\n\n<p><strong>Como ocorreu no Peru no início de novembro, o Equador declarou estado de emergência por três meses no dia 14 de dezembro</strong>. A medida permite ao governo reforçar os recursos das autoridades públicas para fazer face à crise, possibilitando, inclusive, a mobilização de fundos por meio de créditos concedidos por organizações internacionais.</p>\n\n<p>O governo equatoriano manifestou gratidão pela ajuda prestada pela União Europeia, China, Israel, Índia, Alemanha e Estados Unidos, acrescentando que continua a trabalhar para coordenar mais apoio internacional..</p>\n\n<p><strong>O fenômeno El Niño mais intenso já registrado no Equador desde 1950 foi o de 1997-1998, que deixou quase 300 mortos e cerca de 20 mil pessoas afetadas, de acordo com dados oficiais.</strong></p>\n\n<p>Segundo a Organização Meteorológica Mundial, não existem provas de que as alterações climáticas aumentem a frequência ou a intensidade dos eventos El Niño, mas sabe-se que podem ampliar seus impactos.</p>",
+   "imagem": "dados/imagens/sobe-para-19-numero-de-mortos-em-inundacoes-e-deslizamentos-no-equador.jpg",
+   "autor": "RTP*",
+   "data_iso": "2026-12-21T09:37:00-03:00",
+   "editoria": "Internacional",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/sobe-para-19-numero-de-mortos-em-inundacoes-e-deslizamentos-no-equador",
+   "tags": [
+    "Equador",
+    "inundações",
+    "mortes"
+   ]
+  },
+  {
+   "id": "verao-comeca-sob-efeito-do-super-el-nino-com-calor-intenso-e-alerta-de-temporais-no-pais",
+   "titulo": "Verão começa sob efeito do Super El Niño com calor intenso e alerta de temporais no país",
+   "resumo": "O verão 2026/2027 começa oficialmente às 17h50 desta segunda-feira (21), pelo horário de Brasília, e segue até 20 de março de 2027. A nova estação se inicia sob a influência de um Super El Niño, que deve provocar temperaturas acima da...",
+   "corpo_html": "O verão 2026/2027 começa oficialmente às 17h50 desta segunda-feira (21), pelo horário de Brasília, e segue até 20 de março de 2027. A nova estação se inicia sob a influência de um Super El Niño, que deve provocar temperaturas acima da média em quase todo o Brasil e acentuar os extremos climáticos: mais calor e […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/21/verao-comeca-sob-efeito-do-super-el-nino-com-calor-intenso-e-alerta-de-temporais-no-pais/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-21T12:28:51+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/21/verao-comeca-sob-efeito-do-super-el-nino-com-calor-intenso-e-alerta-de-temporais-no-pais/",
+   "tags": [
+    "Crise Climática",
+    "alerta de calor",
+    "alerta de temporais",
+    "calor intenso",
+    "chuvas acima da média",
+    "chuvas no rio grande do sul"
+   ]
+  },
+  {
+   "id": "entenda-o-solsticio-de-verao-fenomeno-que-marca-o-inicio-da-estacao",
+   "titulo": "Entenda o solstício de verão, fenômeno que marca o início da estação",
+   "resumo": "Este ano, o verão no Hemisfério Sul começa às 17h50 (horário de Brasília) desta segunda-feira (21). Por definição astronômica, o início da estação ocorre exatamente no instante do solstício de verão. O fenômeno traz uma curiosidade: é o...",
+   "corpo_html": "<p>Este ano, o verão no Hemisfério Sul começa às 17h50 (horário de Brasília) desta segunda-feira (21). Por definição astronômica, o início da estação ocorre exatamente no instante do solstício de verão.</p>\n\n<p>O fenômeno traz uma curiosidade: é o dia do ano com maior duração do período de luz solar no Hemisfério Sul e, evidentemente, a noite mais curta. Além disso, quanto mais longe da Linha do Equador, maior a duração do período de sol.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/verao-sob-o-efeito-do-el-nino-tera-calor-excessivo-e-chuvas-extremas\" target=\"_blank\" rel=\"noopener nofollow\">Verão sob efeito do El Niño terá calor excessivo e chuvas extremas.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/sp-tera-verao-mais-quente-e-chuvoso-que-media-historica\" target=\"_blank\" rel=\"noopener nofollow\">SP terá verão mais quente e chuvoso que a média histórica.</a></li></ul>A <strong>Agência Brasil</strong> conversou com a astrônoma Josina Nascimento, do Observatório Nacional, para explicar por que o fenômeno ocorre.</p>\n\n<p>A especialista da instituição, ligada ao Ministério da Ciência, Tecnologia e Inovação, explica que os solstícios e os equinócios são quatro pontos específicos na órbita da Terra.</p>\n\n<p>É preciso entender que o Equador celeste é uma linha imaginária projetada no céu que corresponde à Linha do Equador da Terra, que divide o planeta em dois hemisférios, o Norte e o Sul.</p>\n\n<p>Para visualizar mentalmente, é preciso imaginar que a Terra está no centro de tudo. O Equador terrestre se prolonga verticalmente, em direção ao céu, formando o Equador celeste.</p>\n\n<blockquote>\n<p>“Em seu movimento anual, chamado de eclíptica [trajetória aparente do Sol no céu], o Sol cruza o Equador celeste duas vezes no ano. Esses pontos exatos são chamados de equinócios. Quando o Sol está em seu ponto mais distante do Equador celeste, o que também acontece duas vezes no ano, ocorrem os solstícios.”</p>\n</blockquote>\n\nRelação entre inclinação e temperatura\n\n<p>Josina descreve que a Terra gira em torno do Sol e tem inclinação de 23,5° em seu eixo de rotação, ou seja, uma inclinação em relação à perpendicular ao plano de órbita.</p>\n\n<p>“É essa inclinação do eixo da Terra que faz com que a incidência dos raios solares seja diferente ao longo do ano. O dia em que o Hemisfério Sul está mais voltado para o sol é o dia do solstício de verão”, explica</p>\n\n<p>Segundo a meteorologista, no outono e na primavera, os raios incidem de forma praticamente igual na Terra inteira. Quanto mais longe uma localidade fica do Equador terrestre, maior é a diferença sentida entre as estações do ano.</p>\n\n<p>No Hemisfério Sul, o solstício de verão ocorre em dezembro. No Norte, em junho.</p>\n\n<p>Já os equinócios são quando os raios solares incidem perpendicularmente sobre a Linha do Equador. O equinócio de março marca o início do outono no Hemisfério Sul e da primavera no Hemisfério Norte.</p>\n\n<p>O equinócio de setembro indica o começo da primavera no Hemisfério Sul e do outono no Hemisfério Norte.</p>\n\nDias e noites\n\n<p>A partir do solstício, momento em que o hemisfério fica mais exposto à luz solar, ele vai passando a ter dias cada vez mais curtos e noites mais longas, até que, nos equinócios, haja duração mais ou menos igual entre dia e noite.<br>\n<br>\nA astrônoma explica também que a incidência do sol mais diretamente sobre um hemisfério no verão é a explicação para temperaturas mais altas na estação.<br>\n<br>\nO início do verão, acrescenta, é uma data determinada astronomicamente.</p>\n\n<!-- scald=483211:cheio_8colunas -->\n            \n        \n    <!-- END scald=483211 -->\n<strong>Arte/EBC</strong><!--END copyright=483211-->\n\n<blockquote>\n<p>“Posso dizer daqui a 10 anos, 100 anos, 200 anos, exatamente quando vai ser o solstício de verão, porque isso só depende da posição da Terra e do sol. A gente tem como calcular isso com muita antecedência”, afirma.</p>\n</blockquote>",
+   "imagem": "dados/imagens/entenda-o-solsticio-de-verao-fenomeno-que-marca-o-inicio-da-estacao.jpg",
+   "autor": "Bruno de Freitas Moura - Repórter da Agência Brasil",
+   "data_iso": "2026-12-21T09:07:00-03:00",
+   "editoria": "Meio Ambiente",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/entenda-o-solsticio-de-verao-fenomeno-que-marca-o-inicio-da-estacao",
+   "tags": [
+    "verão",
+    "chegada",
+    "solstício",
+    "Entenda"
+   ]
+  },
+  {
+   "id": "sao-paulo-suspende-rodizio-de-veiculos-partir-desta-segunda",
+   "titulo": "São Paulo suspende rodízio de veículos a partir desta segunda",
+   "resumo": "A partir desta segunda-feira (21), a prefeitura de São Paulo inicia a suspensão do Rodízio Municipal de Veículos para os automóveis considerados leves. Segundo a Companhia de Engenharia de Tráfego (CET), a restrição se estende até 8 de...",
+   "corpo_html": "<p>A partir desta segunda-feira (21), a prefeitura de São Paulo inicia a suspensão do Rodízio Municipal de Veículos para os automóveis considerados leves. Segundo a Companhia de Engenharia de Tráfego (CET), a restrição se estende até 8 de janeiro de 2027.</p>\n\n<p>O rodízio permanece valendo normalmente para veículos pesados, respeitando as restrições da Zona de Máxima Restrição à Circulação de Caminhões (ZMRC) e da Zona de Máxima Restrição ao Fretamento (ZMRF).</p>\n\n<p>No período de rodízio, os veículos não podem circular no Anel Viário da cidade, das 7h às 10h e das 17h às 20h. O Anel Viário inclui as marginais Tietê e Pinheiros; as avenidas dos Bandeirantes, Afonso D’Escragnolle Taunay, Tancredo Neves, Professor Luiz Inácio de Anhaia Melo e Salim Farah Maluf; o Complexo Viário Maria Maluf; e o Viaduto Grande São Paulo.</p>\n\n<p>O Código de Trânsito Brasileiro estabelece infração média para motoristas que transitam em locais e horários não permitidos pela regulamentação. O descumprimento do código resulta em multa de R$ 130,16 e acréscimo de quatro pontos no prontuário do motorista.</p>",
+   "imagem": "dados/imagens/sao-paulo-suspende-rodizio-de-veiculos-partir-desta-segunda.jpg",
+   "autor": "Agência Brasil",
+   "data_iso": "2026-12-21T08:33:00-03:00",
+   "editoria": "Geral",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/sao-paulo-suspende-rodizio-de-veiculos-partir-desta-segunda",
+   "tags": [
+    "São Paulo",
+    "Rodízio",
+    "Veículos"
+   ]
+  },
+  {
+   "id": "carro-de-prefeita-de-aracaju-e-alvo-de-tiros",
+   "titulo": "Carro de prefeita de Aracaju é alvo de tiros",
+   "resumo": "O carro que conduzia a prefeita de Aracaju, Emília Corrêa, foi atingido por tiros na noite desse domingo (20), quando ela passava pelo bairro Siqueira Campos, na capital sergipana, segundo informações da prefeitura. Ela não ficou ferida e...",
+   "corpo_html": "<p>O carro que conduzia a prefeita de Aracaju, Emília Corrêa, foi atingido por tiros na noite desse domingo (20), quando ela passava pelo bairro Siqueira Campos, na capital sergipana, segundo informações da prefeitura. Ela não ficou ferida e passa bem.</p>\n\n<p><strong>O incidente ocorreu quando Emília retornava de um compromisso institucional, o desfile A Luz do Natal, no bairro América. </strong></p>\n\n<p><strong>De acordo com a prefeitura, a ocorrência foi comunicada às autoridades policiais, que investigarão o fato</strong>. A prefeitura informou ainda que acompanhará os desdobramentos.</p>",
+   "imagem": "dados/imagens/carro-de-prefeita-de-aracaju-e-alvo-de-tiros.jpg",
+   "autor": "Agência Brasil",
+   "data_iso": "2026-12-21T08:12:00-03:00",
+   "editoria": "Geral",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/carro-de-prefeita-de-aracaju-e-alvo-de-tiros",
+   "tags": [
+    "Prefeita",
+    "Aracaju",
+    "Carro",
+    "Tiros"
+   ]
+  },
+  {
+   "id": "verao-sob-o-efeito-do-el-nino-tera-calor-excessivo-e-chuvas-extremas",
+   "titulo": "Verão sob efeito do El Niño terá calor excessivo e chuvas extremas",
+   "resumo": "A mudança da primavera para a estação mais quente do ano, o verão, é marcada pelo solstício, caracterizado pela maior proximidade do planeta em relação ao Sol, com dias mais longos, quentes e maiores volumes de chuva. Nesta temporada, que...",
+   "corpo_html": "<p>A mudança da primavera para a estação mais quente do ano, o verão, é marcada pelo solstício, caracterizado pela maior proximidade do planeta em relação ao Sol, com dias mais longos, quentes e maiores volumes de chuva.</p>\n\n<p><strong>Nesta temporada, que vai até o dia 20 de março de 2027, a atuação de um Super El Niño deve intensificar o calor no centro-norte do país e as chuvas no centro-sul.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/sp-tera-verao-mais-quente-e-chuvoso-que-media-historica\" target=\"_blank\" rel=\"noopener nofollow\">SP terá verão mais quente e chuvoso que a média histórica.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/sao-paulo-tem-mais-de-21-mil-pessoas-desalojadas-pelas-chuvas\" target=\"_blank\" rel=\"noopener nofollow\">São Paulo tem mais de 2,1 mil pessoas desalojadas pelas chuvas.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/estudo-ve-impactos-do-el-nino-em-sistemas-eletricos-da-america-latina\" target=\"_blank\" rel=\"noopener nofollow\">Estudo vê impactos do El Niño em sistemas elétricos da América Latina.</a></li></ul>O fenômeno se caracteriza pelo aquecimento das águas superficiais do Oceano Pacífico e provoca alteração na circulação atmosférica, tornando os volumes de chuva irregulares.</p>\n\n<p><strong>Segundo Melquizedek Duarte, do Instututo Nacional de Meteorologia (Inmet), apesar o El Niño começar a entrar em declínio em janeiro de 2027, os efeitos devem ser sentidos até maio de 2027.</strong></p>\n\n<blockquote>\n<p>“A gente deve ter temperaturas bem acima da média, especialmente nas regiões Norte e Nordeste, onde podem ficar entre 1,5°C até 2°C acima. As temperaturas elevadas também serão sentidas no Centro-Oeste e Sudeste”, diz.</p>\n</blockquote>\n\n<p><strong>De acordo com Duarte, nas regiões Norte e Nordeste, haverá menos chuvas do que normalmente ocorrem durante o verão, o que é uma característico de anos em que o El Niño atua.</strong></p>\n\n<p>“O fenômeno causa diminuição das precipitações nas regiões Norte e Nordeste - o modelo já indica isso - e chuva um pouco mais elevada nas regiões Sul, Centro-Oeste e Sudeste, com condição para irregularidades, especialmente em São Paulo, no Rio de Janeiro e Espírito Santo”.</p>\n\n<p>O meteorologista Humberto Barbosa, professor da Universidade Federal de Alagoas e coordenador do Laboratório de Análise e Processamento de Imagens de Satélites, explica que, nesta época do ano, o normal seria esperar grandes chuvas, principalmente no extremo norte da Amazônia. Porém, duas forças estão influenciando diretamente um cenário de maior seca no Norte do país.</p>\n\n<blockquote>\n<p>“Além do El Niño, há um aquecimento também no Atlântico Norte. São duas circulações atmosféricas operando juntas: a de Walker, ligada ao El Niño, e a de Hadley, ligada ao Atlântico Norte. Elas estão convergindo exatamente sobre o extremo norte da Amazônia e formando uma barreira dupla que esquenta o ar, aumenta a demanda evaporativa e deixa a região ainda mais seca\", explica Humberto.</p>\n</blockquote>\n\nInício da estação\n\n<p><strong>Na primeira semana de verão, entre 21 e 26 de dezembro, as condições devem permanecer semelhantes à previsão do fim de semana, com aviso de grande perigo para onda de calor no interior do Nordeste e no leste da Região Norte.</strong></p>\n\n<blockquote>\n<p>“A gente vai continuar observando dias quentes, com pouca chuva, especialmente na região central do Brasil, entre a Região Nordeste e uma parte do Centro-Oeste, pegando o oeste da Bahia e o leste do Tocantins, onde as temperaturas devem estar mais altas”, diz Duarte.</p>\n</blockquote>\n\n<p><strong>No oeste da Região Norte ainda deve chover, especialmente no Amazonas e no Acre.</strong> No Sul, os volumes de chuva exigem atenção, especialmente nos estados do Rio Grande do Sul e de Santa Catarina, mas o Paraná também deve receber volume aumentado de precipitação, diz o meteorologista.</p>\n\n<p>“O Sul e o Sudeste são as regiões um pouco mais críticas do ponto de vista de volume de precipitação”, conclui Duarte.</p>\n\n<p><em>*Colaborou Rafael Cardoso, do Rio de Janeiro </em></p>",
+   "imagem": "dados/imagens/verao-sob-o-efeito-do-el-nino-tera-calor-excessivo-e-chuvas-extremas.jpg",
+   "autor": "Fabíola Sinimbú - Repórter da Agência Brasil*",
+   "data_iso": "2026-12-21T08:02:00-03:00",
+   "editoria": "Meio Ambiente",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/verao-sob-o-efeito-do-el-nino-tera-calor-excessivo-e-chuvas-extremas",
+   "tags": [
+    "verão",
+    "El Niño",
+    "calor",
+    "chuvas"
+   ]
+  },
+  {
+   "id": "pocas-de-garimpo-contaminadas-por-cianeto-ameacam-indigenas-na-amazonia",
+   "titulo": "Poças de garimpo contaminadas por cianeto ameaçam indígenas na Amazônia",
+   "resumo": "Altamente letal para seres humanos e animais, o cianeto utilizado na mineração ilegal de ouro na Amazônia desponta como um novo desafio na Terra Indígena (TI) Raposa Serra do Sol, em Roraima. O território tem sido invadido por garimpeiros...",
+   "corpo_html": "<p>Altamente letal para seres humanos e animais, o cianeto utilizado na mineração ilegal de ouro na Amazônia desponta como um novo desafio na Terra Indígena (TI) Raposa Serra do Sol, em Roraima. O território tem sido invadido por garimpeiros ilegais que usam a substância e deixam ‘piscinas’ de água contaminada pelo elemento tóxico.</p>\n\n<p>Em julho, a <a href=\"https://www.gov.br/pf/pt-br/assuntos/noticias/2026/07/pf-prende-dois-homens-e-apreende-375-kg-de-composto-a-base-de-cianeto-em-roraima\" target=\"_blank\" rel=\"noopener nofollow\">Polícia Federal (PF) prendeu, em flagrante</a>, dois homens e apreendeu aproximadamente 375 quilos de “composto químico com características compatíveis com cianeto”, além de 1.250 quilos de carvão ativado, “materiais utilizados no processo de beneficiamento de ouro”. Segundo a PF, as apreensões estão ligadas ao garimpo na TI.</p>\n\n<p>Em julho de 2025, a PF fechou um laboratório clandestino, em Boa Vista, onde foram localizadas pedras para moagem em busca de ouro e áreas de águas contaminadas com cianeto. Essas pedras, <a href=\"https://g1.globo.com/rr/roraima/noticia/2025/07/24/pf-fecha-laboratorio-clandestino-que-usava-substancias-quimicas-para-tratar-ouro-extraido-de-terra-indigena.ghtml\" target=\"_blank\" rel=\"noopener nofollow\">segundo reportagens</a>, estariam vindo da <a href=\"https://brasil.mongabay.com/2026/03/seca-e-descaso-no-norte-brasileiro-so-metade-das-aldeias-indigenas-tem-agua-boa-para-beber/\" target=\"_blank\" rel=\"noopener nofollow\">Raposa Serra do Sol</a> para que o processo de lavagem e separação do ouro fosse realizado na capital.</p>\n\n<p>Tradicionalmente, para a extração do ouro, garimpeiros usam mercúrio, substância tóxica cujo comércio é ilegal no Brasil. Com a intensificação das operações de fiscalização ambiental, a disponibilidade de mercúrio no mercado informal caiu drasticamente, segundo o Ibama.</p>\n\n<p>Como não há empresas habilitadas para comercializá-lo legalmente no país, o produto encareceu significativamente no mercado paralelo, no qual uma garrafa de 1,5 litro chega a custar R$ 30 mil, segundo fontes acadêmicas e da sociedade civil que pediram anonimato por razões de segurança. O cianeto, assim, passou a ser usado nos garimpos como alternativa mais barata para separar o ouro do restante do material.</p>\n\n\t\t\t\n\t\t\t\t\n\t\t\t\n\t\tPoças de garimpo a céu aberto na Terra Indígena Raposa Serra do Sol (RR)\n\n<p>O comércio de cianeto é controlado pelo Exército Brasileiro e autorizado para fins industriais, o que acaba criando brechas para desvios na cadeia produtiva. Além da maior facilidade de acesso, a substância garante aos criminosos um salto de eficiência: o método com cianeto pode alcançar índices de recuperação de ouro superiores a 90%, em contraste com a taxa de 30% a 50% obtida com o uso de mercúrio, segundo o Ibama.</p>\n\n<p>Embora seja economicamente viável para as redes criminosas, a substância é nociva à saúde humana e ao meio ambiente. Sem os devidos controles técnicos exigidos na indústria, o cianeto é letal no curtíssimo prazo, capaz de matar humanos e animais por asfixia celular em poucos minutos, de acordo com o Centro de Estudos da Saúde do Trabalhador e Ecologia Humana (Cesteh), da Fiocruz.</p>\n\n<p>O mercúrio, por sua vez,atua a longo prazo, pois não se degrada na natureza e <a href=\"https://brasil.mongabay.com/2026/08/peixe-com-mercurio-faz-familias-ribeirinhas-da-amazonia-mudarem-refeicoes/\" target=\"_blank\" rel=\"noopener nofollow\">sofre bioacumulação ao longo da cadeia alimentar</a>. A Fiocruz explica que a intoxicação por cianeto ocorre, principalmente, pela ingestão de água e alimentos de áreas afetadas, ou pelo contato direto da pele com a lama e sedimentos, uma vulnerabilidade que aumenta caso o indivíduo possua lesões cutâneas. No organismo, a absorção da substância é extremamente rápida: a dose letal para adultos é estimada em cerca de 1,5 miligrama por quilo de peso corporal.</p>\n\n<p>A Fiocruz esclarece que, dependendo do pH do corpo d’água, o cianeto se transforma em ácido cianídrico, que é volátil e significativamente mais tóxico. “Por apresentar baixo peso molecular e estar em sua forma não ionizada, essa molécula atravessa rapidamente as membranas biológicas por difusão passiva, resultando em uma absorção extremamente rápida”, informou o Cesteh em nota enviada à Mongabay.</p>\n\n<p>Para os quadros de intoxicação aguda, a intervenção rápida é imprescindível, alerta o órgão, enquanto os quadros de exposição crônica (várias exposições por concentrações baixas) demandam afastamento e manejo de suporte a longo prazo.</p>\n\n\t\t\t\n\t\t\t\t\n\t\t\t\n\t\tMotos apreendidas em operação federal contra o garimpo ilegal em Roraima\n\n<strong>Novos desafios</strong>\n\n<p>A situação chamou a atenção do Ministério Público Federal (MPF), que recomendou a <a href=\"https://www.mpf.mp.br/o-mpf/unidades/pr-rr/noticias/mpf-recomenda-acordo-internacional-e-remediacao-urgente-de-areas-contaminadas-por-cianeto-na-terra-indigena-raposa-serra-do-sol-em-roraima\" target=\"_blank\" rel=\"noopener nofollow\">recuperação ambiental</a> de diversas áreas semelhantes a poças a céu aberto contaminadas  por cianeto na TI Raposa Serra do Sol. O MPF exigiu também o diagnóstico da contaminação, por meio da coleta de amostras de solo, água e sedimentos, para análise laboratorial e para o dimensionamento das ações de remediação, além de um plano de ação. “O Ibama apresentou um plano que está sendo analisado”, afirmou o procurador da República Alisson Marugal à Mongabay.</p>\n\n<p>Marugal classificou a situação como “muito preocupante”. Segundo ele, operações detectaram 12 pontos de contaminação por cianeto na terra indígena em Roraima.</p>\n\n<p>A presença de cianeto em um garimpo ilegal, segundo o Ibama, “não demonstra, por si só, que o produto tenha sido contrabandeado”. Mas há procedimentos que podem determinar  sua origem, incluindo a identificação da substância e de sua concentração por meio de perícia, além do rastreio do fabricante ou importador, do lote, da embalagem, das notas fiscais, das autorizações, dos registros de aquisição, dos transportadores, dos destinatários e de eventuais intermediários.</p>\n\n<p>Como existe uma cadeia legal de circulação do cianeto no país, sujeita à supervisão de resoluções ambientais e de órgãos fiscalizadores, o Ibama ressalta que somente após esse levantamento é possível concluir se houve contrabando, roubo, fraude ou desvio de vendas legalizadas no Brasil. No entanto, o órgão informou que “a sua destinação à mineração ilegal, sem título minerário e sem licenciamento ambiental, permanece ilícita e pode gerar responsabilização administrativa, civil e penal”.</p>\n\n<p>O Ibama informou, ainda, que não há estimativa para a solução da contaminação na TI Raposa Serra do Sol. Com a segunda maior população indígena do Brasil e homologado em 2005, o território abriga cerca de 26,3 mil habitantes das etnias Macuxi, Taurepang, Patamona, Ingarikó e Wapichana. É também uma das terras indígenas mais extensas do país, com 1,74 milhão de hectares, <a href=\"https://terrasindigenas.org.br/pt-br/terras-indigenas/3835\" target=\"_blank\" rel=\"noopener nofollow\">abrangendo três municípios de Roraima</a> em uma faixa de fronteira do Brasil com a Guiana e a Venezuela.</p>\n\n<p>As comunidades Napoleão, Raposa I e Parnasio, no município de Normandia (RR), são consideradas as mais afetadas pela contaminação por cianeto no garimpo.</p>\n\n\t\t\t\n\t\t\t\t\n\t\t\t\n\t\tO presidente Lula ao lado de representantes indígenas na TI Raposa Serra do Sol, em 2023\n\n<p>Atualmente, parte do território é alvo de investimentos de empresários não indígenas, segundo fontes que pediram anonimato por questões de segurança. Os empresários, segundo as fontes, vêm cooptando e treinando um pequeno grupo de indígenas favorável ao garimpo para atuar em condições precárias e em situação de desvantagem econômica. A atividade ocorre principalmente na região de serras, onde a paisagem vem sendo modificada pela degradação ambiental.</p>\n\n<p>Segundo as mesmas fontes, há <a href=\"https://brasil.mongabay.com/2026/05/crime-organizado-ja-afeta-32-de-areas-indigenas-da-amazonia-diz-estudo/\" target=\"_blank\" rel=\"noopener nofollow\">participação de facções criminosas</a> nesses negócios que, além de causarem altos impactos ambientais e de saúde pública, violam direitos humanos, com a ocorrência de trabalho infantil e de condições análogas à escravidão, bem como aliciamento para exploração sexual e conflitos entre as comunidades. “No município de Uiramutã (RR), essas redes têm impulsionado o tráfico de combustível, armas e drogas. Os problemas são observados a olho nu no cotidiano”, disseram.</p>\n\n<p>As fontes também denunciaram que há crianças indígenas nas atividades de moagem de pedras para a extração de ouro, obtidas no garimpo a partir de explosões. Em setembro de 2025, os problemas já vinham sendo relatados <a href=\"https://g1.globo.com/rr/roraima/noticia/2025/09/14/garimpeiros-usam-explosivos-e-aliciam-jovens-em-terra-indigena-de-roraima-denunciam-moradores.ghtml\" target=\"_blank\" rel=\"noopener nofollow\">em reportagens</a> e, em dezembro, estimativas divulgadas indicavam a presença de cerca de 500 invasores no território, segundo o Conselho Indígena de Roraima (CIR).</p>\n\n<p>O garimpo vem se <a href=\"https://brasil.mongabay.com/2023/02/joenia-wapichana-eu-quero-ver-a-terra-indigena-yanomami-e-raposa-serra-do-sol-livres-de-invasoes/\" target=\"_blank\" rel=\"noopener nofollow\">estabelecendo gradativamente na TI Raposa Serra do Sol</a> desde 2022, quando começou a migração de <a href=\"https://brasil.mongabay.com/2025/04/jovens-yanomami-recorrem-a-drones-para-vigiar-seu-territorio-amazonico/\" target=\"_blank\" rel=\"noopener nofollow\">invasores da Terra Indígena Yanomami</a>, o maior e mais populoso território indígena do Brasil. Cerca de 20 mil garimpeiros invadiram o território Yanomami ao longo da gestão do <a href=\"https://brasil.mongabay.com/2022/04/garimpo-cresce-quase-500-em-terras-indigenas-e-triplica-em-unidades-de-conservacao-em-dez-anos/\" target=\"_blank\" rel=\"noopener nofollow\">ex-presidente Jair Bolsonaro (2019-2022)</a>, que defendia publicamente a abertura desses territórios à mineração — o que gerou <a href=\"https://brasil.mongabay.com/2022/04/garimpo-leva-violencia-sexual-aliciamento-crime-organizado-e-doencas-as-terras-yanomami/\" target=\"_blank\" rel=\"noopener nofollow\">uma crise ecológica e humanitária.</a></p>\n\n<p>Com mais de <a href=\"https://www.gov.br/casacivil/pt-br/assuntos/noticias/2026/junho/governo-do-brasil-asfixia-logistica-do-garimpo-e-reduz-novas-areas-em-99-na-ti-yanomami\" target=\"_blank\" rel=\"noopener nofollow\">10 mil operações de fiscalização</a> realizadas pelo governo federal desde março de 2024, milhares <a href=\"https://news.mongabay.com/2025/01/yanomami-sees-success-two-years-into-amazon-miner-evictions-but-fears-remain/\" target=\"_blank\" rel=\"noopener nofollow\">garimpeiros foram expulsos da TI Yanomami</a> e migraram para áreas menos vigiadas em Roraima e na Guiana, que, além da proximidade e da <a href=\"https://brasil.mongabay.com/2025/06/garimpos-na-amazonia-estimulam-trafico-sexual-na-fronteira-com-a-guiana/\" target=\"_blank\" rel=\"noopener nofollow\">facilidade de acesso às suas áreas de fronteira</a> com o estado, têm o garimpo como atividade autorizada.</p>\n\n<strong>Indígenas contra o garimpo</strong>\n\n<p>Embora indígenas tenham se envolvido com o garimpo na TI Raposa Serra do Sol, “99% dos indígenas são contra”, disse Amarildo Macuxi, coordenador-geral do CIR, à Mongabay.</p>\n\n<p>O líder indígena argumenta que a minoria envolvida nessa atividade não representa as etnias do território, no qual existe o <a href=\"https://amazoniareal.com.br/especiais/os-protetores-ancestrais/\" target=\"_blank\" rel=\"noopener nofollow\">Grupo de Proteção e Vigilância contra o Garimpo (Gpviti).</a></p>\n\n<p>Amarildo alerta que, enquanto lobistas defendem <a href=\"https://brasil.mongabay.com/2025/11/febre-por-minerais-brasileiros-abre-porteira-para-avanco-de-exploracao-em-terras-indigenas/\" target=\"_blank\" rel=\"noopener nofollow\">projetos de exploração mineral</a> e outras atividades poluidoras em terras indígenas, poças contaminadas com cianeto vêm transbordando em dias de chuva, alcançando rios e igarapés. Cavalos, bois e outros animais já morreram ao beberem água em mananciais desse território, onde o medo já afeta os modos de vida tradicionais. A pesca e a caça estão suspensas devido ao temor de contaminação;poços artesianos são usados, mas os indígenas temem que o lençol freático seja inevitavelmente afetado se o garimpo não for contido.</p>\n\n<p>“Famílias inteiras têm relatado coceira na pele”, disse Amarildo. O CIR já acionou órgãos de saúde para que promovam exames para verificar a situação atual das comunidades afetadas pelo uso de cianeto e mercúrio; até a data desta entrevista, no entanto, não houve retorno.</p>\n\n<p>“É preciso um plano permanente para acabar com o garimpo. A maioria das comunidades não depende dessa atividade. Existem outras alternativas economicamente viáveis. O CIR, por exemplo, tem apoiado a agricultura, além de produção de artesanato e iniciativas culturais”, completou o coordenador.</p>",
+   "imagem": "dados/imagens/pocas-de-garimpo-contaminadas-por-cianeto-ameacam-indigenas-na-amazonia.jpg",
+   "autor": "Elizabeth Oliveira",
+   "data_iso": "2026-12-21T11:00:00+00:00",
+   "editoria": "Geral",
+   "fonte": "Agência Pública",
+   "fonte_url": "https://apublica.org/2026/12/pocas-de-garimpo-contaminadas-por-cianeto-ameacam-indigenas-na-amazonia/",
+   "tags": [
+    "Português",
+    "Amazônia",
+    "garimpo",
+    "meio ambiente",
+    "povos indígenas",
+    "saúde"
+   ]
+  },
+  {
+   "id": "antes-de-ser-reduto-asiatico-bairro-da-liberdade-guarda-historia-de-resistencia-do-povo-ne",
+   "titulo": "Antes de ser reduto asiático, bairro da Liberdade guarda história de resistência do povo negro",
+   "resumo": "O Radinho BdF dessa semana vai de metrô até o tradicional bairro da Liberdade, no centro de São Paulo, principal reduto da cultura japonesa e asiática na cidade. A apresentadora Camila Salmazo pegou o trem junto com a turma da imprensa...",
+   "corpo_html": "O Radinho BdF dessa semana vai de metrô até o tradicional bairro da Liberdade, no centro de São Paulo, principal reduto da cultura japonesa e asiática na cidade. A apresentadora Camila Salmazo pegou o trem junto com a turma da imprensa jovem da Escola Municipal de Ensino Fundamental Paulo Duarte, na zona leste da capital […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/21/antes-de-ser-reduto-asiatico-bairro-da-liberdade-guarda-historia-de-resistencia-do-povo-negro/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Maria Teresa Cruz",
+   "data_iso": "2026-12-21T11:00:00+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/21/antes-de-ser-reduto-asiatico-bairro-da-liberdade-guarda-historia-de-resistencia-do-povo-negro/",
+   "tags": [
+    "Rádio Brasil de Fato",
+    "Ancestralidade",
+    "bairro da Liberdade",
+    "bairro negro",
+    "Capela dos Aflitos",
+    "Chaguinhas"
+   ]
+  },
+  {
+   "id": "sp-tera-verao-mais-quente-e-chuvoso-que-media-historica",
+   "titulo": "SP terá verão mais quente e chuvoso que a média histórica",
+   "resumo": "O verão 2026/2027, que começa nesta segunda-feira (21) em todo o hemisfério sul, trará para São Paulo uma estação mais quente e com chuvas intensas do que a média histórica do estado. A previsão foi divulgada na noite desse domingo (20)...",
+   "corpo_html": "<p>O verão 2026/2027, que começa nesta segunda-feira (21) em todo o hemisfério sul, trará para São Paulo uma estação mais quente e com chuvas intensas do que a média histórica do estado. A previsão foi divulgada na noite desse domingo (20) pela Defesa Civil Estadual.</p>\n\n<p><strong>De acordo com o órgão, o El Niño, fenômeno climatológico cíclico provocado pelo aquecimento mais intenso das águas da parte oriental do Oceano Pacífico, poderá contribuir para temperaturas elevadas e episódios de chuva intensa em diferentes regiões do estado, nos próximos três meses</strong>.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mudancas-do-clima-casa-civil-estuda-auxilio-para-agricultura-familiar\" target=\"_blank\" rel=\"noopener nofollow\">Mudanças do Clima: Casa Civil estuda auxílio para agricultura familiar.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/china-reforcara-alertas-para-clima-extremo-em-2027\" target=\"_blank\" rel=\"noopener nofollow\">China reforçará alertas para clima extremo em 2027.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/estudo-ve-impactos-do-el-nino-em-sistemas-eletricos-da-america-latina\" target=\"_blank\" rel=\"noopener nofollow\">Estudo vê impactos do El Niño em sistemas elétricos da América Latina.</a></li></ul>Em relação à temperatura, são esperados períodos prolongados de calor intenso, noites mais abafadas e eventuais ondas de calor, especialmente no interior paulista, de acordo com a Defesa Civil.</p>\n\n<p><strong>A perspectiva é de haver pancadas de chuva de moderada a forte intensidade, devido a uma combinação do aquecimento da superfície com a elevada disponibilidade de umidade na atmosfera.</strong> Essas tempestades poderão vir acompanhadas de descargas elétricas, rajadas intensas de vento e eventual queda de granizo.</p>\n\n<p><strong>Também é esperada a formação de corredores de umidade associados à Zona de Convergência do Atlântico Sul (ZCAS), sistema meteorológico formado por um corredor de nuvens que corta o Brasil, desde o sul da região amazônica até o Oceano Atlântico</strong>, como resultado do comportamento dos ventos em altos e baixos níveis da atmosfera, com a formação de uma frente fria, de um centro de baixa pressão ou de uma área alongada de baixa pressão em superfície.</p>\n\n<p>A ZCAS pode permanecer sobre determinadas regiões por vários dias, favorecendo a continuidade das precipitações e a ocorrência de acumulados elevados, segundo a Defesa Civil.</p>\n\nRiscos\n\n<p><strong>A Defesa Civil alerta que a sucessão de episódios de chuva pode reduzir a capacidade de infiltração do solo, aumentando riscos de deslizamentos, elevação dos níveis de rios e córregos, alagamentos, enxurradas e inundações</strong>.</p>\n\n<p>Um monitoramento contínuo das condições meteorológicas e hidrológicas será feito pela Defesa Civil, por meio de radares, imagens de satélite, estações de monitoramento e modelos de previsão do tempo. A orientação é que a população acompanhe os boletins e alertas oficiais da Defesa Civil, adote medidas preventivas e evite áreas de risco durante os temporais.</p>",
+   "imagem": "dados/imagens/sp-tera-verao-mais-quente-e-chuvoso-que-media-historica.jpg",
+   "autor": "Agência Brasil",
+   "data_iso": "2026-12-21T07:22:00-03:00",
+   "editoria": "Meio Ambiente",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/sp-tera-verao-mais-quente-e-chuvoso-que-media-historica",
+   "tags": [
+    "meteorologia",
+    "previsão do tempo",
+    "São Paulo",
+    "Defesa Civil"
+   ]
+  },
+  {
+   "id": "em-reuniao-tensa-conselho-e-governo-de-pernambuco-aprovam-tarifa-de-onibus-a-r-525-para-20",
+   "titulo": "Em reunião tensa, conselho e Governo de Pernambuco aprovam tarifa de ônibus a R$ 5,25 para 2027",
+   "resumo": "As tarifas do anel A na região metropolitana do Recife custarão R$5,25 para quem faz o pagamento em espécie. O valor também é a referência para as empresas que carregam o VEM Trabalhador dos seus funcionários e para o poder público ao...",
+   "corpo_html": "As tarifas do anel A na região metropolitana do Recife custarão R$5,25 para quem faz o pagamento em espécie. O valor também é a referência para as empresas que carregam o VEM Trabalhador dos seus funcionários e para o poder público ao carregar o Passe Livre Estudantil para os alunos da rede pública. Já os […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/21/em-reuniao-tensa-conselho-e-governo-de-pernambuco-aprovam-tarifa-de-onibus-a-r-525-para-2027/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-21T09:48:00+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/21/em-reuniao-tensa-conselho-e-governo-de-pernambuco-aprovam-tarifa-de-onibus-a-r-525-para-2027/",
+   "tags": [
+    "Transporte",
+    "aumento da passagem de ônibus",
+    "crise do transporte público",
+    "imobilidade urbana",
+    "olinda",
+    "pernambuco"
+   ]
+  },
   {
    "id": "com-seu-jorge-e-pabllo-veja-lista-final-de-shows-na-posse-de-lula",
    "titulo": "Com Seu Jorge e Pabllo, veja lista final de shows na posse de Lula",
@@ -640,61 +883,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "eua-impoem-novas-sancoes-a-setores-financeiro-industrial-e-energetico-de-cuba",
-   "titulo": "EUA impõem novas sanções a setores financeiro, industrial e energético de Cuba",
-   "resumo": "O secretário de Estado dos Estados Unidos, Marco Rubio, anunciou nesta sexta-feira (18) uma nova rodada de sanções contra Cuba, direcionada a cinco pessoas e 11 entidades ligadas aos setores financeiro, industrial e energético do país. Em...",
-   "corpo_html": "O secretário de Estado dos Estados Unidos, Marco Rubio, anunciou nesta sexta-feira (18) uma nova rodada de sanções contra Cuba, direcionada a cinco pessoas e 11 entidades ligadas aos setores financeiro, industrial e energético do país. Em publicação na rede social X, Rubio acusou novamente sem provas o governo cubano de utilizar empresas estatais e […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/19/eua-impoem-novas-sancoes-a-setores-financeiro-industrial-e-energetico-de-cuba/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Renato Santana",
-   "data_iso": "2026-12-19T19:05:07+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/19/eua-impoem-novas-sancoes-a-setores-financeiro-industrial-e-energetico-de-cuba/",
-   "tags": [
-    "Internacional",
-    "comércio internacional",
-    "controle financeiro",
-    "cooperação internacional",
-    "crise cubana",
-    "crise política"
-   ]
-  },
-  {
-   "id": "putin-no-g20-qual-o-peso-da-participacao-russa-no-cenario-diplomatico-entre-moscou-e-ocide",
-   "titulo": "Putin no G20: qual o peso da participação russa no cenário diplomático entre Moscou e Ocidente?",
-   "resumo": "A participação de Vladimir Putin na cúpula do G20, realizada nos EUA, foi interpretada por Moscou como um sinal de recuperação de seu espaço diplomático internacional. Além do convite do presidente dos EUA, Donald Trump, a ausência de...",
-   "corpo_html": "A participação de Vladimir Putin na cúpula do G20, realizada nos EUA, foi interpretada por Moscou como um sinal de recuperação de seu espaço diplomático internacional. Além do convite do presidente dos EUA, Donald Trump, a ausência de menção direta à guerra na Ucrânia na declaração final do encontro foi apontada pelo Kremlin como um […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/19/putin-no-g20-qual-o-peso-da-participacao-russa-no-cenario-diplomatico-entre-moscou-e-ocidente/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Serguei Monin",
-   "data_iso": "2026-12-19T18:41:04+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/19/putin-no-g20-qual-o-peso-da-participacao-russa-no-cenario-diplomatico-entre-moscou-e-ocidente/",
-   "tags": [
-    "Internacional"
-   ]
-  },
-  {
-   "id": "lei-da-dosimetria-chega-a-107-o-numero-de-penas-recalculadas-apos-decisao-do-stf",
-   "titulo": "Lei da Dosimetria: chega a 107 o número de penas recalculadas após decisão do STF",
-   "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), alcançou neste sábado (19) a marca de 107 penas recalculadas para condenados por atos golpistas e crimes contra o Estado Democrático de Direito, relacionados à trama...",
-   "corpo_html": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), alcançou neste sábado (19) a marca de 107 penas recalculadas para condenados por atos golpistas e crimes contra o Estado Democrático de Direito, relacionados à trama golpista e aos atos de janeiro de 2023. O novo balanço inclui mais 40 decisões assinadas neste final de […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/19/lei-da-dosimetria-chega-a-107-o-numero-de-penas-recalculadas-apos-decisao-do-stf/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-19T18:32:43+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/19/lei-da-dosimetria-chega-a-107-o-numero-de-penas-recalculadas-apos-decisao-do-stf/",
-   "tags": [
-    "abolição do Estado democrático",
-    "alexandre de moraes",
-    "anderson torres",
-    "aplicação da pena",
-    "aumento máximo de pena",
-    "casos analisados pelo STF"
-   ]
-  },
-  {
    "id": "stf-condena-ex-assessor-de-moraes-11-anos-de-prisao",
    "titulo": "STF condena ex-assessor de Moraes a 11 anos de prisão",
    "resumo": "A Primeira Turma do Supremo Tribunal Federal (STF) decidiu condenar Eduardo Tagliaferro, ex-assessor do Tribunal Superior Eleitoral (TSE), a 11 anos e 4 meses de prisão, no processo que apura o vazamento de informações judiciais sigilosas....",
@@ -747,26 +935,6 @@ window.GM_DADOS = {
     "stf",
     "polícia civil",
     "Alexandre de Moraes"
-   ]
-  },
-  {
-   "id": "china-entrega-primeiro-navio-do-mundo-que-usa-vento-e-metanol-para-transportar-minerio-bra",
-   "titulo": "China entrega primeiro navio do mundo que usa vento e metanol para transportar minério brasileiro",
-   "resumo": "Nesta edição, a China reafirma a soberania e a cooperação Sul-Sul como eixos de sua inserção internacional, com a defesa de Xi Jinping no G20, a ferrovia construída pela China na Malásia e o balanço do Ano de Intercâmbio China-África....",
-   "corpo_html": "Nesta edição, a China reafirma a soberania e a cooperação Sul-Sul como eixos de sua inserção internacional, com a defesa de Xi Jinping no G20, a ferrovia construída pela China na Malásia e o balanço do Ano de Intercâmbio China-África. Geopolítica Xi pede que G20 preserve a soberania das políticas nacionais enquanto a Declaração da […]\n<p><a href=\"https://www.brasildefato.com.br/colunista/noticias-da-china/2026/12/19/china-entrega-primeiro-navio-do-mundo-que-usa-vento-e-metanol-para-transportar-minerio-brasileiro/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Notícias da China",
-   "data_iso": "2026-12-19T16:55:49+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/colunista/noticias-da-china/2026/12/19/china-entrega-primeiro-navio-do-mundo-que-usa-vento-e-metanol-para-transportar-minerio-brasileiro/",
-   "tags": [
-    "china",
-    "China e meio ambiente",
-    "China-Brasil",
-    "comércio internacional",
-    "economia global",
-    "economia verde"
    ]
   },
   {
@@ -1489,6 +1657,71 @@ window.GM_DADOS = {
    ]
   },
   {
+   "id": "1855214",
+   "titulo": "Conselho de Segurança quer mais rigor para punir assassinatos de boinas-azuis",
+   "resumo": "Órgão da ONU debateu desafios para responsabilizar autores de ataques contra forças de paz; relatório do secretário-geral aponta que desde 2013, apenas 127 pessoas foram condenadas pelas mortes de 35 soldados das Nações Unidas.&nbsp;",
+   "corpo_html": "Órgão da ONU debateu desafios para responsabilizar autores de ataques contra forças de paz; relatório do secretário-geral aponta que desde 2013, apenas 127 pessoas foram condenadas pelas mortes de 35 soldados das Nações Unidas.&nbsp;",
+   "imagem": "dados/imagens/1855214.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-18T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855214",
+   "tags": []
+  },
+  {
+   "id": "1855209",
+   "titulo": "RD Congo: Ataques em hospitais fazem ebola se espalhar ainda mais",
+   "resumo": "Atuação de grupos armados gera medo aos moradores e aos profissionais de saúde; pacientes e pessoas com suspeita de infecção fogem em busca de segurança, mas levam consigo a doença, dificultando ações de controle e rastreamento; violência...",
+   "corpo_html": "Atuação de grupos armados gera medo aos moradores e aos profissionais de saúde; pacientes e pessoas com suspeita de infecção fogem em busca de segurança, mas levam consigo a doença, dificultando ações de controle e rastreamento; violência impede congoleses de chegar a unidades de saúde.&nbsp;",
+   "imagem": "dados/imagens/1855209.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-18T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855209",
+   "tags": []
+  },
+  {
+   "id": "1855175",
+   "titulo": "Índia precisa efetivar direitos de pessoas com deficiência, diz relatora da ONU",
+   "resumo": "Recomendações da especialista independente sobre o tema incluem dados confiáveis, autonomia e independência, emprego em áreas como IA e foco em mulheres e meninas; relatora especial da ONU defende ainda o reforço de direitos do grupo.&nbsp;",
+   "corpo_html": "Recomendações da especialista independente sobre o tema incluem dados confiáveis, autonomia e independência, emprego em áreas como IA e foco em mulheres e meninas; relatora especial da ONU defende ainda o reforço de direitos do grupo.&nbsp;",
+   "imagem": "dados/imagens/1855175.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-18T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855175",
+   "tags": []
+  },
+  {
+   "id": "1855163",
+   "titulo": "ONU: Tráfico de drogas ameaça paz na África Ocidental e corrói instituições",
+   "resumo": "Enviado especial das Nações Unidas na região e no Sahel diz que com avanço, as transações deixaram de ser apenas uma questão de trânsito internacional para se tornar uma ameaça direta à estabilidade política, saúde pública e segurança...",
+   "corpo_html": "Enviado especial das Nações Unidas na região e no Sahel diz que com avanço, as transações deixaram de ser apenas uma questão de trânsito internacional para se tornar uma ameaça direta à estabilidade política, saúde pública e segurança regional.&nbsp;",
+   "imagem": "dados/imagens/1855163.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-18T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855163",
+   "tags": []
+  },
+  {
+   "id": "1855204",
+   "titulo": "Em Dia Internacional, ONU diz que migração bem gerida é força para o bem",
+   "resumo": "São 168 milhões de trabalhadores vivendo fora de seus países de origem em movimento que impulsiona desenvolvimento de diversas formas; para secretário-geral, migração traz prosperidade e faz parte de mundo interconectado; remessas impactam...",
+   "corpo_html": "São 168 milhões de trabalhadores vivendo fora de seus países de origem em movimento que impulsiona desenvolvimento de diversas formas; para secretário-geral, migração traz prosperidade e faz parte de mundo interconectado; remessas impactam 1 bilhão de pessoas.",
+   "imagem": "dados/imagens/1855204.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-18T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855204",
+   "tags": []
+  },
+  {
    "id": "procon-rj-encontra-irregularidades-na-venda-de-bacalhau",
    "titulo": "Procon-RJ encontra irregularidades na venda de bacalhau",
    "resumo": "Várias irregularidades na venda de bacalhau e de outros produtos comercializados com prazo de validade vencido foram encontradas pelo Programa de Proteção e Defesa do Consumidor (Procon-RJ) nessa quinta-feira (17), durante operação de...",
@@ -1508,24 +1741,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "pai-e-dois-filhos-morrem-em-desabamento-de-casa-em-sao-paulo",
-   "titulo": "Pai e dois filhos morrem em desabamento de casa em São Paulo",
-   "resumo": "O desabamento de uma casa na madrugada desta sexta-feira (18), na zona leste de São Paulo, matou um homem – policial militar – de 45 anos e seus dois filhos, de 3 e 5 anos. Mais duas pessoas que também moravam na residência – uma mulher de...",
-   "corpo_html": "<p>O desabamento de uma casa na madrugada desta sexta-feira (18), na zona leste de São Paulo, matou um homem – policial militar – de 45 anos e seus dois filhos, de 3 e 5 anos.</p>\n\n<p><strong>Mais duas pessoas que também moravam na residência – uma mulher de 39 anos e um adolescente de 15 – sobreviveram. Eles estão estáveis e tiveram ferimentos leves.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/casa-desaba-em-barra-do-pirai-no-rio-e-deixa-uma-pessoa-morta\" target=\"_blank\" rel=\"noopener nofollow\">Casa desaba em Barra do Piraí, no Rio, e deixa uma pessoa morta.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/sao-paulo-tem-mais-de-21-mil-pessoas-desalojadas-pelas-chuvas\" target=\"_blank\" rel=\"noopener nofollow\">São Paulo tem mais de 2,1 mil pessoas desalojadas pelas chuvas.</a></li></ul>Ambos foram retirados conscientes dos escombros e encaminhados ao pronto socorro do Hospital Santa Marcelina, no bairro de Itaquera, também na zona leste.</p>\n\n<p>A casa tinha três pavimentos. Segundo o Corpo de Bombeiros, que já encerrou o resgate, não havia outras vítimas sob os escombros.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da Agência Brasil no WhatsApp</a></p>\n\n<p><strong>Os bombeiros foram notificados do acidente por volta da 1h31 e 13 viaturas – com 40 profissionais – seguiram para os trabalho de resgate.</strong></p>\n\n<p>A Defesa Civil deu apoio aos bombeiros.</p>\n\n<p><strong>As autoridades ainda não sabem o que provocou o desabamento da casa. Uma investigação vai apontar as causas.</strong></p>",
-   "imagem": "dados/imagens/pai-e-dois-filhos-morrem-em-desabamento-de-casa-em-sao-paulo.jpg",
-   "autor": "Agência Brasil",
-   "data_iso": "2026-12-18T08:20:00-03:00",
-   "editoria": "Geral",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/pai-e-dois-filhos-morrem-em-desabamento-de-casa-em-sao-paulo",
-   "tags": [
-    "Casa",
-    "Desabamento",
-    "São Paulo",
-    "Mortes"
-   ]
-  },
-  {
    "id": "dialogos-que-marcaram-o-ano",
    "titulo": "Diálogos que marcaram o ano",
    "resumo": "“Diálogos para entender o que é real” foi o tema do Pauta Pública em 2026. Para fechar o ano, preparamos uma retrospectiva com os destaques da temporada: conversas que buscaram entender como as disputas de narrativas ganharam uma nova...",
@@ -1542,25 +1757,6 @@ window.GM_DADOS = {
     "direitos humanos",
     "Inteligência Artificial",
     "política"
-   ]
-  },
-  {
-   "id": "crea-rj-fiscaliza-preparativos-do-reveillon-na-praia-de-copacabana",
-   "titulo": "Crea-RJ fiscaliza preparativos do réveillon na Praia de Copacabana",
-   "resumo": "O Conselho Regional de Engenharia e Agronomia do Rio de Janeiro (Crea-RJ) fiscaliza a montagem da estrutura para o réveillon de 2027 na Praia de Copacabana. A ação tem caráter preventivo e de orientação, com a finalidade de identificar as...",
-   "corpo_html": "<p>O Conselho Regional de Engenharia e Agronomia do Rio de Janeiro (Crea-RJ) fiscaliza a montagem da estrutura para o réveillon de 2027 na Praia de Copacabana. A ação tem caráter preventivo e de orientação, com a finalidade de identificar as atividades em execução, checar as empresas contratadas e verificar a regularidade das atribuições técnicas por meio da exigência da Anotação de Responsabilidade Técnica (ART) e da certidão de registro. </p>\n\n<p><strong>Na área do evento, a fiscalização acompanha múltiplas modalidades da engenharia — como tratamento de água e esgoto, engenharia elétrica, civil, mecânica, sonorização e iluminação</strong>. Segundo a equipe de fiscalização do conselho, a atuação antecipada junto aos organizadores tem reduzido progressivamente o índice de irregularidades em grandes eventos da cidade, como a montagem de árvores de Natal e festivais. </p>\n\n<blockquote>\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/metro-inicia-venda-de-passaportes-para-o-reveillon-em-copacabana\" target=\"_blank\" rel=\"noopener nofollow\">Metrô inicia venda de passaportes para o réveillon em Copacabana.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/reveillon-da-paulista-tera-shows-de-joelma-alcione-pericles-e-jao\" target=\"_blank\" rel=\"noopener nofollow\">Réveillon da Paulista terá shows de Joelma, Alcione, Péricles e Jão.</a></li></ul>“Quando a gente antecipa, a gente vê a contratação, dá as orientações. E as empresas, ao longo do tempo, estão se tornando parceiras do Crea, exigindo a certidão de registro e que os profissionais habilitados apresentem suas ARTs para evitar problemas maiores e trazer segurança ao evento”, destaca o fiscal Alex José Ferreira dos Santos.</p>\n</blockquote>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da Agência Brasil no WhatsApp</a></p>\n\nInfraestrutura complexa \n\n<p> <strong>A operação de montagem do réveillon de Copacabana envolve cerca de 150 contêineres instalados na areia e mobiliza entre 700 e mil profissionais direta e indiretamente. </strong>A estrutura é dividida em três palcos principais — o Palco Rio (em frente ao Copacabana Palace), o Palco Amstel Brasilidades e o Palco Leme —, além de postos médicos e estruturas de segurança distribuídos ao longo da orla. </p>\n\n<p><strong>Para o coordenador de infraestrutura geral da SRCOM, Paulo Antônio Jannuzzi, o acompanhamento do conselho é essencial diante do volume de fornecedores e documentos envolvidos. </strong></p>\n\n<blockquote>\n<p>\"A presença do Crea é bastante importante para a gente ter esse apoio para fiscalizar a quantidade de empresas envolvidas com suas documentações referentes e pertinentes\", avaliou. </p>\n</blockquote>\n\n<p>Nesta edição, o cronograma de montagem teve início antecipado, no dia 23 de novembro, para atender também ao show de Natal programado para o dia 26 de dezembro. </p>\n\n<p><strong>Este ano, a engenharia precisou lidar ainda com desafios específicos na faixa de areia. </strong>Segundo Jannuzzi, pesquisas dos últimos anos indicam uma diminuição de cerca de 10% na faixa de areia, exigindo cuidado redobrado no posicionamento das estruturas em relação ao mar, além da atenção às variações climáticas e dias de chuva.</p>\n\nShows\n\n<p><strong>As atrações para os shows gratuitos em três palcos no réveillon da Praia de Copacabana começam, a partir das 18h do dia 31, com shows gratuitos em três palcos </strong>— com destaque para Djavan, Simone Mendes, Pedro Sampaio, Xande de Pilares com Revelação e escolas de samba,  além de 12 minutos de fogos de artifício em 19 balsas e show de drones.</p>",
-   "imagem": "dados/imagens/crea-rj-fiscaliza-preparativos-do-reveillon-na-praia-de-copacabana.jpg",
-   "autor": "Douglas Correia",
-   "data_iso": "2026-12-18T07:28:00-03:00",
-   "editoria": "Geral",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/crea-rj-fiscaliza-preparativos-do-reveillon-na-praia-de-copacabana",
-   "tags": [
-    "réveillon 2027",
-    "Copacabana",
-    "Crea",
-    "Rio de Janeiro",
-    "fiscalização"
    ]
   },
   {
@@ -1616,23 +1812,6 @@ window.GM_DADOS = {
     "10 km",
     "Vuokatti",
     "etapa"
-   ]
-  },
-  {
-   "id": "finep-premia-pesquisadores-das-empresas-e-da-academia",
-   "titulo": "Finep premia pesquisadores das empresas e da academia",
-   "resumo": "Um sistema portátil de monitoramento antidrones que utiliza inteligência artificial para detectar e classificar ameaças aéreas, criado pela Embraer, foi uma das 10 iniciativas vitoriosas no Prêmio Finep de Inovação. O reconhecimento foi...",
-   "corpo_html": "<p>Um sistema portátil de monitoramento antidrones que utiliza inteligência artificial para detectar e classificar ameaças aéreas, criado pela Embraer, foi uma das 10 iniciativas vitoriosas no Prêmio Finep de Inovação. O reconhecimento foi anunciado nesta quinta (17), em cerimônia em Brasília. </p>\n\n<p>Ao celebrar o reconhecimento, o diretor de Desenvolvimento Tecnológico da Embraer, Maurílio Albanese Novaes Júnior, disse que o resultado é fruto direto da parceria com o fomento público. No caso da Embraer, na categoria “Tecnologias de Interesse para Soberania e Defesa Nacional’ . </p>\n\n<!-- scald=483353:medio_4colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483353 -->\n<!--copyright=483353-->Maurílio Albanese destaca que prêmio é resultado de parceria com o fomento público - <strong>Rafa Neddermeyer/Agência Brasil</strong><!--END copyright=483353-->\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/premio-jovem-cientista-mulheres-vencem-nas-tres-categorias\" target=\"_blank\" rel=\"noopener nofollow\">Prêmio Jovem Cientista: mulheres vencem nas três categorias.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/venda-exclusiva-para-o-premio-de-r-1-bi-da-mega-da-virada-comeca-hoje\" target=\"_blank\" rel=\"noopener nofollow\">Venda exclusiva para o prêmio de R$ 1 bi da Mega da Virada começa hoje.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mulher-preta-e-a-que-mais-faz-trabalho-domestico-nao-remunerado\" target=\"_blank\" rel=\"noopener nofollow\">Mulher preta é a que mais faz trabalho doméstico não remunerado.</a></li></ul>\"Para essa tecnologia, nós não podemos depender de outros países. Essa tecnologia tem que ser 100% nacional”, ressaltou o diretor.</p>\n\nCriação de soluções\n\n<p>Na cerimônia, a ministra de Ciência e Tecnologia, Luciana Santos, destacou que a premiação contemplou iniciativas de alto impacto em áreas estratégicas para o país.</p>\n\n<blockquote>\n<p>\"Vocês nos mostram que a inovação brasileira tem força, tem qualidade e tem um enorme potencial de crescimento, com sua capacidade de imaginar soluções e transformar conhecimento em resultados\", afirmou..</p>\n</blockquote>\n\n<p>Luciana Santos acrescentou que a produção acadêmica do país, hoje a 13ª maior do mundo, tem se convertido em resultados práticos e em competitividade industrial.</p>\n\n<p>\"O nosso grande desafio é fazer com que essa capacidade se traduza cada vez mais em competitividade, desenvolvimento e soluções para o dia a dia do nosso povo brasileiro, ou seja, tirar a pesquisa e o desenvolvimento do papel\", disse.</p>\n\n<p>A ministra defendeu o papel do Estado como parceiro estratégico no compartilhamento de riscos \"Colocando a ciência, tecnologia e inovação no centro do nosso desenvolvimento, reconstruímos as capacidades do Ministério, ampliamos o diálogo e recolocamos a ciência a serviço do nosso país e da nossa gente\".</p>\n\nVitrine da criatividade\n\n<p>Para o presidente da Finep, Luiz Antonio Elias, o prêmio reforça o papel da inovação brasileira diante dos grandes desafios nacionais. “É uma vitrine da criatividade, da competência técnica e da capacidade empreendedora presentes em todo o Brasil”. </p>\n\n<!-- scald=483336:cheio_8colunas -->\n            \n        \n    <!-- END scald=483336 -->\nLuiz Antonio Elias destaca que o prêmio reforça o papel da inovação brasileira diante dos grandes desafios nacionais. - <strong>Rafa Neddermeyer/Agência Brasil</strong><!--END copyright=483336-->\n\n<p>Para ele, os projetos finalistas desta edição mostram que, quando o país investe em ciência, tecnologia e inovação, há geração de soluções concretas para aumentar a competitividade e fortalecer setores estratégicos. </p>\n\nImpacto para a população\n\n<p>Outro exemplo de reconhecimento nasceu também do campo acadêmico. Um dos troféus ficou com a Universidade Federal dos Vales do Jequitinhonha e Mucuri (UFVJM), vencedora com o projeto Lamacio, um laboratório multiusuário voltado à análise de contaminantes orgânicos, inorgânicos e praguicidas. </p>\n\n<p>A estrutura leva pesquisa de ponta a uma região historicamente carente de investimentos em Minas Gerais. Para o professor titular e coordenador do laboratório, Jairo Lisboa Rodrigues, a premiação consolida o impacto regional da academia: </p>\n\n<p>\"A universidade tem um papel fundamental de, além da formação de recursos humanos, levar o desenvolvimento científico e tecnológico das regiões do território no qual ela está inserida\", destacou. </p>\n\n<p>Os 10 vencedores do Prêmio Finep podem ser vistos no <a href=\"https://www.finep.gov.br/documents/d/guest/vencedores-premio-finep-de-inovacao-2026\" target=\"_blank\" rel=\"noopener nofollow\">site da premiação</a>.</p>",
-   "imagem": "dados/imagens/finep-premia-pesquisadores-das-empresas-e-da-academia.jpg",
-   "autor": "Luiz Cláudio Ferreira - Repórter da Agência Brasil",
-   "data_iso": "2026-12-17T20:26:00-03:00",
-   "editoria": "Geral",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/finep-premia-pesquisadores-das-empresas-e-da-academia",
-   "tags": [
-    "Finep",
-    "Embraer",
-    "Inovação"
    ]
   },
   {
@@ -1765,22 +1944,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "dois-tercos-dos-residuos-plasticos-coletados-deixam-de-ser-reciclados",
-   "titulo": "Dois terços dos resíduos plásticos coletados deixam de ser reciclados",
-   "resumo": "A cada três quilos de resíduos plásticos que chegam à triagem para comercialização e reciclagem, apenas um quilo chega a ser reaproveitado. Outros dois quilos são descartados e vão parar em aterros sanitários e lixões. A constatação está...",
-   "corpo_html": "<p><strong>A cada três quilos de resíduos plásticos que chegam à triagem para comercialização e reciclagem, apenas um quilo chega a ser reaproveitado. Outros dois quilos são descartados e vão parar em aterros sanitários e lixões.</strong></p>\n\n<p>A constatação está no estudo <em>A Conta Não Fecha: um retrato dos rejeitos plásticos nas organizações brasileiras de catadores</em>, encomendado pela Associação Nacional de Catadores de Materiais Recicláveis (Ancat) com o apoio da Oceana Brasil, do WWF-Brasil e da Coalizão Vida Sem Plástico.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/catalogo-reune-informacoes-de-quase-190-mil-especies-da-biodiversidade\" target=\"_blank\" rel=\"noopener nofollow\">Catálogo reúne informações de quase 190 mil espécies da biodiversidade.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/caatinga-pampa-e-pantanal-60-da-flora-analisada-esta-sob-ameaca\" target=\"_blank\" rel=\"noopener nofollow\">Caatinga, Pampa e Pantanal: 60% da flora analisada está sob ameaça.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/pampa-agricultura-avanca-sobre-campos-nativos-usados-como-pastos\" target=\"_blank\" rel=\"noopener nofollow\">Pampa: agricultura avança sobre campos nativos usados como pastos.</a></li></ul>Segundo Rafael Eudes, integrante da Coalizão Vida Sem Plástico, o estudo mostra que é preciso pensar em soluções que vão além da capacidade de lidar com resíduos e que também é necessário pensar a geração deles.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da<strong> Agência Brasil</strong> no WhatsApp</a></p>\n\n<p>“Reduzir a geração de rejeitos plásticos exige políticas públicas integradas e o comprometimento de toda a cadeia produtiva. Fabricantes e importadores devem assumir suas responsabilidades pelo ciclo de vida dos produtos que colocam no mercado”, diz.</p>\n\n<p>Foram analisadas 50 cooperativas e associações de diferentes regiões do país, que processam cerca de 2.115 toneladas de rejeitos plásticos por mês.</p>\n\n<p>De acordo com o estudo, apesar da média nacional, há diferenças significativas entre os resultados em cada região do país. <strong>Enquanto no Centro-Oeste apenas 6% do que é coletado chega a ser comercializado para reciclagem, na Região Sul, 54% do resíduo plástico é vendido para a reciclagem.</strong></p>\n\n<p><strong>Sudeste, Nordeste e Norte têm percentuais de aproveitamento para comercialização e reciclagem de 47%, 39% e 29% respectivamente.</strong></p>\n\n<p>Na avaliação do catador de materiais recicláveis e diretor de Logística Reversa da Ancat, Anderson Nassif, para fazer a conta fechar tanto para o meio ambiente quanto para quem vive da reciclagem é preciso um esforço coletivo maior.</p>\n\n<blockquote>\n<p>“Precisamos da atenção urgente do poder público e da indústria para repensar o design dos produtos, criar políticas mais efetivas e remunerar adequadamente os serviços ambientais prestados pela nossa categoria,”, diz.</p>\n</blockquote>\n\nEntraves\n\n<p>O estudo também aponta a falta de compradores e de tecnologias de reciclagem como principal entrave para o reaproveitamento do plástico, responsáveis por 38% do descarte do plástico que não chegou à reciclagem.</p>\n\n<p><strong>A contaminação dos resíduos por restos de alimentos, produtos químicos e materiais sanitários, entre outras substâncias, respondeu por 33% dos rejeitos que foram para nos aterros e lixões.</strong></p>\n\n<p>Outros 20% são materiais que podem ser reciclados, mas o custo alto de separação, armazenamento e transporte inviabiliza a operação. São plásticos que exigem um grande volume para gerar pequenas novas porções de material reciclado, como alguns copos descartáveis, badejas de isopor e embalagens coloridas, por exemplo.</p>\n\n<p>O gerente de políticas públicas do WWF-Brasil, Michel Santos, explica que por essa razão colocar uma embalagem na coleta seletiva nem sempre significa garantir a reciclagem.</p>\n\n<blockquote>\n<p>“O destino de uma embalagem começa na prancheta de quem a projeta. Não basta olhar para o fim da cadeia. O enfrentamento à poluição plástica precisa começar antes mesmo de o produto chegar ao mercado”, diz.</p>\n</blockquote>\n\n<p>Há ainda 9% de resíduos plásticos que viram rejeitos por limitações operacionais da triagem, como condições inadequadas de infraestrutura, equipamentos e processos de trabalho.</p>\n\nSoluções\n\n<p>Além dos números, o estudo traz ainda recomendações para conter a poluição plástica e qualificar a gestão dos resíduos. Entre elas estão:  </p>\n\n<ul>\n\t<li>Redução da produção de descartáveis evitáveis,</li>\n\t<li>Ampliação dos sistemas de reuso,</li>\n\t<li>Redesenho de produtos e embalagens,</li>\n\t<li>Fortalecimento da logística reversa e da responsabilidade estendida do produtor,</li>\n\t<li>Melhoria da coleta seletiva e da educação ambiental e;</li>\n\t<li>Investimentos na infraestrutura e na remuneração das organizações de catadores.</li>\n</ul>\n\n<blockquote>\n<p>“É preciso aliar soluções e atuar assim desde a origem, repensando o que e quanto produzimos, reduzindo os descartáveis evitáveis, ampliando os sistemas de reuso e desenvolvendo produtos e embalagens compatíveis com as condições reais de recuperação dos materiais”, conclui a diretora de Estratégia e Advocacy da Oceana, Lara Iwanicki.</p>\n</blockquote>",
-   "imagem": "dados/imagens/dois-tercos-dos-residuos-plasticos-coletados-deixam-de-ser-reciclados.jpg",
-   "autor": "Fabíola Sinimbú - Repórter da Agência Brasil",
-   "data_iso": "2026-12-17T15:53:00-03:00",
-   "editoria": "Meio Ambiente",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/dois-tercos-dos-residuos-plasticos-coletados-deixam-de-ser-reciclados",
-   "tags": [
-    "plástico",
-    "reciclagem Ancat"
-   ]
-  },
-  {
    "id": "programa-caminhos-da-reportagem-vence-premio-de-tvs-latinoamericanas",
    "titulo": "Programa Caminhos da Reportagem vence prêmio de TVs latinoamericanas",
    "resumo": "O programa Caminhos da Reportagem, da TV Brasil, venceu na noite de terça-feira (15) o Prêmio TAL 2026, na categoria Conteúdo com perspectiva de Gênero e Diversidade. O programa vencedor foi A Nova Roupa do Machismo, veiculado em março de...",
@@ -1796,24 +1959,6 @@ window.GM_DADOS = {
     "EBC",
     "caminhos da reportagem",
     "violência contra a mulher"
-   ]
-  },
-  {
-   "id": "catalogo-reune-informacoes-de-quase-190-mil-especies-da-biodiversidade",
-   "titulo": "Catálogo reúne informações de quase 190 mil espécies da biodiversidade",
-   "resumo": "O Catálogo da Vida do Brasil, plataforma de busca integrada que reúne informações sobre a biodiversidade brasileira com 189.898 espécies, foi lançado nesta quinta-feira (17) no Jardim Botânico do Rio de Janeiro. Com o conceito “A vida que...",
-   "corpo_html": "<p><strong>O <a href=\"https://catalogodavidadobrasil.jbrj.gov.br/cp_catvida/\" target=\"_blank\" rel=\"noopener nofollow\">Catálogo da Vida do Brasil,</a> plataforma de busca integrada que reúne informações sobre a biodiversidade brasileira com 189.898 espécies, foi lançado nesta quinta-feira (17) no Jardim Botânico do Rio de Janeiro.</strong></p>\n\n<p>Com o conceito <strong>“A vida que nos conecta”, a iniciativa articula quatro catálogos especializados (Flora e Funga, Fauna, Fósseis e Bacteria e Archaea) em uma plataforma integrada.</strong> A proposta é organizar e ampliar o acesso a informações científicas sobre a diversidade biológica brasileira, aproximando dados, conhecimentos e instituições e contribuindo para a pesquisa, a produção de conhecimento e as ações de conservação da biodiversidade.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/caatinga-pampa-e-pantanal-60-da-flora-analisada-esta-sob-ameaca\" target=\"_blank\" rel=\"noopener nofollow\">Caatinga, Pampa e Pantanal: 60% da flora analisada está sob ameaça.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/edital-oferece-bolsas-de-ate-r-14-mil-para-pesquisadores-da-caatinga\" target=\"_blank\" rel=\"noopener nofollow\">Edital oferece bolsas de até R$ 14 mil para pesquisadores da Caatinga.</a></li></ul>Somente na Mata Atlântica, os catálogos reúnem informações sobre mais de 41 mil espécies conhecidas pela ciência, das quais 21.521 integram a base de flora e funga e 19.575, a de fauna, segundo dados de 15 de dezembro de 2026.  </p>\n\n<p><strong>A coordenadora do projeto, Rafaela Forzza, disse que “é fundamental, em um país megadiverso, que abriga grande parte da diversidade de seres vivos do planeta, ter sistemas para catalogar a sua biodiversidade, que não sejam dependentes de sistemas estrangeiros”.</strong></p>\n\n<blockquote>\n<p>“O Brasil deu um passo muito importante em desenvolver a tecnologia utilizada nos catálogos. Toda a tecnologia foi criada, pensada e desenvolvida em território nacional, em parceria com as universidades e com os institutos de pesquisa”, destaca Rafaela.</p>\n</blockquote>\n\n<p>A publicação é uma realização do Jardim Botânico do Rio de Janeiro e do Ministério do Meio Ambiente e Mudança do Clima (MMA), com apoio e financiamento da Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro (Faperj) e da Financiadora de Estudos e Projetos (Finep).</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da Agência Brasil no WhatsApp</a></p>\n\nPlataforma\n\n<p><strong>Outra iniciativa apresentada pelo MMA e pelo Jardim Botânico é a <a href=\"https://cncflora.jbrj.gov.br/\" target=\"_blank\" rel=\"noopener nofollow\">Plataforma de Inteligência, Planejamento e Ação para Conservação da Flora e Funga Brasileira (Pipa),</a> ferramenta digital de acesso público e gratuito que reúne informações sobre plantas e fungos ameaçados de extinção no país. </strong> </p>\n\n<p>A plataforma permite identificar as espécies ameaçadas em cada município, saber quais têm registros fora de áreas protegidas e ver a que pressões ambientais estão expostas. Também é possível realizar consultas por estado, bioma, unidade de conservação e terra indígena.  </p>\n\n<p><strong>O ministro do Meio Ambiente e Mudança do Clima, João Paulo Capobianco,</strong> que participou dos lançamentos, <strong>destacou que a plataforma é fundamental para a tomada de decisões em licenciamento ambiental, na definição das novas unidades de conservação e das regiões prioritárias para o restauro ambiental. </strong>“Empreendimentos, grandes programas de governo ou do setor privado, ao analisar seu risco de impacto, vão saber que medidas deverão adotar para não comprometer a permanência das espécies”, disse.</p>\n\n<p>Desenvolvida pelo Centro Nacional de Conservação da Flora (CNCFlora), a ferramenta integra informações até então dispersas em diferentes bases de dados, como avaliações de risco de extinção, listas oficiais de espécies ameaçadas, registros de herbários e mapas de uso e cobertura da terra. </p>\n\n<p> <strong>Entre as funcionalidades está o acompanhamento do histórico de uso do solo desde 1985 nas unidades de conservação e em seu entorno de 50 quilômetros, com informações sobre incêndios, degradação ambiental e fragmentação da vegetação.  </strong></p>\n\n<p>Disponível em português e inglês, a plataforma preserva a localização exata das populações de espécies ameaçadas para evitar a coleta ilegal. </p>\n\nLivro Vermelho\n\n<p>Outro lançamento foi o <a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/caatinga-pampa-e-pantanal-60-da-flora-analisada-esta-sob-ameaca\" target=\"_blank\" rel=\"noopener nofollow\"><em>Livro Vermelho da Flora do Brasil: Caatinga, Pampa e Pantanal</em></a>, que aponta que o risco de extinção ameaça seis em cada dez (59,5%) espécies, subespécies e variedades de plantas dos três biomas analisadas pelo CNCFlora e pelo Instituto de Pesquisas Jardim Botânico do Rio de Janeiro (JBRJ). Os dados consideram um universo de 1.180 plantas dos três biomas.</p>\n\n<p>O ministro do Meio Ambiente disse que o registro das espécies endêmicas desses três biomas vai possibilitar políticas de proteção porque elas são as mais suscetíveis a impactos ambientais. “Pequenas ações antrópicas (resultante da ação humana) e mudanças do clima podem eliminar essas espécies definitivamente”, afirmou Capobianco.</p>",
-   "imagem": "dados/imagens/catalogo-reune-informacoes-de-quase-190-mil-especies-da-biodiversidade.jpg",
-   "autor": "Ana Cristina Campos – Repórter da Agência Brasil",
-   "data_iso": "2026-12-17T14:59:00-03:00",
-   "editoria": "Meio Ambiente",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/catalogo-reune-informacoes-de-quase-190-mil-especies-da-biodiversidade",
-   "tags": [
-    "Catálogo da Vida do Brasil",
-    "Rio de Janeiro",
-    "biodiversidade",
-    "Jardim Botânico"
    ]
   },
   {
@@ -1873,26 +2018,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "caatinga-pampa-e-pantanal-60-da-flora-analisada-esta-sob-ameaca",
-   "titulo": "Caatinga, Pampa e Pantanal: 60% da flora analisada está sob ameaça",
-   "resumo": "O risco de extinção ameaça seis em cada dez (59,5%) espécies, subespécies e variedades de plantas da Caatinga, do Pampa e do Pantanal analisadas pelo Centro Nacional de Conservação da Flora (CNCFlora) e pelo Instituto de Pesquisas Jardim...",
-   "corpo_html": "<p><strong>O risco de extinção ameaça seis em cada dez (59,5%) espécies, subespécies e variedades de plantas da Caatinga, do Pampa e do Pantanal</strong> analisadas pelo Centro Nacional de Conservação da Flora (CNCFlora) e pelo Instituto de Pesquisas Jardim Botânico do Rio de Janeiro (JBRJ). Os dados, divulgados nesta quinta-feira (16), consideram um universo de 1.180 plantas dos três biomas.</p>\n\n<p>Os resultados estão no <em>Livro Vermelho da Flora do Brasil: Caatinga, Pampa e Pantanal, </em>apresentado no Rio de Janeiro pelas instituições responsáveis pela pesquisa, em conjunto com o Ministério do Meio Ambiente e Mudança do Clima (MMA), .</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-11/usinas-solares-avancam-sobre-vegetacao-nativa-da-caatinga\" target=\"_blank\" rel=\"noopener nofollow\">Usinas solares avançam sobre a vegetação nativa da Caatinga.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-08/pantanal-enfrentar-mudancas-climaticas-depende-de-outros-cinco-biomas\" target=\"_blank\" rel=\"noopener nofollow\">Pantanal: enfrentar mudanças climáticas depende de outros cinco biomas.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/pampa-agricultura-avanca-sobre-campos-nativos-usados-como-pastos\" target=\"_blank\" rel=\"noopener nofollow\">Pampa: agricultura avança sobre campos nativos usados como pastos.</a></li></ul>A obra reúne o trabalho de mais de 100 pesquisadores, especialistas e colaboradores de instituições nacionais e internacionais e dá continuidade aos livros vermelhos dedicados à flora brasileira (2013), às plantas raras do Cerrado (2014) e à flora endêmica do estado do Rio de Janeiro (2018).</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da Agência Brasil no WhatsApp</a></p>\n\n<p>Segundo os organizadores, <strong>a publicação permite ampliar significativamente o conhecimento sobre a flora de três biomas que, historicamente, recebem menos atenção das políticas públicas de conservação</strong>.</p>\n\n<p>Os dados permitem orientar a criação e ampliação de unidades de conservação, a recuperação de habitats e a elaboração de planos de ação para prevenir extinções.</p>\n\n<p>Com o estudo divulgado nesta quinta, o Brasil passa a ter mais de 80% da flora endêmica de cada um dos três biomas com avaliações de risco de extinção, segundo os critérios da União Internacional para a Conservação da Natureza (UICN).</p><!-- scald=457004:cheio_8colunas -->\n            \n        \n    <!-- END scald=457004 -->\nRio em Miranda, no Mato Grosso do Sul, um dos estados onde fica o Pantanal Brasileiro Foto: <strong>Rafa Neddermeyer/Agência Brasil</strong><!--END copyright=457004-->\n\nRiscos específicos\n\n<p>O bioma com o maior número absoluto de espécies, subespécies e variedades ameaçadas de extinção é a Caatinga. <strong>Das 991 plantas avaliadas, 564 (56,9%) foram classificadas em alguma categoria de ameaça</strong>.  </p>\n\n<p>O Pampa tem a maior proporção de espécies ameaçadas: 76,9% (103 plantas de um total de 134). No Pantanal, são 35 das 55 avaliadas (63,6%).  </p>\n\n<p>Segundo os pesquisadores, cada bioma tem particularidades que intensificam as ameaças:</p>\n\n<ul>\n\t<li>a Caatinga sofre processos de desertificação que agravam a degradação do solo;</li>\n\t<li>o Pampa é impactado por secas e inundações sobre os ecossistemas campestres;</li>\n\t<li>o Pantanal lida com alterações na dinâmica das águas e é mais vulnerável aos incêndios florestais.</li>\n</ul>\n\nConservação e recuperação\n\n<p>O MMA e o JBRJ apresentam também a atualização das <em>Áreas Prioritárias para a Conservação, Recuperação e Pesquisa da Flora e Funga do Brasil Ameaçadas de Extinção</em>.</p>\n\n<p>O estudo abrange os seis biomas brasileiros, com uma atualização do primeiro mapeamento nacional realizado pelo CNCFlora, em 2014. Foram incorporadas projeções climáticas, indicadores socioambientais e informações sobre a diversidade de fungos.</p>\n\n<p>Também houve identificação de potenciais refúgios climáticos, áreas que tendem a manter condições ambientais favoráveis à sobrevivência de determinadas espécies mesmo diante das mudanças projetadas para as próximas décadas.</p>\n\n<p>O mapeamento identifica ainda quais regiões de importância para a biodiversidade estão mais expostas a riscos climáticos, áreas estratégicas para a recuperação de populações de espécies ameaçadas e de seus habitats, além de territórios onde é necessário ampliar os investimentos em pesquisa e monitoramento.  </p>\n\n<p>O objetivo é usar as informações para a formação de corredores ecológicos e a escolha de áreas e espécies para a recuperação da vegetação nativa.</p>\n\n<p>Segundo o MMA, o país tem 8,3 milhões de hectares em processo de recuperação, o que representa 69% da meta de recuperar 12 milhões de hectares até 2030, estabelecida no Plano Nacional de Recuperação da Vegetação Nativa (Planaveg).</p>",
-   "imagem": "dados/imagens/caatinga-pampa-e-pantanal-60-da-flora-analisada-esta-sob-ameaca.jpg",
-   "autor": "Rafael Cardoso - Repórter da Agência Brasil",
-   "data_iso": "2026-12-17T12:41:00-03:00",
-   "editoria": "Meio Ambiente",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/caatinga-pampa-e-pantanal-60-da-flora-analisada-esta-sob-ameaca",
-   "tags": [
-    "caatinga",
-    "pantanal",
-    "Pampa",
-    "flora",
-    "biodiversidade",
-    "Ministério do Meio Ambiente e Mudança do Clima"
-   ]
-  },
-  {
    "id": "em-2027-teremos-saudades-de-pensar",
    "titulo": "Em 2027, teremos saudades de pensar?",
    "resumo": "Quer receber os textos desta coluna em primeira mão no seu e-mail? Assine a newsletter Ligando os pontos, enviada toda quinta-feira. Para receber as próximas edições, inscreva-se aqui. O ano de 2026 foi de extremos. Ano de guerras,...",
@@ -1913,6 +2038,71 @@ window.GM_DADOS = {
    ]
   },
   {
+   "id": "1855203",
+   "titulo": "Com 1 milhão de civis sob cerco no Iêmen, ONU fala em catástrofe humanitária",
+   "resumo": "População da cidade de Taiz está retida em zona de guerra e isolada de suprimentos essenciais; tráfego de caminhões caiu 80% e custo da cesta básica subiu 75%; chefe de Direitos Humanos pediu reabertura de rotas e entrada de ajuda...",
+   "corpo_html": "População da cidade de Taiz está retida em zona de guerra e isolada de suprimentos essenciais; tráfego de caminhões caiu 80% e custo da cesta básica subiu 75%; chefe de Direitos Humanos pediu reabertura de rotas e entrada de ajuda humanitária.",
+   "imagem": "dados/imagens/1855203.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-17T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855203",
+   "tags": []
+  },
+  {
+   "id": "1855200",
+   "titulo": "Brasil tem que enfrentar desigualdades estruturais para vencer pobreza, diz relatora",
+   "resumo": "Especialista em direitos humanos encerrou visita de nove dias ao país; Elena Díaz Galán lembra que mais de 52 milhões de brasileiros são pobres enquanto 9,8 milhões vivem em extrema pobreza; violência, discriminação e acesso desigual a...",
+   "corpo_html": "Especialista em direitos humanos encerrou visita de nove dias ao país; Elena Díaz Galán lembra que mais de 52 milhões de brasileiros são pobres enquanto 9,8 milhões vivem em extrema pobreza; violência, discriminação e acesso desigual a serviços agravam situação.",
+   "imagem": "dados/imagens/1855200.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-17T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855200",
+   "tags": []
+  },
+  {
+   "id": "1855196",
+   "titulo": "Pequenos agricultores, em Moçambique, já sentem efeitos de um forte El Niño",
+   "resumo": "Plantio já está sendo adiado devido à falta de chuvas; Fundo Internacional para o Desenvolvimento Agrícola, Ifad, atua no país para fortalecer a resiliência dos agricultores aos choques climáticos.",
+   "corpo_html": "Plantio já está sendo adiado devido à falta de chuvas; Fundo Internacional para o Desenvolvimento Agrícola, Ifad, atua no país para fortalecer a resiliência dos agricultores aos choques climáticos.",
+   "imagem": "dados/imagens/1855196.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-17T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855196",
+   "tags": []
+  },
+  {
+   "id": "1855198",
+   "titulo": "Deepfakes: quando provar a verdade se torna mais difícil",
+   "resumo": "Em evento da ONU, especialistas debatem como a inteligência artificial está se tornando cada vez mais sofisticada, tornando mais difícil provar o que é real.",
+   "corpo_html": "Em evento da ONU, especialistas debatem como a inteligência artificial está se tornando cada vez mais sofisticada, tornando mais difícil provar o que é real.",
+   "imagem": "dados/imagens/1855198.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-17T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855198",
+   "tags": []
+  },
+  {
+   "id": "1855191",
+   "titulo": "Convenção da Europa adota diretrizes para reduzir poluição do ar por transporte",
+   "resumo": "Reunião, em Genebra, com representantes de mais de 40 países divulgou recomendações para a região substituindo versão adotada em 2016; veículos, equipamentos de construção, aeronaves, transporte ferroviários e barcos devem melhorar níveis...",
+   "corpo_html": "Reunião, em Genebra, com representantes de mais de 40 países divulgou recomendações para a região substituindo versão adotada em 2016; veículos, equipamentos de construção, aeronaves, transporte ferroviários e barcos devem melhorar níveis de emissões na atmosfera.",
+   "imagem": "dados/imagens/1855191.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-17T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855191",
+   "tags": []
+  },
+  {
    "id": "ocupacao-luiz-gonzaga-e-aberta-ao-publico-nesta-quinta-feira-em-sp",
    "titulo": "Ocupação Luiz Gonzaga é aberta ao público nesta quinta-feira em SP",
    "resumo": "A Ocupação Luiz Gonzaga está aberta à visitação a partir desta quinta-feira (17), no Itaú Cultural, localizado na capital paulista. O público terá acesso a fotografias, documentos, discos de 78 rotações, LPs, indumentárias, registros de...",
@@ -1929,25 +2119,6 @@ window.GM_DADOS = {
     "São Paulo",
     "Artista",
     "Vida e obra"
-   ]
-  },
-  {
-   "id": "a-luta-do-cacique-raoni-por-todos-nos",
-   "titulo": "A luta do cacique Raoni por todos nós",
-   "resumo": "No último episódio da temporada de 2026, o Bom dia, fim do mundo traz uma reflexão sobre a vida de Ropni Mẽtyktire, o cacique Raoni, liderança indígena reconhecida mundialmente que faleceu na última segunda-feira (14), aos 94 anos. No...",
-   "corpo_html": "<p>No último episódio da temporada de 2026, o <strong>Bom dia, fim do mundo</strong> traz uma reflexão sobre a vida de <a href=\"https://apublica.org/2026/12/raoni-presente/\" target=\"_blank\" rel=\"noopener nofollow\">Ropni Mẽtyktire</a>, o cacique Raoni, liderança indígena reconhecida mundialmente que faleceu na última segunda-feira (14), aos 94 anos.</p>\n\n<p>No primeiro bloco recebemos Alessandra Korap Munduruku, liderança do povo Munduruku, que conseguiu abrir um espaço na agenda em meio a reuniões em Brasília para refletir sobre a importância do cacique e seu papel inspirador para o movimento indígena. Ao longo dos anos, ela e Raoni compartilharam várias lutas: contra o garimpo, o agronegócio e o modelo de desenvolvimento predatório. No segundo bloco, Isabel Seta e Ricardo Terto rememoram os principais pontos da trajetória do líder indígena, a partir de seu livro “Memórias do Cacique” (Companhia das Letras, 2025). Ouça agora.</p>\n\n<blockquote>\n<p><strong>E MAIS:</strong></p>\n\n<p>A última trombeta do ano, e que ano! E Eliane Barbosa reflete sobre os desafios econômicos para 2027.</p>\n</blockquote>\n\n<p>O Bom dia entra em (merecidas) férias até meados de fevereiro. Agradecemos imensamente a todos os nossos ouvintes e profetas do apocalipse, que ajudaram a espalhar nossa palavra por aí. Que possamos todos recarregar as baterias para enfrentar os meteoros que virão em 2027 sem derrotismo, sem negacionismo e com muito bom humor! Boas festas!</p>",
-   "imagem": "dados/imagens/a-luta-do-cacique-raoni-por-todos-nos.png",
-   "autor": "Isabel Seta",
-   "data_iso": "2026-12-17T09:00:00+00:00",
-   "editoria": "Geral",
-   "fonte": "Agência Pública",
-   "fonte_url": "https://apublica.org/podcast/2026/12/bom-dia-fim-do-mundo/a-luta-do-cacique-raoni-por-todos-nos/",
-   "tags": [
-    "Português",
-    "Amazônia",
-    "meio ambiente",
-    "política",
-    "povos indígenas"
    ]
   },
   {
@@ -2061,6 +2232,32 @@ window.GM_DADOS = {
     "Nota Máxima",
     "MEC"
    ]
+  },
+  {
+   "id": "1855193",
+   "titulo": "Guterres concede última entrevista a jornalistas citando “década de extremos”",
+   "resumo": "Secretário-geral da ONU realizou nesta quarta-feira sua última conversa com jornalistas; ele antecipou um cenário multipolar, no qual o poder vai continuar saindo das mãos de governos e pessoas para as corporações e passando dos seres...",
+   "corpo_html": "Secretário-geral da ONU realizou nesta quarta-feira sua última conversa com jornalistas; ele antecipou um cenário multipolar, no qual o poder vai continuar saindo das mãos de governos e pessoas para as corporações e passando dos seres humanos para as máquinas.",
+   "imagem": "dados/imagens/1855193.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-16T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855193",
+   "tags": []
+  },
+  {
+   "id": "1855185",
+   "titulo": "Conselho de Segurança analisa sanções aos que financiam gangues no Haiti",
+   "resumo": "Ofensiva em Carrefour com tropas salvadorenhas deixa ao menos 297 mortos e 16 mil deslocados; alto comissário da ONU Volker Turk pede investigação independente e rigor no embargo de armas lembrando que “nenhum armamento é fabricado no...",
+   "corpo_html": "Ofensiva em Carrefour com tropas salvadorenhas deixa ao menos 297 mortos e 16 mil deslocados; alto comissário da ONU Volker Turk pede investigação independente e rigor no embargo de armas lembrando que “nenhum armamento é fabricado no país”.",
+   "imagem": "dados/imagens/1855185.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-16T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855185",
+   "tags": []
   },
   {
    "id": "apos-g20-lula-diz-que-nenhum-pais-deve-buscar-supremacia-sobre-outros",
@@ -2344,26 +2541,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "bolsas-de-mestrado-e-doutorado-cresceram-quatro-vezes-desde-2002",
-   "titulo": "Bolsas de mestrado e doutorado cresceram quatro vezes desde 2002",
-   "resumo": "O total de bolsas de estudo da pós-graduação no Brasil cresceu 4,4 vezes em 23 anos, passando de 23,2 mil, em 2002, para 101,7 mil, no ano passado. Desde 2020, o doutorado tem mais bolsas do que o mestrado no país. Em 2025, do total de...",
-   "corpo_html": "<p>O total de bolsas de estudo da pós-graduação no Brasil cresceu 4,4 vezes em 23 anos, passando de 23,2 mil, em 2002, para 101,7 mil, no ano passado.</p>\n\n<p>Desde 2020, o doutorado tem mais bolsas do que o mestrado no país. <strong>Em 2025, do total de bolsas, 48,5 mil bolsas foram para pós-graduandos do mestrado e 53,3 mil de doutorado.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/pos-graduacao-brasileira-quase-triplica-em-pouco-mais-de-duas-decadas\" target=\"_blank\" rel=\"noopener nofollow\">Pós-graduação brasileira quase triplica em pouco mais de duas décadas.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/presenca-de-negros-na-pos-graduacao-chega-35-brancos-sao-maioria\" target=\"_blank\" rel=\"noopener nofollow\">Presença de negros na pós-graduação chega a 35%; brancos são maioria.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/censo-54-dos-alunos-na-pos-graduacao-sao-mulheres\" target=\"_blank\" rel=\"noopener nofollow\">Censo: 54% dos alunos na pós-graduação são mulheres.</a></li></ul>Estes e outros dados foram apurados no primeiro <a href=\"https://www.gov.br/capes/pt-br/centrais-de-conteudo/documentos/anexo-2-resultado_do_censo_da_pos_graduacao.pdf/@@display-file/file\" target=\"_blank\" rel=\"noopener nofollow\">Censo da Pós-Graduação Stricto Sensu 2025</a>, realizado pela Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (Capes) – fundação vinculada ao Ministério da Educação (MEC). Os resultados foram apresentados na última sexta-feira (11), em Brasília</p>\n\n<p>O Censo ouviu <em>online</em>, entre <a href=\"https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/pos-graduacao-brasileira-quase-triplica-em-pouco-mais-de-duas-decadas\" target=\"_blank\" rel=\"noopener nofollow\">dezembro de 2025 e fevereiro de 2026</a>, 431.189 pessoas, entre pós-graduandos matriculados, docentes, pós-doutorandos e coordenadores de programas de pós-graduação (PPG). Todos eles estavam vinculados a 4.892 programas de mestrado e doutorado de todo o país, em 2025.</p>\n\n<p>&gt;&gt; Siga o canal da Agência Brasil no <a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">WhatsApp</a></p>\n\nQuem recebe as bolsas\n\n<p>O levantamento inédito mostra que, no ano passado, 61,5% dos discentes (alunos) e pós-docs recebiam ou já receberam bolsa de estudo, sendo 42,5% são bolsistas ativos e 19,0% ex-bolsistas). Quase 40% (38,5%) nunca tiveram bolsa na pós-graduação (134.699 respondentes).</p>\n\n<p><strong>Entre quem vive com até dois salários mínimos por pessoa na família o percentual dos que têm ou tiveram bolsa sobe para 78,6%. </strong>A cobertura de bolsas cai para 39,3% para os pós-graduandos com renda na faixa acima de dez salários mínimos.</p>\n\nÁreas da pós-graduação\n\n<p><strong>As áreas com a maior cobertura de bolsas atuais: biodiversidade (73,1%), astronomia/física (72,5%) e ciências biológicas (69,7%). As menores estão em ensino (22,8%), medicina (25,9%) e direito (26,5%).</strong></p>\n\n<p>Registra-se também o recorde de 5.717 bolsistas em 2026 nos 16 programas nacionais de formação de professores da educação básica (PROEB), com mestrados profissionais em rede nacional para docentes da rede pública. <strong>Em 2011, eram apenas dois programas de formação no nível de pós-graduação.</strong></p>\n\n<p><strong>Entre eles, o líder com bolsas é Programa de Pós-Graduação Profissional em Matemática (ProfMat) em rede nacional, com 1.369 bolsistas.</strong> Coordenado pela Sociedade Brasileira de Matemática (SBM), com apoio da Capes, o ProfMat oferta o mestrado profissional em mais de 100 instituições associadas no Brasil.</p>\n\n<p><strong>A distribuição por gênero entre as 50 áreas de avaliação da Capes mostra que as mulheres são maioria em 29 das áreas e os homens em 21, com distribuição bem distinta em cada segmento.</strong></p>\n\n<p>A predominância feminina (com mais de 70% de mulheres) está nas áreas voltadas para a saúde e o cuidado: nutrição (83,4%), enfermagem (80,4%), serviço social (76,6%), e saúde coletiva (71,4%).</p>\n\n<p>As áreas com mais homens (mais de 70%) são as exatas e tecnológicas: engenharias (79,6%), computação (77,9%), astronomia/física (76,5%), matemática, probabilidade e estatística (74,1% composto por homens).</p>\n\nFinanciamento\n\n<p><strong>A Capes/MEC é a principal financiadora da pós-graduação brasileira. Em 2025, financiou 66,7% dessas bolsas, o que corresponde a 143.686 pessoas que responderam ao censo.</strong></p>\n\n<p>As demais agências financiadoras são o Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq), vinculado ao Ministério da Ciência, Tecnologia e Inovação (MCTI) que custeia mais 16,1% das bolsas de estudo, beneficiando 34.659 pessoas; e as Fundações Estaduais de Amparo à Pesquisa (FAPs), responsáveis por outros 13,7% (29.585 bolsas).</p>\n\n<p>As FAPs assumiram a liderança no financiamento atual de Pós-Doc, com 36,8% das bolsas, superando Capes (30,6%) e CNPq (28,3%).</p>\n\n<p><strong>Em 2026, a Capes lidera novamente com cerca de 80% da concessão de bolsas de mestrado e doutorado no país (101.729 de 127.525).</strong></p>\n\nFormação dos pós-graduandos\n\n<p><strong>Quando questionados sobre onde concluíram o ensino médio, quase a totalidade (96,8%) dos pós-graduandos e pós-doutorandos estudou no Brasil e apenas 2,7% concluíram os estudos no exterior.</strong></p>\n\n<p>A educação pública tem destaque na formação acadêmica da maioria dos pós-graduandos em todas as etapas de ensino deles. No ensino médio, 68% o cursaram em uma escola pública ou em escola privada com bolsa. E 30,7% em escola privada sem bolsa.</p>\n\n<p>A presença do setor público na formação dos pós-graduandos e pós-doutorandos cresce progressivamente ao longo da formação educacional. Em relação ao local de conclusão da graduação, o percentual de quem concluiu o ensino superior em uma universidade/faculdade pública foi 67,5%, somado a 11,1% dos concluintes em privada com bolsa, totalizando aproximadamente 79% subsidiados na graduação. Enquanto apenas 20,5% se formaram em uma instituição de ensino superior privada sem bolsa de estudo.</p>\n\n<p>A maioria dos concluintes da especialização Lato Sensu, chegou à pós-graduação via rede pública. <strong>Entre 58,4% (151.836) realizaram seus cursos em instituições públicas ou em instituições privadas com bolsa de estudos. Por outro lado, 41,6% (108.406) especializaram-se em instituições privadas sem o recebimento de bolsa de estudos.</strong></p>\n\n<p>Por fim, cerca de 71% (305.532) dos respondentes do censo disseram haver concluído curso de pós-graduação Stricto Sensu anterior. Quando questionados sobre o local de conclusão da pós-graduação <em>stricto sensu</em>, 293.301 (68%) dos respondentes disseram haver concluído no Brasil, enquanto 2,8% realizaram no exterior.</p>\n\n<p><strong>Os que já tinham título anterior no Brasil (68,0% do total), 78,7% concluíram em instituição pública e 9,7% em privada com bolsa.</strong></p>\n\nEvasão (intenção de abandono)\n\n<p>A intenção de abandonar o curso foi manifestada por quatro em cada dez (39,4%, 137.720) pós-graduandos e pós-docs.</p>\n\n<p><strong>Em 2025, o índice entre os que consideraram abandonar a pós-graduação foi maior nas instituições de ensino superior públicas: 40,6%, contra 31,4% nas privadas.</strong></p>\n\n<p>As principais dificuldades relatadas para considerar abandonar a pós-graduação eram:</p>\n\n<p>· financeiras, pessoais ou familiares (67,6%);</p>\n\n<p>· incompatibilidade de horários entre estudo e trabalho (31,3%);</p>\n\n<p>· problemas de saúde (23,6%);</p>\n\n<p>· responsabilidades familiares e falta de apoio (16,2%).</p>\n\n<p>· dificuldades de relacionamento com colegas/professores (12%).</p>\n\n<p>As motivações relatadas mudam entre homens e mulheres pós-graduandos. Enquanto elas mencionam a maior frequência problemas de saúde e responsabilidades relacionadas ao cuidado com filhos e dependentes; os homens, por sua vez, destacam o baixo nível de motivação e comprometimento com o curso, a incompatibilidade entre os horários de estudo e outras atividades e o baixo prestígio social do curso para evasão.</p>\n\nExpectativas profissionais\n\n<p>Sobre o futuro, após a etapa da pós-graduação, a carreira acadêmica foi declarada como a principal expectativa profissional para praticamente 70% dos pós-graduandos e pós-doutorandos. São exemplos de dedicação acadêmica: o ensino, a pesquisa, extensão e a gestão universitária.</p>\n\n<p>O censo também registrou que 2,5% dos que responderam têm interesse em empreender e 1,2% querem trabalhar no exterior fora do meio acadêmico.</p>\n\n<p> Considerando apenas a carreira acadêmica:</p>\n\n<p>· 63,7% (222.934) esperam atuar no Brasil; e</p>\n\n<p>· 5,8%, no exterior.</p>\n\n<p>Entre os que querem seguir a carreira acadêmica no Brasil, apenas 9,8% (34,4 mil) querem trabalhar no setor público e 26.951 (7,7%) disseram ainda não saber.</p>\n\n<p><strong>As áreas da educação (77,8%), ensino (76,9%) e linguística e literatura (75,9%) são as com maior interesse em atuar no setor acadêmico no Brasil.</strong></p>\n\n<p>No setor privado no Brasil, os discentes manifestaram interesse por engenharias (15,1%) e economia (13,2%).</p>\n\n<p>Por sua vez, a área de avaliação astronomia/física (14,9%) lidera entre 5,8% dos pós-graduandos que desejam se dedicar a uma carreira acadêmica no exterior.</p>\n\nO Censo\n\n<p>O Censo foi realizado por meio da coleta de dados <em>online</em> via Plataforma Sucupira, a partir da participação obrigatória das instituições e dos programas de pós-graduação <em>stricto sensu</em> (PPGs) de todo o país.</p>\n\n<p>Também responderam às 49 questões do censo os docentes, discentes e pós-doutorandos, em conformidade com a Lei Geral de Proteção de Dados (LGPD). </p>\n\n<p>O levantamento será feito a cada dois anos, conforme determinado pelo novo ente ao Plano Nacional de Educação (PNE), Lei nº 15.388/2026). O objetivo da série histórica será acompanhar o perfil de quem faz pós-graduação no país. Os resultados também servirão para aprofundar os estudos sobre a trajetória profissional de mestres e doutores no Brasil.</p>",
-   "imagem": "dados/imagens/bolsas-de-mestrado-e-doutorado-cresceram-quatro-vezes-desde-2002.jpg",
-   "autor": "Daniella Almeida - Repórter da Agência Brasil",
-   "data_iso": "2026-12-14T15:10:00-03:00",
-   "editoria": "Educação",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/bolsas-de-mestrado-e-doutorado-cresceram-quatro-vezes-desde-2002",
-   "tags": [
-    "bolsas",
-    "mestrado",
-    "doutorado",
-    "Censo da Capes",
-    "formação de professores",
-    "Plataforma Sucupira"
-   ]
-  },
-  {
    "id": "terremoto-na-china-mata-pelo-menos-61-pessoas-e-danifica-casas",
    "titulo": "Terremoto na China mata pelo menos 61 pessoas e danifica casas",
    "resumo": "Um terremoto de magnitude 5,8 matou pelo menos 61 pessoas, feriu mais de 100 e danificou milhares de casas no noroeste da China nesta segunda-feira (14), informou a mídia estatal. O terremoto atingiu uma área rural e montanhosa na...",
@@ -2453,24 +2630,6 @@ window.GM_DADOS = {
     "britânica",
     "mais velha do mundo",
     "morte"
-   ]
-  },
-  {
-   "id": "eua-abrem-caminho-para-excluir-migrantes-ilegais-do-censo",
-   "titulo": "EUA abrem caminho para excluir migrantes ilegais do censo",
-   "resumo": "O governo dos Estados Unidos não é obrigado a contabilizar migrantes que se encontram ilegalmente no país em seu censo decenal, de acordo com memorando divulgado nessa sexta-feira (11) pelo Escritório de Assessoria Jurídica do Departamento...",
-   "corpo_html": "<p>O governo dos Estados Unidos não é obrigado a contabilizar migrantes que se encontram ilegalmente no país em seu censo decenal, de acordo com memorando divulgado nessa sexta-feira (11) pelo Escritório de Assessoria Jurídica do Departamento de Justiça.</p>\n\n<p><strong>O memorando, que serve de orientação para as agências federais, revogou documento do Departamento de Justiça de 1988 que exigia a contagem no censo de indivíduos que se encontram ilegalmente no país.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-08/estados-unidos-suspendem-pedidos-de-visto-imigrantes\" target=\"_blank\" rel=\"noopener nofollow\">Estados Unidos suspendem pedidos de visto a imigrantes de 75 países.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-07/papa-leao-pede-aos-eua-que-acolham-imigrantes-em-apelo-de-4-de-julho\" target=\"_blank\" rel=\"noopener nofollow\">Papa Leão pede aos EUA que acolham imigrantes em apelo de 4 de julho.</a></li></ul>O próximo censo completo está previsto para 2030.</p>\n\n<p><strong>O memorando divulgado na sexta-feira argumentou que a orientação anterior estava desatualizada. Isso poderia afetar significativamente a forma como os membros do Congresso e a ajuda federal aos estados são distribuídos.</strong></p>\n\n<p>Trump há muito critica a prática de incluir migrantes que vivem ilegalmente nos EUA na contagem nacional. Em seu primeiro mandato, ele tentou incluir uma pergunta sobre cidadania no censo de 2020, mas a Suprema Corte dos EUA impediu a medida, determinando que seu governo havia apresentado uma justificativa “forjada”.</p>\n\n<p><strong>As implicações da mudança podem ser amplas. O censo ajuda a determinar quantas cadeiras os estados recebem na Câmara dos Deputados e nos distritos legislativos estaduais</strong>. A exclusão de migrantes sem status legal poderia ter efeitos particularmente graves em estados como o Texas e a Califórnia, onde há grandes populações de imigrantes.</p>\n\n<p>O memorando poderia fornecer justificativa jurídica para uma proposta do governo Trump, de restringir o censo para incluir apenas cidadãos norte-americanos e residentes permanentes.</p>\n\n<p><strong>A 14ª emenda da Constituição dos EUA estabelece que os representantes políticos devem ser distribuídos com base no “número total de pessoas em cada estado”.</strong></p>\n\n<p>O memorando divulgado destaca o que significa estar “em” um estado para fins de contagem, concentrando-se na definição de um termo conhecido como “residência habitual”, que determina onde as pessoas são contadas.</p>\n\n<p><strong>O documento de 1988 afirmava que as pessoas que se encontram no país ilegalmente deveriam ser contadas, independentemente de sua situação</strong>. O governo Trump argumentou que essas pessoas não têm lealdade aos Estados Unidos e, portanto, não deveriam ser incluídas.</p>\n\n<blockquote>\n<p>“Dadas essas preocupações, vocês não devem continuar a se basear no memorando de 1988 como reflexo das visões atuais deste gabinete”, escreveu o procurador-geral adjunto T. Elliot Gaiser, a quem Trump recentemente tentou, sem sucesso, nomear como juiz federal.</p>\n</blockquote>\n\n<p>A orientação não pode ser contestada diretamente na Justiça, mas o Escritório do Censo, responsável pela contagem, pode enfrentar ações judiciais movidas por partes que aleguem ter sido prejudicadas pela implementação da mudança.</p>",
-   "imagem": "dados/imagens/eua-abrem-caminho-para-excluir-migrantes-ilegais-do-censo.jpg",
-   "autor": "Dan Rosenzweig-Ziff - Repórter da Reuters*",
-   "data_iso": "2026-12-12T15:58:00-03:00",
-   "editoria": "Internacional",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/eua-abrem-caminho-para-excluir-migrantes-ilegais-do-censo",
-   "tags": [
-    "Estados Unidos",
-    "EUA",
-    "censo",
-    "migrantes ilegais"
    ]
   }
  ]
