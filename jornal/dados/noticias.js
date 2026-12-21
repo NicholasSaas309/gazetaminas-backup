@@ -8,7 +8,7 @@ window.GM_DADOS = {
   "Brasil de Fato"
  ],
  "credito_fonte": "Agência Brasil • ONU News • Agência Pública • Brasil de Fato",
- "atualizado_em": "2026-12-21T16:22:08.374026+00:00",
+ "atualizado_em": "2026-12-21T23:19:16.689893+00:00",
  "editorias": [
   "Política",
   "Economia",
@@ -24,6 +24,645 @@ window.GM_DADOS = {
  ],
  "noticias": [
   {
+   "id": "fux-acompanha-toffoli-e-stf-tem-2-votos-para-adiar-reforma-tributaria",
+   "titulo": "Fux acompanha Toffoli, e STF tem 2 votos para adiar reforma tributária",
+   "resumo": "O ministro Luiz Fux acompanhou Dias Toffoli e votou a favor do adiamento do início da cobrança dos novos tributos da reforma tributária. Com isso, o Supremo Tribunal Federal (STF) passou a contabilizar dois votos favoráveis à homologação...",
+   "corpo_html": "<p><strong>O ministro Luiz Fux acompanhou Dias Toffoli e votou a favor do adiamento do início da cobrança dos novos tributos da reforma tributária. </strong>Com isso, o Supremo Tribunal Federal (STF) passou a contabilizar dois votos favoráveis à homologação do acordo que transfere de 1º de janeiro para 1º de março de 2027 a cobrança da Contribuição sobre Bens e Serviços (CBS), do Imposto sobre Bens e Serviços (IBS) e do Imposto Seletivo.</p>\n\n<p>A decisão de Toffoli, relator das ações sobre o tema, foi submetida ao plenário virtual da Corte nesta segunda (21), em <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/plenario-do-stf-vai-avaliar-adiamento-da-reforma-tributaria-para-marco\" target=\"_blank\" rel=\"noopener nofollow\">julgamento previsto para terminar nesta terça-feira</a> (22). Fux acompanhou o entendimento, mas ressaltou que seu voto não representa antecipação da análise de mérito das ações. Os demais ministros ainda precisam se manifestar.</p>\n\nQuem pediu?\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses\" target=\"_blank\" rel=\"noopener nofollow\">Toffoli homologa acordo que adia reforma tributária em dois meses.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/plenario-do-stf-vai-avaliar-adiamento-da-reforma-tributaria-para-marco\" target=\"_blank\" rel=\"noopener nofollow\">Plenário do STF vai avaliar adiamento da reforma tributária para março.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-aprova-acordo-de-r-1-bilhao-entre-uniao-e-rondonia\" target=\"_blank\" rel=\"noopener nofollow\">STF aprova acordo de R$ 1 bilhão entre União e Rondônia.</a></li></ul>O acordo foi apresentado no sábado (19) pelo Ministério da Fazenda, pela Advocacia-Geral da União (AGU) e pelo Comitê Gestor do IBS, após solicitações de <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria\" target=\"_blank\" rel=\"noopener nofollow\">entidades representativas do setor produtivo</a>.</p>\n\n<p>As confederações apontaram dificuldades operacionais para adaptar sistemas, documentos fiscais e procedimentos às exigências do novo modelo tributário. No início da tarde desta segunda, <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses\" target=\"_blank\" rel=\"noopener nofollow\">Toffoli homologou o acordo</a>, que exige a aprovação dos demais ministros do STF em plenário virtual.</p>\n\nConfederação Nacional de Serviços\n\n<p>Nesta segunda, a Confederação Nacional de Serviços (CNS) formalizou a adesão ao acordo por meio de ofício da Procuradoria-Geral da Fazenda Nacional. </p>\n\n<p>A CNS também atua judicialmente no tema, por meio da Ação Direta de Inconstitucionalidade (ADI) 8.071, na qual busca assegurar o cumprimento da noventena, princípio que estabelece um prazo mínimo de 90 dias para a cobrança de determinados tributos após a publicação da norma que os institui ou aumenta.</p>\n\n<p><strong>A confederação afirmou que a adesão ao acordo representa um compromisso com a segurança jurídica e o diálogo institucional, sem abandonar a defesa dos interesses das empresas do setor de serviços.</strong></p>\n\n<p>Antes da CNS, as Confederações Nacional da Indústria; dos Transportes; da Agricultura e Pecuária; e do Comércio de Bens, Serviços e Turismo haviam aderido ao acordo.</p>\n\nO que muda?\n\n<p><strong>Se o acordo for confirmado pelo STF, a cobrança dos novos tributos começará em 1º de março de 2027. Janeiro e fevereiro serão transformados em período adicional de adaptação e testes.</strong></p>\n\n<p>Até 28 de fevereiro, permanecerão em vigor as regras dos tributos atuais, incluindo:</p>\n\n<ul>\n\t<li>Programa de Integração Social (PIS) e Programa de Formação do Patrimônio do Servidor Público (Pasep);</li>\n\t<li>Contribuição para o Financiamento da Seguridade Social (Cofins);</li>\n\t<li>Imposto sobre Produtos Industrializados (IPI);</li>\n\t<li>Imposto sobre Circulação de Mercadorias e Serviços (ICMS);</li>\n\t<li>Imposto sobre Serviços (ISS);</li>\n\t<li>Imposto sobre Operações Financeiras (IOF) sobre seguros.</li>\n</ul>\n\n<p>Segundo o governo federal, o adiamento não significa suspensão da cobrança de impostos. O objetivo é garantir que empresas e administrações tributárias tenham mais tempo para adequar seus sistemas.</p>\n\n<p><strong>O Imposto Seletivo (IS), também conhecido como Imposto do Pecado, também terá o início da cobrança transferido para março.</strong></p>\n\nImpacto fiscal\n\n<p><strong>O adiamento poderá afetar de R$ 14,4 bilhões a R$ 16,9 bilhões em receitas adicionais previstas para os dois primeiros meses de 2027, conforme documento enviado pela Advocacia-Geral da União ao STF.</strong></p>\n\n<p>Para compensar parte desse impacto, o acordo prevê redução de aproximadamente R$ 10,2 bilhões nos repasses a dois fundos da reforma tributária. Com os ajustes, o impacto fiscal estimado ficará entre R$ 8,8 bilhões e R$ 11,3 bilhões.</p>\n\nEntenda os tributos\n\n<p>A reforma tributária prevê a substituição gradual dos impostos sobre o consumo por um modelo de Imposto sobre Valor Agregado (IVA) dual.</p>\n\n<p>Os principais tributos são:</p>\n\n<ul>\n\t<li>CBS: imposto federal que substituirá PIS e Cofins.</li>\n\t<li>IBS: tributo compartilhado entre estados e municípios, que substituirá ICMS e ISS.</li>\n\t<li>Imposto Seletivo: incidirá sobre produtos e serviços prejudiciais à saúde ou ao meio ambiente.</li>\n</ul>\n\n<p>O adiamento busca permitir uma transição mais organizada para o novo sistema, cuja implementação integral está prevista para 2033.</p>",
+   "imagem": "dados/imagens/fux-acompanha-toffoli-e-stf-tem-2-votos-para-adiar-reforma-tributaria.jpg",
+   "autor": "Wellton Máximo - Repórter da Agência Brasil",
+   "data_iso": "2026-12-21T20:02:00-03:00",
+   "editoria": "Justiça",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-acompanha-toffoli-e-stf-tem-2-votos-para-adiar-reforma-tributaria",
+   "tags": [
+    "Luiz Fux",
+    "reforma tributára",
+    "stf"
+   ]
+  },
+  {
+   "id": "policiais-sao-denunciados-por-tortura-na-operacao-contencao-no-rj",
+   "titulo": "Policiais são denunciados por tortura na Operação Contenção, no RJ",
+   "resumo": "O Ministério Público do Estado do Rio de Janeiro (MP-RJ) denunciou cinco policiais militares do Batalhão de Choque por tortura contra um homem durante a Operação Contenção, em 28 de outubro de 2025. Realizada nos complexos da Penha e do...",
+   "corpo_html": "<p>O Ministério Público do Estado do Rio de Janeiro (MP-RJ) denunciou cinco policiais militares do Batalhão de Choque por tortura contra um homem durante a <a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-10/um-ano-depois-mortes-da-operacao-contencao-ainda-sao-investigadas\" target=\"_blank\" rel=\"noopener nofollow\">Operação Contenção</a>, em 28 de outubro de 2025.</p>\n\n<p>Realizada nos complexos da Penha e do Alemão, na zona norte do Rio, a operação foi considerada a mais letal da história do estado, com 122 mortes ─ entre elas, as de cinco policiais militares e civis.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-10/operacao-contencao-dprj-pede-r-50-milhoes-em-reparacao-moradores\" target=\"_blank\" rel=\"noopener nofollow\">Operação Contenção: DPRJ pede R$ 50 milhões em reparação a moradores.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-10/ong-internacional-aponta-falhas-na-investigacao-da-operacao-contencao\" target=\"_blank\" rel=\"noopener nofollow\">ONG internacional aponta falhas na investigação da Operação Contenção.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-11/policiais-queriam-vinganca-diz-advogado-da-familia-de-kathlen-romeu\" target=\"_blank\" rel=\"noopener nofollow\">\"Policiais queriam vingança\", diz advogado da família de Kathlen Romeu.</a></li></ul><strong>Entre as condutas relatadas na denúncia estão golpes com um bastão de madeira, pontapés, ameaças de morte e a colocação de um pano coberto de sangue sobre a cabeça da vítima, apesar de suas queixas de sufocamento.</strong></p>\n\n<p>De acordo com a denúncia, oferecida pelo Grupo de Atuação Especializada em Segurança Pública (Gaesp), os militares agrediram e ameaçaram o homem para obter uma confissão sobre seu suposto envolvimento em disparos contra os agentes, bem como informações sobre o paradeiro de um fuzil.</p>\n\n<p><strong>As agressões e ameaças foram registradas pelas câmeras corporais utilizadas pelos policiais durante a ação</strong>, nas proximidades do Centro Integrado de Educação Pública (Ciep) Deputado José Carlos Brandão Monteiro.</p>\n\n<p><strong>Os policiais mantiveram as agressões e as ameaças até verificarem que não havia mandado de prisão contra o homem, que acabou sendo liberado sem que a arma tivesse sido localizada</strong>.</p>\n\nInvestigações sobre a operação\n\n<p><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-10/mprj-denuncia-mais-oito-pms-que-participaram-da-operacao-contencao\" target=\"_blank\" rel=\"noopener nofollow\">Esta é a 16ª denúncia relacionada à Operação Contenção oferecida pelo Gaesp</a>. <strong>O grupo especializado denunciou 37 policiais militares por crimes como tortura, roubo, furto, peculato, violação de domicílio, constrangimento ilegal e recusa de obediência a ordens superiores, incluindo irregularidades no uso de câmeras corporais</strong>.</p>\n\n<p>Em novembro, o MP-RJ ofereceu outras duas denúncias contra integrantes da facção criminosa Comando Vermelho, pelas mortes dos policiais civis Rodrigo Velloso Cabral e Rodrigo Vasconcellos Nascimento e pelas tentativas de homicídio de outros dois agentes.</p>\n\n<p>O órgão afirma ter realizado investigações independentes para esclarecer as circunstâncias das mortes na Operação Contenção e apurar eventuais responsabilidades criminais. O trabalho reúne mais de 4 mil horas de gravações de câmeras corporais, 122 laudos periciais médico-legais e 262 depoimentos de agentes públicos.</p>\n\n<p>O Ministério Público também realizou buscas ativas por testemunhas e ouviu 45 familiares de vítimas, com o apoio da Ouvidoria da instituição, que promoveu ações itinerantes no Quartel do Corpo de Bombeiros da Penha.</p>\n\n<p>A partir das irregularidades identificadas, o MP-RJ expediu recomendações às forças de segurança para aprimorar o planejamento das ações policiais e o uso de câmeras corporais, com medidas voltadas à redução da letalidade e à prevenção de danos à população.</p>\n\n<p>O Núcleo de Apoio às Vítimas (NAV) do órgão atua no acolhimento dos familiares, oferecendo atendimento psicossocial, orientações e encaminhamentos aos serviços públicos de saúde e proteção.</p>",
+   "imagem": "dados/imagens/policiais-sao-denunciados-por-tortura-na-operacao-contencao-no-rj.jpg",
+   "autor": "Douglas Corrêa - Repórter da Agência Brasil",
+   "data_iso": "2026-12-21T19:56:00-03:00",
+   "editoria": "Justiça",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/policiais-sao-denunciados-por-tortura-na-operacao-contencao-no-rj",
+   "tags": [
+    "Operação Contenção",
+    "Policia Militar",
+    "Rio de Janeiro",
+    "Violência Policial",
+    "Ministério Público",
+    "MP-RJ"
+   ]
+  },
+  {
+   "id": "bds-e-entidades-pedem-que-brasil-nao-convide-israel-para-posse-presidencial-nem-normalize-",
+   "titulo": "BDS e entidades pedem que Brasil não convide Israel para posse presidencial nem normalize relações",
+   "resumo": "O movimento BDS (Boicote, Desinvestimento e Sanção; organização em luta por pressão contra o Estado de Israel e o regime de apartheid do povo palestino) publicou nota nesta segunda-feira (21) pedindo ao governo brasileiro que não convide...",
+   "corpo_html": "O movimento BDS (Boicote, Desinvestimento e Sanção; organização em luta por pressão contra o Estado de Israel e o regime de apartheid do povo palestino) publicou nota nesta segunda-feira (21) pedindo ao governo brasileiro que não convide autoridades israelenses para a posse presidencial nem normalize relações diplomáticas com o país. “Alertamos que a mudança de […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/21/bds-e-entidades-pedem-que-brasil-nao-convide-israel-para-posse-presidencial-nem-normalize-relacoes/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-21T22:49:46+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/21/bds-e-entidades-pedem-que-brasil-nao-convide-israel-para-posse-presidencial-nem-normalize-relacoes/",
+   "tags": [
+    "Internacional",
+    "apartheid",
+    "Árabes e Judeus pela Paz",
+    "Articulação Judaica de Esquerda",
+    "bds",
+    "benjamin netanyahu"
+   ]
+  },
+  {
+   "id": "o-brasil-que-avanca-pelas-maos-do-povo",
+   "titulo": "O Brasil que avança pelas mãos do povo",
+   "resumo": "Escrito em parceiria com Isis Thayzi, da coordenação nacional do MTST. O ano de 2026 nos fez pensar muito sobre o Brasil que estamos construindo e o país que queremos deixar para as próximas gerações. Vivemos um ano de intensas disputas...",
+   "corpo_html": "Escrito em parceiria com Isis Thayzi, da coordenação nacional do MTST. O ano de 2026 nos fez pensar muito sobre o Brasil que estamos construindo e o país que queremos deixar para as próximas gerações. Vivemos um ano de intensas disputas políticas e também de importantes conquistas para a classe trabalhadora. A reeleição do presidente […]\n<p><a href=\"https://www.brasildefato.com.br/colunista/jo-cavalcanti/2026/12/21/o-brasil-que-avanca-pelas-maos-do-povo/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Jô Cavalcanti",
+   "data_iso": "2026-12-21T22:49:21+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/colunista/jo-cavalcanti/2026/12/21/o-brasil-que-avanca-pelas-maos-do-povo/",
+   "tags": [
+    "jaboatão",
+    "movimento sem teto",
+    "mtst",
+    "pernambuco",
+    "recife",
+    "Sem Teto"
+   ]
+  },
+  {
+   "id": "sumula-do-stf-vai-barrar-pautas-bomba-em-todas-esferas",
+   "titulo": "Súmula do STF vai barrar pautas-bomba em todas as esferas",
+   "resumo": "Por unanimidade, o Supremo Tribunal Federal (STF) aprovou uma súmula vinculante para conter as “pautas-bomba”, propostas que aumentam gastos ou benefícios fiscais sem apresentar o impacto nas contas públicas ou compensações. A proposta foi...",
+   "corpo_html": "<p>Por unanimidade, o Supremo Tribunal Federal (STF) aprovou uma súmula vinculante para conter as “pautas-bomba”, propostas que  aumentam gastos ou benefícios fiscais sem apresentar o impacto nas contas públicas ou compensações.</p>\n\n<p>A proposta foi apresentada pelo ministro Gilmar Mendes e teve relatoria do presidente da Corte, Edson Fachin. O julgamento foi concluído na sexta-feira (18) em plenário virtual.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/gilmar-mendes-vota-contra-guerra-de-decisoes-monocraticas-no-stf\" target=\"_blank\" rel=\"noopener nofollow\">Gilmar Mendes vota contra guerra de decisões monocráticas no STF.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses\" target=\"_blank\" rel=\"noopener nofollow\">Toffoli homologa acordo que adia reforma tributária em dois meses.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-tornar-obsolescencia-programada-uma-pratica-abusiva\" target=\"_blank\" rel=\"noopener nofollow\">Congresso aprova tornar obsolescência programada uma prática abusiva.</a></li></ul>A regra vale para a União, os estados, o Distrito Federal e os municípios. <strong>Com a publicação oficial, a súmula deverá ser obrigatoriamente observada pelos órgãos do Judiciário e pela administração pública em todas as esferas de governo</strong>.</p>\n\nO que muda?\n\n<p>O entendimento estabelece que será inconstitucional qualquer lei ou ato normativo que:</p>\n\n<ul>\n\t<li>Crie ou aumente despesas obrigatórias sem estimativa de impacto orçamentário e financeiro;</li>\n\t<li>Conceda novos benefícios fiscais sem apresentar os efeitos da medida nas contas públicas;</li>\n\t<li>Amplie ou prorrogue incentivos tributários sem cumprir as exigências fiscais.</li>\n</ul>\n\n<p>A estimativa deverá ser apresentada durante a tramitação da proposta legislativa, antes de sua aprovação definitiva.</p>\n\n<p>Além disso, deverão ser respeitadas as exigências da Lei de Responsabilidade Fiscal (LRF), incluindo a indicação de medidas compensatórias nos casos em que forem obrigatórias.</p>\n\nO que são pautas-bomba?\n\n<p><strong>O termo é usado para identificar projetos que aumentam os gastos públicos ou reduzem a arrecadação do governo sem apresentar mecanismos adequados para compensar esses efeitos.</strong></p>\n\n<p>Na prática, são propostas que podem comprometer o orçamento e dificultar o cumprimento das metas fiscais. Entre os exemplos estão:</p>\n\n<ul>\n\t<li>Projetos que criam despesas obrigatórias para o governo;</li>\n\t<li>Concessão de benefícios tributários que reduzem a arrecadação;</li>\n\t<li>Ampliação ou prorrogação de incentivos fiscais sem previsão de compensação.</li>\n</ul>\n\n<p><strong>A nova regra não proíbe a criação de despesas ou benefícios fiscais</strong>. Ela exige que os impactos sejam calculados e que as condições previstas na legislação sejam cumpridas.</p>\n\nComo funciona?\n\n<p>A exigência está prevista no artigo 113 do Ato das Disposições Constitucionais Transitórias (ADCT), incluído pela Emenda Constitucional 95, de 2016.</p>\n\n<p>Esse dispositivo determina que propostas legislativas capazes de aumentar despesas obrigatórias ou reduzir receitas sejam acompanhadas de estimativa de impacto orçamentário e financeiro.</p>\n\n<p>A <a href=\"https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm\" target=\"_blank\" rel=\"noopener nofollow\">Lei de Responsabilidade Fiscal</a>, de 2000, estabelece condições adicionais para a criação de despesas e a concessão de benefícios tributários.</p>\n\n<p>No caso de renúncia de receita, a legislação prevê alternativas, como demonstrar que a perda de arrecadação foi considerada no orçamento e não comprometerá as metas fiscais ou adotar medidas de compensação.</p>\n\nQual o alcance?\n\n<p>A súmula vinculante consolida o entendimento do STF e impede que órgãos públicos e tribunais adotem interpretações contrárias à orientação estabelecida pela Corte.</p>\n\n<p>A medida também poderá facilitar o questionamento judicial de leis aprovadas sem o cumprimento das exigências fiscais.</p>\n\n<p>O ministro Flávio Dino acompanhou a aprovação, mas defendeu que o texto também deixe explícita a aplicação das regras a atos administrativos normativos dos Poderes Legislativo e Judiciário e de órgãos autônomos, inclusive em questões remuneratórias.</p>\n\nQuando começa a valer?\n\n<p>Apesar da aprovação pelo plenário, a súmula vinculante depende de publicação oficial para produzir seus efeitos obrigatórios.</p>\n\n<p>A partir daí, o entendimento deverá orientar decisões judiciais e a atuação da administração pública em todo o país.</p>\n\n<p>A iniciativa busca reduzir a insegurança jurídica, evitar a criação de despesas sem planejamento e reforçar a responsabilidade fiscal na elaboração de políticas públicas.</p>",
+   "imagem": "dados/imagens/sumula-do-stf-vai-barrar-pautas-bomba-em-todas-esferas.jpg",
+   "autor": "Wellton Máximo - Repórter da Agência Brasil",
+   "data_iso": "2026-12-21T19:34:00-03:00",
+   "editoria": "Economia",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/sumula-do-stf-vai-barrar-pautas-bomba-em-todas-esferas",
+   "tags": [
+    "stf",
+    "Gastos Públicos",
+    "Pauta-Bomba",
+    "Congresso",
+    "Judiciário",
+    "súmula vinculante"
+   ]
+  },
+  {
+   "id": "numero-de-identidades-digitais-de-criancas-chega-2-milhoes-no-pais",
+   "titulo": "Número de identidades digitais de crianças chega a 2 milhões no país",
+   "resumo": "O governo federal divulgou nesta segunda-feira (21) que mais de dois milhões de versões digitais da Carteira de Identidade Nacional (CIN) de crianças de até 6 anos de idade já foram incorporadas à carteira de documentos do Gov.br por mães,...",
+   "corpo_html": "<p>O governo federal divulgou nesta segunda-feira (21) que mais de dois milhões de versões digitais da Carteira de Identidade Nacional (CIN) de crianças de até 6 anos de idade já foram incorporadas à carteira de documentos do Gov.br por mães, pais e responsáveis legais.</p>\n\n<p>A CIN digital é um dos serviços disponíveis no ambiente virtual <a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/portal-govinho-reune-informacoes-sobre-criancas-de-ate-6-anos\" target=\"_blank\" rel=\"noopener nofollow\">Govinho</a>, lançado oficialmente pelo Ministério da Gestão e da Inovação em Serviços Públicos (MGI) neste mês, como parte da Política Nacional Integrada da Primeira Infância (PNIPI).</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/mulheres-obtiveram-163-mais-medidas-protetivas-no-tj-rj-em-10-anos\" target=\"_blank\" rel=\"noopener nofollow\">Mulheres obtiveram 163% mais medidas protetivas no TJ-RJ em 10 anos.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/ouvidor-da-policia-cobra-acionamento-automatico-de-cameras-da-pm-de-sp\" target=\"_blank\" rel=\"noopener nofollow\">Ouvidor da Polícia cobra acionamento automático de câmeras da PM de SP.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitoshumanos/noticia/2026-12/mortes-violentas-intencionais-caem-94-nos-11-primeiros-meses-do-ano\" target=\"_blank\" rel=\"noopener nofollow\">Mortes violentas intencionais caem 9,4% nos 11 primeiros meses do ano.</a></li></ul>Nele, os pais têm acesso centralizado a dezenas de informações e serviços públicos, como caderneta e lembretes de vacinação, orientações sobre amamentação, alimentação saudável, uso de telas, vagas em creche, cadastramento em programas sociais, como o Bolsa Família e o Benefício de Prestação Continuada (BPC), entre outros.</p>\n\n<p>Vinculado ao Gov.br, o Govinho pode ser acessado por pais biológicos, adotivos e afetivos, bem como por guardiões, tutores e acolhedores responsáveis por crianças nascidas a partir de 1º de julho de 2019. O acesso ao Govinho pode ser realizado tanto na versão web do Gov.br, pelo endereço <a href=\"https://www.gov.br/governodigital/pt-br/identidade/primeira-infancia\" target=\"_blank\" rel=\"noopener nofollow\">gov.br/govinho</a>, quanto pelo aplicativo Gov.br, o que garante a privacidade e a segurança das informações da criança.</p>\n\n<p>No aplicativo, o Govinho fica na mesma área onde é possível assinar documentos, ver mensagens da Caixa Postal, baixar certidões e conferir a agenda de serviços públicos.</p>\n\n<p>Segundo o secretário de Governo Digital do MGI, Rogério Mascarenhas, a versão digital da CIN facilita a identificação de crianças por mães, pais e responsáveis em situações como viagens e consultas médicas. A ferramenta oferece mais segurança, uma vez que qualquer pessoa pode verificar a autenticidade do documento por meio do QR Code. A leitura do código pode ser feita pelo aplicativo da CIN, disponível gratuitamente para dispositivos Android e iOS.</p>\n\n<p>Para o secretário, embora tenha sido lançado recentemente, o ambiente já vem sendo utilizado pela população. \"Mais de um milhão de pessoas acessaram o Govinho nos últimos 20 dias, isso mostra o quanto a ferramenta está sendo útil para a população brasileira\", celebrou em nota publicada na página do MGI para divulgar a novidade.</p>\n\n<p>Mascarenhas ainda acrescentou que o governo está enviando notificações personalizadas às pessoas que têm filhos na faixa etária contemplada, para divulgar a novidade.</p>\n\n<p>Na estimativa mais recente, a população entre 0 e 6 anos de idade no Brasil soma 18,3 milhões de crianças, o que equivale a aproximadamente 8,57% da população total estimada (213,4 milhões de habitantes), segundo compilação baseada nas estimativas populacionais do Ministério da Saúde, medida pela Rede Interagencial de Informações para a Saúde da Secretaria de Vigilância em Saúde e Ambiente (RIPSA/SVSA, série 2000–2025).</p>\n\n<p>Os pais interessados em fazer a CIN de seus filhos devem acessar o gov.br/identidade e fazer o agendamento da emissão em seu estado. Na data agendada, é necessário levar a certidão de nascimento da criança para emitir a carteira, cuja 1ª via é gratuita.  </p>",
+   "imagem": "dados/imagens/numero-de-identidades-digitais-de-criancas-chega-2-milhoes-no-pais.jpg",
+   "autor": "Pedro Rafael Vilela - Repórter da Agência Brasil",
+   "data_iso": "2026-12-21T19:30:00-03:00",
+   "editoria": "Direitos Humanos",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/numero-de-identidades-digitais-de-criancas-chega-2-milhoes-no-pais",
+   "tags": [
+    "Govinho",
+    "GOV.BR"
+   ]
+  },
+  {
+   "id": "legado-da-india-o-que-a-presidencia-do-brics-deixa-para-empresas",
+   "titulo": "Legado da Índia: o que a presidência do Brics deixa para empresas",
+   "resumo": "A presidência indiana do Brics está chegando ao fim. Em 2027, a China ficará à frente do grupo e definirá suas prioridades. Para a Rússia, o período foi marcado pelo avanço das relações bilaterais com Nova Délhi. Nos primeiros sete meses...",
+   "corpo_html": "A presidência indiana do Brics está chegando ao fim. Em 2027, a China ficará à frente do grupo e definirá suas prioridades. Para a Rússia, o período foi marcado pelo avanço das relações bilaterais com Nova Délhi. Nos primeiros sete meses de 2026, o comércio entre Rússia e Índia chegou a US$ 47,7 bilhões (cerca […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/21/legado-da-india-o-que-a-presidencia-do-brics-deixa-para-empresas/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Vadim Alekseev",
+   "data_iso": "2026-12-21T22:21:01+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/21/legado-da-india-o-que-a-presidencia-do-brics-deixa-para-empresas/",
+   "tags": [
+    "Internacional",
+    "agricultura",
+    "brics",
+    "BRICS Pay",
+    "cadeias de valor",
+    "china"
+   ]
+  },
+  {
+   "id": "mulheres-obtiveram-163-mais-medidas-protetivas-no-tj-rj-em-10-anos",
+   "titulo": "Mulheres obtiveram 163% mais medidas protetivas no TJ-RJ em 10 anos",
+   "resumo": "O número de medidas protetivas concedidas a mulheres pelo Poder Judiciário fluminense teve um aumento de 163% nos últimos dez anos, segundo o Observatório Judicial da Violência Doméstica e Familiar contra a Mulher do Tribunal de Justiça do...",
+   "corpo_html": "<p>O número de medidas protetivas concedidas a mulheres pelo Poder Judiciário fluminense teve um aumento de 163% nos últimos dez anos, segundo o Observatório Judicial da Violência Doméstica e Familiar contra a Mulher do Tribunal de Justiça do Estado do Rio de Janeiro (TJ-RJ).</p>\n\n<p><strong>Entre 2016 e 2026, essas decisões judiciais previstas na Lei Maria da Penha cresceram de 34.413 para 90.429.</strong> Para a juíza Luciana Fiala, o acréscimo se deve ao fato de as mulheres estarem mais cientes de seus direitos e, por consequência, procurarem mais a Justiça. </p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/maioria-das-mulheres-ja-sofreu-assedio-ou-violencia-no-trabalho\" target=\"_blank\" rel=\"noopener nofollow\">Maioria das mulheres já sofreu assédio ou violência no trabalho.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/homens-atacam-ocupacao-de-mulheres-em-sp-e-agridem-integrantes\" target=\"_blank\" rel=\"noopener nofollow\">Homens atacam ocupação de mulheres em SP e agridem integrantes.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/ibge-4-milhoes-de-brasileiras-sofreram-violencia-sexual-ate-os-9-anos\" target=\"_blank\" rel=\"noopener nofollow\">IBGE: 4 milhões de brasileiras sofreram violência sexual até os 9 anos.</a></li></ul>“Os casos mais comuns no juizado de violência doméstica são os de lesão corporal e ameaça. Mas, nos últimos dois anos, a gente também tem observado um aumento expressivo dos registros de violência psicológica”, descreveu a magistrada.</p>\n\n<p>Em 2026, a violência física e a psicológica motivaram, juntas, 72% das medidas protetivas registradas, seguidas de 15% para outros tipos, 6% para violência moral, 4% para patrimonial e 2% para sexual. </p>\n\n<p>A <a href=\"https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11340.htm\" target=\"_blank\" rel=\"noopener nofollow\">Lei Maria da Penha</a> reconhece seis tipos de violência contra a mulher:</p>\n\n<ul>\n\t<li>física;</li>\n\t<li>psicológica;</li>\n\t<li>sexual;</li>\n\t<li>patrimonial;</li>\n\t<li>moral;</li>\n\t<li>vicária.</li>\n</ul>\n\n<p><strong>Em todos esses casos, a mulher pode solicitar a medida protetiva.</strong></p>\n\nViolência de gênero\n\n<p><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-08/stf-decide-ampliar-alcance-da-lei-da-maria-da-penha\" target=\"_blank\" rel=\"noopener nofollow\">Em agosto deste ano</a>, o Supremo Tribunal Federal (STF) decidiu que as medidas protetivas de urgência previstas na Lei Maria da Penha devem ser aplicadas a toda forma de violência contra a mulher baseada no gênero.</p>\n\n<p><strong>Com a decisão, as medidas passam a ser cabíveis, inclusive, em casos em que a violência ocorre fora dos contextos doméstico ou afetivo</strong>. </p>\n\n<p>O TJ-RJ ressalta que mulheres vítimas de violência de gênero em contexto comunitário, profissional, institucional, social ou político também podem ser protegidas. </p>\n\nTempo de concessão\n\n<p>A Lei Maria da Penha estabelece um prazo legal de até 48 horas para a concessão da medida. Segundo o TJ-RJ, esforços da Presidência e da Coordenadoria Estadual da Mulher em Situação de Violência Doméstica e Familiar (Coem) permitiram reduzir para um dia o tempo médio de análise dos pedidos das medidas. </p>\n\n<p>“Na violência doméstica, a rapidez da Justiça é ainda mais essencial. Se a resposta não chega a tempo, a medida protetiva perde seu efeito e a situação pode evoluir para um feminicídio”, ressaltou Luciana Fiala.</p>",
+   "imagem": "dados/imagens/mulheres-obtiveram-163-mais-medidas-protetivas-no-tj-rj-em-10-anos.jpg",
+   "autor": "Douglas Corrêa - Repórter da Agência Brasil",
+   "data_iso": "2026-12-21T19:10:00-03:00",
+   "editoria": "Direitos Humanos",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/mulheres-obtiveram-163-mais-medidas-protetivas-no-tj-rj-em-10-anos",
+   "tags": [
+    "Direito da Mulher",
+    "Medida Protetiva",
+    "Violência Contra a Mulher",
+    "Justiça",
+    "LEI MARIA DA PENHA",
+    "Feminicídio"
+   ]
+  },
+  {
+   "id": "ex-secretario-geral-da-ocx-rashid-alimov-as-relacoes-diplomaticas-comecam-entre-estados-ma",
+   "titulo": "Ex-secretário-geral da OCX Rashid Alimov: “As relações diplomáticas começam entre Estados, mas a verdadeira amizade nasce das relações entre as pessoas”",
+   "resumo": "O Salão Oval da Biblioteca Rudomino de Literatura Estrangeira, em Moscou, sediou a apresentação do livro “O silêncio de dois gigantes: anotações de um diplomata tajique na China”, de Rashid Alimov, doutor em Ciências Políticas, ex-ministro...",
+   "corpo_html": "O Salão Oval da Biblioteca Rudomino de Literatura Estrangeira, em Moscou, sediou a apresentação do livro “O silêncio de dois gigantes: anotações de um diplomata tajique na China”, de Rashid Alimov, doutor em Ciências Políticas, ex-ministro das Relações Exteriores do Tajiquistão (1992–1994) e ex-secretário-geral da Organização para Cooperação de Xangai (OCX), cargo que ocupou entre […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/21/ex-secretario-geral-da-ocx-rashid-alimov-as-relacoes-diplomaticas-comecam-entre-estados-mas-a-verdadeira-amizade-nasce-das-relacoes-entre-as-pessoas/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "TV Brics",
+   "data_iso": "2026-12-21T22:04:26+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/21/ex-secretario-geral-da-ocx-rashid-alimov-as-relacoes-diplomaticas-comecam-entre-estados-mas-a-verdadeira-amizade-nasce-das-relacoes-entre-as-pessoas/",
+   "tags": [
+    "Internacional",
+    "amizade internacional",
+    "Biblioteca Rudomino",
+    "china",
+    "civilizações",
+    "colaboração internacional"
+   ]
+  },
+  {
+   "id": "ouvidor-da-policia-cobra-acionamento-automatico-de-cameras-da-pm-de-sp",
+   "titulo": "Ouvidor da Polícia cobra acionamento automático de câmeras da PM de SP",
+   "resumo": "A Ouvidoria da Polícia do Estado de São Paulo criticou o modelo de utilização das câmeras operacionais portáteis (COP) pelos policiais militares durante ocorrências, já que elas dependem de um acionamento do Centro de Operações da Polícia...",
+   "corpo_html": "<p><strong> A Ouvidoria da Polícia do Estado de São Paulo criticou o modelo de utilização das câmeras operacionais portáteis (COP) pelos policiais militares durante ocorrências, já que elas dependem de um acionamento do Centro de Operações da Polícia Militar (Copom) ou do próprio policial. </strong>Com isso, em diversos casos de denúncias contra policiais, as imagens não existem.</p>\n\n<p><strong>O ouvidor do órgão, Mauro Caseri, destacou a necessidade de que haja o acionamento remoto ou automático das câmeras em todos os atendimentos, o que ainda não é realidade.</strong> Ele disse também que continuará defendendo que o estado adquira mais câmeras corporais para que todos os policiais portem o equipamento.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/direitoshumanos/noticia/2026-12/mortes-violentas-intencionais-caem-94-nos-11-primeiros-meses-do-ano\" target=\"_blank\" rel=\"noopener nofollow\">Mortes violentas intencionais caem 9,4% nos 11 primeiros meses do ano.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/mulheres-de-15-49-anos-avaliam-saude-fisica-e-mental-como-muito-boa\" target=\"_blank\" rel=\"noopener nofollow\">Mulheres de 15 a 49 anos avaliam saúde física e mental como muito boa .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/ibge-4-milhoes-de-brasileiras-sofreram-violencia-sexual-ate-os-9-anos\" target=\"_blank\" rel=\"noopener nofollow\">IBGE: 4 milhões de brasileiras sofreram violência sexual até os 9 anos.</a></li></ul>Caseri relatou que o acionamento das câmeras ocorre remotamente pelo Copom a partir de ocorrências registradas ou quando a equipe é despachada para ações, sem a necessidade de que o próprio policial acione o equipamento.</p>\n\n<blockquote>\n<p>“Essas câmeras novas trazem uma inovação, elas são disparadas pelo Copom. Quando o Copom recebe o pedido de policiamento, ele aciona [os policiais] e aciona as câmeras dos policiais”, explicou Caseri.</p>\n</blockquote>\n\n<p>Ele acrescenta que, “quando esse policial chega na ocorrência, se ele pedir apoio de outras viaturas, aquelas que chegarem num raio de 10 metros serão acionadas por Bluetooth. Então todo mundo que chegar naquele momento, naquela ocorrência, vai ter suas câmeras ligadas.”</p>\n\n<p>No entanto, ressalta o ouvidor, há situações em que não há o acionamento pelo Copom, e isso fica a critério do policial.</p>\n\n<blockquote>\n<p>“De 15 a 20% das ocorrências não são acionadas pelo Copom. São ocorrências em que o policial ou a viatura está passando, e alguém chama ou ele percebe [alguma situação]. Essas dependem exclusivamente de o policial acionar [as câmeras]”, disse o ouvidor.</p>\n</blockquote>\n\n<p>Ele defende que o estado busque soluções para que as câmeras sejam acionadas independentemente da decisão do policial, a fim de que haja uma cobertura integral dos atendimentos. “Vinte por cento é um número muito grande de ocorrências que não estão cobertas pelas câmeras.”</p>\n\n<p><strong>Além disso, Caseri destacou a importância do uso de armas menos letais, como os dispositivos de eletrochoque de disparo à distância que imobiliza a pessoa atingida, e a necessidade de formação dos policiais para utilização das ferramentas. </strong></p>\n\n<p><strong>Ele afirma que atualmente o número desses equipamentos também é insuficiente. </strong></p>\n\n<p>Caseri acrescenta que não basta ter a ferramenta, é preciso que haja treinamento, protocolos específicos e até mudanças na formação dos policiais. “A tecnologia tem que ser incorporada na atividade policial e tem que ter protocolo para isso. Tem que ter formação.”</p>\n\n<blockquote>\n<p>“O policial precisa treinar, precisa ser colocado em situação para saber como é que ele responde. E, se ele não responder de maneira adequada numa simulação, você trabalha até que ele possa responder de maneira adequada”, finalizou o ouvidor.</p>\n</blockquote>",
+   "imagem": "dados/imagens/ouvidor-da-policia-cobra-acionamento-automatico-de-cameras-da-pm-de-sp.jpg",
+   "autor": "Camila Boehm - Repórter da Agência Brasil",
+   "data_iso": "2026-12-21T19:04:00-03:00",
+   "editoria": "Direitos Humanos",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/ouvidor-da-policia-cobra-acionamento-automatico-de-cameras-da-pm-de-sp",
+   "tags": [
+    "câmeras corporais",
+    "PMSP",
+    "Polícia de São Paulo",
+    "Violência Policial"
+   ]
+  },
+  {
+   "id": "gilmar-mendes-vota-contra-guerra-de-decisoes-monocraticas-no-stf",
+   "titulo": "Gilmar Mendes vota contra guerra de decisões monocráticas no STF",
+   "resumo": "O ministro do Supremo Tribunal Federal (STF) Gilmar Mendes votou contra decisões monocráticas que cassem decisões anteriores de outros ministros da Corte. O julgamento sobre os limites das decisões monocráticas – decisão tomada por um...",
+   "corpo_html": "<p><strong>O ministro do Supremo Tribunal Federal (STF) Gilmar Mendes votou contra decisões monocráticas que cassem decisões anteriores de outros ministros da Corte.</strong></p>\n\n<p>O julgamento sobre os limites das decisões monocráticas – decisão tomada por um ministro, sem apreciação do colegiado – teve início na tarde desta segunda-feira (21).</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/comeca-hoje-julgamento-sobre-decisoes-monocraticas-no-stf\" target=\"_blank\" rel=\"noopener nofollow\">Começa hoje julgamento sobre decisões monocráticas no STF.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-faz-apelo-para-tse-definir-situacao-de-dallagnol\" target=\"_blank\" rel=\"noopener nofollow\">Fachin faz apelo para TSE definir situação de Dallagnol.</a></li></ul>Ele foi o primeiro a votar em um julgamento aberto pelo presidente da Corte, Edson Fachin, a pedido do próprio Gilmar Mendes. O decano apresentou questão de ordem para definir os limites de atuação dos ministros da Corte.</p>\n\n<p><strong>O objetivo é evitar que os magistrados suspendam ou modifiquem, individualmente, decisões de outros ministros.</strong></p>\n\n<p>O <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/comeca-hoje-julgamento-sobre-decisoes-monocraticas-no-stf\" target=\"_blank\" rel=\"noopener nofollow\">julgamento teve início às 12h de hoje</a>, com término marcado para as 12h de 8 janeiro de 2027.</p>\n\n<p><strong>Gilmar Mendes defendeu que se leve ao Plenário da Corte, ou a uma das duas turmas, a decisão sobre manter ou não a decisão tomada por um ministro. </strong></p>\n\n<blockquote>\n<p>“A meu ver, um ministro não pode, em processo de sua relatoria, cassar ou suspender a decisão de outro, salvo em hipóteses excepcionalíssimas que a jurisprudência admite”.</p>\n</blockquote>\n\n<p>Em seu voto, o ministro fala em risco de desestabilização institucional e em censura a decisões de outros ministros. Para ele, tal prática divide o Supremo Tribunal Federal, quando se espera um ambiente de previsibilidade na aplicação das normas.</p>\n\n<p>“A decisão, por sua própria natureza, carrega grave potencial de desestabilização institucional, na medida em que se trata da atuação unipessoal de um ministro da Corte a fim de censurar a decisão monocrática de outro, em feitos que não guardam entre si nenhuma vinculação processual (litispendência, conexão, continência)”, disse.</p>\n\n<blockquote>\n<p>“Não há – nem nunca houve – hierarquia entre membros do Supremo. Procedimentos dessa natureza desagregam a Corte e esvaziam a previsibilidade que se espera na aplicação de suas normas regimentais”, acrescentou.</p>\n</blockquote>\n\nImpasse\n\n<p><strong>O julgamento foi aberto após sequência de decisões sobre a diplomação do ex-procurador e senador eleito pelo Paraná Deltan Dallagnol (Novo). </strong></p>\n\n<p>O ministro Flávio Dino <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-suspende-diplomacao-de-deltan-dallagnol-como-senador-pelo-pr\" target=\"_blank\" rel=\"noopener nofollow\">havia determinado a suspensão</a> da diplomação de Dallagnol como senador eleito pelo Paraná. A decisão de Dino foi confirmada pela Primeira Turma do STF.</p>\n\n<p>Dallagnol recebeu o diploma durante cerimônia realizada em Curitiba, no dia 17 de dezembro, após uma decisão do ministro Luiz Fux. <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-manda-tre-do-parana-diplomar-deltan-dallagnol-como-senador\" target=\"_blank\" rel=\"noopener nofollow\">Ele derrubou a ordem de Dino e autorizou a diplomação</a>.</p>\n\nLei Ficha Limpa\n\n<p>A discussão sobre a candidatura de Deltan Dallagnol começou nas eleições de 2022. Em 2023, o próprio TSE cassou o mandato de Dallagnol como deputado federal.</p>\n\n<p><strong>Na ocasião, a Corte Eleitoral entendeu que ele pediu exoneração do cargo de procurador da República para evitar o afastamento e o consequente enquadramento na Lei da Ficha Limpa.</strong></p>\n\n<p>Dallagnol pediu exoneração do Ministério Público Federal (MPF) quando respondia a 15 procedimentos disciplinares no Conselho Nacional do Ministério Público (CNMP), todos relacionados à sua atuação na Lava Jato.</p>\n\n<p>Naquele momento, o então procurador já havia sido punido com penas de advertência e censura, o que tornava mais provável que uma nova punição resultasse em demissão. O TSE entendeu, assim, que Dallagnol tentou burlar a legislação para escapar da inelegibilidade.</p>\n\n<p>Pela Lei da Ficha Limpa, ficam inelegíveis por oito anos os membros do Ministério Público que tenham perdido o cargo por sentença ou pedido exoneração durante a tramitação de processo disciplinar.</p>",
+   "imagem": "dados/imagens/gilmar-mendes-vota-contra-guerra-de-decisoes-monocraticas-no-stf.jpg",
+   "autor": "Marcelo Brandão – repórter da Agência Brasil",
+   "data_iso": "2026-12-21T18:57:00-03:00",
+   "editoria": "Geral",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/gilmar-mendes-vota-contra-guerra-de-decisoes-monocraticas-no-stf",
+   "tags": [
+    "Deltan Dallagnol",
+    "Lei da Fica Limpa",
+    "decisões monocráticas",
+    "stf",
+    "guerra de liminares"
+   ]
+  },
+  {
+   "id": "comeca-hoje-e-vai-ate-8-de-janeiro-julgamento-sobre-decisoes-monocraticas-no-stf",
+   "titulo": "Começa hoje e vai até 8 de janeiro julgamento sobre decisões monocráticas no STF",
+   "resumo": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, convocou para esta segunda-feira (21) o início da sessão virtual extraordinária do plenário que vai analisar questão de ordem apresentada pelo ministro Gilmar Mendes...",
+   "corpo_html": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, convocou para esta segunda-feira (21) o início da sessão virtual extraordinária do plenário que vai analisar questão de ordem apresentada pelo ministro Gilmar Mendes sobre os limites das decisões monocráticas no âmbito da Corte. O julgamento terá início às 12h desta segunda-feira (21/12) e término […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/21/comeca-hoje-e-vai-ate-8-de-janeiro-julgamento-sobre-decisoes-monocraticas-no-stf/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Luciano Nascimento",
+   "data_iso": "2026-12-21T21:52:24+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/21/comeca-hoje-e-vai-ate-8-de-janeiro-julgamento-sobre-decisoes-monocraticas-no-stf/",
+   "tags": [
+    "Brasil",
+    "cassação de decisões",
+    "colegiado no STF",
+    "competência do plenário",
+    "convocação de sessão extraordinária",
+    "decisão monocrática"
+   ]
+  },
+  {
+   "id": "governo-aponta-reducao-de-oleo-no-litoral-de-tres-estados-do-nordeste",
+   "titulo": "Governo aponta redução de óleo no litoral de três estados do Nordeste",
+   "resumo": "Equipes que monitoram a presença de óleo no litoral de estados do Nordeste identificaram no último domingo (20) uma redução do material disperso, informou nesta segunda-feira (21) o Ministério do Meio Ambiente e Mudança do Clima. O...",
+   "corpo_html": "<p>Equipes que monitoram a presença de óleo no litoral de estados do Nordeste identificaram no último domingo (20) uma redução do material disperso, informou nesta segunda-feira (21) o Ministério do Meio Ambiente e Mudança do Clima. O problema afeta a costa da Paraíba, de Pernambuco e do Rio Grande do Norte.</p>\n\n<p>Em nota, <strong>a pasta afirma que não foram mais identificadas manchas de óleo no mar</strong>. Nas vistorias, os servidores de diferentes órgãos públicos federais, estaduais e municipais encontraram apenas “pequenas pelotas e fragmentos de óleo, endurecidos ou pastosos, dispersos na areia, principalmente na linha alcançada pelas marés”.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/novas-manchas-de-oleo-devem-chegar-ao-litoral-da-paraiba\" target=\"_blank\" rel=\"noopener nofollow\">Novas manchas de óleo devem chegar ao litoral da Paraíba.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/satelites-indicam-mais-duas-manchas-de-oleo-no-litoral-do-nordeste\" target=\"_blank\" rel=\"noopener nofollow\">Satélites indicam mais duas manchas de óleo no litoral do Nordeste.</a></li></ul>O ministério explica que o Grupo de Acompanhamento e Avaliação (GAA) não considerou necessário acionar o Plano Nacional de Contingência para Incidentes de Poluição por Óleo em Águas sob Jurisdição Nacional (PNC), porque <strong>o material localizado cobria menos de 1% da superfície de areia em todos os trechos vistoriados</strong>. </p>\n\n<p>Essa condição é classificada como mera presença de vestígios, o menor grau de cobertura adotado na classificação internacional e pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama).</p>\n\n<p>O GAA é formado por representantes do Ibama, da Marinha do Brasil e da Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP). Também integram o grupo os ministérios da Saúde e da Pesca e Aquicultura (MPA) e o Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio).</p>\n\n<p>Para os integrantes do GAA, a redução dos registros verificada no domingo, <strong>a pequena quantidade de resíduos encontrados nas praias e a ausência de manchas no mar reforçam a avaliação de que a ocorrência não está associada a um derramamento de óleo de grandes proporções</strong>.</p>\n\nÓleo em reservas de proteção\n\n<p>De acordo com o ICMBio, também não foi identificada, no último fim de semana, nenhuma nova mancha de óleo na Área de Proteção Ambiental (APA) da Barra do Rio Mamanguape, na Paraíba, nem na Reserva Extrativista (Resex) Acaú-Goiana, na divisa entre Paraíba e Pernambuco.</p>\n\n<p>Na semana passada, as duas unidades de conservação foram atingidas pelo material. Na APA da Barra do Rio Mamanguape, desde o dia 13, foram recolhidos 25,55 kg de resíduos oleosos. Já na Resex Acaú-Goiana, onde a prefeitura está monitorando e removendo óleo da água com o apoio do ICMBio, caranguejos foram afetados.</p>\n\n<p><strong>As Capitanias dos Portos da Paraíba, de Pernambuco e do Rio Grande do Norte instauraram inquéritos administrativos para apurar as circunstâncias da ocorrência</strong>. A Superintendência da Polícia Federal na Paraíba também está apurando o caso.</p>\n\n<p>A ANP não identificou relatos de vazamentos em instalações reguladas que possam estar relacionados às manchas. Marinha e Ibama coletaram amostras do material, que vão ser submetidas a análises laboratoriais a fim de tentar identificar a procedência por meio das características químicas.</p>\n\n<p>Nesta segunda-feira, durante reunião do GAA, representantes dos ministérios da Saúde, da Pesca e Aquicultura e do Meio Ambiente e Mudança do Clima discutiram as medidas necessárias para avaliar eventuais riscos relacionados ao consumo de pescado nas áreas atingidas, com atenção especial aos mariscos.</p>\n\nPreocupação\n\n<p>Também nesta segunda-feira, ao participar da <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governador-de-sergipe-presidira-o-consorcio-nordeste-em-2027\" target=\"_blank\" rel=\"noopener nofollow\">última reunião do Consórcio Nordeste</a> neste ano, em Brasília, a governadora de Pernambuco, Raquel Lyra, disse a jornalistas que o problema preocupa, embora seja pontual.</p>\n\n<p>“A gente vem acompanhando muito de perto […], monitorando, acompanhando, retirando aquilo que já dá para retirar para que haja o mínimo de impacto possível no meio ambiente”, comentou a governadora.</p>\n\n<p>Raquel Lyra destacou que a extensão do atual problema está longe de lembrar o desastre ambiental que, em 2019, atingiu mais de 720 localidades nos nove estados do Nordeste, além do Espírito Santo e do Rio de Janeiro.</p>\n\n<p>A governadora disse acreditar que o incidente ambiental não vai afetar a temporada de férias de verão.</p>\n\n<p>“Importante dizer que [o problema] ainda está isolado. É diferente do que aconteceu anos atrás, quando a gente teve o litoral todo tomado por manchas de óleo. Agora, está pontual. Então, estamos acreditando que vamos continuar batendo o recorde de turistas”, finalizou a governadora.</p>",
+   "imagem": "dados/imagens/governo-aponta-reducao-de-oleo-no-litoral-de-tres-estados-do-nordeste.jpg",
+   "autor": "Alex Rodrigues - Repórter da Agência Brasil",
+   "data_iso": "2026-12-21T18:39:00-03:00",
+   "editoria": "Meio Ambiente",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-aponta-reducao-de-oleo-no-litoral-de-tres-estados-do-nordeste",
+   "tags": [
+    "óleo",
+    "vazamento de óleo",
+    "Nordeste",
+    "paraiba",
+    "Pernambuco",
+    "Rio Grande do Norte"
+   ]
+  },
+  {
+   "id": "em-marcha-pelo-centro-de-sao-paulo-mtst-cobra-tarcisio-e-nunes-por-projetos-de-moradia-pop",
+   "titulo": "Em marcha pelo centro de São Paulo, MTST cobra Tarcísio e Nunes por projetos de moradia popular",
+   "resumo": "“Resistir, ocupar e morar.” Com essas palavras de ordem, integrantes do Movimento dos Trabalhadores Sem-Teto (MTST) realizaram, nesta segunda-feira (21), uma manifestação no centro de São Paulo para cobrar ações concretas do governador...",
+   "corpo_html": "“Resistir, ocupar e morar.” Com essas palavras de ordem, integrantes do Movimento dos Trabalhadores Sem-Teto (MTST) realizaram, nesta segunda-feira (21), uma manifestação no centro de São Paulo para cobrar ações concretas do governador Tarcísio de Freitas e do prefeito Ricardo Nunes para destravar projetos habitacionais parados há meses, além da liberação de recursos para a […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/21/em-marcha-pelo-centro-de-sao-paulo-mtst-cobra-tarcisio-e-nunes-por-projetos-de-moradia-popular/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-21T21:32:39+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/21/em-marcha-pelo-centro-de-sao-paulo-mtst-cobra-tarcisio-e-nunes-por-projetos-de-moradia-popular/",
+   "tags": [
+    "Lutas",
+    "ações concretas governamentais",
+    "ações governamentais",
+    "aportes financeiros",
+    "desbloqueio de projetos",
+    "Dona Deda"
+   ]
+  },
+  {
+   "id": "defesa-civil-do-rio-alerta-para-chuva-intensa-na-maior-parte-do-estado",
+   "titulo": "Defesa Civil do Rio alerta para chuva intensa na maior parte do estado",
+   "resumo": "A Defesa Civil do Rio de Janeiro emitiu nesta segunda-feira (21) um novo alerta meteorológico de chuvas intensas para a maior parte do estado. O aviso, divulgado às 11h20 e com validade até 2h de terça-feira (22), abrange todos os...",
+   "corpo_html": "<p>A Defesa Civil do Rio de Janeiro emitiu nesta segunda-feira (21) um novo alerta meteorológico de chuvas intensas para a maior parte do estado. </p>\n\n<p><strong>O aviso, divulgado às 11h20 e com validade até 2h de terça-feira (22), abrange todos os municípios, exceto os do Norte e Noroeste Fluminense.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/bombeiros-encontram-mais-dois-corpos-apos-chuvas-em-juiz-de-fora\" target=\"_blank\" rel=\"noopener nofollow\">Bombeiros encontram mais dois corpos após chuvas em Juiz de Fora.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/verao-sob-o-efeito-do-el-nino-tera-calor-excessivo-e-chuvas-extremas\" target=\"_blank\" rel=\"noopener nofollow\">Verão sob efeito do El Niño terá calor excessivo e chuvas extremas.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/apos-estragos-de-sabado-rio-tem-previsao-de-mais-pancadas-de-chuvas\" target=\"_blank\" rel=\"noopener nofollow\">Após estragos de sábado, Rio tem previsão de mais pancadas de chuvas.</a></li></ul>A previsão indica pancadas isoladas de chuva moderada a forte, acompanhadas de raios e possibilidade de granizo, em função da atuação de áreas de instabilidade.</p>\n\n<p>Desde sábado (19), a Secretaria de Estado de Defesa Civil e o Corpo de Bombeiros Militar do Rio de Janeiro registraram 101 acionamentos relacionados às chuvas, sendo 97 para o corte de árvores e quatro para deslizamentos de terra e desabamentos de residências.</p>\n\nAngra dos Reis\n\n<p>O caso mais grave ocorreu em Angra dos Reis, no litoral sul, onde um muro de contenção construído pelo governo do estado em 2010 desabou, interditando 35 imóveis. Não houve vítimas. </p>\n\n<p>De acordo com a Defesa Civil municipal de Angra, a interdição tem a finalidade de proteger 32 famílias, que somam 86 pessoas, além de 18 animais de estimação.</p>\n\n<p>“Nossa prioridade é salvar vidas. Por isso, reforçamos que os moradores não devem permanecer nos imóveis interditados nem retornar a eles enquanto não houver liberação da Defesa Civil”, explicou o secretário de Defesa Civil de Angra, Fábio Júnior.</p>\n\n<p>Para acolher quem precisou sair de casa, a prefeitura criou um abrigo temporário no Centro Comunitário do São Bento. Segundo o município, o espaço recebeu dez pessoas de duas famílias, com oferta de alimentação, colchões, materiais de higiene e atendimento médico e psicológico.</p>\n\n<p>A Secretaria de Obras e Habitação já iniciou a demolição de imóveis comprometidos, mas o serviço precisou ser suspenso devido ao encharcamento do solo, para preservar a segurança dos trabalhadores e da comunidade.</p>\n\nPetrópolis\n\n<p>Na região serrana, a Defesa Civil de Petrópolis emitiu um alerta, às 12h50 desta segunda-feira (21), para previsão de chuva moderada a pontualmente forte, podendo vir com raios e rajadas de vento. A prefeitura recomenda:</p>\n\n<ul>\n\t<li>Não trafegar em áreas inundadas;</li>\n\t<li>Ficar atento aos sinais de deslizamento;</li>\n\t<li>Em caso de raios: desligar aparelhos elétricos, ficar longe de tomadas e evitar áreas descampadas;</li>\n\t<li>Em caso de rajadas de vento: evitar áreas abertas; ficar longe de árvores, estruturas metálicas ou objetos soltos;</li>\n\t<li>Em caso de emergência: ligar 199 (Defesa Civil) ou 193 (Corpo de Bombeiros); </li>\n\t<li>Acompanhar os comunicados oficiais da Defesa Civil.</li>\n</ul>",
+   "imagem": "dados/imagens/defesa-civil-do-rio-alerta-para-chuva-intensa-na-maior-parte-do-estado.jpg",
+   "autor": "Douglas Corrêa - Repórter da Agência Brasil",
+   "data_iso": "2026-12-21T18:14:00-03:00",
+   "editoria": "Meio Ambiente",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-do-rio-alerta-para-chuva-intensa-na-maior-parte-do-estado",
+   "tags": [
+    "Defesa Civil",
+    "Chuvas",
+    "Temporais",
+    "Angra dos Reis",
+    "Petrópolis",
+    "Rio de Janeiro"
+   ]
+  },
+  {
+   "id": "governadores-do-nordeste-discutem-recursos-e-crise-climatica-com-uniao",
+   "titulo": "Governadores do Nordeste discutem recursos e crise climática com União",
+   "resumo": "Governadores, governadoras e representantes dos nove estados da região Nordeste participam, nesta segunda-feira (21), de uma reunião do Consórcio Nordeste – grupo criado em 2019 para estimular a cooperação regional, atrair investimentos e...",
+   "corpo_html": "Governadores, governadoras e representantes dos nove estados da região Nordeste participam, nesta segunda-feira (21), de uma reunião do Consórcio Nordeste – grupo criado em 2019 para estimular a cooperação regional, atrair investimentos e viabilizar projetos conjuntos. O encontro deve contar com a participação da ministra da Casa Civil, Miriam Belchior, e servirá para que governadoras, […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/21/governadores-do-nordeste-discutem-recursos-e-crise-climatica-com-uniao/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Alex Rodrigues",
+   "data_iso": "2026-12-21T21:06:53+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/21/governadores-do-nordeste-discutem-recursos-e-crise-climatica-com-uniao/",
+   "tags": []
+  },
+  {
+   "id": "helena-cecilia-e-miguel-foram-os-nomes-mais-registrados-em-2026",
+   "titulo": "Helena, Cecília e Miguel foram os nomes mais registrados em 2026",
+   "resumo": "Helena, Cecília e Miguel lideram o ranking dos nomes mais registrados no Brasil em 2026, segundo a Associação Nacional dos Registradores de Pessoas Naturais (Arpen-Brasil). Os dados contabilizam os registros feitos até a última terça-feira...",
+   "corpo_html": "<p><strong>Helena, Cecília e Miguel lideram o <em>ranking</em> dos nomes mais registrados no Brasil em 2026, </strong>segundo a Associação Nacional dos Registradores de Pessoas Naturais (Arpen-Brasil). Os dados contabilizam os registros feitos até a última terça-feira (15).</p>\n\n<p>Helena foi o nome mais escolhido para bebês no Brasil pelo terceiro ano consecutivo, com 28.430 registros. Em segundo lugar está Cecília (21.246), que ocupou a quinta posição em 2025.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2025-11/confira-nomes-e-sobrenomes-mais-comuns-no-pais-segundo-o-ibge\" target=\"_blank\" rel=\"noopener nofollow\">Confira nomes e sobrenomes mais comuns no país, segundo o IBGE.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2025-11/neymar-romario-helena-futebol-e-novela-influenciam-nomes-no-brasil\" target=\"_blank\" rel=\"noopener nofollow\">Neymar, Romário, Helena: futebol e novela influenciam nomes no Brasil .</a></li></ul>Miguel foi o terceiro mais escolhido, com 20.831 registros. O nome voltou a liderar o <em>ranking</em> masculino depois de ter sido desbancado por Ravi, no ano passado.</p>\n\n<p>Maria Cecília (19.090) ficou em quarto lugar como o único nome composto do top 10 geral. Em seguida está Aurora, com 18.731 registros.</p>\n\n<p>Ravi, o segundo nome mais escolhido de 2025, caiu para a sexta posição neste ano, com 17.285 registros.</p>\n\n<p>O nome Benício (15.806) conquistou o décimo lugar estando, pela primeira vez, entre os dez mais escolhidos do país desde o início da série histórica da Arpen-Brasil, em 2015. Já Theo, presente nas listas gerais desde 2020, ficou de fora neste ano. </p>\n\n<p>No <em>ranking</em> feminino, Maria Helena e Maria Alice desbancaram Isis e Heloísa. Levi apareceu pela primeira vez entre os dez nomes masculinos preferidos, enquanto a dupla Gael e Noah saiu da lista.</p>\n\nDez nomes mais registrados em 2026:\n\n<ol>\n\t<li>Helena – 28.430</li>\n\t<li>Cecília – 21.246</li>\n\t<li>Miguel – 20.831</li>\n\t<li>Maria Cecília – 19.090</li>\n\t<li>Aurora – 18.731</li>\n\t<li>Ravi – 17.285</li>\n\t<li>Maitê – 16.588</li>\n\t<li>Arthur – 16.502</li>\n\t<li>Heitor – 16.345</li>\n\t<li>Benício – 15.806</li>\n</ol>\n\nDez nomes masculinos mais registrados em 2026\n\n<ol>\n\t<li>Miguel – 20.831</li>\n\t<li>Ravi – 17.285</li>\n\t<li>Arthur – 16.502</li>\n\t<li>Heitor – 16.345</li>\n\t<li>Benício – 15.806</li>\n\t<li>Theo – 15.100</li>\n\t<li>Samuel – 14.087</li>\n\t<li>Bernardo – 13.818</li>\n\t<li>Davi – 13.661</li>\n\t<li>Levi – 12.640</li>\n</ol>\n\nDez nomes femininos mais registrados em 2026\n\n<ol>\n\t<li>Helena – 28.430</li>\n\t<li>Cecília – 21.246</li>\n\t<li>Maria Cecília – 19.090</li>\n\t<li>Aurora – 18.731</li>\n\t<li>Maitê – 16.588</li>\n\t<li>Alice – 14.017</li>\n\t<li>Maria Helena – 13.173</li>\n\t<li>Laura – 12.585</li>\n\t<li>Maria Alice – 11.462</li>\n\t<li>Antonella – 11.306</li>\n</ol>\n\n<p><em>*Estagiária sob supervisão da jornalista Mariana Tokarnia</em></p>",
+   "imagem": "dados/imagens/helena-cecilia-e-miguel-foram-os-nomes-mais-registrados-em-2026.jpg",
+   "autor": "Ana Beatriz Oliveira* – Agência Brasil",
+   "data_iso": "2026-12-21T18:01:00-03:00",
+   "editoria": "Geral",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/helena-cecilia-e-miguel-foram-os-nomes-mais-registrados-em-2026",
+   "tags": [
+    "Arpen",
+    "ranking",
+    "Nomes",
+    "Helena",
+    "Miguel",
+    "Cecília"
+   ]
+  },
+  {
+   "id": "congresso-aprova-tornar-obsolescencia-programada-uma-pratica-abusiva",
+   "titulo": "Congresso aprova tornar obsolescência programada uma prática abusiva",
+   "resumo": "A Câmara dos Deputados aprovou nesta segunda-feira (21) uma proposta para classificar como prática abusiva a obsolescência programada e a recusa a realizar a manutenção de produto que tenha sido previamente reparado fora das assistências...",
+   "corpo_html": "<p>A Câmara dos Deputados aprovou nesta segunda-feira (21) uma proposta para classificar como prática abusiva a obsolescência programada e a recusa a realizar a manutenção de produto que tenha sido previamente reparado fora das assistências técnicas autorizadas.</p>\n\n<p>O <a href=\"https://www25.senado.leg.br/web/atividade/materias/-/materia/162652\" target=\"_blank\" rel=\"noopener nofollow\">Projeto de Lei (PL) 805/2024</a> inclui a obsolescência programada no Código de Defesa do Consumidor e entrará em vigor se receber a sanção do presidente da República, Luiz Inácio Lula da Silva.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/camara-aprova-exigencia-de-educador-fisico-em-academias-veja-regras\" target=\"_blank\" rel=\"noopener nofollow\">Câmara aprova exigência de educador físico em academias; veja regras.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-pl-que-proibe-recusa-de-abertura-de-conta-politicos\" target=\"_blank\" rel=\"noopener nofollow\">Câmara aprova PL que proíbe recusa de abertura de conta a políticos.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/pl-dos-mercados-digitais-e-aprovado-no-senado-e-segue-para-sancao\" target=\"_blank\" rel=\"noopener nofollow\">PL dos Mercados Digitais é aprovado no Senado e segue para sanção.</a></li></ul>Essa prática ocorre quando fabricante ou fornecedor manipula artificialmente a durabilidade de um produto ou seus componentes.</p>\n\nCódigo de Defesa do Consumidor\n\n<p><strong>O Código de Defesa do Consumidor passará a explicitar como direitos do consumidor a proteção contra a obsolescência programada e a livre escolha sobre o local de reparo dos produtos adquiridos</strong>, ficando ao seu critério a decisão sobre a preservação da garantia de fábrica. </p>\n\n<p>A exceção será para a obsolescência decorrente de norma estatal.</p>\n\n<p>O relator do projeto, Júlio Arcoverde (PP-PI), argumentou que a obsolescência programada não se resume à fabricação de bens com menor durabilidade.</p>\n\n<p>Para o parlamentar, ela também se manifesta quando o próprio fornecedor cria obstáculos à manutenção, inclusive com a adoção de mecanismos tecnológicos que dificultam ou impedem o conserto fora das redes autorizadas. </p>\n\n<p>“Não parece razoável que um bem ainda passível de utilização tenha de ser descartado simplesmente porque o acesso a uma peça, a uma ferramenta ou a uma informação técnica foi restringido, assim como não se justifica que o consumidor fique condicionado a recorrer exclusivamente à assistência técnica indicada pelo fabricante”, afirmou.</p>\n\nDireito ao reparo\n\n<p>O projeto também trata do direito ao reparo e da proibição do chamado pareamento de peças. Pela proposta, <strong>deverá ser garantido aos consumidores, direta ou indiretamente, o acesso a ferramentas, peças sobressalentes, informações e manuais explicativos necessários ao reparo dos produtos comercializados</strong>.</p>\n\n<p>Essa obrigação caberá tanto ao fabricante, ao produtor e ao construtor, nacional ou estrangeiro, quanto ao importador. </p>\n\n<p>Essas ferramentas e peças sobressalentes devem ter sua oferta garantida por um prazo mínimo de cinco anos, contado da inserção do produto no mercado de consumo. As empresas que desrespeitarem o direito ao reparo poderão ser multadas entre R$ 10 mil e R$ 50 mil.</p>",
+   "imagem": "dados/imagens/congresso-aprova-tornar-obsolescencia-programada-uma-pratica-abusiva.jpg",
+   "autor": "Luciano Nascimento - repórter da Agência Brasil",
+   "data_iso": "2026-12-21T17:45:00-03:00",
+   "editoria": "Política",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-tornar-obsolescencia-programada-uma-pratica-abusiva",
+   "tags": [
+    "obsolescência programada",
+    "Congresso Nacional",
+    "Câmara dos Deputados",
+    "tecnologia",
+    "Assistência Técnica"
+   ]
+  },
+  {
+   "id": "o-brasil-precisa-superar-essa-logica-de-tratar-a-alimentacao-como-mercadoria-diz-mst",
+   "titulo": "‘O Brasil precisa superar essa lógica de tratar a alimentação como mercadoria’, diz MST",
+   "resumo": "Reforma agrária, assistência social e crédito a assentamentos e à agroecologia são as principais reivindicações do Movimento dos Trabalhadores Rurais Sem Terra (MST) para o próximo governo do presidente Luiz Inácio Lula da Silva (PT). “O...",
+   "corpo_html": "Reforma agrária, assistência social e crédito a assentamentos e à agroecologia são as principais reivindicações do Movimento dos Trabalhadores Rurais Sem Terra (MST) para o próximo governo do presidente Luiz Inácio Lula da Silva (PT). “O Brasil precisa superar essa lógica de tratar a alimentação como mercadoria”, afirmou Márcio José dos Santos, da coordenação do […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/21/o-brasil-precisa-superar-essa-logica-de-tratar-a-alimentacao-como-mercadoria-diz-mst/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Ana Rosa Carrara",
+   "data_iso": "2026-12-21T20:44:18+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/21/o-brasil-precisa-superar-essa-logica-de-tratar-a-alimentacao-como-mercadoria-diz-mst/",
+   "tags": [
+    "Rádio Brasil de Fato",
+    "acesso ao crédito",
+    "agricultura familiar",
+    "agricultura familiar no Brasil",
+    "agroecologia",
+    "alimentação como mercadoria"
+   ]
+  },
+  {
+   "id": "municipios-gauchos-recebem-vans-para-ampliar-transporte-de-pacientes-do-sus",
+   "titulo": "Municípios gaúchos recebem vans para ampliar transporte de pacientes do SUS",
+   "resumo": "Veículos entregues pelo Ministério da Saúde integram o Novo PAC Saúde e receberam investimento superior a R$ 2,7 milhões Fonte",
+   "corpo_html": "Veículos entregues pelo Ministério da Saúde integram o Novo PAC Saúde e receberam investimento superior a R$ 2,7 milhões\n<p><a href=\"https://www.brasildefato.com.br/2026/12/21/municipios-gauchos-recebem-vans-para-ampliar-transporte-de-pacientes-do-sus/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-21T20:42:26+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/21/municipios-gauchos-recebem-vans-para-ampliar-transporte-de-pacientes-do-sus/",
+   "tags": [
+    "Saúde",
+    "acesso à saúde",
+    "agora tem especialistas",
+    "ampliação do sus",
+    "Caminhos da Saúde",
+    "desigualdades no acesso à saúde"
+   ]
+  },
+  {
+   "id": "anvisa-proibe-venda-de-produto-antimofo-sem-registro-sanitario",
+   "titulo": "Anvisa proíbe venda de produto antimofo, sem registro sanitário",
+   "resumo": "A Agência Nacional de Vigilância Sanitária (Anvisa) determinou a apreensão do produto Stop Mofo, comercializado em marketplaces na internet, como sites de revenda e também no Instagram. O produto, indicado para retirar mofo de superfícies...",
+   "corpo_html": "<p><strong>A Agência Nacional de Vigilância Sanitária (Anvisa) determinou a apreensão do produto Stop Mofo, comercializado em <em>marketplaces</em> na internet, como <em>sites</em> de revenda e também no Instagram. O produto, indicado para retirar mofo de superfícies como paredes, pisos e armários, não tem registro sanitário e a fabricante não tem autorização de funcionamento.</strong></p>\n\n<p>Assim, estão proibidas a comercialização, a distribuição, a fabricação e a propaganda do produto. O rótulo não descreve quais as substâncias exatas que compõem a fórmula, trazendo apenas descrições superficiais. <strong>A fabricante não tem <em>site</em> na internet ou contato conhecido</strong>.</p>\n\n<p><strong>Outro produto com proibição determinada hoje é o Vulcão Poderoso, indicado para desentupir pias, ralos e vasos sanitários.</strong></p>\n\n<blockquote>\n<p>“Também neste caso, ficam proibidos a comercialização, a distribuição, a fabricação, a propaganda e o uso”, afirmou a autarquia, em nota.</p>\n</blockquote>\n\n<p>A exemplo do Stop Mofo, a empresa também não tem registro e autorização para produção e venda. A reportagem tenta contato com a fabricante. Caso haja resposta, a matéria será atualizada.</p>",
+   "imagem": "dados/imagens/anvisa-proibe-venda-de-produto-antimofo-sem-registro-sanitario.jpg",
+   "autor": "Marcelo Brandão - Repórter da Agência Brasil",
+   "data_iso": "2026-12-21T17:35:00-03:00",
+   "editoria": "Saúde",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-proibe-venda-de-produto-antimofo-sem-registro-sanitario",
+   "tags": [
+    "Anvisa",
+    "produto antimofo",
+    "Stop Mofo",
+    "Vulcão Poderoso",
+    "registro sanitário"
+   ]
+  },
+  {
+   "id": "governador-de-sergipe-presidira-o-consorcio-nordeste-em-2027",
+   "titulo": "Governador de Sergipe presidirá o Consórcio Nordeste em 2027",
+   "resumo": "O governador de Sergipe, Fábio Mitidieri (PSD), foi eleito para presidir o Consórcio Nordeste em 2027. O grupo reúne, desde 2019, os nove estados da região com o objetivo de estimular a cooperação, atrair investimentos e viabilizar...",
+   "corpo_html": "<p><strong>O governador de Sergipe, Fábio Mitidieri (PSD), foi eleito para presidir o Consórcio Nordeste em 2027. O grupo reúne, desde 2019, os nove estados da região com o objetivo de estimular a cooperação, atrair investimentos e viabilizar projetos conjuntos.</strong></p>\n\n<p>Mitidieri foi eleito por unanimidade <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governadores-do-nordeste-discutem-recursos-crise-climatica-com-uniao\" target=\"_blank\" rel=\"noopener nofollow\">durante a última reunião</a> do colegiado, realizada nesta segunda-feira (21), em Brasília (DF).</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governadores-do-nordeste-discutem-recursos-crise-climatica-com-uniao\" target=\"_blank\" rel=\"noopener nofollow\">Governadores do Nordeste discutem recursos e crise climática com União.</a></li></ul>Ao agradecer a seus pares, o novo presidente do consórcio comentou que o próximo ano será “desafiador” para todo o Brasil, mas que as lideranças políticas nordestinas seguirão atuando para “transformar oportunidades em ações concretas que ajudem a desenvolver a região”.</p>\n\n<blockquote>\n<p>“Sabemos que será um ano em que o governo federal já sinalizou que teremos alguns desafios, arrocho, um pouco de arrumação da casa, como se diz. A Região Nordeste está à disposição para colaborar, mas sem perder de foco as nossas prioridades, nossas demandas”, afirmou Mitidieri.</p>\n</blockquote>\n\n<p>Ao falar sobre os “desafios de infraestrutura” e as oportunidades regionais, Mitidieri destacou que o Nordeste tem um papel estratégico para a promoção do desenvolvimento nacional.</p>\n\n<p>“Uma região que tem quase 30% da população e apenas 14% do PIB. Que tem desafios de infraestrutura, mas também tem muitas oportunidades”, disse o governador sergipano.</p>\n\nReunião\n\n<!-- scald=483565:cheio_8colunas -->\n            \n        \n    <!-- END scald=483565 -->\nO governador de Sergipe, Fábio Mitidieri, durante reunião do Consórcio Nordeste para debater investimentos e agenda climática - Foto: <strong>Bruno Peres/Agência Brasil</strong><!--END copyright=483565--><br>\n\n<p>Além de Mitidieri, participaram da reunião desta segunda, presencialmente, o governador da Bahia, Jerônimo Rodrigues, e a governadora de Pernambuco, Raquel Lyra, além do secretário estadual de Comunicação de Alagoas, Wendel Palhares.</p>\n\n<p>Já a governadora do Rio Grande do Norte, Fátima Bezerra, e os governadores da Paraíba, Lucas Ribeiro, e do Piauí, Rafael Fonteles, bem como a vice-governadora do Ceará, Jade Romero, participaram virtualmente do encontro, que também contou com a participação de parlamentares nordestinos e da ministra da Casa Civil, Miriam Belchior, que deixou o local sem falar com a imprensa.</p>\n\n<p>De acordo com Mitidieri, a conversa com a ministra serviu para alinhar o diálogo entre o governo federal e os mandatários nordestinos.</p>\n\n<p>“A ministra Miriam veio trazer a palavra do governo federal, mas também ouvir os nossos anseios para o ano de 2027 e, por que não dizer, para os próximos quatro anos”, comentou o governador.</p>\n\n<p>Segundo ele, entre os “temas relevantes” abordados com a ministra estão os investimentos na região e as ações de enfrentamento às emergências climáticas.</p>\n\n<p>O tema de maior urgência, contudo, foi o impacto dos efeitos do El Niño na região. Segundo o governador sergipano, o fenômeno climático intensificou os problemas decorrentes da costumeira estiagem que, neste ano, está se prolongando além do habitual.</p>\n\n<p>De acordo com Mitidieri, diante do “momento difícil” que está afetando o cotidiano da população, a ministra “abriu as portas do governo federal” para buscar o encaminhamento de soluções rápidas, como a ampliação do serviço de carros-pipa, a oferta de material forrageiro, a construção de cisternas e a renegociação de dívidas rurais — aliadas a obras estruturantes de longo prazo, entre elas novas adutoras, a transposição e a revitalização do Rio São Francisco.</p>\n\n<p>“Mas não havia a possibilidade de a gente sair daqui, hoje, com fatos concretos, a não ser o compromisso real de que, nos próximos dias e meses, possamos transformar os pleitos [dos governadores] em ações concretas”, acrescentou Mitidieri. </p>",
+   "imagem": "dados/imagens/governador-de-sergipe-presidira-o-consorcio-nordeste-em-2027.jpg",
+   "autor": "Alex Rodrigues – Repórter da Agência Brasil",
+   "data_iso": "2026-12-21T17:31:00-03:00",
+   "editoria": "Política",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governador-de-sergipe-presidira-o-consorcio-nordeste-em-2027",
+   "tags": [
+    "Consórcio Nordeste",
+    "Fábio Mitidieri",
+    "El Niño",
+    "Seca",
+    "Estiagem"
+   ]
+  },
+  {
+   "id": "democratas-nos-eua-tentam-barrar-ataque-de-trump-a-cuba-mexico-e-china-tambem-condenam-agr",
+   "titulo": "Democratas nos EUA tentam barrar ataque de Trump a Cuba; México e China também condenam agressões à ilha",
+   "resumo": "Parlamentares do Partido Democrata dos Estados Unidos anunciaram nesta segunda-feira (21) que apresentarão, na próxima legislatura do Congresso, um projeto de lei para impedir que recursos públicos sejam utilizados em uma eventual operação...",
+   "corpo_html": "Parlamentares do Partido Democrata dos Estados Unidos anunciaram nesta segunda-feira (21) que apresentarão, na próxima legislatura do Congresso, um projeto de lei para impedir que recursos públicos sejam utilizados em uma eventual operação militar contra Cuba. As ameaças do governo de Donald Trump à ilha caribenha também foram condenadas pelos governos do México e da […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/21/democratas-nos-eua-tentam-barrar-ataque-de-trump-a-cuba-mexico-e-china-tambem-condenam-agressoes-a-ilha/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Lucas Estanislau",
+   "data_iso": "2026-12-21T20:06:37+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/21/democratas-nos-eua-tentam-barrar-ataque-de-trump-a-cuba-mexico-e-china-tambem-condenam-agressoes-a-ilha/",
+   "tags": [
+    "Internacional",
+    "autodeterminação cubana",
+    "Bloqueio econômico contra Cuba",
+    "China condena ameaças",
+    "claudia sheinbaum",
+    "crise humanitária em cuba"
+   ]
+  },
+  {
+   "id": "manutencao-de-ministros-expoe-dificuldade-de-articulacao-na-montagem-de-lula-4-avalia-cien",
+   "titulo": "Manutenção de ministros expõe dificuldade de articulação na montagem de Lula 4, avalia cientista político",
+   "resumo": "A montagem da equipe ministerial para o quarto mandato do presidente Luiz Inácio Lula da Silva (PT) avançou neste domingo (20) com a confirmação da permanência de Esther Dweck na Gestão e Inovação em Serviços Públicos, Luiz Marinho no...",
+   "corpo_html": "A montagem da equipe ministerial para o quarto mandato do presidente Luiz Inácio Lula da Silva (PT) avançou neste domingo (20) com a confirmação da permanência de Esther Dweck na Gestão e Inovação em Serviços Públicos, Luiz Marinho no Trabalho e Margareth Menezes na Cultura, além da manutenção já anunciada de Alexandre Padilha na Saúde. […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/21/manutencao-de-ministros-expoe-dificuldade-de-articulacao-na-montagem-de-lula-4-avalia-cientista-politico/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-21T19:50:24+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/21/manutencao-de-ministros-expoe-dificuldade-de-articulacao-na-montagem-de-lula-4-avalia-cientista-politico/",
+   "tags": [
+    "2028",
+    "alexandre padilha",
+    "análise política",
+    "brasil",
+    "brasil de fato",
+    "camilo santana"
+   ]
+  },
+  {
+   "id": "plenario-do-stf-vai-avaliar-adiamento-da-reforma-tributaria-para-marco",
+   "titulo": "Plenário do STF vai avaliar adiamento da reforma tributária para março",
+   "resumo": "O plenário virtual do Supremo Tribunal Federal (STF) avalia, a partir das 18h desta segunda (21), a decisão do ministro Dias Toffoli de aprovar acordo para adiar o início da reforma tributária para 1º de março de 2027. A sessão foi...",
+   "corpo_html": "<p><strong>O plenário virtual do Supremo Tribunal Federal (STF) avalia, a partir das 18h desta segunda (21), a decisão do ministro Dias Toffoli de aprovar acordo para adiar o início da reforma tributária para 1º de março de 2027.</strong></p>\n\n<p>A sessão foi convocada pelo presidente do STF, ministro Edson Fachin. O término está previsto para as 18h de terça (22).</p>\n\nConfederações e União em acordo\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-aprova-acordo-de-r-1-bilhao-entre-uniao-e-rondonia\" target=\"_blank\" rel=\"noopener nofollow\">STF aprova acordo de R$ 1 bilhão entre União e Rondônia.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-reduz-penas-de-mais-27-condenados-por-atos-golpistas\" target=\"_blank\" rel=\"noopener nofollow\">Moraes reduz penas de mais 27 condenados por atos golpistas .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-condena-ex-assessor-de-moraes-11-anos-de-prisao\" target=\"_blank\" rel=\"noopener nofollow\">STF condena ex-assessor de Moraes a 11 anos de prisão.</a></li></ul>O acordo de adiamento foi firmado entre a União, o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e confederações nacionais representativas dos setores econômicos. </p>\n\n<p><strong>O entendimento prevê o adiamento do início da cobrança da Contribuição sobre Bens e Serviços (CBS), da aplicação das novas alíquotas do Imposto sobre Bens e Serviços (IBS) e da implementação do Imposto Seletivo (IS), inicialmente previstos para 1º de janeiro de 2027.</strong></p>\n\nCircunstâncias\n\n<p><strong>Toffoli destacou, na decisão, que os próprios representantes da administração tributária passaram a reconhecer os riscos de “insegurança jurídica” se houvesse cobrança a partir de janeiro. </strong>O ministro considerou que as circunstâncias legitimam o acordo.</p>\n\n<blockquote>\n<p>\"Nesse contexto, a solução consensual de conflitos apresenta-se muitas vezes como valoroso instrumento para que as partes alcancem solução mais adequada e justa a seus conflitos, o que por vezes propicia mais amplo acesso à Justiça\", escreveu o ministro.</p>\n</blockquote>\n\n<p>Ele acrescentou que o acordo contribui com a “pacificação social” ao reconhecer a complexidade de implantação “de um novo regime tributário e se consideram as incertezas e as preocupações quanto aos riscos de elevação da carga tributária efetiva e aos impactos sobre os diversos setores da economia”.</p>\n\nAprimoramento\n\n<p>Segundo o acordo, os meses de janeiro e fevereiro do ano que vem vão ser destinados à continuidade dos testes, ao aprimoramento dos sistemas das administrações tributárias, à complementação normativa e à adaptação das empresas.</p>\n\n<p>Durante esse período, permanece em vigor o regime tributário de 2026, com a cobrança integral do PIS/Pasep, da Cofins, do IPI e do IOF-Seguros, além da manutenção da sistemática de tributação do ICMS e do ISS.</p>\n\n<p>Além da União e do Comitê Gestor do IBS, o acordo foi assinado pelas confederações nacionais da Indústria (CNI), da Agricultura e Pecuária do Brasil (CNA), do Comércio de Bens, Serviços e Turismo (CNC) e do Transporte (CNT), com a adesão da Confederação Nacional de Serviços (CNS).</p>",
+   "imagem": "dados/imagens/plenario-do-stf-vai-avaliar-adiamento-da-reforma-tributaria-para-marco.jpg",
+   "autor": "Luiz Cláudio Ferreira - Repórter da Agência Brasil",
+   "data_iso": "2026-12-21T16:32:00-03:00",
+   "editoria": "Justiça",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/plenario-do-stf-vai-avaliar-adiamento-da-reforma-tributaria-para-marco",
+   "tags": [
+    "stf",
+    "reforma tributária",
+    "Dias Toffolli"
+   ]
+  },
+  {
+   "id": "nao-posso-me-calar-jorge-vercillo-relata-como-apoio-a-lula-e-criticas-a-extrema-direita-mu",
+   "titulo": "‘Não posso me calar’: Jorge Vercillo relata como apoio a Lula e críticas à extrema direita mudaram sua relação com o público",
+   "resumo": "O cantor e compositor Jorge Vercillo vê pessoas cada vez mais jovens conhecerem seu trabalho e aparecerem na plateia de seus shows. “No último ano a gente renovou muito público, virou quase o show do titio Jorge”, brinca em entrevista ao...",
+   "corpo_html": "O cantor e compositor Jorge Vercillo vê pessoas cada vez mais jovens conhecerem seu trabalho e aparecerem na plateia de seus shows. “No último ano a gente renovou muito público, virou quase o show do titio Jorge”, brinca em entrevista ao Conversa Bem Viver, programa da Rádio Brasil de Fato. Parte do sucesso rejuvenescido relaciona-se […]\n<p><a href=\"https://www.brasildefato.com.br/podcast/bem-viver/2026/12/21/nao-posso-me-calar-jorge-vercillo-relata-como-apoio-a-lula-e-criticas-a-extrema-direita-mudaram-sua-relacao-com-o-publico/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Conversa Bem Viver",
+   "data_iso": "2026-12-21T19:29:20+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/podcast/bem-viver/2026/12/21/nao-posso-me-calar-jorge-vercillo-relata-como-apoio-a-lula-e-criticas-a-extrema-direita-mudaram-sua-relacao-com-o-publico/",
+   "tags": [
+    "arte e democracia",
+    "brics",
+    "canções",
+    "compositor",
+    "copacabana",
+    "cultura"
+   ]
+  },
+  {
+   "id": "camara-aprova-exigencia-de-educador-fisico-em-academias-veja-regras",
+   "titulo": "Câmara aprova exigência de educador físico em academias; veja regras",
+   "resumo": "A Câmara dos Deputados aprovou nesta segunda-feira (21) um projeto de lei que traz uma série de regras de segurança para o funcionamento das academias em território nacional. O texto segue para análise do Senado, onde também precisa...",
+   "corpo_html": "<p>A Câmara dos Deputados aprovou nesta segunda-feira (21) um projeto de lei que traz uma série de regras de segurança para o funcionamento das academias em território nacional. O texto segue para análise do Senado, onde também precisa tramitar e ser votado para poder entrar em vigor.</p>\n\n<p><strong>Entre as obrigações está manter, no mínimo, um profissional de educação física devidamente habilitado em cada unidade durante o período de funcionamento. </strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-pl-que-proibe-recusa-de-abertura-de-conta-politicos\" target=\"_blank\" rel=\"noopener nofollow\">Câmara aprova PL que proíbe recusa de abertura de conta a políticos.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/pl-dos-mercados-digitais-e-aprovado-no-senado-e-segue-para-sancao\" target=\"_blank\" rel=\"noopener nofollow\">PL dos Mercados Digitais é aprovado no Senado e segue para sanção.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-orcamento-para-2027-com-despesas-de-r-75-trilhoes\" target=\"_blank\" rel=\"noopener nofollow\">Congresso aprova orçamento para 2027 com despesas de R$ 7,5 trilhões.</a></li></ul>O <a href=\"https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661296\" target=\"_blank\" rel=\"noopener nofollow\">Projeto de Lei 6.059/2026</a> determina ainda que os estabelecimentos exijam que os alunos preencham um formulário sobre condições que possam afetar sua segurança durante a prática regular de atividades físicas.</p>\n\n<p>Preencher esse formulário será considerado requisito para a efetivação e a renovação da matrícula, e o documento deverá ser atualizado anualmente. A ficha poderá estar em meio físico ou eletrônico, observadas as regras da Lei Geral de Proteção de Dados (LGPD).</p>\n\n<p>Caso o interessado em se matricular relate alguma condição que pode afetar sua segurança durante os exercícios, ele terá que apresentar atestado médico de aptidão física, em meio físico ou eletrônico.</p>\n\n<p>Serão ressalvadas as hipóteses de dispensa ou triagem complementar definidas em regulamento do Executivo federal com base em critérios técnicos de risco.</p>\n\nDesfibrilador\n\n<p>O projeto determina também que as academias tenham ao menos um desfibrilador externo automático (DEA) em condições adequadas de funcionamento e pronto para utilização em emergências. <strong>Essa exigência vale para as unidades com mais de 1 mil alunos com matrícula ativa</strong>.</p>\n\n<p>O equipamento deverá permanecer em local de fácil acesso, devidamente sinalizado e identificado, e estar disponível durante todo o período de funcionamento da unidade. O desfibrilador precisará passar por manutenção preventiva e pelas verificações periódicas recomendadas pelo fabricante.</p>\n\n<p>Os funcionários e colaboradores designados para o atendimento de emergências deverão receber capacitação periódica para identificar situações de parada cardiorrespiratória, acionar os serviços de emergência e utilizar o DEA.</p>\n\nProteção e sustentabilidade\n\n<p>Os deputados aprovaram um texto substitutivo ao projeto, de autoria do deputado Átila Lira (PP-PI). O relator da matéria, Doutor Luizinho (PP-RJ), destacou que a medida busca o equilíbrio entre a proteção dos frequentadores e a sustentabilidade dos empreendimentos.</p>\n\n<p>“Contribui para fortalecer a segurança dos usuários, além de evitar assimetrias regionais e harmonizar boas práticas já adotadas em leis estaduais e distrital, como as de São Paulo, Pernambuco e do Distrito Federal”, afirmou.</p>",
+   "imagem": "dados/imagens/camara-aprova-exigencia-de-educador-fisico-em-academias-veja-regras.jpg",
+   "autor": "Luciano Nascimento - repórter da Agência Brasil",
+   "data_iso": "2026-12-21T16:20:00-03:00",
+   "editoria": "Saúde",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/camara-aprova-exigencia-de-educador-fisico-em-academias-veja-regras",
+   "tags": [
+    "academia",
+    "Câmara dos Deputados",
+    "educação física",
+    "exercício físico",
+    "Senado",
+    "projeto de lei"
+   ]
+  },
+  {
+   "id": "stf-aprova-acordo-de-r-1-bilhao-entre-uniao-e-rondonia",
+   "titulo": "STF aprova acordo de R$ 1 bilhão entre União e Rondônia",
+   "resumo": "O ministro Gilmar Mendes, do Supremo Tribunal Federal (STF), aprovou oficialmente um acordo entre a Advocacia Geral da União (AGU) e o governo de Rondônia, no valor de R$ 1 bilhão, que prevê uma redução de dívida daquele estado. Segundo...",
+   "corpo_html": "<p><strong>O ministro Gilmar Mendes, do Supremo Tribunal Federal (STF), aprovou oficialmente um acordo entre a Advocacia Geral da União (AGU) e o governo de Rondônia, no valor de R$ 1 bilhão, que prevê uma redução de dívida daquele estado.</strong></p>\n\n<p><strong>Segundo explica a AGU, a ação trata da transferência para os quadros federais de servidores do extinto território e do ressarcimento dos salários pagos pelo Estado.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-reduz-penas-de-mais-27-condenados-por-atos-golpistas\" target=\"_blank\" rel=\"noopener nofollow\">Moraes reduz penas de mais 27 condenados por atos golpistas .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/comeca-hoje-julgamento-sobre-decisoes-monocraticas-no-stf\" target=\"_blank\" rel=\"noopener nofollow\">Começa hoje julgamento sobre decisões monocráticas no STF.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-condena-ex-assessor-de-moraes-11-anos-de-prisao\" target=\"_blank\" rel=\"noopener nofollow\">STF condena ex-assessor de Moraes a 11 anos de prisão.</a></li></ul>No documento que celebrou o acordo, o advogado-geral da União, Jorge Messias, destacou que, ao optar pelo consenso, o governo encerra um processo que poderia se estender “por anos até a execução final”.</p>\n\n<p>Para o governador de Rondônia, Marcos Rocha, a pacto serve de exemplo e legado para todo o país. O processo é considerado o maior da história da unidade federativa e envolve mais de 5 mil servidores.</p>\n\n<p><strong>Para chegar ao valor global de R$ 1 bilhão, a equipe técnica da AGU analisou mais de dois milhões de lançamentos de folha de pagamento. O montante cobre tanto as obrigações vencidas quanto as que ainda seriam pagas.</strong></p>\n\n<p>“Em vez de gerar precatórios ou desembolso imediato em espécie, o crédito será utilizado para amortizar o contrato de refinanciamento da dívida de Rondônia com a União, cujo saldo devedor supera R$ 2,86 bilhões”, apontou a AGU.</p>\n\nControvérsia\n\n<p>A controvérsia começou quando houve a transição administrativa após a criação do estado de Rondônia. Servidores públicos ligados ao antigo Território Federal passaram a ter o direito constitucional de optar pela transposição aos quadros da União.</p>\n\n<p>Enquanto havia análise de processos, o estado de Rondônia arcou com a remuneração desses trabalhadores.</p>\n\n<p>A ação chegou ao STF em 2018 e teve decisão definitiva em fevereiro de 2024. A União foi condenada a concluir as análises e a ressarcir o Estado.</p>\n\n<p>Além da definição dos valores, a União se comprometeu a concluir, até 31 de julho de 2028, a avaliação administrativa de 1,6 mil termos de opção pendentes.</p>",
+   "imagem": "dados/imagens/stf-aprova-acordo-de-r-1-bilhao-entre-uniao-e-rondonia.jpg",
+   "autor": "Luiz Cláudio Ferreira - Repórter da Agência Brasil",
+   "data_iso": "2026-12-21T15:54:00-03:00",
+   "editoria": "Justiça",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-aprova-acordo-de-r-1-bilhao-entre-uniao-e-rondonia",
+   "tags": [
+    "Rondônia",
+    "stf",
+    "AGU",
+    "Gilmar Mendes"
+   ]
+  },
+  {
+   "id": "inep-divulga-resultados-individuais-do-encceja-2026",
+   "titulo": "Inep divulga resultados individuais do Encceja 2026",
+   "resumo": "O Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (Inep) tornou públicos, nesta segunda-feira (21), os resultados individuais do Exame Nacional para Certificação de Competências de Jovens e Adultos (Encceja) 2026....",
+   "corpo_html": "<p><strong>O Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (Inep) tornou públicos, nesta segunda-feira (21), os resultados individuais do Exame Nacional para Certificação de Competências de Jovens e Adultos (Encceja) 2026.</strong></p>\n\n<p>Também foram disponibilizados os resultados do exame destinado às pessoas privadas de liberdade e aos jovens que cumprem medida socioeducativa (Encceja PPL).</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/educacao/noticia/2026-09/inep-divulga-gabarito-oficial-do-encceja-2026-saiba-como-conferir\" target=\"_blank\" rel=\"noopener nofollow\">Inep divulga gabarito oficial do Encceja 2026; saiba como conferir.</a></li></ul>Para conferir seu desempenho, o candidato deve acessar a Página do Participante, disponível no <a href=\"https://enccejanacional.inep.gov.br/\" target=\"_blank\" rel=\"noopener nofollow\">Sistema Encceja</a>.</p>\n\n<p><strong>Os participantes que atingirem o mínimo de 100 pontos em cada área de conhecimento e nota igual ou superior a 5 na redação são considerados habilitados e poderão solicitar o certificado de conclusão dos ensinos fundamental ou médio.</strong></p>\n\n<p>Quem alcançar a pontuação mínima em apenas algumas das áreas de conhecimento pode solicitar a Declaração Parcial de Proficiência e aproveitar esses resultados para realizar, em outro momento, apenas as provas das áreas em que ainda não tenham atingido a pontuação exigida, completando, assim, os requisitos necessários à certificação do ensino fundamental ou médio.</p>\n\n<p><strong>Para atingir a proficiência na área de conhecimento de Língua Portuguesa, Língua Estrangeira Moderna, Artes e Educação Física, no ensino fundamental, e de Linguagens, Códigos e suas Tecnologias, no ensino médio, o participante deverá obter, adicionalmente, pontuação igual ou superior a 5 pontos na prova de redação em uma mesma edição do exame.</strong></p>\n\n<p>Criado em 2002 pelo Inep, o Encceja é gratuito e voluntário. <strong>O objetivo é permitir que quem não concluiu o ensino fundamental e médio na idade regular retome os estudos e obtenha o diploma. As provas avaliam competências, habilidades e saberes acumulados pelo participante, dentro e fora da sala de aula.</strong></p>\n\n<p>As secretarias de Educação e os institutos federais utilizam os resultados como parâmetro para certificar os participantes em nível de conclusão do ensino fundamental e médio. O exame também estabelece uma referência nacional para a avaliação de jovens e adultos, tendo, assim, uma relevância multidimensional para a educação brasileira.</p>",
+   "imagem": "dados/imagens/inep-divulga-resultados-individuais-do-encceja-2026.jpeg",
+   "autor": "Agência Brasil",
+   "data_iso": "2026-12-21T15:40:00-03:00",
+   "editoria": "Educação",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/inep-divulga-resultados-individuais-do-encceja-2026",
+   "tags": [
+    "Inep",
+    "Encceja 2026",
+    "resultados individuais",
+    "Página do Participante"
+   ]
+  },
+  {
+   "id": "acao-humana-responde-por-511-das-mortes-por-calor-entre-pobres",
+   "titulo": "Ação humana responde por 51,1% das mortes por calor entre pobres",
+   "resumo": "Um estudo inédito estima que cerca de 75,8 mil pessoas de baixa renda morreram no país por causas associadas ao calor provocado pela ação humana no período de 2000 a 2018. Isso equivale a uma média de 11 mortes por dia. A estimativa...",
+   "corpo_html": "<p><strong>Um estudo inédito estima que cerca de 75,8 mil pessoas de baixa renda morreram no país por causas associadas ao calor provocado pela ação humana no período de 2000 a 2018. Isso equivale a uma média de 11 mortes por dia.</strong></p>\n\n<p><strong>A estimativa corresponde a pouco mais da metade (51,1%) do total de mortes associadas ao calor entre pessoas de baixa renda.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/bombeiros-encontram-mais-dois-corpos-apos-chuvas-em-juiz-de-fora\" target=\"_blank\" rel=\"noopener nofollow\">Bombeiros encontram mais dois corpos após chuvas em Juiz de Fora.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/entenda-o-solsticio-de-verao-fenomeno-que-marca-o-inicio-da-estacao\" target=\"_blank\" rel=\"noopener nofollow\">Entenda o solstício de verão, fenômeno que marca o início da estação.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/verao-sob-o-efeito-do-el-nino-tera-calor-excessivo-e-chuvas-extremas\" target=\"_blank\" rel=\"noopener nofollow\">Verão sob efeito do El Niño terá calor excessivo e chuvas extremas.</a></li></ul>Isso significa que, em um cenário hipotético sem a influência humana no clima, o número de mortes por causas associadas ao calor seria de 70,3 mil, em vez de 146,1 mil.</p>\n\n<p>Os dados fazem parte do estudo <a href=\"https://www.sciencedirect.com/science/article/pii/S2542519626001117?ref=pdf_download&amp;amp;fr=RR-2&amp;amp;rr=a6d7a01b1a1bc377\" target=\"_blank\" rel=\"noopener nofollow\">Mortalidade Relacionada ao Calor Atribuível às Mudanças Climáticas Induzidas pelo Homem</a>, publicado na edição de novembro da revista científica internacional The Lancet Planetary Health.</p>\n\n<p>A publicação é dedicada a pesquisas que investigam as relações entre a saúde humana, o meio ambiente e as mudanças climáticas.</p>\n\n<p>Para chegar à estimativa, os pesquisadores reuniram os registros de mortes por causas não acidentais e os agruparam por dia e por região geográfica imediata.</p>\n\n<p>Eles estimaram como a mortalidade varia conforme a temperatura e utilizaram modelos estatísticos para calcular quantas mortes relacionadas ao calor seriam atribuíveis às mudanças climáticas provocadas pela ação humana. </p>\n\n<p>Para isso, compararam dois cenários climáticos simulados: um que considera a influência humana sobre o clima e outro que considera apenas forças naturais.</p>\n\n<p>O estudo foi conduzido por instituições brasileiras e estrangeiras: Universidade de Bristol e Escola de Higiene e Medicina Tropical de Londres (Reino Unido), Fundação Oswaldo Cruz, Universidade do Estado do Rio de Janeiro (Uerj), Instituto Nacional de Pesquisas Espaciais (Inpe), Universidade Federal de Alagoas (Ufal), Universidade Federal da Bahia (UFBA) e a Universidade Federal Fluminense (UFF).</p>\n\nFoco na baixa renda\n\n<p>Para chegar aos resultados, os autores utilizaram dados sobre o comportamento do clima e informações sobre mortes de pessoas incluídas no Cadastro Único para Programas Sociais (CadÚnico), registro oficial do governo para identificar famílias de baixa renda.</p>\n\n<p>O universo do estudo englobou cerca de 132 milhões de pessoas. O número de 75,8 mil mortes equivale a 2,17% do total de óbitos por causas não acidentais de pessoas de baixa renda no período de 19 anos.</p>\n\n<p>Os acadêmicos sinalizam que as quase 75,8 mil mortes são uma estimativa central. O intervalo de confiança de 95% do estudo vai de 20,2 mil a 170,5 mil mortes.</p>\n\n<p><strong>Os pesquisadores projetaram também os dados para a população como um todo, chegando à estimativa de 1,1 milhão de mortes por calor, sendo 490,7 mil (43,7%) atribuídas à mudança climática.</strong></p>\n\n<p>Esse número de mortes relacionadas à interferência humana no clima representa 2,7% das mortes não acidentais.</p>\n\nAção humana\n\n<p>Segundo o estudo, a ação humana responde por 0,89°C (Celsius) do aquecimento médio registrado no Brasil entre 2000 e 2018, em relação ao período de 1961 a 1990.</p>\n\n<p>Para chegar ao valor, os pesquisadores compararam as temperaturas observadas com simulações de modelos climáticos com e sem emissões humanas.</p>\n\n<p>O estudo atribui o aquecimento ao conjunto das influências da humanidade sobre o clima, especialmente às emissões de gases de efeito estufa (GEE), sem detalhar a contribuição de cada atividade ou setor.</p>\n\nEscolha do Brasil\n\n<p>Uma das coordenadoras da pesquisa, a professora do Departamento de Estatística da UFF, Ludmilla da Silva Viana Jacobson, contextualiza que o tamanho do Brasil é um dos motivos pelos quais o estudo foi realizado no país.</p>\n\n<blockquote>\n<p>“O Brasil foi escolhido pela qualidade dos nossos dados, pela dimensão territorial e pelas vulnerabilidades. A experiência que nós temos de análise de grandes bancos de dados era algo que o grupo sabia que aqui seria um êxito”, diz.</p>\n</blockquote>\n\n<p>O levantamento teve apoio do <em>Wellcome Trust</em>, fundação filantrópica global sediada em Londres, que financia pesquisas científicas e iniciativas voltadas a resolver desafios urgentes de saúde.</p>\n\nAdaptação e mitigação\n\n<p>Os acadêmicos apontam que os resultados do levantamento indicam a necessidade de medidas de adaptação e mitigação das mudanças climáticas.</p>\n\n<p>“Este trabalho destaca a necessidade urgente de implementar políticas de adaptação ao calor para proteger a população brasileira, particularmente os grupos mais vulneráveis, e a necessidade de uma ação global ambiciosa de mitigação das mudanças climáticas”.</p>",
+   "imagem": "dados/imagens/acao-humana-responde-por-511-das-mortes-por-calor-entre-pobres.jpg",
+   "autor": "Bruno de Freitas Moura ─ Repórter da Agência Brasil",
+   "data_iso": "2026-12-21T15:30:00-03:00",
+   "editoria": "Meio Ambiente",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/acao-humana-responde-por-511-das-mortes-por-calor-entre-pobres",
+   "tags": [
+    "Aquecimento Global",
+    "Calor",
+    "The Lancet Planetary Health"
+   ]
+  },
+  {
+   "id": "toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses",
+   "titulo": "Toffoli homologa acordo que adia reforma tributária em dois meses",
+   "resumo": "O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), homologou nesta segunda-feira (21) o acordo que adia de 1º de janeiro para 1º de março de 2027 o início da cobrança efetiva dos novos tributos da reforma tributária sobre o...",
+   "corpo_html": "<p>O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), homologou nesta segunda-feira (21) o acordo que adia de 1º de janeiro para 1º de março de 2027 o início da <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria\" target=\"_blank\" rel=\"noopener nofollow\">cobrança efetiva dos novos tributos</a> da reforma tributária sobre o consumo. A decisão tem efeito imediato, mas ainda será submetida à análise do plenário da Corte.</p>\n\n<p><strong>O acordo foi firmado entre o governo federal e confederações do setor produtivo, que apontaram dificuldades operacionais e pendências na regulamentação do novo sistema tributário.</strong> Com a mudança, o período de testes da Contribuição sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS) será prorrogado por dois meses. A cobrança do Imposto Seletivo (IS), conhecido como Imposto do Pecado, também começará em março.</p>\n\nPor que houve adiamento?\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo\" target=\"_blank\" rel=\"noopener nofollow\">Setor produtivo elogia adiamento da reforma tributária pelo governo.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria\" target=\"_blank\" rel=\"noopener nofollow\">Governo aceita aumentar período de testes da reforma tributária.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027\" target=\"_blank\" rel=\"noopener nofollow\">STF mantém início da reforma tributária em janeiro de 2027.</a></li></ul><strong>As entidades empresariais alegaram que parte dos contribuintes ainda não estava preparada para cumprir as exigências do novo modelo tributário.</strong> No sábado (19), após o governo propor o adiamento da reforma tributária, quatro confederações de setor produtivo <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo\" target=\"_blank\" rel=\"noopener nofollow\">elogiaram a medida.</a></p>\n\n<p>Na decisão, Toffoli citou levantamento apresentado pelas confederações indicando que, até 17 de dezembro, 43% dos contribuintes que não fazem parte do Simples Nacional ainda não destacavam a CBS em todos os documentos fiscais emitidos.</p>\n\n<p>O ministro também considerou que o reconhecimento, pelo próprio governo, dos riscos operacionais da implementação em janeiro representou um fato novo na análise do caso.</p>\n\n<p><strong>O adiamento foi classificado como excepcional, único e improrrogável. Governo e entidades também se comprometeram a não apresentar novos pedidos com base nas mesmas circunstâncias.</strong></p>\n\nImpacto nas contas\n\n<p><strong>A postergação poderá custar de R$ 8,8 bilhões a R$ 11,3 bilhões aos cofres federais em 2027, segundo documento enviado pela Advocacia-Geral da União ao STF</strong>. A estimativa considera a perda de arrecadação, compensada parcialmente pela diminuição de repasses para fundos criados pela reforma tributária.</p>\n\n<p>Em receitas adicionais que estavam previstas para janeiro e fevereiro, o adiamento fará o governo perder de R$ 14,4 bilhões a R$ 16,9 bilhões.</p>\n\n<p><strong>Para compensar parte desse impacto, o acordo prevê reduzir em aproximadamente R$ 10,2 bilhões os repasses a dois fundos criados pela reforma:</strong></p>\n\n<p>•    R$ 5,6 bilhões: Fundo de Compensação das Perdas com a substituição do Imposto sobre Produtos Industrializados (IPI) pelo Imposto Seletivo;</p>\n\n<p>•    R$ 4,6 bilhões: Fundo de Compensação de Benefícios Fiscais do Imposto sobre Circulação de Mercadorias e Serviços.</p>\n\n<p><strong>A Receita Federal e o Tesouro Nacional deverão calcular os efeitos definitivos da mudança e identificar os ajustes necessários no Orçamento de 2027.</strong></p>\n\nImpostos mantidos\n\n<p><strong>Durante os dois meses de adiamento, continuarão valendo as regras tributárias vigentes em 31 de dezembro de 2026.</strong></p>\n\n<p>Isso significa que permanecerão as cobranças de:</p>\n\n<p>•    Programa de Integração Social (PIS) e Programa de Formação do Patrimônio do Servidor Público (Pasep);</p>\n\n<p>•    Contribuição para o Financiamento da Seguridade Social (Cofins);</p>\n\n<p>•    Imposto sobre Produtos Industrializados (IPI);</p>\n\n<p>•    Imposto sobre Operações Financeiras (IOF) sobre seguros;</p>\n\n<p>•    Imposto sobre Circulação de Mercadorias e Serviços (ICMS), administrado pelos estados;</p>\n\n<p>•    Imposto sobre Serviços (ISS), administrado pelos municípios.</p>\n\nComo funciona a reforma?\n\n<p><strong>A reforma tributária, aprovada pelo Congresso em 2023, prevê a substituição gradual dos atuais impostos sobre o consumo por um modelo de Imposto sobre Valor Agregado (IVA) dual.</strong></p>\n\n<p>O novo sistema será composto por dois tributos principais:</p>\n\n<p>•    CBS: de competência federal, substituirá o PIS e a Cofins.</p>\n\n<p>•    IBS: de competência compartilhada entre estados e municípios, substituirá o ICMS e o ISS.</p>\n\n<p><strong>Também será criado o Imposto Seletivo, aplicado a produtos e serviços considerados prejudiciais à saúde ou ao meio ambiente.</strong></p>\n\n<p>A transição para o novo modelo será gradual, com implementação integral prevista para 2033.</p>\n\nMudança no STF\n\n<p><strong>O adiamento representa uma mudança no entendimento anterior do Supremo. Na quarta-feira (16), Toffoli havia <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027\" target=\"_blank\" rel=\"noopener nofollow\">rejeitado pedidos de adiamento</a> apresentados pelo setor produtivo. Na sexta-feira (18), a maioria dos ministros confirmou essa posição.</strong></p>\n\n<p>Após o governo apresentar o novo acordo, por meio da Advocacia-Geral da União (AGU), o ministro homologou a proposta individualmente e pediu a convocação de nova sessão extraordinária do plenário virtual.</p>\n\n<p><strong>A decisão busca evitar insegurança jurídica para empresas e contribuintes no início de 2027, enquanto as instituições ajustam os procedimentos necessários à implantação do novo sistema tributário.</strong></p>",
+   "imagem": "dados/imagens/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses.jpg",
+   "autor": "Wellton Máximo - Repórter da Agência Brasil",
+   "data_iso": "2026-12-21T14:46:00-03:00",
+   "editoria": "Economia",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses",
+   "tags": [
+    "undefined"
+   ]
+  },
+  {
+   "id": "regulamentacao-da-inteligencia-artificial-fica-para-fevereiro",
+   "titulo": "Regulamentação da Inteligência Artificial fica para fevereiro",
+   "resumo": "O presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), anunciou que a votação do Projeto de Lei (PL) 2338/23, que institui a Lei Geral de Inteligência Artificial (LGIA), foi adiada para a próxima legislatura, em fevereiro do...",
+   "corpo_html": "<p>O presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), anunciou que a votação do Projeto de Lei (PL) 2338/23, que institui a Lei Geral de Inteligência Artificial (LGIA), foi adiada para a próxima legislatura, em fevereiro do próximo ano. <strong>A expectativa é que o texto seja votado na primeira semana do mês. A decisão foi tomada durante reunião do colégio de líderes com representantes de diferentes setores empresariais nesta segunda-feira (21).</strong></p>\n\n<blockquote>\n<p>“Com relação ao projeto da inteligência artificial, nós estamos aqui atendendo o apelo das lideranças, dos setores econômicos organizados do nosso país e, em comum acordo com o colégio de líderes, pactuamos que a votação fica para fevereiro de 2027”, disse Motta ao anunciar o adiamento da votação.</p>\n</blockquote>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-11/festival-discute-uso-de-inteligencia-artificial-na-montagem-de-filmes\" target=\"_blank\" rel=\"noopener nofollow\">Festival discute uso de inteligência artificial na montagem de filmes.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/educacao/noticia/2026-10/docentes-usam-inteligencia-artificial-para-inovar-e-engajar-alunos\" target=\"_blank\" rel=\"noopener nofollow\">Docentes usam inteligência artificial para inovar e engajar alunos.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-09/eleicao-e-inteligencia-artificial-e-o-tema-do-caminhos-da-reportagem\" target=\"_blank\" rel=\"noopener nofollow\">Eleição e inteligência artificial é o tema do Caminhos da Reportagem.</a></li></ul>O <strong>projeto estabelece regras para o desenvolvimento e o uso responsável da inteligência artificial e medidas de incentivo à tecnologia, além de estabelecer direitos aos usuários, prever a proteção de direitos autorais, entre outros pontos.</strong></p>\n\n<p>Inicialmente, a expectativa era que a proposta que já tramitou em uma comissão especial da Câmara há dois anos, fosse votado na sexta-feira passada (18). Diante da diplomação de parlamentares em diferentes estados, no mesmo dia, a sessão foi cancelada e transferida para esta segunda-feira.<strong> Segundo o presidente da Câmara, o adiamento dará mais tempo para o relator da proposta, Agnaldo Ribeiro (PP-PB) debater a matéria com diferentes segmentos.</strong></p>\n\n<p>A deputada Laura Carneiro (PSD-RJ) agradeceu o adiamento, argumentando que a medida dá mais tempo para construir consenso em torno da proposta.</p>\n\n<blockquote>\n<p>“A gente vai votar a matéria só em fevereiro, mas, recebendo o documento com uma semana antes, para que, em janeiro, o relator tenha, em conjunto com todas as entidades, a possibilidade de construir os consensos em função das emendas que nós apresentamos. E eu tenho certeza que nós teremos no Brasil a melhor das leis que tratam da regulação de IA”, disse.</p>\n</blockquote>\n\n<p>O líder da federação PT-PCdoB-PV) Pedro Uczai (PT-SC) afirmou que a bancada estava pronta para votar e disse esperar que o adiamento não resulte em alterações no texto em razão do <em>lobby das big techs</em> de tecnologia.</p>\n\n<blockquote>\n<p>“O Brasil pode ser um grande protagonista na produção científica e tecnológica em inteligência artificial. Na construção política, houve adiamento, o projeto vai ser votado na primeira semana de fevereiro e queremos avançar nesta matéria”, disse.</p>\n</blockquote>\n\n<p>“Os setores econômicos, os poderosos, as grandes <em>big techs</em> têm legitimidade para tentar incidir, para tentar interferir, para tentar modificar e produzir retrocessos. Mas nós vamos reafirmar a democracia brasileira, a soberania brasileira, os direitos autorais e a possibilidade de o Brasil ter a sua indústria, a sua ciência e inovação em inteligência artificial”, completou.</p>\n\n<p><strong>A mesma observação foi feita pelo deputado Tarcísio Motta (Psol-RJ). O parlamentar disse entender o argumento de dar mais tempo para analisar a proposta, mas receou que a iniciativa tenha sido feita em razão da defesa dos interesses das grandes empresas de tecnologia.</strong></p>\n\n<p>“Entendemos o apelo dos demais líderes por mais tempo para analisar. Nós não esperamos que isso não seja fruto do <em>lobby </em>das grandes <em>big techs </em>para impedir que a gente avance na regulamentação da IA, com soberania e determinação e que defenda os interesses do nosso país”, defendeu o deputado.</p>\n\nPL da Misoginia e Microempreendedor individual\n\n<p><strong>Motta também anunciou o adiamento da votação de outros dois projetos: o PL 896/23, que equipara a misoginia — ódio ou aversão às mulheres — ao crime de racismo. O texto torna a prática inafiançável e imprescritível. O texto já passou pelo Senado e, se for aprovado pela Câmara sem alterações, pode seguir para sanção presidencial.</strong></p>\n\n<p>Outro projeto adiado é o Projeto de Lei Complementar (PLP) 108/21, do Senado, que aumenta de R$ 81 mil para R$ 130 mil o limite de receita bruta anual para enquadramento como Microempreendedor Individual (MEI).</p>\n\n<p>O texto também permite que o microempreendedor contrate até dois empregados. Atualmente, a legislação autoriza a contratação de apenas um trabalhador.</p>",
+   "imagem": "dados/imagens/regulamentacao-da-inteligencia-artificial-fica-para-fevereiro.jpg",
+   "autor": "Luciano Nascimento - Repórter da Agência Brasil",
+   "data_iso": "2026-12-21T14:35:00-03:00",
+   "editoria": "Política",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/regulamentacao-da-inteligencia-artificial-fica-para-fevereiro",
+   "tags": [
+    "Presidente da Câmara dos Deputados",
+    "Hugo Motta",
+    "Regulamentação",
+    "inteligência artificial",
+    "incentivo à tecnologia"
+   ]
+  },
+  {
+   "id": "pix-bate-recorde-e-supera-331-milhoes-de-transacoes-em-um-dia",
+   "titulo": "Pix bate recorde e supera 331 milhões de transações em um dia",
+   "resumo": "Sistema de transferências instantâneas do Banco Central (BC), o Pix bateu novo recorde na última sexta-feira (18), data limite para o pagamento da segunda parcela do décimo terceiro. Pela primeira vez, a modalidade superou a marca de 331...",
+   "corpo_html": "<p><strong>Sistema de transferências instantâneas do Banco Central (BC), o Pix bateu novo recorde na última sexta-feira (18), data limite para o pagamento da segunda parcela do décimo terceiro. Pela primeira vez, a modalidade superou a marca de 331 milhões de transações em 24 horas.</strong></p>\n\n<p>Somente no último dia 18, foram feitas 331,3 milhões de transferências via Pix para usuários finais. <strong>Segundo o BC, a movimentação em volume de dinheiro atingiu R$ 220,7 bilhões em um único dia.</strong></p>\n\n<blockquote>\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/caixa-passa-pagar-premios-de-loterias-pix-em-apostas-digitais\" target=\"_blank\" rel=\"noopener nofollow\">Caixa passa a pagar prêmios de loterias via Pix em apostas digitais.</a></li></ul>“O resultado é mais uma demonstração da importância do Pix como infraestrutura digital pública, para o funcionamento da economia nacional”, informou o BC em comunicado.</p>\n</blockquote>\n\n<p>O recorde diário anterior tinha sido registrado em 4 de dezembro, com 330,5 milhões de transações num único dia. Naquela data, a movimentação somou R$ 188,2 bilhões. </p>\n\nPix\n\n<p><strong>Criado em novembro de 2020, o Pix acumulou no fim de novembro 188,4 milhões de usuários, </strong>conforme as estatísticas mensais mais recentes.</p>\n\n<p>Desse total, 169,3 milhões eram pessoas físicas; e 19,05 milhões, pessoas jurídicas.</p>\n\n<p>No mês passado, segundo os dados consolidados mais recentes, <strong>o sistema alcançou a marca de R$ 3,86 trilhões movimentados.</strong></p>",
+   "imagem": "dados/imagens/pix-bate-recorde-e-supera-331-milhoes-de-transacoes-em-um-dia.jpg",
+   "autor": "Wellton Máximo – Repórter da Agência Brasil",
+   "data_iso": "2026-12-21T13:41:00-03:00",
+   "editoria": "Economia",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pix-bate-recorde-e-supera-331-milhoes-de-transacoes-em-um-dia",
+   "tags": [
+    "PIX",
+    "banco central"
+   ]
+  },
+  {
+   "id": "bombeiros-encontram-mais-dois-corpos-apos-chuvas-em-juiz-de-fora",
+   "titulo": "Bombeiros encontram mais dois corpos após chuvas em Juiz de Fora",
+   "resumo": "Mais dois corpos foram encontrados em Juiz de Fora, em MInas Gerais, depois que fortes chuvas causaram desabamentos e deslizamentos no último domingo (20). A informação foi divulgada nesta segunda-feira (21) pelo Corpo de Bombeiros de...",
+   "corpo_html": "<p>Mais dois corpos foram encontrados em Juiz de Fora, em MInas Gerais, depois que fortes chuvas causaram desabamentos e deslizamentos no último domingo (20). A informação foi divulgada nesta segunda-feira (21) pelo Corpo de Bombeiros de Minas Gerais, que contabiliza <strong>quatro mortes depois do temporal</strong>.</p>\n\n<p>As vítimas estavam em uma casa que desabou no bairro Borboleta. Os corpos são de um homem adulto, cuja idade não foi divulgada, e de uma criança de 10 anos.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/chuvas-deixam-dois-mortos-e-dois-desaparecidos-em-juiz-de-fora\" target=\"_blank\" rel=\"noopener nofollow\">Chuvas deixam dois mortos e dois desaparecidos em Juiz de Fora .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/verao-sob-o-efeito-do-el-nino-tera-calor-excessivo-e-chuvas-extremas\" target=\"_blank\" rel=\"noopener nofollow\">Verão sob efeito do El Niño terá calor excessivo e chuvas extremas.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/apos-estragos-de-sabado-rio-tem-previsao-de-mais-pancadas-de-chuvas\" target=\"_blank\" rel=\"noopener nofollow\">Após estragos de sábado, Rio tem previsão de mais pancadas de chuvas.</a></li></ul>No imóvel, havia pelo menos outras seis pessoas, que conseguiram sobreviver à tragédia. </p>\n\n<p><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/chuvas-deixam-dois-mortos-e-dois-desaparecidos-em-juiz-de-fora\" target=\"_blank\" rel=\"noopener nofollow\">O desabamento de outra casa, no bairro Granbery, fez mais duas vítimas, que tiveram seus corpos localizados ainda no domingo</a>. Segundo os bombeiros, os mortos eram um homem de 58 anos e uma mulher de 60 anos.</p>\n\n<p>A filha do casal, uma jovem de 25 anos, foi resgatada com vida.</p>",
+   "imagem": "dados/imagens/bombeiros-encontram-mais-dois-corpos-apos-chuvas-em-juiz-de-fora.jpg",
+   "autor": "Vitor Abdala - repórter da Agência Brasil",
+   "data_iso": "2026-12-21T13:39:00-03:00",
+   "editoria": "Meio Ambiente",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/bombeiros-encontram-mais-dois-corpos-apos-chuvas-em-juiz-de-fora",
+   "tags": [
+    "Chuva",
+    "Temporal",
+    "Minas Gerais",
+    "Juiz de Fora",
+    "Desabamento"
+   ]
+  },
+  {
    "id": "mortes-violentas-intencionais-caem-94-nos-11-primeiros-meses-do-ano",
    "titulo": "Mortes violentas intencionais caem 9,4% nos 11 primeiros meses do ano",
    "resumo": "O número de mortes violentas intencionais no país caiu 9,4% no país, no período de janeiro a novembro de 2026, na comparação com o mesmo período do ano passado. Foram 34.185 casos nos 11 primeiros meses deste ano, ante 37.730 observados de...",
@@ -35,9 +674,9 @@ window.GM_DADOS = {
    "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/direitoshumanos/noticia/2026-12/mortes-violentas-intencionais-caem-94-nos-11-primeiros-meses-do-ano",
    "tags": [
-    "segurança pública",
+    "Segurança Pública",
     "Ministério da Justiça",
-    "mortes violentas",
+    "Mortes Violentas",
     "Sistema Nacional de Informações de Segurança Pública",
     "Sinesp"
    ]
@@ -63,90 +702,10 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "mlb-denuncia-criminalizacao-apos-coordenadoras-presas-em-ato-por-cestas-basicas-no-rio",
-   "titulo": "MLB denuncia ‘criminalização’ após coordenadoras presas em ato por cestas básicas no Rio",
-   "resumo": "As coordenadoras do Movimento de Luta nos Bairros, Vilas e Favelas (MLB) do Rio de Janeiro, Paula Guedes e Joyce Melo, que estavam no Presídio José Frederico Marques, em Benfica, foram liberadas após audiência de custódia no domingo (20)....",
-   "corpo_html": "As coordenadoras do Movimento de Luta nos Bairros, Vilas e Favelas (MLB) do Rio de Janeiro, Paula Guedes e Joyce Melo, que estavam no Presídio José Frederico Marques, em Benfica, foram liberadas após audiência de custódia no domingo (20). Elas conquistaram o direito de responder em liberdade a uma investigação que vai apurar suposto crime […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/21/mlb-denuncia-criminalizacao-apos-coordenadoras-presas-em-ato-por-cestas-basicas-no-rio/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Clivia Mesquita",
-   "data_iso": "2026-12-21T15:56:31+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/21/mlb-denuncia-criminalizacao-apos-coordenadoras-presas-em-ato-por-cestas-basicas-no-rio/",
-   "tags": [
-    "Direitos",
-    "50 mil cestas básicas",
-    "agressão policial",
-    "balas de borracha",
-    "campanha nacional",
-    "cassetetes"
-   ]
-  },
-  {
-   "id": "exposicao-fotografica-apresenta-tradicao-do-boi-de-mascaras-do-para-no-cais-do-sertao",
-   "titulo": "Exposição fotográfica apresenta tradição do Boi de Máscaras do Pará no Cais do Sertão",
-   "resumo": "Trabalhos do fotógrafo Alexandre Baena mergulha em tradição cultural do nordeste do Pará Fonte",
-   "corpo_html": "Trabalhos do fotógrafo Alexandre Baena mergulha em tradição cultural do nordeste do Pará\n<p><a href=\"https://www.brasildefato.com.br/2026/12/21/exposicao-fotografica-apresenta-tradicao-do-boi-de-mascaras-do-para-no-cais-do-sertao/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Fátima Pereira",
-   "data_iso": "2026-12-21T15:35:44+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/21/exposicao-fotografica-apresenta-tradicao-do-boi-de-mascaras-do-para-no-cais-do-sertao/",
-   "tags": [
-    "Cultura",
-    "alexandre baena",
-    "boi de máscaras",
-    "pará",
-    "pernambuco",
-    "recife"
-   ]
-  },
-  {
-   "id": "menos-de-duas-semanas-fora-do-poder-netanyahu-segue-convocando-atos-violentos-em-israel",
-   "titulo": "Menos de duas semanas fora do poder, Netanyahu segue convocando atos violentos em Israel",
-   "resumo": "Menos de duas semanas após perder o cargo de primeiro-ministro, Benjamin Netanyahu manteve, no domingo (20), a convocação de manifestações de direita que têm terminado em violência contra cidadãos árabes, policiais e jornalistas em Israel....",
-   "corpo_html": "Menos de duas semanas após perder o cargo de primeiro-ministro, Benjamin Netanyahu manteve, no domingo (20), a convocação de manifestações de direita que têm terminado em violência contra cidadãos árabes, policiais e jornalistas em Israel. Os novos protestos ocorreram após uma semana de mobilizações contra o governo de Gadi Eisenkot, aprovado pelo Parlamento em 10 […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/21/menos-de-duas-semanas-fora-do-poder-netanyahu-segue-convocando-atos-violentos-em-israel/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-21T15:28:56+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/21/menos-de-duas-semanas-fora-do-poder-netanyahu-segue-convocando-atos-violentos-em-israel/",
-   "tags": [
-    "Internacional",
-    "benjamin netanyahu",
-    "coalizão parlamentar",
-    "coalizão política",
-    "eleições israelenses",
-    "Gadi Eisenkot"
-   ]
-  },
-  {
-   "id": "rs-tem-risco-de-temporais-e-chuva-intensa-na-semana-do-natal",
-   "titulo": "RS tem risco de temporais e chuva intensa na semana do Natal",
-   "resumo": "O verão começa nesta segunda-feira (21) com previsão de calor intenso e uma nova sequência de temporais no Rio Grande do Sul. O risco de tempestades aumenta na terça-feira (22), especialmente no Oeste, na Campanha e no Sul do estado....",
-   "corpo_html": "O verão começa nesta segunda-feira (21) com previsão de calor intenso e uma nova sequência de temporais no Rio Grande do Sul. O risco de tempestades aumenta na terça-feira (22), especialmente no Oeste, na Campanha e no Sul do estado. Segundo a Defesa Civil estadual, o volume de chuva poderá superar os 120 mm em […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/21/rs-tem-risco-de-temporais-e-chuva-intensa-na-semana-do-natal/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-21T14:54:05+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/21/rs-tem-risco-de-temporais-e-chuva-intensa-na-semana-do-natal/",
-   "tags": [
-    "Geral",
-    "alagamentos no RS",
-    "alerta de cheias RS",
-    "alerta de inundações RS",
-    "alerta de ventos RS",
-    "alerta meteorológico RS"
-   ]
-  },
-  {
    "id": "governadores-do-nordeste-discutem-recursos-crise-climatica-com-uniao",
    "titulo": "Governadores do Nordeste discutem recursos e crise climática com União",
    "resumo": "Governadores, governadoras e representantes dos nove estados da região Nordeste participam, nesta segunda-feira (21), de uma reunião do Consórcio Nordeste – grupo criado em 2019 para estimular a cooperação regional, atrair investimentos e...",
-   "corpo_html": "<p><strong>Governadores, governadoras e representantes dos nove estados da região Nordeste participam, nesta segunda-feira (21), de uma reunião do Consórcio Nordeste – grupo criado em 2019 para estimular a cooperação regional, atrair investimentos e viabilizar projetos conjuntos.</strong></p>\n\n<p>O encontro deve contar com a participação da ministra da Casa Civil, Miriam Belchior, e servirá para que governadoras, governadores e seus representantes discutam investimentos estratégicos e ações de enfrentamento às emergências climáticas. O ministro do Planejamento e Orçamento, Bruno Moretti, também foi convidado, mas não pôde comparecer. </p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/conheca-governadores-senadores-eleitos-e-os-deputados-mais-votados\" target=\"_blank\" rel=\"noopener nofollow\">Conheça governadores e senadores eleitos e os deputados mais votados.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-08/saiba-quais-sao-atribuicoes-dos-governadores-e-vice-governadores\" target=\"_blank\" rel=\"noopener nofollow\">Saiba quais são as atribuições dos governadores e vice-governadores.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-11/desafio-das-mudancas-climaticas-mobiliza-setor-do-turismo-de-natureza\" target=\"_blank\" rel=\"noopener nofollow\">Desafio das mudanças climáticas mobiliza setor do turismo de natureza.</a></li></ul><strong>Segundo a assessoria participam da reunião, presencialmente, em Brasília (DF), os governadores da Bahia, Jerônimo Rodrigues; de Pernambuco, Raquel Lyra, e de Sergipe, Fabio Mitidieri, além do secretário estadual de Comunicação de Alagoas, Wendel Palhares.</strong></p>\n\n<p>Já a governadora do Rio Grande do Norte, Fátima Bezerra, e os governadores da Paraíba, Lucas Ribeiro, e do Piauí, Rafael Fonteles, bem como o vice-governador do Ceará, Jade Romero, participam virtualmente do encontro, que também deve contar com as participações de parlamentares nordestinos.</p>\n\n<p>Entre as prioridades em termos de investimentos na região, o <strong>Consórcio Nordeste defende a ampliação de linhas de transmissão e da infraestrutura logística, a atração de indústrias de matriz renovável, o adensamento tecnológico e o avanço dos projetos da Chamada Nordeste, que busca fomentar planos de negócios que contemplem a realização de investimentos estratégicos vinculados à política Nova Indústria Brasil.</strong></p>\n\n<p>Sobre ações de enfrentamento às emergências climáticas, os <strong>participantes pretendem debater e pactuar medidas conjuntas entre os estados diante dos impactos do <em>El Niño</em> e das mudanças climáticas na região.</strong></p>\n\n<p>Os integrantes do consórcio também vão eleger o novo presidente do colegiado para o ano de 2027 e trocar experiências de boas práticas em políticas públicas desenvolvidas pelos estados nordestinos, como o <a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-08/estados-do-nordeste-tentam-atrair-investimentos-para-caatinga-na-cop17\" target=\"_blank\" rel=\"noopener nofollow\">Fundo Caatinga</a> – criado para combater o desmatamento e recuperar áreas degradadas –, além de deliberar sobre resoluções internas do colegiado.</p>\n\n<p><strong>“Unidos, os estados ganham mais força para garantir investimentos e projetos que melhoram a vida do povo nordestino”, afirmou o </strong><a href=\"https://x.com/Jeronimoba13/status/2134959569382326386\" target=\"_blank\" rel=\"noopener nofollow\">governador da Bahia, Jerônimo Rodrigues</a><strong>, em uma publicação nas redes sociais.</strong></p>",
+   "corpo_html": "<p><strong>Governadores, governadoras e representantes dos nove estados da região Nordeste participam, nesta segunda-feira (21), de uma reunião do Consórcio Nordeste – grupo criado em 2019 para estimular a cooperação regional, atrair investimentos e viabilizar projetos conjuntos.</strong></p>\n\n<p>O encontro deve contar com a participação da ministra da Casa Civil, Miriam Belchior, e servirá para que governadoras, governadores e seus representantes discutam investimentos estratégicos e ações de enfrentamento às emergências climáticas. O ministro do Planejamento e Orçamento, Bruno Moretti, também foi convidado, mas não pôde comparecer. </p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/conheca-governadores-senadores-eleitos-e-os-deputados-mais-votados\" target=\"_blank\" rel=\"noopener nofollow\">Conheça governadores e senadores eleitos e os deputados mais votados.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-08/saiba-quais-sao-atribuicoes-dos-governadores-e-vice-governadores\" target=\"_blank\" rel=\"noopener nofollow\">Saiba quais são as atribuições dos governadores e vice-governadores.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-11/desafio-das-mudancas-climaticas-mobiliza-setor-do-turismo-de-natureza\" target=\"_blank\" rel=\"noopener nofollow\">Desafio das mudanças climáticas mobiliza setor do turismo de natureza.</a></li></ul><strong>Segundo a assessoria participam da reunião, presencialmente, em Brasília (DF), os governadores da Bahia, Jerônimo Rodrigues; de Pernambuco, Raquel Lyra, e de Sergipe, Fabio Mitidieri, além do secretário estadual de Comunicação de Alagoas, Wendel Palhares.</strong></p>\n\n<p>Já a governadora do Rio Grande do Norte, Fátima Bezerra, e os governadores da Paraíba, Lucas Ribeiro, e do Piauí, Rafael Fonteles, bem como Jade Romero, vice-governadora do Ceará participam virtualmente do encontro, que também deve contar com as participações de parlamentares nordestinos.</p>\n\n<p>Entre as prioridades em termos de investimentos na região, o <strong>Consórcio Nordeste defende a ampliação de linhas de transmissão e da infraestrutura logística, a atração de indústrias de matriz renovável, o adensamento tecnológico e o avanço dos projetos da Chamada Nordeste, que busca fomentar planos de negócios que contemplem a realização de investimentos estratégicos vinculados à política Nova Indústria Brasil.</strong></p>\n\n<p>Sobre ações de enfrentamento às emergências climáticas, os <strong>participantes pretendem debater e pactuar medidas conjuntas entre os estados diante dos impactos do <em>El Niño</em> e das mudanças climáticas na região.</strong></p>\n\n<p>Os integrantes do consórcio também vão eleger o novo presidente do colegiado para o ano de 2027 e trocar experiências de boas práticas em políticas públicas desenvolvidas pelos estados nordestinos, como o <a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-08/estados-do-nordeste-tentam-atrair-investimentos-para-caatinga-na-cop17\" target=\"_blank\" rel=\"noopener nofollow\">Fundo Caatinga</a> – criado para combater o desmatamento e recuperar áreas degradadas –, além de deliberar sobre resoluções internas do colegiado.</p>\n\n<p><strong>“Unidos, os estados ganham mais força para garantir investimentos e projetos que melhoram a vida do povo nordestino”, afirmou o </strong><a href=\"https://x.com/Jeronimoba13/status/2134959569382326386\" target=\"_blank\" rel=\"noopener nofollow\">governador da Bahia, Jerônimo Rodrigues</a><strong>, em uma publicação nas redes sociais.</strong></p>",
    "imagem": "dados/imagens/governadores-do-nordeste-discutem-recursos-crise-climatica-com-uniao.jpg",
    "autor": "Alex Rodrigues - Repórter da Agência Brasil",
    "data_iso": "2026-12-21T11:36:00-03:00",
@@ -156,89 +715,9 @@ window.GM_DADOS = {
    "tags": [
     "governadores",
     "Nordeste",
-    "investimentos",
+    "Investimentos",
     "União",
-    "mudanças climáticas"
-   ]
-  },
-  {
-   "id": "a-fe-e-o-principal-sentimento-da-favela-diz-rapper-coruja",
-   "titulo": "‘A fé é o principal sentimento da favela’, diz rapper Coruja",
-   "resumo": "Quando decidiu abrir seu novo álbum com uma oração a Ogum, o rapper paulista Coruja pensou em quem ouve música no ônibus lotado ou na baldeação do metrô, a caminho do trabalho ou da faculdade. “Eu preciso fazer um power bank musical de...",
-   "corpo_html": "Quando decidiu abrir seu novo álbum com uma oração a Ogum, o rapper paulista Coruja pensou em quem ouve música no ônibus lotado ou na baldeação do metrô, a caminho do trabalho ou da faculdade. “Eu preciso fazer um power bank musical de energia para que a galera se sustente durante o dia”, lembra de […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/21/a-fe-e-o-principal-sentimento-da-favela-diz-rapper-coruja/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Wallace Leray",
-   "data_iso": "2026-12-21T14:32:02+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/21/a-fe-e-o-principal-sentimento-da-favela-diz-rapper-coruja/",
-   "tags": [
-    "Cultura",
-    "álbum \"O que não digo também é meu\"",
-    "artistas negros",
-    "coragem",
-    "crítica social",
-    "Cultura Afro Brasileira"
-   ]
-  },
-  {
-   "id": "marica-adotara-metodo-wolbachia-para-reduzir-casos-de-dengue-e-chikungunya",
-   "titulo": "Maricá adotará método Wolbachia para reduzir casos de dengue e chikungunya",
-   "resumo": "O município de Maricá, na região metropolitana do Rio de Janeiro, adotará o método Wolbachia de combate a dengue, zika e chikungunya a partir de janeiro de 2027. A técnica utiliza uma bactéria natural presente em mais da metade dos insetos...",
-   "corpo_html": "O município de Maricá, na região metropolitana do Rio de Janeiro, adotará o método Wolbachia de combate a dengue, zika e chikungunya a partir de janeiro de 2027. A técnica utiliza uma bactéria natural presente em mais da metade dos insetos para reduzir a capacidade do mosquito Aedes aegypti de transmitir essas arboviroses. O município […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/21/marica-adotara-metodo-wolbachia-para-reduzir-casos-de-dengue-e-chikungunya/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-21T14:23:15+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/21/marica-adotara-metodo-wolbachia-para-reduzir-casos-de-dengue-e-chikungunya/",
-   "tags": [
-    "Saúde",
-    "arbovirose",
-    "bactéria Wolbachia",
-    "chicungunya",
-    "combate a dengue",
-    "controle de doenças"
-   ]
-  },
-  {
-   "id": "hezbollah-promete-protestos-sem-limites-em-ato-que-termina-com-um-morto-em-beirute",
-   "titulo": "Hezbollah promete protestos ‘sem limites’ em ato que termina com um morto em Beirute",
-   "resumo": "Um protesto convocado pelo Hezbollah contra o governo do Líbano terminou com um homem morto e vários feridos a tiros no domingo (20), em Beirute. Segundo o jornal britânico The Guardian, a manifestação reuniu cerca de 200 mil pessoas no...",
-   "corpo_html": "Um protesto convocado pelo Hezbollah contra o governo do Líbano terminou com um homem morto e vários feridos a tiros no domingo (20), em Beirute. Segundo o jornal britânico The Guardian, a manifestação reuniu cerca de 200 mil pessoas no centro da capital, de acordo com estimativa de uma fonte de segurança. Durante o ato, […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/21/hezbollah-promete-protestos-sem-limites-em-ato-que-termina-com-um-morto-em-beirute/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-21T14:17:02+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/21/hezbollah-promete-protestos-sem-limites-em-ato-que-termina-com-um-morto-em-beirute/",
-   "tags": [
-    "Internacional",
-    "acordos Líbano-Israel",
-    "ataques israelenses no Líbano",
-    "bandeira de israel",
-    "bandeira dos EUA",
-    "bandeiras do Hezbollah"
-   ]
-  },
-  {
-   "id": "presidente-da-argentina-javier-milei-espalha-fake-news-sobre-regra-do-bc-que-limita-uso-de",
-   "titulo": "Presidente da Argentina, Javier Milei espalha fake news sobre regra do BC que limita uso de dinheiro recebido à noite",
-   "resumo": "O presidente da Argentina, Javier Milei, voltou a usar as redes sociais para atacar o presidente Luiz Inácio Lula da Silva (PT), desta vez com base em uma informação falsa. No domingo (20), o líder da extrema direita argentina compartilhou...",
-   "corpo_html": "O presidente da Argentina, Javier Milei, voltou a usar as redes sociais para atacar o presidente Luiz Inácio Lula da Silva (PT), desta vez com base em uma informação falsa. No domingo (20), o líder da extrema direita argentina compartilhou uma publicação segundo a qual o governo brasileiro teria proibido transferências bancárias à noite, nos […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/21/presidente-da-argentina-javier-milei-espalha-fake-news-sobre-regra-do-bc-que-limita-uso-de-dinheiro-recebido-a-noite/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-21T14:09:08+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/21/presidente-da-argentina-javier-milei-espalha-fake-news-sobre-regra-do-bc-que-limita-uso-de-dinheiro-recebido-a-noite/",
-   "tags": [
-    "Internacional",
-    "argentina",
-    "banco central",
-    "bloqueio noturno",
-    "brasil",
-    "controle estatal"
+    "Mudanças Climáticas"
    ]
   },
   {
@@ -258,26 +737,6 @@ window.GM_DADOS = {
     "stf",
     "Edson Fachin",
     "Gilmar Mendes"
-   ]
-  },
-  {
-   "id": "fora-do-governo-haddad-nao-descarta-disputar-a-presidencia-em-2030",
-   "titulo": "Fora do governo, Haddad não descarta disputar a Presidência em 2030",
-   "resumo": "Fora do quarto governo do presidente Luiz Inácio Lula da Silva (PT), o ex-ministro da Fazenda Fernando Haddad afirmou que não descarta disputar a Presidência da República em 2030. Em entrevista ao jornal Folha de S.Paulo publicada na...",
-   "corpo_html": "Fora do quarto governo do presidente Luiz Inácio Lula da Silva (PT), o ex-ministro da Fazenda Fernando Haddad afirmou que não descarta disputar a Presidência da República em 2030. Em entrevista ao jornal Folha de S.Paulo publicada na versão impressa de domingo (21), o ex-prefeito de São Paulo (SP) disse que projetar uma candidatura presidencial […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/21/fora-do-governo-haddad-nao-descarta-disputar-a-presidencia-em-2030/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-21T13:51:03+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/21/fora-do-governo-haddad-nao-descarta-disputar-a-presidencia-em-2030/",
-   "tags": [
-    "adolescentes infratores",
-    "banco central",
-    "bolsonaro",
-    "crescimento econômico",
-    "crise econômica",
-    "crise no Brasil"
    ]
   },
   {
@@ -376,63 +835,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "com-ancestralidade-critica-social-e-resistencia-yaya-do-cavaco-lanca-seu-segundo-ep",
-   "titulo": "Com ancestralidade, crítica social e resistência, Yayá do Cavaco lança seu segundo EP",
-   "resumo": "A sambista, instrumentista e compositora Yayá do Cavaco apresenta oficialmente seu segundo EP, De Raiz em Flor, no dia 28 de dezembro, em show no Teatro Rival, no centro do Rio de Janeiro. O trabalho reúne composições autorais que...",
-   "corpo_html": "A sambista, instrumentista e compositora Yayá do Cavaco apresenta oficialmente seu segundo EP, De Raiz em Flor, no dia 28 de dezembro, em show no Teatro Rival, no centro do Rio de Janeiro. O trabalho reúne composições autorais que percorrem a tradição do samba, a ancestralidade e a resistência política, sem deixar de dialogar com […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/21/com-ancestralidade-critica-social-e-resistencia-yaya-do-cavaco-lanca-seu-segundo-ep/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Juliana Passos",
-   "data_iso": "2026-12-21T12:42:08+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/21/com-ancestralidade-critica-social-e-resistencia-yaya-do-cavaco-lanca-seu-segundo-ep/",
-   "tags": [
-    "Cultura",
-    "Ancestralidade",
-    "Beto Sem Braço",
-    "Canto Revolução",
-    "crítica social",
-    "cultura popular"
-   ]
-  },
-  {
-   "id": "sobe-para-19-numero-de-mortos-em-inundacoes-e-deslizamentos-no-equador",
-   "titulo": "Sobe para 19 número de mortos em inundações e deslizamentos no Equador",
-   "resumo": "O número de vítimas das inundações e deslizamentos de terras que devastaram uma aldeia na costa do Oceano Pacífico, no Equador, subiu para 19 mortos e um desaparecido, informaram as autoridades. Quatro rios transbordaram na sexta-feira...",
-   "corpo_html": "<p>O número de vítimas das inundações e deslizamentos de terras que devastaram uma aldeia na costa do Oceano Pacífico, no Equador, subiu para 19 mortos e um desaparecido, informaram as autoridades.</p>\n\n<p><strong>Quatro rios transbordaram na sexta-feira (18) em San Vicente, arrastando, inclusive, túmulos de um cemitério no meio de avalanche de lama.</strong> A mesma localidade já tinha sofrido com um deslizamento 15 dias antes.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/deslizamento-de-terra-no-peru-deixa-pelo-menos-19-mortos\" target=\"_blank\" rel=\"noopener nofollow\">Deslizamento de terra no Peru deixa pelo menos 19 mortos.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/verao-sob-o-efeito-do-el-nino-tera-calor-excessivo-e-chuvas-extremas\" target=\"_blank\" rel=\"noopener nofollow\">Verão sob efeito do El Niño terá calor excessivo e chuvas extremas.</a></li></ul>Um balanço inicial, divulgado na sexta-feira, apontava nove mortos.</p>\n\n<p>A localidade, situada na foz do Rio Chone, onde, em condições normais, é possível passear pelos canais do delta, tornou-se irreconhecível.</p>\n\n<p><strong>Os rios transbordaram devido às chuvas intensas, gerando torrentes de lama que arrastaram troncos de árvores e destruíram tudo o que encontraram pelo caminho: casas, estabelecimentos comerciais, veículos e até o cemitério.</strong></p>\n\n<p>As chuvas intensas associadas ao El Niño, que começaram no final de agosto, quando foi declarado alerta vermelho no Equador, já deixaram 85 mortos, informou a Secretaria Nacional de Gestão de Riscos (SNGR).</p>\n\n<p>O El Niño é um fenômeno climático cíclico que aquece as águas do Pacífico equatorial a cada período de dois a sete anos, provocando alterações significativas nos padrões de ventos, pressão e chuvas no mundo.</p>\n\n<p><strong>O episódio atual é o mais intenso já registrado e poderá prolongar-se até meados de 2027, com elevado risco de inundações ou secas extremas.</strong></p>\n\n<p>Segundo a SNGR, há ainda três pessoas desaparecidas na província de Manabí e mais uma na província de Guayas, ambas situadas na zona costeira do país.</p>\n\n<p><strong>Um total de 150.009, das 307.746 pessoas afetadas pelo El Niño, sofreram danos graves no país.</strong></p>\n\n<p>De acordo com o último relatório da SNGR, 79.315 habitações foram afetadas e 311 foram destruídas pelas chuvas, que danificaram também estradas, pontes, instituições de ensino, unidades de saúde e milhares de hectares de plantações.</p>\n\n<p><strong>Até agora, quatro das 24 províncias do país, todas situadas na costa, estão entre as mais afetadas pelo mau tempo, entre elas Manabí, onde se situa San Vicente, e Guayas, a província mais populosa do Equador.</strong></p>\n\n<p>Enquanto prosseguem os trabalhos de limpeza, assistência e apoio nas áreas mais afetadas, as aulas mantêm-se suspensas nas unidades educativas públicas, conveniadas, municipais e privadas de toda a província de Santa Elena e em Manabí, onde está sendo adotada a modalidade virtual de ensino.</p>\n\n<p><strong>Como ocorreu no Peru no início de novembro, o Equador declarou estado de emergência por três meses no dia 14 de dezembro</strong>. A medida permite ao governo reforçar os recursos das autoridades públicas para fazer face à crise, possibilitando, inclusive, a mobilização de fundos por meio de créditos concedidos por organizações internacionais.</p>\n\n<p>O governo equatoriano manifestou gratidão pela ajuda prestada pela União Europeia, China, Israel, Índia, Alemanha e Estados Unidos, acrescentando que continua a trabalhar para coordenar mais apoio internacional..</p>\n\n<p><strong>O fenômeno El Niño mais intenso já registrado no Equador desde 1950 foi o de 1997-1998, que deixou quase 300 mortos e cerca de 20 mil pessoas afetadas, de acordo com dados oficiais.</strong></p>\n\n<p>Segundo a Organização Meteorológica Mundial, não existem provas de que as alterações climáticas aumentem a frequência ou a intensidade dos eventos El Niño, mas sabe-se que podem ampliar seus impactos.</p>",
-   "imagem": "dados/imagens/sobe-para-19-numero-de-mortos-em-inundacoes-e-deslizamentos-no-equador.jpg",
-   "autor": "RTP*",
-   "data_iso": "2026-12-21T09:37:00-03:00",
-   "editoria": "Internacional",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/sobe-para-19-numero-de-mortos-em-inundacoes-e-deslizamentos-no-equador",
-   "tags": [
-    "Equador",
-    "inundações",
-    "mortes"
-   ]
-  },
-  {
-   "id": "verao-comeca-sob-efeito-do-super-el-nino-com-calor-intenso-e-alerta-de-temporais-no-pais",
-   "titulo": "Verão começa sob efeito do Super El Niño com calor intenso e alerta de temporais no país",
-   "resumo": "O verão 2026/2027 começa oficialmente às 17h50 desta segunda-feira (21), pelo horário de Brasília, e segue até 20 de março de 2027. A nova estação se inicia sob a influência de um Super El Niño, que deve provocar temperaturas acima da...",
-   "corpo_html": "O verão 2026/2027 começa oficialmente às 17h50 desta segunda-feira (21), pelo horário de Brasília, e segue até 20 de março de 2027. A nova estação se inicia sob a influência de um Super El Niño, que deve provocar temperaturas acima da média em quase todo o Brasil e acentuar os extremos climáticos: mais calor e […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/21/verao-comeca-sob-efeito-do-super-el-nino-com-calor-intenso-e-alerta-de-temporais-no-pais/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-21T12:28:51+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/21/verao-comeca-sob-efeito-do-super-el-nino-com-calor-intenso-e-alerta-de-temporais-no-pais/",
-   "tags": [
-    "Crise Climática",
-    "alerta de calor",
-    "alerta de temporais",
-    "calor intenso",
-    "chuvas acima da média",
-    "chuvas no rio grande do sul"
-   ]
-  },
-  {
    "id": "entenda-o-solsticio-de-verao-fenomeno-que-marca-o-inicio-da-estacao",
    "titulo": "Entenda o solstício de verão, fenômeno que marca o início da estação",
    "resumo": "Este ano, o verão no Hemisfério Sul começa às 17h50 (horário de Brasília) desta segunda-feira (21). Por definição astronômica, o início da estação ocorre exatamente no instante do solstício de verão. O fenômeno traz uma curiosidade: é o...",
@@ -521,26 +923,6 @@ window.GM_DADOS = {
     "meio ambiente",
     "povos indígenas",
     "saúde"
-   ]
-  },
-  {
-   "id": "antes-de-ser-reduto-asiatico-bairro-da-liberdade-guarda-historia-de-resistencia-do-povo-ne",
-   "titulo": "Antes de ser reduto asiático, bairro da Liberdade guarda história de resistência do povo negro",
-   "resumo": "O Radinho BdF dessa semana vai de metrô até o tradicional bairro da Liberdade, no centro de São Paulo, principal reduto da cultura japonesa e asiática na cidade. A apresentadora Camila Salmazo pegou o trem junto com a turma da imprensa...",
-   "corpo_html": "O Radinho BdF dessa semana vai de metrô até o tradicional bairro da Liberdade, no centro de São Paulo, principal reduto da cultura japonesa e asiática na cidade. A apresentadora Camila Salmazo pegou o trem junto com a turma da imprensa jovem da Escola Municipal de Ensino Fundamental Paulo Duarte, na zona leste da capital […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/21/antes-de-ser-reduto-asiatico-bairro-da-liberdade-guarda-historia-de-resistencia-do-povo-negro/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Maria Teresa Cruz",
-   "data_iso": "2026-12-21T11:00:00+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/21/antes-de-ser-reduto-asiatico-bairro-da-liberdade-guarda-historia-de-resistencia-do-povo-negro/",
-   "tags": [
-    "Rádio Brasil de Fato",
-    "Ancestralidade",
-    "bairro da Liberdade",
-    "bairro negro",
-    "Capela dos Aflitos",
-    "Chaguinhas"
    ]
   },
   {
@@ -1133,26 +1515,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "moraes-concede-prisao-domiciliar-humanitaria-rodrigo-bacellar",
-   "titulo": "Moraes concede prisão domiciliar humanitária a Rodrigo Bacellar",
-   "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), autorizou que o ex-presidente da Assembleia Legislativa do Rio de Janeiro (Alerj) Rodrigo Bacellar (União Brasil) passe a cumprir prisão domiciliar humanitária. A decisão...",
-   "corpo_html": "<p>O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), autorizou que o ex-presidente da Assembleia Legislativa do Rio de Janeiro (Alerj) Rodrigo Bacellar (União Brasil) passe a cumprir prisão domiciliar humanitária. <strong>A decisão considera a necessidade de acompanhamento médico regular após uma cirurgia bariátrica.</strong></p>\n\n<p>Segundo relatório de uma junta médica apresentado no processo, Bacellar precisa monitorar regularmente os níveis de eletrólitos, vitaminas e lipídios no sangue, além de receber acompanhamento nas áreas de endocrinologia, cirurgia bariátrica e psiquiatria. Para Moraes, o estado de saúde do réu justifica a prisão domiciliar, desde que sejam mantidas as medidas de controle determinadas pela Justiça.</p>\n\nEntenda o caso\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mpf-processa-influenciador-e-redes-sociais-por-ataques-ana-elisa\" target=\"_blank\" rel=\"noopener nofollow\">MPF processa influenciador e redes sociais por ataques a Ana Elisa .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/receita-recupera-r-30-bilhoes-em-negociacoes-tributarias\" target=\"_blank\" rel=\"noopener nofollow\">Receita recupera R$ 30 bilhões em negociações tributárias .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/agu-processa-meta-e-tiktok-por-lucros-com-anuncios-de-bets\" target=\"_blank\" rel=\"noopener nofollow\">AGU processa Meta e TikTok por lucros com anúncios de bets.</a></li></ul><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2025-12/deputado-e-preso-no-rio-pela-pf-que-investiga-vazamento-de-operacao-0\" target=\"_blank\" rel=\"noopener nofollow\">Rodrigo Bacellar foi preso pela primeira vez em 3 de dezembro de 2025, durante a Operação Unha e Carne, da Polícia Federal. Na ocasião, ele ainda presidia a Alerj.</a></p>\n\n<p>A investigação apura o vazamento de informações sigilosas da Operação Zargun, que levou à prisão do então deputado estadual Thiego Raimundo de Oliveira Santos, conhecido como TH Joias, em setembro daquele ano. Ele é acusado de envolvimento com o Comando Vermelho (CV) e permanece à disposição da Justiça em um presídio federal fora do Rio de Janeiro.</p>\n\n<p>De acordo com a Polícia Federal, Bacellar teria avisado TH Joias sobre a operação na véspera do cumprimento dos mandados judiciais e o orientado a se desfazer de provas. Ele chegou a obter liberdade provisória, mas voltou a ser preso preventivamente em 27 de março deste ano.<br>\nMedidas</p>\n\n<p><strong>Bacellar deverá cumprir a prisão em seu endereço residencial e usar tornozeleira eletrônica. Ele também está proibido de manter contato com os demais envolvidos no processo, acessar redes sociais e deixar o país.</strong></p>\n\n<p>O ministro determinou ainda a suspensão dos documentos que autorizam o porte de armas e dos registros de colecionador, atirador desportivo e caçador (CACs). As visitas ficam restritas a advogados constituídos no processo e a pessoas previamente autorizadas pelo STF.</p>\n\n<p>Na decisão, Moraes destacou que “o descumprimento de qualquer uma das condições poderá levar à revogação da prisão domiciliar e ao retorno à prisão preventiva ou, se necessário, à transferência para um hospital penitenciário”.<br>\n<br>\n </p>",
-   "imagem": "dados/imagens/moraes-concede-prisao-domiciliar-humanitaria-rodrigo-bacellar.jpg",
-   "autor": "Douglas Corrêa - Repórter da Agência Brasil",
-   "data_iso": "2026-12-19T12:34:00-03:00",
-   "editoria": "Justiça",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-concede-prisao-domiciliar-humanitaria-rodrigo-bacellar",
-   "tags": [
-    "stf",
-    "Rodrigo Bacellar",
-    "Prisão domiciliar",
-    "Alexandre de Moraes",
-    "TH Joias",
-    "Alerj"
-   ]
-  },
-  {
    "id": "turistas-estrangeiros-gastam-recorde-de-r-555-bi-no-brasil-em-2026",
    "titulo": "Turistas estrangeiros gastaram recorde de R$ 55,5 bi no Brasil em 2026",
    "resumo": "Os gastos de turistas internacionais no Brasil injetaram R$ 55,5 bilhões (US$ 10,1 bilhões) na economia brasileira entre janeiro e novembro de 2026, segundo dados divulgados pelo Ministério do Turismo neste sábado (19). O valor é o maior...",
@@ -1169,26 +1531,6 @@ window.GM_DADOS = {
     "Nordeste",
     "Ministério do Turismo",
     "Voos Internacionais"
-   ]
-  },
-  {
-   "id": "mpf-processa-influenciador-e-redes-sociais-por-ataques-ana-elisa",
-   "titulo": "MPF processa influenciador e redes sociais por ataques a Ana Elisa",
-   "resumo": "O Ministério Público Federal (MPF) decidiu processar um influenciador e as empresas responsáveis pelas redes sociais TikTok, Instagram, Facebook e X em razão de discursos de ódio direcionados à deputada federal eleita Ana Elisa (PT-MG)....",
-   "corpo_html": "<p>O Ministério Público Federal (MPF) decidiu processar um influenciador e as empresas responsáveis pelas redes sociais TikTok, Instagram, Facebook e X em razão de discursos de ódio direcionados à deputada federal eleita Ana Elisa (PT-MG).</p>\n\n<p><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/mineira-de-21-anos-e-mulher-mais-jovem-a-ser-eleita-deputada-federal\" target=\"_blank\" rel=\"noopener nofollow\">Com 21 anos na data da posse, Ana Elisa Santos Silva foi eleita com 524.219 votos na eleição de outubro, tornando-se a segunda candidatura mais votada para o cargo em Minas Gerais. </a></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/receita-recupera-r-30-bilhoes-em-negociacoes-tributarias\" target=\"_blank\" rel=\"noopener nofollow\">Receita recupera R$ 30 bilhões em negociações tributárias .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/agu-processa-meta-e-tiktok-por-lucros-com-anuncios-de-bets\" target=\"_blank\" rel=\"noopener nofollow\">AGU processa Meta e TikTok por lucros com anúncios de bets.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/homicidio-e-feminicidio-registram-queda-em-2026-aponta-ministerio\" target=\"_blank\" rel=\"noopener nofollow\">Homicídio e feminicídio registram queda em 2026, aponta ministério.</a></li></ul>O nome do influenciador não foi divulgado. Segundo o MPF, logo após a eleição da parlamentar no primeiro turno, em 4 de outubro, o acusado publicou nas redes sociais uma série de vídeos com conteúdo racista, misógino e de violência política de gênero contra ela.</p>\n\n<p>Na ação civil pública, ajuizada na 18ª Vara da Seção Judiciária do Distrito Federal, o MPF pede que o responsável pelas publicações e as plataformas sejam condenados a pagar, solidariamente, R$ 6,5 milhões por danos morais. O valor deverá ser destinado ao Fundo de Defesa dos Direitos Difusos.</p>\n\n<p>Além disso, a ação pede a remoção imediata das publicações. De acordo com o documento, protocolado pela Procuradoria Regional dos Direitos do Cidadão do Distrito Federal, a liberdade de expressão “não autoriza o aviltamento e a desumanização de grupos historicamente vulnerabilizados”.</p>\n\n<p><strong>O MPF argumenta que a responsabilidade solidária das empresas que mantêm as plataformas digitais decorre de falhas sistêmicas e da omissão na moderação de conteúdos ilícitos. Segundo o órgão, “os mecanismos algorítmicos impulsionaram a circulação viral das ofensas para maximizar métricas de engajamento e monetização”.</strong></p>\n\n<p>Além da condenação, o MPF requer que as empresas sejam obrigadas a apresentar à Justiça planos de adequação tecnológica para corrigir falhas no dever de proteção contra postagens de conteúdo claramente discriminatório.</p>\n\n<p>Em novembro, a deputada recém-eleita revelou ter recebido uma série de ameaças de morte motivadas por sua projeção política.</p>\n\n<blockquote>\n<p>“Eu me candidatei, eu ganhei uma eleição e, desde então, eu perdi a minha liberdade”, disse Ana Elisa na ocasião.</p>\n</blockquote>\n\n<p><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/pf-investiga-ameacas-recebidas-pela-deputada-eleita-ana-elisa\" target=\"_blank\" rel=\"noopener nofollow\">A Polícia Federal (PF) abriu um inquérito para investigar as ameaças.</a></p>\n\n<p>O MPF afirmou que, embora a ação tenha sido aberta na esfera cível, os fatos também são alvo de providências na área criminal.</p>",
-   "imagem": "dados/imagens/mpf-processa-influenciador-e-redes-sociais-por-ataques-ana-elisa.jpg",
-   "autor": "Agência Brasil",
-   "data_iso": "2026-12-19T11:41:00-03:00",
-   "editoria": "Justiça",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mpf-processa-influenciador-e-redes-sociais-por-ataques-ana-elisa",
-   "tags": [
-    "MPF",
-    "Ana Elisa",
-    "TikTok",
-    "Instagram",
-    "facebook",
-    "x"
    ]
   },
   {
@@ -1230,44 +1572,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "finep-lanca-edital-de-r-50-milhoes-para-cooperativas-de-reciclagem",
-   "titulo": "Finep lança edital de R$ 50 milhões para cooperativas de reciclagem",
-   "resumo": "O Ministério da Ciência, Tecnologia e Inovação (MCTI) lançou uma seleção pública de Soluções Tecnológicas para Cooperativas de Reciclagem. O edital foi divulgado nesta sexta-feira (18) pela Financiadora de Estudos e Projetos (Finep),...",
-   "corpo_html": "<p>O Ministério da Ciência, Tecnologia e Inovação (MCTI) lançou uma seleção pública de Soluções Tecnológicas para Cooperativas de Reciclagem. O edital foi divulgado nesta sexta-feira (18) pela Financiadora de Estudos e Projetos (Finep), instituição vinculada ao MCTI, durante a ExpoCatadores 2026, encontro nacional de catadores e catadoras, em São Paulo.</p>\n\n<p>Ao todo, são oferecidos R$ 50 milhões em recursos não reembolsáveis (subvenção econômica) para projetos desenvolvidos em parceria entre empresas e cooperativas de catadores de materiais recicláveis.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/receita-federal-apreende-r-6-milhoes-em-mochilas-falsificadas-no-rio\" target=\"_blank\" rel=\"noopener nofollow\">Receita Federal apreende R$ 6 milhões em mochilas falsificadas no Rio.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/nova-plataforma-vai-facilitar-o-reaproveitamento-de-bens-publicos\" target=\"_blank\" rel=\"noopener nofollow\">Nova plataforma vai facilitar o reaproveitamento de bens públicos.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/procon-rj-encontra-irregularidades-na-venda-de-bacalhau\" target=\"_blank\" rel=\"noopener nofollow\">Procon-RJ encontra irregularidades na venda de bacalhau .</a></li></ul>Cada projeto selecionado poderá receber de R$ 1 milhão a R$ 5 milhões, com prazo de execução de até 36 meses. Pelo menos 30% dos recursos serão destinados a projetos executados nas regiões Norte, Nordeste e Centro-Oeste. Segundo a Finep, o objetivo é que empresas e cooperativas testem e apliquem, em conjunto, tecnologias no dia a dia da reciclagem.</p>\n\n<p><strong>De acordo com o edital, a proposta é que a empresa e a cooperativa elaborem o projeto em conjunto, definindo os requisitos, o desenvolvimento e o objetivo final. A empresa proponente aporta a contrapartida financeira, recebe os recursos, responde pela gestão e pela prestação de contas e assume os riscos tecnológicos.</strong></p>\n\n<p>Cabe à cooperativa definir os desafios a serem resolvidos e participar do desenvolvimento e da validação da solução, que deverá ser testada no ambiente operacional dos catadores. As horas de trabalho dos catadores nessas etapas são remuneradas. Também podem ser remunerados o uso de instalações e equipamentos, os materiais, a energia e os custos operacionais.</p>\n\n<p>Além disso, a chamada permite que os projetos prevejam obras de adequação de espaços e capacitação dos trabalhadores. Ao final, a solução validada é doada à cooperativa parceira.</p>\n\n<blockquote>\n<p>“Os projetos podem atuar em três frentes: logística de coleta, com aplicativos, software de roteirização e veículos que facilitem o recolhimento de materiais; processamento, com triagem automatizada, pesagem, registro de volumes, prensagem e enfardamento; e desenvolvimento de novos produtos e melhoria dos existentes, a partir do beneficiamento de materiais para ampliar as receitas das cooperativas”, informou a Finep.</p>\n</blockquote>\n\n<p>A avaliação das propostas levará em conta critérios específicos do setor, como impactos sociais (renda, produtividade, segurança e gestão) e ambientais, autonomia e replicabilidade da solução, além da participação de mulheres e pessoas negras nas equipes e cooperativas.</p>\n\n<p><strong>As propostas devem ser enviadas eletronicamente pelas empresas proponentes até as 17h (horário de Brasília) de 25 de março de 2027. O resultado preliminar da habilitação será divulgado em 20 de abril, e o da análise de mérito, em 29 de junho. O resultado final será divulgado em 4 de agosto de 2027, no Portal da Finep, onde está disponível o edital completo.</strong></p>\n\n<p>A chamada é resultado de uma articulação entre a Finep, o MCTI, o Ministério da Fazenda e o Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC), com apoio técnico do PromEC – Promoção da Economia Circular para uma Transformação Econômica Socioecológica. A iniciativa federal é conduzida pelo Ministério da Fazenda e pela agência alemã de cooperação GIZ, com a participação do Ministério do Meio Ambiente, do Sebrae e da CEPAL.</p>",
-   "imagem": "dados/imagens/finep-lanca-edital-de-r-50-milhoes-para-cooperativas-de-reciclagem.jpg",
-   "autor": "Luciano Nascimento - Repórter da Agência Brasil",
-   "data_iso": "2026-12-19T10:43:00-03:00",
-   "editoria": "Geral",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/finep-lanca-edital-de-r-50-milhoes-para-cooperativas-de-reciclagem",
-   "tags": [
-    "MCTI",
-    "Finep",
-    "edital",
-    "cooperativas de reciclagem"
-   ]
-  },
-  {
-   "id": "receita-federal-apreende-r-6-milhoes-em-mochilas-falsificadas-no-rio",
-   "titulo": "Receita Federal apreende R$ 6 milhões em mochilas falsificadas no Rio",
-   "resumo": "A Receita Federal apreendeu, nesta semana, três contêineres vindos da China, com cerca de 63,4 toneladas de mochilas infantis suspeitas de falsificação. As cargas foram interceptadas nos portos do Rio de Janeiro e de Itaguaí, na Região...",
-   "corpo_html": "<p>A Receita Federal apreendeu, nesta semana, três contêineres vindos da China, com cerca de 63,4 toneladas de mochilas infantis suspeitas de falsificação. As cargas foram interceptadas nos portos do Rio de Janeiro e de Itaguaí, na Região Metropolitana, e estão avaliadas em aproximadamente R$ 6 milhões.</p>\n\n<p><strong>Durante a inspeção, os fiscais identificaram um artifício utilizado para tentar burlar o controle aduaneiro: as estampas e os elementos visuais de marcas conhecidas estavam parcialmente cobertos por adesivos com desenhos genéricos. Segundo o órgão, a técnica indica uma tentativa deliberada de ocultar a identidade comercial dos produtos e dificultar a identificação da pirataria.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/nova-plataforma-vai-facilitar-o-reaproveitamento-de-bens-publicos\" target=\"_blank\" rel=\"noopener nofollow\">Nova plataforma vai facilitar o reaproveitamento de bens públicos.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/procon-rj-encontra-irregularidades-na-venda-de-bacalhau\" target=\"_blank\" rel=\"noopener nofollow\">Procon-RJ encontra irregularidades na venda de bacalhau .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/pai-e-dois-filhos-morrem-em-desabamento-de-casa-em-sao-paulo\" target=\"_blank\" rel=\"noopener nofollow\">Pai e dois filhos morrem em desabamento de casa em São Paulo.</a></li></ul>Acionados pela Receita Federal, representantes das marcas afetadas confirmaram os indícios de violação de propriedade intelectual. Eles devem apresentar, nos próximos dias, laudos técnicos que comprovem a falsificação.</p>\n\n<p>Em nota, a Receita Federal destacou que a ação busca proteger os consumidores de produtos sem garantia de qualidade e assegurar a concorrência leal entre os comerciantes que atuam dentro da lei.</p>",
-   "imagem": "dados/imagens/receita-federal-apreende-r-6-milhoes-em-mochilas-falsificadas-no-rio.jpg",
-   "autor": "Douglas Correa - Repórter da Agência Brasil",
-   "data_iso": "2026-12-19T10:30:00-03:00",
-   "editoria": "Geral",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/receita-federal-apreende-r-6-milhoes-em-mochilas-falsificadas-no-rio",
-   "tags": [
-    "Receita Federal",
-    "mochilas",
-    "falsificação",
-    "apreensão",
-    "Rio de Janeiro",
-    "Portos"
-   ]
-  },
-  {
    "id": "rio-alerta-para-mudanca-na-circulacao-do-virus-da-influenza-a",
    "titulo": "Rio alerta para mudança na circulação do vírus da Influenza A",
    "resumo": "A baixa cobertura vacinal contra o vírus Influenza A levou a Secretaria de Estado de Saúde (SES-RJ) a divulgar um alerta sobre a mudança no perfil de circulação do vírus no estado do Rio de Janeiro. Segundo dados da vigilância de Síndrome...",
@@ -1285,25 +1589,6 @@ window.GM_DADOS = {
     "Vacinação",
     "SUS",
     "Influenza"
-   ]
-  },
-  {
-   "id": "receita-recupera-r-30-bilhoes-em-negociacoes-tributarias",
-   "titulo": "Receita recupera R$ 30 bilhões em negociações tributárias",
-   "resumo": "A Receita Federal avançou na condução de transações tributárias que somam aproximadamente R$ 30 bilhões em créditos fiscais envolvendo o Grupo Americanas, do setor de varejo, e a Raízen, que atua nos segmentos de energia e agronegócio. As...",
-   "corpo_html": "<p>A Receita Federal avançou na condução de transações tributárias que somam aproximadamente R$ 30 bilhões em créditos fiscais envolvendo o Grupo Americanas, do setor de varejo, e a Raízen, que atua nos segmentos de energia e agronegócio. As negociações representam um marco na recuperação de recursos públicos e na redução do contencioso tributário no país.</p>\n\n<p>Segundo o órgão, os acordos refletem um modelo mais moderno de administração fiscal, priorizando a solução consensual para disputas tributárias complexas. Com a medida, a Receita Federal busca acelerar a regularização de débitos, diminuir a judicialização e garantir maior previsibilidade tanto para o Fisco quanto para os contribuintes.</p>\n\nGrupo Americanas\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/agu-processa-meta-e-tiktok-por-lucros-com-anuncios-de-bets\" target=\"_blank\" rel=\"noopener nofollow\">AGU processa Meta e TikTok por lucros com anúncios de bets.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/homicidio-e-feminicidio-registram-queda-em-2026-aponta-ministerio\" target=\"_blank\" rel=\"noopener nofollow\">Homicídio e feminicídio registram queda em 2026, aponta ministério.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027\" target=\"_blank\" rel=\"noopener nofollow\">STF mantém início da reforma tributária em janeiro de 2027.</a></li></ul><strong>No caso do Grupo Americanas, a atuação estratégica da Equipe Nacional de Transação Tributária (ENAT), da Receita Federal, foi fundamental para viabilizar uma negociação que envolve 1.254 processos administrativos fiscais e aproximadamente R$ 7,48 bilhões em créditos tributários.</strong></p>\n\n<p>A transação representa um importante avanço na resolução de conflitos tributários, ao transformar um contencioso prolongado em compromissos formais de regularização. A iniciativa contribui para a recuperação do crédito público e a redução de litígios.</p>\n\nGrupo Raízen\n\n<p>A Receita Federal e a Procuradoria-Geral da Fazenda Nacional (PGFN) fecharam um dos maiores acordos tributários já registrados no país com empresas do Grupo Raízen. A negociação abrange um passivo de aproximadamente R$ 22,4 bilhões e permite a constituição definitiva de cerca de R$ 18 bilhões em créditos fiscais que estavam sob disputa na esfera administrativa.</p>\n\n<p><strong>A negociação possibilita o encerramento de mais de 2 mil processos administrativos e centenas de ações judiciais. Também prevê a conversão de aproximadamente R$ 2 bilhões em depósitos judiciais em pagamento definitivo e o recolhimento imediato de cerca de R$ 2,5 bilhões aos cofres públicos.</strong></p>\n\n<p>Os benefícios concedidos observaram os limites estabelecidos pela legislação e incidiram sobre multas, juros e encargos legais, sem redução do valor principal dos tributos devidos.</p>\n\n<p>Além dos resultados financeiros, a transação contribui para reduzir o estoque de processos em tramitação nas Delegacias de Julgamento da Receita Federal e no Conselho Administrativo de Recursos Fiscais (Carf), promovendo maior eficiência administrativa e segurança jurídica.</p>\n\nModelo\n\n<p>Mais do que os valores bilionários envolvidos, as transações tributárias fechadas com os grupos Americanas e Raízen consolidam uma mudança no modelo de atuação da Receita Federal. O órgão tem reforçado uma estratégia focada na conformidade tributária, na prevenção de litígios e na busca por soluções negociadas.</p>\n\n<p>Na prática, a nova abordagem busca estimular o cumprimento voluntário das obrigações fiscais, construindo uma relação mais transparente, cooperativa e previsível entre o Fisco e os contribuintes.</p>\n\n<p>Para a Receita, o modelo parte da premissa de que recuperar créditos tributários e preservar a atividade econômica não são metas opostas. Segundo o órgão, acordos juridicamente seguros e economicamente sustentáveis beneficiam os dois lados: reforçam a arrecadação federal, permitem a regularização fiscal das companhias e melhoram o ambiente de negócios no país.</p>",
-   "imagem": "dados/imagens/receita-recupera-r-30-bilhoes-em-negociacoes-tributarias.jpg",
-   "autor": "Douglas Correa - Repórter da Agência Brasil",
-   "data_iso": "2026-12-19T09:24:00-03:00",
-   "editoria": "Justiça",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/receita-recupera-r-30-bilhoes-em-negociacoes-tributarias",
-   "tags": [
-    "Receita Federa",
-    "americanas",
-    "Raizen",
-    "recuperação de créditos",
-    "conformidade"
    ]
   },
   {
@@ -1345,61 +1630,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "aeroportos-do-pais-devem-receber-85-milhoes-de-passageiros-ate-51",
-   "titulo": "Aeroportos do país devem receber 8,5 milhões de passageiros até 5/1",
-   "resumo": "Os aeroportos brasileiros devem movimentar mais de 8,5 milhões de passageiros deste sábado (19) até 5 de janeiro de 2027. A estimativa é do Ministério do Turismo, com base em projeções das principais concessionárias aeroportuárias do país....",
-   "corpo_html": "<p><strong>Os aeroportos brasileiros devem movimentar mais de 8,5 milhões de passageiros deste sábado (19) até 5 de janeiro de 2027. </strong>A estimativa é do Ministério do Turismo, com base em projeções das principais concessionárias aeroportuárias do país.</p>\n\n<p>O aumento da circulação de viajantes durante as festas de fim de ano deve impulsionar a economia, especialmente nos setores de hospedagem, gastronomia, transporte e serviços turísticos. A expectativa é de que destinos procurados para férias e reencontros familiares registrem grande movimentação.</p>\n\nAeroportos movimentados\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/divida-publica-federal-pode-alcancar-ate-r-115-trilhoes-em-2027\" target=\"_blank\" rel=\"noopener nofollow\">Dívida Pública Federal pode alcançar até R$ 11,5 trilhões em 2027.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/salario-minimo-deve-chegar-r-1743-em-2027\" target=\"_blank\" rel=\"noopener nofollow\">Salário mínimo deve chegar a R$ 1.743 em 2027.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/arrecadacao-federal-bate-recorde-de-r-2539-bilhoes-em-novembro\" target=\"_blank\" rel=\"noopener nofollow\">Arrecadação federal bate recorde de R$ 253,9 bilhões em novembro.</a></li></ul><strong>Entre os terminais com maior fluxo previsto, Guarulhos (SP) lidera, com 1,6 milhão de passageiros. Brasília, que será palco da posse presidencial em 5 de janeiro, aparece na sequência, com expectativa de 1,5 milhão de viajantes.</strong></p>\n\n<p>Em São Paulo, o Aeroporto de Congonhas deverá disponibilizar 1 milhão de assentos. O Galeão, no Rio de Janeiro, terá oferta estimada em 880 mil lugares.</p>\n\n<p>Outros aeroportos também devem registrar movimentação expressiva:</p>\n\n<ul>\n\t<li>Belo Horizonte (MG): 480 mil passageiros;</li>\n\t<li>Salvador (BA): 378,7 mil;</li>\n\t<li>Porto Alegre (RS): 324,6 mil;</li>\n\t<li>Fortaleza (CE): 297,1 mil;</li>\n\t<li>Curitiba (PR): 230 mil;</li>\n\t<li>Belém e Macapá: 219,6 mil, somados;</li>\n\t<li>Manaus (AM): 137,7 mil.</li>\n</ul>\n\nNordeste em destaque\n\n<p>O Nordeste também concentra parte importante da procura por viagens durante o período. Recife (PE) prevê uma oferta de 413 mil assentos, seguido por Maceió (AL), com 164 mil, e João Pessoa (PB), com 102 mil.</p>\n\n<p>Florianópolis (SC), Natal (RN) e Vitória (ES) devem disponibilizar, juntas, 840,9 mil assentos.</p>\n\n<p>Os números reforçam a procura por destinos de praia e capitais turísticas, especialmente durante as férias escolares e as comemorações de fim de ano.</p>\n\nDestinos mais procurados\n\n<p>Levantamento da plataforma Booking aponta Rio de Janeiro, Florianópolis e João Pessoa entre os destinos mais pesquisados pelos brasileiros para hospedagem nas festas de fim de ano.</p>\n\n<p>Nas buscas por passagens aéreas nacionais, três cidades nordestinas aparecem entre as cinco primeiras posições.</p>\n\n<ul>\n\t<li>Recife (PE);</li>\n\t<li>Salvador (BA);</li>\n\t<li>Rio de Janeiro (RJ);</li>\n\t<li>Fortaleza (CE);</li>\n\t<li>Brasília (DF).</li>\n</ul>\n\nImpacto na economia\n\n<p>Para o Ministério do Turismo, o crescimento da movimentação nos aeroportos representa oportunidades para empresas e trabalhadores de diferentes segmentos.</p>\n\n<p>Além das companhias aéreas, hotéis, pousadas, restaurantes, agências de viagens, guias turísticos e pequenos empreendedores devem ser beneficiados pelo aumento da circulação de visitantes.</p>\n\n<p>A expectativa é que o período de festas fortaleça a atividade turística e amplie a circulação de recursos nas economias locais em diferentes regiões do país.</p>",
-   "imagem": "dados/imagens/aeroportos-do-pais-devem-receber-85-milhoes-de-passageiros-ate-51.jpg",
-   "autor": "Wellton Máximo - Repórter da Agência Brasil",
-   "data_iso": "2026-12-19T08:32:00-03:00",
-   "editoria": "Economia",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aeroportos-do-pais-devem-receber-85-milhoes-de-passageiros-ate-51",
-   "tags": [
-    "Aeroporto",
-    "Férias",
-    "Ministério do Turismo"
-   ]
-  },
-  {
-   "id": "tesouro-lanca-portal-com-dados-de-diversidade-em-empresas-estaduais",
-   "titulo": "Tesouro lança portal com dados de diversidade em empresas estaduais",
-   "resumo": "O cidadão brasileiro pode consultar informações inéditas sobre diversidade e inclusão nas empresas estatais dos estados e do Distrito Federal. O Tesouro Nacional lançou nesta semana a oitava edição do Raio-X das Empresas dos Estados...",
-   "corpo_html": "<p>O cidadão brasileiro pode consultar informações inéditas sobre diversidade e inclusão nas empresas estatais dos estados e do Distrito Federal. O Tesouro Nacional lançou nesta semana a oitava edição do <em><a href=\"https://contaspublicasbrasil.tesourotransparente.gov.br/visualizacoes/raio-x-empresas/\" target=\"_blank\" rel=\"noopener nofollow\">Raio-X das Empresas dos Estados Brasileiros</a></em>, com dados referentes a 2025.</p>\n\n<p><strong>A nova versão da plataforma apresenta, pela primeira vez, indicadores sobre a composição dos quadros de funcionários por gênero, cor ou raça, presença de pessoas com deficiência e participação em cargos de liderança</strong>.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/ebc-aprova-politica-de-diversidade-e-inclusao\" target=\"_blank\" rel=\"noopener nofollow\">EBC aprova política de diversidade e inclusão .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/censo-54-dos-alunos-na-pos-graduacao-sao-mulheres\" target=\"_blank\" rel=\"noopener nofollow\">Censo: 54% dos alunos na pós-graduação são mulheres.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/negros-sao-maioria-no-servico-publico-mas-ainda-ganham-menos\" target=\"_blank\" rel=\"noopener nofollow\">Negros são maioria no serviço público, mas ainda ganham menos.</a></li></ul>Além da ampliação dos dados, o portal ganhou ferramentas de visualização interativas e gráficos de séries históricas, permitindo comparar informações entre estados e empresas de diferentes setores.</p>\n\nDados inéditos\n\n<p>O levantamento busca ampliar a transparência sobre o funcionamento das empresas controladas pelos governos estaduais e pelo Distrito Federal.</p>\n\n<p>Entre as informações divulgadas estão:</p>\n\n<ul>\n\t<li>Gênero: composição do quadro de funcionários;</li>\n\t<li>Raça: distribuição dos trabalhadores por cor ou raça;</li>\n\t<li>Inclusão: participação de pessoas com deficiência;</li>\n\t<li>Liderança: representatividade nos cargos de gestão.</li>\n</ul>\n\n<p>Os novos indicadores complementam os dados já divulgados sobre estrutura societária, governança e resultados financeiros das empresas estatais.</p>\n\nNovas ferramentas\n\n<p>A atualização também modifica a experiência de navegação. Com recursos mais dinâmicos, os usuários podem explorar os indicadores, consultar séries históricas e comparar o desempenho e as características de empresas de diferentes unidades da Federação.</p>\n\n<p>A plataforma é voltada a cidadãos, pesquisadores, gestores públicos e órgãos de controle interessados em acompanhar a situação das empresas estatais.</p>\n\nLimitações do levantamento\n\n<p>Por ser a primeira edição com indicadores de diversidade, o levantamento ainda apresenta limitações de cobertura. Segundo o Tesouro Nacional, nem todos os estados e o Distrito Federal conseguiram reunir integralmente as informações solicitadas dentro do prazo estabelecido.</p>\n\n<p>Mesmo assim, o órgão decidiu disponibilizar os dados já nesta edição. A expectativa é ampliar gradualmente a quantidade de informações nos próximos levantamentos, melhorando a cobertura e a possibilidade de comparação entre as empresas.</p>\n\n<p>A responsabilidade pela atualização e pela veracidade dos dados é dos estados e do Distrito Federal. Ao Tesouro Nacional cabe verificar a consistência das informações e realizar ajustes metodológicos para aprimorar a qualidade dos indicadores.</p>",
-   "imagem": "dados/imagens/tesouro-lanca-portal-com-dados-de-diversidade-em-empresas-estaduais.jpg",
-   "autor": "Wellton Máximo - Repórter da Agência Brasil",
-   "data_iso": "2026-12-19T08:09:00-03:00",
-   "editoria": "Economia",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tesouro-lanca-portal-com-dados-de-diversidade-em-empresas-estaduais",
-   "tags": [
-    "diversidade",
-    "empresas estaduais",
-    "servidor público",
-    "equidade de gênero",
-    "equidade racial",
-    "pessoa com deficiência"
-   ]
-  },
-  {
-   "id": "transposicao-do-velho-chico-protegeu-cidades-durante-seca-diz-estudo",
-   "titulo": "Transposição do Velho Chico protegeu cidades durante seca, diz estudo",
-   "resumo": "O Projeto de Integração do Rio São Francisco (PISF), considerado a maior obra de infraestrutura hídrica do país, funcionou como uma espécie de seguro durante momentos de seca mais intensa nas primeiras cidades beneficiadas. Além do reforço...",
-   "corpo_html": "<p>O Projeto de Integração do Rio São Francisco (PISF), considerado a maior obra de infraestrutura hídrica do país, funcionou como uma espécie de seguro durante momentos de seca mais intensa nas primeiras cidades beneficiadas.</p>\n\n<p><strong>Além do reforço no abastecimento da população, a chegada da transposição proporcionou aos municípios redução da evasão escolar e das internações de crianças e evitou perdas na agricultura em momentos de piora da estiagem</strong>.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2025-07/vale-do-sao-francisco-e-desque-do-caminhos-da-reportagem-desta-segunda\" target=\"_blank\" rel=\"noopener nofollow\"> Caminhos da Reportagem: Vale do São Francisco, o sertão tecnológico.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-06/bacia-do-sao-francisco-petroleira-tera-de-recuperar-pocos-abandonados\" target=\"_blank\" rel=\"noopener nofollow\">Bacia do São Francisco: petroleira terá de recuperar poços abandonados.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-08/risco-de-desertificacao-no-brasil-ameaca-seguranca-hidrica-e-alimentar\" target=\"_blank\" rel=\"noopener nofollow\">Desertificação no Brasil ameaça segurança hídrica e alimentar.</a></li></ul>A constatação está no estudo <a href=\"https://blogdoibre.fgv.br/posts/projeto-de-integracao-do-rio-sao-francisco-e-resiliencia-seca-no-semiarido-brasileiro-uma\" target=\"_blank\" rel=\"noopener nofollow\"><em>Projeto de Integração do Rio São Francisco e resiliência à seca no Semiárido brasileiro: uma avaliação de impacto</em></a>. Publicado na última quarta-feira (16) pelo Instituto Brasileiro de Economia (Ibre) da Fundação Getulio Vargas (FGV), o artigo é de autoria dos pesquisadores Ramon Lima Ribeiro, Christiano Penna e Flávio Ataliba Barreto.</p>\n\nComparação com 2017\n\n<p>Para chegar aos resultados, os autores acompanharam dados dos 156 municípios que foram os primeiros a receber os recursos hídricos da transposição, em 2017.</p>\n\n<p>Eles foram comparados com 241 cidades que viriam a ser beneficiadas pelas obras em datas futuras, de acordo com o cronograma do PISF.</p>\n\n<p>Nos períodos em que a seca se intensificou, os pesquisadores identificaram:</p>\n\n<ul>\n\t<li><strong>Educação:</strong> 6,2 abandonos a menos no ensino médio a cada 1 mil alunos de escolas públicas.</li>\n\t<li><strong>Saúde:</strong> 2,77 internações a menos por desidratação para cada 10 mil crianças menores de 5 anos.</li>\n\t<li><strong>Mortalidade:</strong> mortes de crianças menores de 5 anos por doenças infecciosas e parasitárias ficaram cerca de 3,1% abaixo do esperado. O resultado foi semelhante para os óbitos pós-neonatais, em torno de 2,8% abaixo do esperado.</li>\n\t<li><strong>Agricultura:</strong> valor da produção agrícola ficou cerca de 16% acima (já descontada a inflação) do que ficaria se a cidade não tivesse tido acesso à transposição.</li>\n\t<li><strong>Economia:</strong> emprego agrícola formal ficou cerca de 9% acima do esperado sem o acesso antecipado à água.</li>\n</ul>\n\n<p>Em relação à agricultura, o estudo mostrou também que a garantia de água permitiu manter ou diversificar o que se plantava, isto é, os campos ficaram menos “reféns” de uma única cultura agrícola.</p>\n\n<p>A pesquisa utilizou as seguintes janelas de tempo para coletar os dados:</p>\n\n<ul>\n\t<li>Agricultura e mortalidade infantil: 1998 a 2019</li>\n\t<li>Internações por desidratação: 2011 a 2019</li>\n\t<li>Abandono no ensino médio: 2007 a 2019</li>\n</ul><!-- scald=425420:cheio_8colunas -->\n            \n        \n    <!-- END scald=425420 -->\nEstação de bombeamento EBI-I, no município de Cabrobó, marca o início da transposição do rio São Francisco no eixo norte. Foto: <strong>Marcelo Camargo/Agência Brasil</strong><!--END copyright=425420-->\n\nBeneficiados somente na seca\n\n<p>Os pesquisadores ressaltam que os resultados mostram o efeito da transposição especificamente em época de seca, ou seja, não significa que, em períodos chuvosos, os 156 municípios apresentariam indicadores melhores que os dos não beneficiados pelo PISF.</p>\n\n<p>\"Considere dois municípios submetidos à mesma redução de chuva. Antes do acesso à água transferida, uma seca mais intensa reduz o valor agrícola, eleva o risco de desfechos graves de saúde ou aumenta o abandono escolar. Depois da conexão funcional, o município continua sujeito à mesma redução de chuva, mas o dano associado pode ser menor\", explica o estudo.</p>\n\n<p>Para explicar os resultados, o estudo aponta que, quando a chuva falha, o município com acesso funcional ao PISF não depende apenas da precipitação local.</p>\n\n<p>A água transferida pode estabilizar reservatórios, rios receptores e redes de abastecimento, atenuando a escassez que, sem a obra, se espalharia pela economia e pela vida doméstica.</p>\n\nBenefícios da água\n\n<ul>\n\t<li>Na agricultura, com maior segurança de água, produtores conseguem preservar parte da atividade, diversificar culturas e manter emprego formal durante a seca.</li>\n\t<li>Na saúde infantil, a oferta de água mais confiável reduz a exposição ao estresse hídrico e a ambientes favoráveis a doenças.</li>\n\t<li>Na educação, ao atenuar a perda de renda e a instabilidade doméstica, a obra de transposição reduz a pressão para o adolescente deixar o ensino médio para trabalhar, migrar ou ajudar nas tarefas e cuidados da família.</li>\n</ul>\n\n<blockquote>\n<p>“Reduções de chuva de intensidade semelhante podem produzir consequências muito diferentes conforme famílias e economias locais disponham, ou não, de infraestrutura capaz de amortecer a escassez hídrica”, afirmam os autores.</p>\n</blockquote>\n\n \n\n<!-- scald=39423:cheio_8colunas -->\n            \n        \n    <!-- END scald=39423 -->\n<!--copyright=39423-->Transposição do Rio São Francisco - <strong>Divulgação/Ministério da Integração Nacional</strong><!--END copyright=39423-->\n\nConjunto de infraestrutura\n\n<p>Os pesquisadores recomendam que o monitoramento do PISF combine indicadores físicos e operacionais com \"medidas de resiliência condicionadas à intensidade da seca\".</p>\n\n<p>Eles acrescentam que o planejamento não pode se limitar aos canais hídricos principais.</p>\n\n<p>\"Reservatórios, adutoras, redes locais, monitoramento da qualidade da água, governança da irrigação, vigilância em saúde e ações de permanência escolar em anos secos são componentes necessários para transformar conectividade hidráulica em proteção efetiva\", escrevem.</p>\n\n<p>\"Em regiões sujeitas a choques climáticos recorrentes, o valor da infraestrutura hídrica reside tanto na água entregue quanto nas perdas econômicas e humanas que ela evita\", concluem.</p>\n\n<p>Para fazer o levantamento, os acadêmicos buscaram dados do Instituto Brasileiro de Geografia e Estatística (IBGE) e dos ministérios da Saúde, da Educação e do Trabalho e Emprego.</p><!-- scald=425408:cheio_8colunas -->\n            \n        \n    <!-- END scald=425408 -->\nEstação de bombeamento EBI-I, no município de Cabrobó, marca o início da transposição do Rio São Francisco no eixo norte. Foto: <strong>Marcelo Camargo/Agência Brasil</strong><!--END copyright=425408-->\n\nTransposição\n\n<p><a href=\"https://www12.senado.leg.br/noticias/materias/2017/06/05/senado-do-imperio-estudou-transposicao-do-rio-sao-francisco\" target=\"_blank\" rel=\"noopener nofollow\">Idealizada e sonhada desde os anos 1800</a>, a transposição do Rio São Francisco foi iniciada em 2007. </p>\n\n<p>As obras principais são compostas por 477 quilômetros (km) de canais, túneis, barragens e estações de bombeamento em dois eixos, Norte (260 km) e Leste (217 km).</p>\n\n<p>A intervenção na natureza foi projetada para garantir a segurança hídrica a 12 milhões de habitantes, em 390 municípios, nos estados de Pernambuco, Ceará, Paraíba e Rio Grande do Norte.</p>\n\n<p>A Agência Nacional de Águas e Saneamento Básico (ANA), vinculada ao Ministério da Integração e do Desenvolvimento Regional, determina que, a partir de 2027, o Plano de Integração do Rio São Francisco reserve 87% das águas para consumo humano.</p><!-- scald=483445:sem_processamento {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483445 -->\nProjeto de Integração do Rio São Francisco . Foto: <strong>Arte/ EBC</strong><!--END copyright=483445-->\n\nAndamento\n\n<p>De acordo com o ministério, os eixos Norte e Leste da transposição e o Ramal do Agreste já estão em operação. As obras em andamento são de expansão.</p>\n\n<p>O Ramal do Apodi, com cerca de 97% de execução, passa por ajustes finais e tem entrega prevista para 2027; o Ramal do Salgado, com cerca de 70%, deve ser concluído em 2027; e a ampliação do bombeamento do Eixo Norte só deve ficar pronta em 2028.</p>\n\n<p>O Ramal do Piancó ainda está em licitação, e o do Entremontes, em fase de estudos.</p>",
-   "imagem": "dados/imagens/transposicao-do-velho-chico-protegeu-cidades-durante-seca-diz-estudo.jpg",
-   "autor": "Bruno de Freitas Moura ─ Repórter da Agência Brasil",
-   "data_iso": "2026-12-19T08:09:00-03:00",
-   "editoria": "Meio Ambiente",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/transposicao-do-velho-chico-protegeu-cidades-durante-seca-diz-estudo",
-   "tags": [
-    "Rio São Francisco",
-    "Transposição do Rio São Francisco",
-    "Segurança hídrica",
-    "saneamento básico"
-   ]
-  },
-  {
    "id": "retrospectiva-2026-um-ano-de-muitas-viradas",
    "titulo": "Retrospectiva 2026: um ano de muitas viradas",
    "resumo": "No ano passado, a mensagem de encerramento da Agência Pública dizia que aquele ano quase não havia terminado. Pois se 2025 foi intenso, 2026 parece ter batido todas as metas. Era apenas o terceiro dia de janeiro quando os Estados Unidos,...",
@@ -1420,23 +1650,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "lula-critica-orcamento-de-r-68-bilhoes-para-emendas-parlamentares",
-   "titulo": "Lula critica orçamento de R$ 68 bilhões para emendas parlamentares",
-   "resumo": "O presidente Luiz Inácio Lula da Silva criticou na noite desta sexta-feira (18) o orçamento para 2027, aprovado ontem (17) pelo Congresso Nacional, que prevê verbas de R$ 68,7 bilhões destinadas aos próprios parlamentares. Desse total, R$...",
-   "corpo_html": "<p><strong>O presidente Luiz Inácio Lula da Silva criticou na noite desta sexta-feira (18) o <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-orcamento-para-2027-com-despesas-de-r-75-trilhoes\" target=\"_blank\" rel=\"noopener nofollow\">orçamento para 2027, aprovado ontem </a>(17) pelo Congresso Nacional, que prevê verbas de R$ 68,7 bilhões destinadas aos próprios parlamentares. </strong></p>\n\n<p>Desse total, R$ 57,4 bilhões são de emendas individuais e R$ 11,3 bilhões de recursos que poderão ser negociados pelos parlamentares.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-orcamento-para-2027-com-despesas-de-r-75-trilhoes\" target=\"_blank\" rel=\"noopener nofollow\">Congresso aprova orçamento para 2027 com despesas de R$ 7,5 trilhões.</a></li></ul>\"Eu fiquei sabendo agora que o Congresso aprovou R$ 68 bilhões de emendas. Como é possível governar esse país? É o Congresso ter mais dinheiro do que o governo. Essa é uma coisa que nós vamos ter que enfrentar”, disse Lula ao discursar na sede do Sindicato dos Metalúrgicos de São Bernardo do Campo, em evento de filiação de novos membros do Partido dos Trabalhadores (PT).</p>\n\n<blockquote>\n<p>“Eu tenho certeza que vocês, junto com o general [deputado federal André] Janones, vão fazer essa briga [contra o orçamento aprovado], que tem que ser feita. Eu, quando voltar [à Brasília], vou conversar com a liderança do PT para saber o que aconteceu. Porque a gente tinha votado para tirar 30% das emendas parlamentares e foi aumentado para R$ 68 bilhões”, acrescentou.</p>\n</blockquote>\n\n<p><strong>O presidente comparou os recursos destinados às emendas com as medidas de contenção de gastos do governo e elevou o tom das críticas: </strong></p>\n\n<p>“Enquanto a gente está levando o povo ao sacrifício, cortando algumas coisas, para sobrar dinheiro para investir, eles aumentam para R$ 68 bilhões de emendas. É quase que um assalto. E a gente não pode aceitar isso. Essa pode ser a primeira briga nossa no novo mandato”, disse.</p>\n\n<p>Lula disse também que pretende trabalhar em harmonia com o Senado e com a Câmara dos Deputados, mas que espera ser presidente em um regime presidencialista, “em que quem governa é o governo, quem legisla é o poder legislativo e quem julga é o judiciário”, disse.</p>\n\nFundos eleitoral e partidário\n\n<p><strong>O presidente criticou também os fundos partidário e eleitoral e disse ser contra os recursos públicos destinados aos partidos políticos. </strong></p>\n\n<blockquote>\n<p>“Eu agora sou contra fundo partidário, eu agora sou contra fundo eleitoral, porque isso está promiscuindo os partidos. Quero que vocês saibam: não é esquerdismo da minha parte, é a gente não permitir que a gente tenha uma relação promíscua com dinheiro”, disse.</p>\n</blockquote>\n\n<p>Lula lembrou que no início do PT, os próprios membros do partido tinham de vender itens para financiar os comícios.</p>\n\n<p>“Eu tinha que subir no caminhão e vender camiseta, vender macacão, vender bola, vender fita métrica para arrumar dinheiro para ir fazer o comício em outra cidade. Eu tinha muito orgulho disso\", disse.</p>\n\n<p>“O dinheiro do fundo eleitoral fica a maior parte com os deputados que já têm gabinete, que já têm passagem de avião, que já ganham um bom salário. E o sindicalista ou uma associação de bairro ou o líder que quer entrar, não tem dinheiro. Então cadê a igualdade?”, questionou.</p>",
-   "imagem": "dados/imagens/lula-critica-orcamento-de-r-68-bilhoes-para-emendas-parlamentares.jpg",
-   "autor": "Bruno Bocchini - Repórter da Agência Brasil",
-   "data_iso": "2026-12-18T22:59:00-03:00",
-   "editoria": "Política",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-orcamento-de-r-68-bilhoes-para-emendas-parlamentares",
-   "tags": [
-    "Lula",
-    "Orçamento",
-    "Lei Orçamentária Anual"
-   ]
-  },
-  {
    "id": "ministerio-da-saude-entrega-sp-3-mil-frascos-de-vacina-contra-mpox",
    "titulo": "Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox",
    "resumo": "O Ministério da Saúde entregou nesta sexta-feira (18) três mil frascos da vacina contra a mpox ao estado de São Paulo, que concentra o maior número de casos confirmados no país. Com a aplicação intradérmica, cada frasco permite até cinco...",
@@ -1451,41 +1664,6 @@ window.GM_DADOS = {
     "mpox",
     "Ministério da Saúde",
     "vacinas"
-   ]
-  },
-  {
-   "id": "governo-lanca-projeto-para-ampliar-cidadania-digital-em-favelas",
-   "titulo": "Governo lança projeto para ampliar cidadania digital em favelas",
-   "resumo": "Moradores de favelas de Fortaleza (CE) vão participar da criação e do aprimoramento de serviços públicos digitais do governo federal. O Ministério da Gestão e da Inovação em Serviços Públicos (MGI) firmou parceria com a Universidade...",
-   "corpo_html": "<p><strong>Moradores de favelas de Fortaleza (CE) vão participar da criação e do aprimoramento de serviços públicos digitais do governo federal. </strong></p>\n\n<p>O Ministério da Gestão e da Inovação em Serviços Públicos (MGI) firmou parceria com a Universidade Federal do Ceará (UFC) e a Central Única das Favelas (Cufa) para desenvolver o projeto-piloto Favelab Gov, que terá investimento de R$ 1 milhão e duração de 12 meses.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/nova-plataforma-vai-facilitar-o-reaproveitamento-de-bens-publicos\" target=\"_blank\" rel=\"noopener nofollow\">Nova plataforma vai facilitar o reaproveitamento de bens públicos.</a></li></ul>A iniciativa será realizada na comunidade do Poço da Draga e, de forma complementar, no bairro do Barroso.<strong> A proposta é incorporar experiências, conhecimentos e soluções desenvolvidas nos territórios periféricos à transformação digital do Estado.</strong></p>\n\n<p>O projeto prevê a criação de um laboratório de cidadania digital, com atividades de pesquisa, formação e desenvolvimento colaborativo de soluções.<strong> A estrutura utilizará o Favelab, hub criativo localizado no Poço da Draga, e reunirá a atuação da Cufa na mobilização comunitária, da UFC em pesquisa e inovação e do MGI na transformação digital do governo.</strong></p>\n\n<p>Para o presidente da Cufa, Preto Zezé, a parceria permite incluir os saberes das comunidades desde a concepção dos serviços públicos.</p>\n\n<blockquote>\n<p>“Historicamente, as soluções tecnológicas de Estado são pensadas longe desses lugares. E depois a gente leva para lá, e o território tem que se virar para entender. Mas não vai existir um projeto de um país moderno, de um país eficiente, de um país democrático, se a gente deixar de fora a inteligência, a força econômica e a criatividade desses territórios”, disse.</p>\n</blockquote>\n\nFormação e desenvolvimento\n\n<p><strong>O Favelab Gov prevê a seleção e formação de 15 multiplicadores comunitários, todos estudantes da UFC oriundos de comunidades periféricas. </strong>Eles receberão bolsas para atuar no projeto. Ao todo, 300 pessoas deverão participar das atividades de formação e criação colaborativa.</p>\n\n<p>A primeira etapa inclui pesquisas, entrevistas e oficinas de escuta para identificar necessidades e dificuldades enfrentadas pelos moradores no acesso aos serviços públicos digitais. A partir desse diagnóstico, será definido, em conjunto com as comunidades, um desafio prioritário de cidadania digital.</p>\n\n<p>Na etapa seguinte, moradores, pesquisadores, lideranças comunitárias e agentes públicos participarão de um Laboratório de Inovação Cidadã. A proposta é desenvolver e testar cinco protótipos de soluções. Os resultados serão reunidos em um portfólio de propostas e recomendações para as equipes responsáveis pelos serviços e plataformas digitais do governo federal.</p>\n\nOutros territórios\n\n<p>Além das soluções desenvolvidas, o projeto pretende formar uma rede territorial de cidadãos e organizações comunitárias e estruturar o Favelab Gov como espaço permanente de pesquisa, consultas e testes de serviços públicos digitais.</p>\n\n<p>Ao fim dos 12 meses, a experiência será avaliada e a metodologia sistematizada em um guia que poderá orientar a aplicação da iniciativa em outros territórios brasileiros, respeitando as particularidades de cada comunidade.</p>\n\n<p>O projeto está alinhado à Estratégia Federal de Governo Digital, que estabelece, entre seus princípios, a construção de serviços centrados no cidadão e a ampliação da transparência e da participação social.</p>",
-   "imagem": "dados/imagens/governo-lanca-projeto-para-ampliar-cidadania-digital-em-favelas.jpeg",
-   "autor": "Agência Brasil",
-   "data_iso": "2026-12-18T20:23:00-03:00",
-   "editoria": "Economia",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-lanca-projeto-para-ampliar-cidadania-digital-em-favelas",
-   "tags": [
-    "MGI",
-    "Cufa",
-    "Favelab"
-   ]
-  },
-  {
-   "id": "agu-processa-meta-e-tiktok-por-lucros-com-anuncios-de-bets",
-   "titulo": "AGU processa Meta e TikTok por lucros com anúncios de bets",
-   "resumo": "A Advocacia-Geral da União (AGU) moveu, nesta sexta-feira (18), uma ação civil pública contra as empresas multinacionais Meta e TikTok por causa da veiculação de anúncios pagos para impulsionar sites de bets após a proibição da atividade....",
-   "corpo_html": "<p><strong>A Advocacia-Geral da União (AGU) moveu, nesta sexta-feira (18), uma ação civil pública contra as empresas multinacionais Meta e TikTok por causa da veiculação de anúncios pagos para impulsionar sites de <em>bets </em>após a proibição da atividade. </strong></p>\n\n<p>A ação argumenta que as empresas não poderiam lucrar com a propaganda de um setor banido por lei, o que configuraria enriquecimento sem causa “à custa da coletividade”. </p>\n\nAnúncios\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-pode-devolver-outorgas-para-facilitar-fim-das-bets\" target=\"_blank\" rel=\"noopener nofollow\">Governo pode devolver outorgas para facilitar fim das bets.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/servicos-caem-03-em-outubro-afetados-pelo-fim-de-propaganda-de-bets\" target=\"_blank\" rel=\"noopener nofollow\">Serviços caem 0,3% em outubro, afetados pelo fim de propaganda de bets.</a></li></ul><strong>A AGU pede pagamento de, ao menos, R$ 3,14 milhões em relação aos lucros obtidos com os anúncios identificados </strong>(R$ 1,77 milhão da Meta e R$ 1,37 milhão do TikTok). Outras indenizações por danos morais coletivos podem ser fixadas pela Justiça. </p>\n\n<p>Os valores, segundo o governo, devem ser destinados ao Fundo de Defesa de Direitos Difusos (FDD), voltado a projetos em benefício da sociedade.</p>\n\nFerramentas\n\n<p>O órgão pediu também à Justiça Federal do Distrito Federal, de forma urgente, que obrigue as empresas a adotar ferramentas automatizadas que impeçam qualquer atividade relacionada a novas propagandas de <em>bets </em>e cassinos online voltadas ao público brasileiro.</p>\n\n<p>Em caso de descumprimento, a União pede multa diária mínima de R$ 1 mil por anúncio irregular.</p>\n\n<p>As apostas de quota fixa, conhecidas como bets, foram proibidas no Brasil em setembro de 2026.</p>\n\nLevantamentos \n\n<p>O processo tem como base levantamentos realizados pela Secretaria Nacional de Direitos Digitais do Ministério da Justiça e Segurança Pública (Sedigi/MJSP) nas bibliotecas de anúncios do TikTok e da Meta (das redes Facebook, Instagram, Threads, WhatsApp, Messenger e Audience Network).</p>\n\n<p>Entre 13 de outubro e 30 de novembro de 2026, cinco rodadas de monitoramento na Meta identificaram 1.770 anúncios de jogos ilegais.  Já no TikTok, o monitoramento de novembro identificou diretamente 1.372 ocorrências de publicidade de apostas</p>\n\n<p>A <strong>Agência Brasil </strong>entrou em contato com as assessorias de imprensa da Meta e do Tiktok e aguarda posicionamento em relação à decisão da AGU. </p>",
-   "imagem": "dados/imagens/agu-processa-meta-e-tiktok-por-lucros-com-anuncios-de-bets.jpg",
-   "autor": "Agência Brasil",
-   "data_iso": "2026-12-18T20:14:00-03:00",
-   "editoria": "Justiça",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/agu-processa-meta-e-tiktok-por-lucros-com-anuncios-de-bets",
-   "tags": [
-    "AGU",
-    "bets",
-    "meta",
-    "tik tok"
    ]
   },
   {
@@ -1524,43 +1702,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "novas-manchas-de-oleo-devem-chegar-ao-litoral-da-paraiba",
-   "titulo": "Novas manchas de óleo devem chegar ao litoral da Paraíba",
-   "resumo": "O ministro do Meio Ambiente e Mudança do Clima, João Paulo Capobianco, alertou nesta sexta-feira (18) que novas manchas de óleo devem chegar ao litoral sul da Paraíba nas próximas horas. A informação foi divulgada pelo ministro durante uma...",
-   "corpo_html": "<p>O ministro do Meio Ambiente e Mudança do Clima, João Paulo Capobianco, alertou nesta sexta-feira (18) que <strong>novas manchas de óleo devem chegar ao litoral sul da Paraíba nas próximas horas</strong>.</p>\n\n<p>A informação foi divulgada pelo ministro durante uma entrevista coletiva à imprensa para apresentar as providências que estão sendo tomadas para monitorar e coletar o material e identificar o agente causador dessa poluição.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/satelites-indicam-mais-duas-manchas-de-oleo-no-litoral-do-nordeste\" target=\"_blank\" rel=\"noopener nofollow\">Satélites indicam mais duas manchas de óleo no litoral do Nordeste.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-11/eolicas-e-avanco-do-mar-desafiam-reserva-ambiental-no-litoral-potiguar\" target=\"_blank\" rel=\"noopener nofollow\">Eólicas e avanço do mar desafiam reserva ambiental no litoral potiguar.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-05/estudo-acha-microplastico-em-93-de-amostra-de-peixes-no-litoral-do-pr\" target=\"_blank\" rel=\"noopener nofollow\">Estudo acha microplástico em 93% de amostra de peixes no litoral do PR.</a></li></ul>“O registro, por monitoramento de satélites, [identificou] uma mancha de óleo que deve atingir o litoral nas próximas horas ou neste final de semana”, disse o ministro.</p>\n\n<p>Até este momento, informou Capobianco, quase cinco toneladas de óleo foram recolhidos em Pitimbu, na Paraíba, local mais atingido pelas manchas.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no WhatsApp</a></p>\n\n<p><strong>Segundo o governo da Paraíba, as manchas de óleo começaram a aparecer em Pitimbu no dia 13 de dezembro, mas também foram identificados registros em praias de outros seis municípios do litoral paraibano: Conde, João Pessoa, Mataraca, Cabedelo, Lucena e Rio Tinto</strong>.</p>\n\n<p>Amostras da substância já foram recolhidas e encaminhadas para análise laboratorial, com o objetivo de identificar a composição e a possível origem da substância.</p>\n\n<p><a href=\"https://agenciabrasil.ebc.com.br/radioagencia-nacional/meio-ambiente/audio/2026-12/manchas-de-oleo-atingem-praias-de-tres-estados-do-nordeste\" target=\"_blank\" rel=\"noopener nofollow\">Também foram identificados resíduos de óleo em cidades como Natal e Extremoz, no Rio Grande do Norte; e Goiana, em Pernambuco</a>.</p>\n\n<p>Segundo Marcelo Neiva de Amorim, coordenador-geral de Emergências Ambientais e Climáticas do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama), o órgão está monitorando, desde o dia 4 de dezembro, uma mancha de óleo de 4,5 quilômetros de comprimento que se dividiu em pedaços menores.</p>\n\n<p>“O Ibama localizou manchas de feições suspeitas no mar logo depois que recebeu os primeiros comunicados [sobre o surgimento de mancha na praia]. Identificamos uma mancha no dia 4, e manchas também no dia 16, que chamamos de feições suspeitas”, explicou ele, durante a coletiva.</p>\n\n<blockquote>\n<p>“O material que está chegando na praia tem todo todo indício de [ser] petróleo, mas [o material] foi levado para o laboratório para essa confirmação”.</p>\n</blockquote>\n\n \n\n<!-- scald=483402:cheio_8colunas -->\n            \n        \n    <!-- END scald=483402 -->\n<!--copyright=483402-->Ibama monitora manchas de óleo no litoral de Pernambuco, Paraíba e Rio Grande do Norte - <strong>Mapa Ibama</strong><!--END copyright=483402-->\n\nOrigem da mancha\n\n<p>Segundo a Marinha, ainda não foi possível identificar de onde surgiu essa mancha. Uma das possibilidades é que ela tenha sido provocada pelo derramamento de combustível de alguma embarcação.</p>\n\n<p>Por isso, <strong>a Marinha já recolheu amostras de duas embarcações consideradas suspeitas</strong>, entre 30 navios que passaram por aquela região, informou o superintendente de Meio Ambiente da Diretoria de Portos e Costas (DPC) da Marinha do Brasil, o contra-almirante Jonatas Magalhães Porto.</p>\n\n<p>No entanto, alertou o contra-almirante, não há ainda “nenhum indício de que esses navios, efetivamente, tenham sido os responsáveis pelos derramamentos”. Há ainda a possibilidade de que navios piratas possam ter provocado esse desastre.</p>\n\n<p>A Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) também investiga se houve algum incidente durante trabalhos de exploração de petróleo, embora não tenha sido confirmado, até este momento, nada de anormal nas instalações que se encontram na região.</p>\n\nReunião\n\n<p>Nesta tarde, o ministro se reuniu com o Grupo de Acompanhamento e Avaliação, composto por representantes do Ibama, da Marinha e da ANP. Segundo Capobianco, o grupo avaliou que, neste momento, não há necessidade de que seja implantado o Plano Nacional de Contingência para Incidentes de Poluição por Óleo em Águas sob Jurisdição Nacional, que é acionado em caso de acidentes de maiores proporções.</p>\n\n<p>“A dimensão parece ser bem mais reduzida do que nós já enfrentamos no passado”, disse o ministro. “Nossa expectativa, pelas informações do momento, é de que este é um evento de dimensões muito menores do que em 2019, muito menores. Mas estamos monitorando”, acrescentou.</p>\n\n<p>De acordo com o ministro, não foram ainda identificados indícios de contaminação dos peixes ou de risco às pessoas, mas os ministérios da Saúde e da Pesca foram acionados para fazer esse monitoramento.</p>\n\nManchas de 2019\n\n<p>Em agosto de 2019, manchas de óleo de origem ainda desconhecida começaram a surgir no litoral da Paraíba. Depois atingiram toda a costa nordestina, além dos estados do Rio de Janeiro e Espírito Santo.</p>\n\n<p>Naquela ocasião, quase 5 mil toneladas de óleo cru se espalharam por quase 3 mil km, no que ainda hoje é considerado o maior desastre ambiental no litoral brasileiro.</p>\n\nOrientação\n\n<p><strong>A Secretaria Estadual da Saúde da Paraíba orienta às pessoas para que não encostem nas manchas e não entrem no mar em locais onde há presença visível desse material.</strong></p>\n\n<p>Segundo a secretaria, o contato com esse material, que ainda não foi identificado, pode provocar coceira, vermelhidão, irritação na pele, ardência nos olhos, tosse, dor de cabeça, enjoo e até desconforto respiratório.</p>\n\n<p>Caso alguém tenha encostado nessas manchas por acidente, a recomendação da secretaria é para que a pessoa remova o excesso do material com cuidado, sem esfregar, lavando a região com água corrente e sabão neutro. Se houver ingestão acidental, é necessário procurar o atendimento médico imediatamente</p>",
-   "imagem": "dados/imagens/novas-manchas-de-oleo-devem-chegar-ao-litoral-da-paraiba.jpg",
-   "autor": "Elaine Patricia Cruz – Repórter da Agência Brasil",
-   "data_iso": "2026-12-18T18:43:00-03:00",
-   "editoria": "Meio Ambiente",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/novas-manchas-de-oleo-devem-chegar-ao-litoral-da-paraiba",
-   "tags": [
-    "mancha de óleo",
-    "Paraíba",
-    "Ministério do Meio Ambiente e Mudança do Clima",
-    "Ibama",
-    "Marinha"
-   ]
-  },
-  {
-   "id": "futuro-ministro-da-seguranca-alckmin-garante-firmeza-contra-o-crime",
-   "titulo": "Futuro ministro da Segurança, Alckmin garante firmeza contra o crime",
-   "resumo": "Indicado pelo presidente da República, Luiz Inácio Lula da Silva, para comandar o Ministério da Segurança Pública a partir de 2027, o vice-presidente Geraldo Alckmin sinalizou a intenção de agir com firmeza contra o crime organizado,...",
-   "corpo_html": "<p><strong>Indicado pelo presidente da República, Luiz Inácio Lula da Silva, para comandar o Ministério da Segurança Pública a partir de 2027, o vice-presidente Geraldo Alckmin sinalizou a intenção de agir com firmeza contra o crime organizado, priorizando três frentes: retomada territorial, asfixia financeira e combate aos crimes digitais.</strong></p>\n\n<blockquote>\n<p>“O Estado brasileiro não deve pedir licença para entrar em nenhum lugar. E não vai pedir. Seja no enfrentamento aos ilícitos cibernéticos, na asfixia financeira das organizações criminosas ou na retomada dos territórios ocupados”, declarou Alckmin ao participar, na manhã desta sexta-feira (18), da cerimônia de encerramento do 64º Curso de Formação Profissional de Agente da Polícia Federal.</p>\n</blockquote>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ministerio-da-seguranca-publica-fica-com-pf-e-prf-abin-vai-para-o-mj\" target=\"_blank\" rel=\"noopener nofollow\">Ministério da Segurança Pública fica com PF e PRF; Abin vai para o MJ.</a></li></ul>A solenidade marca a conclusão da última etapa do concurso público para ingresso no cargo de agente. As nomeações dos 757 formandos - homens e mulheres com idade média de 31 anos – foram publicadas na edição de hoje do Diário Oficial da União.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no WhatsApp</a></p>\n\n<p>Ao mencionar o rigor do processo de seleção e do curso de formação, Alckmin destacou que os novos formandos estão aptos a atuar em nome do Estado, com “autoridade legítima, preparo técnico, inteligência tática e rigor ético, sem jamais perder o senso de humanidade e justiça”.</p>\n\n<p>“Vocês assumem esta missão no momento em que a segurança pública está no centro das preocupações do povo brasileiro”, acrescentou Alckmin, observando que, nos últimos tempos, a criminalidade mudou de escala e de método, infiltrando-se na economia formal e nas redes digitais para movimentar fortunas e submeter moradores a suas próprias regras, impostas por meio do medo.</p>\n\n<p>“Não há cidadania plena onde o cidadão vive sob o medo. E não há soberania onde o crime organizado dita as regras do território ou viola o ambiente digital do país”, ressaltou o vice-presidente.</p>\n\n<p><strong>Segundo ele, as leis, por si só, não asseguram segurança e justiça para toda a sociedade.</strong></p>\n\n<p>“O que realmente torna as leis efetivas são os homens e as mulheres que as fazem valer todos os dias. O que realmente transforma a lei em segurança e justiça são cidadãos e cidadãs como vocês, que haverão de encarná-la na prática e exercê-la com integridade e excelência”, finalizou o vice-presidente.</p>\n\nAutonomia\n\n<p><strong>Na mesma cerimônia, o diretor-geral da PF, Andrei Rodrigues, destacou a autonomia institucional da instituição.</strong></p>\n\n<blockquote>\n<p>“Tenho total tranquilidade para afirmar que, nesta gestão, trabalhamos com transparência e foco na missão institucional, sem proteger ou perseguir, com atuação técnica e imparcial, vigorosa e intransigente no combate ao crime organizado”, assegurou Rodrigues.</p>\n</blockquote>\n\n<p>Na avaliação do diretor-geral da PF, o Brasil vive um “momento singular”, com a <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-promulga-emenda-com-novo-pacto-federativo-para-seguranca\" target=\"_blank\" rel=\"noopener nofollow\">promulgação da Emenda Constitucional nº 142</a>, que repactua as atribuições de cada ente federativo (União, estados e municípios) em relação à segurança pública e determina o endurecimento das penas e do regime prisional para integrantes e líderes de facções criminosas e milícias, e a <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-assina-medida-provisoria-que-cria-ministerio-da-seguranca-publico\" target=\"_blank\" rel=\"noopener nofollow\">criação do Ministério da Segurança Pública</a>.</p>\n\n<p>“Temos a oportunidade sem precedentes de obter avanços concretos na segurança pública do país”, disse Rodrigues ao lembrar que o Ministério da Segurança Pública será responsável por planejar e coordenar nacionalmente as políticas de segurança, promovendo a integração e a cooperação entre União, estados e municípios, entre outras medidas.</p>\n\n<p>“Cabe a todos nós exercermos nossas funções com firmeza, no interesse da inegociável missão de promover a justiça e assegurar o Estado de Direito”, frisou o diretor-geral. “E nunca se esqueçam de que a atuação técnica, imparcial, livre de qualquer viés político, é o que nos permite defender nossa instituição de qualquer ataque, não importa de onde venha. E os ataques são muitos”, finalizou Rodrigues.</p>",
-   "imagem": "dados/imagens/futuro-ministro-da-seguranca-alckmin-garante-firmeza-contra-o-crime.jpg",
-   "autor": "Alex Rodrigues - Repórter da Agência Brasil",
-   "data_iso": "2026-12-18T16:45:00-03:00",
-   "editoria": "Política",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/futuro-ministro-da-seguranca-alckmin-garante-firmeza-contra-o-crime",
-   "tags": [
-    "Geraldo Alckmin",
-    "Ministério da Segurança",
-    "Segurança Pública",
-    "Polícia Federal"
-   ]
-  },
-  {
    "id": "raoni-uma-vida-de-vitorias-sobre-a-selvageria-dos-brasileiros",
    "titulo": "Raoni: uma vida de vitórias sobre a selvageria dos brasileiros",
    "resumo": "Toda a imprensa divulgou, nos últimos dias, que Raoni morreu com 94 anos, mas, segundo a biografia apresentada no site oficial Raoni.com e no livro Memórias do Cacique, lançado em 2025, estimou-se, mais recentemente, que o líder kayapó...",
@@ -1578,22 +1719,6 @@ window.GM_DADOS = {
     "Justiça",
     "meio ambiente",
     "política"
-   ]
-  },
-  {
-   "id": "lula-participa-de-natal-dos-catadores-e-catadoras-em-sao-paulo",
-   "titulo": "Lula participa de Natal dos Catadores e Catadoras em São Paulo",
-   "resumo": "A categoria dos catadores de materiais recicláveis se reuniu para a tradicional comemoração de Natal nesta sexta-feira (18) em São Paulo. Compareceram o presidente Luiz Inácio Lula da Silva, além de ministros e parlamentares. Promovido...",
-   "corpo_html": "<p>A categoria dos catadores de materiais recicláveis se reuniu para a tradicional comemoração de Natal nesta sexta-feira (18) em São Paulo. Compareceram o presidente Luiz Inácio Lula da Silva, além de ministros e parlamentares.</p>\n\n<p>Promovido pela Associação Nacional dos Catadores e Catadoras de Materiais Recicláveis (Ancat), o Movimento Nacional dos Catadores de Materiais Recicláveis (MNCR) e a Unicatadores, o evento encerra a <a href=\"https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2026-12/sao-paulo-recebe-13a-edicao-da-expocatadores-ate-sexta-feira\" target=\"_blank\" rel=\"noopener nofollow\">13ª Expocatadores</a>, iniciada no último dia 16. O evento apresentou debates sobre reciclagem popular, distribuição de renda para quem coleta, separa e vende materiais. Neste ano foram comemorados também os 25 anos do MNCR.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/salario-minimo-deve-chegar-r-1743-em-2027\" target=\"_blank\" rel=\"noopener nofollow\">Salário mínimo deve chegar a R$ 1.743 em 2027.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-entrega-2254-moradias-em-dez-cidades-de-oito-estados\" target=\"_blank\" rel=\"noopener nofollow\">Governo entrega 2.254 moradias em dez cidades de oito estados.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/contas-externas-tem-deficit-de-us-44-bilhoes-em-novembro\" target=\"_blank\" rel=\"noopener nofollow\">Contas externas têm déficit de US$ 4,4 bilhões em novembro.</a></li></ul>O presidente participa do Natal com os catadores e catadoras desde 2003. No palco, ele destacou a importância de políticas públicas que façam a diferença para garantir cidadania e melhoria real de vida para os trabalhadores do setor. </p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no WhatsApp</a></p>\n\n<p>“O que nós estamos fazendo aqui é dar a vocês a possibilidade de virar cidadãos e cidadãs de primeira classe no país. A cada reunião que eu participo, desde 2003, dá a impressão que a gente não avançou, mesmo sabendo da quantidade de coisas que nós fazemos. Está na hora da gente dar um salto de qualidade maior para resolver de vez a situação em que vocês estão”, destacou o presidente.</p>\n\n<p>Lula  criticou o aumento de entidades que representam a categoria, e pediu de suas lideranças o compromisso de não deixarem de atender as reivindicações dos trabalhadores para se dividirem questões menores, que só interessam para as lideranças.</p>\n\n<p>O presidente também ouviu pedidos lidos em cartas no evento, entre eles, políticas de apoio às cooperativas, habitação, creches próximas aos locais de trabalho, investimentos concretos para dar qualidade de trabalho aos catadores anônimos. Pediram, ainda, uma secretaria nacional de reciclagem popular, para articular políticas, iniciativas e o diálogo com estados e municípios.</p>\n\n<p>“Se somos nós na Presidência da República (se referindo aos discursos de Lula em sua campanha), queremos também estar no governo e assumir responsabilidades. Em 25 anos de realização aprendemos a administrar empreendimentos, desenvolver tecnologias, produzir conhecimento e políticas públicas. Estamos prontos para assumir nosso lugar e participar da democracia, de forma direta”, pediu o documento.</p>\n\nAnúncios de governo\n\n<p>Durante o evento, o presidente reforçou compromisso de apoiar estados e municípios para o cumprimento da Política Nacional de Resíduos Sólidos e o encerramento definitivo dos lixões, anunciado como um programa nacional de encerramento humanizado de lixões, assim como a proibição da incineração como prática de saneamento para lixo comum, medida amplamente apoiada pelos trabalhadores presentes.</p>\n\n<p><strong>Também foi feita a assinatura da Portaria Conjunta entre o Ministério da Gestão e da Inovação em Serviços Públicos e a Secretaria-Geral da Presidência da República, que oficializa a habilitação e seleção de associações e cooperativas de catadores para utilizarem imóveis públicos da União para desenvolver suas atividades.</strong></p>\n\n<p><strong>Outra Portaria, da Secretaria Geral da PR, estabeleceu um Grupo de Trabalho Técnico que vai propor Lei para reconhecimento dos catadores e catadoras como agentes ambientais, propondo pagamento a eles por serviços ambientais urbanos. A expectativa, segundo o ministro Guilherme Boulos, é de que os trabalhos durem entre 30 e 60 dias.</strong></p>\n\n<p>Boulos também destacou que o governo está finalizando um PL de isenção fiscal para catadores e de benefícios fiscais para empresas que comprarem de cooperativas e associações. A medida, que foi destacada ainda no discurso de Lula, busca representar um reforço de renda para a categoria.</p>\n\n<p>Medidas de parceria com empresas públicas, como Petrobras, Itaipu e Finep, que estavam com suas direções presentes, somadas a parcerias com a Ambev e o Instituto Heineken, somarão cerca de R$ 270 milhões em programas de apoio aos catadores, seja com compra de equipamentos para coleta de resíduos, principalmente óleo de cozinha usado, e seu beneficiamento, seja no desenvolvimento de tecnologias, caso do edital de seleção pública Soluções Tecnológicas para Cooperativas de Reciclagem, publicado hoje pelo Ministério da Ciência, Tecnologia e Inovação (MCTI) e pela FINEP.</p>\n\n<p>Na quarta-feira, primeiro dia da Expocatadores, foi assinado um termo de cooperação entre a Ancat e a Defensoria Pública da União (DPU), que lançou uma cartilha com informações sobre direitos destes trabalhadores.</p>\n\n<p>Também houve, na quarta-feira, anúncio pela Fundação Nacional de Saúde (Funasa), que anunciou um aporte de mais de R$ 20 milhões, em parceria com o Ministério das Cidades, que será destinado a cooperativas de catadores.</p>",
-   "imagem": "dados/imagens/lula-participa-de-natal-dos-catadores-e-catadoras-em-sao-paulo.jpg",
-   "autor": "Guilherme Jeronymo - Repórter da Agência Brasil",
-   "data_iso": "2026-12-18T15:43:00-03:00",
-   "editoria": "Política",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-participa-de-natal-dos-catadores-e-catadoras-em-sao-paulo",
-   "tags": [
-    "reciclagem Natal dos Catadores",
-    "expocatadores"
    ]
   },
   {
@@ -1690,24 +1815,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "satelites-indicam-mais-duas-manchas-de-oleo-no-litoral-do-nordeste",
-   "titulo": "Satélites indicam mais duas manchas de óleo no litoral do Nordeste",
-   "resumo": "Duas manchas de óleo foram avistadas no mar próximo ao litoral sul da Paraíba por satélites utilizados pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama) para monitorar um possível derramamento da...",
-   "corpo_html": "<p>Duas manchas de óleo foram avistadas no mar próximo ao litoral sul da Paraíba por satélites utilizados pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama) para monitorar um possível derramamento da substância por embarcação.</p>\n\n<p>Os primeiros indícios de poluição foram avistados por banhistas em diferentes praias do estado. <strong>Nota divulgada pelo Ministério do Meio Ambiente e Mudança do Clima (MMA), na noite dessa quinta-feira (17), confirmou o aparecimento de manchas de óleo em praias de três estados do Nordeste: Pernambuco, Paraíba e Rio Grande do Norte.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-10/super-ricos-geram-mais-poluicao-e-lucram-com-desastres-climaticos\" target=\"_blank\" rel=\"noopener nofollow\">Super-ricos geram mais poluição e lucram com desastres climáticos.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-05/pesquisadores-alertam-para-impacto-da-poluicao-do-oceano-por-mercurio\" target=\"_blank\" rel=\"noopener nofollow\">Pesquisadores alertam para impacto da poluição do oceano por mercúrio.</a></li></ul>De acordo com o informe, o Grupo de Acompanhamento e Avaliação (GAA) do Plano Nacional de Contingência para Incidentes de Poluição por Óleo em Águas sob Jurisdição Nacional (PNC) foi mobilizado desde a última terça-feira (15).</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da Agência Brasil no WhatsApp</a></p>\n\n<p><strong>O Ibama, a Marinha e a Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) acompanham a ocorrência na região e avaliam as medidas de resposta necessárias.</strong></p>\n\n<blockquote>\n<p>“A avaliação deverá considerar a localização e a trajetória das manchas, a estimativa do volume de óleo derramado e do volume que ainda poderá ser derramado, a possibilidade de novos registros na costa, as áreas ambientalmente sensíveis potencialmente ameaçadas e a capacidade de resposta já mobilizada”, destaca a nota.</p>\n</blockquote>\n\n<p><strong>De acordo com o ministro do Meio Ambiente, João Paulo Capobianco, que também responde como Autoridade Nacional do PNC, o Ibama solicitou à Capitania dos Portos em Pernambuco a coleta de amostras de óleo em uma embarcação suspeita, a fim de compará-las com o material recolhido nas praias e a origem da poluição permanece sob investigação.</strong></p>",
-   "imagem": "dados/imagens/satelites-indicam-mais-duas-manchas-de-oleo-no-litoral-do-nordeste.jpg",
-   "autor": "Fabíola Sinimbú - Repórter da Agência Brasil",
-   "data_iso": "2026-12-18T09:51:00-03:00",
-   "editoria": "Meio Ambiente",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/satelites-indicam-mais-duas-manchas-de-oleo-no-litoral-do-nordeste",
-   "tags": [
-    "manchas de óleo",
-    "litoral",
-    "Nordeste",
-    "Ministério do Meio Ambiente"
-   ]
-  },
-  {
    "id": "dialogos-que-marcaram-o-ano",
    "titulo": "Diálogos que marcaram o ano",
    "resumo": "“Diálogos para entender o que é real” foi o tema do Pauta Pública em 2026. Para fechar o ano, preparamos uma retrospectiva com os destaques da temporada: conversas que buscaram entender como as disputas de narrativas ganharam uma nova...",
@@ -1724,25 +1831,6 @@ window.GM_DADOS = {
     "direitos humanos",
     "Inteligência Artificial",
     "política"
-   ]
-  },
-  {
-   "id": "casa-desaba-em-barra-do-pirai-no-rio-e-deixa-uma-pessoa-morta",
-   "titulo": "Casa desaba em Barra do Piraí, no Rio, e deixa uma pessoa morta",
-   "resumo": "Uma pessoa morreu e outra ficou ferida em consequência do temporal que atingiu a cidade de Barra do Piraí, no sul fluminense, após o desabamento de uma casa, na madrugada dessa quinta-feira (17). De acordo com o Corpo de Bombeiros, as duas...",
-   "corpo_html": "<p>Uma pessoa morreu e outra ficou ferida em consequência do temporal que atingiu a cidade de Barra do Piraí, no sul fluminense, após o desabamento de uma casa, na madrugada dessa quinta-feira (17). De acordo com o Corpo de Bombeiros, as duas pessoas foram encontradas sob os escombros.</p>\n\n<p><strong>Um homem foi resgatado consciente e encaminhado à Santa Casa do município. Uma mulher também foi retirada do local, mas teve a morte constatada por um médico do Serviço de Assistência Médica de Urgência (Samu).</strong> Após a retirada dos escombros, não foram localizadas outras vítimas ou pessoas desaparecidas.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/sao-paulo-tem-mais-de-21-mil-pessoas-desalojadas-pelas-chuvas\" target=\"_blank\" rel=\"noopener nofollow\">São Paulo tem mais de 2,1 mil pessoas desalojadas pelas chuvas.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/chuva-e-ventos-fortes-provocam-transtornos-em-municipios-do-rio\" target=\"_blank\" rel=\"noopener nofollow\">Chuva e ventos fortes provocam transtornos em municípios do Rio.</a></li></ul><strong>O Corpo de Bombeiros permanece em estado de alerta, com equipes e recursos operacionais mobilizados</strong>.  O Centro Estadual de Monitoramento e Alerta de Desastres Naturais (Cemaden-RJ) mantém o monitoramento meteorológico 24 horas, com emissão de alertas para a população e os municípios, como medida preventiva.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da Agência Brasil no WhatsApp</a></p>\n\nCenário atual\n\n<p>Ao longo do dia, houve registro de chuva fraca a moderada, de forma isolada, no estado, com os principais núcleos nas regiões da capital e região metropolitana do Rio. A temperatura mínima registrada foi de 17,8°C em Petrópolis, na região serrana. Os ventos estão fracos a moderados de sudoeste a noroeste. A temperatura máxima prevista é de 30°C no norte, com ventos fracos a moderados de sudeste a leste e rajadas pontuais.</p>\n\nRisco hidrológico\n\n<p>Ainda é alto o risco hidrológico em Valença, Barra do Piraí, Barra Mansa, Mendes, Engenheiro Paulo de Frontin, Paracambi, Miguel Pereira, Paraíba do Sul, Nova Iguaçu, Duque de Caxias, Magé, Guapimirim, Cachoeiras de Macacu, Silva Jardim, Rio Bonito, São Gonçalo, Niterói, Itaboraí, Maricá, Volta Redonda e Tanguá. O risco é moderado no restante do estado. <strong>Há possibilidade de emissão de novos alertas de risco alto, podendo chegar a muito alto, para todas as regiões do estado.</strong></p>\n\n<strong>Risco de deslizamento</strong>\n\n<p><strong>Permanece alto o risco de desabamento na cidade de Valença, no sul fluminense, </strong>e alertas de risco moderado para os municípios Barra do Piraí, Valença, Duque de Caxias, Miguel Pereira, Rio Bonito, Areal, Belford Roxo, Barra Mansa, Volta Redonda, Paracambi, Nilópolis, Mesquita, São João de Meriti, Rio de Janeiro, São Gonçalo, Niterói, Maricá, Araruama, Cachoeiras de Macacu, Comendador Levy Gasparian, Engenheiro Paulo de Frontin, Guapimirim, Itaboraí, Japeri, Magé, Mendes, Nova Iguaçu, Paraíba do Sul, Paty do Alferes, Porto Real, Quatis, Queimados, Rio das Flores, Silva Jardim, Tanguá, Três Rios e Vassouras.</p>\n\n<p><strong>Em caso de mudança de cenário, a Defesa Civil estadual atualizará as informações e emitirá os alertas necessários por meio das equipes de monitoramento do Cemaden.</strong></p>\n\n<p>No município do Rio, de acordo com o Sistema Alerta Rio, o transporte de umidade do oceano influencia o tempo, com previsão de céu encoberto, com chuva fraca a moderada em área isolada e vento ocasionalmente moderado.</p>\n\n<p><strong>Ao longo do dia, a passagem de uma frente fria e o posterior transporte de umidade do oceano influenciaram o clima na capital.</strong> O céu esteve encoberto e houve registro de pancadas isoladas de chuva moderada a pontualmente forte em curto período durante a madrugada, passando a chuva fraca a moderada isolada a partir da manhã.</p>\n\n<p>Os ventos ficaram ocasionalmente moderados e as temperaturas apresentaram declínio acentuado em relação ao dia anterior, com a mínima de 20,5ºC às 11h40, na estação Alto da Boa Vista (Alerta Rio), e máxima registrada de 26,5ºC às 14h25, na estação São Cristóvão, de acordo com os radares da Rede de Meteorologia do Comando da Aeronáutica (Redemet).</p>",
-   "imagem": "dados/imagens/casa-desaba-em-barra-do-pirai-no-rio-e-deixa-uma-pessoa-morta.jpg",
-   "autor": "Douglas Corrêa - Repórter da Agência Brasil",
-   "data_iso": "2026-12-18T06:45:00-03:00",
-   "editoria": "Meio Ambiente",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/casa-desaba-em-barra-do-pirai-no-rio-e-deixa-uma-pessoa-morta",
-   "tags": [
-    "temporal",
-    "desabamento",
-    "Barra do Piraí",
-    "Rio de Janeiro",
-    "morte"
    ]
   },
   {
@@ -1946,42 +2034,6 @@ window.GM_DADOS = {
     "santos",
     "Athletico-PR",
     "Sorteio"
-   ]
-  },
-  {
-   "id": "jose-sarney-esta-internado-com-pneumonia-e-insuficiencia-cardiaca",
-   "titulo": "José Sarney está internado com pneumonia e insuficiência cardíaca",
-   "resumo": "O ex-presidente da República, José Sarney, foi internado nesta quinta-feira (17), no UDI Hospital, em São Luís, com o diagnóstico de pneumonia e insuficiência cardíaca. A informação foi divulgada nas redes sociais, pela filha do político,...",
-   "corpo_html": "<p>O ex-presidente da República, José Sarney, foi internado nesta quinta-feira (17), no UDI Hospital, em São Luís, com o diagnóstico de pneumonia e insuficiência cardíaca. A informação foi divulgada nas redes sociais, pela filha do político, Roseana Sarney.</p>\n\n<blockquote>\n<p>“Não vou dizer que ele está bem, que está melhor, mas vamos rezar para que tudo corra bem”, afirma Roseana.</p>\n</blockquote>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/lula-anuncia-que-padilha-permanecera-frente-do-ministerio-da-saude\" target=\"_blank\" rel=\"noopener nofollow\">Lula anuncia que Padilha permanecerá à frente do Ministério da Saúde.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/presenca-insatisfatoria-de-agrotoxico-em-vegetais-e-menor-desde-2013\" target=\"_blank\" rel=\"noopener nofollow\">Presença insatisfatória de agrotóxico em vegetais é a menor desde 2013.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/medicos-do-sus-poderao-usar-receitas-com-desenhos-partir-de-janeiro\" target=\"_blank\" rel=\"noopener nofollow\">Médicos do SUS poderão usar receitas com desenhos a partir de janeiro.</a></li></ul>De acordo com o boletim do hospital, situação é estável e não há previsão de alta.</p>\n\n<p>Aos 96 anos, José Sarney, passou por sucessivas internações nos últimos meses, desde 13 de setembro quando foi <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-09/ex-presidente-jose-sarney-e-internado-com-quadro-de-pneumonia\" target=\"_blank\" rel=\"noopener nofollow\">diagnosticado com pneumonia pela primeira vez</a>. Em outubro chegou a passar por uma <a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-10/jose-sarney-e-internado-em-uti-apos-procedimento-abdominal\" target=\"_blank\" rel=\"noopener nofollow\">cirurgia abdominal</a>, mas voltou a passar por novas internações.</p>\n\n<p>A última ocorreu na sexta-feira (11), e também foi noticiada por Roseana. Mas na última semana a internação teria sido apenas para a administração de antibiótico, para combater uma infecção.</p>\n\n<p>José Sarney foi o primeiro presidente da República da era da redemocratização, entre 1985 e 1990. Depois disso, foi senador por três mandatos, entre 1991 e 2015.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da Agência Brasil no WhatsApp</a></p>",
-   "imagem": "dados/imagens/jose-sarney-esta-internado-com-pneumonia-e-insuficiencia-cardiaca.jpg",
-   "autor": "Fabíola Sinimbú - Repórter da Agência Brasil",
-   "data_iso": "2026-12-17T13:49:00-03:00",
-   "editoria": "Saúde",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/jose-sarney-esta-internado-com-pneumonia-e-insuficiencia-cardiaca",
-   "tags": [
-    "José Sarney",
-    "internação",
-    "pneumonia",
-    "Roseana Sarney"
-   ]
-  },
-  {
-   "id": "lula-anuncia-que-padilha-permanecera-frente-do-ministerio-da-saude",
-   "titulo": "Lula anuncia que Padilha permanecerá à frente do Ministério da Saúde",
-   "resumo": "O presidente Luiz Inácio Lula da Silva confirmou, nesta quinta-feira (17), que Alexandre Padilha continuará no comando do Ministério da Saúde a partir de janeiro de 2027, quando ocorrerá a posse para seu quarto mandato presidencial. “Não...",
-   "corpo_html": "<p>O presidente Luiz Inácio Lula da Silva confirmou, nesta quinta-feira (17), que Alexandre Padilha continuará no comando do Ministério da Saúde a partir de janeiro de 2027, quando ocorrerá a posse para seu quarto mandato presidencial.</p>\n\n<blockquote>\n<p>“Não preciso nem dizer que o Padilha vai continuar sendo ministro da Saúde”, declarou Lula durante a cerimônia de entrega da medalha do mérito Oswaldo Cruz a 137 personalidades e instituições que contribuem com a melhoria da saúde pública no Brasil.</p>\n</blockquote>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-anuncia-marcio-fernando-elias-rosa-para-ministro-da-defesa\" target=\"_blank\" rel=\"noopener nofollow\">Governo anuncia Márcio Fernando Elias Rosa para ministro da Defesa.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/veja-repercussao-da-escolha-de-trabuco-para-o-ministerio-da-fazenda\" target=\"_blank\" rel=\"noopener nofollow\">Veja a repercussão da escolha de Trabuco para o Ministério da Fazenda.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/alckmin-vai-comandar-o-ministerio-da-seguranca-publica\" target=\"_blank\" rel=\"noopener nofollow\">Alckmin vai comandar o Ministério da Segurança Pública .</a></li></ul><strong>Durante o evento, Lula também sancionou a lei que instituiu a Força Nacional do SUS [Serviço Único de Saúde], um programa de cooperação para a prevenção, assistência e resposta a situações epidemiológicas, desastres ou desassistência à população</strong>.</p>\n\n<p><strong>Ao confirmar a permanência de Padilha à frente da pasta, Lula assegurou que a futura equipe de governo já está “99%” definida, mas que só vai anunciar os demais nomes “no tempo certo”.</strong></p>\n\n<p>Alexandre Padilha é o quarto ministro anunciado. Também nesta quinta-feira, o <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-anuncia-marcio-fernando-elias-rosa-para-ministro-da-defesa\" target=\"_blank\" rel=\"noopener nofollow\">Palácio do Planalto divulgou o convite</a> ao atual ministro do Desenvolvimento, Indústria, Comércio e Serviços (MDIC), Márcio Elias Rosa, para assumir o Ministério da Defesa no lugar de José Múcio Monteiro.</p>\n\n<p>Antes, Lula já tinha confirmado <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/trabuco-aceita-convite-de-lula-para-comandar-fazenda-diz-planalto\" target=\"_blank\" rel=\"noopener nofollow\">Luiz Carlos Trabuco para o Ministério da Fazenda</a> e o vice-presidente <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/alckmin-vai-comandar-o-ministerio-da-seguranca-publica\" target=\"_blank\" rel=\"noopener nofollow\">Geraldo Alckmin para comandar o novo Ministério da Segurança Pública</a>.</p>\n\n<p>Lula reafirmou que alertou seus auxiliares para que, durante a elaboração do orçamento dos próximos anos, mexam “em qualquer outra coisa, menos na saúde e na educação”.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\"><strong>&gt;&gt; Siga o canal da Agência Brasil no WhatsApp</strong></a></p>\n\nAlexandre Padilha\n\n<p><strong>Médico infectologista formado pela Universidade Estadual de Campinas (Unicamp), com especialização pela Universidade de São Paulo (USP), Alexandre Rocha Santos Padilha é professor universitário e quadro histórico do Partido dos Trabalhadores (PT).</strong></p>\n\n<p>Ele comandou o Ministério da Saúde durante o governo da ex-presidente Dilma Rousseff, entre janeiro de 2011 e fevereiro de 2014, período em que foram criados programas como o Mais Médicos.</p>\n\n<p>Ao deixar o governo federal, assumiu cargos na prefeitura de São Paulo, na gestão do também petista Fernando Haddad.</p>\n\n<p>De volta a Brasília, chefiou a Secretaria de Relações Institucionais durante os dois primeiros anos do atual mandato do presidente Lula. Em março de 2025, voltou a assumir o Ministério da Saúde, substituindo Nísia Trindade.</p>",
-   "imagem": "dados/imagens/lula-anuncia-que-padilha-permanecera-frente-do-ministerio-da-saude.jpg",
-   "autor": "Alex Rodrigues - Repórter da Agência Brasil",
-   "data_iso": "2026-12-17T13:39:00-03:00",
-   "editoria": "Saúde",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/lula-anuncia-que-padilha-permanecera-frente-do-ministerio-da-saude",
-   "tags": [
-    "Ministério da Saúde",
-    "Alexandre Padilha",
-    "Lula",
-    "Confirmação"
    ]
   },
   {
@@ -2190,61 +2242,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "apenas-4-em-cada-10-brasileiros-conhecem-alguma-etnia-indigena",
-   "titulo": "Apenas 4 em cada 10 brasileiros conhecem alguma etnia indígena",
-   "resumo": "Os brasileiros desconhecem a diversidade dos povos indígenas e tendem a reduzir os quase 400 povos originários do país a apenas uma denominação. Os dados fazem parte da pesquisa Quem conhece o Brasil Indígena?, divulgada hoje (15) pelo...",
-   "corpo_html": "<p>Os brasileiros desconhecem a diversidade dos povos indígenas e tendem a reduzir os <a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2025-10/ibge-391-etnias-indigenas-falam-295-linguas-no-brasil\" target=\"_blank\" rel=\"noopener nofollow\">quase 400 povos originários do país</a> a apenas uma denominação. Os dados fazem parte da pesquisa <em><a href=\"https://acervo.socioambiental.org/acervo/documentos/quem-conhece-o-brasil-indigena-percepcoes-sobre-sociodiversidade-indigena-e-novos\" target=\"_blank\" rel=\"noopener nofollow\">Quem conhece o Brasil Indígena?</a></em>, divulgada hoje (15) pelo Instituto Socioambiental (ISA) e pela Plano CDE. De acordo com o estudo, menos da metade dos entrevistados (41%) conhece alguma etnia. Entre as mais citadas estavam os Guarani, Tupi/Tupinambá/Tupiniquem e Yanomami. </p>\n\n<p>Quase todos os entrevistados (96%) reconhecem a existência de preconceito e discriminação contra os indígenas. Segundo o ISA, a pesquisa incluiu pela primeira vez em abrangência nacional uma pergunta específica sobre racismo: 92% dos participantes afirmaram que a prática existe contra esses povos.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/aldeias-do-xingu-preparam-cerimonias-para-se-despedir-do-cacique-raoni\" target=\"_blank\" rel=\"noopener nofollow\">Aldeias do Xingu preparam cerimônias para se despedir do cacique Raoni.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/projetos-vao-restaurar-500-hectares-em-terras-indigenas-no-cerrado\" target=\"_blank\" rel=\"noopener nofollow\">Projetos vão restaurar 500 hectares em terras indígenas no Cerrado.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/raoni-morre-aos-94-anos-e-deixa-legado-de-luta-pelos-povos-indigenas\" target=\"_blank\" rel=\"noopener nofollow\">Raoni morre aos 94 anos e deixa legado de luta pelos povos indígenas.</a></li></ul>Apesar da permanência de uma série de estereótipos, o estudo traz três indicadores de valorização dos povos originários pelos entrevistados:</p>\n\n<ul>\n\t<li>87,2% reconhecem as contribuições indígenas para a formação da identidade nacional;</li>\n\t<li>73% acreditam que os povos indígenas têm muito a ensinar aos não indígenas;</li>\n\t<li>68% defendem o direito dessas populações de viverem de acordo com seus costumes, línguas e tradições.</li>\n</ul>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no WhatsApp</a></p>\n\nInformação contra o preconceito\n\n<p>O estudo aponta que um dos caminhos para combater a discriminação e o racismo está no maior conhecimento sobre a diversidade cultural e linguística desses povos.</p>\n\n<p>A coordenadora da pesquisa, a antropóloga Tatiane Maíra Klein, observou que os entrevistados ficavam positivamente surpresos ao visualizar um <a href=\"https://pib.socioambiental.org/pt/P%C3%A1gina_principal\" target=\"_blank\" rel=\"noopener nofollow\">painel do ISA que reúne a diversidade de povos do país</a>.</p>\n\n<p>\"Mesmo os mais conservadores, que manifestaram posições mais negativas em relação aos direitos indígenas, entravam em contradição consigo mesmos quando viam essa nuvem de povos. 'Nossa, mas são tantos indígenas! Não sabia que eram tantos!' Quando a gente traz informação, esse racismo diminui\", relata Tatiane.</p>\n\nEscolas\n\n<p>A liderança Jozileia Kaingang ressalta que ações pontuais, como as do Abril Indígena, são insuficientes. Ela defende uma formação contínua nas escolas, conforme determina a <a href=\"https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/lei/l11645.htm\" target=\"_blank\" rel=\"noopener nofollow\">Lei nº 11.645/2008</a>, que tornou obrigatório o ensino da história e cultura afro-brasileira e indígena nas redes pública e privada dos ensinos fundamental e médio.</p>\n\n<p>\"É na escola que a gente vai conseguir virar uma chave. Enquanto as pessoas entenderem que os indígenas estão presos naquele olhar do passado, como se tivéssemos ficado congelados no tempo, não vamos conseguir enfrentar as barreiras e a falta de reconhecimento das populações indígenas no contexto atual\", afirma Jozileia.</p>\n\n<p>Os dados do estudo reforçam a demanda por educação: quase dois terços (65%) dos entrevistados avaliam que as escolas deveriam ensinar melhor a história e a cultura indígena em comparação ao conteúdo a que tiveram acesso. Entre as principais contribuições dos povos originários ao país, os entrevistados citaram o desenvolvimento da agricultura, remédios, tratamentos de saúde e culinária.</p>\n\nMeio ambiente e territórios\n\n<p>Na pauta ambiental, 72% concordam totalmente que os indígenas protegem as terras onde vivem, e outros 18% concordam em parte. Apesar do reconhecimento da importância das terras indígenas - que correspondem a 15,1% do território nacional -, a população nem sempre associa diretamente essas áreas ao enfrentamento da emergência climática. </p>\n\n<p>Sobre a demarcação e o uso da terra, porém, as opiniões se mostram contraditórias: embora apoiem a posse dos territórios pelos indígenas, muitos participantes questionam a necessidade de manter toda a extensão das áreas já homologadas.</p>\n\nPesquisa\n\n<p>O levantamento atualiza a sondagem <em>O que os brasileiros pensam dos índios</em>, realizada em 2000 pelo ISA e pelo Ibope. Desta vez, os pesquisadores ouviram 1,5 mil pessoas de todas as regiões do Brasil, com questionários elaborados em parceria com cinco lideranças indígenas: Jozileia Kaingang, Dinamam Tuxá, Mayra Wapichana, Sueli Maxakali e Kujãesage Kaiabi.</p>\n\n<p>Para aprofundar a análise, a equipe também promoveu grupos focais. A etapa ocorreu de forma virtual em Brasília, Campo Grande, Manaus, Porto Alegre e São Paulo, e presencialmente em Boa Vista, Canarana (MT) e Eldorado (SP).</p>",
-   "imagem": "dados/imagens/apenas-4-em-cada-10-brasileiros-conhecem-alguma-etnia-indigena.jpeg",
-   "autor": "Letycia Treitero Kawada - Repórter da Agência Brasil",
-   "data_iso": "2026-12-15T17:07:00-03:00",
-   "editoria": "Direitos Humanos",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/apenas-4-em-cada-10-brasileiros-conhecem-alguma-etnia-indigena",
-   "tags": [
-    "Povos Indígenas",
-    "Isa",
-    "indígenas",
-    "preconceito",
-    "racismo",
-    "etnia"
-   ]
-  },
-  {
-   "id": "lei-promove-acesso-de-idosos-a-tecnologias-voltadas-a-saude-mental",
-   "titulo": "Lei promove acesso de idosos a tecnologias voltadas à saúde mental",
-   "resumo": "Foi publicada nesta terça-feira (15) no Diário Oficial da União (DOU) a Lei nº 15.582, que altera o Estatuto da Pessoa Idosa (Lei nº 10.741/2003) para assegurar o acesso a tecnologias voltadas à preservação da saúde mental e cognitiva. A...",
-   "corpo_html": "<p><strong>Foi publicada nesta terça-feira (15) no <em>Diário Oficial da União</em> (<em>DOU</em>) a <a href=\"https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=515&amp;amp;pagina=4&amp;amp;data=15/12/2026\" target=\"_blank\" rel=\"noopener nofollow\">Lei nº 15.582</a>, que altera o Estatuto da Pessoa Idosa (<a href=\"https://www.planalto.gov.br/ccivil_03/leis/2003/l10.741.htm\" target=\"_blank\" rel=\"noopener nofollow\">Lei nº 10.741/2003</a>) para assegurar o acesso a tecnologias voltadas à preservação da saúde mental e cognitiva. A legislação tem como foco o estímulo a capacidades como memória e aprendizagem, além de prevenir e tratar transtornos mentais e cognitivos. A nova lei entra em vigor 180 dias após a publicação no <em>DOU</em>.</strong></p>\n\n<p>O estatuto assegura a atenção integral à saúde da pessoa idosa, por intermédio do Sistema Único de Saúde (SUS), garantindo-lhe o acesso universal e igualitário, em conjunto articulado e contínuo das ações e serviços, para a prevenção, promoção, proteção e recuperação da saúde, incluindo a atenção especial às doenças que afetam preferencialmente essa parcela da população.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/nivel-de-ocupacao-de-idosos-cresce-e-o-mais-alto-da-serie-historica\" target=\"_blank\" rel=\"noopener nofollow\">Nível de ocupação de idosos cresce e é o mais alto da série histórica.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-quer-espaco-de-lazer-e-atencao-para-idosos\" target=\"_blank\" rel=\"noopener nofollow\">Lula quer espaço de lazer e atenção para idosos.</a></li></ul><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no WhatsApp</a></p>\n\n<p>A legislação altera o Artigo15 do estatuto para inserir, nas políticas de atenção integral, a garantia do acesso às tecnologias da informação e comunicação (TICs) e a capacitação para o uso dessas ferramentas.</p>\n\n<p>Segundo a Pesquisa Nacional por Amostra de Domicílios Contínua (Pnad Contínua) de 2025, do Instituto Brasileiro de Geografia e Estatística (IBGE), 74,5% das pessoas idosas acessavam a internet no país, enquanto a média nacional (a partir dos 10 anos) chegava a 90,5%.</p>\n\n<p>“A ampliação desse acesso ganha peso diante do ritmo acelerado de envelhecimento no Brasil: pelo Censo de 2022, o número de pessoas idosas cresceu 56% em 12 anos e já ultrapassa 32 milhões de habitantes”, destacou o Planalto do Planalto.</p>",
-   "imagem": "dados/imagens/lei-promove-acesso-de-idosos-a-tecnologias-voltadas-a-saude-mental.jpg",
-   "autor": "Luciano Nascimento - Repórter da Agência Brasil",
-   "data_iso": "2026-12-15T17:02:00-03:00",
-   "editoria": "Direitos Humanos",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/lei-promove-acesso-de-idosos-a-tecnologias-voltadas-a-saude-mental",
-   "tags": [
-    "idosos",
-    "Estatuto da Pessoa Idosa",
-    "internet"
-   ]
-  },
-  {
-   "id": "aldeias-do-xingu-preparam-cerimonias-para-se-despedir-do-cacique-raoni",
-   "titulo": "Aldeias do Xingu preparam cerimônias para se despedir do cacique Raoni",
-   "resumo": "Comunidades indígenas da Bacia do Rio Xingu estão mobilizadas para as últimas homenagens ao cacique Raoni Metuktire, que morreu na segunda-feira (14), com idade estimada de 94 anos. O corpo do líder Mẽbêngôkre, povo também conhecido como...",
-   "corpo_html": "<p>Comunidades indígenas da Bacia do Rio Xingu estão mobilizadas para as últimas homenagens ao cacique Raoni Metuktire, <a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/raoni-morre-aos-94-anos-e-deixa-legado-de-luta-pelos-povos-indigenas\" target=\"_blank\" rel=\"noopener nofollow\">que morreu na segunda-feira (14)</a>, com idade estimada de 94 anos.</p>\n\n<p><strong>O corpo do líder Mẽbêngôkre, povo também conhecido como Kayapó, passará por mais de uma aldeia antes do sepultamento,</strong> <strong>na Terra Indígena Capoto/Jarinã, em Mato Grosso</strong><strong>.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/raoni-ensinou-que-alegria-tambem-e-forma-de-resistencia-diz-professor\" target=\"_blank\" rel=\"noopener nofollow\">Raoni ensinou que alegria também é forma de resistência, diz professor.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/imprensa-internacional-destaca-legado-de-raoni-na-defesa-da-amazonia\" target=\"_blank\" rel=\"noopener nofollow\">Imprensa internacional destaca legado de Raoni na defesa da Amazônia.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/lula-decreta-luto-oficial-de-tres-dias-pela-morte-do-cacique-raoni\" target=\"_blank\" rel=\"noopener nofollow\">Lula decreta luto oficial de três dias pela morte do cacique Raoni.</a></li></ul>O primeiro velório teve início na noite de segunda, às 19h, na Câmara Municipal de Peixoto de Azevedo (MT). Na manhã desta terça (15), o corpo foi trasladado para a aldeia Kubekokre, localizada na Terra Indígena Menkragnoti, entre os estados do Pará e do Mato Grosso.</p>\n\n<p>Depois de receber as homenagens dos parentes, está prevista para a tarde desta terça a chegada do corpo à aldeia Piaraçú, na Terra Indígena Capoto/Jarinã, no norte do estado de Mato Grosso.</p>\n\n<p>Segundo o Instituto Raoni, o sepultamento na aldeia Piaraçú deve ocorrer na manhã de quarta-feira (16).</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no WhatsApp</a></p>\n\n<p>Os preparativos para as cerimônias fúnebres incluem pinturas corporais, coleta de palhas e outros materiais da floresta para confeccionar adornos tradicionais.</p>\n\nMemória\n\n<p>Lideranças estão reunidas para decidir a sequência dos cantos e das danças do Memã àkjere rere, cerimônia tradicional Mẽbêngôkre que será realizada em torno do corpo do cacique.</p>\n\n<p>A escolha dos elementos da cerimônia é orientada pela memória coletiva em torno do líder, e os cantos serão os mesmos dos rituais dos quais ele participou ao longo da vida.</p>\n\n<p><strong>O Instituto Raoni explica que, por meio dos cantos e das danças, seus parentes e companheiros de trajetória atualizam as memórias das experiências vividas com ele</strong>. Também evocam os vínculos de parentesco, afeto e pertencimento que constituíram sua existência.</p>\n\n<p>No fim da tarde e durante a noite desta terça, o velório acontece de forma reservada na residência dos familiares.</p><!-- scald=482978:cheio_8colunas -->\n      <a href=\"https://imagens.ebc.com.br/v9YaViJzCc7FOb_CBNSk1o8Q3-E=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/1016368-_dsc784529.04.2016_.jpg?itok=m5zo46OP\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/pG9GkRSpD3G2z2ied94TUb2r74I=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/956306-15042015-_dsc0753.jpg?itok=XKEOKFgE\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/WKqhx3zHq3KdRyaG50ujRW4vUDM=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/1102223-df_img_2485.jpg?itok=glPCH77j\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/e27cmRgp5zZOidqXS4WlOs2zsx4=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/frente_parlamentar_indigina-7.jpg?itok=Gq_2E9BP\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/0REl_7kDeZ8yQaC1UrRdJACDkyk=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/frente_parlamentar_indigina-17.jpg?itok=9PcDTdVb\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/GEJJTZB3uYofoe4KOOZH3gzmSyA=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/26042023-pzzb0370.jpg?itok=emXDr-fY\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/MNJrKpyVKRbNlrp4t0k84jqqMFs=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/_ja_9071_0.jpg?itok=uKY85X04\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/ur8YUpUAEKqk9fblxAlPJOT0eAY=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/img_0918.jpg?itok=xK5Xtrj5\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/NJ_fWgJyASlUr01XWFhMj_07lMs=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/_dsc3109.jpg?itok=L2kNxUP4\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/Lku7xplUUYkwvM9V-q4o7wgOR-0=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/img_9301.jpg?itok=6xHcl-TU\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/bF6Qpp8iDAOH3XmxY99ofGOqKAI=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/03/26/53612571477_5a64d9a5fd_o.jpg?itok=n7_daq42\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/KwKUi682lA9wGjyjHomwYzm4O1k=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/04/04/54429510182_2dd2a60ed7_o.jpg?itok=CiZ_TS9p\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/fL8BQ1bxIh9Ax0jyGqdzOQJovWw=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/11/16/_rbr7603.jpg?itok=A_H3_d9p\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/3XaSjhYgNLFqvTz1ZO8sejrXSOU=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/11/11/_mg_4512.jpg?itok=Rp44Rrhz\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/GZcLPL2NPEUrM6Cw9bjmCovrGJI=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/19/55662691338_8a79604be1_o.jpg?itok=6CmHieXP\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/063CeYDY4bwCdCB5MQ7hTShKM9c=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/14/raoni-e-sting-foto-rogerio-assis_isa-26-05-2017-1024x683.jpg?itok=dX4e08KW\" target=\"_blank\" rel=\"noopener nofollow\"></a>  \n<!-- END scald=482978 -->\n<!--copyright=482978-->Galeria de fotos - Cacique Raoni. - bruno.fernandes<!--END copyright=482978-->\n\nLiderança indígena \n\n<p><strong>O cacique Raoni Metuktire foi uma das principais lideranças indígenas brasileiras e atuou durante décadas na defesa dos povos indígenas, da Floresta Amazônica e da causa ambiental</strong>.</p>\n\n<p>O primeiro contato dele com a sociedade não indígena ocorreu em 1954, por meio dos sertanistas Villas Bôas, irmãos que percorriam a região a serviço do governo brasileiro.</p>\n\n<p>A partir deste encontro, o líder Kayapó desenvolveu seu conhecimento da língua portuguesa e sobre o restante do país.</p>\n\n<p>A liderança de Raoni foi reconhecida internacionalmente, e ele conseguiu apoio para levantar fundos internacionais para a demarcação de terras indígenas brasileiras.</p>\n\n<p>O cacique também comunicou ao grande público a importância e a necessidade de proteger a floresta como um bem comum de toda a humanidade.</p>",
-   "imagem": "dados/imagens/aldeias-do-xingu-preparam-cerimonias-para-se-despedir-do-cacique-raoni.jpg",
-   "autor": "Rafael Cardoso - Repórter da Agência Brasil",
-   "data_iso": "2026-12-15T16:43:00-03:00",
-   "editoria": "Direitos Humanos",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/aldeias-do-xingu-preparam-cerimonias-para-se-despedir-do-cacique-raoni",
-   "tags": [
-    "Cacique Raoni",
-    "Povos Indígenas",
-    "Terras Indígenas",
-    "Mato Grosso"
-   ]
-  },
-  {
    "id": "brasil-mexico-e-canada-anunciam-cooperacao-e-aumento-do-comercio",
    "titulo": "Brasil, México e Canadá anunciam cooperação e aumento do comércio",
    "resumo": "Os presidentes do Brasil, Luiz Inácio Lula da Silva, e do México, Claudia Sheinbaum, e o primeiro-ministro do Canadá, Mark Carney, anunciaram nesta terça-feira (13) um acordo de cooperação e o aumento do comércio entre os três países. Os...",
@@ -2358,25 +2355,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "enem-2026-saiba-o-local-de-reaplicacao-das-provas-nesta-semana",
-   "titulo": "Enem 2026: saiba como consultar local de reaplicação de provas",
-   "resumo": "Os candidatos que têm direito à reaplicação do Exame Nacional do Ensino Médio (Enem) 2026 já podem consultar o local onde farão as provas nesta terça (15) e quarta-feira (16). Para os inscritos que tiveram a solicitação de reaplicação...",
-   "corpo_html": "<p><strong>Os candidatos que têm direito à <a href=\"https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/enem-2026-resultado-de-pedidos-de-reaplicacao-ja-esta-disponivel\" target=\"_blank\" rel=\"noopener nofollow\">reaplicação</a> do Exame Nacional do Ensino Médio (Enem) 2026 já podem consultar o local onde farão as provas nesta terça (15) e quarta-feira (16).</strong></p>\n\n<p>Para os inscritos que tiveram a solicitação de reaplicação aprovada pelo Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (Inep),<strong> a informação está no Cartão de Confirmação de Inscrição da reaplicação.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/enem-2026-resultado-de-pedidos-de-reaplicacao-ja-esta-disponivel\" target=\"_blank\" rel=\"noopener nofollow\">Enem 2026: resultado de pedidos de reaplicação já está disponível.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/inep-divulga-gabarito-oficial-do-enem-2026-veja-como-consultar\" target=\"_blank\" rel=\"noopener nofollow\">Inep divulga gabarito oficial do Enem 2026; veja como consultar.</a></li></ul>O documento pode ser acessado na <a href=\"https://enem.inep.gov.br/participante/#!/\" target=\"_blank\" rel=\"noopener nofollow\">Página do Participante</a> no <em>site</em> do Inep, com <em>login</em> e senha únicos da plataforma do governo federal, o Gov.br. Caso o participante não se lembre da senha ou a tenha perdido, é possível recuperá-la.</p>\n\n<p>O cartão também traz informações como a data, o horário e o local de prova.</p>\n\nQuem tem direito\n\n<p>O Enem regular de 2026 ocorreu nos dias 8 e 15 de novembro. Ao todo, o exame foi aplicado em 1.901 municípios do país, em 14.868 locais de prova.</p>\n\n<p>A reaplicação é destinada as seguintes candidatos:</p>\n\n<ul>\n\t<li>afetados por problemas logísticos: desastres naturais, falta de energia elétrica ou erro de execução de procedimento de aplicação que causem comprovado prejuízo aos participantes;</li>\n\t<li>acometidos por uma das doenças infectocontagiosas listadas no edital, na semana do primeiro ou do segundo dia de aplicação do exame. Entre elas, sarampo, rubéola, covid-19, tuberculose, coqueluche, difteria e varíola.</li>\n</ul>\n\n<p>No primeiro dia de provas, o MEC registrou falta de energia em 39 locais de provas: dois no estado do Amapá, um em Minas Gerais e 36 no Rio de Janeiro. No segundo dia, foram contabilizados episódios em 11 locais de aplicação: quatro em Minas Gerais, três na Bahia, dois no Paraná, um no Maranhão e um no Piauí. Os estudantes dessas localidades podem pedir a reaplicação das provas.</p>\n\nProvas\n\n<p>No primeiro dia de reaplicação do Enem 2026, os candidatos responderão a 45 questões de linguagens (língua portuguesa, literatura, língua estrangeira, artes, educação física e tecnologias da informação e comunicação) e mais 45 itens de ciências humanas (história, geografia, filosofia e sociologia). Também deverão produzir uma redação. A prova terá a duração de cinco horas e 30 minutos.</p>\n\n<p>No segundo dia, serão aplicadas, com prazo de duração de cinco horas, 90 questões objetivas, sendo 45 de matemática e 45 de ciências da natureza (química, física e biologia).</p>\n\nAbstenção geral\n\n<p>O Enem 2026 registrou 5,05 milhões de inscritos confirmados. O segundo dia registrou taxa de abstenção de 36%, enquanto o primeiro dia marcou 32% de ausências.</p>\n\n<p>Nos últimos quatro anos, a ausência do segundo dia do Enem ficou entre 30% e 32%. O ministro da Educação, Leonardo Barchini, creditou o aumento à inscrição automática de todos os concluintes do ensino médio público, medida implementada neste ano.</p>\n\nEnem PPL\n\n<p><strong>O Inep também aplicará nesta terça e quarta o Enem para Pessoas Privadas de Liberdade ou sob medida socioeducativa que inclua privação de liberdade, chamado de Enem PPL.</strong></p>\n\n<p>As provas serão realizadas dentro das unidades prisionais e socioeducativas indicadas pelas unidades da Federação.</p>\n\nEnem 2026\n\n<p>Os gabaritos oficiais da aplicação regular do Enem de 2026 <a href=\"https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos\" target=\"_blank\" rel=\"noopener nofollow\">estão disponíveis</a> no portal do Inep na página de Provas e Gabaritos. </p>\n\n<p><strong>O resultado do Enem, com as notas individuais de cada estudante, está previsto para ser divulgado em 18 de janeiro de 2027.</strong></p>\n\n<p>As notas poderão ser utilizadas para concorrer a quase 1,5 milhão de oportunidades de ingresso no ensino superior por meio do Sistema de Seleção Unificada (Sisu), do Programa Universidade para Todos (Prouni) e do Fundo de Financiamento Estudantil (Fies).</p>\n\n<p>Os resultados individuais do Enem também podem ser aproveitados nos processos seletivos de instituições de ensino superior que têm convênio com o Inep para aceitar as notas do exame.</p>",
-   "imagem": "dados/imagens/enem-2026-saiba-o-local-de-reaplicacao-das-provas-nesta-semana.jpg",
-   "autor": "Daniella Almeida - Repórter da Agência Brasil",
-   "data_iso": "2026-12-14T17:18:00-03:00",
-   "editoria": "Educação",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/enem-2026-saiba-o-local-de-reaplicacao-das-provas-nesta-semana",
-   "tags": [
-    "Enem 2026",
-    "Exame Nacional do Ensino Médio",
-    "reaplicação do enem",
-    "Inep",
-    "MEC"
-   ]
-  },
-  {
    "id": "lula-no-g20-apostar-na-desregulamentacao-e-receita-para-catastrofe",
    "titulo": "Lula no G20: \"Apostar na desregulamentação é receita para catástrofe\"",
    "resumo": "O presidente Luiz Inácio Lula da Silva criticou a defesa da desregulamentação das grandes economias mundiais para acelerar o desenvolvimento global, defendida pelo atual presidente do G20, o presidente dos Estados Unidos (EUA), Donald...",
@@ -2486,6 +2464,24 @@ window.GM_DADOS = {
     "britânica",
     "mais velha do mundo",
     "morte"
+   ]
+  },
+  {
+   "id": "eua-abrem-caminho-para-excluir-migrantes-ilegais-do-censo",
+   "titulo": "EUA abrem caminho para excluir migrantes ilegais do censo",
+   "resumo": "O governo dos Estados Unidos não é obrigado a contabilizar migrantes que se encontram ilegalmente no país em seu censo decenal, de acordo com memorando divulgado nessa sexta-feira (11) pelo Escritório de Assessoria Jurídica do Departamento...",
+   "corpo_html": "<p>O governo dos Estados Unidos não é obrigado a contabilizar migrantes que se encontram ilegalmente no país em seu censo decenal, de acordo com memorando divulgado nessa sexta-feira (11) pelo Escritório de Assessoria Jurídica do Departamento de Justiça.</p>\n\n<p><strong>O memorando, que serve de orientação para as agências federais, revogou documento do Departamento de Justiça de 1988 que exigia a contagem no censo de indivíduos que se encontram ilegalmente no país.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-08/estados-unidos-suspendem-pedidos-de-visto-imigrantes\" target=\"_blank\" rel=\"noopener nofollow\">Estados Unidos suspendem pedidos de visto a imigrantes de 75 países.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-07/papa-leao-pede-aos-eua-que-acolham-imigrantes-em-apelo-de-4-de-julho\" target=\"_blank\" rel=\"noopener nofollow\">Papa Leão pede aos EUA que acolham imigrantes em apelo de 4 de julho.</a></li></ul>O próximo censo completo está previsto para 2030.</p>\n\n<p><strong>O memorando divulgado na sexta-feira argumentou que a orientação anterior estava desatualizada. Isso poderia afetar significativamente a forma como os membros do Congresso e a ajuda federal aos estados são distribuídos.</strong></p>\n\n<p>Trump há muito critica a prática de incluir migrantes que vivem ilegalmente nos EUA na contagem nacional. Em seu primeiro mandato, ele tentou incluir uma pergunta sobre cidadania no censo de 2020, mas a Suprema Corte dos EUA impediu a medida, determinando que seu governo havia apresentado uma justificativa “forjada”.</p>\n\n<p><strong>As implicações da mudança podem ser amplas. O censo ajuda a determinar quantas cadeiras os estados recebem na Câmara dos Deputados e nos distritos legislativos estaduais</strong>. A exclusão de migrantes sem status legal poderia ter efeitos particularmente graves em estados como o Texas e a Califórnia, onde há grandes populações de imigrantes.</p>\n\n<p>O memorando poderia fornecer justificativa jurídica para uma proposta do governo Trump, de restringir o censo para incluir apenas cidadãos norte-americanos e residentes permanentes.</p>\n\n<p><strong>A 14ª emenda da Constituição dos EUA estabelece que os representantes políticos devem ser distribuídos com base no “número total de pessoas em cada estado”.</strong></p>\n\n<p>O memorando divulgado destaca o que significa estar “em” um estado para fins de contagem, concentrando-se na definição de um termo conhecido como “residência habitual”, que determina onde as pessoas são contadas.</p>\n\n<p><strong>O documento de 1988 afirmava que as pessoas que se encontram no país ilegalmente deveriam ser contadas, independentemente de sua situação</strong>. O governo Trump argumentou que essas pessoas não têm lealdade aos Estados Unidos e, portanto, não deveriam ser incluídas.</p>\n\n<blockquote>\n<p>“Dadas essas preocupações, vocês não devem continuar a se basear no memorando de 1988 como reflexo das visões atuais deste gabinete”, escreveu o procurador-geral adjunto T. Elliot Gaiser, a quem Trump recentemente tentou, sem sucesso, nomear como juiz federal.</p>\n</blockquote>\n\n<p>A orientação não pode ser contestada diretamente na Justiça, mas o Escritório do Censo, responsável pela contagem, pode enfrentar ações judiciais movidas por partes que aleguem ter sido prejudicadas pela implementação da mudança.</p>",
+   "imagem": "dados/imagens/eua-abrem-caminho-para-excluir-migrantes-ilegais-do-censo.jpg",
+   "autor": "Dan Rosenzweig-Ziff - Repórter da Reuters*",
+   "data_iso": "2026-12-12T15:58:00-03:00",
+   "editoria": "Internacional",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/eua-abrem-caminho-para-excluir-migrantes-ilegais-do-censo",
+   "tags": [
+    "Estados Unidos",
+    "EUA",
+    "censo",
+    "migrantes ilegais"
    ]
   }
  ]
