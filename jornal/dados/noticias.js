@@ -8,7 +8,7 @@ window.GM_DADOS = {
   "Brasil de Fato"
  ],
  "credito_fonte": "Agência Brasil • ONU News • Agência Pública • Brasil de Fato",
- "atualizado_em": "2026-12-20T21:08:39.040617+00:00",
+ "atualizado_em": "2026-12-21T00:48:08.380770+00:00",
  "editorias": [
   "Política",
   "Economia",
@@ -28,14 +28,14 @@ window.GM_DADOS = {
    "titulo": "Com Seu Jorge e Pabllo, veja lista final de shows na posse de Lula",
    "resumo": "Os cantores Seu Jorge, Pabllo Vittar, Ney Matogrosso, Alceu Valença, Gloria Groove e Tati Quebra Barraco fazem parte da nova lista de artistas que se apresentarão em shows no Festival do Brasil, programação cultural que marcará a cerimônia...",
    "corpo_html": "<p>Os cantores Seu Jorge, Pabllo Vittar, Ney Matogrosso, Alceu Valença, Gloria Groove e Tati Quebra Barraco fazem parte da nova lista de artistas que se apresentarão em shows no Festival do Brasil, programação cultural que marcará a cerimônia de posse do presidente Luiz Inácio Lula da Silva, no dia 5 de janeiro, em Brasília.</p>\n\n<p>A relação dos novos nomes foi divulgada neste domingo (20) pela Coordenação da Posse Presidencial 2027, durante live realizada pelo presidente.</p>\n\n<p>Com a nova relação, a lista definitiva de atrações chega a 77 nomes. Serão oito grandes shows na Esplanada dos Ministérios.</p>\n\n<p>De acordo com os organizadores, o mix de artistas inclui nomes de diferentes gerações, regiões e estilos musicais, “celebrando a diversidade e a riqueza da cultura brasileira”.</p>\n\n<p>A coordenação reforçou que nenhum artista receberá cachê para participar da programação. As despesas do festival serão viabilizadas por meio de patrocínios captados por meio de uma chamada pública da Agência Brasileira de Promoção Internacional do Turismo (Embratur).</p>\n\n<p>De acordo com a instituição pública federal, a chamada é direcionada a empresas privadas interessadas em associar as marcas delas à promoção da imagem do Brasil no exterior.</p>\n\n<p>A chamada pública termina na próxima quarta-feira (23). Na sequência, todas as marcas serão divulgadas.</p>\n\n<p>Confira a relação de atrações confirmadas no Festival do Brasil:</p>\n\n<p>Ney Matogrosso</p>\n\n<p>Marina Lima</p>\n\n<p>Liniker</p>\n\n<p>Igor Kannário</p>\n\n<p>Alceu Valença</p>\n\n<p>Zeca Pagodinho</p>\n\n<p>Jão</p>\n\n<p>Maria Rita</p>\n\n<p>Roger Waters e Mona Miari</p>\n\n<p>Daniela Mercury</p>\n\n<p>Nando Reis</p>\n\n<p>Pabllo Vittar</p>\n\n<p>Manu Chao</p>\n\n<p>Seu Jorge</p>\n\n<p>Fafá de Belém</p>\n\n<p>Tom Morello</p>\n\n<p>Geraldo Azevedo</p>\n\n<p>Margareth Menezes</p>\n\n<p>Chico César</p>\n\n<p>Priscila Senna</p>\n\n<p>Teresa Cristina</p>\n\n<p>Diogo Nogueira</p>\n\n<p>Plebe Rude</p>\n\n<p>Gloria Groove</p>\n\n<p>Luedji Luna</p>\n\n<p>Fernanda Takai</p>\n\n<p>Lia de Itamaracá</p>\n\n<p>Fernanda Abreu</p>\n\n<p>Maria Gadú</p>\n\n<p>Zélia Duncan</p>\n\n<p>Zeca Baleiro</p>\n\n<p>Gaby Amarantos</p>\n\n<p>Mc Cabelinho</p>\n\n<p>Fresno</p>\n\n<p>Baco Exu do Blues</p>\n\n<p>Duda Beat</p>\n\n<p>Paulinho Moska</p>\n\n<p>Xamã</p>\n\n<p>Black Pantera</p>\n\n<p>Nação Zumbi</p>\n\n<p>Baianasystem</p>\n\n<p>Roberta Sá</p>\n\n<p>Tati Quebra Barraco</p>\n\n<p>Johnny Hooker</p>\n\n<p>Ego Kill Talent</p>\n\n<p>Andreas Kisser</p>\n\n<p>Dead Fish</p>\n\n<p>Don L</p>\n\n<p>Rodrigo Koala</p>\n\n<p>Rappin’Hood</p>\n\n<p>Gog</p>\n\n<p>Ju Moraes</p>\n\n<p>Delacruz</p>\n\n<p>Ebony</p>\n\n<p>Tássia Reis</p>\n\n<p>Drik Barbosa</p>\n\n<p>Tasha &amp; Tracie</p>\n\n<p>Michele Andrade</p>\n\n<p>A Cor do Som</p>\n\n<p>Xênia França</p>\n\n<p>Rapadura</p>\n\n<p>Jup do Bairro</p>\n\n<p>Katú Mirim</p>\n\n<p>Kaê Guajajara</p>\n\n<p>Urias</p>\n\n<p>Ju Strassacapa</p>\n\n<p>Jessica Caitano</p>\n\n<p>Mestrinho</p>\n\n<p>Rita Benneditto</p>\n\n<p>Djuena Tikuna</p>\n\n<p>Luiza Martins</p>\n\n<p>Juliana Linhares</p>\n\n<p>Kleber Lucas</p>\n\n<p>Sophie Charlotte</p>\n\n<p>Alice Carvalho</p>\n\n<p>Cannibal (Devotos)</p>\n\n<p>Coruja</p>",
-   "imagem": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713018&o=rss",
+   "imagem": "dados/imagens/com-seu-jorge-e-pabllo-veja-lista-final-de-shows-na-posse-de-lula.jpg",
    "autor": "Bruno de Freitas Moura - Repórter da Agência Brasil",
    "data_iso": "2026-12-20T18:02:00-03:00",
    "editoria": "Política",
    "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/com-seu-jorge-e-pabllo-veja-lista-final-de-shows-na-posse-de-lula",
    "tags": [
-    "Presidente Lula",
+    "presidente Lula",
     "Posse de Lula",
     "posse presidencial",
     "Festival do Brasil"
