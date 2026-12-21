@@ -15,10 +15,10 @@ window.GM_ANUNCIOS = {
     "video": ""
   },
   "inferior": {
-    "imagem": "dados/anuncios/inferior.jpg?v=1797857116453",
+    "imagem": "dados/anuncios/inferior.jpg?v=1797858299137",
     "link": "",
     "ativo": true,
-    "legenda": "",
+    "legenda": "Jornal Gazeta Rio Semanal Dezembro 2026",
     "video": ""
   },
   "lateral": {
