@@ -8,7 +8,7 @@ window.GM_DADOS = {
   "Brasil de Fato"
  ],
  "credito_fonte": "Agência Brasil • ONU News • Agência Pública • Brasil de Fato",
- "atualizado_em": "2026-12-21T00:48:08.380770+00:00",
+ "atualizado_em": "2026-12-21T06:32:11.944951+00:00",
  "editorias": [
   "Política",
   "Economia",
@@ -1489,71 +1489,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "1855214",
-   "titulo": "Conselho de Segurança quer mais rigor para punir assassinatos de boinas-azuis",
-   "resumo": "Órgão da ONU debateu desafios para responsabilizar autores de ataques contra forças de paz; relatório do secretário-geral aponta que desde 2013, apenas 127 pessoas foram condenadas pelas mortes de 35 soldados das Nações Unidas.&nbsp;",
-   "corpo_html": "Órgão da ONU debateu desafios para responsabilizar autores de ataques contra forças de paz; relatório do secretário-geral aponta que desde 2013, apenas 127 pessoas foram condenadas pelas mortes de 35 soldados das Nações Unidas.&nbsp;",
-   "imagem": "dados/imagens/1855214.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-18T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855214",
-   "tags": []
-  },
-  {
-   "id": "1855209",
-   "titulo": "RD Congo: Ataques em hospitais fazem ebola se espalhar ainda mais",
-   "resumo": "Atuação de grupos armados gera medo aos moradores e aos profissionais de saúde; pacientes e pessoas com suspeita de infecção fogem em busca de segurança, mas levam consigo a doença, dificultando ações de controle e rastreamento; violência...",
-   "corpo_html": "Atuação de grupos armados gera medo aos moradores e aos profissionais de saúde; pacientes e pessoas com suspeita de infecção fogem em busca de segurança, mas levam consigo a doença, dificultando ações de controle e rastreamento; violência impede congoleses de chegar a unidades de saúde.&nbsp;",
-   "imagem": "dados/imagens/1855209.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-18T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855209",
-   "tags": []
-  },
-  {
-   "id": "1855175",
-   "titulo": "Índia precisa efetivar direitos de pessoas com deficiência, diz relatora da ONU",
-   "resumo": "Recomendações da especialista independente sobre o tema incluem dados confiáveis, autonomia e independência, emprego em áreas como IA e foco em mulheres e meninas; relatora especial da ONU defende ainda o reforço de direitos do grupo.&nbsp;",
-   "corpo_html": "Recomendações da especialista independente sobre o tema incluem dados confiáveis, autonomia e independência, emprego em áreas como IA e foco em mulheres e meninas; relatora especial da ONU defende ainda o reforço de direitos do grupo.&nbsp;",
-   "imagem": "dados/imagens/1855175.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-18T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855175",
-   "tags": []
-  },
-  {
-   "id": "1855163",
-   "titulo": "ONU: Tráfico de drogas ameaça paz na África Ocidental e corrói instituições",
-   "resumo": "Enviado especial das Nações Unidas na região e no Sahel diz que com avanço, as transações deixaram de ser apenas uma questão de trânsito internacional para se tornar uma ameaça direta à estabilidade política, saúde pública e segurança...",
-   "corpo_html": "Enviado especial das Nações Unidas na região e no Sahel diz que com avanço, as transações deixaram de ser apenas uma questão de trânsito internacional para se tornar uma ameaça direta à estabilidade política, saúde pública e segurança regional.&nbsp;",
-   "imagem": "dados/imagens/1855163.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-18T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855163",
-   "tags": []
-  },
-  {
-   "id": "1855204",
-   "titulo": "Em Dia Internacional, ONU diz que migração bem gerida é força para o bem",
-   "resumo": "São 168 milhões de trabalhadores vivendo fora de seus países de origem em movimento que impulsiona desenvolvimento de diversas formas; para secretário-geral, migração traz prosperidade e faz parte de mundo interconectado; remessas impactam...",
-   "corpo_html": "São 168 milhões de trabalhadores vivendo fora de seus países de origem em movimento que impulsiona desenvolvimento de diversas formas; para secretário-geral, migração traz prosperidade e faz parte de mundo interconectado; remessas impactam 1 bilhão de pessoas.",
-   "imagem": "dados/imagens/1855204.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-18T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855204",
-   "tags": []
-  },
-  {
    "id": "procon-rj-encontra-irregularidades-na-venda-de-bacalhau",
    "titulo": "Procon-RJ encontra irregularidades na venda de bacalhau",
    "resumo": "Várias irregularidades na venda de bacalhau e de outros produtos comercializados com prazo de validade vencido foram encontradas pelo Programa de Proteção e Defesa do Consumidor (Procon-RJ) nessa quinta-feira (17), durante operação de...",
@@ -1978,71 +1913,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "1855203",
-   "titulo": "Com 1 milhão de civis sob cerco no Iêmen, ONU fala em catástrofe humanitária",
-   "resumo": "População da cidade de Taiz está retida em zona de guerra e isolada de suprimentos essenciais; tráfego de caminhões caiu 80% e custo da cesta básica subiu 75%; chefe de Direitos Humanos pediu reabertura de rotas e entrada de ajuda...",
-   "corpo_html": "População da cidade de Taiz está retida em zona de guerra e isolada de suprimentos essenciais; tráfego de caminhões caiu 80% e custo da cesta básica subiu 75%; chefe de Direitos Humanos pediu reabertura de rotas e entrada de ajuda humanitária.",
-   "imagem": "dados/imagens/1855203.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-17T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855203",
-   "tags": []
-  },
-  {
-   "id": "1855200",
-   "titulo": "Brasil tem que enfrentar desigualdades estruturais para vencer pobreza, diz relatora",
-   "resumo": "Especialista em direitos humanos encerrou visita de nove dias ao país; Elena Díaz Galán lembra que mais de 52 milhões de brasileiros são pobres enquanto 9,8 milhões vivem em extrema pobreza; violência, discriminação e acesso desigual a...",
-   "corpo_html": "Especialista em direitos humanos encerrou visita de nove dias ao país; Elena Díaz Galán lembra que mais de 52 milhões de brasileiros são pobres enquanto 9,8 milhões vivem em extrema pobreza; violência, discriminação e acesso desigual a serviços agravam situação.",
-   "imagem": "dados/imagens/1855200.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-17T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855200",
-   "tags": []
-  },
-  {
-   "id": "1855196",
-   "titulo": "Pequenos agricultores, em Moçambique, já sentem efeitos de um forte El Niño",
-   "resumo": "Plantio já está sendo adiado devido à falta de chuvas; Fundo Internacional para o Desenvolvimento Agrícola, Ifad, atua no país para fortalecer a resiliência dos agricultores aos choques climáticos.",
-   "corpo_html": "Plantio já está sendo adiado devido à falta de chuvas; Fundo Internacional para o Desenvolvimento Agrícola, Ifad, atua no país para fortalecer a resiliência dos agricultores aos choques climáticos.",
-   "imagem": "dados/imagens/1855196.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-17T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855196",
-   "tags": []
-  },
-  {
-   "id": "1855198",
-   "titulo": "Deepfakes: quando provar a verdade se torna mais difícil",
-   "resumo": "Em evento da ONU, especialistas debatem como a inteligência artificial está se tornando cada vez mais sofisticada, tornando mais difícil provar o que é real.",
-   "corpo_html": "Em evento da ONU, especialistas debatem como a inteligência artificial está se tornando cada vez mais sofisticada, tornando mais difícil provar o que é real.",
-   "imagem": "dados/imagens/1855198.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-17T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855198",
-   "tags": []
-  },
-  {
-   "id": "1855191",
-   "titulo": "Convenção da Europa adota diretrizes para reduzir poluição do ar por transporte",
-   "resumo": "Reunião, em Genebra, com representantes de mais de 40 países divulgou recomendações para a região substituindo versão adotada em 2016; veículos, equipamentos de construção, aeronaves, transporte ferroviários e barcos devem melhorar níveis...",
-   "corpo_html": "Reunião, em Genebra, com representantes de mais de 40 países divulgou recomendações para a região substituindo versão adotada em 2016; veículos, equipamentos de construção, aeronaves, transporte ferroviários e barcos devem melhorar níveis de emissões na atmosfera.",
-   "imagem": "dados/imagens/1855191.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-17T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855191",
-   "tags": []
-  },
-  {
    "id": "ocupacao-luiz-gonzaga-e-aberta-ao-publico-nesta-quinta-feira-em-sp",
    "titulo": "Ocupação Luiz Gonzaga é aberta ao público nesta quinta-feira em SP",
    "resumo": "A Ocupação Luiz Gonzaga está aberta à visitação a partir desta quinta-feira (17), no Itaú Cultural, localizado na capital paulista. O público terá acesso a fotografias, documentos, discos de 78 rotações, LPs, indumentárias, registros de...",
@@ -2191,32 +2061,6 @@ window.GM_DADOS = {
     "Nota Máxima",
     "MEC"
    ]
-  },
-  {
-   "id": "1855193",
-   "titulo": "Guterres concede última entrevista a jornalistas citando “década de extremos”",
-   "resumo": "Secretário-geral da ONU realizou nesta quarta-feira sua última conversa com jornalistas; ele antecipou um cenário multipolar, no qual o poder vai continuar saindo das mãos de governos e pessoas para as corporações e passando dos seres...",
-   "corpo_html": "Secretário-geral da ONU realizou nesta quarta-feira sua última conversa com jornalistas; ele antecipou um cenário multipolar, no qual o poder vai continuar saindo das mãos de governos e pessoas para as corporações e passando dos seres humanos para as máquinas.",
-   "imagem": "dados/imagens/1855193.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-16T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855193",
-   "tags": []
-  },
-  {
-   "id": "1855185",
-   "titulo": "Conselho de Segurança analisa sanções aos que financiam gangues no Haiti",
-   "resumo": "Ofensiva em Carrefour com tropas salvadorenhas deixa ao menos 297 mortos e 16 mil deslocados; alto comissário da ONU Volker Turk pede investigação independente e rigor no embargo de armas lembrando que “nenhum armamento é fabricado no...",
-   "corpo_html": "Ofensiva em Carrefour com tropas salvadorenhas deixa ao menos 297 mortos e 16 mil deslocados; alto comissário da ONU Volker Turk pede investigação independente e rigor no embargo de armas lembrando que “nenhum armamento é fabricado no país”.",
-   "imagem": "dados/imagens/1855185.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-16T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855185",
-   "tags": []
   },
   {
    "id": "apos-g20-lula-diz-que-nenhum-pais-deve-buscar-supremacia-sobre-outros",
