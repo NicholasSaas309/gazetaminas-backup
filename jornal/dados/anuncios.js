@@ -15,16 +15,17 @@ window.GM_ANUNCIOS = {
     "video": ""
   },
   "inferior": {
-    "imagem": "",
+    "imagem": "dados/anuncios/inferior.jpg?v=1797857116453",
     "link": "",
     "ativo": true,
     "legenda": "",
-    "video": "dados/anuncios/inferior.mp4?v=1797110674735"
+    "video": ""
   },
   "lateral": {
     "imagem": "",
     "link": "",
     "ativo": true,
-    "legenda": ""
+    "legenda": "",
+    "video": "dados/anuncios/lateral.mp4?v=1797857120350"
   }
 };
