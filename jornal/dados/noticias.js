@@ -8,7 +8,7 @@ window.GM_DADOS = {
   "Brasil de Fato"
  ],
  "credito_fonte": "Agência Brasil • ONU News • Agência Pública • Brasil de Fato",
- "atualizado_em": "2026-12-21T23:19:16.689893+00:00",
+ "atualizado_em": "2026-12-22T04:31:19.288297+00:00",
  "editorias": [
   "Política",
   "Economia",
@@ -23,6 +23,175 @@ window.GM_DADOS = {
   "Geral"
  ],
  "noticias": [
+  {
+   "id": "motta-diz-que-inquerito-no-caso-master-comprovara-correcao-de-conduta",
+   "titulo": "Motta diz que inquérito no caso Master comprovará correção de conduta",
+   "resumo": "O presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), afirmou nesta segunda-feira (21), por meio de nota, que não teme investigação da Polícia Federal (PF) sobre suas relações com Daniel Vorcaro, ex-dono do Banco Master,...",
+   "corpo_html": "<p><strong>O presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), afirmou nesta segunda-feira (21), por meio de nota, que não teme investigação da Polícia Federal (PF) sobre suas relações com <a href=\"https://agenciabrasil.ebc.com.br/tags/daniel-vorcaro\" target=\"_blank\" rel=\"noopener nofollow\">Daniel Vorcaro</a></strong>, ex-dono do Banco Master, preso desde março sob acusação de ter comandado um grande esquema de fraudes financeiras, corrupção e outros crimes.</p>\n\n<p>A abertura de inquérito foi autorizada pelo ministro André Mendonça, do Supremo Tribunal Federal (STF), relator da principal investigação sobre o caso que tramita na Corte. Para Motta, a apuração servirá para esclarecer a correção de sua conduta.  </p>\n\n<blockquote>\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/vanessa-dolce-de-faria-sera-secretaria-geral-do-itamaraty\" target=\"_blank\" rel=\"noopener nofollow\">Vanessa Dolce de Faria será secretária-geral do Itamaraty.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-tornar-obsolescencia-programada-uma-pratica-abusiva\" target=\"_blank\" rel=\"noopener nofollow\">Congresso aprova tornar obsolescência programada uma prática abusiva.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governador-de-sergipe-presidira-o-consorcio-nordeste-em-2027\" target=\"_blank\" rel=\"noopener nofollow\">Governador de Sergipe presidirá o Consórcio Nordeste em 2027 .</a></li></ul>\"A abertura do inquérito determinada pelo ministro André Mendonça servirá para demonstrar o que venho afirmando: que minha conduta sempre foi e será pautada na correção, na ética e no cumprimento dos deveres do cargo que ocupo como parlamentar e presidente da Câmara\", afirmou.</p>\n</blockquote>\n\n<p>Candidato à reeleição para o comando da Câmara por mais dois anos, em eleições que serão realizadas em fevereiro de 2027, Motta diz confiar nas instituições. \"Começarei meu quinto mandato parlamentar no início do próximo ano. Continuo confiante nas nossas instituições, que atuam dentro das normas democráticas estabelecidas do nosso Estado de Direito\", acrescentou.</p>\n\n<p><strong>A autorização de abertura do inquérito não significa que Motta tenha sido considerado culpado ou que as suspeitas estejam comprovadas.</strong> Como o processo tramita sob sigilo, a informação do STF sobre a abertura do inquérito não chegou a ser oficializada, mas partiu de um pedido de investigadores da PF, com concordância da Procuradoria Geral da República (PGR).</p>\n\n<p><strong>A investigação tem como ponto de partida mensagens encontradas no celular de Daniel Vorcaro, o principal nome envolvido na <a href=\"https://agenciabrasil.ebc.com.br/tags/operacao-compliance-zero\" target=\"_blank\" rel=\"noopener nofollow\">Operação Compliance Zero</a>.</strong> Os diálogos revelam interlocuções entre o empresário e Hugo Motta sobre assuntos de interesse do banco no Congresso Nacional e negócios envolvendo familiares do presidente da Câmara.</p>\n\n<p><strong>Entre os episódios está a participação de Motta em tratativas para um empréstimo de R$ 22 milhões concedido pelo Banco Master a uma empresa ligada à cunhada do parlamentar. </strong>O financiamento foi utilizado na aquisição de um terreno em João Pessoa (PB). As conversas também mencionam o Fundo Garantidor de Créditos (FGC) e suposta influência na tramitação em projetos de lei de interesse do banqueiro.</p>\n\n<p>As mensagens, reveladas pela imprensa em setembro, também indicam proximidade pessoal entre o parlamentar e o ex-banqueiro, com referências a encontros, viagens e utilização de imóveis de Vorcaro.</p>",
+   "imagem": "dados/imagens/motta-diz-que-inquerito-no-caso-master-comprovara-correcao-de-conduta.jpg",
+   "autor": "Pedro Rafael Vilela - Repórter da Agência Brasil",
+   "data_iso": "2026-12-21T22:10:00-03:00",
+   "editoria": "Política",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/motta-diz-que-inquerito-no-caso-master-comprovara-correcao-de-conduta",
+   "tags": [
+    "Hugo Motta",
+    "André Mendonça",
+    "stf",
+    "Daniel Vorcaro",
+    "Operação Compliance Zero"
+   ]
+  },
+  {
+   "id": "argentina-sindicatos-lideram-mais-um-dia-de-protestos-contra-o-governo-de-javier-milei",
+   "titulo": "Argentina: sindicatos lideram mais um dia de protestos contra o governo de Javier Milei",
+   "resumo": "A Confederação Geral do Trabalho (CGT) da Argentina realiza mais um dia de protestos nesta segunda-feira, 21 de dezembro, contra as políticas do governo do presidente Javier Milei. Diversos sindicatos de transportes e organizações estatais...",
+   "corpo_html": "A Confederação Geral do Trabalho (CGT) da Argentina realiza mais um dia de protestos nesta segunda-feira, 21 de dezembro, contra as políticas do governo do presidente Javier Milei. Diversos sindicatos de transportes e organizações estatais participam da manifestação. O protesto, considerado a última grande ação da confederação sindical em 2026, inclui uma paralisação parcial de […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/21/argentina-sindicatos-lideram-mais-um-dia-de-protestos-contra-o-governo-de-javier-milei/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Telesur",
+   "data_iso": "2026-12-22T01:07:56+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/21/argentina-sindicatos-lideram-mais-um-dia-de-protestos-contra-o-governo-de-javier-milei/",
+   "tags": [
+    "BdF",
+    "ATE Argentina",
+    "atrasos no aeroporto",
+    "atualização da renda",
+    "bloqueio de trânsito",
+    "CGT argentina"
+   ]
+  },
+  {
+   "id": "chanceler-da-franca-entra-em-gaza-em-meio-a-bloqueio-e-morte-de-quarto-bebe-por-frio-neste",
+   "titulo": "Chanceler da França entra em Gaza em meio a bloqueio e morte de quarto bebê por frio neste inverno",
+   "resumo": "O ministro das Relações Exteriores da França, Jean-Noël Barrot, entrou na Faixa de Gaza nesta segunda-feira (21), tornando-se o primeiro chefe da diplomacia de um país estrangeiro a acessar o território desde que o conflito começou, há...",
+   "corpo_html": "O ministro das Relações Exteriores da França, Jean-Noël Barrot, entrou na Faixa de Gaza nesta segunda-feira (21), tornando-se o primeiro chefe da diplomacia de um país estrangeiro a acessar o território desde que o conflito começou, há três anos. A ação humanitária integrou o roteiro de dois dias do chanceler pelo Oriente Médio, que contemplou […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/21/chanceler-da-franca-entra-em-gaza-em-meio-a-bloqueio-e-morte-de-quarto-bebe-por-frio-neste-inverno/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-22T00:57:03+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/21/chanceler-da-franca-entra-em-gaza-em-meio-a-bloqueio-e-morte-de-quarto-bebe-por-frio-neste-inverno/",
+   "tags": [
+    "Internacional",
+    "acesso a Gaza",
+    "ajuda humanitária",
+    "assentamentos na Cisjordânia",
+    "assistência médica em Gaza",
+    "bloqueio israelense"
+   ]
+  },
+  {
+   "id": "como-sera-o-natal-em-cuba",
+   "titulo": "Como será o Natal em Cuba?",
+   "resumo": "A poucos dias do Natal, realizamos um encontro do Grupo Parlamentar Brasil-Cuba da Câmara dos Deputados com uma pergunta que deveria sensibilizar a comunidade internacional: como será o Natal em Cuba neste ano de 2026? Enquanto milhões de...",
+   "corpo_html": "A poucos dias do Natal, realizamos um encontro do Grupo Parlamentar Brasil-Cuba da Câmara dos Deputados com uma pergunta que deveria sensibilizar a comunidade internacional: como será o Natal em Cuba neste ano de 2026? Enquanto milhões de famílias em todo o mundo se preparam para celebrar a vida, reunir seus entes queridos e renovar […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/21/como-sera-o-natal-em-cuba/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Grupo Parlamentar Brasil-Cuba",
+   "data_iso": "2026-12-22T00:49:22+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/21/como-sera-o-natal-em-cuba/",
+   "tags": [
+    "Opinião",
+    "assistência médica",
+    "bloqueio dos EUA",
+    "bloqueio econômico",
+    "crianças em Cuba",
+    "Crise energética"
+   ]
+  },
+  {
+   "id": "brasil-encerra-world-masters-de-judo-com-um-ouro-e-dois-bronzes",
+   "titulo": "Brasil encerra World Masters de Judô com um ouro e dois bronzes",
+   "resumo": "O Brasil subiu ao pódio três vezes (um ouro e dois bronzes) no World Masters de Judô, última competição de 2026, com os atletas mais bem ranqueados de cada categoria de peso. No encerramento da disputa em Dushanbe (Tajiquistão) no domingo...",
+   "corpo_html": "<p>O Brasil subiu ao pódio três vezes (um ouro e dois bronzes) no World Masters de Judô, última competição de 2026, com os atletas mais bem ranqueados de cada categoria de peso. No encerramento da disputa em Dushanbe (Tajiquistão) no domingo (20), o brasiliense Guilherme Schimidt garantiu a medalha de bronze na categoria até 90 quilos. Na véspera, a paulista Nauana Silva já havia conquistado o ouro nos 70 kg e Shirlen Nascimento o bronze nos 57 kg na sexta (18), primeiro dia de lutas. Os medalhistas somaram pontos no ranking classificatório para a Olimpíada de Los Angeles 2028.</p>\n\n<blockquote>\n<p>É BRONZEEEE!! GUILHERME SCHIMIDT CONQUISTA MAIS UMA MEDALHA EM 2026 E SOBE AO PÓDIO DO WORLD MASTERS PELA SEGUNDA VEZ! Em 2023, ainda no -81kg, ele foi prata. Agora, no -90kg, é bronze!! SÉTIMA medalha internacional em 2026 😱 https://t.co/Elkt40nntK</p>\n— Judô Brasil (@JudoCBJ) <a href=\"https://x.com/JudoCBJ/status/2134625471576904109?ref_src=twsrc%5Etfw\" target=\"_blank\" rel=\"noopener nofollow\">December 20, 2026</a></blockquote>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/em-nova-posicao-raphina-lidera-barca-na-campanha-pelo-titulo-espanhol\" target=\"_blank\" rel=\"noopener nofollow\">Em nova posição, Raphina lidera Barça na campanha pelo título espanhol.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/sindicato-alerta-para-excesso-de-carga-de-trabalho-sobre-jogadoras\" target=\"_blank\" rel=\"noopener nofollow\">Sindicato alerta para excesso de carga de trabalho sobre jogadoras.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/gabriel-medina-conquista-tetracampeonato-mundial-de-surfe-no-havai\" target=\"_blank\" rel=\"noopener nofollow\">Gabriel Medina conquista tetracampeonato mundial de surfe no Havaí.</a></li></ul>Bronze olímpico por equipes nos Jogos de Paris, Schimidt subiu ao pódio com vitória de virada sobre o georgiano Luka Javakhishvill, segundo cabeça de chave do torneio. O pódio no World Masters coroou uma temporada ímpar na carreira do judoca de 26 anos.</p>\n\n<blockquote>\n<p>“Estou muito feliz por poder sair daqui com essa medalha de bronze. Acabou que não foi a medalha que eu gostaria, que era a medalha de ouro, mas fechar o ano com minha sétima conquista no Circuito é muito especial”, disse Schimidt em depoimento à Confederação Brasileira de Judô (CBJ).</p>\n</blockquote>\n\n<p>O brasiliense foi bronze no Grand Slam de Tibilisi em março e, na sequência, faturou duas pratas (Grand Slam de Astana e Grand Prix de Qingdão), bronze no Grand Prix de Lima e duas vezes ouro (Grand Slam de Budapeste e Grand Prix de Zagreb). Após o bronze em Dushanbe, Schimidt subiu para a terceira posição no ranking mundial dos 90kg.</p>\n\n<blockquote>\n\n \n\n \n\n \n\n \n\n<a href=\"https://www.instagram.com/reel/DhJB--QFQYG/?utm_source=ig_embed&amp;amp;utm_campaign=loading\" target=\"_blank\" rel=\"noopener nofollow\"></a>\n\n<a href=\"https://www.instagram.com/reel/DhJB--QFQYG/?utm_source=ig_embed&amp;amp;utm_campaign=loading\" target=\"_blank\" rel=\"noopener nofollow\">Ver esse post no Instagram</a>\n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n<p><a href=\"https://www.instagram.com/reel/DhJB--QFQYG/?utm_source=ig_embed&amp;amp;utm_campaign=loading\" target=\"_blank\" rel=\"noopener nofollow\">Um post compartilhado por Judô Brasil | CBJ (@judocbj)</a></p>\n\n</blockquote>\n\n<p>No sábado (19), Nauana tornou-se a quinta atleta na história do judo brasileiro a ser campeã do World Masters, juntando-se a Mayra Aguiar, Rafael Silva, Maria Portela e Daniel Cargnin. A judoca paulista superou na final dos 70 kg a russa Madina Butkereit, atual vice-campeã olímpica. Desde abril, quando subiu de categoria (dos 63 kg para 70 kg) Nauana foi ouro no Pan-Americano, no Panamá, e um bronze Grand Slam de Astana.</p>\n\n<p>Quem saiu do World Masters com medalha de bronze no pescoço foi Shirlen Nascimento, após passar por quatro lutas. Na úlitma delas, derrotou a mongol Ariunzaya Terbish. Atul número 5 do mundo nos 57 kg, a paranaense fecha o ano em alta. Foi bicampeã pan-americana, prata no Grand Slam de Abu Dhabi e ouro no Grand Pri de Zagreb.</p>\n\n<blockquote>\n<p>É BRONZE PARA SHIRLEN NASCIMENTO NO WORLD MASTERS DE JUDÔ! 🥉🇧🇷 Em Dushanbe, Shirlen venceu Seija Ballhaus na repescagem e superou Ariunzaya Terbish na luta pelo bronze. É o quarto pódio internacional da brasileira em 2026! #JudoBrasil #JudoMasters https://t.co/RY5PrhLQnP</p>\n— Judô Brasil (@JudoCBJ) <a href=\"https://x.com/JudoCBJ/status/2133924848090964088?ref_src=twsrc%5Etfw\" target=\"_blank\" rel=\"noopener nofollow\">December 18, 2026</a></blockquote>",
+   "imagem": "dados/imagens/brasil-encerra-world-masters-de-judo-com-um-ouro-e-dois-bronzes.jpg",
+   "autor": "Agência Brasil",
+   "data_iso": "2026-12-21T21:44:00-03:00",
+   "editoria": "Esporte",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/brasil-encerra-world-masters-de-judo-com-um-ouro-e-dois-bronzes",
+   "tags": [
+    "Esportes",
+    "Guilherme Schimidt",
+    "World Masters de Judô",
+    "Ouro",
+    "Nauana Silva",
+    "Shirlen Nascimento"
+   ]
+  },
+  {
+   "id": "dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico",
+   "titulo": "Dino pede destaque, e STF levará reforma tributária ao plenário físico",
+   "resumo": "Cerca de duas horas após o início do julgamento virtual, o adiamento da cobrança dos tributos criados pela reforma tributária sofreu uma reviravolta no Supremo Tribunal Federal (STF). O ministro Flávio Dino pediu destaque no julgamento...",
+   "corpo_html": "<p>Cerca de duas horas após o início do julgamento virtual, o adiamento da cobrança dos tributos criados pela reforma tributária sofreu uma reviravolta no Supremo Tribunal Federal (STF).<strong> O ministro Flávio Dino pediu destaque no julgamento virtual que analisa a decisão do ministro Dias Toffoli de homologar o acordo. A análise será reiniciada no plenário físico da Corte, em data ainda a ser definida pelo presidente do tribunal, Edson Fachin</strong>.</p>\n\n<p>Antes da interrupção, três ministros haviam votado a favor do adiamento: <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses\" target=\"_blank\" rel=\"noopener nofollow\">Toffoli</a>, <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-acompanha-toffoli-e-stf-tem-2-votos-para-adiar-reforma-tributaria\" target=\"_blank\" rel=\"noopener nofollow\">Luiz Fux</a> e André Mendonça. A decisão do relator prevê que a Contribuição sobre Bens e Serviços (CBS), o Imposto sobre Bens e Serviços (IBS) e o Imposto Seletivo comecem a ser cobrados em 1º de março de 2027.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses\" target=\"_blank\" rel=\"noopener nofollow\">Toffoli homologa acordo que adia reforma tributária em dois meses.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-acompanha-toffoli-e-stf-tem-2-votos-para-adiar-reforma-tributaria\" target=\"_blank\" rel=\"noopener nofollow\">Fux acompanha Toffoli, e STF tem 2 votos para adiar reforma tributária.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-reduz-penas-de-mais-27-condenados-por-atos-golpistas\" target=\"_blank\" rel=\"noopener nofollow\">Moraes reduz penas de mais 27 condenados por atos golpistas .</a></li></ul>O pedido de destaque interrompe o julgamento virtual e leva a discussão para uma sessão presencial, mas não altera a decisão de Toffoli. Continua em vigor o adiamento do início da cobrança para o início de março.</p>\n\nAcordo homologado\n\n<p>Nesta segunda-feira (21), <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses\" target=\"_blank\" rel=\"noopener nofollow\">Toffoli homologou um acordo</a> apresentado pelo governo federal e representantes de entidades empresariais para postergar a cobrança dos novos tributos. A proposta foi encaminhada ao STF no sábado (19), após <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria\" target=\"_blank\" rel=\"noopener nofollow\">empresas apontarem dificuldades</a> para adaptar sistemas e procedimentos às regras do novo modelo tributário.</p>\n\n<p>O entendimento foi construído no âmbito de ações de inconstitucionalidade apresentadas por confederações dos setores de agricultura, comércio, transporte e serviços, entre outras entidades.</p>\n\n<p>O acordo estabelece que a cobrança da CBS, do IBS e do Imposto Seletivo comece em 1º de março de 2027. Até o fim de fevereiro, haverá manutenção temporária de tributos do sistema atual, como Programa de Integração Social (PIS), o Programa de Formação do Patrimônio do Servidor Público (Pasep), a Contribuição para o Financiamento da Seguridade Social (Cofins), o Imposto sobre Produtos Industrializados (IPI), o Imposto sobre a Circulação de Mercadorias e Serviços (ICMS) e o Imposto sobre Serviços (ISS).</p>\n\nPeríodo de adaptação\n\n<p><strong>A proposta também define 2027 como um período prioritário de adaptação operacional e conformidade assistida.</strong> O objetivo é permitir que empresas e administrações tributárias ajustem sistemas, procedimentos e documentos às exigências da reforma.</p>\n\n<p>Ao homologar o entendimento, Toffoli não aceitou integralmente todas as cláusulas. O ministro deixou de validar o trecho que previa o compromisso das partes de não apresentar novos pedidos de suspensão. A possibilidade de novos requerimentos foi preservada caso surjam fatos relevantes que alterem as circunstâncias consideradas no acordo.</p>\n\n<p>Na decisão, o relator afirmou que a medida busca garantir segurança jurídica e oferecer condições para a adaptação dos contribuintes.</p>\n\n<p>A homologação, porém, não representa uma decisão sobre a constitucionalidade das normas questionadas. O mérito das ações continuará sob análise do Supremo.</p>\n\nVotos anteriores\n\n<p>Na sexta-feira (18), <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027\" target=\"_blank\" rel=\"noopener nofollow\">o STF manteve</a>, por 7 votos a 3, o início da nova etapa da reforma tributária em 1º de janeiro de 2027. Na ocasião, ficaram vencidos os ministros Luiz Fux, André Mendonça e Nunes Marques. Flávio Dino votou contra o adiamento.</p>\n\n<p>No julgamento virtual desta segunda, Fux acompanhou Toffoli, mas ressalvou que mantém seu entendimento sobre a questão de fundo, que ainda será examinada pela Corte.</p>\n\n<p>O ministro destacou que a adesão ao adiamento não antecipa sua posição sobre a constitucionalidade das regras contestadas pelas entidades empresariais.</p>\n\n<p>Na sessão de sexta-feira, Fux defendeu o adiamento da cobrança da CBS para março. Ele argumentou que deveria ser respeitada a chamada noventena, regra constitucional que estabelece prazo mínimo de 90 dias entre a publicação da norma que institui ou aumenta um tributo e o início de sua cobrança.</p>",
+   "imagem": "dados/imagens/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico.jpg",
+   "autor": "Wellton Máximo - Repórter da Agência Brasil",
+   "data_iso": "2026-12-21T21:41:00-03:00",
+   "editoria": "Justiça",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico",
+   "tags": [
+    "Flávio Dino",
+    "Reforma Tributária"
+   ]
+  },
+  {
+   "id": "reveillon-no-rio-passaporte-do-metro-e-vendido-exclusivamente-online",
+   "titulo": "Réveillon no Rio: passaporte do metrô é vendido exclusivamente online",
+   "resumo": "A partir desta segunda-feira (21), a venda do passaporte de embarque no MetrôRio para ida e volta do réveillon 2027, na praia de Copacabana, será exclusivamente pelo aplicativo ou site oficial da concessionária. A venda digital será...",
+   "corpo_html": "<p><strong>A partir desta segunda-feira (21), a venda do passaporte de embarque no MetrôRio para ida e volta do réveillon 2027, na praia de Copacabana, será exclusivamente pelo aplicativo ou site oficial da concessionária.</strong></p>\n\n<p>A venda digital será encerrada às 18h do dia 31 ou antes, caso os bilhetes se esgotem. Somente passageiros que tiverem o passaporte (QR Code e pulseira de retorno) poderão embarcar no sistema durante a operação especial na noite do dia 31, a partir das 19h, respeitando o horário da faixa do bilhete adquirido; e no retorno até as 5h da madrugada do dia 1º.  A venda presencial do bilhete especial na estação Carioca/Centro foi encerrada no último domingo (20).</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/exposicao-fotografica-em-sao-luis-faz-homenagem-aos-imperios-africanos\" target=\"_blank\" rel=\"noopener nofollow\">Exposição fotográfica em São Luís faz homenagem aos impérios africanos.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-do-rio-alerta-para-chuva-intensa-na-maior-parte-do-estado\" target=\"_blank\" rel=\"noopener nofollow\">Defesa Civil do Rio alerta para chuva intensa na maior parte do estado.</a></li></ul><strong>Este ano também haverá pulseira de retorno, que será entregue assim que o cliente validar o bilhete especial nas catracas na ida ao evento,</strong> e que tem como objetivo agilizar e melhorar o fluxo de embarque da volta. O preço do passaporte do metrô para o réveillon de Copacabana é de R$ 15,80, com direito a ida e volta do evento.</p>\n\n<p>Para a ida, os clientes poderão escolher, no ato da compra, cinco faixas de horário: 19h às 20h; 20h às 21h; 21h às 22h; 22h às 23h; e 23h à meia-noite. Já na volta, de meia-noite até as 5h do dia 1º, o embarque será sem horário fixo, somente com a utilização da pulseira de retorno.</p>\n\n<p>A pulseira de retorno é obrigatória para o embarque pós-evento em Copacabana. Mesmo quem não utilizar o QR Code na ida e for embarcar no metrô após meia-noite, deve retirar a pulseira, o que poderá ser feito somente nas estações Cardeal Arcoverde/Copacabana, Siqueira Campos/Copacabana, Cantagalo/Copacabana, General Osório/Ipanema e Jardim Oceânico/Barra da Tijuca, das 13h às 22h do dia 31. </p>\n\n<p>O MetrôRio orienta ainda que os clientes se planejem para comprar os QR Codes com antecedência, já que os bilhetes digitais podem se esgotar rapidamente. A operação especial de réveillon do MetrôRio garante o deslocamento de forma rápida e segura para quem vai à festa de virada de ano na praia de Copacabana.  </p>\n\n<p><strong>No dia 31, a partir das 19h, não serão aceitos os cartões do MetrôRio, Riocard Mais e Jaé, nem pagamento por aproximação (NFC). </strong>Ou seja, esses cartões poderão ser utilizados somente até as 18h59 e voltarão a valer a partir das 7h do dia 1º de janeiro, juntamente com a reabertura para embarques no sistema metroviário, que neste dia funcionará em horário de feriado (das 7h às 23h). </p>\n\n<p>A concessionária recomenda que os passageiros deem preferência à estação Siqueira Campos/Copacabana para ida e volta do evento.</p>\n\n<p>Na ida, os bilhetes especiais serão aceitos em todas as estações, exceto Cardeal Arcoverde/Copacabana. A empresa reforça que os clientes cheguem às estações somente na faixa horária de embarque do bilhete adquirido.</p>\n\n<p>A partir de meia-noite, as pulseiras de retorno só serão aceitas nas estações abertas para embarque, que são Cardeal Arcoverde/Copacabana, Siqueira Campos/Copacabana, Cantagalo/Copacabana, General Osório/Ipanema e Jardim Oceânico/Barra da Tijuca.</p>",
+   "imagem": "dados/imagens/reveillon-no-rio-passaporte-do-metro-e-vendido-exclusivamente-online.jpg",
+   "autor": "Douglas Corrêa - Repórter da Agência Brasil",
+   "data_iso": "2026-12-21T21:26:00-03:00",
+   "editoria": "Cultura",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/reveillon-no-rio-passaporte-do-metro-e-vendido-exclusivamente-online",
+   "tags": [
+    "Réveillon",
+    "Rio de Janeiro"
+   ]
+  },
+  {
+   "id": "tse-vai-apurar-reducao-na-frota-de-onibus-em-salvador-durante-eleicao",
+   "titulo": "TSE vai apurar redução na frota de ônibus em Salvador durante eleição",
+   "resumo": "O Tribunal Superior Eleitoral (TSE) vai apurar a redução na frota de ônibus em circulação na cidade de Salvador durante o dia 25 de outubro, quando foi realizado o segundo turno das eleições de 2026. A Ação de Investigação Judicial...",
+   "corpo_html": "<p><strong>O Tribunal Superior Eleitoral (TSE) vai apurar a redução na frota de ônibus em circulação na cidade de Salvador durante o dia 25 de outubro, quando foi realizado o segundo turno das eleições de 2026. </strong></p>\n\n<p>A Ação de Investigação Judicial Eleitoral (Aije) foi recebida pelo corregedor-geral da Justiça Eleitoral, ministro Ricardo Villas Bôas Cueva, segundo informou o TSE nesta segunda-feira (21).</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-acompanha-toffoli-e-stf-tem-2-votos-para-adiar-reforma-tributaria\" target=\"_blank\" rel=\"noopener nofollow\">Fux acompanha Toffoli, e STF tem 2 votos para adiar reforma tributária.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/policiais-sao-denunciados-por-tortura-na-operacao-contencao-no-rj\" target=\"_blank\" rel=\"noopener nofollow\">Policiais são denunciados por tortura na Operação Contenção, no RJ.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-reduz-penas-de-mais-27-condenados-por-atos-golpistas\" target=\"_blank\" rel=\"noopener nofollow\">Moraes reduz penas de mais 27 condenados por atos golpistas .</a></li></ul>Os alvos da ação são os candidatos a presidente e vice-presidente da República do Partido Liberal (PL), Flávio Bolsonaro e Alfredo Gaspar; o prefeito de Salvador, Bruno Reis, e o secretário municipal de Mobilidade, Pablo Souza.</p>\n\n<p><strong>Para os autores da ação, a Coligação Brasil Pronto pra Mais e pela Federação Brasil da Esperança (PT, PCdoB e PV), houve prática de conduta vedada pela legislação eleitoral e abuso de poder político.</strong></p>\n\n<p>Na manhã do dia 25 de outubro, <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/procon-identifica-370-onibus-parados-em-garagens-de-salvador\" target=\"_blank\" rel=\"noopener nofollow\">eleitores relataram dificuldades para chegar aos locais de votação em Salvador</a> em meio a queixas sobre demora e problemas na circulação de ônibus durante o segundo turno das eleições.</p>\n\n<p>De acordo com o governo do estado da Bahia, fiscais encontraram ônibus aptos para operação que permaneciam nas garagens durante a vistoria realizada no dia da votação.</p>\n\n<p>Ao longo do dia, o prefeito Bruno Reis (União Brasil), afirmou que a frota estava disponível para atender à população e atribuiu os problemas registrados a questões operacionais nas garagens e a mobilizações que teriam atrasado a saída dos veículos.</p>\n\nNotificação\n\n<p><strong>O ministro do TSE determinou a notificação dos investigados. Eles devem apresentar defesa em cinco dias.</strong></p>\n\n<p><strong>Além disso, a Secretaria de Segurança Pública do Estado da Bahia (SSP-BA) e as duas concessionárias que atendem o transporte da região devem manter preservadas as imagens de câmeras e registros do transporte público referentes aos domingos do primeiro e segundo turno das eleições.</strong></p>\n\n<p>Entre os registros mencionados estão planos de operações, ordens de serviço, escalas de motoristas, registros de GPS com a frota em operação hora a hora e comunicações internas e com a prefeitura.</p>\n\n<p>Há previsão de multa de R$ 100 mil em caso de descumprimento da determinação.</p>\n\n<p>Para o corregedor-geral da Justiça Eleitoral, o fim das eleições, com resultado definido de vitória da chapa Lula e Alckmin, e consequente derrota de Bolsonaro e Gaspar, não invalida o andamento da ação. Segundo o TSE, os pedidos de inelegibilidade previstos na legislação não dependem da vitória dos candidatos apontados como beneficiários.</p>\n\n<p>Flávio Bolsonaro mora, atualmente, nos Estados Unidos. <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/flavio-bolsonaro-chega-aos-estados-unidos-depois-de-fugir-do-brasil\" target=\"_blank\" rel=\"noopener nofollow\">Ele fugiu do Brasil</a> após a Justiça determinar a entrega de seu passaporte. Ele chegou a Miami três dias após ser derrotado no segundo turno das eleições presidenciais.</p>\n\n<p>O ex-candidato à presidência da República é investigado por lavagem de dinheiro, juntamente com o advogado Willer Tomaz, seu amigo. Ambos negam qualquer irregularidade.</p>",
+   "imagem": "dados/imagens/tse-vai-apurar-reducao-na-frota-de-onibus-em-salvador-durante-eleicao.jpg",
+   "autor": "Marcelo Brandão – Repórter da Agência Brasil",
+   "data_iso": "2026-12-21T20:32:00-03:00",
+   "editoria": "Justiça",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tse-vai-apurar-reducao-na-frota-de-onibus-em-salvador-durante-eleicao",
+   "tags": [
+    "eleições 2026",
+    "TSE",
+    "Salvador",
+    "Crime Eleitoral"
+   ]
+  },
+  {
+   "id": "vanessa-dolce-de-faria-sera-secretaria-geral-do-itamaraty",
+   "titulo": "Vanessa Dolce de Faria será secretária-geral do Itamaraty",
+   "resumo": "O Ministério das Relações Exteriores confirmou nesta segunda-feira (21) a indicação da embaixadora Vanessa Dolce de Faria para o cargo de secretária-geral do Itamaraty. A diplomata integrará a equipe do futuro chanceler, Audo Faleiro,...",
+   "corpo_html": "<p>O Ministério das Relações Exteriores confirmou nesta segunda-feira (21) a indicação da embaixadora Vanessa Dolce de Faria para o cargo de secretária-geral do Itamaraty.</p>\n\n<p>A diplomata integrará a equipe do futuro chanceler, Audo Faleiro, <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros\" target=\"_blank\" rel=\"noopener nofollow\">escolhido pelo presidente Luiz Inácio Lula da Silva para comandar a pasta a partir de 2027</a>.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-11/itamaraty-diplomatas-indigenas-e-quilombolas-tomam-posse-pela-1o-vez\" target=\"_blank\" rel=\"noopener nofollow\">Itamaraty: diplomatas indígenas e quilombolas tomam posse pela 1º vez.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-despedida-ministro-mauro-vieira-diz-que-brasil-saiu-do-isolamento\" target=\"_blank\" rel=\"noopener nofollow\">Em despedida, ministro Mauro Vieira diz que Brasil saiu do isolamento.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros\" target=\"_blank\" rel=\"noopener nofollow\">Lula anuncia Audo Faleiro no MRE e permanência de mais três ministros.</a></li></ul><strong>A Secretaria-Geral é o segundo posto mais importante da hierarquia do Ministério das Relações Exteriores.</strong> Atualmente, a função é ocupada pela embaixadora Maria Laura da Rocha, que também atua como ministra interina durante o processo de transição.</p>\n\nAtuação em gênero\n\n<p><strong>Desde 2023, Vanessa Dolce de Faria ocupa o cargo de alta representante para temas de gênero no Itamaraty</strong>. Antes disso, foi assessora especial da ex-presidenta Dilma Rousseff.</p>\n\n<p>A indicação ocorre em meio a debates internos sobre a promoção da igualdade de gênero na carreira diplomática. A gestão de Mauro Vieira foi alvo de críticas por parte de integrantes do Itamaraty em relação ao avanço de mecanismos de paridade na estrutura do ministério.</p>\n\n<p>A embaixadora também participou de viagens presidenciais ao exterior e de atividades no Brasil ao lado da primeira-dama, Janja da Silva.</p>\n\nApoio de diplomatas\n\n<p>Durante a campanha eleitoral, em outubro, Dolce sofreu ataques do ex-deputado federal Eduardo Bolsonaro, que criticou a atuação dela em temas de gênero.</p>\n\n<p>Na ocasião, associações ligadas à carreira diplomática manifestaram solidariedade à embaixadora. A Associação das Mulheres Diplomatas Brasileiras (AMDB) defendeu o respeito à liberdade de manifestação, à integridade e ao exercício profissional dos servidores do Itamaraty, sem interferências externas ou intimidações.</p>\n\n<p>Em nota, a entidade também demonstrou preocupação com situações de exposição e constrangimento direcionadas a mulheres que integram a carreira diplomática. A associação reafirmou o compromisso com um ambiente institucional baseado no respeito, na pluralidade e nas garantias democráticas.</p>\n\n<p>O Observatório da Política Externa e Inserção Internacional do Brasil (OPEB) também saiu em defesa de Faria. A organização destacou a importância de diplomatas qualificadas na construção de uma política externa aberta ao diálogo, inclusiva e comprometida com a soberania nacional.</p>\n\nTransição no Itamaraty\n\n<p>A confirmação da futura secretária-geral ocorreu no mesmo dia em que o Ministério das Relações Exteriores iniciou oficialmente a transição para a mudança no comando da pasta.</p>\n\n<p>Nesta segunda-feira (21), Audo Faleiro reuniu-se com Maria Laura da Rocha e Vanessa Dolce de Faria. Segundo publicação do Itamaraty nas redes sociais, o encontro marcou o início do processo de transição na estrutura responsável pela condução da diplomacia brasileira.</p>\n\n<p>O nome de Faleiro foi anunciado por Lula no domingo (20), durante uma transmissão ao vivo. Na ocasião, o presidente elogiou o diplomata e afirmou que ele tem “muita qualidade” para assumir o ministério.</p>\n\nTrajetória de Faleiro\n\n<p>Atualmente, Faleiro é assessor-chefe adjunto da Assessoria Especial do Presidente da República, coordenada por Celso Amorim. Formado em agronomia pela Universidade Federal do Paraná (UFPR), ingressou na carreira diplomática em 1996.</p>\n\n<p>Ao longo da trajetória, foi ministro-conselheiro na Embaixada do Brasil em Paris e atuou nas representações brasileiras em Caracas, na Venezuela, e em Quito, no Equador. Também integrou a missão brasileira junto a organismos internacionais em Genebra, na Suíça.</p>\n\n<p>De 2009 a 2015, trabalhou na Assessoria Especial da Presidência da República, durante os governos de Lula e Dilma Rousseff. Em 2023, retornou ao Palácio do Planalto para atuar novamente no assessoramento presidencial.</p>\n\n<p>Mauro Vieira se despediu do cargo no domingo, após o anúncio do sucessor. <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-despedida-ministro-mauro-vieira-diz-que-brasil-saiu-do-isolamento\" target=\"_blank\" rel=\"noopener nofollow\">Em publicação nas redes sociais do Itamaraty</a>, agradeceu a Lula pela confiança e pelo apoio durante os quatro anos em que esteve à frente do ministério no terceiro mandato do presidente.</p>",
+   "imagem": "dados/imagens/vanessa-dolce-de-faria-sera-secretaria-geral-do-itamaraty.jpg",
+   "autor": "Wellton Máximo - Repórter da Agência Brasil",
+   "data_iso": "2026-12-21T20:18:00-03:00",
+   "editoria": "Política",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/vanessa-dolce-de-faria-sera-secretaria-geral-do-itamaraty",
+   "tags": [
+    "diplomacia",
+    "Itamaraty",
+    "equidade de gênero",
+    "Vanessa Dolce de Faria",
+    "Audo Faleiro",
+    "Ministério das Relações Exteriores"
+   ]
+  },
   {
    "id": "fux-acompanha-toffoli-e-stf-tem-2-votos-para-adiar-reforma-tributaria",
    "titulo": "Fux acompanha Toffoli, e STF tem 2 votos para adiar reforma tributária",
@@ -444,46 +613,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "democratas-nos-eua-tentam-barrar-ataque-de-trump-a-cuba-mexico-e-china-tambem-condenam-agr",
-   "titulo": "Democratas nos EUA tentam barrar ataque de Trump a Cuba; México e China também condenam agressões à ilha",
-   "resumo": "Parlamentares do Partido Democrata dos Estados Unidos anunciaram nesta segunda-feira (21) que apresentarão, na próxima legislatura do Congresso, um projeto de lei para impedir que recursos públicos sejam utilizados em uma eventual operação...",
-   "corpo_html": "Parlamentares do Partido Democrata dos Estados Unidos anunciaram nesta segunda-feira (21) que apresentarão, na próxima legislatura do Congresso, um projeto de lei para impedir que recursos públicos sejam utilizados em uma eventual operação militar contra Cuba. As ameaças do governo de Donald Trump à ilha caribenha também foram condenadas pelos governos do México e da […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/21/democratas-nos-eua-tentam-barrar-ataque-de-trump-a-cuba-mexico-e-china-tambem-condenam-agressoes-a-ilha/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Lucas Estanislau",
-   "data_iso": "2026-12-21T20:06:37+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/21/democratas-nos-eua-tentam-barrar-ataque-de-trump-a-cuba-mexico-e-china-tambem-condenam-agressoes-a-ilha/",
-   "tags": [
-    "Internacional",
-    "autodeterminação cubana",
-    "Bloqueio econômico contra Cuba",
-    "China condena ameaças",
-    "claudia sheinbaum",
-    "crise humanitária em cuba"
-   ]
-  },
-  {
-   "id": "manutencao-de-ministros-expoe-dificuldade-de-articulacao-na-montagem-de-lula-4-avalia-cien",
-   "titulo": "Manutenção de ministros expõe dificuldade de articulação na montagem de Lula 4, avalia cientista político",
-   "resumo": "A montagem da equipe ministerial para o quarto mandato do presidente Luiz Inácio Lula da Silva (PT) avançou neste domingo (20) com a confirmação da permanência de Esther Dweck na Gestão e Inovação em Serviços Públicos, Luiz Marinho no...",
-   "corpo_html": "A montagem da equipe ministerial para o quarto mandato do presidente Luiz Inácio Lula da Silva (PT) avançou neste domingo (20) com a confirmação da permanência de Esther Dweck na Gestão e Inovação em Serviços Públicos, Luiz Marinho no Trabalho e Margareth Menezes na Cultura, além da manutenção já anunciada de Alexandre Padilha na Saúde. […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/21/manutencao-de-ministros-expoe-dificuldade-de-articulacao-na-montagem-de-lula-4-avalia-cientista-politico/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-21T19:50:24+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/21/manutencao-de-ministros-expoe-dificuldade-de-articulacao-na-montagem-de-lula-4-avalia-cientista-politico/",
-   "tags": [
-    "2028",
-    "alexandre padilha",
-    "análise política",
-    "brasil",
-    "brasil de fato",
-    "camilo santana"
-   ]
-  },
-  {
    "id": "plenario-do-stf-vai-avaliar-adiamento-da-reforma-tributaria-para-marco",
    "titulo": "Plenário do STF vai avaliar adiamento da reforma tributária para março",
    "resumo": "O plenário virtual do Supremo Tribunal Federal (STF) avalia, a partir das 18h desta segunda (21), a decisão do ministro Dias Toffoli de aprovar acordo para adiar o início da reforma tributária para 1º de março de 2027. A sessão foi...",
@@ -498,26 +627,6 @@ window.GM_DADOS = {
     "stf",
     "reforma tributária",
     "Dias Toffolli"
-   ]
-  },
-  {
-   "id": "nao-posso-me-calar-jorge-vercillo-relata-como-apoio-a-lula-e-criticas-a-extrema-direita-mu",
-   "titulo": "‘Não posso me calar’: Jorge Vercillo relata como apoio a Lula e críticas à extrema direita mudaram sua relação com o público",
-   "resumo": "O cantor e compositor Jorge Vercillo vê pessoas cada vez mais jovens conhecerem seu trabalho e aparecerem na plateia de seus shows. “No último ano a gente renovou muito público, virou quase o show do titio Jorge”, brinca em entrevista ao...",
-   "corpo_html": "O cantor e compositor Jorge Vercillo vê pessoas cada vez mais jovens conhecerem seu trabalho e aparecerem na plateia de seus shows. “No último ano a gente renovou muito público, virou quase o show do titio Jorge”, brinca em entrevista ao Conversa Bem Viver, programa da Rádio Brasil de Fato. Parte do sucesso rejuvenescido relaciona-se […]\n<p><a href=\"https://www.brasildefato.com.br/podcast/bem-viver/2026/12/21/nao-posso-me-calar-jorge-vercillo-relata-como-apoio-a-lula-e-criticas-a-extrema-direita-mudaram-sua-relacao-com-o-publico/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Conversa Bem Viver",
-   "data_iso": "2026-12-21T19:29:20+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/podcast/bem-viver/2026/12/21/nao-posso-me-calar-jorge-vercillo-relata-como-apoio-a-lula-e-criticas-a-extrema-direita-mudaram-sua-relacao-com-o-publico/",
-   "tags": [
-    "arte e democracia",
-    "brics",
-    "canções",
-    "compositor",
-    "copacabana",
-    "cultura"
    ]
   },
   {
@@ -853,6 +962,58 @@ window.GM_DADOS = {
    ]
   },
   {
+   "id": "1855220",
+   "titulo": "China emite alerta sobre infecções por coronavírus do tipo Mers-CoV",
+   "resumo": "Agente viral tem origem em camelos e dromedários infectados e causa síndrome respiratória do Oriente Médio; doença é conhecida desde 2012; três casos foram identificados na cidade chinesa de Urumqi, e um deles resultou em morte.",
+   "corpo_html": "Agente viral tem origem em camelos e dromedários infectados e causa síndrome respiratória do Oriente Médio; doença é conhecida desde 2012; três casos foram identificados na cidade chinesa de Urumqi, e um deles resultou em morte.",
+   "imagem": "dados/imagens/1855220.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-21T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855220",
+   "tags": []
+  },
+  {
+   "id": "1855207",
+   "titulo": "Estudo revela pedidos de crianças brasileiras a Papai Noel no Natal",
+   "resumo": "Pesquisadora francesa analisou cartas enviadas aos Correios em tradição que começou na década de 1950, na França, e se estendeu a outros países para levar alegria aos remetentes mirins; pedidos variam pelo globo.",
+   "corpo_html": "Pesquisadora francesa analisou cartas enviadas aos Correios em tradição que começou na década de 1950, na França, e se estendeu a outros países para levar alegria aos remetentes mirins; pedidos variam pelo globo.",
+   "imagem": "dados/imagens/1855207.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-21T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855207",
+   "tags": []
+  },
+  {
+   "id": "1855215",
+   "titulo": "Unicef: infância no Afeganistão tem barreiras à educação e alimentação",
+   "resumo": "Porta-voz da agência da ONU, James Elder, afirma que número de menores em desnutrição aguda é o maior já registrado em um único ano; meninas são proibidas de frequentar escola pelo regime Talibã, que controla o poder; corte de verbas...",
+   "corpo_html": "Porta-voz da agência da ONU, James Elder, afirma que número de menores em desnutrição aguda é o maior já registrado em um único ano; meninas são proibidas de frequentar escola pelo regime Talibã, que controla o poder; corte de verbas agrava insegurança alimentar que deve chegar a 40% dos afegãos em 2027.",
+   "imagem": "dados/imagens/1855215.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-21T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855215",
+   "tags": []
+  },
+  {
+   "id": "1855183",
+   "titulo": "Fundo de formação profissional da Guiné-Bissau entra em fase-piloto em 2027",
+   "resumo": "Foco da iniciativa serão jovens e mulheres nas áreas das economias verde e azul; atuação ocorrerá nas cidades de Bissau, Bafatá e Gabú; Projeto Direct quer alinhar formação profissional ao mercado de trabalho.",
+   "corpo_html": "Foco da iniciativa serão jovens e mulheres nas áreas das economias verde e azul; atuação ocorrerá nas cidades de Bissau, Bafatá e Gabú; Projeto Direct quer alinhar formação profissional ao mercado de trabalho.",
+   "imagem": "dados/imagens/1855183.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-21T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855183",
+   "tags": []
+  },
+  {
    "id": "sao-paulo-suspende-rodizio-de-veiculos-partir-desta-segunda",
    "titulo": "São Paulo suspende rodízio de veículos leves a partir desta segunda",
    "resumo": "A partir desta segunda-feira (21), a prefeitura de São Paulo inicia a suspensão do Rodízio Municipal de Veículos para os automóveis considerados leves. Segundo a Companhia de Engenharia de Tráfego (CET), a medida se estende até 8 de...",
@@ -1064,25 +1225,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros",
-   "titulo": "Lula anuncia Audo Faleiro no MRE e permanência de mais três ministros",
-   "resumo": "O presidente Luiz Inácio Lula da Silva anunciou neste domingo (20) os nomes de mais quatro integrantes da equipe de governo para o próximo mandato, que começa em 5 de janeiro de 2027. Os atuais ministros Esther Dweck (Gestão e Inovação em...",
-   "corpo_html": "<p><strong>O presidente Luiz Inácio Lula da Silva anunciou neste domingo (20) os nomes de mais quatro integrantes da equipe de governo para o próximo mandato, que começa em 5 de janeiro de 2027.</strong></p>\n\n<p><strong>Os atuais ministros Esther Dweck (Gestão e Inovação em Serviços Públicos), Luiz Marinho (Trabalho e Emprego) e Margareth Menezes (Cultura) permanecerão nos cargos que ocupam. Já para o Ministério das Relações Exteriores, Lula indicou o embaixador Audo Araújo Faleiro, que substituirá o também embaixador Mauro Vieira.</strong></p>\n\n<blockquote>\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/lula-anuncia-que-padilha-permanecera-frente-do-ministerio-da-saude\" target=\"_blank\" rel=\"noopener nofollow\">Lula anuncia que Padilha permanecerá à frente do Ministério da Saúde.</a></li></ul>“Conversei com o Mauro Vieira e estou indicando o Audo [Araújo Faleiro] para ser meu ministro das Relações Exteriores”, declarou Lula durante uma transmissão ao vivo no YouTube, mediada pelo deputado federal André Janones (Rede-MG).</p>\n</blockquote>\n\n<p>Segundo Lula, Faleiro, que hoje atua como assessor adjunto da Assessoria Especial do Presidente da República, é um “companheiro jovem, de muita qualidade e que nunca seria convidado para o cargo por um governo conservador”.</p>\n\n<p>Diplomata desde 1996, Faleiro tem 61 anos. Graduado em Agronomia pela Universidade Federal do Paraná (UFPR), foi ministro-conselheiro na Embaixada em Paris, serviu na Venezuela e no Equador e também na missão do Brasil junto aos organismos internacionais em Genebra, na Suíça.</p>\n\n<p>Na Assessoria Especial, atua com o assessor-chefe, o embaixador e ex-ministro Celso Amorim, auxiliando o presidente, em especial em temas estratégicos relativos à política externa e à soberania nacional. Também participa do planejamento, da preparação e da execução de seus encontros internacionais, no País e no exterior, além de encaminhar e processar as proposições e os expedientes da área diplomática em tramitação na Presidência da República.</p>\n\n<p><strong>Ainda durante a live, Lula destacou a atuação da ministra da Cultura, Margareth Menezes, que manterá no cargo.</strong></p>\n\n<blockquote>\n<p>“Não vou mudar porque ela foi uma surpresa extraordinária. Ela cresceu muito. Entrou com quase vergonha de falar e está muito bem. Há divergências em alguns setores, mas não acredito que seja possível alguém viver sem ter divergência. Então, se houver [críticas], vamos conversar para tentar acertar”, comentou o presidente.</p>\n</blockquote>\n\n<p>Ao longo desta semana, Lula <a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/lula-anuncia-que-padilha-permanecera-frente-do-ministerio-da-saude\" target=\"_blank\" rel=\"noopener nofollow\">já tinha confirmado a permanência</a> no cargo do atual ministro da Saúde, Alexandre Padilha, e anunciado o banqueiro <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/trabuco-aceita-convite-de-lula-para-comandar-fazenda-diz-planalto\" target=\"_blank\" rel=\"noopener nofollow\">Luiz Carlos Trabuco para comandar o Ministério da Fazenda</a>.</p>\n\n<p>Além disso, o presidente já tinha revelado que convidou o atual ministro do Desenvolvimento, Indústria, Comércio e Serviços (MDIC), <a href=\"http://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-anuncia-marcio-fernando-elias-rosa-para-ministro-da-defesa\" target=\"_blank\" rel=\"noopener nofollow\">Márcio Elias Rosa, para assumir o Ministério da Defesa</a>, e o vice-presidente Geraldo Alckmin para <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/futuro-ministro-da-seguranca-alckmin-garante-firmeza-contra-o-crime\" target=\"_blank\" rel=\"noopener nofollow\">comandar o novo Ministério da Segurança Pública</a>.</p>\n\nMinistro da Fazenda\n\n<p><strong>Durante a transmissão deste domingo, Lula disse esperar que Trabuco o ajude a melhorar a economia brasileira.</strong></p>\n\n<blockquote>\n<p>“Muita gente estranhou [o fato de] eu chamar um banqueiro. Ora, se o povo brasileiro confiou em um torneiro [mecânico], por que eu não posso confiar em um banqueiro?”, comentou Lula.</p>\n</blockquote>\n\n<p>Segundo ele, a escolha do ex-presidente do Conselho de Administração do Bradesco (banco no qual Trabuco atuou por mais de 50 anos) é uma “prova para a sociedade”.</p>\n\n<p>“Porque uma coisa que temos que compreender é que ninguém vai investir no Brasil só porque o Lula é presidente. As pessoas vão investir se confiarem no país, se acreditarem que o que estamos falando vai acontecer”, comentou o presidente, explicando estar “tentando mostrar que o governo vai cumprir com sua parte”.</p>\n\n<p>“Para que o Estado possa atrair investimentos privados de dentro e de fora do país, é preciso que o governo faça a sua parte: gaste apenas aquilo que é necessário, o essencial; não jogue dinheiro pelo ralo e evite o mau uso de dinheiro público”, acrescentou Lula, defendendo que, simultaneamente, é preciso recuperar a capacidade de o Estado brasileiro investir em projetos estruturantes.</p>\n\n<p>“Precisamos tentar chegar a 20%, 21% do PIB [Produto Interno Bruto – a soma de todas as riquezas do país] de investimentos em novas fábricas, inteligência digital e nas economias digital, criativa e verde. Para que possamos dar um salto definitivo, deixando de ser um país em desenvolvimento para ser um país desenvolvido”, finalizou Lula, argumentando que só com isso o Brasil terá empregos e salários mais qualificados.</p>",
-   "imagem": "dados/imagens/lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros.jpg",
-   "autor": "Alex Rodrigues - Repórter da Agência Brasil",
-   "data_iso": "2026-12-20T13:36:00-03:00",
-   "editoria": "Política",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros",
-   "tags": [
-    "Lula",
-    "Luiz Inácio Lula da Silva",
-    "ministros",
-    "MRE",
-    "Itamaraty"
-   ]
-  },
-  {
    "id": "exposicao-fotografica-em-sao-luis-faz-homenagem-aos-imperios-africanos",
    "titulo": "Exposição fotográfica em São Luís faz homenagem aos impérios africanos",
    "resumo": "Na capital maranhense, a exposição fotográfica Preto Real celebra a nobreza de reinos africanos. A exposição resgata a memória e o imaginário dos impérios africanos antes da invasão e da colonização europeia. A iniciativa reúne 19...",
@@ -1135,24 +1277,6 @@ window.GM_DADOS = {
     "Nara Leão",
     "bossa nova",
     "música popular brasileira"
-   ]
-  },
-  {
-   "id": "lula-comemora-nova-escala-5x2-e-admite-possiveis-dificuldades-pontuais",
-   "titulo": "Lula comemora nova escala 5x2 e admite possíveis dificuldades pontuais",
-   "resumo": "O presidente Luiz Inácio Lula da Silva comemorou neste domingo (20) a entrada em vigor da escala 5x2, que substitui o antigo modelo de seis dias de trabalho semanais por um de folga, e admitiu que a mudança pode provocar dificuldades...",
-   "corpo_html": "<p><strong>O presidente Luiz Inácio Lula da Silva comemorou neste domingo (20) a entrada em vigor da escala 5x2, que substitui o antigo modelo de seis dias de trabalho semanais por um de folga, e admitiu que a mudança pode provocar dificuldades pontuais em alguns setores. </strong>A mudança começou a valer na última quarta-feira (16). </p>\n\n<blockquote>\n<p>“Sei que vai haver problemas em algumas categorias, mas, qualquer problema que tiver, o Ministério do Trabalho e os sindicatos estão preparados para sentar com os empresários e encontrar a solução. Não tem problema que não tenha solução\", declarou Lula neste domingo (20), durante uma transmissão ao vivo no Youtube, mediada pelo deputado federal André Janones (Rede-MG).</p>\n</blockquote>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-veja-o-que-muda-partir-desta-quarta-feira\" target=\"_blank\" rel=\"noopener nofollow\">Escala 5x2: veja o que muda a partir desta quarta-feira.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/um-dia-da-mudanca-mais-da-metade-de-acordos-preve-escala-5x2\" target=\"_blank\" rel=\"noopener nofollow\">A um dia da mudança, mais da metade de acordos prevê escala 5x2.</a></li></ul><strong>Lula classificou a escala 5x2 como uma “conquista que o povo brasileiro merece comemorar” e fruto de uma luta do movimento sindical que ganhou corpo na década de 1980, resultando na redução constitucional da carga semanal de trabalho de 48 horas para 44 horas.</strong></p>\n\n<p>“O que é desagradável é que alguns não compreenderam a necessidade das pessoas ficarem felizes”, disse Lula, criticando a iniciativa de entidades empresariais que recorreram ao Supremo Tribunal Federal (STF) para tentar retardar o fim da escala 6x1.</p>\n\n<blockquote>\n<p>“O fato de as pessoas terem um dia a mais para descansar é uma coisa extraordinária”, acrescentou o presidente.</p>\n</blockquote>\n\n<p>Segundo ele, o objetivo da medida aprovada por ampla maioria do Congresso Nacional é que as pessoas trabalhem felizes e se sintam compensadas “pelo esforço que fazem para ganhar o pão de cada dia”.</p>\n\n<p>“E o importante desta conquista é que não vai diminuir o salário [dos trabalhadores] por causa da diminuição da quantidade de horas trabalhadas”, concluiu o presidente.</p>\n\nNovo modelo\n\n<p><strong>Com a entrada em vigor da escala 5x2, <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-veja-o-que-muda-partir-desta-quarta-feira\" target=\"_blank\" rel=\"noopener nofollow\">os trabalhadores passam a ter direito</a> a dois dias de descanso remunerado por semana, e a jornada máxima semanal será reduzida de 44 para 42 horas, sem diminuição de salário.</strong></p>\n\n<p>A alteração faz parte da Emenda Constitucional 141/2026, que prevê uma segunda redução: em 16 de dezembro de 2027, o limite semanal cairá para 40 horas. </p>\n\n<p>A escala 6x1 deixa de ser o modelo geral, mas empresas poderão continuar funcionando aos fins de semana, desde que organizem as equipes de acordo com as novas regras.</p>",
-   "imagem": "dados/imagens/lula-comemora-nova-escala-5x2-e-admite-possiveis-dificuldades-pontuais.jpg",
-   "autor": "Alex Rodrigues - Repórter da Agência Brasil",
-   "data_iso": "2026-12-20T11:48:00-03:00",
-   "editoria": "Política",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-comemora-nova-escala-5x2-e-admite-possiveis-dificuldades-pontuais",
-   "tags": [
-    "Lula",
-    "Luiz Inácio Lula da Silva",
-    "Escala 5x2",
-    "fim da escala 6x1"
    ]
   },
   {
@@ -1452,46 +1576,6 @@ window.GM_DADOS = {
     "stf",
     "polícia civil",
     "Alexandre de Moraes"
-   ]
-  },
-  {
-   "id": "dosimetria-ja-reduziu-penas-de-107-condenados-por-atos-golpistas",
-   "titulo": "Dosimetria já reduziu penas de 107 condenados por atos golpistas",
-   "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), despachou neste sábado (19) a revisão das penas de mais 40 condenados pelos atos golpistas de 8 de janeiro de 2023, quando apoiadores do ex-presidente Jair Bolsonaro...",
-   "corpo_html": "<p>O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), despachou neste sábado (19) a revisão das penas de mais 40 condenados pelos atos golpistas de 8 de janeiro de 2023, quando apoiadores do ex-presidente Jair Bolsonaro invadiram e depredaram as sedes dos Três Poderes, em Brasília. </p>\n\n<p>Somados aos 30 processos despachados na sexta-feira (18) e aos 37 na quinta-feira (17), <strong>chegam a 107 as penas revisadas para baixo por Moraes</strong>. A análise é feita com prioridade para condenados presos e aqueles com as menores penas, informou o gabinete do ministro. <a href=\"https://noticias.stf.jus.br/postsnoticias/8-de-janeiro-confira-o-recalculo-das-penas-dos-condenados/\" target=\"_blank\" rel=\"noopener nofollow\">Todas as decisões podem ser encontradas no portal do STF</a>.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/ao-validar-lei-da-dosimetria-stf-abre-caminho-para-reducoes-de-pena\" target=\"_blank\" rel=\"noopener nofollow\">Ao validar Lei da Dosimetria, STF abre caminho para reduções de pena .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-voltara-ao-caso-brumadinho-no-dia-em-que-o-desatre-fara-8-anos\" target=\"_blank\" rel=\"noopener nofollow\">STF fará audiência para discutir reparação a vítimas de Brumadinho.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027\" target=\"_blank\" rel=\"noopener nofollow\">STF mantém início da reforma tributária em janeiro de 2027.</a></li></ul>Uma das beneficiadas foi Débora Rodrigues dos Santos, conhecida como \"Débora do Batom\", por ter usado o acessório para pichar a estátua da Justiça, em frente ao STF, com os dizeres \"Perdeu, mané!\". Ela teve a pena reduzida de 14 anos para 9 anos e 6 meses de reclusão. </p>\n\nPunições mais brandas\n\n<p>O novo cálculo tem por base os critérios definidos no julgamento que validou a Lei da Dosimetria. <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/ao-validar-lei-da-dosimetria-stf-abre-caminho-para-reducoes-de-pena\" target=\"_blank\" rel=\"noopener nofollow\">A análise foi encerrada na terça-feira (15) pelo plenário do STF</a>. Prevaleceu o voto do relator, o próprio Moraes, que validou parcialmente os novos critérios relativos aos crimes contra o Estado Democrático de Direito. </p>\n\n<p><strong>Pelas novas regras, quando mais de um crime tiver sido cometido a partir de um mesmo ato, prevalece apenas a pena do crime mais grave, sem a necessidade de se somar as penas de cada crime, entre outras mudanças</strong>. </p>\n\n<p>Isso permite aglutinar os crimes de tentativa de abolir o Estado Democrático de Direito e o de golpe de Estado, se tiverem sido praticados em um mesmo contexto. </p>\n\n<p><strong>Outra mudança diz respeito aos crimes cometidos no contexto de multidão:</strong> pela decisão do plenário, fica aberta a possibilidade de que, nesses casos, haja atenuante e uma consequente redução de pena. A hipótese, contudo, deve ser analisada caso a caso. </p>\n\n<p>A legislação também alterou os critérios para a progressão de regime de todos os presos. Uma das principais mudanças foi a retirada dos crimes contra o Estado Democrático de Direito do rol de delitos praticados mediante violência e grave ameaça, o que reduziu de um quarto para um sexto o tempo mínimo de cumprimento de pena para a concessão do benefício. </p>\n\n<p><strong>A decisão do plenário do STF tem o potencial de beneficiar diretamente 454 condenados pelos atos golpistas de 8 de janeiro, além dos condenados pela trama golpista que tentou manter Bolsonaro no poder</strong>. </p>\n\n<p>Para que a nova legislação tenha efeito, porém, é preciso que cada condenado apresente recurso ao juiz responsável por supervisionar sua execução penal. No caso do 8 de janeiro e da trama golpista, esse magistrado é o próprio Alexandre de Moraes. </p><!-- scald=315063:cheio_8colunas -->\n            \n        \n    <!-- END scald=315063 -->\nGolpistas invadiram prédios públicos na praça dos Três Poderes em 8 de janeiro de 2023 - <strong>Joedson Alves/Agencia Brasil</strong><!--END copyright=315063-->\n\nJair Bolsonaro\n\n<p>A defesa do ex-presidente Jair Bolsonaro também pediu a Moraes o recálculo da pena pela qual ele foi condenado por liderar a trama golpista. <strong>Os advogados pediram a redução dos 27 anos e 3 meses de prisão para 22 anos, 1 mês e 10 dias</strong>. </p>\n\n<p>No momento, Bolsonaro cumpre a pena em casa, por razões médico-humanitárias. <strong>Caso a punição seja reduzida, ele pode ser beneficiado com a progressão de regime antes de atingir os quatro anos de reclusão</strong>. </p>\n\n<p>Em nota, o STF lembrou que o novo entendimento não abre brecha para concessão futura de anistia, perdão ou clemência pelos crimes contra o Estado Democrático de Direito, por isso ser proibido pela Constituição. </p>",
-   "imagem": "dados/imagens/dosimetria-ja-reduziu-penas-de-107-condenados-por-atos-golpistas.jpg",
-   "autor": "Felipe Pontes - repórter da Agência Brasil",
-   "data_iso": "2026-12-19T13:35:00-03:00",
-   "editoria": "Justiça",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dosimetria-ja-reduziu-penas-de-107-condenados-por-atos-golpistas",
-   "tags": [
-    "Atos Golpistas",
-    "trama golpista",
-    "Lei da Dosimetria",
-    "Alexandre de Moraes",
-    "stf",
-    "Golpe de Estado"
-   ]
-  },
-  {
-   "id": "stf-voltara-ao-caso-brumadinho-no-dia-em-que-o-desatre-fara-8-anos",
-   "titulo": "STF fará audiência para discutir reparação a vítimas de Brumadinho",
-   "resumo": "O ministro Gilmar Mendes, do Supremo Tribunal Federal (STF), marcou uma audiência sobre a reparação às vítimas do rompimento de barragens de rejeitos da Vale, em Brumadinho (MG), para 25 de janeiro, quando o crime ambiental completa oito...",
-   "corpo_html": "<p>O ministro Gilmar Mendes, do Supremo Tribunal Federal (STF), marcou uma audiência sobre a reparação às vítimas do rompimento de barragens de rejeitos da Vale, em Brumadinho (MG), para 25 de janeiro, quando o crime ambiental completa oito anos.</p>\n\n<p>Um dos maiores desastres ambientais do país, o colapso das barragens do Córrego do Feijão é também considerado o maior acidente de trabalho já registrado no Brasil. <strong>De acordo com os números oficiais, 272 pessoas morreram, incluindo dois bebês e duas grávidas</strong>.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-04/brumadinho-stj-autoriza-retomada-de-acao-contra-ex-presidente-da-vale\" target=\"_blank\" rel=\"noopener nofollow\">Brumadinho: STJ autoriza retomada de ação contra ex-presidente da Vale.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-07/relatorio-anual-de-barragens-indica-213-estruturas-em-situacao-critica\" target=\"_blank\" rel=\"noopener nofollow\">Relatório anual de barragens indica 213 estruturas em situação crítica.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/saude-de-atingidos-por-crime-da-samarco-sera-monitorada-por-15-anos\" target=\"_blank\" rel=\"noopener nofollow\">Saúde de atingidos por crime da Samarco será monitorada por 15 anos.</a></li></ul>Cerca de 12 milhões de metros cúbicos de rejeitos de mineração foram despejados, destruindo bairros inteiros de Brumadinho e escoando pelo Rio Paraopeba. O rastro de destruição ambiental atingiu ao menos 20 municípios mineiros.</p>\n\n<blockquote>\n<p>“Por trás desses números, há famílias que perderam pais, filhos e companheiros, trabalhadores que viram desaparecer seus meios de subsistência e comunidades rurais, ribeirinhas e tradicionais cuja relação com o território foi profundamente alterada”, lembrou Gilmar Mendes.</p>\n</blockquote>\n\nAuxílio emergencial\n\n<p>O ministro é relator de uma ação de descumprimento de preceito fundamental (ADPF) sobre a tragédia. Nesse processo, <strong>o Instituto Brasileiro de Mineração (Ibram) questiona decisões da Justiça de Minas Gerais que obrigaram a mineradora Vale a manter pagamentos mensais a 160 mil atingidos pela tragédia</strong>.</p>\n\n<p>O Ibram pediu que os pagamentos fossem interrompidos por uma decisão liminar, provisória. O ministro, contudo, disse ser preciso cautela ao julgar o assunto, uma vez que os recursos são voltados ao próprio sustento dos atingidos.</p>\n\n<p>“Em meu sentir, a natureza alimentar da verba paga mensalmente pela Vale recomenda que qualquer alteração no regime dos pagamentos seja precedida de transição planejada e comunicada com antecedência razoável, a fim de que seus beneficiários possam organizar a própria vida e, se for o caso, buscar alternativas de subsistência”, escreveu o relator.</p>\n\nControvérsia\n\n<p>Em 2025, o TJMG respaldou decisão de primeira instância que mandou a Vale manter o pagamento de auxílio emergencial aos atingidos mesmo após o esgotamento dos recursos previstos em um acordo de reparação de danos homologado em 2021.</p>\n\n<p>Pelo chamado acordo de reparação integral, a Vale depositou judicialmente R$ 4,4 bilhões para financiar um programa de transferência de renda aos atingidos.</p>\n\n<p>O objetivo era proporcionar, enquanto durassem os recursos, uma renda mensal para a população que ficou sem sustento diante do impacto da tragédia sobre a atividade econômica da região.</p>\n\n<p><strong>Quando os recursos acabaram, porém, a Justiça mineira entendeu que os reflexos negativos do desastre “continuavam se materializando ao longo do tempo”</strong>.</p>\n\n<p>Por isso, o tribunal ordenou que a Vale continuasse a pagar o auxílio “até que a população atingida alcance condições equivalentes às precedentes ao rompimento”.</p>\n\n<p>A Vale recorreu ao Superior Tribunal de Justiça (STJ), alegando que a decisão judicial mineira viola o acordo homologado, e que a empresa teria esgotado sua responsabilidade de manter pagamentos mensais aos atingidos quando fez o depósito integral da quantia acordada.</p>\n\n<p>O STJ chegou a dar razão à empresa, mas uma decisão do presidente do STF, ministro Edson Fachin, tomada em novembro, suspendeu a liminar favorável à Vale. A suspensão segue válida até que o Supremo resolva a controvérsia. </p>\n\n<p>Por meio de seus representantes, <strong>os atingidos afirmam também que o auxílio precisa continuar a ser pago porque muitos ainda não conseguiram na Justiça o direito à indenização individual pelos danos materiais causados</strong>.</p>\n\n<p>“Está em jogo o direito das vítimas à reparação integral e à manutenção do padrão socioeconômico anterior à tragédia, que, inegavelmente, ainda não foi alcançado, sobretudo em virtude da não conclusão dos processos destinados à indenização dos danos individuais”, escreveu Gilmar ao convocar a audiência.</p>",
-   "imagem": "dados/imagens/stf-voltara-ao-caso-brumadinho-no-dia-em-que-o-desatre-fara-8-anos.jpg",
-   "autor": "Felipe Pontes - repórter da Agência Brasil",
-   "data_iso": "2026-12-19T13:16:00-03:00",
-   "editoria": "Justiça",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-voltara-ao-caso-brumadinho-no-dia-em-que-o-desatre-fara-8-anos",
-   "tags": [
-    "Brumadinho",
-    "Vale",
-    "Minas Gerais",
-    "stf",
-    "Barragem",
-    "mineração"
    ]
   },
   {
@@ -1815,6 +1899,71 @@ window.GM_DADOS = {
    ]
   },
   {
+   "id": "1855214",
+   "titulo": "Conselho de Segurança quer mais rigor para punir assassinatos de boinas-azuis",
+   "resumo": "Órgão da ONU debateu desafios para responsabilizar autores de ataques contra forças de paz; relatório do secretário-geral aponta que desde 2013, apenas 127 pessoas foram condenadas pelas mortes de 35 soldados das Nações Unidas.&nbsp;",
+   "corpo_html": "Órgão da ONU debateu desafios para responsabilizar autores de ataques contra forças de paz; relatório do secretário-geral aponta que desde 2013, apenas 127 pessoas foram condenadas pelas mortes de 35 soldados das Nações Unidas.&nbsp;",
+   "imagem": "dados/imagens/1855214.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-18T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855214",
+   "tags": []
+  },
+  {
+   "id": "1855209",
+   "titulo": "RD Congo: Ataques em hospitais fazem ebola se espalhar ainda mais",
+   "resumo": "Atuação de grupos armados gera medo aos moradores e aos profissionais de saúde; pacientes e pessoas com suspeita de infecção fogem em busca de segurança, mas levam consigo a doença, dificultando ações de controle e rastreamento; violência...",
+   "corpo_html": "Atuação de grupos armados gera medo aos moradores e aos profissionais de saúde; pacientes e pessoas com suspeita de infecção fogem em busca de segurança, mas levam consigo a doença, dificultando ações de controle e rastreamento; violência impede congoleses de chegar a unidades de saúde.&nbsp;",
+   "imagem": "dados/imagens/1855209.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-18T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855209",
+   "tags": []
+  },
+  {
+   "id": "1855175",
+   "titulo": "Índia precisa efetivar direitos de pessoas com deficiência, diz relatora da ONU",
+   "resumo": "Recomendações da especialista independente sobre o tema incluem dados confiáveis, autonomia e independência, emprego em áreas como IA e foco em mulheres e meninas; relatora especial da ONU defende ainda o reforço de direitos do grupo.&nbsp;",
+   "corpo_html": "Recomendações da especialista independente sobre o tema incluem dados confiáveis, autonomia e independência, emprego em áreas como IA e foco em mulheres e meninas; relatora especial da ONU defende ainda o reforço de direitos do grupo.&nbsp;",
+   "imagem": "dados/imagens/1855175.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-18T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855175",
+   "tags": []
+  },
+  {
+   "id": "1855163",
+   "titulo": "ONU: Tráfico de drogas ameaça paz na África Ocidental e corrói instituições",
+   "resumo": "Enviado especial das Nações Unidas na região e no Sahel diz que com avanço, as transações deixaram de ser apenas uma questão de trânsito internacional para se tornar uma ameaça direta à estabilidade política, saúde pública e segurança...",
+   "corpo_html": "Enviado especial das Nações Unidas na região e no Sahel diz que com avanço, as transações deixaram de ser apenas uma questão de trânsito internacional para se tornar uma ameaça direta à estabilidade política, saúde pública e segurança regional.&nbsp;",
+   "imagem": "dados/imagens/1855163.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-18T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855163",
+   "tags": []
+  },
+  {
+   "id": "1855204",
+   "titulo": "Em Dia Internacional, ONU diz que migração bem gerida é força para o bem",
+   "resumo": "São 168 milhões de trabalhadores vivendo fora de seus países de origem em movimento que impulsiona desenvolvimento de diversas formas; para secretário-geral, migração traz prosperidade e faz parte de mundo interconectado; remessas impactam...",
+   "corpo_html": "São 168 milhões de trabalhadores vivendo fora de seus países de origem em movimento que impulsiona desenvolvimento de diversas formas; para secretário-geral, migração traz prosperidade e faz parte de mundo interconectado; remessas impactam 1 bilhão de pessoas.",
+   "imagem": "dados/imagens/1855204.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-18T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855204",
+   "tags": []
+  },
+  {
    "id": "dialogos-que-marcaram-o-ano",
    "titulo": "Diálogos que marcaram o ano",
    "resumo": "“Diálogos para entender o que é real” foi o tema do Pauta Pública em 2026. Para fechar o ano, preparamos uma retrospectiva com os destaques da temporada: conversas que buscaram entender como as disputas de narrativas ganharam uma nova...",
@@ -2057,23 +2206,43 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "ocupacao-luiz-gonzaga-e-aberta-ao-publico-nesta-quinta-feira-em-sp",
-   "titulo": "Ocupação Luiz Gonzaga é aberta ao público nesta quinta-feira em SP",
-   "resumo": "A Ocupação Luiz Gonzaga está aberta à visitação a partir desta quinta-feira (17), no Itaú Cultural, localizado na capital paulista. O público terá acesso a fotografias, documentos, discos de 78 rotações, LPs, indumentárias, registros de...",
-   "corpo_html": "<p>A Ocupação Luiz Gonzaga está aberta à visitação a partir desta quinta-feira (17), no Itaú Cultural, localizado na capital paulista. O público terá acesso a fotografias, documentos, discos de 78 rotações, LPs, indumentárias, registros de imprensa e conteúdos audiovisuais relacionados ao artista. A mostra tem entrada gratuita e fica em cartaz até abril de 2027.</p>\n\n<p><strong>A 76ª edição da série de ocupações feitas pela instituição revela o processo de criação do sanfoneiro, cantor e compositor.</strong> Segundo a curadoria, a mostra investiga como Gonzaga fez do território onde nasceu e cresceu, na cidade de Exu, no sertão pernambucano, matéria de sua obra.</p>\n\n<blockquote>\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/exposicao-no-rio-revela-cotidiano-de-quem-mantem-amazonia-em-pe\" target=\"_blank\" rel=\"noopener nofollow\">Exposição no Rio revela cotidiano de quem mantém a Amazônia em pé.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-11/caixa-cultural-em-fortaleza-recebe-exposicao-com-nomes-do-modernismo\" target=\"_blank\" rel=\"noopener nofollow\">Caixa Cultural em Fortaleza recebe exposição com nomes do modernismo.</a></li></ul>“Luiz Gonzaga fez do sertão uma linguagem reconhecida nacionalmente, levando ritmos que ecoavam no interior nordestino a públicos de todo o Brasil. A sua música reverbera até hoje por todo canto”, afirmou Galiana Brasil, gerente de Curadorias e Programação Artística do Itaú Cultural, em nota.</p>\n</blockquote>\n\n<p><strong>A mostra reúne elementos sobre a relação de Gonzaga com Exu, a construção de sua imagem em colaboração com os mestres do couro e as parcerias que estabeleceram o baião no repertório musical do país.</strong></p>\n\n<p><strong>Nesta semana, em 13 de dezembro, Luiz Gonzaga do Nascimento (1912-1989) completaria 114 anos</strong>.</p>\n\n<blockquote>\n<p>“Essa ocupação celebra não apenas o processo criativo de Gonzaga, sua era de ouro nas rádios e a consolidação do Rei do Baião, mas, também, suas origens na cidade de Exu”, acrescentou Galiana.</p>\n</blockquote>\n\n<p><br>\n<a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da Agência Brasil no WhatsApp</a></p>\n\n<p>A curadoria é da equipe Itaú Cultural, com consultoria de Paulo Vanderley. Em texto para a Ocupação, Vanderley escreveu: “Não somos os mesmos depois de seu Luiz. Numa conversa de bastidor, ouvi de Gilberto Gil algo que nunca esqueci: ‘Eu não existiria sem Gonzagão’”. </p>\n\n<!-- scald=483206:cheio_8colunas -->\n            \n        \n    <!-- END scald=483206 -->\nExposição em São Paulo apresenta vida e obra de Luiz Gonzaga - Foto <strong>Acervo/Paulo Vanderley</strong><!--END copyright=483206-->\n\n<p><strong>A exposição dedica espaço à atuação da esposa de Gonzaga, Helena das Neves Cavalcanti, que administrou parte da vida profissional do músico.</strong> Seus cadernos com anotações sobre a organização do arquivo musical, levantamentos da discografia e registros das etapas de construção do Museu Luiz Gonzaga, em Exu, mostram o trabalho de preservação da memória do artista.</p>\n\nCarreira e referências\n\n<p>A visita à exposição pode começar por dois caminhos, um deles acompanha a trajetória profissional de Gonzaga, das primeiras gravações instrumentais à consagração como Rei do Baião. O outro, parte de Exu, do ambiente familiar e das referências musicais da infância.</p>\n\n<p><strong>O pai Januário era tocador de fole de oito baixos, e com ele aprendeu a tocar o instrumento. A mãe Santana era cantadeira de novenas</strong>. Os sons, as vozes e o modo de vida daquele município, aos pés da Chapada do Araripe, deram origem à sua obra, que soma mais de 600 músicas gravadas. Dessas, 53 foram de autoria exclusiva e 243 foram realizadas em parceria com outros artistas.</p>\n\n<p>Das referências iniciais ao cangaço à adoção da vestimenta do vaqueiro, a exposição acompanha ainda as transformações de sua imagem e a relação de Gonzaga com os mestres do couro. Além de Luizinho dos Couros, de Exu, estão presentes nessa história Aprígio Lopes, de Ouricuri (PE), e Espedito Seleiro, de Nova Olinda (CE).</p>\n\n<p><strong>Antes de assumir o chapéu e o gibão como marcas de sua presença nos palcos, Gonzaga fez do rádio seu espaço de atuação</strong>. Em 1941, passou pelas rádios Clube, Transmissora e Tamoio, no Rio de Janeiro. Gravou dezenas de faixas instrumentais até registrar a própria voz em disco, em 1945, quando assinou contrato com a <strong>Rádio Nacional</strong>, cuja reprodução está na exposição.</p>\n\n<p>Na mostra, capas de revistas, entrevistas, anúncios publicitários e levantamentos das músicas mais tocadas permitem acompanhar a presença do artista na imprensa e a repercussão de seu trabalho ao longo de quase cinco décadas de carreira.</p>\n\nParcerias musicais\n\n<p>Outro eixo da exposição é a formação da sonoridade de Gonzaga. Ao reunir sanfona, zabumba e triângulo, ele estabeleceu uma formação instrumental que permanece nas gravações de diferentes gerações de artistas. <strong>Com Humberto Teixeira (1915-1979) e Zé Dantas, levou o baião a públicos de todo o país.</strong></p>\n\n<p><strong>Um dos destaques da exposição é o disco de 78 rotações com a primeira gravação de Asa Branca, de 1947</strong>. A circulação internacional de sua música é documentada por outro disco de 78 rpm, lançado em 1950, contendo a canção <em>Ca-Room’ Pa Pa</em>, composta por Luiz Gonzaga e Humberto Teixeira e letra de Ray Gilbert.</p>\n\n<p>A canção, uma versão em inglês do baião, foi gravada por Carmen Miranda e pelo grupo americano de vocal Andrews Sisters. Também chegou ao cinema de Hollywood por meio do musical <em>Nancy goes to Rio</em> (1950), no qual Carmen dança e canta o baião.</p>\n\nPesquisa da curadoria\n\n<p><strong>Segundo o Itaú Cultural, a pesquisa para montar a exposição passou por Fortaleza (CE), onde está o acervo de Vanderley, e por Exu</strong>. Na terra natal de Gonzaga, a equipe de curadoria visitou o Parque Aza Branca, onde está o Museu do Gonzagão, e a casa onde o pai Januário e Gonzaga moraram.</p>\n\n<!-- scald=483205:cheio_8colunas -->\n            \n        \n    <!-- END scald=483205 -->\nPesquisa para exposição sobre Luiz Gonzaga passou por Fortaleza e por Exu, terra natal do artista - Foto <strong>Hélio Filho/Divulgação</strong><!--END copyright=483205-->\n\n<p>Visitaram também a fazenda Caiçara, onde só resta uma placa indicando o local em que o artista nasceu ; o povoado do Araripe, onde a família se estabeleceu depois da cheia do Rio Brígida, em 1924; e a Igreja de São João Batista, situada na Fazenda Araripe, onde o músico foi batizado e velado.</p>\n\n<p>A equipe conversou com familiares, com o compositor Valdir Geraldo, conhecido como Neguinho do Forró, e com as filhas de Luizinho dos Couros, artesão que confeccionava figurinos para Gonzaga ao longo de sua carreira.</p>",
-   "imagem": "dados/imagens/ocupacao-luiz-gonzaga-e-aberta-ao-publico-nesta-quinta-feira-em-sp.jpg",
-   "autor": "Camila Boehm - Repórter da Agência Brasil",
-   "data_iso": "2026-12-17T08:28:00-03:00",
-   "editoria": "Cultura",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ocupacao-luiz-gonzaga-e-aberta-ao-publico-nesta-quinta-feira-em-sp",
-   "tags": [
-    "Ocupação Luiz Gonzaga",
-    "exposição",
-    "São Paulo",
-    "Artista",
-    "Vida e obra"
-   ]
+   "id": "1855203",
+   "titulo": "Com 1 milhão de civis sob cerco no Iêmen, ONU fala em catástrofe humanitária",
+   "resumo": "População da cidade de Taiz está retida em zona de guerra e isolada de suprimentos essenciais; tráfego de caminhões caiu 80% e custo da cesta básica subiu 75%; chefe de Direitos Humanos pediu reabertura de rotas e entrada de ajuda...",
+   "corpo_html": "População da cidade de Taiz está retida em zona de guerra e isolada de suprimentos essenciais; tráfego de caminhões caiu 80% e custo da cesta básica subiu 75%; chefe de Direitos Humanos pediu reabertura de rotas e entrada de ajuda humanitária.",
+   "imagem": "dados/imagens/1855203.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-17T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855203",
+   "tags": []
+  },
+  {
+   "id": "1855200",
+   "titulo": "Brasil tem que enfrentar desigualdades estruturais para vencer pobreza, diz relatora",
+   "resumo": "Especialista em direitos humanos encerrou visita de nove dias ao país; Elena Díaz Galán lembra que mais de 52 milhões de brasileiros são pobres enquanto 9,8 milhões vivem em extrema pobreza; violência, discriminação e acesso desigual a...",
+   "corpo_html": "Especialista em direitos humanos encerrou visita de nove dias ao país; Elena Díaz Galán lembra que mais de 52 milhões de brasileiros são pobres enquanto 9,8 milhões vivem em extrema pobreza; violência, discriminação e acesso desigual a serviços agravam situação.",
+   "imagem": "dados/imagens/1855200.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-17T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855200",
+   "tags": []
+  },
+  {
+   "id": "1855196",
+   "titulo": "Pequenos agricultores, em Moçambique, já sentem efeitos de um forte El Niño",
+   "resumo": "Plantio já está sendo adiado devido à falta de chuvas; Fundo Internacional para o Desenvolvimento Agrícola, Ifad, atua no país para fortalecer a resiliência dos agricultores aos choques climáticos.",
+   "corpo_html": "Plantio já está sendo adiado devido à falta de chuvas; Fundo Internacional para o Desenvolvimento Agrícola, Ifad, atua no país para fortalecer a resiliência dos agricultores aos choques climáticos.",
+   "imagem": "dados/imagens/1855196.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-17T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855196",
+   "tags": []
   },
   {
    "id": "professor-andre-aires-espancado-no-rio-recebe-alta-hospitalar",
@@ -2390,25 +2559,6 @@ window.GM_DADOS = {
     "Terremoto",
     "Mortes",
     "casas destruídas"
-   ]
-  },
-  {
-   "id": "titulo-da-copinha-coroa-ano-historico-da-ferroviaria-na-base-feminina",
-   "titulo": "Título da Copinha coroa ano histórico da Ferroviária na base feminina",
-   "resumo": "A conquista do título inédito da Copinha F Petrobras no último sábado (12), ao golear o Fluminense por 4 a 0 no Canindé, em São Paulo, corou uma temporada histórica da Associação Ferroviária de Esportes no futebol feminino de base. Foram...",
-   "corpo_html": "<p><strong>A conquista do título inédito da Copinha F Petrobras no último sábado (12), ao golear o Fluminense por 4 a 0 no Canindé, em São Paulo, corou uma temporada histórica da Associação Ferroviária de Esportes no futebol feminino de base.</strong></p>\n\n<p>Foram seis finais em sete possíveis e quatro títulos – sendo um nacional e três estaduais – atingidos pelo tradicional clube de Araraquara (SP), que é dono de dois títulos brasileiros (2014 e 2019) e da Libertadores (2015 e 2020) e de uma Copa do Brasil (2014) na modalidade.</p>\n\n<p>As Guerreiras Grenás chegaram a todas as finais dos torneios de base organizados pela Federação Paulista de Futebol (FPF). <strong>Ergueram a taça nos estaduais sub-13 e sub-20 e na própria Copinha F e ficaram com o vice no sub-15 e no sub-17. Nos campeonatos brasileiros, o time do interior foi campeão sub-17 e semifinalista no sub-20 – única competição em que não alcançou a decisão.</strong></p>\n\n<p>A trajetória da Ferrinha foi acompanhada de perto pela <strong>TV Brasil</strong>. A Tela do Futebol Feminino transmitiu as finais do Brasileirão sub-17, dos estaduais sub-15 e sub-17, as semifinais e a decisão do sub-20, além da Copinha F.</p>\n\n<p>A queda no Brasileirão, aliás, marcou a \"virada de chave\", nas palavras da zagueira e capitã Ana Elisa, da equipe sub-20 da Ferroviária no ano. A derrota por 4 a 2 para o São Paulo, na Arena da Fonte Luminosa, em Araraquara, pelo jogo de volta das semifinais, em 20 de maio, foi a última da equipe no ano. De lá para cá, foram 22 jogos, com 20 vitórias e dois empates.</p>\n\n<p><strong>Ao longo da temporada, o sub-20 das Guerreiras Grenás fez 105 gols em apenas 32 jogos, média de quase 3,3 por partida.</strong> Com 17 bolas na rede, a centroavante Gabi Pusch terminou como artilheira, seguida pela atacante Lívia (13) e pela meia Nogueira (12).</p>\n\n<p><strong>Em contrapartida, a equipe foi vazada somente 17 vezes, sendo 11 no Brasileiro da categoria. </strong>Ou seja, nos quase sete meses seguintes, considerando Paulista F Sub-20 Petrobras e Copinha F, o time comandado pelo técnico Anderson Clayton sofreu apenas seis gols em 22 jogos.</p>\n\n<p>\"Foi um ano difícil, mas que uniu muito o grupo. Tivemos a mudança de ciclo, em que passamos [sub-20] a trabalhar com as meninas [nascidas em] 2009 e 2010 [do sub-17], então demorou um pouco se adaptar. Mas quando pegamos o jeito, e o Brasileiro foi essa virada de chave, serviu para unir o grupo, crescer e nos trazer força\", contou Ana Elisa, em entrevista coletiva na última sexta-feira (11), que antecedeu a decisão no Canindé.</p>\n\n<p>Quis o destino que a goleadora da final da Copinha F – que é sub-20 – fosse uma jovem de 17 anos. Lara entrou em campo aos 12 minutos do segundo tempo, quando a Ferroviária já vencia por 2 a 0, mesmo atuando com uma a menos.</p>\n\n<p>Três minutos depois, acertou um belo chute de fora da área, em que a bola ainda bateu no travessão antes de entrar no gol. Já aos 33, aproveitou um lançamento perfeito de Nogueira, cabeceando para as redes na saída da goleira Thainá.</p>\n\n<p>A mesma Lara já havia se destacado na final do Brasileirão sub-17, diante do Internacional. No jogo de ida, em Araraquara, a meia fez três dos quatro gols das Guerreiras Grenás no empate por 4 a 4 com as gaúchas. Na volta, o time paulista venceu por 2 a 1 no Passo d'Areia, em Porto Alegre, garantindo o título inédito.</p>\n\n<p><strong>A base é parte fundamental do projeto da Ferroviária. Das jogadoras que figuram no profissional, 16 passaram pelas categorias de formação do clube, desde o início ou parcialmente.</strong> Isso representa quase metade (48%) do elenco. Do grupo da Copinha, seis estão no time principal: a goleira Isa Faichel, a zagueira e lateral Sarah, a meia Diana Benítez e as atacantes Rhaissa, Dudinha e Tainá – que, inclusive, fez o primeiro gol da final de sábado.</p>\n\n<p>As duas últimas, além de Nogueira, representaram a Ferroviária na Copa do Mundo sub-20 deste ano, na Polônia. Já no Mundial sub-17, em Marrocos, o clube foi o que mais teve jogadoras na seleção brasileira: seis. Foram convocadas a goleira Dossena, a zagueira Yasmin Queiroz, a lateral Nany, a volante Andreyna e as atacantes Greise e Marcelinha - Dossena, Yasmin Queiroz, Andreyna e Greise integraram a equipe campeã da Copinha.</p>\n\nÚltima do ano\n\n<p><strong>O torcedor da Ferroviária ainda pode celebrar mais um título em 2026.</strong> Também no último sábado, as Guerreiras Grenás se classificaram para a final do Paulistão F Petrobras ao vencerem, em Araraquara, o Red Bull Bragantino por 2 a 0, no segundo jogo da semifinal – a zagueira Luana, formada na base, fez um dos gols. Na ida, disputada no Estádio Cícero de Souza Marques, em Bragança Paulista (SP), a equipe já tinha vencido por 1 a 0.</p>\n\n<p>Na final, prevista para os dias 16 (jogo de ida) e 20 (volta) de dezembro, em horários e locais a serem confirmados, a Ferrinha terá pela frente quem avançar entre São Paulo e Palmeiras. O Verdão, com quatro títulos, é o maior campeão do Paulistão F, ao lado de Santos, Corinthians e Juventus. O time de Araraquara, com três conquistas (2004, 2005 e 2013), pode se igualar na estatística.</p>",
-   "imagem": "dados/imagens/titulo-da-copinha-coroa-ano-historico-da-ferroviaria-na-base-feminina.jpg",
-   "autor": "Lincoln Chaves - Repórter da EBC",
-   "data_iso": "2026-12-13T18:02:00-03:00",
-   "editoria": "Esporte",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/titulo-da-copinha-coroa-ano-historico-da-ferroviaria-na-base-feminina",
-   "tags": [
-    "Esportes",
-    "Copinha F",
-    "Futebol Feminino",
-    "ferroviária",
-    "Fluminense"
    ]
   },
   {
