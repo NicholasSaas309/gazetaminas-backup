@@ -21,13 +21,16 @@ const GM_CONFIG = Object.assign({}, CONFIG_PADRAO, _cfg, {
 
 /* ------------------------------------------------------------------ */
 const DADOS = (window.GM_DADOS || { editorias: [], noticias: [], atualizado_em: "" });
+const MATERIAS = window.GM_MATERIAS || [];
 const EDITORIAS = DADOS.editorias || [];
 const OVERRIDES = window.GM_OVERRIDES || { ocultar: [], destacar: [] };
 
-/* Aplica moderação: remove ocultas e empurra destacadas para o topo. */
+/* Mescla matérias dos jornalistas + notícias automáticas e aplica moderação. */
 const NOTICIAS = (function () {
   const ocultos = new Set(OVERRIDES.ocultar || []);
-  let lista = (DADOS.noticias || []).filter(n => !ocultos.has(n.id));
+  const base = (MATERIAS || []).concat(DADOS.noticias || [])
+    .slice().sort((a, b) => String(b.data_iso || "").localeCompare(String(a.data_iso || "")));
+  let lista = base.filter(n => !ocultos.has(n.id));
   const dest = (OVERRIDES.destacar || []).filter(id => !ocultos.has(id));
   if (dest.length) {
     const setD = new Set(dest);
@@ -422,11 +425,14 @@ function renderNoticia() {
         </figure>
         <div class="texto">${n.corpo_html || ("<p>" + esc(n.resumo) + "</p>")}</div>
         ${tags ? `<div class="tags">${tags}</div>` : ""}
-        <div class="fonte-box">
-          Reproduzido de <b>${esc(n.fonte || DADOS.credito_fonte || "")}</b>
-          sob licença de uso livre com crédito (Creative Commons / conteúdo público).
-          <a href="${esc(n.fonte_url)}" target="_blank" rel="noopener">Ler no site da fonte →</a>
-        </div>
+        ${n.fonte === "Gazeta Minas"
+          ? `<div class="fonte-box">Matéria produzida pela redação do
+               <b>${esc(GM_CONFIG.nome)} ${esc(GM_CONFIG.nome_uf)}</b>. Autoria: <b>${esc(n.autor)}</b>.</div>`
+          : `<div class="fonte-box">
+               Reproduzido de <b>${esc(n.fonte || DADOS.credito_fonte || "")}</b>
+               sob licença de uso livre com crédito (Creative Commons / conteúdo público).
+               ${n.fonte_url ? `<a href="${esc(n.fonte_url)}" target="_blank" rel="noopener">Ler no site da fonte →</a>` : ""}
+             </div>`}
       </article>
       ${relacionadas.length ? secaoHTML("Relacionadas", linkEditoria(n.editoria)) +
         `<div class="cards">${relacionadas.map(cardHTML).join("")}</div>` : ""}
