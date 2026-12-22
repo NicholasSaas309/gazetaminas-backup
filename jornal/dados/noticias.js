@@ -8,7 +8,7 @@ window.GM_DADOS = {
   "Brasil de Fato"
  ],
  "credito_fonte": "Agência Brasil • ONU News • Agência Pública • Brasil de Fato",
- "atualizado_em": "2026-12-22T19:42:37.951337+00:00",
+ "atualizado_em": "2026-12-22T23:59:42.522444+00:00",
  "editorias": [
   "Política",
   "Economia",
@@ -23,6 +23,418 @@ window.GM_DADOS = {
   "Geral"
  ],
  "noticias": [
+  {
+   "id": "zanin-antecipa-voto-e-stf-tem-2-1-para-limitar-decisoes-individuais",
+   "titulo": "Zanin antecipa voto, e STF tem 2 a 1 para limitar decisões individuais",
+   "resumo": "O ministro Cristiano Zanin antecipou voto nesta terça-feira (22) e acompanhou o entendimento de Gilmar Mendes a favor de limitar decisões monocráticas (decisões individuais de ministros) no Supremo Tribunal Federal (STF). Com a...",
+   "corpo_html": "<p><strong>O ministro Cristiano Zanin antecipou voto nesta terça-feira (22) e acompanhou o entendimento de Gilmar Mendes a favor de limitar decisões monocráticas (decisões individuais de ministros) no Supremo Tribunal Federal (STF). </strong></p>\n\n<p>Com a manifestação, o placar passou a ser de 2 a 1 pela proposta que busca impedir que um ministro suspenda ou derrube, individualmente, decisões de outro integrante da Corte em processos diferentes.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/gilmar-mendes-vota-contra-guerra-de-decisoes-monocraticas-no-stf\" target=\"_blank\" rel=\"noopener nofollow\">Gilmar Mendes vota contra guerra de decisões monocráticas no STF.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/andre-mendonca-suspende-julgamento-de-decisoes-monocraticas\" target=\"_blank\" rel=\"noopener nofollow\">André Mendonça suspende julgamento de decisões monocráticas.</a></li></ul>O julgamento está suspenso após o ministro <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/andre-mendonca-suspende-julgamento-de-decisoes-monocraticas\" target=\"_blank\" rel=\"noopener nofollow\">André Mendonça pedir vista</a> na segunda-feira (21), para analisar o caso por mais tempo. Apesar da interrupção, os demais integrantes do Supremo podem antecipar os votos até o encerramento da sessão virtual, previsto para 8 de janeiro de 2027.</p>\n\n<p><strong>Até o momento, votaram a favor Gilmar Mendes, relator da questão de ordem, e Cristiano Zanin. Luiz Fux divergiu. Mendonça pediu vista. Os outros seis ministros ainda não se manifestaram.</strong></p>\n\nO que muda\n\n<p><strong>A proposta de Gilmar Mendes parte do entendimento de que não existe hierarquia entre os ministros do Supremo. Por isso, um integrante da Corte não deveria atuar individualmente como revisor de uma decisão de outro magistrado em processo distinto.</strong></p>\n\n<p>Pelo entendimento de Mendes, que é decano da Corte, eventuais erros devem ser corrigidos pelos instrumentos processuais adequados e submetidos ao colegiado competente.</p>\n\nEntre as medidas propostas estão:\n\n<ul>\n\t<li>Competência do plenário: análise de medidas que contestem decisões de ministros tomadas em outros processos;</li>\n\t<li>Limites aos relatores: impedimento de escolher o colegiado que vai analisar suas próprias decisões;</li>\n\t<li>Análise colegiada: submissão imediata de medidas cautelares individuais ao órgão competente;</li>\n\t<li>Liminares institucionais: avaliação imediata pelo plenário de decisões que suspendam atos do presidente da República, das Mesas da Câmara e do Senado ou de ministros do STF.</li>\n</ul>\n\nDivergência de Fux\n\n<p><strong>Luiz Fux não se opõe à criação de regras para evitar decisões conflitantes, mas questiona o procedimento utilizado para levar a proposta a julgamento.</strong></p>\n\n<p>O ministro defende que as mudanças sejam tratadas como alteração do Regimento Interno do STF, com análise prévia da comissão responsável pelo tema, presidida por ele, e posterior discussão presencial.</p>\n\n<p>Fux também sustenta que as novas regras devem valer apenas para decisões tomadas depois de sua aprovação. Em seu voto, criticou a possibilidade de a proposta ser motivada por divergências recentes entre ministros.</p>\n\nGuerra de liminares\n\n<p>A discussão ganhou força após decisões conflitantes sobre a diplomação do ex-procurador Deltan Dallagnol (Novo-PR), eleito senador pelo Paraná.</p>\n\n<p>Em 16 de dezembro, o ministro Flávio Dino <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-suspende-diplomacao-de-deltan-dallagnol-como-senador-pelo-pr\" target=\"_blank\" rel=\"noopener nofollow\">determinou a suspensão da diplomação</a>. Posteriormente, Luiz Fux suspendeu os efeitos da decisão em um processo sobre a responsabilidade civil das plataformas digitais por conteúdos <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-manda-restabelecer-validade-de-diplomacao-de-deltan-dallagnol\" target=\"_blank\" rel=\"noopener nofollow\">publicados por terceiros</a>.</p>\n\n<p>Gilmar Mendes questionou o uso de um processo sem relação direta com a controvérsia eleitoral para rever a determinação de outro ministro.</p>\n\n<p>O decano também mencionou o impasse envolvendo o afastamento de dirigentes da Polícia Federal no contexto das investigações relacionadas ao Banco Master.</p>\n\nBusca por consenso\n\n<p>O presidente do STF, Edson Fachin, afirmou, em nota, que o pedido de vista tem respaldo regimental e não impede a continuidade da sessão virtual até a data prevista.</p>\n\n<p>Fachin também anunciou que manterá conversas com os ministros para ouvir posições e buscar um entendimento comum sobre o tema.</p>\n\n<p>Segundo o presidente, a preservação da unidade e da autoridade institucional do Supremo é uma responsabilidade compartilhada por todos os integrantes da Corte.</p>",
+   "imagem": "dados/imagens/zanin-antecipa-voto-e-stf-tem-2-1-para-limitar-decisoes-individuais.jpg",
+   "autor": "Wellton Máximo – Repórter da Agência Brasil",
+   "data_iso": "2026-12-22T20:39:00-03:00",
+   "editoria": "Justiça",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/zanin-antecipa-voto-e-stf-tem-2-1-para-limitar-decisoes-individuais",
+   "tags": [
+    "stf",
+    "Cristiano Zanin",
+    "decisões monocráticas"
+   ]
+  },
+  {
+   "id": "anac-amplia-presenca-de-fiscais-em-19-aeroportos-do-pais",
+   "titulo": "Anac amplia presença de fiscais em 19 aeroportos do país",
+   "resumo": "Com os aeroportos brasileiros mais movimentados no final de ano, a Agência Nacional de Aviação Civil (Anac) vai ampliar a presença de fiscais em 19 terminais aéreos até o dia 6 de janeiro. O objetivo da operação batizada de Fim de Ano é...",
+   "corpo_html": "<p><strong>Com os aeroportos brasileiros mais movimentados no final de ano, a Agência Nacional de Aviação Civil (Anac) vai ampliar a presença de fiscais em 19 terminais aéreos até o dia 6 de janeiro.</strong></p>\n\n<p>O objetivo da operação batizada de <em>Fim de Ano</em> é verificar o cumprimento das normas que garantem os direitos dos passageiros, as condições de acessibilidade e a qualidade dos serviços das empresas. Irregularidades como atrasos e cancelamentos de voos que afetem um “grande número de passageiros” serão notificadas.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix\" target=\"_blank\" rel=\"noopener nofollow\">BC comunica exposição de dados de 471 mil chaves Pix.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/rio-espera-receber-11-milhao-de-turistas-nas-proximas-duas-semanas\" target=\"_blank\" rel=\"noopener nofollow\">Rio espera receber 1,1 milhão de turistas nas próximas duas semanas.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/celina-envia-camara-projeto-para-executar-reestruturacao-do-brb\" target=\"_blank\" rel=\"noopener nofollow\">Celina envia à Câmara projeto para executar reestruturação do BRB.</a></li></ul>A fiscalização busca identificar problemas relacionados a práticas das empresas aéreas que estejam em desacordo com a regulamentação. “Quando constatadas irregularidades, a Agência poderá adotar medidas preventivas, aplicar multas e outras sanções previstas nas normas do setor”, apontou o órgão em nota à imprensa.  </p>\n\nDireitos \n\n<p><strong>Nos casos de atrasos e cancelamentos, segundo a Anac, as companhias devem manter os passageiros informados, prestar atendimento adequado e oferecer as alternativas e a assistência material previstas na legislação.</strong><br>\n<br>\nSegundo explica a agência, a assistência material é gratuita e varia conforme o tempo de espera. Para atrasos superiores a duas horas, por exemplo, as empresas devem fornecer alimentação. </p>\n\n<p>Já para esperas superiores a quatro horas, devem oferecer hospedagem, quando houver necessidade de pernoite, e transporte de ida e volta entre o aeroporto e o local de hospedagem. </p>\n\nRegras\n\n<p>Na plataforma <a href=\"https://www.gov.br/anac/pt-br/assuntos/passageiros/anac_passageiro\" target=\"_blank\" rel=\"noopener nofollow\">Anac Passageiro</a>, os cidadãos podem consultar informações sobre as regras do transporte aéreo e registrar reclamações caso o problema não seja resolvido diretamente com a companhia aérea. </p>\n\n<p>As empresas têm até 10 dias corridos para responder às manifestações. A Anac acompanha os registros para identificar possíveis descumprimentos da regulamentação e adotar medidas fiscalizatórias. </p>",
+   "imagem": "dados/imagens/anac-amplia-presenca-de-fiscais-em-19-aeroportos-do-pais.jpg",
+   "autor": "Luiz Cláudio Ferreira - Repórter da Agência Brasil",
+   "data_iso": "2026-12-22T20:12:00-03:00",
+   "editoria": "Economia",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/anac-amplia-presenca-de-fiscais-em-19-aeroportos-do-pais",
+   "tags": [
+    "Anac",
+    "aeroportos",
+    "Operação Fim de Ano"
+   ]
+  },
+  {
+   "id": "prefeitura-do-rio-preve-calor-de-40oc-por-ao-menos-tres-dias-seguidos",
+   "titulo": "Prefeitura do Rio prevê calor de 40ºC por ao menos três dias seguidos",
+   "resumo": "Os termômetros podem superar os 40 graus Celsius (ºC) na cidade do Rio de Janeiro nos próximos três dias. A capital fluminense entrou nesta terça-feira (22) no nível de Calor 4, acionado pela prefeitura quando há previsão de permanência ou...",
+   "corpo_html": "<p>Os termômetros podem superar os 40 graus Celsius (ºC) na cidade do Rio de Janeiro nos próximos três dias. A capital fluminense entrou nesta terça-feira (22) no nível de Calor 4, acionado pela prefeitura quando há previsão de permanência ou aumento de temperatura já muito alta, entre 40ºC e 44ºC, por ao menos três dias consecutivos.</p>\n\n<p><strong>Por volta das 13h30, a Defesa Civil municipal enviou um alerta severo aos celulares da cidade para recomendar que a população se hidrate, evite exercícios nos horários de pico de temperatura, das 10h às 16h, e use roupas leves</strong>.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/com-349degc-sao-paulo-tem-recorde-de-calor-do-ano-nesta-terca-feira\" target=\"_blank\" rel=\"noopener nofollow\">Com 34,9°C, São Paulo tem recorde de calor do ano nesta terça-feira.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/acao-humana-responde-por-511-das-mortes-por-calor-entre-pobres\" target=\"_blank\" rel=\"noopener nofollow\">Ação humana responde por 51,1% das mortes por calor entre pobres.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/verao-sob-o-efeito-do-el-nino-tera-calor-excessivo-e-chuvas-extremas\" target=\"_blank\" rel=\"noopener nofollow\">Verão sob efeito do El Niño terá calor excessivo e chuvas extremas.</a></li></ul>Nesta terça-feira (22), a temperatura máxima registrada foi de 36,7°C, às 14h, na estação São Cristóvão, na zona norte do Rio.</p>\n\n<p>O nível de Calor 4 é o segundo mais crítico na escala adotada pelo município do Rio.</p>\n\nCuidados recomendados\n\n<p><strong>A Secretaria Municipal de Saúde orienta que a população fique atenta aos sinais do estresse térmico no corpo:</strong></p>\n\n<ul>\n\t<li>queimaduras pela exposição solar;</li>\n\t<li>suor excessivo, que pode causar desidratação; </li>\n\t<li>insolação, que pode acontecer inclusive na sombra; </li>\n\t<li>alterações no metabolismo, como a interferência na pressão arterial e a descompensação cardiovascular. </li>\n</ul>\n\n<p><strong>Sintomas como tontura, fraqueza, sede intensa mesmo após ingestão de líquidos ou dor de cabeça forte e persistente devem ser interpretados como motivos para procurar uma unidade de saúde imediatamente.</strong></p>\n\n<p>A SMS recomenda beber bastante água, dar preferência a locais frescos e procurar refrescar a pele com borrifadas de água, lavagem do rosto e compressas frias em áreas de dobra, como pescoço e axilas.</p>\n\n<p>Pessoas em situação de rua devem procurar os abrigos da prefeitura e unidades de acolhimento, para que não fiquem expostas às altas temperaturas e tenham acesso regular à alimentação e à água. Equipes do Consultório na Rua também foram acionadas para prestar atendimento a essa população.</p>\n\nAções de mitigação\n\n<p>A prefeitura afirma intensificar as ações de proteção à população em situações de calor extremo. <strong>Os cidadãos podem buscar os chamados pontos de resfriamento</strong>, que são espaços públicos disponibilizados em diferentes regiões da cidade, como parques, vilas olímpicas, bibliotecas e equipamentos culturais, como as Naves do Conhecimento. </p>\n\n<p>Esses espaços contam com água potável, banheiros e áreas de sombra ou climatizadas.</p>\n\n<p>Além disso, o município afirma que todas as 244 unidades de atenção primária à saúde estão aptas ao atendimento de pessoas com sintomas relacionados ao estresse térmico. </p>\n\n<p>“As unidades contam com salas de observação clínica com pontos de hidratação, equipados com poltronas de hidratação venosa e sais de hidratação oral”, informa a prefeitura do Rio.</p>",
+   "imagem": "dados/imagens/prefeitura-do-rio-preve-calor-de-40oc-por-ao-menos-tres-dias-seguidos.jpg",
+   "autor": "Douglas Corrêa - Repórter da Agência Brasil",
+   "data_iso": "2026-12-22T20:11:00-03:00",
+   "editoria": "Meio Ambiente",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/prefeitura-do-rio-preve-calor-de-40oc-por-ao-menos-tres-dias-seguidos",
+   "tags": [
+    "Calor",
+    "Calor Extremo",
+    "Rio de Janeiro",
+    "Defesa Civil",
+    "El Niño"
+   ]
+  },
+  {
+   "id": "bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix",
+   "titulo": "BC comunica exposição de dados de 471 mil chaves Pix",
+   "resumo": "Um total de 471.843 chaves Pix de clientes da Neon Pagamentos S.A. tiveram dados expostos, informou nesta terça-feira (22) o Banco Central (BC). Esse foi o sétimo incidente com o Pix em 2026 e o 27º desde o lançamento do sistema...",
+   "corpo_html": "<p><strong>Um total de 471.843 chaves Pix de clientes da Neon Pagamentos S.A. tiveram dados expostos, informou nesta terça-feira (22) o Banco Central (BC).</strong> Esse foi o sétimo incidente com o Pix em 2026 e o 27º desde o lançamento do sistema instantâneo de pagamentos, em novembro de 2020.</p>\n\n<p>Segundo o BC, a exposição ocorreu de 1º de agosto a 27 de novembro e abrangeu as seguintes informações:</p>\n\n<ul>\n\t<li>nome do usuário;</li>\n\t<li>CPF;</li>\n\t<li>instituição de relacionamento;</li>\n\t<li>número da agência; </li>\n\t<li>número e tipo da conta;</li>\n\t<li>estatísticas de fraude do usuário;</li>\n\t<li>chave Pix.</li>\n</ul>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/celina-envia-camara-projeto-para-executar-reestruturacao-do-brb\" target=\"_blank\" rel=\"noopener nofollow\">Celina envia à Câmara projeto para executar reestruturação do BRB.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/bancos-terao-horarios-especiais-de-funcionamento-no-fim-do-ano\" target=\"_blank\" rel=\"noopener nofollow\">Bancos terão horários especiais de funcionamento no fim do ano.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-abre-consulta-lote-da-malha-fina-do-imposto-de-renda\" target=\"_blank\" rel=\"noopener nofollow\">Receita abre consulta a lote da malha fina do Imposto de renda.</a></li></ul><strong>O incidente, apontou o BC, ocorreu por causa de falhas pontuais em sistemas da instituição de pagamento. A exposição ocorreu em dados cadastrais, que não afetam a movimentação de dinheiro. Dados protegidos pelo sigilo bancário, como saldos, senhas e extratos, não foram expostos.</strong></p>\n\n<p>Embora o caso não precisasse ser comunicado por causa do baixo impacto potencial para os clientes, a autarquia esclareceu que decidiu divulgar o incidente em nome do “compromisso com a transparência”.</p>\n\n<p>Todas as pessoas que tiveram informações expostas serão avisadas por meio do aplicativo ou do internet banking da instituição. O Banco Central ressaltou que esses serão os únicos meios de aviso para a exposição das chaves Pix e pediu para os clientes desconsiderarem comunicações como chamadas telefônicas, SMS e avisos por aplicativos de mensagens e por e-mail.</p>\n\nInvestigação\n\n<p><strong>A exposição de dados não significa necessariamente que todas as informações tenham vazado, mas que ficaram visíveis para terceiros durante algum tempo e podem ter sido capturadas. </strong>O BC informou que o caso será investigado e que sanções poderão ser aplicadas. A legislação prevê multa, suspensão ou até exclusão do sistema do Pix, dependendo da gravidade do caso.</p>\n\n<p>Em todos os 27 incidentes com chaves Pix registrados até agora, foram expostas informações cadastrais, sem a exposição de senhas e de saldos bancários. Por determinação da Lei Geral de Proteção de Dados, a autoridade monetária <a href=\"https://www.bcb.gov.br/acessoinformacao/lgpd?modalAberto=registro_de_incidentes_com_dados_pessoais\" target=\"_blank\" rel=\"noopener nofollow\">mantém uma página</a> em que os cidadãos podem acompanhar incidentes relacionados com a chave Pix ou demais dados pessoais em poder do BC.</p>\n\n<p>Com 27 milhões de clientes em novembro, a Neon Pagamentos S.A. atua como banco digital e é classificada pelo BC como instituição de pagamento. A fintech oferece serviços como conta digital, cartões de pagamento, transferências e Pix. </p>\n\nNeon \n\n<p>Em nota, a Neon informou ter identificado um padrão incomum de consultas a dados cadastrais do Pix, mas descartou vazamento e uso de dados por terceiro. Segundo a instituição, a proteção dos dados dos clientes é uma prioridade, com revisão contínua dos protocolos de segurança e de monitoramento.</p>\n\n<p>\"Não identificamos vazamento de dados ou exposição de dados sensíveis ou protegidos por sigilo bancário, como senhas, saldos, extratos ou informações de movimentações financeiras. A instituição está adotando as medidas corretivas necessárias e atua em conformidade com a regulação do Banco Central e da Agência Nacional de Proteção de Dados\", informou a Neon.</p>",
+   "imagem": "dados/imagens/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix.jpg",
+   "autor": "Wellton Máximo - Repórter da Agência Brasil",
+   "data_iso": "2026-12-22T19:49:00-03:00",
+   "editoria": "Economia",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix",
+   "tags": [
+    "PIX",
+    "banco central",
+    "vazamento de dados",
+    "Neon Pagamentos"
+   ]
+  },
+  {
+   "id": "governo-nao-encontra-novas-manchas-de-oleo-no-mar-do-nordeste",
+   "titulo": "Governo não encontra novas manchas de óleo no mar do Nordeste",
+   "resumo": "As equipes federais não identificaram novas manchas de óleo no mar nas áreas monitoradas do litoral da Paraíba, de Pernambuco e do Rio Grande do Norte. Apesar da ausência de novos registros na água, equipes ainda encontraram pequenos...",
+   "corpo_html": "<p><strong>As equipes federais não identificaram novas manchas de óleo no mar nas áreas monitoradas do litoral da Paraíba, de Pernambuco e do Rio Grande do Norte. </strong></p>\n\n<p>Apesar da ausência de novos registros na água, equipes ainda encontraram pequenos fragmentos do material espalhados pela areia. Nas vistorias realizadas na segunda-feira (21), os resíduos ocupavam menos de 1% da faixa de areia nos trechos atingidos.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/novas-manchas-de-oleo-devem-chegar-ao-litoral-da-paraiba\" target=\"_blank\" rel=\"noopener nofollow\">Novas manchas de óleo devem chegar ao litoral da Paraíba.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/satelites-indicam-mais-duas-manchas-de-oleo-no-litoral-do-nordeste\" target=\"_blank\" rel=\"noopener nofollow\">Satélites indicam mais duas manchas de óleo no litoral do Nordeste.</a></li></ul>As informações constam no relatório diário encaminhado nesta terça-feira (22) ao Ministério do Meio Ambiente e Mudança do Clima (MMA) pelo Grupo de Acompanhamento e Avaliação (GAA), formado pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama), pela Marinha e pela Agência Nacional do Petróleo (ANP).</p>\n\n<p><strong>Segundo o grupo, a redução dos resíduos e a ausência de manchas no mar reforçam a avaliação de que a ocorrência não está relacionada a um derramamento de grandes proporções.</strong></p>\n\nSituação nos estados\n\n<p><strong>Na Paraíba, a Marinha vistoriou 23 localidades e encontrou pequenos vestígios de óleo em sete delas. O município de Pitimbu continua sendo o mais atingido, embora tenha apresentado redução significativa dos resíduos na Barra do Abiaí.</strong></p>\n\n<p>Além da Barra do Abiaí, foram encontrados fragmentos em praias como Acaú, Pontinha e Azul, em Pitimbu.</p>\n\n<p>Em João Pessoa, foram registrados vestígios de óleo nas praias do Bessa, de Manaíra e de Tambaú. Em Conde, as equipes também identificaram pequenos fragmentos na Praia de Tabatinga.</p>\n\n<p>No litoral norte paraibano, não foram encontrados novos resíduos em Lucena, Campina, Barra de Camaratuba e Barra de Mamanguape.</p>\n\n<p>No Rio Grande do Norte, pequenos fragmentos foram identificados na Praia do Forte, em Natal, e recolhidos pela prefeitura. Já nas praias de Santa Rita, em Extremoz, e de Búzios, em Nísia Floresta, as equipes do Ibama não encontraram óleo.</p>\n\n<p>Em Pernambuco, as inspeções da Marinha não registraram novos resíduos.</p>\n\nMonitoramento ambiental\n\n<p>Imagens de satélite analisadas pelo Ibama também não apontaram sinais suspeitos de óleo no litoral da Paraíba e do Rio Grande do Norte. A Marinha igualmente não identificou manchas no mar ou nos canais de navegação e estuários monitorados.</p>\n\n<p>Nas unidades de conservação federais atingidas, o cenário também não apresentou novos registros. São elas:</p>\n\n<ul>\n\t<li>Área de Proteção Ambiental (APA) da Barra do Rio Mamanguape, na Paraíba.</li>\n\t<li>Reserva Extrativista (Resex) Acaú-Goiana, entre a Paraíba e Pernambuco.</li>\n</ul>\n\n<p>Na Resex, entretanto, foram identificados resíduos em áreas utilizadas por marisqueiras. O ICMBio disponibilizou equipamentos de proteção individual à Prefeitura de Pitimbu para auxiliar nos trabalhos de limpeza.</p>\n\nDados compartilhados\n\n<p>Em reunião realizada na segunda-feira (21), o Ibama, o Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio), órgãos ambientais dos três estados e a Prefeitura de Pitimbu decidiram <a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-aponta-reducao-de-oleo-no-litoral-de-tres-estados-do-nordeste\" target=\"_blank\" rel=\"noopener nofollow\">unificar as informações</a> das vistorias em uma única base de dados.</p>\n\n<p>O sistema reunirá localização, data, horário e fotografias dos resíduos encontrados. A iniciativa pretende facilitar o acompanhamento da ocorrência e orientar as equipes responsáveis pela limpeza.</p>\n\n<p>Os ministérios do Meio Ambiente, da Saúde e da Pesca e Aquicultura também acompanham possíveis riscos à saúde, especialmente em relação à exposição ao óleo e ao consumo de pescados e mariscos.</p>\n\nOrigem é investigada\n\n<p>A Polícia Federal e as Capitanias dos Portos dos três estados investigam a origem do material. A ANP informou que não encontrou registros de incidentes em instalações reguladas que possam estar relacionados à ocorrência.</p>\n\n<p>Até o momento, o GAA avalia que não há necessidade de acionar o Plano Nacional de Contingência para Incidentes de Poluição por Óleo (PNC). A decisão poderá mudar caso sejam identificadas novas manchas ou aumento da quantidade de resíduos.</p>\n\n<p>O monitoramento e os relatórios diários continuarão. A próxima reunião do grupo está prevista para quarta-feira (23).</p>\n\nOrientações à população\n\n<p>As autoridades recomendam que moradores e turistas não toquem nos resíduos nem tentem fazer a limpeza por conta própria. Crianças e animais domésticos também devem ser mantidos afastados das áreas atingidas.</p>\n\n<p>Em caso de contato com o óleo, a orientação é:</p>\n\n<ul>\n\t<li>Retirar roupas contaminadas.</li>\n\t<li>Remover o excesso do produto sem esfregar a pele.</li>\n\t<li>Lavar a região com água corrente e sabão neutro.</li>\n\t<li>Não usar gasolina, álcool, acetona ou outros solventes.</li>\n</ul>\n\n<p>Pessoas que apresentarem coceira, vermelhidão, irritação nos olhos, tosse ou dificuldade respiratória devem procurar atendimento de saúde.</p>\n\n<p>Quem encontrar resíduos deve registrar imagens a uma distância segura e informar o local, a data e o horário da ocorrência pelo Sistema Nacional de Emergências Ambientais (Siema), do Ibama.</p>",
+   "imagem": "dados/imagens/governo-nao-encontra-novas-manchas-de-oleo-no-mar-do-nordeste.jpg",
+   "autor": "Wellton Máximo - Repórter da Agência Brasil",
+   "data_iso": "2026-12-22T18:58:00-03:00",
+   "editoria": "Meio Ambiente",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-nao-encontra-novas-manchas-de-oleo-no-mar-do-nordeste",
+   "tags": [
+    "vazamento de óleo",
+    "Nordeste",
+    "Ibama",
+    "Paraíba",
+    "Pernambuco",
+    "Marinha"
+   ]
+  },
+  {
+   "id": "rio-espera-receber-11-milhao-de-turistas-nas-proximas-duas-semanas",
+   "titulo": "Rio espera receber 1,1 milhão de turistas nas próximas duas semanas",
+   "resumo": "A cidade do Rio de Janeiro deve receber 1,1 milhão de turistas nas próximas duas semanas, quando ocorrem as festividades de Natal e Ano Novo. A estimativa foi divulgada nesta terça-feira (22) pela prefeitura, que apresentou o plano...",
+   "corpo_html": "<p>A cidade do Rio de Janeiro deve receber 1,1 milhão de turistas nas próximas duas semanas, quando ocorrem as festividades de Natal e Ano Novo. A estimativa foi divulgada nesta terça-feira (22) pela prefeitura, que apresentou o plano operacional para o período.</p>\n\n<p><strong>A previsão para o período de 23 de dezembro a 3 de janeiro representa um aumento de 7,4% de visitantes nacionais e de 8,2% de internacionais</strong>.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/mostra-com-80-obras-de-picasso-circula-pelo-pais-e-chega-ao-rio\" target=\"_blank\" rel=\"noopener nofollow\">Mostra com 80 obras de Picasso circula pelo país e chega ao Rio.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/turistas-estrangeiros-gastam-recorde-de-r-555-bi-no-brasil-em-2026\" target=\"_blank\" rel=\"noopener nofollow\">Turistas estrangeiros gastaram recorde de R$ 55,5 bi no Brasil em 2026.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/operacao-verao-no-rio-criticas-de-trabalhadores-elogios-de-turistas\" target=\"_blank\" rel=\"noopener nofollow\">Operação Verão no Rio: críticas de trabalhadores, elogios de turistas.</a></li></ul>A projeção da administração municipal é que o impacto econômico na cidade chegue a R$ 4 bilhões.</p>\n\nQueima de fogos\n\n<p>O principal evento do período é a virada de ano na Praia de Copacabana, que pode receber até 2,5 milhões de pessoas e terá atrações musicais no Palco Rio. </p>\n\n<p>Ao todo, 13 palcos vão comemorar o Réveillon em diversos pontos da cidade, reunindo um total de 5,5 milhões de pessoas.</p><!-- scald=449469:cheio_8colunas -->\n            \n        \n    <!-- END scald=449469 -->\nVista do Cristo Redentor durante queima de fogos na virada do ano novo do Réveillon em Copacabana. Foto: <strong>Fernando Maia/Prefeitura do Rio</strong><!--END copyright=449469-->\n\n<p>Em Copacabana, a queima de fogos vai ser feita a partir de 19 balsas posicionadas no mar e terá a duração de 12 minutos. Também na zona sul do Rio, a Praia do Flamengo contará com mais três balsas para o seu próprio espetáculo. </p>\n\n<p>Na Barra e no Recreio, na zona sudoeste, o show de fogos vai ter apoio de hotéis da região em 12 locais.</p>\n\n<p>Segundo a Capitania dos Portos do Rio de Janeiro, já foram feitas pré-inspeções de segurança em 250 embarcações que devem ser posicionadas no mar durante a queima de fogos, e uma inspeção final será realizada no próprio dia 31 de dezembro. </p>\n\nEncontro de Natal\n\n<p><strong>A programação gratuita na cidade começará já no próximo sábado (26), com o Encontro de Natal. </strong></p>\n\n<p>Os sambistas Jorge Aragão, Alcione e Zeca Pagodinho vão estrear o Palco Rio, na Praia de Copacabana, com o espetáculo da turnê <em>O Maior Encontro do Samba</em>. A abertura será com Pretinho da Serrinha.</p>\n\n<p>Para a preparação de toda a estrutura da festa, as proibições de estacionamento estão valendo desde o domingo passado (20). Foram instaladas sinalizações específicas com dia e horário e também mantidas as proibições que já existem.</p>\n\n<p>Para o show dos sambistas, os bloqueios de trânsito na Avenida Atlântica vão começar na passagem da sexta-feira (25) para o sábado (26). </p>\n\n<p>Será proibido também o acesso de ônibus de fretamento ao local. Os bloqueios nos acessos a Copacabana serão feitos para reduzir a sobrecarga no trânsito, e o término está previsto para as 4h de domingo (27).</p>\n\n<p>A prefeitura afirmou que haverá ampliação da frota das linhas de ônibus que atendem a Copacabana. No metrô, o funcionamento na madrugada incluirá as linhas 1 e 2, com chegada e partida nas estações Cardeal Arcoverde, Siqueira Campos e Cantagalo. </p>\n\n<p>Nos trens, a programação é regular entre a Central do Brasil e os ramais de Santa Cruz, Japeri, Saracuruna e Belford Roxo.</p>\n\nSegurança\n\n<p>O monitoramento da movimentação será feito durante 24 horas, por meio de 425 câmeras e quatro drones, que vão acompanhar também os bloqueios de trânsito e dar apoio às ações de vigilância.</p>\n\n<p>Segundo o secretário especial de Segurança Urbana, Brenno Carnevale, o policiamento preventivo não ficará restrito à região de Copacabana e se estenderá às áreas de acesso ao evento, como a Central do Brasil.</p>\n\n<p>O público passará por revista em postos e barreiras espalhados por ruas de Copacabana, e o policiamento do bairro no Encontro de Natal contará com 1.564 agentes municipais, incluindo a Secretaria Municipal de Ordem Pública, a Força Municipal e a Guarda Municipal. Já para o Réveillon, o número de agentes vai subir para 2.624.</p>\n\n<p>“A gente destaca essa integração com as câmeras, o Centro de Operações [e Resiliência] o tempo inteiro conectado, passando informação para a operação da ponta. Uma operação absolutamente integrada, para garantir que o planejamento estabelecido seja efetivamente cumprido”, apontou Carnevale, durante a entrevista coletiva de apresentação do plano operacional.</p>\n\n<p>O secretário municipal de Ordem Pública, Marcus Belchior, pediu para quem não for curtir as festas em Copacabana que evite a região. Ele afirmou que as revistas que já vêm sendo feitas nas praias nos fins de semana serão intensificadas.</p>\n\n<p>“Somente o Rio de Janeiro consegue botar mais de 2 milhões de pessoas em um ambiente público, com muita segurança e muita coordenação. A gente precisa de todas as atitudes comportamentais do cidadão para facilitar todo esse processo”, disse. </p>\n\n<p><strong>Ele também destacou a importância de identificar as crianças. No ano passado, houve o registro de 35 desaparecimentos</strong>. Em um caso como esse, a recomendação é buscar a ajuda de agentes públicos.</p>\n\nFiscalização\n\n<p>A partir da sexta-feira (25), agentes públicos vão buscar e apreender objetos enterrados na areia para comercialização irregular.</p>\n\n<p>Haverá ainda a fiscalização de ambulantes e estacionamentos ilegais e de ocupações irregulares da área pública. </p>\n\n<p>“A fiscalização de ambulantes ilegais é um procedimento nosso que está sendo replicado. Todos os ambulantes que vão trabalhar neste evento estão cadastrados”, completou o secretário Marcus Belchior.</p>\n\nLimpeza\n\n<p>A limpeza nas operações do Réveillon vai mobilizar 6 mil garis. A coleta de reciclados vai continuar com a cooperação de 200 catadoras e catadores. A previsão é coletar 50 toneladas de resíduos em 12 pontos distribuídos pela praia.</p>\n\nSaúde\n\n<p>O atendimento médico será feito em quatro postos, com a utilização de 30 ambulâncias para o transporte de pacientes que precisarem de maiores cuidados.</p>\n\n<p>Haverá ainda vacinação em adultos com a vacina da gripe, difteria e tétano (dT), hepatites A e B, tríplice viral e febre amarela, além da realização de testes rápidos de HIV, sífilis, hepatites B e C e distribuição de preservativos, gel lubrificante e autotestes.</p>\n\nMulheres\n\n<p>As ações de proteção às mulheres incluem equipe de apoio especializada, com profissionais identificadas e preparadas para assegurar suporte imediato em casos de assédio.</p>\n\n<p>Haverá também a adesivação dos banheiros femininos com a campanha do Rio+Seguro para Mulheres. Por meio de um <em>QR code</em>, será possível acessar o site do <a href=\"https://mulher.rio/\" target=\"_blank\" rel=\"noopener nofollow\">Mulher.Rio</a>, que fornece orientação diante de situações de violência.</p>",
+   "imagem": "dados/imagens/rio-espera-receber-11-milhao-de-turistas-nas-proximas-duas-semanas.jpeg",
+   "autor": "Cristina Índio do Brasil - repórter da Agência Brasil",
+   "data_iso": "2026-12-22T18:47:00-03:00",
+   "editoria": "Economia",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/rio-espera-receber-11-milhao-de-turistas-nas-proximas-duas-semanas",
+   "tags": [
+    "Rio de Janeiro",
+    "turismo",
+    "Natal",
+    "Réveillon",
+    "Ano Novo",
+    "Prefeitura do rio de Janeiro"
+   ]
+  },
+  {
+   "id": "serao-4-anos-diferenciados-para-a-reforma-agraria-veja-como-foi-encontro-do-mst-com-lula",
+   "titulo": "‘Serão 4 anos diferenciados para a reforma agrária’: veja como foi encontro do MST com Lula",
+   "resumo": "Integrantes do Movimento dos Trabalhadores Rurais Sem Terra (MST) se reuniram nesta terça-feira (22) com o presidente Luiz Inácio Lula da Silva para discutir as pautas da reforma agrária. “Esses quatro anos serão diferenciados para o campo...",
+   "corpo_html": "Integrantes do Movimento dos Trabalhadores Rurais Sem Terra (MST) se reuniram nesta terça-feira (22) com o presidente Luiz Inácio Lula da Silva para discutir as pautas da reforma agrária. “Esses quatro anos serão diferenciados para o campo brasileiro e para a reforma agrária”, afirmou Gilmar Mauro, da Coordenação Nacional do MST, após a reunião que […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/22/serao-4-anos-diferenciados-para-a-reforma-agraria-veja-como-foi-encontro-do-mst-com-lula/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Luis Indriunas",
+   "data_iso": "2026-12-22T21:30:25+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/22/serao-4-anos-diferenciados-para-a-reforma-agraria-veja-como-foi-encontro-do-mst-com-lula/",
+   "tags": [
+    "assentamento de famílias rurais",
+    "assentamentos rurais",
+    "brasil de fato",
+    "compromisso com a reforma agrária",
+    "desapropriação",
+    "desapropriação de terras"
+   ]
+  },
+  {
+   "id": "pms-agridem-mulher-em-batalha-de-rima-e-tentam-prender-mc-ao-relatarem-flagrante-sem-prova",
+   "titulo": "PMs agridem mulher em batalha de rima e tentam prender MC ao relatarem flagrante sem provas",
+   "resumo": "Policiais militares tiveram negada uma tentativa de prender dois jovens que participariam de uma batalha de rima em Uberlândia, no interior de Minas Gerais, após um vídeo colocar em xeque a conduta dos agentes. Na filmagem, um dos PMs...",
+   "corpo_html": "Policiais militares tiveram negada uma tentativa de prender dois jovens que participariam de uma batalha de rima em Uberlândia, no interior de Minas Gerais, após um vídeo colocar em xeque a conduta dos agentes. Na filmagem, um dos PMs aparece agredindo a jovem presa na ocasião. O caso ocorreu no dia 8 de dezembro. Os […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/22/pms-agridem-mulher-em-batalha-de-rima-e-tentam-prender-mc-ao-relatarem-flagrante-sem-provas/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Paulo Batistella",
+   "data_iso": "2026-12-22T21:12:46+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/22/pms-agridem-mulher-em-batalha-de-rima-e-tentam-prender-mc-ao-relatarem-flagrante-sem-provas/",
+   "tags": [
+    "Segurança Pública"
+   ]
+  },
+  {
+   "id": "policiais-sao-denunciados-por-obstruir-cameras-na-operacao-contencao",
+   "titulo": "Policiais são denunciados por obstruir câmeras na Operação Contenção",
+   "resumo": "Quatro policiais militares do Batalhão de Operações Policiais Especiais (Bope) do Rio de Janeiro foram denunciados por impedirem as câmeras corporais de registrarem a incursão na área de mata do Complexo da Penha, durante a Operação...",
+   "corpo_html": "<p>Quatro policiais militares do Batalhão de Operações Policiais Especiais (Bope) do Rio de Janeiro foram denunciados por impedirem as câmeras corporais de registrarem a incursão na área de mata do Complexo da Penha, durante a Operação Contenção. <a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2025-10/moradores-retiram-cerca-de-60-corpos-em-area-de-mata-apos-operacao\" target=\"_blank\" rel=\"noopener nofollow\">Dezenas de corpos foram retirados do local por moradores no dia seguinte à ação</a>.</p>\n\n<p>O Ministério Público do Estado do Rio de Janeiro (MP-RJ) pediu que a Justiça torne os militares réus por desobediência a ordens superiores, por retirarem ou obstruírem deliberadamente as câmeras durante a operação, que foi realizada no dia 28 de outubro de 2025 e resultou na <a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-10/um-ano-depois-mortes-da-operacao-contencao-ainda-sao-investigadas\" target=\"_blank\" rel=\"noopener nofollow\">morte de 122 pessoas</a> ─ entre elas, cinco policiais. </p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/policiais-sao-denunciados-por-tortura-na-operacao-contencao-no-rj\" target=\"_blank\" rel=\"noopener nofollow\">Policiais são denunciados por tortura na Operação Contenção, no RJ.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-civil-e-gaeco-fazem-operacao-contra-pcc-em-sao-paulo\" target=\"_blank\" rel=\"noopener nofollow\">Polícia Civil e Gaeco fazem operação contra PCC em São Paulo.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/ouvidor-da-policia-cobra-acionamento-automatico-de-cameras-da-pm-de-sp\" target=\"_blank\" rel=\"noopener nofollow\">Ouvidor da Polícia cobra acionamento automático de câmeras da PM de SP.</a></li></ul>Segundo as investigações, o segundo-sargento Marcos Pontes Dutra removeu a câmera corporal da farda e a guardou em uma bolsa, onde ficou inclusive em períodos em que foi gravado o som de diversos disparos de arma de fogo. Depois, ao manusear novamente o equipamento, teria obstruído a lente e desligado o dispositivo.</p>\n\n<p>Já o segundo-sargento Michel Alves Cabral retirou a câmera corporal da farda e deixou o equipamento em uma árvore, impedindo o registro de sua atuação.</p>\n\n<p>O subtenente Jeferson Ferreira Braga, por sua vez, foi acusado de direcionar a câmera para baixo e, em seguida, guardá-la no interior de uma mochila, após serem ouvidos disparos de arma de fogo. As gravações posteriores passaram a apresentar imagens completamente escuras.</p>\n\n<p>No caso do cabo Daniel Andrelino Inacio, a lente da câmera foi obstruída com um tecido, impedindo a captação de imagens. De acordo com a investigação, o policial retirou momentaneamente o material que encobria o equipamento e, após limpar a lente, voltou a obstruí-la.</p>\n\n<p>A denúncia destaca que “as condutas dos quatro militares do Bope contrariam a Instrução Normativa nº 168, de 30 de setembro de 2022, da Polícia Militar, que regulamenta as obrigações relativas à utilização das câmeras operacionais portáteis, em cumprimento à Lei Estadual nº 9.298/202”.</p>\n\n<p>A <strong>Agência Brasil</strong> não conseguiu contato com as defesas dos policiais militares e está aberta a acrescentar suas manifestações.</p>\n\n<p>A Assessoria de Imprensa da Secretaria de Estado de Polícia Militar respondeu à reportagem que a Corregedoria Geral da Corporação tem colaborado sistematicamente com o Ministério Público e disponibilizado imagens de câmeras portáteis.</p>\n\n<p>A secretaria afirma que não compactua com qualquer desvio de conduta ou cometimento de crime por parte de seus integrantes, e que pune com o devido rigor os envolvidos quando constatados os fatos.</p>\n\nDenúncias em série\n\n<p>O Grupo de Atuação em Segurança Pública (Gaesp) já apresentou ao menos 16 denúncias relacionadas à atuação de agentes de segurança durante a Operação Contenção, considerada a mais letal da história do Rio de Janeiro.</p>\n\n<p>O grupo especializado denunciou 37 policiais militares por crimes como tortura, roubo, furto, peculato, violação de domicílio, constrangimento ilegal e recusa de obediência a ordens superiores, incluindo irregularidades no uso de câmeras corporais.</p>\n\n<p>Na segunda-feira (21), <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/policiais-sao-denunciados-por-tortura-na-operacao-contencao-no-rj\" target=\"_blank\" rel=\"noopener nofollow\">o MP-RJ pediu a condenação de cinco policiais militares do Batalhão de Choque por tortura contra um homem durante a operação</a>. Entre as condutas relatadas na denúncia, estão golpes com um bastão de madeira, pontapés, ameaças de morte e a colocação de um pano coberto de sangue sobre a cabeça da vítima, apesar de suas queixas de sufocamento.</p>\n\n<p>O órgão afirma ter realizado investigações independentes para esclarecer as circunstâncias das mortes na Operação Contenção e apurar eventuais responsabilidades criminais. O trabalho reúne mais de 4 mil horas de gravações de câmeras corporais, 122 laudos periciais médico-legais e 262 depoimentos de agentes públicos.</p>\n\n<p><em>*reportagem atualizada às 18h50 para acrescentar o posicionamento da Polícia Militar do Rio de Janeiro.</em></p>",
+   "imagem": "dados/imagens/policiais-sao-denunciados-por-obstruir-cameras-na-operacao-contencao.jpg",
+   "autor": "Douglas Corrêa - Repórter da Agência Brasil",
+   "data_iso": "2026-12-22T18:02:00-03:00",
+   "editoria": "Justiça",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/policiais-sao-denunciados-por-obstruir-cameras-na-operacao-contencao",
+   "tags": [
+    "Operação Contenção",
+    "câmeras corporais",
+    "Polícia Militar",
+    "Rio de Janeiro",
+    "Bope",
+    "Ministério Público"
+   ]
+  },
+  {
+   "id": "celina-envia-camara-projeto-para-executar-reestruturacao-do-brb",
+   "titulo": "Celina envia à Câmara projeto para executar reestruturação do BRB",
+   "resumo": "A governadora do Distrito Federal, Celina Leão, encaminhou à Câmara Legislativa do Distrito Federal (CLDF) um projeto de lei que estabelece mecanismos para executar o acordo firmado entre o Governo do DF e a União para enfrentar a crise...",
+   "corpo_html": "<p><strong>A governadora do Distrito Federal, Celina Leão, encaminhou à Câmara Legislativa do Distrito Federal (CLDF) um projeto de lei que estabelece mecanismos para executar o acordo firmado entre o Governo do DF e a União para enfrentar a crise financeira do Banco de Brasília (BRB). </strong>A proposta foi enviada em regime de urgência e deve ser votada pelos deputados distritais nesta quarta-feira (23).</p>\n\n<p>O acordo foi <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-homologa-acordo-para-salvar-o-brb-e-manter-banco-publico\" target=\"_blank\" rel=\"noopener nofollow\">homologado pelo ministro Luiz Fux</a>, do Supremo Tribunal Federal (STF), em 18 de dezembro. Entre as medidas previstas, está a criação de uma empresa pública não financeira, que ficará responsável por administrar e quitar obrigações atualmente mantidas pelo BRB, principalmente depósitos judiciais, depósitos administrativos e precatórios.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-abre-consulta-lote-da-malha-fina-do-imposto-de-renda\" target=\"_blank\" rel=\"noopener nofollow\">Receita abre consulta a lote da malha fina do Imposto de renda.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/sumula-do-stf-vai-barrar-pautas-bomba-em-todas-esferas\" target=\"_blank\" rel=\"noopener nofollow\">Súmula do STF vai barrar pautas-bomba em todas as esferas.</a></li></ul><strong>Na prática, a operação pretende retirar parte dessas obrigações e os ativos problemáticos relacionados ao Banco Master do balanço do BRB, criando uma estrutura separada para administrar os recursos e realizar os pagamentos.</strong></p>\n\nComo funcionará nova estatal\n\n<p>A empresa pública receberá dois grupos de ativos e obrigações:</p>\n\n<ul>\n\t<li>Obrigações do BRB: depósitos judiciais e administrativos, precatórios, requisições de pequeno valor (RPVs) e fianças vinculadas a contratos com tribunais.</li>\n\t<li>Ativos do Banco Master: carteiras e outros ativos originados de operações com o conglomerado Master, que serão transferidos pelo valor contábil bruto, sem desconto das provisões para possíveis perdas.</li>\n</ul>\n\n<p>A nova companhia poderá cobrar, renegociar, administrar e vender os ativos recebidos, inclusive em negociações com o responsável pela liquidação do conglomerado Master.</p>\n\n<p><strong>A estatal não poderá captar depósitos, conceder operações financeiras privativas de bancos ou atuar como instituição financeira. </strong>Sua existência será temporária, com encerramento previsto após a quitação das obrigações e a liquidação dos ativos.</p>\n\nDepósitos judiciais\n\n<p>Os valores pertencentes a processos judiciais não poderão ser reduzidos nem ter a destinação alterada por causa da transferência.</p>\n\n<p>Além disso, ordens de saque já expedidas pela Justiça continuarão válidas. Até que o dinheiro seja liberado, os saldos terão rendimento correspondente ao maior valor entre a remuneração da poupança e a prevista no respectivo processo judicial, conforme as regras do projeto.</p>\n\nOrigem dos recursos\n\n<p>O projeto prevê a criação de um Fundo de Reserva Extraordinário, que ficará responsável por garantir o pagamento das obrigações transferidas à estatal.</p>\n\n<p>O fundo será abastecido por diferentes fontes:</p>\n\n<ul>\n\t<li>Recursos obtidos com a cobrança, administração e venda dos ativos recebidos do BRB</li>\n\t<li>Pelo menos 25% da remuneração calculada pela taxa Selic sobre determinados depósitos judiciais</li>\n\t<li>70% dos novos depósitos judiciais do Tribunal de Justiça do Distrito Federal e Territórios (TJDFT) em processos nos quais o Distrito Federal seja parte, conforme as regras legais</li>\n\t<li>Parcelas disponíveis dos fundos de participação dos Estados (FPE) e dos Municípios (FPM) destinadas ao DF</li>\n\t<li>Aportes anuais do GDF equivalentes ao crescimento nominal do Fundo Constitucional do Distrito Federal (FCDF).</li>\n</ul>\n\n<p>O patrimônio da nova empresa também poderá incluir imóveis públicos e 50% dos dividendos obrigatórios distribuídos pelo BRB ao governo distrital.</p>\n\nEmpréstimo da Caixa\n\n<p><strong>Caso o fundo não tenha dinheiro suficiente para cumprir os pagamentos, o governo distrital poderá contratar uma operação de crédito com a Caixa Econômica Federal.</strong></p>\n\n<p>Como garantia, poderão ser utilizadas receitas do FPE e do FPM destinadas ao Distrito Federal. O projeto não estabelece um limite financeiro para essa operação.</p>\n\n<p>A contratação terá dispensa de análise prévia do Tesouro Nacional, conforme autorização do STF. A União, entretanto, não será garantidora nem assumirá a dívida.</p>\n\n<p>A proposta também prevê um comitê gestor com representantes do Conselho Nacional de Justiça (CNJ), da Caixa e do governo distrital. O grupo será responsável por acompanhar a execução do acordo e estabelecer as regras de funcionamento do fundo.</p>\n\nReestruturação do BRB\n\n<p>Em paralelo à tramitação do projeto, Celina Leão informou que adiou a reunião com os servidores do BRB, inicialmente prevista para quarta-feira (23). Segundo a governadora, o encontro ocorrerá após a conclusão do plano de compliance (regras de governança) e reestruturação pedido pelo presidente do banco, Nelson Antônio de Souza.</p>\n\n<p>O acordo busca preservar o BRB como instituição pública, enquanto estabelece mecanismos para enfrentar os impactos financeiros das operações envolvendo o Banco Master.</p>",
+   "imagem": "dados/imagens/celina-envia-camara-projeto-para-executar-reestruturacao-do-brb.jpg",
+   "autor": "Wellton Máximo - Repórter da Agência Brasil",
+   "data_iso": "2026-12-22T18:01:00-03:00",
+   "editoria": "Economia",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/celina-envia-camara-projeto-para-executar-reestruturacao-do-brb",
+   "tags": [
+    "BRB",
+    "Celina Leão",
+    "cldf"
+   ]
+  },
+  {
+   "id": "goias-registra-primeira-morte-por-mpox-26-casos-sao-investigados",
+   "titulo": "Goiás registra primeira morte por Mpox; 26 casos são investigados",
+   "resumo": "A Secretaria de Saúde de Goiás confirmou, nesta terça-feira (22), a primeira morte por Mpox no estado. Com isso, somam-se seis mortes em todo o país, com três no Rio de Janeiro e duas em São Paulo. Goiás tem 41 casos confirmados e 26 casos...",
+   "corpo_html": "<p>A Secretaria de Saúde de Goiás confirmou, nesta terça-feira (22), a primeira morte por Mpox no estado. Com isso, somam-se seis mortes em todo o país, com três no Rio de Janeiro e duas em São Paulo. <strong>Goiás tem 41 casos confirmados e 26 casos em investigação.</strong></p>\n\n<p>A Mpox é especialmente perigosa para pessoas imunossuprimidas, ou seja, com a imunidade mais baixa. Um exemplo são pacientes com HIV. <strong>O óbito registrado em Goiás foi, inclusive, com paciente portador do HIV.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-com-3379-casos-de--mpox-em-2026-brasil-reforca-importancia-vacinacao\" target=\"_blank\" rel=\"noopener nofollow\">Com 3.379 casos de Mpox, Brasil reforça importância da vacinação.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-distribui-2800-frascos-de-vacina-contra-virus-mpox\" target=\"_blank\" rel=\"noopener nofollow\">São Paulo distribui 2,8 mil frascos de vacina contra vírus Mpox.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-entrega-sp-3-mil-frascos-de-vacina-contra-mpox\" target=\"_blank\" rel=\"noopener nofollow\">Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox .</a></li></ul><strong>Dos casos encontrados em Goiás, 85% são de homens e, entre todos os casos, 50% se declaram heterossexuais. Além disso, 26% dos contaminados também são portadores do HIV.</strong></p>\n\nO que é a Mpox?\n\n<p>A <a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mpox-entenda-sintomas-transmissao-vacinacao-e-tratamento\" target=\"_blank\" rel=\"noopener nofollow\">Mpox</a> é uma doença infecciosa causada pelo vírus MPXV, da família da varíola.<strong> A transmissão ocorre pelo contato com a pessoa doente ou material infectado. A maioria dos casos é leve ou moderada, mas formas graves podem provocar óbitos.</strong></p>\n\n<p>Os mais característicos são erupções cutâneas com pus, que surgem de pequenas manchas vermelhas, febre, dor de cabeça, dor muscular, calafrios, fraqueza e aumento de linfonodos, popularmente conhecidos como ínguas.</p>\n\n<p>As lesões doem e podem coçar. Caso identifique uma delas na pele, evite manipular e procure um médico.</p>\n\n<p><strong>As partes do corpo mais afetadas são o rosto, as mãos, os pés, a boca e as regiões genital e anal.</strong></p>\n\n<p>A transmissão ocorre pelo contato prolongado com a pessoa ou material infectados. <strong>O contágio ocorre, principalmente, pelo contato com lesões na pele, com fluidos corporais e secreções respiratórias durante interações prolongadas e íntimas.</strong></p>\n\n<p>O infectado pode passar a Mpox desde o início dos sintomas até a cicatrização de todas as lesões, com a formação de uma nova camada de pele. Ao tratar uma pessoa doente, cuidadores devem usar máscaras, luvas e lavar sempre as mãos.</p>",
+   "imagem": "dados/imagens/goias-registra-primeira-morte-por-mpox-26-casos-sao-investigados.jpg",
+   "autor": "Marcelo Brandão - Repórter da Agência Brasil",
+   "data_iso": "2026-12-22T18:00:00-03:00",
+   "editoria": "Saúde",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/goias-registra-primeira-morte-por-mpox-26-casos-sao-investigados",
+   "tags": [
+    "mpox",
+    "Goiás",
+    "HIV",
+    "morte",
+    "casos registrados",
+    "heterossexuais"
+   ]
+  },
+  {
+   "id": "xadrez-no-senado-impasse-sobre-posse-de-quatro-senadores-pode-ajudar-a-reeleger-davi-alcol",
+   "titulo": "Xadrez no Senado: impasse sobre posse de quatro senadores pode ajudar a reeleger Davi Alcolumbre",
+   "resumo": "Quatro senadores eleitos em outubro enfrentam questionamentos judiciais que podem adiar ou impedir suas posses em 1º de fevereiro de 2027, data em que também ocorre a eleição para a presidência do Senado. Os processos envolvem Deltan...",
+   "corpo_html": "Quatro senadores eleitos em outubro enfrentam questionamentos judiciais que podem adiar ou impedir suas posses em 1º de fevereiro de 2027, data em que também ocorre a eleição para a presidência do Senado. Os processos envolvem Deltan Dallagnol (Novo-PR), Marcel van Hattem (Novo-RS), Lahesio Bonfim (Novo-MA) e Marina JHC (PSDB-AL). Essas ausências no início da […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/22/xadrez-no-senado-impasse-sobre-posse-de-quatro-senadores-pode-ajudar-a-reeleger-davi-alcolumbre/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-22T20:59:36+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/22/xadrez-no-senado-impasse-sobre-posse-de-quatro-senadores-pode-ajudar-a-reeleger-davi-alcolumbre/",
+   "tags": [
+    "albolumbre",
+    "bloco de oposição",
+    "davi alcolumbre",
+    "deltan dallagnol",
+    "Denúncia criminal",
+    "diplomação senador"
+   ]
+  },
+  {
+   "id": "mostra-com-80-obras-de-picasso-circula-pelo-pais-e-chega-ao-rio",
+   "titulo": "Mostra com 80 obras de Picasso circula pelo país e chega ao Rio",
+   "resumo": "Na manhã desta terça-feira (22), uma fila com dezenas de pessoas se formava do lado de fora da Galeria Vão, novo espaço cultural que fica no Centro de Ciências e Culturas do Sesc RJ, na região central do Rio de Janeiro. A espera do público...",
+   "corpo_html": "<p>Na manhã desta terça-feira (22), uma fila com dezenas de pessoas se formava do lado de fora da Galeria Vão, novo espaço cultural que fica no Centro de Ciências e Culturas do Sesc RJ, na região central do Rio de Janeiro.</p>\n\n<p>A espera do público era para acompanhar a inauguração da exposição gratuita <em>Picasso ─ A Construção de um Gênio</em>, organizada pelo Serviço Social do Comércio (Sesc) para receber visitantes na capital fluminense até 14 de fevereiro. <a href=\"https://www.ingresso.com/espetaculos/picasso-a-construcao-de-um-genio\" target=\"_blank\" rel=\"noopener nofollow\">Os ingressos são gratuitos, mas precisam ser retirados pela internet</a>. </p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/exposicao-fotografica-em-sao-luis-faz-homenagem-aos-imperios-africanos\" target=\"_blank\" rel=\"noopener nofollow\">Exposição fotográfica em São Luís faz homenagem aos impérios africanos.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/espetaculo-natalino-no-recife-ressalta-elementos-da-cultura-nordestina\" target=\"_blank\" rel=\"noopener nofollow\">Espetáculo natalino no Recife ressalta elementos da cultura nordestina.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/presente-de-natal-vencedores-do-jabuti-compartilham-dicas-de-livros\" target=\"_blank\" rel=\"noopener nofollow\">Presente de Natal: vencedores do Jabuti compartilham dicas de livros.</a></li></ul><strong>Na mostra, estão 120 obras originais sobre a trajetória do pintor e escultor Pablo Picasso (1881-1973), 80 delas produzidas pelo próprio espanhol</strong>, nascido na cidade de Málaga. O número foi definido como referência ao aniversário da instituição, que completa oito décadas em 2026.</p>\n\nLinguagem “abrasileirada”\n\n<p>O diretor-geral da exposição, Álvaro Moura, conta que, além de oferecer ao público obras inéditas, a mostra, que roda o país, apresenta uma forma de exibição que “chocou os europeus”, por ser feita com “linguagem abrasileirada”, caracterizada por estéticas diferentes e cores que provocam o imaginário brasileiro.</p>\n\n<blockquote>\n<p>“O modelo de exposições europeu, hoje, tem pouca cenografia, muita peça colocada em parede. Aqui, a gente preferiu fazer uma experiência diferente”, disse.</p>\n</blockquote><!-- scald=483655:cheio_8colunas -->\n            \n        \n    <!-- END scald=483655 -->\n Exposição <em>Picasso - A Construção de um Gênio</em>, na Galeria VÃO do Centro de Ciências e Culturas do SESC RJ. Foto: <strong>Fernando Frazão/Agência Brasil</strong><!--END copyright=483655-->\n\n<p>Ele descreve que <strong>a exposição é feita com muita cor e peças táteis, que reproduzem os originais presentes, além de uma narrativa mais contemporânea, “mais voltada para o público brasileiro”</strong>. Há também uma instalação que permite ao visitante se fotografar e ser exibido em um quadro pintado por uma representação virtual de Picasso.</p>\n\n<p>“É um jeito diferente de pensar exposição, de mostrar um DNA brasileiro, um DNA mais alegre, mais para cima. É fazer uma exposição com a cor do Brasil, com a cara do Brasil”, explicou à <strong>Agência Brasil</strong>.</p>\n\nMais de 115 mil visitantes\n\n<p>A mostra chegou ao Brasil em agosto e esteve primeiro em Vitória, antes de passar por Belo Horizonte e chegar ao Rio de Janeiro. Nas duas primeiras capitais, atraiu cerca de 115 mil visitantes. Nos próximos meses, seguirá para Brasília, Goiânia, Recife e Belém.</p><!-- scald=483624:cheio_8colunas -->\n            \n        \n    <!-- END scald=483624 -->\n<em>Exposição Picasso - A Construção de um Gênio</em>, na Galeria VÃO do Centro de Ciências e Culturas do SESC RJ. Foto: <strong>Fernando Frazão/Agência Brasil</strong><!--END copyright=483624-->\n\n<p>A data da inauguração foi perfeita para a estudante Beatriz Camargo de Souza, que se diz “fascinada pela arte”.</p>\n\n<p>Ela mora em Bom Jesus do Itabapoana, no noroeste fluminense, quase na divisa com o Espírito Santo, e comemorou o fato de a abertura coincidir com a passagem dela pelo Rio.</p>\n\n<p>“Foi muito bom. Ver isso tudo é uma coisa muito boa, saber que ainda tem muita gente que preserva e que aprecia esse tipo de arte”, disse à<strong> Agência Brasil</strong>.</p>\n\nFases da vida\n\n<p>A exposição tenta retratar as diversas fases da vida de Picasso, como o nascimento do cubismo, movimento que teve início na primeira década do Século 20 (1907), com a obra <em>Les Demoiselles d'Avignon</em>.</p>\n\n<p>O estilo rompeu com a ideia de que a arte deve copiar a natureza, mudando a forma como o mundo enxergava a pintura e a perspectiva tradicional.</p><!-- scald=483629:cheio_8colunas -->\n            \n        \n    <!-- END scald=483629 -->\n<em>Exposição Picasso - A Construção de um Gênio</em>, na Galeria VÃO do Centro de Ciências e Culturas do SESC RJ. Foto:  <strong>Fernando Frazão/Agência Brasil</strong><!--END copyright=483629-->\n\n<p>Álvaro Moura contextualiza que, até então, a história da arte consistia em reproduzir na tela o retrato o mais próximo possível da realidade da pessoa retratada.</p>\n\n<p>“Picasso rompe com esse padrão ao mostrar que a arte não precisava ser apenas uma reprodução fiel. Ele transforma a terceira dimensão em duas dimensões, pegando as multifaces e colocando-as em um plano bidimensional”, descreve.</p>\n\nObras reunidas\n\n<p><strong>Outra parte da atração é destinada aos <em>Saltimbancos</em>, um conjunto de 14 gravuras que mostram acrobatas, artistas itinerantes, mães e crianças.</strong></p>\n\n<p>De acordo com os organizadores, é raro toda a suíte dos <em>Saltimbancos</em> estar reunida em apenas uma exposição.</p>\n\n<p><strong>Outra coleção completa é <em>Tauromaquia</em>, formada por 26 gravuras que ilustram touradas</strong>. Picasso conta uma única tourada do começo ao fim, dos touros no pasto, passando pela entrada na arena e pelas etapas rituais, até a morte do touro pela espada.</p>\n\n<p>Um espaço da galeria é dedicado à fase em que Picasso levou a arte dele para as cerâmicas.</p>\n\n<p>“Aos 60 anos, ele se reinventa e vira ceramista”, diz o diretor-geral.</p><!-- scald=483639:cheio_8colunas -->\n            \n        \n    <!-- END scald=483639 -->\nExposição<em> Picasso - A Construção de um Gênio, na Galeria</em> VÃO do Centro de Ciências e Culturas do SESC RJ. Foto: <strong>Fernando Frazão/Agência Brasil</strong><!--END copyright=483639-->\n\n<p>Ao morrer, o pintor e escultor deixou cerca de 50 mil obras, entre pinturas, desenhos, gravuras, esculturas e cerâmicas.</p>\n\n<p><strong>O trabalho mais famoso, <em>Guernica</em>, não está na exposição, mas o registro do processo de criação da obra, sim.</strong></p>\n\n<p>A pintura, de 1937, retrata o bombardeio da cidade basca de Guernica, durante a Guerra Civil Espanhola, e é considerada um símbolo universal contra a violência e o sofrimento civil.</p>\n\nOutros artistas\n\n<p>Uma fotografia original da pintura, feita por Dora Maar (1907-1997), está exposta na Galeria Vão. A fotógrafa francesa foi uma das mulheres do pintor espanhol e tem outras obras na exposição.</p>\n\n<p>Outra artista que também tem parte do acervo no espaço é a pintora Françoise Gilot (1921-2023). A francesa também foi mulher de Picasso.</p><!-- scald=483654:cheio_8colunas -->\n            \n        \n    <!-- END scald=483654 -->\n<em>Exposição Picasso - A Construção de um Gênio</em>, na Galeria VÃO do Centro de Ciências e Culturas do SESC RJ. Foto: <strong>Fernando Frazão/Agência Brasil</strong><!--END copyright=483654-->\n\n<p>Uma das salas apresenta fotografias de momentos da vida pessoal de Picasso, feitas pelo fotojornalista húngaro Robert Capa (1913-1954). Uma delas é a icônica imagem de Pablo e Françoise em uma praia.</p>\n\n<p>Um dos fundadores da agência Magnum, o fotógrafo de guerra é apontado como um dos responsáveis pela popularização de Picasso.</p>\n\n<p>“Hoje, é a rede social que faz o artista virar um ícone. No mundo de 50, 60 anos atrás, o que fazia o artista virar um ícone eram as grandes revistas da época, a <em>Time</em>, a <em>Life</em>, a <em>People</em>. O mundo descobre o Picasso através das lentes de Robert Capa, em um verão na Riviera Francesa”, conta Moura.</p>\n\nCultura e reflexão\n\n<p>O analista de artes visuais da Gerência de Cultura do Sesc RJ, Felipe Capello, aponta que investir em uma “exposição desse porte” para oferecê-la de forma gratuita é “uma forma de reafirmar o compromisso da instituição com as suas bases a partir da cultura”.</p>\n\n<p>Em uma mensagem aos visitantes, o curador da coleção, Luca Baroni, faz uma reflexão sobre como seria a relação de Picasso, um artista que morreu há mais de 50 anos, com a inteligência artificial (IA).</p>\n\n<p>Ele escreve que, em 1964, ao falar sobre os novos cérebros mecânicos ou máquinas de calcular, Picasso afirmou: \"Mas eles são inúteis. Só podem lhe dar respostas”.</p><!-- scald=483652:cheio_8colunas -->\n            \n        \n    <!-- END scald=483652 -->\n<!--copyright=483652-->Exposição <em>Picasso - A Construção de um Gênio</em>, por Fernando Frazão/Agência Brasil<!--END copyright=483652-->\n\n<p>Para o curador, agora, na era da IA, a provocação do artista adquire nova relevância.</p>\n\n<p>“As respostas, por si só, não são suficientes. Também precisamos saber fazer perguntas. É justamente isso que a arte de Picasso continua a fazer: transformar nossa percepção da realidade e nos convidar a imaginá-la de outra maneira”, pontua.</p>",
+   "imagem": "dados/imagens/mostra-com-80-obras-de-picasso-circula-pelo-pais-e-chega-ao-rio.jpg",
+   "autor": "Bruno de Freitas Moura ─ Repórter da Agência Brasil",
+   "data_iso": "2026-12-22T17:47:00-03:00",
+   "editoria": "Cultura",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/mostra-com-80-obras-de-picasso-circula-pelo-pais-e-chega-ao-rio",
+   "tags": [
+    "Pablo Picasso",
+    "Sesc",
+    "exposição",
+    "Rio de Janeiro"
+   ]
+  },
+  {
+   "id": "interesse-proprio-politico-e-corrupcao-max-telesca-traca-panorama-sobre-a-crise-no-judicia",
+   "titulo": "‘Interesse próprio, político e corrupção’: Max Telesca traça panorama sobre a crise no Judiciário",
+   "resumo": "Ao fazer um balanço sobre a atuação do Poder Judiciário brasileiro e, em especial, do Supremo Tribunal Federal (STF), a discussão central passará por uma crise de credibilidade enfrentada pelos ministros da Corte. Essa é a opinião do...",
+   "corpo_html": "Ao fazer um balanço sobre a atuação do Poder Judiciário brasileiro e, em especial, do Supremo Tribunal Federal (STF), a discussão central passará por uma crise de credibilidade enfrentada pelos ministros da Corte. Essa é a opinião do advogado especialista em tribunais superiores Max Telesca, para quem o desgaste atual não é acidental, mas resultado […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/22/interesse-proprio-politico-e-corrupcao-max-telesca-traca-panorama-sobre-a-crise-no-judiciario/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Ana Rosa Carrara",
+   "data_iso": "2026-12-22T20:28:35+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/22/interesse-proprio-politico-e-corrupcao-max-telesca-traca-panorama-sobre-a-crise-no-judiciario/",
+   "tags": [
+    "lula",
+    "stf",
+    "Suprema Corte"
+   ]
+  },
+  {
+   "id": "fla-e-palmeiras-abrem-2027-com-decisao-da-supercopa-rei-em-brasilia",
+   "titulo": "Fla e Palmeiras abrem 2027 com decisão da Supercopa Rei em Brasília",
+   "resumo": "Flamengo e Palmeiras disputarão a Supercopa Rei, o primeiro título de 2027, em 24 de janeiro (um domingo), no Estádio Mané Garricha, em Brasília (DF). O anúncio foi feito nesta terça-feira (22) pela CBF. A decisão em jogo único colocará...",
+   "corpo_html": "<p>Flamengo e Palmeiras disputarão a Supercopa Rei, o primeiro título de 2027, em 24 de janeiro (um domingo), no Estádio Mané Garricha, em Brasília (DF). O anúncio foi feito nesta terça-feira (22) pela CBF. A decisão em jogo único colocará frente a frente os rubro-negros, campeões brasileiros, e os alviverdes, vencedores da Copa do Brasil. A partida terá início às 16h (horário de Brasília).  </p>\n\n<p>Será a terceira vez que os clubes decidirão o torneio na capital do país. Em 2021, os cariocas faturam o título, com vitória nas penalidades, após empate (2 a 2) nos 90 minutos. Dois anos depois, foram os paulistas que levantaram o troféu ao garantirem o placar de 4 a 3.</p>\n\n<blockquote>\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-11/flamengo-empata-com-palmeiras-e-e-campeao-brasileiro-de-2026\" target=\"_blank\" rel=\"noopener nofollow\">Flamengo empata com Palmeiras e é campeão brasileiro de 2026.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/palmeiras-derrota-gremio-e-fatura-pentacampeonato-na-copa-do-brasil\" target=\"_blank\" rel=\"noopener nofollow\">Palmeiras derrota Grêmio e fatura pentacampeonato na Copa do Brasil.</a></li></ul>Brasília será, mais uma vez, o palco do encontro entre os vencedores das principais competições do futebol brasileiro. No dia 24 de janeiro de 2027, às 16h, Flamengo e Palmeiras se enfrentam pela Supercopa Rei, em jogo único, na Arena Elo Mané Garrincha. https://t.co/iQcanTZdl5 https://t.co/9Jz7YHYDfD</p>\n— brasil (@CBF_Futebol) <a href=\"https://x.com/CBF_Futebol/status/2135420618778563000?ref_src=twsrc%5Etfw\" target=\"_blank\" rel=\"noopener nofollow\">December 22, 2026</a></blockquote>\n\n<p>Pelo segundo ano consecutivo o Flamengo decide a Supercopa Rei no Mané Garrincha – no início deste ano, o <a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-02/corinthians-vence-flamengo-e-e-bicampeao-da-supercopa-rei\" target=\"_blank\" rel=\"noopener nofollow\"><strong>Rubro-negro deixou escapar o título ao perder para o Corinthians. </strong></a>Já o Palmeiras retornará ao estádio cerca de um mês após ter se sagrado pentacampeão da Copa do Brasil, ao derrotar o Grêmio por 2 a 1.</p>",
+   "imagem": "dados/imagens/fla-e-palmeiras-abrem-2027-com-decisao-da-supercopa-rei-em-brasilia.jpg",
+   "autor": "Agência Brasil",
+   "data_iso": "2026-12-22T17:25:00-03:00",
+   "editoria": "Esporte",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/fla-e-palmeiras-abrem-2027-com-decisao-da-supercopa-rei-em-brasilia",
+   "tags": [
+    "Esportes",
+    "Supercopa Rei",
+    "Estádio Mané Garrincha",
+    "Título",
+    "Flamengo",
+    "Palmeiras"
+   ]
+  },
+  {
+   "id": "com-349degc-sao-paulo-tem-recorde-de-calor-do-ano-nesta-terca-feira",
+   "titulo": "Com 34,9°C, São Paulo tem recorde de calor do ano nesta terça-feira",
+   "resumo": "A temperatura na cidade de São Paulo chegou a 34,9°C nesta terça-feira (22) e é recorde de calor neste ano de 2026. A marca foi registrada no Mirante de Santana, estação meteorológica do Instituto Nacional de Meteorologia (Inmet), às 15h....",
+   "corpo_html": "<p><strong>A temperatura na cidade de São Paulo chegou a 34,9°C nesta terça-feira (22) e é recorde de calor neste ano de 2026. </strong>A marca foi registrada no Mirante de Santana, estação meteorológica do Instituto Nacional de Meteorologia (Inmet), às 15h.</p>\n\n<p>O índice máximo anterior era de 34,6°C, aferido no dia 10 de janeiro.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/semana-de-natal-tera-grande-volume-de-chuva-no-sul-e-seca-no-nordeste\" target=\"_blank\" rel=\"noopener nofollow\">Semana de Natal terá grande volume de chuva no Sul e seca no Nordeste.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-de-sao-paulo-alerta-para-temporais-em-partes-do-estado\" target=\"_blank\" rel=\"noopener nofollow\">Defesa Civil de São Paulo alerta para temporais em partes do estado.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/lei-da-mata-atlantica-completa-20-anos-com-floresta-em-recuperacao\" target=\"_blank\" rel=\"noopener nofollow\">Lei da Mata Atlântica completa 20 anos com floresta em recuperação.</a></li></ul><strong>O calor foi seguido de chuva forte que atingiu todas as regiões da cidade</strong>.</p>\n\n<p>Com a chuva forte e ventania, segundo a Enel São Paulo, às 16h50 havia 201 mil clientes sem energia, sendo mais de 63 mil na capital paulista e o restante na região metropolitana.</p>\n\n<p>Algumas regiões da cidade, como a zona leste, já registram alagamentos.</p>",
+   "imagem": "dados/imagens/com-349degc-sao-paulo-tem-recorde-de-calor-do-ano-nesta-terca-feira.jpg",
+   "autor": "Agência Brasil",
+   "data_iso": "2026-12-22T17:21:00-03:00",
+   "editoria": "Meio Ambiente",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/com-349degc-sao-paulo-tem-recorde-de-calor-do-ano-nesta-terca-feira",
+   "tags": [
+    "calor",
+    "São Paulo",
+    "meteorologia"
+   ]
+  },
+  {
+   "id": "anvisa-proibe-venda-de-incensos-cosmeticos-e-produto-medico",
+   "titulo": "Anvisa proíbe venda de incensos, cosméticos e produto médico",
+   "resumo": "A Agência Nacional de Vigilância Sanitária (Anvisa) determinou, nesta terça-feira (22), a proibição de produtos como incensos, cosméticos e dispositivo médico. Ausência de regularização e fórmulas diferentes das aprovadas são alguns dos...",
+   "corpo_html": "<p>A Agência Nacional de Vigilância Sanitária (Anvisa) determinou, nesta terça-feira (22), a proibição de produtos como incensos, cosméticos e dispositivo médico. Ausência de regularização e fórmulas diferentes das aprovadas são alguns dos problemas.</p>\n\n<p><strong>O órgão determinou a apreensão dos seguintes produtos: Incenso HXJ Chen, Incenso Aromatizador de Ambiente HXJ Chen e Aromatizador de Ambiente Repelente de Mosquito HXJ Chen.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-proibe-venda-de-produto-antimofo-sem-registro-sanitario\" target=\"_blank\" rel=\"noopener nofollow\">Anvisa proíbe venda de produto antimofo, sem registro sanitário.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-proibe-importacao-de-insumos-para-canetas-emagrecedoras\" target=\"_blank\" rel=\"noopener nofollow\">Anvisa proíbe importação de insumos para canetas emagrecedoras.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-suspende-suplementos-e-proibe-venda-de-coxinha-contaminada\" target=\"_blank\" rel=\"noopener nofollow\">Anvisa suspende suplementos e proíbe venda de coxinha contaminada.</a></li></ul>Segundo a agência, os produtos importados não têm regularização e são comercializados por empresa sem autorização de funcionamento para importação. A medida proíbe a importação, a venda e a divulgação dos itens.</p>\n\n<p>Ainda nesta data foi publicada medida de recolhimento do dispositivo médico Beta-Pro Inject, cujos lotes tenham sido fabricados a partir de 13/11/2026. O produto é da empresa  Procell Indústria Comércio Importação e Exportação de Biomateriais e Produtos Biotecnológicos Ltda.  </p>\n\n<p>De acordo com a Anvisa, inspeção sanitária realizada no fabricante comprovou a fabricação em <strong>desacordo com a RDC nº 665/2022,</strong> que estabelece boas práticas para a fabricação de produtos médicos. Também ficam suspensos a comercialização, a distribuição, a fabricação, a propaganda e o uso desses lotes do produto.</p>\n\n<p>A agência também proibiu a comercialização, a distribuição, a fabricação e a propaganda, bem como o uso, de <strong>alguns cosméticos da empresa Henlau Quimica Ltda</strong>, que eram fabricados com fórmula diferente da autorizada. A medida vale apenas para os lotes fabricados até 17/04/2026 dos produtos abaixo:</p>\n\n<p>  - Repelente gel baby amorável;</p>\n\n<p> - Sunlau fps 30 loção de proteção solar uva/uvb com vitamina e;</p>\n\n<p> -  Protetor solar fps 30 wurth;</p>\n\n<p> - Sunlau spray repelente deet;</p>\n\n<p> - Needs repelente de insetos com icaridina spray kids</p>\n\n<p> - Needs repelente de insetos com icaridina gel kids</p>",
+   "imagem": "dados/imagens/anvisa-proibe-venda-de-incensos-cosmeticos-e-produto-medico.jpg",
+   "autor": "Agência Brasil",
+   "data_iso": "2026-12-22T17:16:00-03:00",
+   "editoria": "Saúde",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-proibe-venda-de-incensos-cosmeticos-e-produto-medico",
+   "tags": [
+    "Anvisa",
+    "incensos",
+    "Cosméticos",
+    "produto médico",
+    "ausência de regularização",
+    "produtos médicos"
+   ]
+  },
+  {
+   "id": "base-em-daxing-mostra-como-a-china-leva-robos-e-economia-digital-ao-brasil-e-a-america-lat",
+   "titulo": "Base em Daxing mostra como a China leva robôs e economia digital ao Brasil e à América Latina",
+   "resumo": "Robôs quadrúpedes que entram em áreas de difícil acesso, acompanham bombeiros em operações reais e inspecionam instalações elétricas. Equipamentos de limpeza que automatizam tarefas cotidianas. Durante uma visita à Base de Inovação e...",
+   "corpo_html": "Robôs quadrúpedes que entram em áreas de difícil acesso, acompanham bombeiros em operações reais e inspecionam instalações elétricas. Equipamentos de limpeza que automatizam tarefas cotidianas. Durante uma visita à Base de Inovação e Serviços para a Internacionalização de Empresas da Economia Digital, no distrito de Daxing, em Pequim, foi possível conhecer essas tecnologias e conversar […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/22/base-em-daxing-mostra-como-a-china-leva-robos-e-economia-digital-ao-brasil-e-a-america-latina/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Bruno Falci",
+   "data_iso": "2026-12-22T20:00:21+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/22/base-em-daxing-mostra-como-a-china-leva-robos-e-economia-digital-ao-brasil-e-a-america-latina/",
+   "tags": [
+    "Internacional",
+    "adaptação de tecnologia",
+    "américa latina",
+    "americalatina",
+    "Assistência Técnica",
+    "automação"
+   ]
+  },
+  {
+   "id": "brasileira-se-torna-primeira-mestra-surdocega-da-america-latina",
+   "titulo": "Brasileira se torna primeira mestra surdocega da América Latina",
+   "resumo": "O ano era 1992, a cidade era Itabuna, no sul da Bahia. Grávida de seis meses, Sandra Farias deu à luz duas meninas, Janinne e Jéssica. Em decorrência da prematuridade do parto, Janinne ficou surdocega. Em busca de profissionais que...",
+   "corpo_html": "<p>O ano era 1992, a cidade era Itabuna, no sul da Bahia. Grávida de seis meses, Sandra Farias deu à luz duas meninas, Janinne e Jéssica. Em decorrência da prematuridade do parto, Janinne ficou surdocega.</p>\n\n<p>Em busca de profissionais que ajudassem no desenvolvimento da criança, a família se mudou para Salvador. Essa mudança selou o destino de toda a família.</p>\n\n<p><strong>Trinta e quatro anos depois, Janinne Pires Farias se tornaria a primeira pessoa surdocega congênita total da América Latina a obter o título de mestra. </strong></p>\n\n<p>A defesa de sua dissertação ocorreu em 14 de dezembro, na Universidade Federal do Oeste da Bahia (Ufob), em Barreiras.</p>\n\n<p>Antes, ela já havia se formado em pedagogia pela Universidade do Estado da Bahia, em Salvador, sendo a primeira estudante surdocega congênita total a ingressar e se formar em uma universidade pública no Brasil.</p>\n\n<p>O tema de sua dissertação de mestrado foi inteiramente inspirado em sua vida: <em>Narrativas Autobiográficas de Uma Pessoa Surdocega</em>.</p>\n\n<p>O trabalho foi aprovado com nota máxima por uma banca formada por professores da instituição, professoras da Universidade Estadual de Campinas (Unicamp) e da Universidade de São Paulo (USP).</p>\n\n<p>“A Janinne mostra que é possível a inclusão, desde que as barreiras sejam eliminadas, desde que as oportunidades sejam dadas. Desde que haja uma crença de que a pessoa com deficiência não é aquele corpo que ela mostra. Ela é muito mais que isso. Ela é uma pessoa como qualquer outra que pode ser o que quiser na vida”, diz a mãe de Janinne, Sandra Farias.</p>\n\nFamília, educação e pesquisa\n\n<p>A excelência na educação tornou-se um padrão na família. A irmã, Jéssica, foi a primeira doutora formada pelo Programa Multicêntrico de Pós-graduação em Bioquímica e Biologia Molecular da Ufob.</p>\n\n<p>Em 2023, Jéssica recebeu o prêmio de melhor tese do ano do Programa Multicêntrico em Bioquímica e Biologia Molecular, coordenado pela Sociedade Brasileira de Bioquímica e Biologia Molecular (SBBq).</p>\n\n<p>As gêmeas têm um irmão, Jackson. No ano que vem, ele começa o mestrado em patologia investigativa, também na Ufob.</p>\n\n<p>Já Sandra, a matriarca, não se mudou para a capital apenas para dar um futuro melhor à Janinne e aos outros filhos. Hoje, ela é professora de Libras do Instituto Federal da Bahia (IFBA).</p>\n\n<p><em>*com informações da Ufob</em></p>",
+   "imagem": "dados/imagens/brasileira-se-torna-primeira-mestra-surdocega-da-america-latina.jpg",
+   "autor": "Marcelo Brandão – repórter da Agência Brasil",
+   "data_iso": "2026-12-22T16:54:00-03:00",
+   "editoria": "Educação",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/brasileira-se-torna-primeira-mestra-surdocega-da-america-latina",
+   "tags": [
+    "Janinne Pires Farias",
+    "Ufob",
+    "pessoa surdocega"
+   ]
+  },
+  {
+   "id": "nao-e-muito-grande-para-voce-lua-bernardo-quebra-estereotipos-no-contrabaixo-e-celebra-alb",
+   "titulo": "‘Não é muito grande para você?’: Lua Bernardo quebra estereótipos no contrabaixo e celebra álbum de estreia",
+   "resumo": "A cantora, compositora e contrabaixista Lua Bernardo realizou em 2026 o sonho de uma longa caminhada: seu primeiro álbum, “boia e ilumina”, foi lançado de forma independente, com nove canções inéditas. Em entrevista ao programa Conversa...",
+   "corpo_html": "A cantora, compositora e contrabaixista Lua Bernardo realizou em 2026 o sonho de uma longa caminhada: seu primeiro álbum, “boia e ilumina”, foi lançado de forma independente, com nove canções inéditas. Em entrevista ao programa Conversa Bem Viver, da Rádio Brasil de Fato, ela narra como superou desafios para bancar seu trabalho. “É muito difícil […]\n<p><a href=\"https://www.brasildefato.com.br/podcast/bem-viver/2026/12/22/nao-e-muito-grande-para-voce-lua-bernardo-quebra-estereotipos-no-contrabaixo-e-celebra-album-de-estreia/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Conversa Bem Viver",
+   "data_iso": "2026-12-22T19:41:24+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/podcast/bem-viver/2026/12/22/nao-e-muito-grande-para-voce-lua-bernardo-quebra-estereotipos-no-contrabaixo-e-celebra-album-de-estreia/",
+   "tags": [
+    "álbum de estreia",
+    "artista independente",
+    "boia e ilumina",
+    "cantora",
+    "carreira artística",
+    "compositora"
+   ]
+  },
+  {
+   "id": "temporais-no-rs-tem-rajadas-de-ate-130-kmh-e-deixam-mais-de-300-casas-destelhadas",
+   "titulo": "Temporais no RS têm rajadas de até 130 km/h e deixam mais de 300 casas destelhadas",
+   "resumo": "Uma sequência de temporais acompanhados de fortes vendavais provocou estragos em diferentes regiões do Rio Grande do Sul na madrugada e na manhã desta terça-feira (22). Em Alegrete, na Fronteira Oeste, mais de 300 residências foram...",
+   "corpo_html": "Uma sequência de temporais acompanhados de fortes vendavais provocou estragos em diferentes regiões do Rio Grande do Sul na madrugada e na manhã desta terça-feira (22). Em Alegrete, na Fronteira Oeste, mais de 300 residências foram destelhadas, enquanto em Jóia, no Noroeste do estado, as rajadas de vento chegaram a 130 km/h, segundo a MetSul […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/22/temporais-no-rs-tem-rajadas-de-ate-130-kmh-e-deixam-mais-de-300-casas-destelhadas/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-22T19:24:38+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/22/temporais-no-rs-tem-rajadas-de-ate-130-kmh-e-deixam-mais-de-300-casas-destelhadas/",
+   "tags": [
+    "Geral",
+    "alagamentos no RS",
+    "alerta de tempestades",
+    "alerta meteorológico RS",
+    "calor no verão RS",
+    "chuva em Quaraí"
+   ]
+  },
+  {
+   "id": "gadi-eisenkot-viaja-aos-eua-para-primeira-reuniao-com-trump-principal-questao-sera-o-ira",
+   "titulo": "Gadi Eisenkot viaja aos EUA para primeira reunião com Trump: ‘Principal questão será o Irã’",
+   "resumo": "O novo premiê israelense, Gadi Eisenkot, disse nesta segunda-feira (21) que o Irã estará no centro das discussões durante seu primeiro encontro com o presidente dos Estados Unidos, Donald Trump, programado para esta terça-feira (22). O...",
+   "corpo_html": "O novo premiê israelense, Gadi Eisenkot, disse nesta segunda-feira (21) que o Irã estará no centro das discussões durante seu primeiro encontro com o presidente dos Estados Unidos, Donald Trump, programado para esta terça-feira (22). O objetivo de Eisenkot nesta reunião é apresentar-se aos EUA como um aliado confiável e disposto ao diálogo, após o […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/22/gadi-eisenkot-viaja-aos-eua-para-primeira-reuniao-com-trump-principal-questao-sera-o-ira/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Opera Mundi",
+   "data_iso": "2026-12-22T19:24:30+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/22/gadi-eisenkot-viaja-aos-eua-para-primeira-reuniao-com-trump-principal-questao-sera-o-ira/",
+   "tags": [
+    "Internacional",
+    "aliança israelense-estadunidense",
+    "aproximação entre Israel e Marrocos",
+    "armas nucleares",
+    "benjamin netanyahu",
+    "campanhas de bombardeio"
+   ]
+  },
   {
    "id": "invasao-de-cuba-e-possivel-mas-custo-politico-para-os-eua-seria-muito-alto-aponta-especial",
    "titulo": "Invasão de Cuba é possível, mas custo político para os EUA seria muito alto, aponta especialista",
@@ -144,26 +556,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "frei-sergio-gorgen-da-nome-ao-primeiro-assentamento-federal-da-reforma-agraria-em-bage-rs",
-   "titulo": "Frei Sérgio Görgen dá nome ao primeiro assentamento federal da reforma agrária em Bagé (RS)",
-   "resumo": "O legado de Frei Sérgio Antônio Görgen, religioso franciscano e liderança histórica da luta pela terra, será homenageado com a criação do primeiro assentamento federal da reforma agrária em Bagé, na região da Campanha do Rio Grande do Sul....",
-   "corpo_html": "O legado de Frei Sérgio Antônio Görgen, religioso franciscano e liderança histórica da luta pela terra, será homenageado com a criação do primeiro assentamento federal da reforma agrária em Bagé, na região da Campanha do Rio Grande do Sul. Batizado de Assentamento Frei Sérgio, o projeto tem 204,9 hectares e capacidade para receber 12 famílias […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/22/frei-sergio-gorgen-da-nome-ao-primeiro-assentamento-federal-da-reforma-agraria-em-bage-rs/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-22T15:52:12+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/22/frei-sergio-gorgen-da-nome-ao-primeiro-assentamento-federal-da-reforma-agraria-em-bage-rs/",
-   "tags": [
-    "Reforma Agrária",
-    "agricultura familiar",
-    "agricultura familiar no rs",
-    "assentamento federal",
-    "Assentamento Frei Sérgio",
-    "assentamentos federais"
-   ]
-  },
-  {
    "id": "ministro-defende-frente-ampla-com-lealdade-lula-no-congresso",
    "titulo": "Ministro defende frente ampla com lealdade a Lula no Congresso",
    "resumo": "O ministro das Relações Institucionais, José Guimarães, defendeu nesta terça-feira (22) a manutenção de um governo de frente ampla no próximo mandato do presidente Luiz Inácio Lula da Silva. Ele afirmou que os partidos que irão integrar a...",
@@ -195,7 +587,7 @@ window.GM_DADOS = {
    "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/semana-de-natal-tera-grande-volume-de-chuva-no-sul-e-seca-no-nordeste",
    "tags": [
     "meteorologia",
-    "Previsão do Tempo",
+    "previsão do tempo",
     "Inmet",
     "verão"
    ]
@@ -272,46 +664,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "governo-fiscaliza-fim-da-escala-6x1-veja-como-denunciar-empresa-que-nao-cumpre-a-regra",
-   "titulo": "Governo fiscaliza fim da escala 6×1; veja como denunciar empresa que não cumpre a regra",
-   "resumo": "O Ministério do Trabalho e Emprego (MTE) vai fiscalizar o cumprimento do fim da escala 6×1 nas empresas. Nos primeiros 90 dias, os auditores fiscais vão adotar o critério da dupla visita. A primeira é de orientação e dá à empresa um prazo...",
-   "corpo_html": "O Ministério do Trabalho e Emprego (MTE) vai fiscalizar o cumprimento do fim da escala 6×1 nas empresas. Nos primeiros 90 dias, os auditores fiscais vão adotar o critério da dupla visita. A primeira é de orientação e dá à empresa um prazo para se ajustar. Se a empresa não adotar a escala 5×2 e […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/22/governo-fiscaliza-fim-da-escala-6x1-veja-como-denunciar-empresa-que-nao-cumpre-a-regra/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-22T14:20:50+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/22/governo-fiscaliza-fim-da-escala-6x1-veja-como-denunciar-empresa-que-nao-cumpre-a-regra/",
-   "tags": [
-    "Direitos",
-    "CNPJ da empresa",
-    "controle da jornada",
-    "denúncia anônima",
-    "denúncia de empresa",
-    "denúncia no Fala.BR"
-   ]
-  },
-  {
-   "id": "feiras-ecologicas-da-redencao-em-porto-alegre-funcionarao-em-quatro-datas-no-fim-de-ano",
-   "titulo": "Feiras ecológicas da Redenção, em Porto Alegre, funcionarão em quatro datas no fim de ano",
-   "resumo": "As feiras ecológicas da Redenção, em Porto Alegre, terão quatro datas de funcionamento durante as semanas de Natal e Ano-Novo. Nos dias 24, 26 e 31 de dezembro e 2 de janeiro, o público poderá adquirir alimentos orgânicos diretamente dos...",
-   "corpo_html": "As feiras ecológicas da Redenção, em Porto Alegre, terão quatro datas de funcionamento durante as semanas de Natal e Ano-Novo. Nos dias 24, 26 e 31 de dezembro e 2 de janeiro, o público poderá adquirir alimentos orgânicos diretamente dos produtores rurais, no horário habitual, das 7h às 13h. Realizadas aos sábados na avenida José […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/22/feiras-ecologicas-da-redencao-em-porto-alegre-funcionarao-em-quatro-datas-no-fim-de-ano/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-22T13:55:08+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/22/feiras-ecologicas-da-redencao-em-porto-alegre-funcionarao-em-quatro-datas-no-fim-de-ano/",
-   "tags": [
-    "Agroecologia",
-    "agricultura familiar",
-    "agroecologia",
-    "alimentos orgânicos",
-    "ano novo",
-    "compras sustentáveis"
-   ]
-  },
-  {
    "id": "andre-mendonca-suspende-julgamento-de-decisoes-monocraticas",
    "titulo": "André Mendonça suspende julgamento de decisões monocráticas",
    "resumo": "O ministro do Supremo Tribunal Federal (STF), André Mendonça, solicitou prazo maior, por meio de pedido de vista, para votar sobre os limites das decisões monocráticas, que permitem aos juízes tomar decisões individuais contrárias às...",
@@ -324,28 +676,8 @@ window.GM_DADOS = {
    "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/andre-mendonca-suspende-julgamento-de-decisoes-monocraticas",
    "tags": [
     "André Mendonça",
-    "suspensão de julgamento",
+    "stf",
     "decisões monocráticas"
-   ]
-  },
-  {
-   "id": "rafael-fonteles-pt-do-piaui-lidera-aprovacao-entre-governadores-em-pesquisa-quaest-com-77",
-   "titulo": "Rafael Fonteles (PT), do Piauí, lidera aprovação entre governadores em pesquisa Quaest com 77%",
-   "resumo": "Governador reeleito do Piauí e cotado para o Ministério da Educação, Rafael Fonteles (PT) lidera o ranking nacional de aprovação entre os chefes dos executivos estaduais, com 77% de aprovação e 9% de desaprovação. Os dados são da pesquisa...",
-   "corpo_html": "Governador reeleito do Piauí e cotado para o Ministério da Educação, Rafael Fonteles (PT) lidera o ranking nacional de aprovação entre os chefes dos executivos estaduais, com 77% de aprovação e 9% de desaprovação. Os dados são da pesquisa Quaest divulgada nesta terça-feira (22). De acordo com o levantamento, a aprovação supera a desaprovação em […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/22/rafael-fonteles-pt-do-piaui-lidera-aprovacao-entre-governadores-em-pesquisa-quaest-com-77/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-22T13:12:00+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/22/rafael-fonteles-pt-do-piaui-lidera-aprovacao-entre-governadores-em-pesquisa-quaest-com-77/",
-   "tags": [
-    "aprovação de governadores",
-    "governador",
-    "governador com 77% de aprovação",
-    "governador com baixa aprovação",
-    "governador com maior aprovação",
-    "governador com menor aprovação"
    ]
   },
   {
@@ -382,26 +714,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "mendonca-pede-vista-e-trava-julgamento-sobre-guerra-de-liminares-no-stf-apos-gilmar-e-fux-",
-   "titulo": "Mendonça pede vista e trava julgamento sobre ‘guerra de liminares’ no STF após Gilmar e Fux trocarem farpas",
-   "resumo": "O ministro André Mendonça, do Supremo Tribunal Federal (STF), pediu vista no fim da noite de segunda-feira (21) e suspendeu o julgamento que discute se um integrante da Corte pode, sozinho, cassar ou suspender decisões de colegas. Até o...",
-   "corpo_html": "O ministro André Mendonça, do Supremo Tribunal Federal (STF), pediu vista no fim da noite de segunda-feira (21) e suspendeu o julgamento que discute se um integrante da Corte pode, sozinho, cassar ou suspender decisões de colegas. Até o pedido, o placar estava em um a um. O decano Gilmar Mendes, autor da proposta, votou […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/22/mendonca-pede-vista-e-trava-julgamento-sobre-guerra-de-liminares-no-stf-apos-gilmar-e-fux-trocarem-farpas/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-22T12:11:34+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/22/mendonca-pede-vista-e-trava-julgamento-sobre-guerra-de-liminares-no-stf-apos-gilmar-e-fux-trocarem-farpas/",
-   "tags": [
-    "andré mendonça",
-    "Dallagnol senador",
-    "deltan dallagnol",
-    "diplomação",
-    "fachin",
-    "gilmar mendes"
-   ]
-  },
-  {
    "id": "policia-civil-e-gaeco-fazem-operacao-contra-pcc-em-sao-paulo",
    "titulo": "Polícia Civil e Gaeco fazem operação contra PCC em São Paulo",
    "resumo": "A Polícia Civil, por meio do Departamento Estadual de Investigações Criminais (Deic) e o Ministério Público de São Paulo, por meio do Grupo de Atuação Especial de Combate ao Crime Organizado (Gaeco), fazem, na manhã desta terça-feira (22),...",
@@ -420,6 +732,19 @@ window.GM_DADOS = {
     "PCC",
     "Crime Organizado"
    ]
+  },
+  {
+   "id": "1855230",
+   "titulo": "Crianças ucranianas passam seu quinto Natal fugindo da guerra",
+   "resumo": "Unicef alerta para aumento de 79% nas vítimas infantis; menores estão passando boa parte da infância em abrigos e escolas subterrâneas; alertas de ataque aéreo afetaram em média dezenas horas de aprendizado em toda a Ucrânia em apenas um...",
+   "corpo_html": "Unicef alerta para aumento de 79% nas vítimas infantis; menores estão passando boa parte da infância em abrigos e escolas subterrâneas; alertas de ataque aéreo afetaram em média dezenas horas de aprendizado em toda a Ucrânia em apenas um trimestre.",
+   "imagem": "dados/imagens/1855230.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-22T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855230",
+   "tags": []
   },
   {
    "id": "1855221",
@@ -459,26 +784,6 @@ window.GM_DADOS = {
    "fonte": "ONU News",
    "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855225",
    "tags": []
-  },
-  {
-   "id": "pf-mira-escritorio-de-flavio-bolsonaro-e-willer-tomaz-em-operacao-sobre-lavagem-de-dinheir",
-   "titulo": "PF mira escritório de Flávio Bolsonaro e Willer Tomaz em operação sobre lavagem de dinheiro com bets",
-   "resumo": "A Polícia Federal (PF) fez buscas, nesta terça-feira (22), no escritório de advocacia do senador Flávio Bolsonaro (PL), em Brasília (DF), durante a Operação Aposta Fugaz. A ação investiga um esquema suspeito de esconder dinheiro de origem...",
-   "corpo_html": "A Polícia Federal (PF) fez buscas, nesta terça-feira (22), no escritório de advocacia do senador Flávio Bolsonaro (PL), em Brasília (DF), durante a Operação Aposta Fugaz. A ação investiga um esquema suspeito de esconder dinheiro de origem ilegal por meio de empresas, contas de terceiros, instituições de pagamento e plataformas de apostas esportivas, as chamadas […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/22/pf-mira-escritorio-de-flavio-bolsonaro-e-willer-tomaz-em-operacao-sobre-lavagem-de-dinheiro-com-bets/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-22T11:42:53+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/22/pf-mira-escritorio-de-flavio-bolsonaro-e-willer-tomaz-em-operacao-sobre-lavagem-de-dinheiro-com-bets/",
-   "tags": [
-    "ações de busca e apreensão",
-    "Alcazar Holdings",
-    "apostas esportivas",
-    "autoridades brasileiras",
-    "autorização de funcionamento",
-    "banco master"
-   ]
   },
   {
    "id": "bancos-terao-horarios-especiais-de-funcionamento-no-fim-do-ano",
@@ -530,26 +835,6 @@ window.GM_DADOS = {
     "Segurança Pública",
     "Programa",
     "Rio de Janeiro"
-   ]
-  },
-  {
-   "id": "candidato-a-reeleicao-na-camara-hugo-motta-vira-alvo-de-inquerito-no-stf-por-relacao-com-v",
-   "titulo": "Candidato à reeleição na Câmara, Hugo Motta vira alvo de inquérito no STF por relação com Vorcaro",
-   "resumo": "O presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), que tenta se reeleger para o comando da Casa em fevereiro de 2027, passou a ser investigado no Supremo Tribunal Federal (STF) por suas relações com Daniel Vorcaro, ex-dono...",
-   "corpo_html": "O presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), que tenta se reeleger para o comando da Casa em fevereiro de 2027, passou a ser investigado no Supremo Tribunal Federal (STF) por suas relações com Daniel Vorcaro, ex-dono do Banco Master. Na última sexta-feira (18), o ministro André Mendonça, relator do caso no STF, autorizou […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/22/candidato-a-reeleicao-na-camara-hugo-motta-vira-alvo-de-inquerito-no-stf-por-relacao-com-vorcaro/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-22T11:01:29+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/22/candidato-a-reeleicao-na-camara-hugo-motta-vira-alvo-de-inquerito-no-stf-por-relacao-com-vorcaro/",
-   "tags": [
-    "2027",
-    "banco master",
-    "brasil",
-    "Brasildefato",
-    "ciro nogueira",
-    "conduta ética"
    ]
   },
   {
@@ -609,26 +894,6 @@ window.GM_DADOS = {
     "Restituição",
     "Lote Residual",
     "Fisco"
-   ]
-  },
-  {
-   "id": "por-que-corte-de-juros-e-revisao-da-meta-de-inflacao-sao-prioritarias-para-economia-brasil",
-   "titulo": "Por que corte de juros e revisão da meta de inflação são prioritárias para economia brasileira em 2027",
-   "resumo": "A economia brasileira foi alvo de intensa disputa no ano de 2026. Tanto de diretrizes políticas quanto de narrativas, com a imprensa comercial e o mercado pregando intensamente contra a “gastança” e o “descontrole das contas públicas”....",
-   "corpo_html": "A economia brasileira foi alvo de intensa disputa no ano de 2026. Tanto de diretrizes políticas quanto de narrativas, com a imprensa comercial e o mercado pregando intensamente contra a “gastança” e o “descontrole das contas públicas”. Apesar de bons resultados no início do ano e da inflação ter se mantido próxima ao teto da […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/22/por-que-corte-de-juros-e-revisao-da-meta-de-inflacao-sao-prioritarias-para-economia-brasileira-em-2027/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Rodrigo Gomes",
-   "data_iso": "2026-12-22T09:00:00+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/22/por-que-corte-de-juros-e-revisao-da-meta-de-inflacao-sao-prioritarias-para-economia-brasileira-em-2027/",
-   "tags": [
-    "Economia",
-    "ajuste fiscal",
-    "ajuste no teto de gastos",
-    "balança comercial",
-    "banco central",
-    "climate inflation"
    ]
   },
   {
@@ -901,8 +1166,8 @@ window.GM_DADOS = {
    "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-aponta-reducao-de-oleo-no-litoral-de-tres-estados-do-nordeste",
    "tags": [
-    "óleo",
-    "vazamento de óleo",
+    "Óleo",
+    "Vazamento de Óleo",
     "Nordeste",
     "paraiba",
     "Pernambuco",
@@ -1224,25 +1489,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "comeca-hoje-julgamento-sobre-decisoes-monocraticas-no-stf",
-   "titulo": "Começa hoje julgamento sobre decisões monocráticas no STF",
-   "resumo": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, convocou para esta segunda-feira (21) o início da sessão virtual extraordinária do plenário que vai analisar questão de ordem apresentada pelo ministro Gilmar Mendes...",
-   "corpo_html": "<p><strong>O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, convocou para esta segunda-feira (21) o início da sessão virtual extraordinária do plenário que vai analisar questão de ordem apresentada pelo ministro Gilmar Mendes sobre os limites das decisões monocráticas no âmbito da Corte.</strong></p>\n\n<p>O julgamento terá início às 12h desta segunda-feira (21/12) e término às 12h de 8 janeiro de 2027.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-condena-ex-assessor-de-moraes-11-anos-de-prisao\" target=\"_blank\" rel=\"noopener nofollow\">STF condena ex-assessor de Moraes a 11 anos de prisão.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dosimetria-ja-reduziu-penas-de-107-condenados-por-atos-golpistas\" target=\"_blank\" rel=\"noopener nofollow\">Dosimetria já reduziu penas de 107 condenados por atos golpistas.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-concede-prisao-domiciliar-humanitaria-rodrigo-bacellar\" target=\"_blank\" rel=\"noopener nofollow\">Moraes concede prisão domiciliar humanitária a Rodrigo Bacellar.</a></li></ul><strong>A decisão acolhe pedido do ministro decano da Corte, Gilmar Mendes, que apresentou questão de ordem para definir os limites de atuação dos ministros da Corte. O objetivo é evitar que os magistrados suspendam ou modifiquem, individualmente, decisões de outros ministros.</strong></p>\n\n<p>O pedido de Gilmar Mendes ocorreu depois de sequência de decisões sobre a diplomação do ex-procurador e senador eleito pelo Paraná Deltan Dallagnol (Novo).</p>\n\n<p><strong>No documento, o ministro argumenta que a interferência de um magistrado em decisões de outro não deveria ser permitida e defende que divergências devem ser resolvidas pelo colegiado, ou seja, pelas turmas ou pelo plenário.</strong>  </p>\n\n<p>A questão de ordem envolve três pontos: a possibilidade de um ministro do STF suspender ou cassar, por decisão monocrática, decisão individual de outro integrante da Corte; a definição do órgão competente para analisar o referendo ou eventual recurso contra decisão dessa natureza; e a abrangência da norma regimental que determina a submissão de medidas cautelares a referendo do colegiado.</p>\n\n<p><strong>No despacho, o presidente destacou que as questões apresentadas pelo ministro Gilmar Mendes ultrapassam os interesses do caso concreto e dizem respeito à própria organização do exercício da jurisdição no Supremo.</strong></p>\n\n<p>Fachin ressaltou que a convocação da sessão extraordinária tem como objetivo evitar uma intervenção monocrática da Presidência e para deixar ao plenário a decisão final sobre a matéria.</p>\n\n<blockquote>\n<p>“Ao convocar a sessão extraordinária, a Presidência procura não adotar solução jurisdicional individual para a controvérsia instaurada. Ao revés, intenta exercer sua atribuição convocatória precisamente para evitar intervenção monocrática e submeter ao colegiado a deliberação sobre as questões suscitadas, reservando ao Tribunal Pleno a palavra final acerca da matéria”, escreveu Fachin.</p>\n</blockquote>\n\n<p>O ministro ressaltou ainda que o acolhimento do pedido de convocação não implica adesão às premissas, aos fundamentos ou às conclusões, inclusive quanto ao cabimento, à extensão e ao mérito das proposições formuladas por Gilmar Mendes.</p>\n\n<p><strong>Ao justificar a convocação durante o recesso forense, Fachin mencionou ainda a persistência do quadro de instabilidade jurídica e a ausência, até o momento, de um desfecho conclusivo no Tribunal Superior Eleitoral (TSE) do caso envolvendo Dallagnol.</strong></p>\n\n<p>O ministro argumentou ainda que a medida não implica avaliação sobre o acerto ou desacerto das decisões judiciais já proferidas, tampouco interferência nas competências constitucionais e legais da Justiça Eleitoral.</p>",
-   "imagem": "dados/imagens/comeca-hoje-julgamento-sobre-decisoes-monocraticas-no-stf.jpg",
-   "autor": "Luciano Nascimento - Repórter da Agência Brasil",
-   "data_iso": "2026-12-21T11:07:00-03:00",
-   "editoria": "Justiça",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/comeca-hoje-julgamento-sobre-decisoes-monocraticas-no-stf",
-   "tags": [
-    "Julgamento",
-    "decisões monocráticas",
-    "stf",
-    "Edson Fachin",
-    "Gilmar Mendes"
-   ]
-  },
-  {
    "id": "mercado-aumenta-expectativa-de-inflacao-em-2027-mas-reduz-de-juros",
    "titulo": "Mercado aumenta expectativa de inflação em 2027 e reduz a de juros",
    "resumo": "O mercado financeiro aumentou as projeções para a inflação e o dólar ao fim de 2027 e reduziu as estimativas de crescimento da economia e da taxa básica de juros. As previsões estão no penúltimo boletim Focus de 2026, divulgado nesta...",
@@ -1298,24 +1544,6 @@ window.GM_DADOS = {
     "outubro",
     "estudantes",
     "ensino médio"
-   ]
-  },
-  {
-   "id": "entenda-o-solsticio-de-verao-fenomeno-que-marca-o-inicio-da-estacao",
-   "titulo": "Entenda o solstício de verão, fenômeno que marca o início da estação",
-   "resumo": "Este ano, o verão no Hemisfério Sul começa às 17h50 (horário de Brasília) desta segunda-feira (21). Por definição astronômica, o início da estação ocorre exatamente no instante do solstício de verão. O fenômeno traz uma curiosidade: é o...",
-   "corpo_html": "<p>Este ano, o verão no Hemisfério Sul começa às 17h50 (horário de Brasília) desta segunda-feira (21). Por definição astronômica, o início da estação ocorre exatamente no instante do solstício de verão.</p>\n\n<p>O fenômeno traz uma curiosidade: é o dia do ano com maior duração do período de luz solar no Hemisfério Sul e, evidentemente, a noite mais curta. Além disso, quanto mais longe da Linha do Equador, maior a duração do período de sol.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/verao-sob-o-efeito-do-el-nino-tera-calor-excessivo-e-chuvas-extremas\" target=\"_blank\" rel=\"noopener nofollow\">Verão sob efeito do El Niño terá calor excessivo e chuvas extremas.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/sp-tera-verao-mais-quente-e-chuvoso-que-media-historica\" target=\"_blank\" rel=\"noopener nofollow\">SP terá verão mais quente e chuvoso que a média histórica.</a></li></ul>A <strong>Agência Brasil</strong> conversou com a astrônoma Josina Nascimento, do Observatório Nacional, para explicar por que o fenômeno ocorre.</p>\n\n<p>A especialista da instituição, ligada ao Ministério da Ciência, Tecnologia e Inovação, explica que os solstícios e os equinócios são quatro pontos específicos na órbita da Terra.</p>\n\n<p>É preciso entender que o Equador celeste é uma linha imaginária projetada no céu que corresponde à Linha do Equador da Terra, que divide o planeta em dois hemisférios, o Norte e o Sul.</p>\n\n<p>Para visualizar mentalmente, é preciso imaginar que a Terra está no centro de tudo. O Equador terrestre se prolonga verticalmente, em direção ao céu, formando o Equador celeste.</p>\n\n<blockquote>\n<p>“Em seu movimento anual, chamado de eclíptica [trajetória aparente do Sol no céu], o Sol cruza o Equador celeste duas vezes no ano. Esses pontos exatos são chamados de equinócios. Quando o Sol está em seu ponto mais distante do Equador celeste, o que também acontece duas vezes no ano, ocorrem os solstícios.”</p>\n</blockquote>\n\nRelação entre inclinação e temperatura\n\n<p>Josina descreve que a Terra gira em torno do Sol e tem inclinação de 23,5° em seu eixo de rotação, ou seja, uma inclinação em relação à perpendicular ao plano de órbita.</p>\n\n<p>“É essa inclinação do eixo da Terra que faz com que a incidência dos raios solares seja diferente ao longo do ano. O dia em que o Hemisfério Sul está mais voltado para o sol é o dia do solstício de verão”, explica</p>\n\n<p>Segundo a meteorologista, no outono e na primavera, os raios incidem de forma praticamente igual na Terra inteira. Quanto mais longe uma localidade fica do Equador terrestre, maior é a diferença sentida entre as estações do ano.</p>\n\n<p>No Hemisfério Sul, o solstício de verão ocorre em dezembro. No Norte, em junho.</p>\n\n<p>Já os equinócios são quando os raios solares incidem perpendicularmente sobre a Linha do Equador. O equinócio de março marca o início do outono no Hemisfério Sul e da primavera no Hemisfério Norte.</p>\n\n<p>O equinócio de setembro indica o começo da primavera no Hemisfério Sul e do outono no Hemisfério Norte.</p>\n\nDias e noites\n\n<p>A partir do solstício, momento em que o hemisfério fica mais exposto à luz solar, ele vai passando a ter dias cada vez mais curtos e noites mais longas, até que, nos equinócios, haja duração mais ou menos igual entre dia e noite.<br>\n<br>\nA astrônoma explica também que a incidência do sol mais diretamente sobre um hemisfério no verão é a explicação para temperaturas mais altas na estação.<br>\n<br>\nO início do verão, acrescenta, é uma data determinada astronomicamente.</p>\n\n<!-- scald=483211:cheio_8colunas -->\n            \n        \n    <!-- END scald=483211 -->\n<strong>Arte/EBC</strong><!--END copyright=483211-->\n\n<blockquote>\n<p>“Posso dizer daqui a 10 anos, 100 anos, 200 anos, exatamente quando vai ser o solstício de verão, porque isso só depende da posição da Terra e do sol. A gente tem como calcular isso com muita antecedência”, afirma.</p>\n</blockquote>",
-   "imagem": "dados/imagens/entenda-o-solsticio-de-verao-fenomeno-que-marca-o-inicio-da-estacao.jpg",
-   "autor": "Bruno de Freitas Moura - Repórter da Agência Brasil",
-   "data_iso": "2026-12-21T09:07:00-03:00",
-   "editoria": "Meio Ambiente",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/entenda-o-solsticio-de-verao-fenomeno-que-marca-o-inicio-da-estacao",
-   "tags": [
-    "verão",
-    "chegada",
-    "solstício",
-    "Entenda"
    ]
   },
   {
@@ -1384,24 +1612,6 @@ window.GM_DADOS = {
    "tags": []
   },
   {
-   "id": "verao-sob-o-efeito-do-el-nino-tera-calor-excessivo-e-chuvas-extremas",
-   "titulo": "Verão sob efeito do El Niño terá calor excessivo e chuvas extremas",
-   "resumo": "A mudança da primavera para a estação mais quente do ano, o verão, é marcada pelo solstício, caracterizado pela maior proximidade do planeta em relação ao Sol, com dias mais longos, quentes e maiores volumes de chuva. Nesta temporada, que...",
-   "corpo_html": "<p>A mudança da primavera para a estação mais quente do ano, o verão, é marcada pelo solstício, caracterizado pela maior proximidade do planeta em relação ao Sol, com dias mais longos, quentes e maiores volumes de chuva.</p>\n\n<p><strong>Nesta temporada, que vai até o dia 20 de março de 2027, a atuação de um Super El Niño deve intensificar o calor no centro-norte do país e as chuvas no centro-sul.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/sp-tera-verao-mais-quente-e-chuvoso-que-media-historica\" target=\"_blank\" rel=\"noopener nofollow\">SP terá verão mais quente e chuvoso que a média histórica.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/sao-paulo-tem-mais-de-21-mil-pessoas-desalojadas-pelas-chuvas\" target=\"_blank\" rel=\"noopener nofollow\">São Paulo tem mais de 2,1 mil pessoas desalojadas pelas chuvas.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/estudo-ve-impactos-do-el-nino-em-sistemas-eletricos-da-america-latina\" target=\"_blank\" rel=\"noopener nofollow\">Estudo vê impactos do El Niño em sistemas elétricos da América Latina.</a></li></ul>O fenômeno se caracteriza pelo aquecimento das águas superficiais do Oceano Pacífico e provoca alteração na circulação atmosférica, tornando os volumes de chuva irregulares.</p>\n\n<p><strong>Segundo Melquizedek Duarte, do Instututo Nacional de Meteorologia (Inmet), apesar o El Niño começar a entrar em declínio em janeiro de 2027, os efeitos devem ser sentidos até maio de 2027.</strong></p>\n\n<blockquote>\n<p>“A gente deve ter temperaturas bem acima da média, especialmente nas regiões Norte e Nordeste, onde podem ficar entre 1,5°C até 2°C acima. As temperaturas elevadas também serão sentidas no Centro-Oeste e Sudeste”, diz.</p>\n</blockquote>\n\n<p><strong>De acordo com Duarte, nas regiões Norte e Nordeste, haverá menos chuvas do que normalmente ocorrem durante o verão, o que é uma característico de anos em que o El Niño atua.</strong></p>\n\n<p>“O fenômeno causa diminuição das precipitações nas regiões Norte e Nordeste - o modelo já indica isso - e chuva um pouco mais elevada nas regiões Sul, Centro-Oeste e Sudeste, com condição para irregularidades, especialmente em São Paulo, no Rio de Janeiro e Espírito Santo”.</p>\n\n<p>O meteorologista Humberto Barbosa, professor da Universidade Federal de Alagoas e coordenador do Laboratório de Análise e Processamento de Imagens de Satélites, explica que, nesta época do ano, o normal seria esperar grandes chuvas, principalmente no extremo norte da Amazônia. Porém, duas forças estão influenciando diretamente um cenário de maior seca no Norte do país.</p>\n\n<blockquote>\n<p>“Além do El Niño, há um aquecimento também no Atlântico Norte. São duas circulações atmosféricas operando juntas: a de Walker, ligada ao El Niño, e a de Hadley, ligada ao Atlântico Norte. Elas estão convergindo exatamente sobre o extremo norte da Amazônia e formando uma barreira dupla que esquenta o ar, aumenta a demanda evaporativa e deixa a região ainda mais seca\", explica Humberto.</p>\n</blockquote>\n\nInício da estação\n\n<p><strong>Na primeira semana de verão, entre 21 e 26 de dezembro, as condições devem permanecer semelhantes à previsão do fim de semana, com aviso de grande perigo para onda de calor no interior do Nordeste e no leste da Região Norte.</strong></p>\n\n<blockquote>\n<p>“A gente vai continuar observando dias quentes, com pouca chuva, especialmente na região central do Brasil, entre a Região Nordeste e uma parte do Centro-Oeste, pegando o oeste da Bahia e o leste do Tocantins, onde as temperaturas devem estar mais altas”, diz Duarte.</p>\n</blockquote>\n\n<p><strong>No oeste da Região Norte ainda deve chover, especialmente no Amazonas e no Acre.</strong> No Sul, os volumes de chuva exigem atenção, especialmente nos estados do Rio Grande do Sul e de Santa Catarina, mas o Paraná também deve receber volume aumentado de precipitação, diz o meteorologista.</p>\n\n<p>“O Sul e o Sudeste são as regiões um pouco mais críticas do ponto de vista de volume de precipitação”, conclui Duarte.</p>\n\n<p><em>*Colaborou Rafael Cardoso, do Rio de Janeiro </em></p>",
-   "imagem": "dados/imagens/verao-sob-o-efeito-do-el-nino-tera-calor-excessivo-e-chuvas-extremas.jpg",
-   "autor": "Fabíola Sinimbú - Repórter da Agência Brasil*",
-   "data_iso": "2026-12-21T08:02:00-03:00",
-   "editoria": "Meio Ambiente",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/verao-sob-o-efeito-do-el-nino-tera-calor-excessivo-e-chuvas-extremas",
-   "tags": [
-    "verão",
-    "El Niño",
-    "calor",
-    "chuvas"
-   ]
-  },
-  {
    "id": "pocas-de-garimpo-contaminadas-por-cianeto-ameacam-indigenas-na-amazonia",
    "titulo": "Poças de garimpo contaminadas por cianeto ameaçam indígenas na Amazônia",
    "resumo": "Altamente letal para seres humanos e animais, o cianeto utilizado na mineração ilegal de ouro na Amazônia desponta como um novo desafio na Terra Indígena (TI) Raposa Serra do Sol, em Roraima. O território tem sido invadido por garimpeiros...",
@@ -1419,24 +1629,6 @@ window.GM_DADOS = {
     "meio ambiente",
     "povos indígenas",
     "saúde"
-   ]
-  },
-  {
-   "id": "sp-tera-verao-mais-quente-e-chuvoso-que-media-historica",
-   "titulo": "SP terá verão mais quente e chuvoso que a média histórica",
-   "resumo": "O verão 2026/2027, que começa nesta segunda-feira (21) em todo o hemisfério sul, trará para São Paulo uma estação mais quente e com chuvas intensas do que a média histórica do estado. A previsão foi divulgada na noite desse domingo (20)...",
-   "corpo_html": "<p>O verão 2026/2027, que começa nesta segunda-feira (21) em todo o hemisfério sul, trará para São Paulo uma estação mais quente e com chuvas intensas do que a média histórica do estado. A previsão foi divulgada na noite desse domingo (20) pela Defesa Civil Estadual.</p>\n\n<p><strong>De acordo com o órgão, o El Niño, fenômeno climatológico cíclico provocado pelo aquecimento mais intenso das águas da parte oriental do Oceano Pacífico, poderá contribuir para temperaturas elevadas e episódios de chuva intensa em diferentes regiões do estado, nos próximos três meses</strong>.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mudancas-do-clima-casa-civil-estuda-auxilio-para-agricultura-familiar\" target=\"_blank\" rel=\"noopener nofollow\">Mudanças do Clima: Casa Civil estuda auxílio para agricultura familiar.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/china-reforcara-alertas-para-clima-extremo-em-2027\" target=\"_blank\" rel=\"noopener nofollow\">China reforçará alertas para clima extremo em 2027.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/estudo-ve-impactos-do-el-nino-em-sistemas-eletricos-da-america-latina\" target=\"_blank\" rel=\"noopener nofollow\">Estudo vê impactos do El Niño em sistemas elétricos da América Latina.</a></li></ul>Em relação à temperatura, são esperados períodos prolongados de calor intenso, noites mais abafadas e eventuais ondas de calor, especialmente no interior paulista, de acordo com a Defesa Civil.</p>\n\n<p><strong>A perspectiva é de haver pancadas de chuva de moderada a forte intensidade, devido a uma combinação do aquecimento da superfície com a elevada disponibilidade de umidade na atmosfera.</strong> Essas tempestades poderão vir acompanhadas de descargas elétricas, rajadas intensas de vento e eventual queda de granizo.</p>\n\n<p><strong>Também é esperada a formação de corredores de umidade associados à Zona de Convergência do Atlântico Sul (ZCAS), sistema meteorológico formado por um corredor de nuvens que corta o Brasil, desde o sul da região amazônica até o Oceano Atlântico</strong>, como resultado do comportamento dos ventos em altos e baixos níveis da atmosfera, com a formação de uma frente fria, de um centro de baixa pressão ou de uma área alongada de baixa pressão em superfície.</p>\n\n<p>A ZCAS pode permanecer sobre determinadas regiões por vários dias, favorecendo a continuidade das precipitações e a ocorrência de acumulados elevados, segundo a Defesa Civil.</p>\n\nRiscos\n\n<p><strong>A Defesa Civil alerta que a sucessão de episódios de chuva pode reduzir a capacidade de infiltração do solo, aumentando riscos de deslizamentos, elevação dos níveis de rios e córregos, alagamentos, enxurradas e inundações</strong>.</p>\n\n<p>Um monitoramento contínuo das condições meteorológicas e hidrológicas será feito pela Defesa Civil, por meio de radares, imagens de satélite, estações de monitoramento e modelos de previsão do tempo. A orientação é que a população acompanhe os boletins e alertas oficiais da Defesa Civil, adote medidas preventivas e evite áreas de risco durante os temporais.</p>",
-   "imagem": "dados/imagens/sp-tera-verao-mais-quente-e-chuvoso-que-media-historica.jpg",
-   "autor": "Agência Brasil",
-   "data_iso": "2026-12-21T07:22:00-03:00",
-   "editoria": "Meio Ambiente",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/sp-tera-verao-mais-quente-e-chuvoso-que-media-historica",
-   "tags": [
-    "meteorologia",
-    "previsão do tempo",
-    "São Paulo",
-    "Defesa Civil"
    ]
   },
   {
@@ -1623,7 +1815,7 @@ window.GM_DADOS = {
    "id": "presente-de-natal-vencedores-do-jabuti-compartilham-dicas-de-livros",
    "titulo": "Presente de Natal: vencedores do Jabuti compartilham dicas de livros",
    "resumo": "Com a chegada das festas de fim de ano, os livros ganham espaço entre as opções de presentes para o Natal e para confraternizações de amigo secreto. Com tantos títulos nas prateleiras e nas livrarias online, é difícil saber por onde...",
-   "corpo_html": "<p>Com a chegada das festas de fim de ano, os livros ganham espaço entre as opções de presentes para o Natal e para confraternizações de amigo secreto. Com tantos títulos nas prateleiras e nas livrarias online, é difícil saber por onde começar e acertar na escolha para cada perfil de leitor.</p>\n\n<p>Para ajudar nessa seleção, a <strong>Agência Brasil </strong>convidou autores brasileiros vencedores do Prêmio Jabuti 2026 para abrir suas estantes e compartilhar suas indicações de leituras.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/mec-livros-libera-retrospectiva-para-usuario-rever-leituras-do-ano\" target=\"_blank\" rel=\"noopener nofollow\">MEC Livros libera retrospectiva para usuário rever leituras do ano.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/encontro-no-rio-debate-futuro-da-literatura-indigena-no-brasil\" target=\"_blank\" rel=\"noopener nofollow\">Encontro no Rio debate futuro da literatura indígena no Brasil.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-10/ruy-castro-vence-premio-principal-do-jabuti-pela-2a-vez-consecutiva\" target=\"_blank\" rel=\"noopener nofollow\">Ruy Castro vence prêmio principal do Jabuti pela 2ª vez consecutiva.</a></li></ul>Se você está à procura de um presente ou quer iniciar uma nova leitura, descubra abaixo os motivos que levaram consagrados autores a sugerir essas obras como preferidas. </p>\n\nRuy Castro\n\n<!-- scald=342120:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=342120 -->\nO escritor Ruy Castro na abertura da exposição Rádio Sociedade: 100 anos de rádio no Brasil, na Casa da Ciência da UFRJ. Foto: <strong>Fernando Frazão/Arquivo Agência Brasil</strong><!--END copyright=342120-->\n\n<p>Ganhador na categoria livro do ano com a obra <em>Trincheira tropical: a Segunda Guerra Mundial no Rio </em>(Companhia das Letras), <a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-10/ruy-castro-vence-premio-principal-do-jabuti-pela-2a-vez-consecutiva\" target=\"_blank\" rel=\"noopener nofollow\">Ruy Castro</a> indica duas biografias: <em>Lacerda - Coração de tempestade Vol. 1</em> (1914-1955), de Mário Magalhães; e <em>Brizola Vol. 1 - Lobisomem contra o império</em>, de Karla Monteiro.</p>\n\n<p>“A vida de Lacerda e Brizola não cabe num livro, precisa de dois. Cada qual foi decisivo na política brasileira em duas épocas diferentes. Admiro Mário e Karla por terem se disposto a enfrentar aquelas feras e estou aqui babando à espera dos segundos volumes”, destacou Ruy Castro.</p>\n\nEliana Alves Cruz\n\n<!-- scald=355761:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=355761 -->\n<!--copyright=355761-->A escritora Eliana Alves Cruz, durante gravação do programa Trilha de Letras, da TV Brasil, na biblioteca da Maison de France. Foto: <strong>Tânia Rêgo/Arquivo Agência Brasil</strong><!--END copyright=355761-->\n\n<p>Autora do premiado <em>Meridiana</em> (Companhia das Letras), a escritora Eliana Alves Cruz, primeira mulher negra a vencer o Prêmio Jabuti na categoria romance literário, indica sua atual leitura: <em>A palavra Mágica</em>, de Isabel Allende.</p>\n\n<p>“Ela é uma autora importante para a América Latina e agora publicou este livro onde mistura memórias e reflexões sobre o próprio ato de escrever. Lembro do impacto que A casa dos espíritos teve para mim quando era jovem e está sendo interessante entender o processo de criação da autora”, contou Eliana que foi apresentadora do programa Trilha de Letras, da <strong>TV Brasil.</strong></p>\n\nAbáz\n\n<!-- scald=483274:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483274 -->\nAbáz Reis (nome literário de Jeferson Reis Santos) é um escritor baiano conhecido pela estreia premiada com o livro de contos Massaranduba. Foto: <strong>abazreis/ Instagram</strong><!--END copyright=483274-->\n\n<p>Vencedor do Prêmio Sesc de Literatura 2025 e da categoria conto no 68º Prêmio Jabuti 2026 com o seu livro de estreia <em>Massaranduba </em>(Editora Senac RJ), o escritor baiano radicado em São Paulo Abáz recomenda <em>Durou um momento, não teve fim</em>, de Gabriela Zambiazi.</p>\n\n<p>“É um livro de estreia que toca em temas difíceis, com uma linguagem sensível e doída. A autora consegue fugir de maniqueísmos rasos e apresenta uma anatomia da violência intergeracional e de gênero com bastante destreza. As personagens são bem amarradas em uma trama coerente e suas trajetórias nos deixam angustiados e sufocados”, relatou Abáz.</p>\n\nHumberto Werneck \n\n<!-- scald=483280:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483280 -->\n<!--copyright=483280-->Jornalista e escritor Humberto Werneck sugere o livro Massaranduba. Foto: - <strong>werneckhumberto/Instagram</strong><!--END copyright=483280-->\n\n<p>O jornalista e escritor Humberto Werneck, vencedor na categoria crônica com <em>Viagem no país da crônica </em>(Tinta-da-China), sugere como opção de presente o livro <em>Massaranduba</em>, de Abáz. </p>\n\n<p>“Um dos lançamentos de ficção brasileira que me encantaram neste ano é <em>Massaranduba</em>, livro de estreia do jovem contista baiano que assina Abáz. Não surpreende que tenha levado o Prêmio Sesc de 2025 e agora o Jabuti. São ótimas histórias, cada qual contada com mão de veterano dos bons”, destacou Humberto.</p>\n\n<blockquote>\n<p>“Na escrita de Abáz nada sobra e nada falta. Cada conto tem vida própria, mas há fios sutis que parecem costurar uns aos outros — e isto acende no leitor a impressão de ter nas mãos mais que um punhado de ótimas histórias.”</p>\n</blockquote>\n\nMariana Lobato Botter\n\n<!-- scald=483163:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483163 -->\n<!--copyright=483163-->Mariana Lobato Botter é diplomata, formada em direito pela USP e ganhadora da categoria estreante do Prêmio Jabuti 2026. Foto: <strong>livro.diverso/ Instagram</strong><!--END copyright=483163-->\n\n<p>Ganhadora do Jabuti na categoria estreante - romance com a obra <em>Pitangas Verdes </em>(Labrador), Mariana Lobato Botter sugere o livro <em>Clubes de leitura: Uma aposta nas pequenas revoluções</em>, de Luciana Gerbovic e Janine Durand.</p>\n\n<p>“Vou indicar um livro que ajuda a gente a encontrar outros livros. É um livro curto que me marcou na minha experiência como formadora de leitores. A proposta é que a mediadora crie condições para a conversa acontecer e dê espaço para que a leitura e as leituras de cada pessoa assumam o protagonismo”, contou Mariana.</p>\n\n<blockquote>\n<p>“Estamos vivendo um renascimento, muito necessário, da leitura no Brasil, e acredito que muito disso se deve aos clubes de leitura, um movimento encabeçado por mulheres. A pequena revolução do título está justamente aí. Quando a gente se reúne para conversar sobre um livro, descobre que outras pessoas leram coisas que a gente nem tinha notado, e isso dá vontade de continuar lendo cada vez mais.”</p>\n</blockquote>\n\nLuckas Iohanathan\n\n<!-- scald=483164:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483164 -->\nQuadrinista brasileiro, Luckas Iohanathan é bicampeão do Prêmio Jabuti na categoria histórias em quadrinhos. Foto: <strong>luckasiohanathan/ Instagram</strong><!--END copyright=483164-->\n\n<p>Natural de Mossoró (RN), o quadrinista e ilustrador Luckas Iohanathan,<strong> </strong>bicampeão do Prêmio Jabuti (2024 e 2026), sugere a história em quadrinhos<em> Todas as Pedras no Fundo do Rio</em>, de Wagner Willian.</p>\n\n<p>“Por ser uma obra em que o autor realiza a façanha de nos transportar para um país imaginário da América do Sul, no período Pós Segunda Guerra Mundial, flertando com a realidade e a ficção, com o passado e o presente, com o absurdo e o banal, construindo um verdadeiro épico dos quadrinhos, onde conseguimos reconhecer com inquietação, o Brasil em que vivemos hoje”, afirma Luckas, autor dos premiados <em>Ouroboros </em>(Comix Zone) e <em>Como Pedra</em>.</p>\n\nTathyana Viana\n\n<!-- scald=483166:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483166 -->\n<!--copyright=483166-->A escritora brasileira de literatura infantojuvenil Tathyana Viana é vencedora do Prêmio Jabuti 2026. Foto: <strong>tathyanaviana/ Instagram</strong><!--END copyright=483166-->\n\n<p>Vencedora na categoria juvenil com<em> A única da sala </em>(FTD), a escritora carioca Thatyana Viana sugere o livro <em>Eu sei por que o pássaro canta na gaiola</em>, de Maya Angelou.</p>\n\n<p>“Volto a esse livro muitas vezes. A força de suas palavras, para dar voz a uma menina que por muito tempo ficou calada, sempre emociona e me inspira a continuar escrevendo. Maya Angelou é uma voz poderosa que inspira quem quer contar histórias. Indico esse e todos os livros dela, sejam de poesia ou de prosa”, relatou Tathyana.</p>\n\nAlberto Martins\n\n<!-- scald=483165:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483165 -->\nAlberto Martins é autor de Boris e Marina. Vencedor do Prêmio Jabuti 2026 na categoria poesia, o livro parte de cartas reais trocadas no verão de 1926 por Boris Pasternak, Marina Tsvetáieva e Rainer Maria Rilke. Foto: <strong>Fósforo Editora/Divulgação</strong><!--END copyright=483165-->\n\n<p>Ganhador do Prêmio Jabuti 2026 na categoria poesia, o escritor Alberto Martins - autor de <em>Boris e Marina</em> (Companhia das Letras) - indica o livro <em>As Iluminações</em>, de Rimbaud.</p>\n\n<p>“Porque ali encontramos coisas assim: ‘Ele é a afeição e o presente já que fez a casa aberta ao inverno espumoso e ao rumor do verão —, ele que purificou as bebidas e os alimentos —, ele que é o encanto dos lugares fugidios e a delícia sobre-humana das estações’. Do poema Gênio”, lembrou Alberto.</p>",
+   "corpo_html": "<p>Com a chegada das festas de fim de ano, os livros ganham espaço entre as opções de presentes para o Natal e para confraternizações de amigo secreto. Com tantos títulos nas prateleiras e nas livrarias online, é difícil saber por onde começar e acertar na escolha para cada perfil de leitor.</p>\n\n<p>Para ajudar nessa seleção, a <strong>Agência Brasil </strong>convidou autores brasileiros vencedores do Prêmio Jabuti 2026 para abrir suas estantes e compartilhar suas indicações de leituras.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/mec-livros-libera-retrospectiva-para-usuario-rever-leituras-do-ano\" target=\"_blank\" rel=\"noopener nofollow\">MEC Livros libera retrospectiva para usuário rever leituras do ano.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/encontro-no-rio-debate-futuro-da-literatura-indigena-no-brasil\" target=\"_blank\" rel=\"noopener nofollow\">Encontro no Rio debate futuro da literatura indígena no Brasil.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-10/ruy-castro-vence-premio-principal-do-jabuti-pela-2a-vez-consecutiva\" target=\"_blank\" rel=\"noopener nofollow\">Ruy Castro vence prêmio principal do Jabuti pela 2ª vez consecutiva.</a></li></ul>Se você está à procura de um presente ou quer iniciar uma nova leitura, descubra abaixo os motivos que levaram consagrados autores a sugerir essas obras como preferidas. </p>\n\nRuy Castro\n\n<!-- scald=342120:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=342120 -->\nO escritor Ruy Castro na abertura da exposição Rádio Sociedade: 100 anos de rádio no Brasil, na Casa da Ciência da UFRJ. Foto: <strong>Fernando Frazão/Arquivo Agência Brasil</strong><!--END copyright=342120-->\n\n<p>Ganhador na categoria livro do ano com a obra <em>Trincheira tropical: a Segunda Guerra Mundial no Rio </em>(Companhia das Letras), <a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-10/ruy-castro-vence-premio-principal-do-jabuti-pela-2a-vez-consecutiva\" target=\"_blank\" rel=\"noopener nofollow\">Ruy Castro</a> indica duas biografias: <em>Lacerda - Coração de tempestade Vol. 1</em> (1914-1955), de Mário Magalhães; e <em>Brizola Vol. 1 - Lobisomem contra o império</em>, de Karla Monteiro.</p>\n\n<p>“A vida de Lacerda e Brizola não cabe num livro, precisa de dois. Cada qual foi decisivo na política brasileira em duas épocas diferentes. Admiro Mário e Karla por terem se disposto a enfrentar aquelas feras e estou aqui babando à espera dos segundos volumes”, destacou Ruy Castro.</p>\n\nEliana Alves Cruz\n\n<!-- scald=355761:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=355761 -->\n<!--copyright=355761-->A escritora Eliana Alves Cruz, durante gravação do programa Trilha de Letras, da TV Brasil, na biblioteca da Maison de France. Foto: <strong>Tânia Rêgo/Arquivo Agência Brasil</strong><!--END copyright=355761-->\n\n<p>Autora do premiado <em>Meridiana</em> (Companhia das Letras), a escritora Eliana Alves Cruz, primeira mulher negra a vencer o Prêmio Jabuti na categoria romance literário, indica sua atual leitura: <em>A palavra Mágica</em>, de Isabel Allende.</p>\n\n<p>“Ela é uma autora importante para a América Latina e agora publicou este livro onde mistura memórias e reflexões sobre o próprio ato de escrever. Lembro do impacto que A casa dos espíritos teve para mim quando era jovem e está sendo interessante entender o processo de criação da autora”, contou Eliana que foi apresentadora do programa Trilha de Letras, da <strong>TV Brasil.</strong></p>\n\nAbáz\n\n<!-- scald=483274:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483274 -->\nAbáz Reis (nome literário de Jeferson Reis Santos) é um escritor baiano conhecido pela estreia premiada com o livro de contos Massaranduba. Foto: <strong>abazreis/ Instagram</strong><!--END copyright=483274-->\n\n<p>Vencedor do Prêmio Sesc de Literatura 2025 e da categoria conto no 68º Prêmio Jabuti 2026 com o seu livro de estreia <em>Massaranduba </em>(Editora Senac RJ), o escritor baiano radicado em São Paulo Abáz recomenda <em>Durou um momento, não teve fim</em>, de Gabriela Zambiazi.</p>\n\n<p>“É um livro de estreia que toca em temas difíceis, com uma linguagem sensível e doída. A autora consegue fugir de maniqueísmos rasos e apresenta uma anatomia da violência intergeracional e de gênero com bastante destreza. As personagens são bem amarradas em uma trama coerente e suas trajetórias nos deixam angustiados e sufocados”, relatou Abáz.</p>\n\nHumberto Werneck \n\n<!-- scald=483280:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483280 -->\n<!--copyright=483280-->Jornalista e escritor Humberto Werneck sugere o livro Massaranduba. Foto: - <strong>werneckhumberto/Instagram</strong><!--END copyright=483280-->\n\n<p>O jornalista e escritor Humberto Werneck, vencedor na categoria crônica com <em>Viagem no país da crônica </em>(Tinta-da-China), sugere como opção de presente o livro <em>Massaranduba</em>, de Abáz. </p>\n\n<p>“Um dos lançamentos de ficção brasileira que me encantaram neste ano é <em>Massaranduba</em>, livro de estreia do jovem contista baiano que assina Abáz. Não surpreende que tenha levado o Prêmio Sesc de 2025 e agora o Jabuti. São ótimas histórias, cada qual contada com mão de veterano dos bons”, destacou Humberto.</p>\n\n<blockquote>\n<p>“Na escrita de Abáz nada sobra e nada falta. Cada conto tem vida própria, mas há fios sutis que parecem costurar uns aos outros — e isto acende no leitor a impressão de ter nas mãos mais que um punhado de ótimas histórias.”</p>\n</blockquote>\n\nMariana Lobato Botter\n\n<!-- scald=483163:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483163 -->\n<!--copyright=483163-->Mariana Lobato Botter é diplomata, formada em direito pela USP e ganhadora da categoria estreante do Prêmio Jabuti 2026. Foto: <strong>livro.diverso/ Instagram</strong><!--END copyright=483163-->\n\n<p>Ganhadora do Jabuti na categoria estreante - romance com a obra <em>Pitangas Verdes </em>(Labrador), Mariana Lobato Botter sugere o livro <em>Clubes de leitura: Uma aposta nas pequenas revoluções</em>, de Luciana Gerbovic e Janine Durand.</p>\n\n<p>“Vou indicar um livro que ajuda a gente a encontrar outros livros. É um livro curto que me marcou na minha experiência como formadora de leitores. A proposta é que a mediadora crie condições para a conversa acontecer e dê espaço para que a leitura e as leituras de cada pessoa assumam o protagonismo”, contou Mariana.</p>\n\n<blockquote>\n<p>“Estamos vivendo um renascimento, muito necessário, da leitura no Brasil, e acredito que muito disso se deve aos clubes de leitura, um movimento encabeçado por mulheres. A pequena revolução do título está justamente aí. Quando a gente se reúne para conversar sobre um livro, descobre que outras pessoas leram coisas que a gente nem tinha notado, e isso dá vontade de continuar lendo cada vez mais.”</p>\n</blockquote>\n\nLuckas Iohanathan\n\n<!-- scald=483164:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483164 -->\nQuadrinista brasileiro, Luckas Iohanathan é bicampeão do Prêmio Jabuti na categoria histórias em quadrinhos. Foto: <strong>luckasiohanathan/ Instagram</strong><!--END copyright=483164-->\n\n<p>Natural de Mossoró (RN), o quadrinista e ilustrador Luckas Iohanathan,<strong> </strong>bicampeão do Prêmio Jabuti (2024 e 2026), sugere a história em quadrinhos<em> Todas as Pedras no Fundo do Rio</em>, de Wagner Willian.</p>\n\n<p>“Por ser uma obra em que o autor realiza a façanha de nos transportar para um país imaginário da América do Sul, no período Pós Segunda Guerra Mundial, flertando com a realidade e a ficção, com o passado e o presente, com o absurdo e o banal, construindo um verdadeiro épico dos quadrinhos, onde conseguimos reconhecer com inquietação, o Brasil em que vivemos hoje”, afirma Luckas, autor dos premiados <em>Ouroboros </em>(Comix Zone) e <em>Como Pedra</em>.</p>\n\nTathyana Viana\n\n<!-- scald=483166:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483166 -->\n<!--copyright=483166-->A escritora brasileira de literatura infantojuvenil Tathyana Viana é vencedora do Prêmio Jabuti 2026. Foto: <strong>tathyanaviana/ Instagram</strong><!--END copyright=483166-->\n\n<p>Vencedora na categoria juvenil com<em> A única da sala </em>(FTD), a escritora carioca Tathyana Viana sugere o livro <em>Eu sei por que o pássaro canta na gaiola</em>, de Maya Angelou.</p>\n\n<p>“Volto a esse livro muitas vezes. A força de suas palavras, para dar voz a uma menina que por muito tempo ficou calada, sempre emociona e me inspira a continuar escrevendo. Maya Angelou é uma voz poderosa que inspira quem quer contar histórias. Indico esse e todos os livros dela, sejam de poesia ou de prosa”, relatou Tathyana.</p>\n\nAlberto Martins\n\n<!-- scald=483165:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483165 -->\nAlberto Martins é autor de Boris e Marina. Vencedor do Prêmio Jabuti 2026 na categoria poesia, o livro parte de cartas reais trocadas no verão de 1926 por Boris Pasternak, Marina Tsvetáieva e Rainer Maria Rilke. Foto: <strong>Fósforo Editora/Divulgação</strong><!--END copyright=483165-->\n\n<p>Ganhador do Prêmio Jabuti 2026 na categoria poesia, o escritor Alberto Martins - autor de <em>Boris e Marina</em> (Companhia das Letras) - indica o livro <em>As Iluminações</em>, de Rimbaud.</p>\n\n<p>“Porque ali encontramos coisas assim: ‘Ele é a afeição e o presente já que fez a casa aberta ao inverno espumoso e ao rumor do verão —, ele que purificou as bebidas e os alimentos —, ele que é o encanto dos lugares fugidios e a delícia sobre-humana das estações’. Do poema Gênio”, lembrou Alberto.</p>",
    "imagem": "dados/imagens/presente-de-natal-vencedores-do-jabuti-compartilham-dicas-de-livros.jpg",
    "autor": "Camila Boehm - Repórter da Agência Brasil",
    "data_iso": "2026-12-20T08:32:00-03:00",
@@ -1631,11 +1823,11 @@ window.GM_DADOS = {
    "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/presente-de-natal-vencedores-do-jabuti-compartilham-dicas-de-livros",
    "tags": [
-    "livros",
-    "literatura",
+    "Livros",
+    "Literatura",
     "Presentes de Natal",
     "amigo oculto",
-    "Presentes",
+    "presentes",
     "Prêmio Jabuti 2026"
    ]
   },
@@ -1655,66 +1847,6 @@ window.GM_DADOS = {
     "Rádio MEC",
     "EBC",
     "literatura"
-   ]
-  },
-  {
-   "id": "setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo",
-   "titulo": "Setor produtivo elogia adiamento da reforma tributária pelo governo",
-   "resumo": "As entidades representativas dos principais setores da economia elogiaram o governo neste sábado (19) por aceitar o adiamento da implementação da reforma tributária. Mais cedo, o Ministério da Fazenda informou que concordou em postergar o...",
-   "corpo_html": "<p>As entidades representativas dos principais setores da economia elogiaram o governo neste sábado (19) por aceitar o adiamento da implementação da reforma tributária. Mais cedo, <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria\" target=\"_blank\" rel=\"noopener nofollow\">o Ministério da Fazenda informou que concordou em postergar o cronograma de implementação em 60 dias</a>.</p>\n\n<p><strong>“Um gesto responsável e de atenção às reivindicações do setor produtivo”, disseram em nota conjunta as confederações nacionais da Indústria (CNI), do Comércio de Bens, Serviços e Turismo (CNC), da Agricultura e Pecuária do Brasil (CNA) e do Transporte (CNT)</strong>.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria\" target=\"_blank\" rel=\"noopener nofollow\">Governo aceita aumentar período de testes da reforma tributária.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/erros-de-boa-fe-na-reforma-tributaria-nao-terao-multa-diz-receita\" target=\"_blank\" rel=\"noopener nofollow\">Erros de boa-fé na reforma tributária não terão multa, diz Receita.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/reforma-tributaria-senado-aprova-cbs-de-105-para-2027\" target=\"_blank\" rel=\"noopener nofollow\">Reforma tributária: Senado aprova CBS de 10,5% para 2027.</a></li></ul>A medida foi tomada pelo governo após o Supremo Tribunal Federal (STF) ter rejeitado um pedido das mesmas confederações para que o início da reforma, previsto para 1º de janeiro de 2027, fosse adiado.</p>\n\n<p>Por 7 votos a 3, <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027\" target=\"_blank\" rel=\"noopener nofollow\">os ministros do STF mantiveram o cronograma original</a> para o início da cobrança da Contribuição sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS).</p>\n\n<p>Neste sábado, <strong>o governo informou ter comunicado ao STF que concorda em deixar o início da cobrança dos novos tributos para 1º de março de 2027</strong>. A transição completa para o novo modelo tributário deve ocorrer de forma progressiva até 2033.</p>\n\n<p>“Na avaliação das confederações, a decisão contribui para mitigar riscos e evitar prejuízos às atividades produtivas já nos primeiros dias de 2027”, diz o texto publicado pelas entidades.</p>\n\n<p>O comunicado acrescenta que “parte da cadeia produtiva não teve tempo suficiente para se preparar para o cumprimento das novas exigências fiscais”.</p>\n\n<p><strong>As confederações dizem que o ideal seria um adiamento por seis meses</strong>, mas que o prazo de 60 dias a mais “reduz riscos e permite que mais empresas possam se ajustar ao cumprimento das novas obrigações tributárias”.  </p>\n\n<p>Em nota, o Comitê Gestor do IBS disse que, havendo a homologação do acordo, os testes permanecerão nos meses de janeiro e fevereiro, e o Programa de Integração Social (PIS), a Contribuição para o Financiamento da Seguridade Social (Cofins), o Imposto sobre Produtos Industrializados (IPI) e o IOF-Seguros seguirão em vigor até 28 de fevereiro de 2027.</p>\n\n<p>Ou seja, o acordo não suspende a exigibilidade de tributos antigos.</p>\n\nSubstituição de tributos\n\n<p>Caso o STF dê o aval ao acordo proposto pelo governo, fica adiada a cobrança da CBS, do IBS e do Imposto Seletivo, o chamado imposto do pecado, que será aplicado no consumo ou produção de bens e serviços considerados nocivos à saúde ou ao meio ambiente.</p>\n\n<p>A CBS substituirá o PIS e a Cofins, que são contribuições federais; bem como parte do IPI.</p>\n\n<p>Já o IBS substituirá gradualmente o Imposto sobre a Circulação de Mercadorias e Serviços (ICMS), estadual, e o Imposto sobre Serviços (ISS), municipal.</p>\n\n<p>A cobrança efetiva poderá variar conforme o produto ou serviço, em razão das reduções e dos regimes diferenciados previstos na Reforma Tributária.</p>",
-   "imagem": "dados/imagens/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo.jpg",
-   "autor": "Felipe Pontes - repórter da Agência Brasil",
-   "data_iso": "2026-12-19T18:20:00-03:00",
-   "editoria": "Economia",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo",
-   "tags": [
-    "CNA",
-    "CNI",
-    "CNC",
-    "CNT",
-    "Reforma Tributária",
-    "Ministério da Fazenda"
-   ]
-  },
-  {
-   "id": "fachin-cria-colegiado-com-poder-de-suspender-pagamento-de-precatorios",
-   "titulo": "Fachin cria colegiado com poder de suspender pagamento de precatórios",
-   "resumo": "O presidente do Conselho Nacional de Justiça (CNJ) e do Supremo Tribunal Federal (STF), ministro Edson Fachin, criou nesta sexta-feira (18) a Câmara de Conformidade de Precatórios, novo órgão que resolverá controvérsias a respeito desses...",
-   "corpo_html": "<p>O presidente do Conselho Nacional de Justiça (CNJ) e do Supremo Tribunal Federal (STF), ministro Edson Fachin, criou nesta sexta-feira (18) a Câmara de Conformidade de Precatórios, novo órgão que resolverá controvérsias a respeito desses pagamentos.</p>\n\n<p><strong>Em alguns casos,</strong> <strong>o novo colegiado terá o poder para suspender a inclusão no orçamento ou o desembolso de um precatório, que sairá da fila cronológica de quitação</strong>.  </p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-10/cnj-e-bc-assinam-acordo-para-disciplinar-pagamento-de-precatorios\" target=\"_blank\" rel=\"noopener nofollow\">CNJ e BC assinam acordo para disciplinar pagamento de precatórios.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-09/dino-defende-investigacao-sobre-precatorios-pagos-irregularmente\" target=\"_blank\" rel=\"noopener nofollow\">Dino defende investigação sobre precatórios pagos irregularmente .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ajuste-fiscal-eleva-previsao-de-receitas-no-orcamento-em-r-151-bi\" target=\"_blank\" rel=\"noopener nofollow\">Ajuste fiscal eleva previsão de receitas no Orçamento em R$ 15,1 bi .</a></li></ul>Isso pode ser feito se o relator do caso decidir abrir um incidente de conformidade, novo procedimento criado para apurar indícios de irregularidades em precatórios. A abertura do processo provoca a imediata suspensão do crédito, de acordo com <a href=\"https://www.cnj.jus.br/wp-content/uploads/2026/12/resolucao-716-2026.pdf\" target=\"_blank\" rel=\"noopener nofollow\">a resolução assinada por Fachin</a>.</p>\n\n<p>Precatórios são dívidas de órgãos públicos reconhecidas em processos já concluídos pela Justiça. Os credores são pessoas físicas e jurídicas que cobraram esses débitos nos tribunais e obtiveram decisões favoráveis definitivas.</p>\n\nGoverno prevê economizar\n\n<p>A criação da câmara e do incidente de conformidade são determinações da <a href=\"https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm\" target=\"_blank\" rel=\"noopener nofollow\">Emenda Constitucional 143/2026</a>, que contém medidas de ajuste fiscal e foi promulgada na semana passada.</p>\n\n<p>Pela justificativa apresentada ao Congresso, <strong>a ideia do governo é que a fiscalização mais acirrada sobre os precatórios possa trazer uma economia de ao menos R$ 15 bilhões no ano que vem</strong>, somente com o que deixaria de ser desembolsado.</p>\n\n<p>Os órgãos públicos devedores poderão apresentar na Câmara de Conformidade reclamações sobre suspeitas envolvendo precatórios, incluindo indícios de fraude, irregularidade com a lei, erro material e erros na identificação do beneficiário.</p>\n\n<p>Ouvidos o beneficiário e o órgão devedor, o relator poderá decidir se há embasamento o bastante para abrir o processo e verificar a conformidade do precatório.</p>\n\n<p><strong>A suspensão no pagamento perdura até que o processo tenha um desfecho na Câmara de Conformidade, que deverá votar sobre o caso após uma \"breve instrução\"</strong>.</p>\n\nComposição\n\n<p><strong>Pela norma de criação,</strong> <strong>Fachin, como presidente do CNJ, presidirá também o novo colegiado, que conta com mais seis integrantes</strong>:</p>\n\n<ul>\n\t<li>o corregedor nacional de Justiça;</li>\n\t<li>um ministro do Tribunal Superior do Trabalho (TST);</li>\n\t<li>um desembargador da Justiça Federal;</li>\n\t<li>um desembargador representando a Justiça Estadual;</li>\n\t<li>um representante do Executivo Federal; e</li>\n\t<li>um representante dos executivos estaduais. </li>\n</ul>\n\nOAB contesta medida\n\n<p>Após a aprovação das novas regras, a Ordem dos Advogados do Brasil (OAB) protocolou uma ação direta de inconstitucionalidade (ADI), alegando que a criação de um novo processo para julgar a regularidade do precatório, a ser instaurado depois da decisão judicial definitiva, apenas tem o efeito de postergar o pagamento de um crédito já reconhecido.</p>\n\n<p><strong>Para a OAB, impor um novo processo administrativo para revisar decisões judiciais viola a Constituição</strong>. A entidade critica, ainda, o fato de o Executivo ter assento na Câmara de Conformidade.</p>\n\n<p>Dessa maneira, a União poderá opinar a respeito da regularidade de precatórios que ela mesma deve e “obstar o cumprimento da ordem expedida contra ela”, reclamou a OAB.</p>\n\n<p>A ação questiona uma série de outros pontos da emenda do pacote fiscal e tramita sob relatoria do ministro André Mendonça. Não há prazo predefinido para que as questões sejam esclarecidas pelo STF.</p>\n\nEntenda\n\n<p><strong>Por regra constitucional, o pagamento dos precatórios segue uma ordem cronológica a partir da decisão final sobre o caso, o chamado trânsito em julgado, quando não há mais recursos a fazer</strong>.</p>\n\n<p>A alta nas disputas de cidadãos com o governo tem elevado o estoque de precatórios nos últimos anos, pressionando o balanço das contas públicas.</p>\n\n<p><strong>Atualmente, há 1,15 milhão de precatórios na fila para pagamento, somando um saldo de R$ 319 bilhões a pagar</strong>. Isso inclui créditos que remontam aos anos 1970, segundo os dados mais recentes divulgados pelo CNJ.  </p>\n\n<p>Os altos valores a receber resultaram em um mercado secundário de títulos judiciais, que se tornam ativos financeiros comercializados por quantias bilionárias.</p>\n\n<p>As medidas do CNJ para disciplinar os precatórios são tomadas na esteira do caso Master, escândalo financeiro que tem os precatórios no centro de uma engenharia financeira para inflar artificialmente o patrimônio de fundos de investimento.</p>",
-   "imagem": "dados/imagens/fachin-cria-colegiado-com-poder-de-suspender-pagamento-de-precatorios.jpg",
-   "autor": "Felipe Pontes - repórter da Agência Brasil",
-   "data_iso": "2026-12-19T17:54:00-03:00",
-   "editoria": "Economia",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fachin-cria-colegiado-com-poder-de-suspender-pagamento-de-precatorios",
-   "tags": [
-    "Conselho Nacional de Justiça",
-    "stf",
-    "Edson Fachin",
-    "Precatórios",
-    "OAB",
-    "CNJ"
-   ]
-  },
-  {
-   "id": "governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria",
-   "titulo": "Governo aceita aumentar período de testes da reforma tributária",
-   "resumo": "O Ministério da Fazenda informou neste sábado (19) que acolheu o pedido das confederações nacionais representativas de todos os setores econômicos do país para propor ao Supremo Tribunal Federal (STF) um acordo nos processos que questionam...",
-   "corpo_html": "<p>O Ministério da Fazenda informou neste sábado (19) que acolheu o pedido das confederações nacionais representativas de todos os setores econômicos do país para propor ao Supremo Tribunal Federal (STF) um acordo nos processos que questionam o início da reforma tributária, marcado para 1º de janeiro de 2027.</p>\n\n<p>A decisão foi tomada em conjunto com a Advocacia-Geral da União e o Comitê Gestor do Imposto sobre Bens e Serviços (IBS), representante dos estados.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027\" target=\"_blank\" rel=\"noopener nofollow\">STF mantém início da reforma tributária em janeiro de 2027.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/reforma-tributaria-senado-aprova-cbs-de-105-para-2027\" target=\"_blank\" rel=\"noopener nofollow\">Reforma tributária: Senado aprova CBS de 10,5% para 2027.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/erros-de-boa-fe-na-reforma-tributaria-nao-terao-multa-diz-receita\" target=\"_blank\" rel=\"noopener nofollow\">Erros de boa-fé na reforma tributária não terão multa, diz Receita.</a></li></ul><strong>Caso o acordo seja acolhido pelo STF, o período de testes da reforma será prorrogado em dois meses, até 1º de março de 2027. </strong>A transição para o novo modelo tributário ocorrerá de forma progressiva até 2033.</p>\n\nSubstituição de tributos\n\n<p><strong>A data deve marcar o início pleno da cobrança da Contribuição sobre Bens e Serviços (CBS), do Imposto sobre Bens e Serviços (IBS) e do Imposto Seletivo</strong>, o chamado imposto do pecado, que será aplicado no consumo ou produção de bens e serviços considerados nocivos à saúde ou ao meio ambiente.</p>\n\n<p>A CBS substituirá o Programa de Integração Social (PIS) e a Contribuição para o Financiamento da Seguridade Social (Cofins), contribuições federais; além de parte do Imposto sobre Produtos Industrializados (IPI).</p>\n\n<p>Já o IBS substituirá gradualmente o Imposto sobre a Circulação de Mercadorias e Serviços (ICMS), estadual, e o Imposto sobre Serviços (ISS), municipal.</p>\n\n<p>A cobrança efetiva poderá variar conforme o produto ou serviço, em razão das reduções e dos regimes diferenciados previstos na reforma tributária.</p>\n\nMais tempo para adaptação\n\n<p>Em nota, <strong>o Comitê Gestor do IBS disse que, havendo a homologação do acordo, os testes permanecerão nos meses de janeiro e fevereiro, e PIS, Cofins, IPI e IOF-Seguros seguirão em vigor até 28 de fevereiro de 2027</strong>. Ou seja, o acordo não suspende a exigibilidade de tributos.</p>\n\n<blockquote>\n<p>“Até que o acordo seja eventualmente aprovado pelo Supremo Tribunal Federal, permanece valendo o calendário de início da reforma em 1º de janeiro de 2027. As empresas, portanto, precisam continuar se preparando para essa data”, diz a nota do comitê.</p>\n</blockquote>\n\n<p>Na hipótese de confirmação do acordo, a prorrogação servirá para as empresas se adaptarem às novas normas e concluírem os ajustes nos seus sistemas operacionais. A União e o Comitê Gestor do IBS continuarão dando as bases para a adaptação.</p>\n\n<p>“Além disso, o acordo reitera a posição já adotada pelo Fisco: em 2027, serão priorizadas a orientação e a regularização de inconsistências”, finaliza a nota.</p>\n\nPedidos de adiamento\n\n<p>A postergação foi pedida pelas confederações nacionais da Agricultura e Pecuária do Brasil (CNA), do Comércio de Bens, Serviços e Turismo (CNC), do Transporte (CNT) e de Serviços (CNS).</p>\n\n<p><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/reforma-tributaria-senado-aprova-cbs-de-105-para-2027\" target=\"_blank\" rel=\"noopener nofollow\">A solicitação foi feita após o Senado aprovar a alíquota de referência de 10,5% para a CBS</a>.</p>\n\n<p>Na sexta-feira (18), <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027\" target=\"_blank\" rel=\"noopener nofollow\">o STF decidiu, por 7 votos a 3, manter o início da reforma tributária em 1º de janeiro de 2027</a>. O julgamento foi concluído no plenário virtual e rejeitou o pedido das confederações que buscavam adiar a cobrança dos novos tributos para março.</p>\n\n<p>Prevaleceu o voto do ministro Dias Toffoli, relator do caso, que já havia rejeitado os pedidos na quarta-feira (16). Para ele, embora as preocupações dos setores econômicos sejam legítimas, não foram apresentados elementos suficientes para justificar a suspensão do cronograma.</p>\n\n<p>Toffoli argumentou que a reforma preservou uma proteção mínima aos contribuintes, ao estabelecer que as alíquotas de referência seriam definidas no exercício anterior à cobrança.</p>\n\n<p>O entendimento foi acompanhado pelos ministros Flávio Dino, Cristiano Zanin, Cármen Lúcia, Alexandre de Moraes, Gilmar Mendes e Edson Fachin.</p>",
-   "imagem": "dados/imagens/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria.jpg",
-   "autor": "Luciano Nascimento - repórter da Agência Brasil",
-   "data_iso": "2026-12-19T17:26:00-03:00",
-   "editoria": "Economia",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria",
-   "tags": [
-    "Reformas Tributária",
-    "Ministério das Fazenda",
-    "CNA",
-    "CNC",
-    "IBS",
-    "CBS"
    ]
   },
   {
@@ -1751,44 +1883,6 @@ window.GM_DADOS = {
     "Surfe",
     "campeonato mundial de surfe",
     "Havaí"
-   ]
-  },
-  {
-   "id": "stf-condena-ex-assessor-de-moraes-11-anos-de-prisao",
-   "titulo": "STF condena ex-assessor de Moraes a 11 anos de prisão",
-   "resumo": "A Primeira Turma do Supremo Tribunal Federal (STF) decidiu condenar Eduardo Tagliaferro, ex-assessor do Tribunal Superior Eleitoral (TSE), a 11 anos e 4 meses de prisão, no processo que apura o vazamento de informações judiciais sigilosas....",
-   "corpo_html": "<p>A Primeira Turma do Supremo Tribunal Federal (STF) decidiu condenar Eduardo Tagliaferro, ex-assessor do Tribunal Superior Eleitoral (TSE), a 11 anos e 4 meses de prisão, no processo que apura o vazamento de informações judiciais sigilosas.</p>\n\n<p><strong>O ex-assessor foi condenado por quatro crimes: violação de sigilo funcional, coação no curso do processo, obstrução de investigações sobre organização criminosa e tentativa de abolição do Estado Democrático de Direito.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-revoga-prisao-de-ex-chefe-da-policia-civil-do-rio\" target=\"_blank\" rel=\"noopener nofollow\">Moraes revoga prisão de ex-chefe da Polícia Civil do Rio.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dosimetria-ja-reduziu-penas-de-107-condenados-por-atos-golpistas\" target=\"_blank\" rel=\"noopener nofollow\">Dosimetria já reduziu penas de 107 condenados por atos golpistas.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-voltara-ao-caso-brumadinho-no-dia-em-que-o-desatre-fara-8-anos\" target=\"_blank\" rel=\"noopener nofollow\">STF fará audiência para discutir reparação a vítimas de Brumadinho.</a></li></ul>Tagliaferro foi chefe da Assessoria Especial de Enfrentamento à Desinformação do TSE durante as eleições de 2022, quando o ministro Alexandre de Moraes, integrante da Primeira Turma, presidiu a Corte Eleitoral.</p>\n\n<p>No ano passado, o ex-servidor foi denunciado pela Procuradoria-Geral da República (PGR) por ter vazado para a imprensa, entre 2023 e 2024, informações sigilosas às quais tinha acesso em razão do cargo. Entre os dados divulgados estavam conversas privadas entre funcionários dos gabinetes de Moraes no STF e no TSE.</p>\n\n<p>Na época, o caso gerou questionamentos sobre a legalidade de decisões tomadas por Moraes em inquéritos que apuravam ataques de uma milícia digital contra o STF. O gabinete do ministro negou qualquer irregularidade, e ele recebeu o apoio dos demais integrantes da Corte.</p>\n\n<p>Após ser identificado como fonte das reportagens, Tagliaferro foi para a Itália, país do qual é cidadão. Desde a apresentação da denúncia pela PGR, o governo brasileiro solicita a extradição do acusado. Até o momento, porém, a Justiça italiana não autorizou o procedimento.</p>\n\n<p><strong>No voto pela condenação do ex-assessor, Moraes destacou que, mesmo fora do país, Tagliaferro voltou a ameaçar divulgar outras informações sigilosas sobre a atuação de magistrados, o que representaria uma “grave ameaça” ao livre exercício da atividade judicial.</strong></p>\n\n<blockquote>\n<p>“A liberdade de expressão constitui garantia fundamental indispensável ao regime democrático. Todavia, não protege a utilização de ameaças dirigidas a autoridades públicas nem autoriza a instrumentalização de informações sigilosas para constranger a atuação jurisdicional e investigativa do Estado”, escreveu o ministro.</p>\n</blockquote>\n\n<p>O voto de Moraes foi acompanhado integralmente pelos ministros Flávio Dino e Cristiano Zanin. A ministra Cármen Lúcia divergiu apenas em relação ao crime de violação de sigilo funcional.</p>\n\n<p>A ministra observou que, segundo o Código Penal, a punição por esse crime fica afastada quando o ato também configura outro delito com pena mais grave. Ela ficou vencida nesse ponto.</p>\n\n<p><strong>Em entrevistas e nas redes sociais, Tagliaferro sustenta que é perseguido por Moraes por possuir provas de irregularidades na condução de processos sob a relatoria do ministro. O ex-assessor se recusou a apresentar defesa no processo e acabou sendo representado pela Defensoria Pública da União (DPU).</strong></p>",
-   "imagem": "dados/imagens/stf-condena-ex-assessor-de-moraes-11-anos-de-prisao.jpg",
-   "autor": "Felipe Pontes - Repórter da Agência Brasil",
-   "data_iso": "2026-12-19T14:51:00-03:00",
-   "editoria": "Justiça",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-condena-ex-assessor-de-moraes-11-anos-de-prisao",
-   "tags": [
-    "stf",
-    "Alexandre de Moraes",
-    "Eduardo Tagliaferro",
-    "TSE",
-    "vazamento de dados"
-   ]
-  },
-  {
-   "id": "turistas-estrangeiros-gastam-recorde-de-r-555-bi-no-brasil-em-2026",
-   "titulo": "Turistas estrangeiros gastaram recorde de R$ 55,5 bi no Brasil em 2026",
-   "resumo": "Os gastos de turistas internacionais no Brasil injetaram R$ 55,5 bilhões (US$ 10,1 bilhões) na economia brasileira entre janeiro e novembro de 2026, segundo dados divulgados pelo Ministério do Turismo neste sábado (19). O valor é o maior...",
-   "corpo_html": "<p>Os gastos de turistas internacionais no Brasil injetaram R$ 55,5 bilhões (US$ 10,1 bilhões) na economia brasileira entre janeiro e novembro de 2026, segundo dados divulgados pelo Ministério do Turismo neste sábado (19).</p>\n\n<p><strong>O valor é o maior já registrado para o período e representa um crescimento de 7,88% frente aos R$ 51,7 bilhões (US$ 9,4 bilhões) registrados no mesmo intervalo de 2025</strong>.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/operacao-verao-no-rio-criticas-de-trabalhadores-elogios-de-turistas\" target=\"_blank\" rel=\"noopener nofollow\">Operação Verão no Rio: críticas de trabalhadores, elogios de turistas.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/oscar-do-turismo-rio-e-eleito-melhor-destino-de-praia-sul-americano\" target=\"_blank\" rel=\"noopener nofollow\">Oscar do Turismo: Rio é eleito melhor destino de praia sul-americano.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasileiros-viajaram-mais-em-2025-e-gasto-com-turismo-bateu-recorde\" target=\"_blank\" rel=\"noopener nofollow\">Brasileiros viajaram mais em 2025; gasto com turismo bateu recorde.</a></li></ul>Com o resultado, o Brasil ultrapassou, com um ano de antecedência, as metas estipuladas pelo Plano Nacional de Turismo (PNT) para 2024 a 2027.</p>\n\n<p>A um mês do encerramento do ano, o ingresso de divisas superou tanto a meta de US$ 7,7 bilhões estabelecida para 2026 quanto a de US$ 8,2 bilhões prevista para 2027.</p>\n\nMais visitantes\n\n<p>Segundo a pasta, o avanço na movimentação econômica ganha ainda mais peso quando se observa que o país não superou apenas a meta de receita, mas também a de chegada de visitantes internacionais.</p>\n\n<p><strong>Entre janeiro e novembro, o país recebeu 8.269.124 turistas internacionais — o mesmo patamar de todo o ano de 2025</strong>.</p>\n\n<p>Com isso, a meta de 2026 (7,5 milhões) foi superada em 10,3%, e o objetivo para 2027 (8,1 milhões) também foi alcançado. </p>\n\n<p>Somente em novembro, o país recebeu 674.699 turistas internacionais, o segundo maior volume da série histórica para o mês, segundo dados do Ministério do Turismo.</p>\n\nVoos internacionais\n\n<p>​Segundo o Ministério do Turismo, <strong>o avanço do modal aéreo e a diversificação de mercados foram os motivos principais do aumento no gasto médio por visitante</strong>.</p>\n\n<p>Do total de estrangeiros, 71,8% desembarcaram de avião, somando um montante recorde de quase 6 milhões de passageiros, com alta de 7,8% sobre o observado em 2025.</p><!-- scald=481314:cheio_8colunas -->\n            \n        \n    <!-- END scald=481314 -->\nAlta movimentação na áera de embarque do Aeroporto Internacional do Recife. Foto: <strong>Rafa Neddermeyer/Agência Brasil</strong><!--END copyright=481314-->\n\n<p>Entre os turistas sul-americanos, as chegadas aéreas cresceram 5,3%, puxadas pela Argentina (+5,5%).</p>\n\n<p>​Paralelamente, o Brasil avançou em 20 mercados estratégicos, com destaque para a China, que saltou 82,6% no ano e superou a marca de 172 mil viajantes.</p>\n\nNordeste em alta\n\n<p>​Os números de 2026 mostram ainda que houve uma diversificação maior nos destinos buscados pelos estrangeiros, com o Nordeste liderando o crescimento percentual.</p>\n\n<p><strong>A região obteve um salto de 30,3% frente a 2025, registrando 561.013 visitantes (alta de 29,9% por via aérea)</strong>.</p>\n\n<p>O Rio Grande do Norte mais que dobrou o fluxo de estrangeiros (65.708 chegadas), enquanto Pernambuco (150.056) e Ceará (126.925) consolidaram os maiores volumes.</p><!-- scald=480800:cheio_8colunas -->\n            \n        \n    <!-- END scald=480800 -->\nVista da praia de Ponta Negra, em Natal, no Rio Grande do Norte. Foto: <strong>Fernando Frazão/Agência Brasil</strong><!--END copyright=480800-->\n\n<p>​O Sudeste seguiu como a principal porta de entrada, concentrando 57,9% do total nacional: São Paulo liderou o ranking, com 2.555.564 chegadas (30,9% do país; com acréscimo de 2,4%), seguido pelo Rio de Janeiro, com 2.185.576 visitantes (26,4% do total e alta de 10,8%).</p>\n\n<p>​Já na Região Norte, o Pará registrou 36.802 entradas internacionais, e o Acre contabilizou 22.499 no acumulado do ano.</p>",
-   "imagem": "dados/imagens/turistas-estrangeiros-gastam-recorde-de-r-555-bi-no-brasil-em-2026.jpg",
-   "autor": "Luciano Nascimento - repórter da Agência Brasil",
-   "data_iso": "2026-12-19T12:05:00-03:00",
-   "editoria": "Economia",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/turistas-estrangeiros-gastam-recorde-de-r-555-bi-no-brasil-em-2026",
-   "tags": [
-    "turismo",
-    "Turismo Internacional",
-    "Nordeste",
-    "Ministério do Turismo",
-    "Voos Internacionais"
    ]
   },
   {
@@ -1905,23 +1999,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "casos-de-srag-por-covid-19-estao-em-alta-em-todo-o-pais-diz-fiocruz",
-   "titulo": "Casos de SRAG por covid-19 estão em alta em todo o país, diz Fiocruz",
-   "resumo": "Os casos de Síndrome Respiratória Aguda Grave (SRAG) por covid-19 estão em alta em todo o país. Também foi registrado um leve crescimento dos casos de SRAG por influenza A, impulsionado pelo crescimento das hospitalizações pela doença no...",
-   "corpo_html": "<p><strong>Os casos de Síndrome Respiratória Aguda Grave (SRAG) por covid-19 estão em alta em todo o país. Também foi registrado um leve crescimento dos casos de SRAG por influenza A, impulsionado pelo crescimento das hospitalizações pela doença no Rio de Janeiro.</strong></p>\n\n<p>Os demais vírus respiratórios, como influenza B, vírus sincicial respiratório (VSR), rinovírus e metapneumovírus, apresentam tendência de queda ou estabilidade em níveis muito baixos. Os dados são do boletim InfoGripe divulgado nesta quinta-feira (17) pela Fundação Oswaldo Cruz (Fiocruz).</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mortes-de-bebes-por-virus-sincicial-cai-38-entre-2025-e-2026\" target=\"_blank\" rel=\"noopener nofollow\">Mortes de bebês por vírus sincicial cai 38% entre 2025 e 2026.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-distribuira-25-mil-doses-da-vacina-contra-mpox-partir-de-sexta\" target=\"_blank\" rel=\"noopener nofollow\">Saúde distribuirá 25 mil doses da vacina contra mpox a partir de sexta.</a></li></ul>De acordo com o Ministério da Saúde (MS), em um ano, o Sistema Único de Saúde (SUS) <a href=\"http://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mortes-de-bebes-por-virus-sincicial-cai-38-entre-2025-e-2026\" target=\"_blank\" rel=\"noopener nofollow\">vacinou mais de 2 milhões de gestantes</a> contra o vírus VSR.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no WhatsApp</a></p>\n\nRegiões \n\n<p><strong>De acordo com dados da Fiocruz referentes à semana epidemiológica 49 (6/12 a 12/12), o crescimento de casos de SRAG por covid-19 segue na região Centro-Sul e em parte da região Nordeste</strong>. O boletim não aponta risco de cenário similar ao período de pandemia.</p>\n\n<p>Os estados do Maranhão, Mato Grosso do Sul, Minas Gerais, Rio de Janeiro e Tocantins apresentam incidência de SRAG em nível de alerta, risco ou alto risco, com sinal de crescimento na tendência de longo prazo.</p>\n\n<p>Com relação a SRAG por covid-19, seis estados apresentam níveis moderados a altos de incidência, são eles:  Distrito Federal, Espírito Santo, Mato Grosso do Sul, Minas Gerais, Paraná e Rio de Janeiro.</p>\n\n<p>O aumento de SRAG em Minas Gerais, Mato Grosso do Sul e Rio de Janeiro continua sendo impulsionado pela covid-19. </p>\n\nIncidência e mortalidade \n\n<p><strong>A incidência de SRAG tem maior impacto nas crianças até 2 anos. Já a mortalidade é maior para a população a partir de 65 anos. </strong></p>\n\n<p>Nas crianças, está associada principalmente ao rinovírus e metapneumovírus. Já nos idosos, a principal causa é a covid-19.</p>\n\nImunização\n\n<p><strong>A Fiocruz alerta para a importância de toda as pessoas dos grupos especiais estarem em dia com as doses periódicas da vacina contra a covid-19. </strong></p>\n\n<p>Os grupos especiais abrangem não só idosos e pessoas com comorbidade, mas também população indígena, ribeirinha, profissionais da saúde, pessoas privadas de liberdade, entre outros</p>\n\n<p>As crianças entre seis meses e menores de cinco anos devem tomar três doses da vacina. </p>\n\n<p>“Estamos observando uma incidência muito importante de hospitalizações pelo vírus em crianças pequenas. É essencial que os pais levem seus filhos para se vacinar”, alerta a pesquisadora do Boletim InfoGripe, Tatiana Portella.</p>\n\nDados epidemiológicos\n\n<p>Em 2026, já foram notificados 189.694 casos de SRAG, sendo 99.988 (52,7%) com resultado laboratorial positivo para algum vírus respiratório, 71.115 (37,5%) negativos e ao menos 8.135 (4,3%) aguardando resultado laboratorial.</p>\n\n<p>Ao longo do ano já foram registrados 8.546 óbitos de SRAG, sendo 3.824 (44,7%) com resultado laboratorial positivo para algum vírus respiratório, 3.872 (45,3%) negativos e ao menos 144 (1,7%) aguardando resultado laboratorial. </p>\n\n<p>Entre os óbitos positivos de 2026, observou-se 31% por influenza A; 24,2% por rinovírus; 16,8% por Sars-CoV-2 (covid-19); 15,4% por VSR; e 9,2% por influenza B. </p>",
-   "imagem": "dados/imagens/casos-de-srag-por-covid-19-estao-em-alta-em-todo-o-pais-diz-fiocruz.jpg",
-   "autor": "Douglas Corrêa - Repórter da Agência Brasil",
-   "data_iso": "2026-12-18T19:04:00-03:00",
-   "editoria": "Saúde",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/casos-de-srag-por-covid-19-estao-em-alta-em-todo-o-pais-diz-fiocruz",
-   "tags": [
-    "SRAG",
-    "Fiocruz",
-    "covid-19"
-   ]
-  },
-  {
    "id": "raoni-uma-vida-de-vitorias-sobre-a-selvageria-dos-brasileiros",
    "titulo": "Raoni: uma vida de vitórias sobre a selvageria dos brasileiros",
    "resumo": "Toda a imprensa divulgou, nos últimos dias, que Raoni morreu com 94 anos, mas, segundo a biografia apresentada no site oficial Raoni.com e no livro Memórias do Cacique, lançado em 2025, estimou-se, mais recentemente, que o líder kayapó...",
@@ -1976,26 +2053,6 @@ window.GM_DADOS = {
     "meio ambiente",
     "política",
     "religião"
-   ]
-  },
-  {
-   "id": "mais-medicos-abre-800-vagas-em-588-cidades-bolsa-e-r-141-mil",
-   "titulo": "Mais Médicos abre 800 vagas em 588 cidades; bolsa é R$ 14,1 mil",
-   "resumo": "O programa Mais Médicos, criado pelo governo para aumentar a presença de profissionais de medicina em áreas mais remotas e desassistidas do país, abriu seleção para 791 vagas em 588 municípios, de 26 estados. A bolsa formação recebida...",
-   "corpo_html": "<p><strong>O programa Mais Médicos, criado pelo governo para aumentar a presença de profissionais de medicina em áreas mais remotas e desassistidas do país, abriu seleção para 791 vagas em 588 municípios, de 26 estados. A bolsa formação recebida pelos médicos é R$ 14,1 mil bruta</strong>.</p>\n\n<p>A seleção é direcionada tanto para profissionais brasileiros quanto para estrangeiros.<strong> A inscrição começou na quinta-feira e segue até 26 de dezembro, por meio da <a href=\"https://pgpp.agenciasus.org.br/login\" target=\"_blank\" rel=\"noopener nofollow\">Plataforma de Gerenciamento de Programas de Provimento (PGP)</a></strong>. </p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sus-mais-medicos-especialistas-supera-meta-e-chega-2036-contratos\" target=\"_blank\" rel=\"noopener nofollow\">SUS: Mais Médicos Especialistas supera meta e chega a 2.036 contratos.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-10/mais-medicos-especialistas-oferece-224-vagas-imediatas-em-nova-chamada\" target=\"_blank\" rel=\"noopener nofollow\">Mais Médicos Especialistas oferece 224 vagas imediatas em nova chamada.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-06/projeto-mais-medicos-especialistas-recebe-50-profissionais-no-rio\" target=\"_blank\" rel=\"noopener nofollow\">Projeto Mais Médicos Especialistas recebe 50 profissionais no Rio.</a></li></ul><strong>O Ministério da Saúde informou que 20% das vagas são reservadas para negros, quilombolas e indígenas. Há ainda cota para pessoas com deficiência (PcD), que varia de acordo com os quantitativos ofertados por localidade.</strong></p>\n\n<p>Este é o 46º ciclo do Programa Mais Médicos e inclui 19 Distritos Sanitários Especiais Indígenas.<strong> O Distrito Federal não será contemplado neste ciclo, porque está com todas as vagas ocupadas.</strong></p>\n\n<p>&gt;&gt; <a href=\"https://www.gov.br/saude/pt-br/acesso-a-informacao/participacao-social/chamamentos-publicos/2026/chamamento-publico-sgtes-no-33-2026-pmmb/quadro-de-vagas.xlsx\" target=\"_blank\" rel=\"noopener nofollow\">Consulte aqui o quantitativo de vagas</a> </p>\n\n<p>O programa é focado em regiões que encontram dificuldade de acesso à saúde, provimento de médicos e fixação desses profissionais. <strong>A iniciativa é direcionada principalmente para a atenção primária à saúde e para pacientes em territórios indígenas, populações em situação de rua e as privadas de liberdade.</strong></p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\"><strong>&gt;&gt; Siga o canal da Agência Brasil no WhatsApp</strong></a></p>\n\nA seleção prevê três perfis de médicos:\n\n<p>Perfil 1 - formados no Brasil ou com diploma revalidado no país e registro em Conselho Regional de Medicina (CRM)</p>\n\n<p>Perfil 2 - brasileiros formados no exterior e habilitados para exercer a medicina no país de formação</p>\n\n<p>Perfil 3 - estrangeiros formados no exterior e habilitados para exercer a medicina no país de formação</p>\n\n<p><strong>A participação no Mais Médicos não configura vínculo empregatício.</strong> O profissional não recebe salário, mas, sim, uma bolsa formação, sobre a qual incide desconto previdenciário.</p>\n\n<p><a href=\"https://www.gov.br/saude/pt-br/acesso-a-informacao/participacao-social/chamamentos-publicos/2026/chamamento-publico-sgtes-no-33-2026-pmmb/edital\" target=\"_blank\" rel=\"noopener nofollow\">De acordo com o edital</a>, o período de participação é 48 meses.</p>\n\n<p>A jornada é 36 horas semanais de atividades assistenciais, mais 8 horas de atividades formativas no primeiro ciclo. Em ciclos seguintes, a necessidade de atividade formativa é reduzida para 4 horas semanais.</p>\n\n<p>O <a href=\"https://www.gov.br/saude/pt-br/acesso-a-informacao/participacao-social/chamamentos-publicos/2026/chamamento-publico-sgtes-no-33-2026-pmmb/cronograma-do-edital\" target=\"_blank\" rel=\"noopener nofollow\">resultado final da seleção está previsto para 22 de fevereiro</a>. </p>",
-   "imagem": "dados/imagens/mais-medicos-abre-800-vagas-em-588-cidades-bolsa-e-r-141-mil.jpg",
-   "autor": "Bruno de Freitas Moura ─ Repórter da Agência Brasil",
-   "data_iso": "2026-12-18T10:58:00-03:00",
-   "editoria": "Saúde",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mais-medicos-abre-800-vagas-em-588-cidades-bolsa-e-r-141-mil",
-   "tags": [
-    "Programa Mais Médicos",
-    "Cidades",
-    "Negros",
-    "quilombolas",
-    "Indígenas",
-    "PCD"
    ]
   },
   {
@@ -2074,19 +2131,6 @@ window.GM_DADOS = {
    "tags": []
   },
   {
-   "id": "1855163",
-   "titulo": "ONU: Tráfico de drogas ameaça paz na África Ocidental e corrói instituições",
-   "resumo": "Enviado especial das Nações Unidas na região e no Sahel diz que com avanço, as transações deixaram de ser apenas uma questão de trânsito internacional para se tornar uma ameaça direta à estabilidade política, saúde pública e segurança...",
-   "corpo_html": "Enviado especial das Nações Unidas na região e no Sahel diz que com avanço, as transações deixaram de ser apenas uma questão de trânsito internacional para se tornar uma ameaça direta à estabilidade política, saúde pública e segurança regional.&nbsp;",
-   "imagem": "dados/imagens/1855163.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-18T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855163",
-   "tags": []
-  },
-  {
    "id": "dialogos-que-marcaram-o-ano",
    "titulo": "Diálogos que marcaram o ano",
    "resumo": "“Diálogos para entender o que é real” foi o tema do Pauta Pública em 2026. Para fechar o ano, preparamos uma retrospectiva com os destaques da temporada: conversas que buscaram entender como as disputas de narrativas ganharam uma nova...",
@@ -2158,25 +2202,6 @@ window.GM_DADOS = {
     "política",
     "saúde",
     "saúde pública"
-   ]
-  },
-  {
-   "id": "selecao-tv-brasil-2027-e-lancado-em-salvador-com-r-70-milhoes-do-fsa",
-   "titulo": "Seleção TV Brasil 2027 é lançado em Salvador com R$ 70 milhões do FSA",
-   "resumo": "As crianças brasileiras estão no centro da segunda edição do Seleção TV Brasil. O edital, lançado nesta quinta-feira (17) no NordesteLAB, em Salvador (BA), vai destinar R$ 70 milhões do Fundo Setorial do Audiovisual (FSA), via Agência...",
-   "corpo_html": "<p>As crianças brasileiras estão no centro da segunda edição do <a href=\"http://selecao.tvbrasil.ebc.com.br\" target=\"_blank\" rel=\"noopener nofollow\">Seleção TV Brasil.</a> <strong>O edital, lançado nesta quinta-feira (17) no NordesteLAB, em Salvador (BA), vai destinar R$ 70 milhões do Fundo Setorial do Audiovisual (FSA), via Agência Nacional do Cinema (Ancine), à produção de séries independentes para a televisão pública, nas linhas infantil, infantojuvenil e sociedade e cultura. </strong></p>\n\n<p><strong>O anúncio foi feito pela diretora-presidente da EBC, Antonia Pellegrino, e pela diretora de Conteúdo e Programação, Maria Augusta Ramos, no Teatro do Goethe-Institut.</strong></p>\n\n<!-- scald=483322:medio_4colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483322 -->\nDiretora-presidente da EBC, Antonia Pellegrino, disse que a escolha de Salvador reflete o compromisso da TV pública com a diversidade . <strong>Foto: Dandara Lima/EBC</strong><!--END copyright=483322-->\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ebc-lanca-edital-de-r-70-milhoes-para-o-audiovisual-independente\" target=\"_blank\" rel=\"noopener nofollow\">EBC e Ancine lançam edital para produções audiovisuais independentes.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-03/selecao-tv-brasil-conheca-os-12-contemplados-na-linha-sobre-natureza\" target=\"_blank\" rel=\"noopener nofollow\">Seleção TV Brasil: conheça os 12 contemplados na linha sobre natureza.</a></li></ul>A escolha de Salvador, segundo Antonia, reflete o compromisso da TV pública com a diversidade brasileira, com os muitos sotaques e com a multiplicidade da cultura do país.</p>\n\n<p>A diretora-presidente lembrou que a parceria com a Ancine, o Ministério da Cultura e o BRDE vem sendo construída desde o início de 2023 e consolidou a <strong>TV Brasil </strong>como parceira e janela do setor audiovisual.</p><p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil </strong>no WhatsApp</a></p>\n\n<p>Antonia também explicou a escolha das linhas desta edição.</p>\n\n<blockquote>\n<p>“Esses R$ 70 milhões, que são investidos em três linhas — infantil, infantojuvenil e sociedade e cultura —, demonstram a importância da criança como foco da política pública da comunicação pública. A gente entende que é fundamental que as nossas crianças tenham uma programação de qualidade, à disposição das famílias, de graça e livre de propaganda, para que nossas crianças formem um imaginário repleto de cultura brasileira”, afirmou.</p>\n</blockquote>\n\n<p>A segunda edição marca a continuidade da política pública, que a <strong>EBC </strong>pretende manter anualmente. O lançamento também é a última entrega do ciclo de gestão 2023-2026.</p>\n\nQuem pode participar\n\n<!-- scald=483325:medio_4colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483325 -->\n<!--copyright=483325-->Diretora de Conteúdo e Programação, Maria Augusta Ramos, reforçou a importância da diversidade nos produtos inscritos <strong>Foto: Dandara Lima/EBC</strong><!--END copyright=483325--><p><strong>Maria Augusta Ramos detalhou quem pode concorrer e por que o público infantil ganhou destaque.</strong></p>\n\n<blockquote>\n<p>“Para quem é esse Edital? Todas as produtoras inscritas na Ancine, independentemente de nível. É um edital que vai focar no conteúdo infantil e infantojuvenil, que é muito importante pra nossa grade, porque nós exibimos cinco horas por dia\", lembrou.</p>\n</blockquote>\n\n<p>A diretora de Conteúdo e Programação da EBC também reforçou a importância da diversidade nos produtos inscritos. \"Porque nós acreditamos e defendemos a pluralidade de raça, de gênero e de sotaques”, afirmou.</p>\n\n<p>Documentarista e integrante da Academia que concede o Oscar, com direito a voto na premiação, Maria Augusta também compartilhou a própria experiência como realizadora: o governo holandês investiu em seus filmes por meio da televisão pública daquele país.</p>\n\n<p>\"Por isso, tenho um apreço especial por estar desenvolvendo isso junto à <strong>EBC</strong>, junto à <strong>TV Brasil</strong>, para dar oportunidade para outros realizadores\", comemorou.</p>\n\n<p>Na abertura do lançamento, o coordenador-geral do NordesteLAB, Gabriel Pires, recebeu as diretoras no palco.</p>\n\n<blockquote>\n<p>“É um prazer, porque pela segunda vez Antonia está aqui para falar sobre esse edital. Na edição em que o NordesteLAB completou 10 anos, em 2025, ela também esteve aqui em Salvador pra falar da primeira edição. Desta vez, o lançamento nacional está acontecendo aqui no NordesteLAB”, disse.</p>\n</blockquote>\n\n \n\n<!-- scald=483327:cheio_8colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483327 -->\nGabriel Pires, coordenador geral do NordesteLab, a diretora-presidente da EBC, Antonia Pellegrino, e a diretora de Conteúdo e Programação, Maria Augusta Ramos, durante o lançamento do Edital Seleção TV Brasil 2027 no NordesteLAB, no Teatro do Goethe-Institut. <strong>Foto: </strong><strong>Dandara Lima/EBC</strong><!--END copyright=483327-->\n\nUm Brasil inteiro na tela\n\n<p>Com o mote “Novas histórias. Novos olhares. Um Brasil inteiro na tela.”, a segunda edição deve selecionar mais de 20 projetos de obras seriadas de documentário, ficção e animação. A linha infantil recebe séries de 26 ou 52 episódios, com 7 ou 13 minutos cada.</p>\n\n<p>A infantojuvenil, séries de 13 episódios de 26 minutos. Já a linha sociedade e cultura aceita séries de 13 ou 26 episódios, com 26 ou 52 minutos.</p>\n\n<p><strong>O edital garante pelo menos 30% dos recursos a proponentes do Norte, do Nordeste e do Centro-Oeste e 10%, no mínimo, ao Sul, a Minas Gerais e ao Espírito Santo. </strong>Os outros 60% ficam em ampla concorrência. Metade do valor também tem destino garantido: projetos com mulheres na produção, no roteiro ou na direção.</p>\n\n<p>Já as empresas vocacionadas, com maioria de sócios negros, indígenas ou com deficiência, ficam com 25% dos recursos, fatia que inclui uma reserva de 15% para empresas com maioria de sócios negros.</p>\n\n<p>As obras selecionadas serão exibidas na <strong>TV Brasil</strong>, nas emissoras da Rede Nacional de Comunicação Pública (RNCP) e na Tela Brasil, plataforma pública de streaming do Ministério da Cultura.</p>\n\n<p>A publicação do edital está prevista para janeiro, mas a lista com os materiais criativos exigidos na inscrição já está disponível em <a href=\"http://selecao.tvbrasil.ebc.com.br\" target=\"_blank\" rel=\"noopener nofollow\">selecao.tvbrasil.ebc.com.br</a>.</p>\n\nResultados da primeira edição\n\n<p><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2024-10/ebc-edital-para-producao-audiovisual-preve-regionalizacao-e-inclusao\" target=\"_blank\" rel=\"noopener nofollow\">A primeira edição do Seleção TV Brasil</a> recebeu 1.676 propostas de todos os estados e selecionou 39 projetos. As obras começam a chegar à tela em 2027.</p>\n\n<p>Entre elas estão o longa documental <em>Sagrado</em>, eleito melhor documentário no festival <em>É Tudo Verdade 2026</em>, e as produções <em>Copa das Favelas </em>e <em>O Maior Festival de Várzea do Mundo</em>, que devem estrear no ano em que o Brasil recebe a Copa do Mundo de Futebol Feminino.</p>\n\n<p>O NordesteLAB, maior encontro de mercado audiovisual das regiões Norte, Nordeste e Centro-Oeste, segue até sexta-feira (18), no Goethe-Institut, em Salvador.</p>\n\nServiço\n\n<p><strong>Seleção TV Brasil 2027</strong></p>\n\n<p>Investimento: R$ 70 milhões do Fundo Setorial do Audiovisual (FSA)</p>\n\n<p>Linhas: infantil, infantojuvenil e sociedade e cultura</p>\n\n<p>Quem pode participar: produtoras audiovisuais registradas na Ancine</p>\n\n<p>Inscrições: a partir da publicação do edital, prevista para janeiro, por 45 dias corridos</p>\n\n<p>Mais informações: <a href=\"http://selecao.tvbrasil.ebc.com.br\" target=\"_blank\" rel=\"noopener nofollow\">selecao.tvbrasil.ebc.com.br</a></p>",
-   "imagem": "dados/imagens/selecao-tv-brasil-2027-e-lancado-em-salvador-com-r-70-milhoes-do-fsa.jpeg",
-   "autor": "EBC",
-   "data_iso": "2026-12-17T19:22:00-03:00",
-   "editoria": "Cultura",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/selecao-tv-brasil-2027-e-lancado-em-salvador-com-r-70-milhoes-do-fsa",
-   "tags": [
-    "EBC",
-    "TV Brasil",
-    "Fundo Setorial do Audiovisual",
-    "Seleção TV Brasil",
-    "audiovisual"
    ]
   },
   {
@@ -2460,23 +2485,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "inep-reaplica-enem-partir-de-hoje-para-quem-perdeu-provas-regulares",
-   "titulo": "Inep reaplica Enem a partir de hoje para quem perdeu provas regulares",
-   "resumo": "O Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (Inep) reaplica nesta terça (15) e quarta-feira (16) o Exame Nacional do Ensino Médio (Enem) 2026 para os inscritos que perderam um ou dois dias de provas da...",
-   "corpo_html": "<p>O Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (Inep) reaplica nesta terça (15) e quarta-feira (16) o Exame Nacional do Ensino Médio (Enem) 2026 para os inscritos que perderam um ou dois dias de provas da aplicação regular, realizada nos dias 8 e 15 de novembro.</p>\n\n<p><strong>Somente têm direito à reaplicação os inscritos que solicitaram nova chance ao Inep, em razão de terem sido acometidos por doenças infectocontagiosas previstas no edital ou serem impactados por problemas logísticos como desastres naturais que comprometam a infraestrutura dos locais de prova.</strong> Entre os desastres naturais estão falta de energia elétrica que prejudique a visibilidade pela ausência de luz natural e erros nos procedimentos de aplicação que causem prejuízo comprovado aos participantes.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/enem-2026-saiba-o-local-de-reaplicacao-das-provas-nesta-semana\" target=\"_blank\" rel=\"noopener nofollow\">Enem 2026: saiba como consultar local de reaplicação de provas.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/mec-lanca-curso-de-educacao-digital-para-alunos-da-ensino-basico\" target=\"_blank\" rel=\"noopener nofollow\">MEC lança curso de educação digital para alunos do ensino básico.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/ia-na-educacao-exige-capacitacao-de-professores-dizem-especial\" target=\"_blank\" rel=\"noopener nofollow\">IA na educação exige capacitação de professores, dizem especialistas.</a></li></ul>Os candidatos precisam ter tido a justificativa de ausência, no pedido de reaplicação, aceita pelo instituto vinculado ao Ministério da Educação (MEC). Para consultar a situação, os inscritos podem consultar o resultado do pedido por meio da <a href=\"https://enem.inep.gov.br/participante/#!/\" target=\"_blank\" rel=\"noopener nofollow\">Página do Participante</a>, no portal do Inep. É preciso fazer login com o número do Cadastro de Pessoa Física (CPF) e senha.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no WhatsApp</a></p>\n\nHorário das provas\n\n<p><strong>Haverá apenas uma <a href=\"https://mecnormas.mec.gov.br/pesquisa/detalhar/15959\" target=\"_blank\" rel=\"noopener nofollow\">reaplicação do exame</a> na edição de 2026.</strong></p>\n\n<p>Nesta terça-feira, a abertura dos portões dos locais de reaplicação do exame ocorrerá às 12h e o fechamento às 13h. O início das provas está marcado para as 13h30 (horário de Brasília).</p>\n\n<p><strong>De acordo com o <a href=\"https://mecnormas.mec.gov.br/pesquisa/detalhar/11900\" target=\"_blank\" rel=\"noopener nofollow\">edital</a> que estabelece as regras desta edição, a prova terá a duração de cinco horas e 30 minutos.</strong></p>\n\n<p>No primeiro dia, os candidatos responderão a 45 questões de linguagens (língua portuguesa, literatura, língua estrangeira, artes, educação física e tecnologias da informação e comunicação) e mais 45 itens de ciências humanas (história, geografia, filosofia e sociologia). Também deverão produzir uma redação.</p>\n\n<p>No segundo dia, quarta-feira, serão aplicadas, com prazo de duração de cinco horas, 90 questões objetivas, sendo 45 de matemática e 45 de ciências da natureza (química, física e biologia).</p>\n\nO que levar\n\n<p><strong>Os participantes da reaplicação neste primeiro dia devem ficar atentos ao que levar para os locais de prova, uma vez que, por questões de segurança, uma série de itens são vetados, como eletrônicos (celulares, relógios digitais ou analógicos, fones de ouvido e chaves com alarme)</strong>. Lápis, borracha, óculos escuros e chapéus também não podem ser usados durante a prova.</p>\n\n<p>Por outro lado, são indispensáveis para a realização da prova a apresentação de um documento oficial com foto e o uso de caneta esferográfica, de tinta preta e feita de material transparente, para transcrever a redação e fazer as marcações das questões objetivas no caderno de respostas.</p>\n\n<p>Como os candidatos vão encarar 5 horas e meia de prova, é recomendável levar um lanche para repor as energias durante o exame. Alimentos, assim como medicações, são permitidos.</p>\n\nEnem PPL\n\n<p><strong>O Inep também aplicará, nesta terça e quarta, o Enem para Pessoas Privadas de Liberdade ou sob medida socioeducativa que inclua privação de liberdade, chamado de Enem PPL.</strong></p>\n\n<p>As provas serão realizadas dentro das unidades prisionais e socioeducativas indicadas pelas unidades da federação.</p>\n\nEnem 2026\n\n<p>Em novembro, o Enem 2026 registrou 5,05 milhões de inscritos confirmados. O segundo dia registrou taxa de abstenção de 36%, enquanto o primeiro dia teve 32% de ausências.</p>\n\n<p>Os gabaritos oficiais da aplicação regular do Enem de 2026 estão disponíveis no portal do Inep, na página de Provas e Gabaritos.</p>\n\n<p><strong>O resultado do Enem, com as notas individuais de cada estudante, está previsto para ser divulgado em 18 de janeiro de 2027.</strong></p>\n\n<p>As notas poderão ser utilizadas para concorrer a quase 1,5 milhão de oportunidades de ingresso no ensino superior por meio do Sistema de Seleção Unificada (Sisu), do Programa Universidade para Todos (Prouni) e do Fundo de Financiamento Estudantil (Fies).</p>\n\n<p>Os resultados individuais do Enem também podem ser aproveitados nos processos seletivos de instituições de ensino superior que têm convênio com o Inep para aceitar as notas do exame.</p>",
-   "imagem": "dados/imagens/inep-reaplica-enem-partir-de-hoje-para-quem-perdeu-provas-regulares.jpg",
-   "autor": "Daniella Almeida - Repórter da Agência Brasil",
-   "data_iso": "2026-12-15T10:51:00-03:00",
-   "editoria": "Educação",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/inep-reaplica-enem-partir-de-hoje-para-quem-perdeu-provas-regulares",
-   "tags": [
-    "Enem 2026",
-    "provas",
-    "reaplicação"
-   ]
-  },
-  {
    "id": "avioes-colidem-no-solo-em-aeroporto-de-nova-york",
    "titulo": "Aviões colidem no solo em aeroporto de Nova York",
    "resumo": "As caudas de dois aviões colidiram no solo no Aeroporto Internacional John F. Kennedy, em Nova York, durante a madrugada, causando ferimentos leves em três pessoas, mas sem interromper as operações do terminal, informaram autoridades nesta...",
@@ -2512,26 +2520,6 @@ window.GM_DADOS = {
     "WTT Finals",
     "Campeão",
     "Ranking Mundial"
-   ]
-  },
-  {
-   "id": "espanha-conquista-titulo-da-copa-do-mundo-de-vela-no-rio-de-janeiro",
-   "titulo": "Espanha conquista o título da Copa do Mundo de vela no Rio de Janeiro",
-   "resumo": "A Espanha levantou a taça da segunda edição Copa do Mundo de Vela (SSL Gold Cup 2026) no Rio de Janeiro. No último domingo (13), a equipe ibérica venceu a regata final na Baía de Guanabara, que reuniu as quatro melhores seleções entre 40...",
-   "corpo_html": "<p>A Espanha levantou a taça da segunda edição Copa do Mundo de Vela (SSL Gold Cup 2026) no Rio de Janeiro. No último domingo (13), a equipe ibérica venceu a regata final na Baía de Guanabara, que reuniu as quatro melhores seleções entre 40 nações participantes. Os franceses terminaram em segundo lugar, seguido por canadenses e lituanos. </p>\n\n<p>Foi o primeiro título dos ibéricos na competição. Há três anos, eles terminaram em quarto lugar em casa, na edição inaugural do Mundial realizada na Ilha Gran Canária. Na ocasião, a Hungria foi a vencedora. </p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/brasil-luta-mas-e-eliminado-nas-quartas-do-mundial-de-vela-no-rj\" target=\"_blank\" rel=\"noopener nofollow\">Brasil luta, mas é eliminado nas quartas do Mundial de Vela no RJ .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/lucas-pinheiro-fatura-dobradinha-nos-alpes-franceses-no-fim-de-semana\" target=\"_blank\" rel=\"noopener nofollow\">Lucas Pinheiro fatura dobradinha nos Alpes Franceses no fim de semana.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/titulo-da-copinha-coroa-ano-historico-da-ferroviaria-na-base-feminina\" target=\"_blank\" rel=\"noopener nofollow\">Título da Copinha coroa ano histórico da Ferroviária na base feminina.</a></li></ul>‘’O grande segredo foi o trabalho em equipe, que proporcionou decisões táticas corretas para essa final. Foi uma regata bastante dura, mas conseguimos administrar bem a nossa vantagem e sair campeões. Feliz por levar mais um título de Copa do Mundo para a Espanha. Sei que a vela é um pouco menor, mas é um título de expressão’', disse Roberto Bermúdez de Castro, líder da equipe, referindo-se à conquista do bicampeonato mundial de futebol masculino em julho, nos Estados Unidos.</p>\n\n<p>&gt;&gt; Siga o canal da Agência Brasil no <a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">WhatsApp</a></p>\n\n<blockquote>\n\n \n\n \n\n \n\n<a href=\"https://www.instagram.com/reel/Dg5b5nOoQPM/?utm_source=ig_embed&amp;amp;utm_campaign=loading\" target=\"_blank\" rel=\"noopener nofollow\"></a>\n\n<a href=\"https://www.instagram.com/reel/Dg5b5nOoQPM/?utm_source=ig_embed&amp;amp;utm_campaign=loading\" target=\"_blank\" rel=\"noopener nofollow\">Ver esse post no Instagram</a>\n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n<p><a href=\"https://www.instagram.com/reel/Dg5b5nOoQPM/?utm_source=ig_embed&amp;amp;utm_campaign=loading\" target=\"_blank\" rel=\"noopener nofollow\">Um post compartilhado por SSL Gold Cup (@sslgoldcup)</a></p>\n\n</blockquote>\n\n<p>Na decisão do título em regata única no domingo (13), o Canadá liderou o início da prova, mas logo foi ultrapassado pela Espanha, que se manteve em primeiro lugar até cruzar a linha de chegada.</p>\n\n<p>O Brasil, comandado pelo bicampeão olímpico Robert Scheidt (Atlanta 1996 e Atenas 2004), foi eliminado nas<a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/brasil-luta-mas-e-eliminado-nas-quartas-do-mundial-de-vela-no-rj\" target=\"_blank\" rel=\"noopener nofollow\"><strong> quartas de final,</strong></a> coincidentemente por dois dos finalistas (Espanha e França), classificados à semifinal pelo na última sexta (11).</p>",
-   "imagem": "dados/imagens/espanha-conquista-titulo-da-copa-do-mundo-de-vela-no-rio-de-janeiro.jpg",
-   "autor": "Agência Brasil",
-   "data_iso": "2026-12-14T18:00:00-03:00",
-   "editoria": "Esporte",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/espanha-conquista-titulo-da-copa-do-mundo-de-vela-no-rio-de-janeiro",
-   "tags": [
-    "Esportes",
-    "copa do mundo de vela",
-    "Espanha",
-    "Campeã Mundial",
-    "Baía de Guanabara. SSL Gold Cup",
-    "brasil"
    ]
   },
   {
