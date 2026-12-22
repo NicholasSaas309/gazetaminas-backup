@@ -8,7 +8,7 @@ window.GM_DADOS = {
   "Brasil de Fato"
  ],
  "credito_fonte": "Agência Brasil • ONU News • Agência Pública • Brasil de Fato",
- "atualizado_em": "2026-12-22T12:13:14.040630+00:00",
+ "atualizado_em": "2026-12-22T19:42:37.951337+00:00",
  "editorias": [
   "Política",
   "Economia",
@@ -23,6 +23,384 @@ window.GM_DADOS = {
   "Geral"
  ],
  "noticias": [
+  {
+   "id": "invasao-de-cuba-e-possivel-mas-custo-politico-para-os-eua-seria-muito-alto-aponta-especial",
+   "titulo": "Invasão de Cuba é possível, mas custo político para os EUA seria muito alto, aponta especialista",
+   "resumo": "Com a ampliação das sanções contra Cuba e o sequestro do presidente da Venezuela, Nicolás Maduro, uma possível invasão dos Estados Unidos à ilha socialista é uma ameaça cada vez mais presente, mas represada pelas possíveis consequências...",
+   "corpo_html": "Com a ampliação das sanções contra Cuba e o sequestro do presidente da Venezuela, Nicolás Maduro, uma possível invasão dos Estados Unidos à ilha socialista é uma ameaça cada vez mais presente, mas represada pelas possíveis consequências políticas, avalia o especialista em comunicação política, Amauri Chamorro. “Eu acho que eles teriam sim a capacidade, eles […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/22/invasao-de-cuba-e-possivel-mas-custo-politico-para-os-eua-seria-muito-alto-aponta-especialista/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Ana Rosa Carrara",
+   "data_iso": "2026-12-22T18:59:29+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/22/invasao-de-cuba-e-possivel-mas-custo-politico-para-os-eua-seria-muito-alto-aponta-especialista/",
+   "tags": [
+    "Rádio Brasil de Fato",
+    "afeganistão",
+    "Amauri Chamorro",
+    "análise política",
+    "cálculo político",
+    "capacidade militar dos EUA"
+   ]
+  },
+  {
+   "id": "memorial-oliveira-silveira-ganha-novo-espaco-e-celebra-legado-na-casa-de-cultura-mario-qui",
+   "titulo": "Memorial Oliveira Silveira ganha novo espaço e celebra legado na Casa de Cultura Mario Quintana, em Porto Alegre",
+   "resumo": "Espaço reúne parte do acervo pessoal do escritor, jornalista e professor gaúcho, um dos articuladores da criação do 20 de Novembro como Dia da Consciência Negra Fonte",
+   "corpo_html": "Espaço reúne parte do acervo pessoal do escritor, jornalista e professor gaúcho, um dos articuladores da criação do 20 de Novembro como Dia da Consciência Negra\n<p><a href=\"https://www.brasildefato.com.br/2026/12/22/memorial-oliveira-silveira-ganha-novo-espaco-e-celebra-legado-na-casa-de-cultura-mario-quintana-em-porto-alegre/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Fabiana Reinholz",
+   "data_iso": "2026-12-22T18:43:05+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/22/memorial-oliveira-silveira-ganha-novo-espaco-e-celebra-legado-na-casa-de-cultura-mario-quintana-em-porto-alegre/",
+   "tags": [
+    "Cultura",
+    "20 de novembro",
+    "acervo cultural",
+    "afrofuturismo",
+    "arte e cultura negra",
+    "ativismo negro"
+   ]
+  },
+  {
+   "id": "russia-rechaca-acusacoes-de-envolvimento-em-explosoes-na-servia-entenda-o-caso",
+   "titulo": "Rússia rechaça acusações de envolvimento em explosões na Sérvia; entenda o caso",
+   "resumo": "O governo russo rejeitou as acusações de que seus serviços de inteligência estariam envolvidos nas explosões registradas em uma fábrica de artigos para defesa militar na Sérvia, em 12 de dezembro. As suspeitas foram levantadas por veículos...",
+   "corpo_html": "O governo russo rejeitou as acusações de que seus serviços de inteligência estariam envolvidos nas explosões registradas em uma fábrica de artigos para defesa militar na Sérvia, em 12 de dezembro. As suspeitas foram levantadas por veículos de comunicação dos Estados Unidos, que citaram avaliações de agências de inteligência estadunidenses sobre uma possível participação russa […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/22/russia-rechaca-acusacoes-de-envolvimento-em-explosoes-na-servia-entenda-o-caso/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Serguei Monin",
+   "data_iso": "2026-12-22T18:22:14+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/22/russia-rechaca-acusacoes-de-envolvimento-em-explosoes-na-servia-entenda-o-caso/",
+   "tags": [
+    "Internacional",
+    "8",
+    "acusações contra Rússia",
+    "acusações infundadas",
+    "acusações sem provas",
+    "análise de inteligência"
+   ]
+  },
+  {
+   "id": "justica-da-argentina-condena-equipe-medica-de-diego-maradona-pela-morte-do-ex-jogador",
+   "titulo": "Justiça da Argentina condena equipe médica de Diego Maradona pela morte do ex-jogador",
+   "resumo": "Mais de seis anos após a morte de Diego Armando Maradona e depois de um primeiro julgamento anulado por um escândalo judicial, a Justiça da província de Buenos Aires condenou nesta terça-feira (22) o neurocirurgião Leopoldo Luque a dez...",
+   "corpo_html": "Mais de seis anos após a morte de Diego Armando Maradona e depois de um primeiro julgamento anulado por um escândalo judicial, a Justiça da província de Buenos Aires condenou nesta terça-feira (22) o neurocirurgião Leopoldo Luque a dez anos de prisão e outros dez de impedimento de exercer a medicina, ao considerá-lo responsável pelo […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/22/justica-da-argentina-condena-equipe-medica-de-diego-maradona-pela-morte-do-ex-jogador/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-22T18:03:58+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/22/justica-da-argentina-condena-equipe-medica-de-diego-maradona-pela-morte-do-ex-jogador/",
+   "tags": [
+    "Internacional",
+    "acusação de homicídio",
+    "acusação de omissão",
+    "análise de culpa",
+    "argentina",
+    "condena médica"
+   ]
+  },
+  {
+   "id": "brasil-com-3379-casos-de-mpox-em-2026-brasil-reforca-importancia-vacinacao",
+   "titulo": "Com 3.379 casos de Mpox, Brasil reforça importância da vacinação",
+   "resumo": "O Brasil já contabilizou 3.379 casos de mpox em 2026. Desse total, 351 pessoas diagnosticadas com a doença infecciosa causada pelo Monkeypox virus tiveram que ser hospitalizadas. Cinco pessoas morreram: três no Rio de Janeiro e duas em São...",
+   "corpo_html": "<p><strong>O Brasil já contabilizou 3.379 casos de mpox em 2026. Desse total, 351 pessoas diagnosticadas com a doença infecciosa causada pelo Monkeypox virus tiveram que ser hospitalizadas. Cinco pessoas morreram: três no Rio de Janeiro e duas em São Paulo.</strong></p>\n\n<p>Os dados foram divulgados pelo Ministério da Saúde nesta terça-feira (22). Segundo a pasta, <strong>94,3% das pessoas que adoeceram são do sexo masculino e 44,8% têm entre 30 e 39 anos.</strong> Além disso, 33% das pessoas infectadas vivem com HIV e 24% estão imunocomprometidas têm o sistema imunológico enfraquecido.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-distribui-2800-frascos-de-vacina-contra-virus-mpox\" target=\"_blank\" rel=\"noopener nofollow\">São Paulo distribui 2,8 mil frascos de vacina contra vírus Mpox.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-entrega-sp-3-mil-frascos-de-vacina-contra-mpox\" target=\"_blank\" rel=\"noopener nofollow\">Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mpox-entenda-sintomas-transmissao-vacinacao-e-tratamento\" target=\"_blank\" rel=\"noopener nofollow\">Mpox: entenda sintomas, transmissão, vacinação e tratamento.</a></li></ul>Como estão mais suscetíveis a desenvolver formas graves da doença, pessoas vulneráveis em termos de saúde, como quem vive com HIV e/ou tem imunidade baixa (CD4 inferior a 200 células/mm3) podem se vacinar contra o vírus.</p>\n\n<p>Também pode se vacinar quem usa medicamentos antirretrovirais para prevenir a infecção pelo HIV; profissionais de laboratórios clínicos que manipulam amostras de material biológico que possam conter o vírus mpox, bem como pessoas que têm entre 18 e 49 anos de idade e que tiveram contato de alto risco com o vírus.</p>\n\n<p><strong>Segundo o diretor do Programa Nacional de Imunizações, Eder Gatti, o objetivo da vacina não é impedir que a pessoa que tenha contato com o vírus adoeça, já que sua eficácia gira em torno de 80% para quem toma as duas doses, mas sim evitar casos graves.</strong> Ainda de acordo com Gatti, desde que começou a utilizar a vacina, o <strong>Brasil já distribuiu mais de 107 mil doses, das quais mais de 72 mil foram aplicadas.</strong></p>\n\nOrientações\n\n<p><strong>Segundo o ministro da Saúde, Alexandre Padilha, a análise das últimas dez semanas — de 4 de outubro a 19 de dezembro — indica uma desaceleração na progressão de novos casos nos estados mais afetados, mas também um leve aumento em alguns estados das regiões Nordeste e Centro-Oeste, e também no Rio Grande do Sul.</strong></p>\n\n<p>“Por isso, as orientações e as medidas de prevenção precisam ser reforçadas”, comentou Padilha ao participar, esta manhã, de uma coletiva de imprensa para <strong>reforçar as</strong> <strong>medidas de prevenção e assistência diante da chegada das festas de fim de ano e do carnaval.</strong></p>\n\n<blockquote>\n<p>“É preciso manter o alerta. Queremos chamar a atenção, reforçar as medidas de prevenção adequadas, sobretudo neste final de ano,” explicou.</p>\n</blockquote>\n\n<p>Os 3.379 casos confirmados foram registrados em 24 das 27 unidades federativas do país. Em números absolutos, <strong>São Paulo é o estado que concentra o maior número de casos, 1.024. Na sequência vêm Rio de Janeiro (894), Ceará (486) e Paraíba (97).</strong> Já em termos proporcionais, as maiores incidências são as calculadas no Rio de Janeiro e no Ceará (5,2 casos a cada 100 mil habitantes), seguidos pela Paraíba (2,3).</p>\n\n<p><strong>Atualmente, há 65 pessoas internadas devido às complicações da doença. Seis delas estão em unidades de terapia intensiva (UTIs).</strong></p>\n\nInformação\n\n<p><strong>Para Padilha, é fundamental que a população saiba reconhecer as lesões na pele, pois, assim, pode evitar o contato direto com feridas de pessoas infectadas. E orientar a pessoa a procurar ajuda.</strong></p>\n\n<blockquote>\n<p>“Todo mundo tem que conhecer a lesão e evitar o contato de pele. E orientar a pessoa a ir a uma unidade de saúde o mais rápido possível para fazer os exames”, acrescentou Padilha, garantindo que todos os estados estão devidamente abastecidos com os kits para a realização de exames no Sistema Único de Saúde (SUS).</p>\n</blockquote>\n\n<p>“Procurar [o serviço de saúde] logo nos primeiros sintomas é importante [também] para a vigilância [sanitária]”, afirmou Padilha, explicando que é com base nos dados epidemiológicos que o ministério planeja a compra e a distribuição de vacinas e de <em>kits</em> de testagem. Além disso, segundo o ministro, dos casos suspeitos testados, cerca de 60% estão sendo descartados.</p>",
+   "imagem": "dados/imagens/brasil-com-3379-casos-de-mpox-em-2026-brasil-reforca-importancia-vacinacao.jpg",
+   "autor": "Alex Rodrigues - Repórter da Agência Brasil",
+   "data_iso": "2026-12-22T14:33:00-03:00",
+   "editoria": "Saúde",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-com-3379-casos-de--mpox-em-2026-brasil-reforca-importancia-vacinacao",
+   "tags": [
+    "mpox",
+    "brasil",
+    "casos",
+    "vacinação",
+    "ministro da Saúde",
+    "Alexandre Padilha"
+   ]
+  },
+  {
+   "id": "seis-em-cada-dez-roubos-na-capital-paulista-tem-celulares-como-alvo",
+   "titulo": "Seis em cada dez roubos na capital paulista têm celulares como alvo",
+   "resumo": "Um levantamento do Instituto Sou da Paz, com base em dados da Secretaria de Segurança Pública, mostrou que o roubo de celulares representou 60,9% do total de crimes de roubo de rua na cidade de São Paulo, de janeiro a outubro deste ano. A...",
+   "corpo_html": "<p><strong>Um levantamento do Instituto Sou da Paz, com base em dados da Secretaria de Segurança Pública, mostrou que o roubo de celulares representou 60,9% do total de crimes de roubo de rua na cidade de São Paulo, de janeiro a outubro deste ano. </strong></p>\n\n<p>A proporção se manteve estável e é similar às observadas nos dois anos anteriores: 60,4% em 2025 e 60,2% em 2024.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mais-de-500-celulares-sao-recuperados-em-operacao-no-rio\" target=\"_blank\" rel=\"noopener nofollow\">Mais de 500 celulares são recuperados em operação no Rio.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/estado-de-sp-tem-queda-em-roubos-de-celulares-entre-janeiro-e-setembro\" target=\"_blank\" rel=\"noopener nofollow\">Estado de SP tem queda em roubos de celulares entre janeiro e setembro.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-10/governo-cria-programa-nacional-para-bloquear-celulares-em-presidios\" target=\"_blank\" rel=\"noopener nofollow\">Governo cria programa nacional para bloquear celulares em presídios.</a></li></ul>Não estão incluídos nessa estatística, os roubos de veículos, de cargas e a banco. <strong>No caso dos furtos, a proporção é menor: 40,6% do total envolvem a subtração de aparelhos celulares.</strong></p>\n\n<p>A capital paulista registrou 42.622 roubos de celular (65% do total do estado) e 80.289 furtos desses equipamentos (68,3% do total do estado).</p>\n\n<p>De acordo com o Código Penal brasileiro, no furto não há confronto contra a vítima, enquanto no roubo há intimidação ou agressão<!--TgQPHd||||[]-->.</p>\n\nBairros\n\n<p><strong>O bairro de Pinheiros lidera o <em>ranking</em> de área com mais roubos e furtos de celular desde 2024.</strong> Em relação aos furtos, a localidade da zona oeste da cidade, concentra 5% do total da cidade. Em cinco anos, o furto desses aparelhos cresceu 91% no bairro, atingindo 4.147 ocorrências nos dez primeiros meses deste ano.</p>\n\n<p>Cinco bairros concentram um quinto dos furtos de celular na cidade: Pinheiros, Bela Vista, Consolação, Brás e Barra Funda.</p>\n\n<p>Em relação aos roubos, Pinheiros teve 1.289 ocorrências, ou seja, 3% do total da cidade no período. Pouco mais de 10% de todos os roubos desses equipamentos estão concentrados também em cinco bairros: Pinheiros, Capão Redondo, República, Consolação e Santo Amaro.</p>\n\n<p>Segundo o coordenador de projetos do Instituto Sou da Paz, Rafael Rocha, esses crimes têm impacto significativo na sensação de insegurança da população, porque o roubo ou furto do celular não é apenas uma perda material, mas também a exposição ao risco de golpes financeiros e à violação de informações pessoais. </p>\n\n<p>O levantamento do Instituto Sou da Paz mostra que de 2021 a 2023 os celulares ganharam espaço entre os bens visados por criminosos, com os roubos desse tipo de equipamento crescendo 35%, acima da alta de 5% dos roubos em geral.</p>\n\n<p>Com isso, o roubo de celulares, que representavam 51,9% do total desses delitos em 2021, passou a responder 66,6% em 2023. No período de 2024 a 2026, tanto os roubos de celular quanto os roubos em geral apresentaram movimentos semelhantes de queda. </p>",
+   "imagem": "dados/imagens/seis-em-cada-dez-roubos-na-capital-paulista-tem-celulares-como-alvo.jpg",
+   "autor": "Vitor Abdala – Repórter da Agência Brasil",
+   "data_iso": "2026-12-22T14:01:00-03:00",
+   "editoria": "Geral",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/seis-em-cada-dez-roubos-na-capital-paulista-tem-celulares-como-alvo",
+   "tags": [
+    "Roubo",
+    "Furto",
+    "Celular",
+    "São Paulo",
+    "Segurança Pública",
+    "Instituto Sou da Paz"
+   ]
+  },
+  {
+   "id": "frei-sergio-gorgen-da-nome-ao-primeiro-assentamento-federal-da-reforma-agraria-em-bage-rs",
+   "titulo": "Frei Sérgio Görgen dá nome ao primeiro assentamento federal da reforma agrária em Bagé (RS)",
+   "resumo": "O legado de Frei Sérgio Antônio Görgen, religioso franciscano e liderança histórica da luta pela terra, será homenageado com a criação do primeiro assentamento federal da reforma agrária em Bagé, na região da Campanha do Rio Grande do Sul....",
+   "corpo_html": "O legado de Frei Sérgio Antônio Görgen, religioso franciscano e liderança histórica da luta pela terra, será homenageado com a criação do primeiro assentamento federal da reforma agrária em Bagé, na região da Campanha do Rio Grande do Sul. Batizado de Assentamento Frei Sérgio, o projeto tem 204,9 hectares e capacidade para receber 12 famílias […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/22/frei-sergio-gorgen-da-nome-ao-primeiro-assentamento-federal-da-reforma-agraria-em-bage-rs/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-22T15:52:12+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/22/frei-sergio-gorgen-da-nome-ao-primeiro-assentamento-federal-da-reforma-agraria-em-bage-rs/",
+   "tags": [
+    "Reforma Agrária",
+    "agricultura familiar",
+    "agricultura familiar no rs",
+    "assentamento federal",
+    "Assentamento Frei Sérgio",
+    "assentamentos federais"
+   ]
+  },
+  {
+   "id": "ministro-defende-frente-ampla-com-lealdade-lula-no-congresso",
+   "titulo": "Ministro defende frente ampla com lealdade a Lula no Congresso",
+   "resumo": "O ministro das Relações Institucionais, José Guimarães, defendeu nesta terça-feira (22) a manutenção de um governo de frente ampla no próximo mandato do presidente Luiz Inácio Lula da Silva. Ele afirmou que os partidos que irão integrar a...",
+   "corpo_html": "<p><strong>O ministro das Relações Institucionais, José Guimarães, defendeu nesta terça-feira (22) a manutenção de um governo de frente ampla no próximo mandato do presidente Luiz Inácio Lula da Silva.</strong> Ele afirmou que os partidos que irão integrar a nova gestão precisam demonstrar lealdade e fidelidade ao governo nas votações do Congresso Nacional, e que a falta desse compromisso foi \"falha do terceiro mandato\".</p>\n\n<blockquote>\n<p>\"Defendo o governo de frente ampla desde que se exercite lealdade e fidelidade. Quem está no governo é para votar com o governo. Foi falho o terceiro governo, eu espero que agora, no quarto governo, a gente corrija isso\", afirmou, durante coletiva de despedida do ministério.</p>\n</blockquote>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/recesso-parlamentar-comeca-nesta-quarta-feira\" target=\"_blank\" rel=\"noopener nofollow\">Recesso parlamentar começa nesta quarta-feira.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/movimentacoes-no-senado-antecipam-disputa-pelo-comando-da-casa-em-2027\" target=\"_blank\" rel=\"noopener nofollow\">Movimentações no Senado antecipam disputa pelo comando da Casa em 2027.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/moraes-reduz-pena-de-mais-50-condenados-por-tentativa-de-golpe\" target=\"_blank\" rel=\"noopener nofollow\">Moraes reduz pena de mais 50 condenados por tentativa de golpe .</a></li></ul>\"Quem for para o governo é para ser 100% governo. Não é ser governo à noite e no outro dia estar votando contra o governo no Congresso Nacional\", enfatizou.</p>\n\n<p><strong>De acordo com Guimarães, o resultado eleitoral e a mobilização observada durante a campanha produziram novas lideranças e atores políticos que deverão ser considerados por Lula na formação e na condução do próximo governo.</strong></p>\n\nComposição\n\n<p><strong>Embora já tenha anunciado alguns <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros\" target=\"_blank\" rel=\"noopener nofollow\">nomes para o próximo mandato</a>, o presidente Lula ainda negocia a composição de seu próximo governo.</strong> Segundo reportagens publicadas pela imprensa, a montagem da nova Esplanada prevê a ampliação do espaço de partidos de centro e centro-direita, incluindo legendas que apoiaram candidaturas adversárias na última eleição, em uma tentativa de fortalecer a base governista no Congresso Nacional.</p>\n\n<p>A estratégia busca garantir maior sustentação parlamentar em um cenário considerado mais desafiador a partir de 2027, especialmente no Senado, que terá uma composição mais inclinada à direita e <a href=\"http://[https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/movimentacoes-no-senado-antecipam-disputa-pelo-comando-da-casa-em-2027\" target=\"_blank\" rel=\"noopener nofollow\">maior presença da oposição</a> bolsonarista.</p>\n\nDespedida\n\n<p>De saída do governo após cerca de sete meses à frente da Secretaria de Relações Institucionais (SRI), o ministro informou que, nos próximos meses, vai se dedicar ao tratamento de uma anemia \"forte\" e, a partir do ano que vem, deve assumir o cargo de secretário de Proteção Social do Ceará, a convite do governador reeleito Elmano de Freitas (PT). Ele também pretende retomar o cargo de vice-presidente nacional do PT e atuar no fortalecimento da legenda pelos próximos anos.</p>\n\n<p><strong>Guimarães explicou sua decisão de não disputar as eleições este ano no Ceará, abrindo mão de provável novo mandato para ajudar na reeleição de Lula.</strong> \"Todos vocês sabem que eu podia ser senador do Ceará, deputado federal dos mais votados, como sempre fui nas últimas quatro eleições, mas resolvi assumir uma causa, a causa da reeleição do presidente Lula e ajudar o seu governo nessa reta final\", disse.</p>\n\n<p>Questionado sobre ter se sentido preterido para o governo Lula 4, Guimarães negou qualquer ressentimento. \"Não me sinto abandonado, porque quem realizou o trabalho que eu realizei não pode se sentir abandonado.\"</p>\n\nBalanço da governabilidade\n\n<p><strong>Durante o maior tempo de atuação no governo Lula 3, José Guimarães exerceu a função de líder do governo na Câmara dos Deputados, onde enfrentou embates com a oposição, tensões na própria base do governo e votações de projetos emblemáticos, como o novo arcabouço fiscal, a reforma tributária e a isenção imposto de renda (IR) para quem ganha até R$ 5 mil por mês.  </strong></p>\n\n<p>Sobre isso, o ex-líder reivindica ter conseguido construir maioria em votações importantes mesmo sem uma base parlamentar numericamente confortável. Guimarães fez questão de agradecer os presidentes da Câmara e do Senado com quem conviveu nos últimos anos, citando nominalmente os deputados Hugo Motta (Republicanos-PB), Arthur Lira (PP-AL) e o senador Davi Alcolumbre (União-AP). \"Somos amigos, temos divergências, mas fica, acima de tudo, o meu respeito\", disse.</p>\n\n<p>Guimarães ainda citou os líderes das bancadas partidárias, incluindo os de oposição. Ele ressaltou o fato de manter boa relação com todos eles. \"Dos voos altos das crises entre o Executivo e o Legislativo, eu sempre estava lá como bombeiro procurando, chamando, dialogando\", descreveu.</p>",
+   "imagem": "dados/imagens/ministro-defende-frente-ampla-com-lealdade-lula-no-congresso.jpg",
+   "autor": "Pedro Rafael Vilela - Repórter da Agência Brasil",
+   "data_iso": "2026-12-22T12:43:00-03:00",
+   "editoria": "Política",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ministro-defende-frente-ampla-com-lealdade-lula-no-congresso",
+   "tags": [
+    "Relações Institucionais",
+    "José Guimarães",
+    "Frente Ampla",
+    "Novo Governo",
+    "Lula"
+   ]
+  },
+  {
+   "id": "semana-de-natal-tera-grande-volume-de-chuva-no-sul-e-seca-no-nordeste",
+   "titulo": "Semana de Natal terá grande volume de chuva no Sul e seca no Nordeste",
+   "resumo": "As regiões Sul, Norte e parte do Centro-Oeste e Sudeste terão uma semana de Natal de muita chuva, especialmente o sudeste gaúcho, onde os volumes podem ficar muito acima da média diária até o dia 28 de dezembro, informa o Instituto...",
+   "corpo_html": "<p><strong>As regiões Sul, Norte e parte do Centro-Oeste e Sudeste terão uma semana de Natal de muita chuva, </strong>especialmente o sudeste gaúcho, onde os volumes podem ficar muito acima da média diária até o dia 28 de dezembro, informa o Instituto Nacional de Meteorologia (Inmet).</p>\n\n<p><strong>Já na Região Nordeste e em grande parte do Centro-Oeste do país o calor e poucas chuvas devem prevalecer nos próximos dias, </strong>especialmente no interior do país.</p>\n\nChuvas\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/verao-sob-o-efeito-do-el-nino-tera-calor-excessivo-e-chuvas-extremas\" target=\"_blank\" rel=\"noopener nofollow\">Verão sob efeito do El Niño terá calor excessivo e chuvas extremas.</a></li></ul>No Sul do país, são esperados volumes que podem ultrapassar 200 milímetros (mm) no centro-sul do Rio Grande do Sul, podendo alcançar 300 mm em pontos isolados do sudeste gaúcho.</p>\n\n<p>Também chove com menos intensidade no oeste e centro-sul do Paraná, no litoral e no Meio-Oeste de Santa Catarina.</p>\n\n<p>Na Região Norte as chuvas mais intensas devem se concentrar no Amazonas e no Amapá, especialmente na região de Oiapoque. Também deve chover no Acre, centro-norte de Rondônia e sudeste do Pará, próximo à divisa com o Tocantins.</p>\n\n<p>No Sudeste brasileiro as chuvas devem se concentrar na faixa que abrange o centro-sul do Rio de Janeiro, o litoral e o centro-sul de São Paulo. Chove com menos intensidade no centro-norte de São Paulo, no Triângulo Mineiro, no centro-sul de Minas Gerais e no centro-sul e litoral norte do Espírito Santo.</p>\n\n<p>Na Região Centro-Oeste as chuvas ficarão concentradas no norte e noroeste de Mato Grosso e no noroeste de Goiás. Pode chover de forma isolada no sul e leste de Mato Grosso, em grande parte de Mato Grosso do Sul e na maior parte de Goiás</p>\n\nSeca\n\n<p>Na parte do Centro-Oeste que inclui o Pantanal, a divisa entre Mato Grosso e Mato Grosso do Sul, assim como no leste de Goiás e no Distrito Federal o calor e a seca devem prevalecer, com volumes inexpressivos de chuva durante os próximos dias.</p>\n\n<p>No Nordeste do país, especialmente em grande parte do sertão nordestino e em trechos do agreste, não deve chover.</p>\n\n<p>A seca também deve prevalecer na faixa litorânea, incluindo o centro-norte do Maranhão e um pequeno trecho entre a região Jaguaribana, no Ceará, e o oeste do Rio Grande do Norte, onde só haverá chuva fraca e passageira.</p>\n\n<p>A chuva chegará com um pouco mais de volume apenas no centro-sul do Maranhão no oeste do Piauí e no noroeste da Bahia, próximo à divisa com o Tocantins.   </p>",
+   "imagem": "dados/imagens/semana-de-natal-tera-grande-volume-de-chuva-no-sul-e-seca-no-nordeste.jpg",
+   "autor": "Agência Brasil",
+   "data_iso": "2026-12-22T12:19:00-03:00",
+   "editoria": "Meio Ambiente",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/semana-de-natal-tera-grande-volume-de-chuva-no-sul-e-seca-no-nordeste",
+   "tags": [
+    "meteorologia",
+    "Previsão do Tempo",
+    "Inmet",
+    "verão"
+   ]
+  },
+  {
+   "id": "papa-nomeia-cardeal-sergio-da-rocha-como-arcebispo-de-sao-paulo",
+   "titulo": "Papa nomeia cardeal Sergio da Rocha como arcebispo de São Paulo",
+   "resumo": "O novo Arcebispo Metropolitano de São Paulo, o cardeal Sergio da Rocha, foi nomeado pelo papa Leão XIV nesta terça-feira (22). Até então, ele ocupava a função de Arcebispo Metropolitano de São Salvador da Bahia e Primaz do Brasil. Dom...",
+   "corpo_html": "<p><strong>O novo Arcebispo Metropolitano de São Paulo, o cardeal Sergio da Rocha, foi nomeado pelo papa Leão XIV nesta terça-feira (22). Até então, ele ocupava a função de Arcebispo Metropolitano de São Salvador da Bahia e Primaz do Brasil.</strong></p>\n\n<p><strong>Dom Sergio sucederá o cardeal Odilo Pedro Scherer, que conduzia a Arquidiocese desde 2007.</strong> Após completar 75 anos, em setembro de 2024, dom Odilo havia apresentado ao Papa sua renúncia ao governo pastoral da Arquidiocese, conforme prevê o Código de Direito Canônico.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/papa-sauda-cessar-fogos-de-natal-na-ucrania-e-clama-por-paz-justa\" target=\"_blank\" rel=\"noopener nofollow\">Papa saúda cessar-fogos de Natal na Ucrânia e clama por paz justa.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ele-nos-abencoou-diz-estudante-de-musica-que-tocou-para-o-papa\" target=\"_blank\" rel=\"noopener nofollow\">\"Ele nos abençoou\", diz estudante de música que tocou para o papa.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/papa-incentiva-catolicos-denunciarem-suspeitas-de-abuso-sexual\" target=\"_blank\" rel=\"noopener nofollow\">Papa incentiva católicos a denunciarem suspeitas de abuso sexual.</a></li></ul><strong>Na mesma ocasião, o papa nomeou dom Odilo Administrador Apostólico da Arquidiocese de São Paulo, função que exercerá até a posse do novo arcebispo.</strong></p>\n\n<p>Dom Sergio da Rocha será o oitavo Arcebispo Metropolitano de São Paulo. Sua posse está prevista para 13 de fevereiro de 2027, às 15h, na Catedral Metropolitana Nossa Senhora da Assunção, localizada na Praça da Sé, capital paulista.</p>",
+   "imagem": "dados/imagens/papa-nomeia-cardeal-sergio-da-rocha-como-arcebispo-de-sao-paulo.jpg",
+   "autor": "Camila Boehm - Repórter da Agência Brasil",
+   "data_iso": "2026-12-22T12:19:00-03:00",
+   "editoria": "Geral",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/papa-nomeia-cardeal-sergio-da-rocha-como-arcebispo-de-sao-paulo",
+   "tags": [
+    "Papa Leão XIV",
+    "novo Arcebispo Metropolitano de São Paulo",
+    "Cardeal Sergio da Rocha",
+    "cardeal Odilo Pedro Scherer"
+   ]
+  },
+  {
+   "id": "moraes-reduz-pena-de-mais-50-condenados-por-tentativa-de-golpe",
+   "titulo": "Moraes reduz pena de mais 50 condenados por tentativa de golpe",
+   "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), despachou a revisão das penas de mais 50 condenados pelos atos golpistas de 8 de janeiro de 2023, quando apoiadores do ex-presidente Jair Bolsonaro invadiram e depredaram...",
+   "corpo_html": "<p><strong>O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), despachou a revisão das penas de mais 50 condenados pelos atos golpistas de 8 de janeiro de 2023, quando apoiadores do ex-presidente Jair Bolsonaro invadiram e depredaram as sedes dos Três Poderes, em Brasília. </strong>A decisão foi publicada nesta terça-feira (22). </p>\n\n<p>Com isso, já são 220 os condenados que tiveram as <a href=\"https://noticias.stf.jus.br/postsnoticias/8-de-janeiro-confira-o-recalculo-das-penas-dos-condenados/\" target=\"_blank\" rel=\"noopener nofollow\">penas revisadas para baixo</a> por Moraes, com base na aplicação da <a href=\"https://agenciabrasil.ebc.com.br/tags/lei-da-dosimetria\" target=\"_blank\" rel=\"noopener nofollow\">Lei da Dosimetria</a> (<a href=\"https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15402.htm\" target=\"_blank\" rel=\"noopener nofollow\">Lei 15.402/2026</a>). Na quinta-feira (18), foram 37 processos despachados, seguidos de 30, na sexta-feira (19), 40 no sábado (19) e, 64, ontem (21).</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dosimetria-ja-reduziu-penas-de-107-condenados-por-atos-golpistas\" target=\"_blank\" rel=\"noopener nofollow\">Dosimetria já reduziu penas de 107 condenados por atos golpistas.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/ao-validar-lei-da-dosimetria-stf-abre-caminho-para-reducoes-de-pena\" target=\"_blank\" rel=\"noopener nofollow\">Ao validar Lei da Dosimetria, STF abre caminho para reduções de pena .</a></li></ul><strong>A análise é feita com prioridade para condenados presos e aqueles com as menores penas</strong>, informou o gabinete do ministro. Todas as decisões podem ser encontradas no portal do STF.</p>\n\n<p><strong>O novo cálculo tem por base os critérios definidos no julgamento que validou a Lei da Dosimetria. </strong>A análise foi encerrada na terça-feira (15) pelo plenário do STF. Prevaleceu o voto do relator, o próprio Moraes, que <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/ao-validar-lei-da-dosimetria-stf-abre-caminho-para-reducoes-de-pena\" target=\"_blank\" rel=\"noopener nofollow\">validou parcialmente os novos critérios</a> relativos aos crimes contra o Estado Democrático de Direito. </p>\n\n<p>Pelas novas regras, <strong>quando mais de um crime tiver sido cometido a partir de um mesmo ato, prevalece apenas a pena do crime mais grave, sem a necessidade de se somar as penas de cada crime</strong>, entre outras mudanças. </p>\n\n<p>Isso permite aglutinar os crimes de tentativa de abolir o Estado Democrático de Direito e o de golpe de Estado, se tiverem sido praticados em um mesmo contexto. </p>\n\n<p>Outra mudança diz respeito aos crimes cometidos no contexto de multidão: <strong>pela decisão do plenário, fica aberta a possibilidade de que, nesses casos, haja atenuante e uma consequente redução de pena</strong>. A hipótese, contudo, deve ser analisada caso a caso. </p>\n\n<p>A legislação também alterou os critérios para a progressão de regime de todos os presos. Uma das principais mudanças foi a retirada dos crimes contra o Estado Democrático de Direito do rol de delitos praticados mediante violência e grave ameaça, o que reduziu de um quarto para um sexto o tempo mínimo de cumprimento de pena para a concessão do benefício. </p>\n\n<p>A decisão do plenário do STF tem o potencial de beneficiar diretamente 454 condenados pelos atos golpistas de 8 de janeiro, além dos condenados pela trama golpista que tentou manter Bolsonaro no poder. </p>\n\n<p>Para que a nova legislação tenha efeito, porém, é preciso que cada condenado apresente recurso ao juiz responsável por supervisionar sua execução penal. No caso do 8 de janeiro e da trama golpista, esse magistrado é o próprio Alexandre de Moraes. </p>",
+   "imagem": "dados/imagens/moraes-reduz-pena-de-mais-50-condenados-por-tentativa-de-golpe.jpg",
+   "autor": "Luciano Nascimento – Repórter da Agência Brasil",
+   "data_iso": "2026-12-22T11:59:00-03:00",
+   "editoria": "Política",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/moraes-reduz-pena-de-mais-50-condenados-por-tentativa-de-golpe",
+   "tags": [
+    "Lei da Dosimetria",
+    "Golpe de Estado",
+    "8 de janeiro",
+    "Alexandre de Morais",
+    "revisão de pena"
+   ]
+  },
+  {
+   "id": "recesso-parlamentar-comeca-nesta-quarta-feira",
+   "titulo": "Recesso parlamentar começa nesta quarta-feira",
+   "resumo": "Com o começo do recesso parlamentar, a Comissão Representativa do Congresso Nacional começa a atuar oficialmente a partir de amanhã (23) até 1º fevereiro de 2027. Composta por 16 deputados e 7 senadores titulares e mesmo número de...",
+   "corpo_html": "<p>Com o começo do recesso parlamentar, a <strong>Comissão Representativa do Congresso Nacional começa a atuar oficialmente a partir de amanhã (23) até 1º fevereiro de 2027.</strong> Composta por 16 deputados e 7 senadores titulares e mesmo número de suplentes, o <strong>colegiado exercerá as atribuições de caráter urgente que não possam aguardar o início do período legislativo</strong>.</p>\n\n<p>Nessa segunda-feira (21), a Câmara dos Deputados aprovou a lista de deputados que irão compor a comissão. <strong>Os nomes são indicados pelos partidos, com base no número das bancadas.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/cresce-numero-de-mulheres-eleitas-para-o-congresso-nacional\" target=\"_blank\" rel=\"noopener nofollow\">Cresce número de mulheres eleitas para o Congresso Nacional.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/cresce-numero-de-mulheres-eleitas-para-o-congresso-nacional\" target=\"_blank\" rel=\"noopener nofollow\">Cresce número de mulheres eleitas para o Congresso Nacional.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-orcamento-para-2027-com-despesas-de-r-75-trilhoes\" target=\"_blank\" rel=\"noopener nofollow\">Congresso aprova orçamento para 2027 com despesas de R$ 7,5 trilhões.</a></li></ul><strong>Na semana passada, o Senado já havia definido os senadores que farão parte do colegiado.</strong></p>\n\nConfira a composição da comissão representativa da Câmara:\n\n<p>Alencar Santana (PT-SP)</p>\n\n<p>André Figueiredo (PDT-CE)</p>\n\n<p>Cabo Gilberto Silva (PL-PB)</p>\n\n<p>Carlos Veras (PT-PE)</p>\n\n<p>Coronel Assis (PL-MT)</p>\n\n<p>Damião Feliciano (União-PB)</p>\n\n<p>Fernando Coelho Filho (União-PE)</p>\n\n<p>Dr. Ismael Alexandrino (PSD-GO)</p>\n\n<p>Greyce Elias (PL-MG)</p>\n\n<p>Julio Cesar Ribeiro (Republicanos-DF)</p>\n\n<p>Luciano Vieira (PSDB-RJ)</p>\n\n<p>Lula da Fonte (PP-PE)</p>\n\n<p>Pedro Uczai (PT-SC)</p>\n\n<p>Rafael Prudente (MDB-DF)</p>\n\n<p>Rodrigo Gambale (Pode-SP)</p>\n\n<p>Tabata Amaral (PSB-SP)</p>\n\n<p>Tarcísio Motta (Psol-RJ)</p>\n\nVeja abaixo os senadores integrantes da comissão:\n\n<p>    • Professora Dorinha Seabra (União-TO) </p>\n\n<p>    • Alessandro Vieira (MDB-SE) </p>\n\n<p>    • Vanderlan Cardoso (PSD-GO) </p>\n\n<p>    • Lucas Barreto (PSD-AP) </p>\n\n<p>    • Weverton (PDT-MA) </p>\n\n<p>    • Izalci Lucas (PL-DF) </p>\n\n<p>    • Damares Alves (Republicanos-DF)</p>",
+   "imagem": "dados/imagens/recesso-parlamentar-comeca-nesta-quarta-feira.jpg",
+   "autor": "Luciano Nascimento - Repórter da Agência Brasil",
+   "data_iso": "2026-12-22T11:39:00-03:00",
+   "editoria": "Política",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/recesso-parlamentar-comeca-nesta-quarta-feira",
+   "tags": [
+    "Comissão Representativa do Congresso Nacional",
+    "Recesso Parlamentar"
+   ]
+  },
+  {
+   "id": "identidade-visual-da-plataforma-sougov-passa-por-mudanca",
+   "titulo": "Identidade visual da plataforma SouGov passa por mudança",
+   "resumo": "A plataforma SouGov, utilizada por servidores do governo federal para gestão de pessoas, tem nova identidade visual. A mudança começa a ser implantada nesta terça-feira (22) com a atualização da marca no aplicativo, sem interrupção dos...",
+   "corpo_html": "<p>A plataforma SouGov, utilizada por servidores do governo federal para gestão de pessoas, tem nova identidade visual. A mudança começa a ser implantada nesta terça-feira (22) com a atualização da marca no aplicativo, sem interrupção dos serviços.</p>\n\n<p><strong>De acordo com nota divulgada pelo Ministério da Gestão e da Inovação em Serviços Públicos (MGI), além de fortalecer a marca, a nova identidade visual também busca diferenciar a ferramenta da plataforma Gov.Br, que reúne serviços públicos para todos os cidadãos.</strong></p>\n\n<blockquote>\n<p>“O projeto se estrutura em quatro pilares: facilitar, aproximar, evoluir e confiar. O visual escolhido é moderno e adaptável em vários formatos”, destaca o comunicado.</p>\n</blockquote>\n\n<p><strong>A nova marca traz o nome da ferramenta SouGov, com as duas letras “o” formando uma figura humana estilizada. O objetivo é reforçar a ideia das pessoas no centro dos serviços digitais prestados.</strong></p>\n\n<p>No fundo da marca, a cor azul foi mantida em um tom mais claro e intenso, aumentando o contraste com as cores branco e amarelo das letras e facilitando a leitura e a acessibilidade.</p>\n\n<p><strong>De acordo com o MGI, a nova identidade visual foi desenvolvida por equipes que já trabalham com a ferramenta e o apoio de uma consultoria especializada, que desenvolveram juntos diagnóstico, estudo, oficina de desenvolvimento das propostas e avaliação para escolha da marca.</strong></p>\n\n<p>As mudanças nos demais espaços da ferramenta, como documentos e materiais institucionais, ocorrerão de forma gradual, sem interferir na oferta dos serviços.</p>\n\nPlataforma\n\n<p><strong>Disponível em aplicativo e na versão web, a plataforma SouGov existe desde 2021, com o objetivo de reunir na mesma ferramenta serviços necessários à vida funcional de servidores e servidoras.</strong></p>\n\n<p>Por meio da ferramenta é possível consultar contracheque, solicitar férias e benefícios, além de atualizar dados cadastrais e acessar documentos funcionais.</p>",
+   "imagem": "dados/imagens/identidade-visual-da-plataforma-sougov-passa-por-mudanca.jpeg",
+   "autor": "Fabíola Sinimbú - Repórter da Agência Brasil",
+   "data_iso": "2026-12-22T11:28:00-03:00",
+   "editoria": "Geral",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/identidade-visual-da-plataforma-sougov-passa-por-mudanca",
+   "tags": [
+    "SouGov",
+    "Plataforma",
+    "Mudança",
+    "Identidade Visual"
+   ]
+  },
+  {
+   "id": "governo-fiscaliza-fim-da-escala-6x1-veja-como-denunciar-empresa-que-nao-cumpre-a-regra",
+   "titulo": "Governo fiscaliza fim da escala 6×1; veja como denunciar empresa que não cumpre a regra",
+   "resumo": "O Ministério do Trabalho e Emprego (MTE) vai fiscalizar o cumprimento do fim da escala 6×1 nas empresas. Nos primeiros 90 dias, os auditores fiscais vão adotar o critério da dupla visita. A primeira é de orientação e dá à empresa um prazo...",
+   "corpo_html": "O Ministério do Trabalho e Emprego (MTE) vai fiscalizar o cumprimento do fim da escala 6×1 nas empresas. Nos primeiros 90 dias, os auditores fiscais vão adotar o critério da dupla visita. A primeira é de orientação e dá à empresa um prazo para se ajustar. Se a empresa não adotar a escala 5×2 e […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/22/governo-fiscaliza-fim-da-escala-6x1-veja-como-denunciar-empresa-que-nao-cumpre-a-regra/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-22T14:20:50+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/22/governo-fiscaliza-fim-da-escala-6x1-veja-como-denunciar-empresa-que-nao-cumpre-a-regra/",
+   "tags": [
+    "Direitos",
+    "CNPJ da empresa",
+    "controle da jornada",
+    "denúncia anônima",
+    "denúncia de empresa",
+    "denúncia no Fala.BR"
+   ]
+  },
+  {
+   "id": "feiras-ecologicas-da-redencao-em-porto-alegre-funcionarao-em-quatro-datas-no-fim-de-ano",
+   "titulo": "Feiras ecológicas da Redenção, em Porto Alegre, funcionarão em quatro datas no fim de ano",
+   "resumo": "As feiras ecológicas da Redenção, em Porto Alegre, terão quatro datas de funcionamento durante as semanas de Natal e Ano-Novo. Nos dias 24, 26 e 31 de dezembro e 2 de janeiro, o público poderá adquirir alimentos orgânicos diretamente dos...",
+   "corpo_html": "As feiras ecológicas da Redenção, em Porto Alegre, terão quatro datas de funcionamento durante as semanas de Natal e Ano-Novo. Nos dias 24, 26 e 31 de dezembro e 2 de janeiro, o público poderá adquirir alimentos orgânicos diretamente dos produtores rurais, no horário habitual, das 7h às 13h. Realizadas aos sábados na avenida José […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/22/feiras-ecologicas-da-redencao-em-porto-alegre-funcionarao-em-quatro-datas-no-fim-de-ano/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-22T13:55:08+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/22/feiras-ecologicas-da-redencao-em-porto-alegre-funcionarao-em-quatro-datas-no-fim-de-ano/",
+   "tags": [
+    "Agroecologia",
+    "agricultura familiar",
+    "agroecologia",
+    "alimentos orgânicos",
+    "ano novo",
+    "compras sustentáveis"
+   ]
+  },
+  {
+   "id": "andre-mendonca-suspende-julgamento-de-decisoes-monocraticas",
+   "titulo": "André Mendonça suspende julgamento de decisões monocráticas",
+   "resumo": "O ministro do Supremo Tribunal Federal (STF), André Mendonça, solicitou prazo maior, por meio de pedido de vista, para votar sobre os limites das decisões monocráticas, que permitem aos juízes tomar decisões individuais contrárias às...",
+   "corpo_html": "<p><strong>O ministro do Supremo Tribunal Federal (STF), André Mendonça, solicitou prazo maior, por meio de pedido de vista, para votar sobre os limites das decisões monocráticas, que permitem aos juízes tomar decisões individuais contrárias às decisões anteriores, sem consultar a Corte.</strong></p>\n\n<p>Com o pedido de Mendonça, o julgamento iniciado nesta segunda-feira (21) foi suspenso por até 90 dias, com o início da contagem a partir do dia 1º de fevereiro, quando termina o recesso do Judiciário.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/gilmar-mendes-vota-contra-guerra-de-decisoes-monocraticas-no-stf\" target=\"_blank\" rel=\"noopener nofollow\">Gilmar Mendes vota contra guerra de decisões monocráticas no STF.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/comeca-hoje-julgamento-sobre-decisoes-monocraticas-no-stf\" target=\"_blank\" rel=\"noopener nofollow\">Começa hoje julgamento sobre decisões monocráticas no STF.</a></li></ul><strong>Antes da suspensão, o ministro Gilmar Mendes <a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/gilmar-mendes-vota-contra-guerra-de-decisoes-monocraticas-no-stf\" target=\"_blank\" rel=\"noopener nofollow\">já havia votado contra as decisões monocráticas</a>, com o objetivo de evitar que os magistrados suspendam ou modifiquem, individualmente, decisões de outros ministros.</strong></p>\n\n<p>O julgamento foi iniciado após a apresentação de questão de ordem, pelo próprio ministro Gilmar Mendes, após uma sequência de decisões sobre a diplomação do ex-procurador e senador eleito pelo Paraná Deltan Dallagnol (Novo).</p>\n\n<p><strong>O ministro Flávio Dino havia determinado a suspensão da diplomação de Dallagnol como senador e teve a decisão confirmada pela Primeira Turma do STF. Uma decisão individual do ministro Luiz Fux derrubou a ordem de Dino e autorizou a diplomação.</strong></p>\n\n<p>A sessão que julga a questão de ordem ocorre em plenário virtual após convocação do presidente do STF, ministro Edson Fachin, durante o recesso da Corte, justificado por uma instabilidade jurídica sobre a diplomação de Dallagnol.</p>\n\nConsenso\n\n<p>Após a manifestação de Mendonça, com o pedido de vista, o gabinete do ministro Edson Fachin divulgou nota à imprensa informando que iniciará conversa com os integrantes da Corte em busca de um consenso.</p>\n\n<p>“O fato processual não suspende as responsabilidades institucionais da Presidência, cujo exercício não pode ficar condicionado às vicissitudes da tramitação de um processo”, destaca o comunicado.</p>",
+   "imagem": "dados/imagens/andre-mendonca-suspende-julgamento-de-decisoes-monocraticas.jpg",
+   "autor": "Fabíola Sinimbú - Repórter da Agência Brasil",
+   "data_iso": "2026-12-22T10:17:00-03:00",
+   "editoria": "Justiça",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/andre-mendonca-suspende-julgamento-de-decisoes-monocraticas",
+   "tags": [
+    "André Mendonça",
+    "suspensão de julgamento",
+    "decisões monocráticas"
+   ]
+  },
+  {
+   "id": "rafael-fonteles-pt-do-piaui-lidera-aprovacao-entre-governadores-em-pesquisa-quaest-com-77",
+   "titulo": "Rafael Fonteles (PT), do Piauí, lidera aprovação entre governadores em pesquisa Quaest com 77%",
+   "resumo": "Governador reeleito do Piauí e cotado para o Ministério da Educação, Rafael Fonteles (PT) lidera o ranking nacional de aprovação entre os chefes dos executivos estaduais, com 77% de aprovação e 9% de desaprovação. Os dados são da pesquisa...",
+   "corpo_html": "Governador reeleito do Piauí e cotado para o Ministério da Educação, Rafael Fonteles (PT) lidera o ranking nacional de aprovação entre os chefes dos executivos estaduais, com 77% de aprovação e 9% de desaprovação. Os dados são da pesquisa Quaest divulgada nesta terça-feira (22). De acordo com o levantamento, a aprovação supera a desaprovação em […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/22/rafael-fonteles-pt-do-piaui-lidera-aprovacao-entre-governadores-em-pesquisa-quaest-com-77/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-22T13:12:00+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/22/rafael-fonteles-pt-do-piaui-lidera-aprovacao-entre-governadores-em-pesquisa-quaest-com-77/",
+   "tags": [
+    "aprovação de governadores",
+    "governador",
+    "governador com 77% de aprovação",
+    "governador com baixa aprovação",
+    "governador com maior aprovação",
+    "governador com menor aprovação"
+   ]
+  },
+  {
+   "id": "defesa-civil-de-sao-paulo-alerta-para-temporais-em-partes-do-estado",
+   "titulo": "Defesa Civil de São Paulo alerta para temporais em partes do estado",
+   "resumo": "Partes do estado de São Paulo podem ter temporais localizados nesta terça-feira (22), segundo aviso divulgado pela Defesa Civil Estadual. Os locais com possibilidade de chuvas fortes são as faixas leste, central e norte paulistas. De...",
+   "corpo_html": "<p>Partes do estado de São Paulo podem ter temporais localizados nesta terça-feira (22), segundo aviso divulgado pela Defesa Civil Estadual. Os locais com possibilidade de chuvas fortes são as faixas leste, central e norte paulistas. </p>\n\n<p>De acordo com a Defesa Civil, a previsão para hoje inclui calor intenso em todo o estado, com tempo aberto pela manhã. Mas à tarde e à noite a temperatura alta e a umidade podem favorecer a ocorrência de pancadas de chuva.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-do-rio-alerta-para-chuva-intensa-na-maior-parte-do-estado\" target=\"_blank\" rel=\"noopener nofollow\">Defesa Civil do Rio alerta para chuva intensa na maior parte do estado.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/bombeiros-encontram-mais-dois-corpos-apos-chuvas-em-juiz-de-fora\" target=\"_blank\" rel=\"noopener nofollow\">Bombeiros encontram mais dois corpos após chuvas em Juiz de Fora.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/verao-sob-o-efeito-do-el-nino-tera-calor-excessivo-e-chuvas-extremas\" target=\"_blank\" rel=\"noopener nofollow\">Verão sob efeito do El Niño terá calor excessivo e chuvas extremas.</a></li></ul><strong>O estado de São Paulo tem sido castigado por chuvas nos últimos dias. Temporais têm provocado alagamentos, deslizamentos e destruição de infraestrutura, além de causar problemas como engarrafamentos e interrupção do tráfego de trens. </strong></p>\n\n<p>Várias pessoas precisaram deixar suas casas e até procurar abrigos públicos em diversos municípios, nos últimos dias. As chuvas também provocaram pelo menos dez mortes, apenas neste mês, no estado, de acordo com a Defesa Civil.</p>\n\nResto do país\n\n<p><strong>O Instituto Nacional de Meteorologia (Inmet) também divulgou três alertas para hoje. Um é de <a href=\"https://avisos.inmet.gov.br/56793\" target=\"_blank\" rel=\"noopener nofollow\">perigo de tempestade</a> (aviso laranja) para todo o Rio Grande do Sul e partes dos estados de Santa Catarina, Paraná e Mato Grosso do Sul.</strong></p>\n\n<p>A previsão é de chuva entre 30 e 60 milímetros (mm) por hora ou 50 a 100 mm por dia, com ventos intensos de até 100 quilômetros por hora (km/h) e queda de granizo. Há riscos de corte de energia elétrica, estragos em plantações, quedas de árvores e alagamentos. </p>\n\n<p><strong>Em Santa Catarina, o aviso vale para as regiões serrana, oeste, sul, Vale do Itajaí e grande Florianópolis. </strong>No Paraná, as possíveis áreas afetadas são o noroeste, sudoeste, oeste, centro-sul e centro ocidental. Em Mato Grosso do Sul, o alerta é para o sudeste.</p>\n\nPerigo Potencial\n\n<p><strong>Mais dois alertas são de <a href=\"https://avisos.inmet.gov.br/56789\" target=\"_blank\" rel=\"noopener nofollow\">perigo potencial</a> (aviso amarelo), em que há possibilidade de chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos de até 60 km/h e queda de granizo em São Paulo e em partes de mais 13 estados</strong>: incluindo o restante das áreas do Paraná e de Santa Catarina que ficaram de fora do aviso laranja, e partes do Rio de Janeiro, de Minas Gerais, Mato Grosso do Sul, Goiás, Mato Grosso, do Tocantins, Pará, Amazonas, de Rondônia e do Acre.</p>\n\n<p><a href=\"https://avisos.inmet.gov.br/56794\" target=\"_blank\" rel=\"noopener nofollow\">Outro alerta</a> é de perigo potencial de chuvas intensas em parte do Amapá, que inclui nove municípios das regiões norte e sul do estado, incluindo a capital Macapá. </p>",
+   "imagem": "dados/imagens/defesa-civil-de-sao-paulo-alerta-para-temporais-em-partes-do-estado.jpg",
+   "autor": "Vitor Abdala - Repórter da Agência Brasil",
+   "data_iso": "2026-12-22T09:33:00-03:00",
+   "editoria": "Meio Ambiente",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-de-sao-paulo-alerta-para-temporais-em-partes-do-estado",
+   "tags": [
+    "undefined"
+   ]
+  },
+  {
+   "id": "pf-faz-operacao-em-enderecos-ligados-flavio-bolsonaro-e-willer-tomaz",
+   "titulo": "PF faz operação em endereços ligados a Flávio Bolsonaro e Willer Tomaz",
+   "resumo": "Policiais federais cumprem nesta terça-feira (21) mandados judiciais contra suspeitos de envolvimento em esquema de lavagem de dinheiro de apostas esportivas. Entre os alvos estão endereços ligados ao senador Flávio Bolsonaro (PL-RJ) e ao...",
+   "corpo_html": "<p><strong>Policiais federais cumprem nesta terça-feira (21) mandados judiciais contra suspeitos de envolvimento em esquema de lavagem de dinheiro de apostas esportivas. Entre os alvos estão endereços ligados ao senador Flávio Bolsonaro (PL-RJ) e ao advogado Willer Tomaz.</strong></p>\n\n<p>A operação Aposta Fugaz cumpre 16 mandados de busca e apreensão e cinco de busca pessoal, expedidos pelo Supremo Tribunal Federal (STF), no Distrito Federal e nos estados do Rio de Janeiro, São Paulo e Paraná, de acordo com a Polícia Federal (PF).</p>\n\n<!-- scald=483612:cheio_8colunas -->\n            \n        \n    <!-- END scald=483612 -->\nPF mira Willer Tomaz e escritório de Flávio Bolsonaro em operação contra lavagem de dinheiro.<strong> Foto: PF/Divulgação</strong><!--END copyright=483612-->\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-civil-e-gaeco-fazem-operacao-contra-pcc-em-sao-paulo\" target=\"_blank\" rel=\"noopener nofollow\">Polícia Civil e Gaeco fazem operação contra PCC em São Paulo.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/prefeitura-do-rio-lanca-plano-municipal-de-seguranca-publica\" target=\"_blank\" rel=\"noopener nofollow\">Prefeitura do Rio lança plano municipal de segurança pública.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/gilmar-mendes-vota-contra-guerra-de-decisoes-monocraticas-no-stf\" target=\"_blank\" rel=\"noopener nofollow\">Gilmar Mendes vota contra guerra de decisões monocráticas no STF.</a></li></ul><strong>A PF investiga uma estrutura voltada à ocultação e à dissimulação de recursos potencialmente ilícitos, através de empresas, instituições de pagamentos, contas de laranjas e plataformas de apostas esportivas. </strong></p>\n\n<p>Foram identificadas movimentações financeiras de alto valor, com a circulação de dinheiro entre diferentes empresas, contas pessoais e plataformas de apostas. <strong>A PF investiga ainda possíveis irregularidades na contratação de serviços e no credenciamento de operadoras no setor lotérico estadual.</strong></p>\n\n<p>Por meio de nota divulgada por sua assessoria, Willer Tomaz disse confiar no Poder Judiciário e nas instituições do país. \"Ser investigado não significa ser culpado. A investigação é o meio adequado para esclarecer os fatos, e ele tem certeza de que tudo será esclarecido.\"</p>\n\n<p>Segundo a nota, não houve lavagem de dinheiro nem qualquer outra irregularidade. \"Todas as operações dele e de suas empresas são lícitas, foram documentadas e declaradas às autoridades competentes\", informa a nota divulgada pela assessoria.</p>\n\n<p>A <strong>Agência Brasil</strong> ainda aguarda contato da assessoria do senador Flávio Bolsonaro.</p>",
+   "imagem": "dados/imagens/pf-faz-operacao-em-enderecos-ligados-flavio-bolsonaro-e-willer-tomaz.jpg",
+   "autor": "Agência Brasil",
+   "data_iso": "2026-12-22T09:21:00-03:00",
+   "editoria": "Geral",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/pf-faz-operacao-em-enderecos-ligados-flavio-bolsonaro-e-willer-tomaz",
+   "tags": [
+    "Agência Brasil",
+    "mandados juciciais",
+    "flavio bolsonaro",
+    "Willer Tomaz"
+   ]
+  },
+  {
+   "id": "mendonca-pede-vista-e-trava-julgamento-sobre-guerra-de-liminares-no-stf-apos-gilmar-e-fux-",
+   "titulo": "Mendonça pede vista e trava julgamento sobre ‘guerra de liminares’ no STF após Gilmar e Fux trocarem farpas",
+   "resumo": "O ministro André Mendonça, do Supremo Tribunal Federal (STF), pediu vista no fim da noite de segunda-feira (21) e suspendeu o julgamento que discute se um integrante da Corte pode, sozinho, cassar ou suspender decisões de colegas. Até o...",
+   "corpo_html": "O ministro André Mendonça, do Supremo Tribunal Federal (STF), pediu vista no fim da noite de segunda-feira (21) e suspendeu o julgamento que discute se um integrante da Corte pode, sozinho, cassar ou suspender decisões de colegas. Até o pedido, o placar estava em um a um. O decano Gilmar Mendes, autor da proposta, votou […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/22/mendonca-pede-vista-e-trava-julgamento-sobre-guerra-de-liminares-no-stf-apos-gilmar-e-fux-trocarem-farpas/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-22T12:11:34+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/22/mendonca-pede-vista-e-trava-julgamento-sobre-guerra-de-liminares-no-stf-apos-gilmar-e-fux-trocarem-farpas/",
+   "tags": [
+    "andré mendonça",
+    "Dallagnol senador",
+    "deltan dallagnol",
+    "diplomação",
+    "fachin",
+    "gilmar mendes"
+   ]
+  },
   {
    "id": "policia-civil-e-gaeco-fazem-operacao-contra-pcc-em-sao-paulo",
    "titulo": "Polícia Civil e Gaeco fazem operação contra PCC em São Paulo",
@@ -42,6 +420,45 @@ window.GM_DADOS = {
     "PCC",
     "Crime Organizado"
    ]
+  },
+  {
+   "id": "1855221",
+   "titulo": "ONU pede ação urgente contra risco de fome no Sudão do Sul",
+   "resumo": "Agências precisam de apoio com envio de alimentação, nutrição e meios de subsistência para prevenir a fome e salvar vidas antes do período de escassez, momento em que a crise pode se agravar.",
+   "corpo_html": "Agências precisam de apoio com envio de alimentação, nutrição e meios de subsistência para prevenir a fome e salvar vidas antes do período de escassez, momento em que a crise pode se agravar.",
+   "imagem": "dados/imagens/1855221.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-22T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855221",
+   "tags": []
+  },
+  {
+   "id": "1855217",
+   "titulo": "Agência da ONU afirma que comida no Haiti é questão de estabilidade política",
+   "resumo": "Diretor executivo do Programa Mundial de Alimentos diz que paz e segurança alimentar caminham juntas; WFP informou que 650 mil crianças receberam merenda escolar; em nota separada, chefe de agência humanitária da ONU pediu proteção para...",
+   "corpo_html": "Diretor executivo do Programa Mundial de Alimentos diz que paz e segurança alimentar caminham juntas; WFP informou que 650 mil crianças receberam merenda escolar; em nota separada, chefe de agência humanitária da ONU pediu proteção para famílias afetadas por aumento da violência.",
+   "imagem": "dados/imagens/1855217.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-22T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855217",
+   "tags": []
+  },
+  {
+   "id": "1855225",
+   "titulo": "Agência da ONU debate navegação em meio a conflitos e avanços tecnológicos",
+   "resumo": "Comitê de Segurança Marítima da OMI abordou ataques contra embarcações comerciais em áreas de tensão; chefe da organização defendeu mecanismo para aumentar proteção de marinheiros; especialistas avançam em regulação de navios autônomos.",
+   "corpo_html": "Comitê de Segurança Marítima da OMI abordou ataques contra embarcações comerciais em áreas de tensão; chefe da organização defendeu mecanismo para aumentar proteção de marinheiros; especialistas avançam em regulação de navios autônomos.",
+   "imagem": "dados/imagens/1855225.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-22T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855225",
+   "tags": []
   },
   {
    "id": "pf-mira-escritorio-de-flavio-bolsonaro-e-willer-tomaz-em-operacao-sobre-lavagem-de-dinheir",
@@ -83,9 +500,9 @@ window.GM_DADOS = {
   },
   {
    "id": "sao-paulo-distribui-2800-frascos-de-vacina-contra-virus-mpox",
-   "titulo": "São Paulo distribui 2.800 frascos de vacina contra vírus Mpox",
-   "resumo": "O estado de São Paulo distribuiu nesta semana mais 2.800 frascos do imunizante contra o vírus Mpox. A maior parte das doses (2 mil) foi encaminhada para a capital paulista, onde há maior número de pessoas com indicação para receber a...",
-   "corpo_html": "<p>O estado de São Paulo distribuiu nesta semana mais 2.800 frascos do imunizante contra o vírus Mpox. A maior parte das doses (2 mil) foi encaminhada para a capital paulista, onde há maior número de pessoas com indicação para receber a vacina, como aquelas que vivem com HIV/aids e profissionais de laboratórios que manipulam amostras do vírus.</p>\n\n<p><strong>A doença causada pelo vírus, que também recebe o nome de Mpox, provocou duas mortes no estado em 2026. Também foram confirmados 983 casos da doença desde o início do ano.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mpox-entenda-sintomas-transmissao-vacinacao-e-tratamento\" target=\"_blank\" rel=\"noopener nofollow\">Mpox: entenda sintomas, transmissão, vacinação e tratamento.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-confirma-segunda-morte-por-mpox-em-2026\" target=\"_blank\" rel=\"noopener nofollow\">São Paulo confirma segunda morte por mpox em 2026.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-chega-quase-3-mil-casos-de-mpox-em-2026\" target=\"_blank\" rel=\"noopener nofollow\">Brasil chega a quase 3 mil casos de mpox em 2026.</a></li></ul>O vírus é transmitido por meio do contato com lesões ou erupções na pele da pessoa infectada, secreções corporais (como pus, saliva, sangue e secreções respiratórias) e objetos contaminados.</p>\n\n<p><strong>O Mpox entra no organismo por meio de membranas mucosas, como os tecidos da boca, ânus e vias respiratória e urinária. Em seguida, infecta células de defesa e se espalha para outros locais do corpo. Os sintomas incluem ínguas, lesões/erupções na pele, febre, dores de cabeça e pelo corpo, calafrios e fraqueza.</strong></p>\n\n<p> Além da capital, 27 municípios receberam o imunizante. Segundo o governo estadual, mais 3 mil frascos estão previstos no próximo mês.</p>\n\n<p>Na cidade de São Paulo, é possível verificar a disponibilidade do imunizante em cada posto de vacinação, pela plataforma <a href=\"http://https://deolhonafila.prefeitura.sp.gov.br/\" target=\"_blank\" rel=\"noopener nofollow\">De Olho na Fila</a>, mantida pela prefeitura.</p>",
+   "titulo": "São Paulo distribui 2,8 mil frascos de vacina contra vírus Mpox",
+   "resumo": "O estado de São Paulo distribuiu nesta semana mais 2,8 mil frascos do imunizante contra o vírus Mpox. A maior parte das doses (2 mil) foi encaminhada para a capital paulista, onde há maior número de pessoas com indicação para receber a...",
+   "corpo_html": "<p>O estado de São Paulo distribuiu nesta semana mais 2,8 mil frascos do imunizante contra o vírus Mpox. A maior parte das doses (2 mil) foi encaminhada para a capital paulista, onde há maior número de pessoas com indicação para receber a vacina, como aquelas que vivem com HIV/aids e profissionais de laboratórios que manipulam amostras do vírus.</p>\n\n<p><strong>A doença causada pelo vírus, que também recebe o nome de Mpox, provocou duas mortes no estado em 2026. Também foram confirmados 983 casos da doença desde o início do ano.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mpox-entenda-sintomas-transmissao-vacinacao-e-tratamento\" target=\"_blank\" rel=\"noopener nofollow\">Mpox: entenda sintomas, transmissão, vacinação e tratamento.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-confirma-segunda-morte-por-mpox-em-2026\" target=\"_blank\" rel=\"noopener nofollow\">São Paulo confirma segunda morte por mpox em 2026.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-chega-quase-3-mil-casos-de-mpox-em-2026\" target=\"_blank\" rel=\"noopener nofollow\">Brasil chega a quase 3 mil casos de mpox em 2026.</a></li></ul>O vírus é transmitido por meio do contato com lesões ou erupções na pele da pessoa infectada, secreções corporais (como pus, saliva, sangue e secreções respiratórias) e objetos contaminados.</p>\n\n<p><strong>O Mpox entra no organismo por meio de membranas mucosas, como os tecidos da boca, ânus e vias respiratória e urinária. Em seguida, infecta células de defesa e se espalha para outros locais do corpo. Os sintomas incluem ínguas, lesões/erupções na pele, febre, dores de cabeça e pelo corpo, calafrios e fraqueza.</strong></p>\n\n<p> Além da capital, 27 municípios receberam o imunizante. Segundo o governo estadual, mais 3 mil frascos estão previstos no próximo mês.</p>\n\n<p>Na cidade de São Paulo, é possível verificar a disponibilidade do imunizante em cada posto de vacinação, pela plataforma <a href=\"http://https://deolhonafila.prefeitura.sp.gov.br/\" target=\"_blank\" rel=\"noopener nofollow\">De Olho na Fila</a>, mantida pela prefeitura.</p>",
    "imagem": "dados/imagens/sao-paulo-distribui-2800-frascos-de-vacina-contra-virus-mpox.jpeg",
    "autor": "Agência Brasil",
    "data_iso": "2026-12-22T08:06:00-03:00",
@@ -94,7 +511,7 @@ window.GM_DADOS = {
    "fonte_url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-distribui-2800-frascos-de-vacina-contra-virus-mpox",
    "tags": [
     "mpox",
-    "Vacinas",
+    "vacinas",
     "São Paulo"
    ]
   },
@@ -253,66 +670,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "argentina-sindicatos-lideram-mais-um-dia-de-protestos-contra-o-governo-de-javier-milei",
-   "titulo": "Argentina: sindicatos lideram mais um dia de protestos contra o governo de Javier Milei",
-   "resumo": "A Confederação Geral do Trabalho (CGT) da Argentina realiza mais um dia de protestos nesta segunda-feira, 21 de dezembro, contra as políticas do governo do presidente Javier Milei. Diversos sindicatos de transportes e organizações estatais...",
-   "corpo_html": "A Confederação Geral do Trabalho (CGT) da Argentina realiza mais um dia de protestos nesta segunda-feira, 21 de dezembro, contra as políticas do governo do presidente Javier Milei. Diversos sindicatos de transportes e organizações estatais participam da manifestação. O protesto, considerado a última grande ação da confederação sindical em 2026, inclui uma paralisação parcial de […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/21/argentina-sindicatos-lideram-mais-um-dia-de-protestos-contra-o-governo-de-javier-milei/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Telesur",
-   "data_iso": "2026-12-22T01:07:56+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/21/argentina-sindicatos-lideram-mais-um-dia-de-protestos-contra-o-governo-de-javier-milei/",
-   "tags": [
-    "BdF",
-    "ATE Argentina",
-    "atrasos no aeroporto",
-    "atualização da renda",
-    "bloqueio de trânsito",
-    "CGT argentina"
-   ]
-  },
-  {
-   "id": "chanceler-da-franca-entra-em-gaza-em-meio-a-bloqueio-e-morte-de-quarto-bebe-por-frio-neste",
-   "titulo": "Chanceler da França entra em Gaza em meio a bloqueio e morte de quarto bebê por frio neste inverno",
-   "resumo": "O ministro das Relações Exteriores da França, Jean-Noël Barrot, entrou na Faixa de Gaza nesta segunda-feira (21), tornando-se o primeiro chefe da diplomacia de um país estrangeiro a acessar o território desde que o conflito começou, há...",
-   "corpo_html": "O ministro das Relações Exteriores da França, Jean-Noël Barrot, entrou na Faixa de Gaza nesta segunda-feira (21), tornando-se o primeiro chefe da diplomacia de um país estrangeiro a acessar o território desde que o conflito começou, há três anos. A ação humanitária integrou o roteiro de dois dias do chanceler pelo Oriente Médio, que contemplou […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/21/chanceler-da-franca-entra-em-gaza-em-meio-a-bloqueio-e-morte-de-quarto-bebe-por-frio-neste-inverno/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-22T00:57:03+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/21/chanceler-da-franca-entra-em-gaza-em-meio-a-bloqueio-e-morte-de-quarto-bebe-por-frio-neste-inverno/",
-   "tags": [
-    "Internacional",
-    "acesso a Gaza",
-    "ajuda humanitária",
-    "assentamentos na Cisjordânia",
-    "assistência médica em Gaza",
-    "bloqueio israelense"
-   ]
-  },
-  {
-   "id": "como-sera-o-natal-em-cuba",
-   "titulo": "Como será o Natal em Cuba?",
-   "resumo": "A poucos dias do Natal, realizamos um encontro do Grupo Parlamentar Brasil-Cuba da Câmara dos Deputados com uma pergunta que deveria sensibilizar a comunidade internacional: como será o Natal em Cuba neste ano de 2026? Enquanto milhões de...",
-   "corpo_html": "A poucos dias do Natal, realizamos um encontro do Grupo Parlamentar Brasil-Cuba da Câmara dos Deputados com uma pergunta que deveria sensibilizar a comunidade internacional: como será o Natal em Cuba neste ano de 2026? Enquanto milhões de famílias em todo o mundo se preparam para celebrar a vida, reunir seus entes queridos e renovar […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/21/como-sera-o-natal-em-cuba/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Grupo Parlamentar Brasil-Cuba",
-   "data_iso": "2026-12-22T00:49:22+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/21/como-sera-o-natal-em-cuba/",
-   "tags": [
-    "Opinião",
-    "assistência médica",
-    "bloqueio dos EUA",
-    "bloqueio econômico",
-    "crianças em Cuba",
-    "Crise energética"
-   ]
-  },
-  {
    "id": "brasil-encerra-world-masters-de-judo-com-um-ouro-e-dois-bronzes",
    "titulo": "Brasil encerra World Masters de Judô com um ouro e dois bronzes",
    "resumo": "O Brasil subiu ao pódio três vezes (um ouro e dois bronzes) no World Masters de Judô, última competição de 2026, com os atletas mais bem ranqueados de cada categoria de peso. No encerramento da disputa em Dushanbe (Tajiquistão) no domingo...",
@@ -440,46 +797,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "bds-e-entidades-pedem-que-brasil-nao-convide-israel-para-posse-presidencial-nem-normalize-",
-   "titulo": "BDS e entidades pedem que Brasil não convide Israel para posse presidencial nem normalize relações",
-   "resumo": "O movimento BDS (Boicote, Desinvestimento e Sanção; organização em luta por pressão contra o Estado de Israel e o regime de apartheid do povo palestino) publicou nota nesta segunda-feira (21) pedindo ao governo brasileiro que não convide...",
-   "corpo_html": "O movimento BDS (Boicote, Desinvestimento e Sanção; organização em luta por pressão contra o Estado de Israel e o regime de apartheid do povo palestino) publicou nota nesta segunda-feira (21) pedindo ao governo brasileiro que não convide autoridades israelenses para a posse presidencial nem normalize relações diplomáticas com o país. “Alertamos que a mudança de […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/21/bds-e-entidades-pedem-que-brasil-nao-convide-israel-para-posse-presidencial-nem-normalize-relacoes/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-21T22:49:46+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/21/bds-e-entidades-pedem-que-brasil-nao-convide-israel-para-posse-presidencial-nem-normalize-relacoes/",
-   "tags": [
-    "Internacional",
-    "apartheid",
-    "Árabes e Judeus pela Paz",
-    "Articulação Judaica de Esquerda",
-    "bds",
-    "benjamin netanyahu"
-   ]
-  },
-  {
-   "id": "o-brasil-que-avanca-pelas-maos-do-povo",
-   "titulo": "O Brasil que avança pelas mãos do povo",
-   "resumo": "Escrito em parceiria com Isis Thayzi, da coordenação nacional do MTST. O ano de 2026 nos fez pensar muito sobre o Brasil que estamos construindo e o país que queremos deixar para as próximas gerações. Vivemos um ano de intensas disputas...",
-   "corpo_html": "Escrito em parceiria com Isis Thayzi, da coordenação nacional do MTST. O ano de 2026 nos fez pensar muito sobre o Brasil que estamos construindo e o país que queremos deixar para as próximas gerações. Vivemos um ano de intensas disputas políticas e também de importantes conquistas para a classe trabalhadora. A reeleição do presidente […]\n<p><a href=\"https://www.brasildefato.com.br/colunista/jo-cavalcanti/2026/12/21/o-brasil-que-avanca-pelas-maos-do-povo/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Jô Cavalcanti",
-   "data_iso": "2026-12-21T22:49:21+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/colunista/jo-cavalcanti/2026/12/21/o-brasil-que-avanca-pelas-maos-do-povo/",
-   "tags": [
-    "jaboatão",
-    "movimento sem teto",
-    "mtst",
-    "pernambuco",
-    "recife",
-    "Sem Teto"
-   ]
-  },
-  {
    "id": "sumula-do-stf-vai-barrar-pautas-bomba-em-todas-esferas",
    "titulo": "Súmula do STF vai barrar pautas-bomba em todas as esferas",
    "resumo": "Por unanimidade, o Supremo Tribunal Federal (STF) aprovou uma súmula vinculante para conter as “pautas-bomba”, propostas que aumentam gastos ou benefícios fiscais sem apresentar o impacto nas contas públicas ou compensações. A proposta foi...",
@@ -516,26 +833,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "legado-da-india-o-que-a-presidencia-do-brics-deixa-para-empresas",
-   "titulo": "Legado da Índia: o que a presidência do Brics deixa para empresas",
-   "resumo": "A presidência indiana do Brics está chegando ao fim. Em 2027, a China ficará à frente do grupo e definirá suas prioridades. Para a Rússia, o período foi marcado pelo avanço das relações bilaterais com Nova Délhi. Nos primeiros sete meses...",
-   "corpo_html": "A presidência indiana do Brics está chegando ao fim. Em 2027, a China ficará à frente do grupo e definirá suas prioridades. Para a Rússia, o período foi marcado pelo avanço das relações bilaterais com Nova Délhi. Nos primeiros sete meses de 2026, o comércio entre Rússia e Índia chegou a US$ 47,7 bilhões (cerca […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/21/legado-da-india-o-que-a-presidencia-do-brics-deixa-para-empresas/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Vadim Alekseev",
-   "data_iso": "2026-12-21T22:21:01+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/21/legado-da-india-o-que-a-presidencia-do-brics-deixa-para-empresas/",
-   "tags": [
-    "Internacional",
-    "agricultura",
-    "brics",
-    "BRICS Pay",
-    "cadeias de valor",
-    "china"
-   ]
-  },
-  {
    "id": "mulheres-obtiveram-163-mais-medidas-protetivas-no-tj-rj-em-10-anos",
    "titulo": "Mulheres obtiveram 163% mais medidas protetivas no TJ-RJ em 10 anos",
    "resumo": "O número de medidas protetivas concedidas a mulheres pelo Poder Judiciário fluminense teve um aumento de 163% nos últimos dez anos, segundo o Observatório Judicial da Violência Doméstica e Familiar contra a Mulher do Tribunal de Justiça do...",
@@ -553,26 +850,6 @@ window.GM_DADOS = {
     "Justiça",
     "LEI MARIA DA PENHA",
     "Feminicídio"
-   ]
-  },
-  {
-   "id": "ex-secretario-geral-da-ocx-rashid-alimov-as-relacoes-diplomaticas-comecam-entre-estados-ma",
-   "titulo": "Ex-secretário-geral da OCX Rashid Alimov: “As relações diplomáticas começam entre Estados, mas a verdadeira amizade nasce das relações entre as pessoas”",
-   "resumo": "O Salão Oval da Biblioteca Rudomino de Literatura Estrangeira, em Moscou, sediou a apresentação do livro “O silêncio de dois gigantes: anotações de um diplomata tajique na China”, de Rashid Alimov, doutor em Ciências Políticas, ex-ministro...",
-   "corpo_html": "O Salão Oval da Biblioteca Rudomino de Literatura Estrangeira, em Moscou, sediou a apresentação do livro “O silêncio de dois gigantes: anotações de um diplomata tajique na China”, de Rashid Alimov, doutor em Ciências Políticas, ex-ministro das Relações Exteriores do Tajiquistão (1992–1994) e ex-secretário-geral da Organização para Cooperação de Xangai (OCX), cargo que ocupou entre […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/21/ex-secretario-geral-da-ocx-rashid-alimov-as-relacoes-diplomaticas-comecam-entre-estados-mas-a-verdadeira-amizade-nasce-das-relacoes-entre-as-pessoas/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "TV Brics",
-   "data_iso": "2026-12-21T22:04:26+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/21/ex-secretario-geral-da-ocx-rashid-alimov-as-relacoes-diplomaticas-comecam-entre-estados-mas-a-verdadeira-amizade-nasce-das-relacoes-entre-as-pessoas/",
-   "tags": [
-    "Internacional",
-    "amizade internacional",
-    "Biblioteca Rudomino",
-    "china",
-    "civilizações",
-    "colaboração internacional"
    ]
   },
   {
@@ -613,26 +890,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "comeca-hoje-e-vai-ate-8-de-janeiro-julgamento-sobre-decisoes-monocraticas-no-stf",
-   "titulo": "Começa hoje e vai até 8 de janeiro julgamento sobre decisões monocráticas no STF",
-   "resumo": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, convocou para esta segunda-feira (21) o início da sessão virtual extraordinária do plenário que vai analisar questão de ordem apresentada pelo ministro Gilmar Mendes...",
-   "corpo_html": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, convocou para esta segunda-feira (21) o início da sessão virtual extraordinária do plenário que vai analisar questão de ordem apresentada pelo ministro Gilmar Mendes sobre os limites das decisões monocráticas no âmbito da Corte. O julgamento terá início às 12h desta segunda-feira (21/12) e término […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/21/comeca-hoje-e-vai-ate-8-de-janeiro-julgamento-sobre-decisoes-monocraticas-no-stf/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Luciano Nascimento",
-   "data_iso": "2026-12-21T21:52:24+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/21/comeca-hoje-e-vai-ate-8-de-janeiro-julgamento-sobre-decisoes-monocraticas-no-stf/",
-   "tags": [
-    "Brasil",
-    "cassação de decisões",
-    "colegiado no STF",
-    "competência do plenário",
-    "convocação de sessão extraordinária",
-    "decisão monocrática"
-   ]
-  },
-  {
    "id": "governo-aponta-reducao-de-oleo-no-litoral-de-tres-estados-do-nordeste",
    "titulo": "Governo aponta redução de óleo no litoral de três estados do Nordeste",
    "resumo": "Equipes que monitoram a presença de óleo no litoral de estados do Nordeste identificaram no último domingo (20) uma redução do material disperso, informou nesta segunda-feira (21) o Ministério do Meio Ambiente e Mudança do Clima. O...",
@@ -650,26 +907,6 @@ window.GM_DADOS = {
     "paraiba",
     "Pernambuco",
     "Rio Grande do Norte"
-   ]
-  },
-  {
-   "id": "em-marcha-pelo-centro-de-sao-paulo-mtst-cobra-tarcisio-e-nunes-por-projetos-de-moradia-pop",
-   "titulo": "Em marcha pelo centro de São Paulo, MTST cobra Tarcísio e Nunes por projetos de moradia popular",
-   "resumo": "“Resistir, ocupar e morar.” Com essas palavras de ordem, integrantes do Movimento dos Trabalhadores Sem-Teto (MTST) realizaram, nesta segunda-feira (21), uma manifestação no centro de São Paulo para cobrar ações concretas do governador...",
-   "corpo_html": "“Resistir, ocupar e morar.” Com essas palavras de ordem, integrantes do Movimento dos Trabalhadores Sem-Teto (MTST) realizaram, nesta segunda-feira (21), uma manifestação no centro de São Paulo para cobrar ações concretas do governador Tarcísio de Freitas e do prefeito Ricardo Nunes para destravar projetos habitacionais parados há meses, além da liberação de recursos para a […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/21/em-marcha-pelo-centro-de-sao-paulo-mtst-cobra-tarcisio-e-nunes-por-projetos-de-moradia-popular/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-21T21:32:39+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/21/em-marcha-pelo-centro-de-sao-paulo-mtst-cobra-tarcisio-e-nunes-por-projetos-de-moradia-popular/",
-   "tags": [
-    "Lutas",
-    "ações concretas governamentais",
-    "ações governamentais",
-    "aportes financeiros",
-    "desbloqueio de projetos",
-    "Dona Deda"
    ]
   },
   {
@@ -1045,25 +1282,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "chuvas-deixam-dois-mortos-e-dois-desaparecidos-em-juiz-de-fora",
-   "titulo": "Chuvas deixam dois mortos e dois desaparecidos em Juiz de Fora",
-   "resumo": "Desabamento ocorrido durante as chuvas que caíram em Juiz de Fora (MG), neste domingo (20) deixou dois mortos, segundo o Corpo de Bombeiros mineiro. As vítimas são um homem de 58 anos e uma mulher de 60 anos. Uma jovem de 25 anos, que...",
-   "corpo_html": "<p><strong>Desabamento ocorrido durante as chuvas que caíram em Juiz de Fora (MG), neste domingo (20) deixou dois mortos, segundo o Corpo de Bombeiros mineiro.</strong> As vítimas são um homem de 58 anos e uma mulher de 60 anos.</p>\n\n<p>Uma jovem de 25 anos, que seria filha do casal, foi resgatada com vida. Outra integrante da família, adolescente, não estava na casa no momento do desabamento.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/sao-paulo-suspende-rodizio-de-veiculos-partir-desta-segunda\" target=\"_blank\" rel=\"noopener nofollow\">São Paulo suspende rodízio de veículos leves a partir desta segunda.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/carro-de-prefeita-de-aracaju-e-alvo-de-tiros\" target=\"_blank\" rel=\"noopener nofollow\">Carro de prefeita de Aracaju é alvo de tiros.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/aviao-monomotor-com-propaganda-cai-no-mar-e-piloto-se-salva-no-rio\" target=\"_blank\" rel=\"noopener nofollow\">Avião monomotor com propaganda cai no mar e piloto se salva no Rio.</a></li></ul><strong>O caso ocorreu no bairro Granbery. O prédio vizinho e outra residência foram evacuados preventivamente.</strong></p>\n\n<p>No bairro Borboleta também houve um desabamento. Segundo o Corpo de Bombeiros, seis pessoas sobreviveram ao acidente, incluindo uma criança de 3 anos de idade. Quatro pessoas conseguiram sair dos escombros antes mesmo da chegada dos bombeiros. Outras duas foram retiradas pelas equipes de resgate.</p>\n\n<p><strong>Os bombeiros ainda trabalham nas buscas por dois desaparecidos, uma menina de 10 anos e um homem adulto.</strong></p>",
-   "imagem": "dados/imagens/chuvas-deixam-dois-mortos-e-dois-desaparecidos-em-juiz-de-fora.jpg",
-   "autor": "Vitor Abdala - Repórter da Agência Brasil",
-   "data_iso": "2026-12-21T10:29:00-03:00",
-   "editoria": "Geral",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/chuvas-deixam-dois-mortos-e-dois-desaparecidos-em-juiz-de-fora",
-   "tags": [
-    "chuvas",
-    "Juiz de Fora",
-    "Mortos",
-    "Desaparecidos",
-    "Minas Gerais"
-   ]
-  },
-  {
    "id": "programa-pe-de-meia-paga-mais-uma-parcela-estudantes-do-ensino-medio",
    "titulo": "Programa Pé-de-Meia paga mais uma parcela a estudantes do ensino médio",
    "resumo": "A parcela do Programa Pé-de-Meia, do Ministério da Educação, no valor de R$ 200, relativa ao mês de outubro, começa a ser paga nesta segunda-feira (21). Os estudantes do ensino médio regulares receberão a nona parcela mensal por frequência...",
@@ -1083,24 +1301,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "agencia-nacional-de-protecao-de-dados-abre-concurso-com-50-vagas",
-   "titulo": "Agência Nacional de Proteção de Dados abre primeiro processo seletivo",
-   "resumo": "A Agência Nacional de Proteção de Dados (ANPD) lançou, nesta segunda-feira (21), o edital de um processo seletivo, com o objetivo de preencher 50 vagas para o cargo efetivo de especialista em regulação de proteção de dados, de nível...",
-   "corpo_html": "<p><strong>A Agência Nacional de Proteção de Dados (ANPD) lançou, nesta segunda-feira (21), o edital de um processo seletivo, com o objetivo de preencher 50 vagas para o cargo efetivo de especialista em regulação de proteção de dados, de nível superior. A remuneração inicial é de R$ 17.726,42.</strong></p>\n\n<p>As inscrições começam na próxima segunda-feira (28) e vão até 25 de janeiro de 2027, no site da organizadora do concurso, a Cebraspe [LINK: https://www.cebraspe.org.br/concursos/].  A inscrição custa R$ 160.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/brasil-adere-carta-internacional-de-dados-abertos\" target=\"_blank\" rel=\"noopener nofollow\">Brasil adere à Carta Internacional de Dados Abertos.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/carro-de-prefeita-de-aracaju-e-alvo-de-tiros\" target=\"_blank\" rel=\"noopener nofollow\">Carro de prefeita de Aracaju é alvo de tiros.</a></li></ul><strong>A seleção será feita através de provas objetivas e discursivas, no dia 18 de abril de 2027, em todas as capitais do Brasil.</strong> Também será feita avaliação de títulos e curso de formação presencial em Brasília (DF), com efeito classificatório e eliminatório.</p>\n\n<p>A agência foi criada em 2018, com o objetivo de zelar pela proteção dos dados pessoais dos brasileiros. <strong>Atualmente, a ANPD é uma agência reguladora federal que fiscaliza a Lei Geral de Proteção de Dados Pessoais (LGPD), o Estatuto Digital da Criança e do Adolescente (ECA Digital) e as regras do Marco Civil da Internet.</strong> </p>\n\n<p>A ANPD conta com mais de 500 profissionais, entre pessoas contratos temporários e servidores provenientes de outros órgãos.</p>",
-   "imagem": "dados/imagens/agencia-nacional-de-protecao-de-dados-abre-concurso-com-50-vagas.jpg",
-   "autor": "Agência Brasil",
-   "data_iso": "2026-12-21T09:50:00-03:00",
-   "editoria": "Geral",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/agencia-nacional-de-protecao-de-dados-abre-concurso-com-50-vagas",
-   "tags": [
-    "ANPD",
-    "Agência Reguladora",
-    "proteção de dados",
-    "Concurso Público"
-   ]
-  },
-  {
    "id": "entenda-o-solsticio-de-verao-fenomeno-que-marca-o-inicio-da-estacao",
    "titulo": "Entenda o solstício de verão, fenômeno que marca o início da estação",
    "resumo": "Este ano, o verão no Hemisfério Sul começa às 17h50 (horário de Brasília) desta segunda-feira (21). Por definição astronômica, o início da estação ocorre exatamente no instante do solstício de verão. O fenômeno traz uma curiosidade: é o...",
@@ -1117,6 +1317,19 @@ window.GM_DADOS = {
     "solstício",
     "Entenda"
    ]
+  },
+  {
+   "id": "1855227",
+   "titulo": "Conselho de Segurança recomenda primeira secretária-geral interina da ONU",
+   "resumo": "Órgão adotou resolução recomendando que a Assembleia Geral o nome de Catherine Pollard como secretária-geral interina, enquanto prossegue o processo de sucessão de António Guterres; Pollard, da Guiana, é subsecretária-geral para Estratégia...",
+   "corpo_html": "Órgão adotou resolução recomendando que a Assembleia Geral o nome de Catherine Pollard como secretária-geral interina, enquanto prossegue o processo de sucessão de António Guterres; Pollard, da Guiana, é subsecretária-geral para Estratégia de Gestão, Políticas e Conformidade.",
+   "imagem": "dados/imagens/1855227.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-21T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855227",
+   "tags": []
   },
   {
    "id": "1855220",
@@ -1169,41 +1382,6 @@ window.GM_DADOS = {
    "fonte": "ONU News",
    "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855183",
    "tags": []
-  },
-  {
-   "id": "sao-paulo-suspende-rodizio-de-veiculos-partir-desta-segunda",
-   "titulo": "São Paulo suspende rodízio de veículos leves a partir desta segunda",
-   "resumo": "A partir desta segunda-feira (21), a prefeitura de São Paulo inicia a suspensão do Rodízio Municipal de Veículos para os automóveis considerados leves. Segundo a Companhia de Engenharia de Tráfego (CET), a medida se estende até 8 de...",
-   "corpo_html": "<p>A partir desta segunda-feira (21), a prefeitura de São Paulo inicia a suspensão do Rodízio Municipal de Veículos para os automóveis considerados leves. Segundo a Companhia de Engenharia de Tráfego (CET), a medida se estende até 8 de janeiro de 2027.</p>\n\n<p>O rodízio permanece valendo normalmente para veículos pesados, respeitando as restrições da Zona de Máxima Restrição à Circulação de Caminhões (ZMRC) e da Zona de Máxima Restrição ao Fretamento (ZMRF).</p>\n\n<p>No período de rodízio, os veículos não podem circular no Anel Viário da cidade, das 7h às 10h e das 17h às 20h. O Anel Viário inclui as marginais Tietê e Pinheiros; as avenidas dos Bandeirantes, Afonso D’Escragnolle Taunay, Tancredo Neves, Professor Luiz Inácio de Anhaia Melo e Salim Farah Maluf; o Complexo Viário Maria Maluf; e o Viaduto Grande São Paulo.</p>\n\n<p>O Código de Trânsito Brasileiro estabelece infração média para motoristas que transitam em locais e horários não permitidos pela regulamentação. O descumprimento do código resulta em multa de R$ 130,16 e acréscimo de quatro pontos no prontuário do motorista.</p>",
-   "imagem": "dados/imagens/sao-paulo-suspende-rodizio-de-veiculos-partir-desta-segunda.jpg",
-   "autor": "Agência Brasil",
-   "data_iso": "2026-12-21T08:33:00-03:00",
-   "editoria": "Geral",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/sao-paulo-suspende-rodizio-de-veiculos-partir-desta-segunda",
-   "tags": [
-    "São Paulo",
-    "rodízio",
-    "veículos"
-   ]
-  },
-  {
-   "id": "carro-de-prefeita-de-aracaju-e-alvo-de-tiros",
-   "titulo": "Carro de prefeita de Aracaju é alvo de tiros",
-   "resumo": "O carro que conduzia a prefeita de Aracaju, Emília Corrêa, foi atingido por tiros na noite desse domingo (20), quando ela passava pelo bairro Siqueira Campos, na capital sergipana, segundo informações da prefeitura. Ela não ficou ferida e...",
-   "corpo_html": "<p>O carro que conduzia a prefeita de Aracaju, Emília Corrêa, foi atingido por tiros na noite desse domingo (20), quando ela passava pelo bairro Siqueira Campos, na capital sergipana, segundo informações da prefeitura. Ela não ficou ferida e passa bem.</p>\n\n<p><strong>O incidente ocorreu quando Emília retornava de um compromisso institucional, o desfile A Luz do Natal, no bairro América. </strong></p>\n\n<p><strong>De acordo com a prefeitura, a ocorrência foi comunicada às autoridades policiais, que investigarão o fato</strong>. A prefeitura informou ainda que acompanhará os desdobramentos.</p>",
-   "imagem": "dados/imagens/carro-de-prefeita-de-aracaju-e-alvo-de-tiros.jpg",
-   "autor": "Agência Brasil",
-   "data_iso": "2026-12-21T08:12:00-03:00",
-   "editoria": "Geral",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/carro-de-prefeita-de-aracaju-e-alvo-de-tiros",
-   "tags": [
-    "Prefeita",
-    "Aracaju",
-    "Carro",
-    "Tiros"
-   ]
   },
   {
    "id": "verao-sob-o-efeito-do-el-nino-tera-calor-excessivo-e-chuvas-extremas",
@@ -1280,39 +1458,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "em-despedida-ministro-mauro-vieira-diz-que-brasil-saiu-do-isolamento",
-   "titulo": "Em despedida, ministro Mauro Vieira diz que Brasil saiu do isolamento",
-   "resumo": "Em mensagem de despedida do cargo que ocupa há quase quatro anos, o ministro das Relações Exteriores, Mauro Vieira, afirmou, neste domingo (20), que o Brasil deixou o isolamento internacional e passou a ser influente e respeitado no mundo....",
-   "corpo_html": "<p><strong>Em mensagem de despedida do cargo que ocupa há quase quatro anos, o ministro das Relações Exteriores, Mauro Vieira, afirmou, neste domingo (20), que o Brasil deixou o isolamento internacional e passou a ser influente e respeitado no mundo.</strong></p>\n\n<p>Vieira publicou o texto <a href=\"https://x.com/ItamaratyGovBr/status/2134689018403078205?a=SwGJYT_pj5cwxw82E3w&amp;amp;s=20\" target=\"_blank\" rel=\"noopener nofollow\">no perfil oficial do Itamaraty</a> pouco depois de o <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros\" target=\"_blank\" rel=\"noopener nofollow\">presidente Luiz Inácio Lula da Silva dizer que havia conversado</a> com o chanceler e que ele será substituído no próximo mandato, que se iniciará em 5 de janeiro de 2027.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros\" target=\"_blank\" rel=\"noopener nofollow\">Lula anuncia Audo Faleiro no MRE e permanência de mais três ministros.</a></li></ul><strong>Mauro Vieira cederá o posto ao embaixador Audo Araújo Faleiro.</strong></p>\n\n<p>A mensagem de despedida tem tom de gratidão e enfatiza feitos diplomáticos.</p>\n\n<blockquote>\n<p>“No momento em que concluo minha gestão à frente do Ministério das Relações Exteriores, não posso deixar de registrar minha profunda gratidão ao presidente Lula pela confiança e pelo respaldo que sempre tive dele ao longo desses quatro anos”, escreveu o chanceler.</p>\n</blockquote>\n\n<p>Além de agradecer aos colaboradores diretos e à equipe do Itamaraty, Vieira afirma que se sente honrado por ter participado “do exitoso esforço de tirar o Brasil do isolamento internacional e de resgatar nosso papel como país influente e respeitado no mundo”.</p>\n\n<p>Mauro Vieira assumiu o ministério responsável pela política externa e pela diplomacia brasileira em 1º de janeiro de 2023, início do terceiro mandato do presidente Lula. Ele já havia ocupado o posto máximo do Itamaraty de 2015 a 2016, durante o governo Dilma Rousseff.</p>\n\nIntegração e multilateralismo\n\n<p>À frente da pasta, Mauro Vieira comandou a participação brasileira em encontros dentro e fora do país, como as cúpulas do G20 (grupo que reúne as principais economias do mundo) e do Brics (grupo de países em desenvolvimento, como Brasil, Rússia, Índia, China, África do Sul e outros), ambas realizadas no Rio de Janeiro, em 2024 e 2025, respectivamente.</p>\n\n<p><strong>Durante a gestão, Vieira buscou a integração do país em fóruns e espaços multilaterais </strong>e foi crítico de <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-08/ajuda-internacional-sofre-corte-de-231-em-2025-o-maior-da-historia\" target=\"_blank\" rel=\"noopener nofollow\">iniciativas unilaterais adotadas</a> por outros países, como os Estados Unidos, país que enfraqueceu instituições multilaterais e aplicou <a href=\"https://agenciabrasil.ebc.com.br/tags/tarifaco\" target=\"_blank\" rel=\"noopener nofollow\">tarifas protecionistas</a> contra países, entre eles o Brasil. </p>\n\n<p>Em 2024, Vieira também foi porta-voz do governo ao rebater <a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2024-02/vieira-rebate-chanceler-de-israel-que-criticou-lula-revoltante\" target=\"_blank\" rel=\"noopener nofollow\">críticas do governo de Israel</a>, em reação a uma declaração do presidente Lula, que igualou a ofensiva em Gaza ao crime de genocídio. </p>\n\nNovo ministro\n\n<p><strong>O futuro ministro das Relações Exteriores, Audo Araújo Faleiro, é atualmente assessor-chefe adjunto da Assessoria Especial do Presidente da República.</strong></p>\n\n<p>Faleiro tem 61 anos e é diplomata desde 1996. Graduado em Agronomia pela Universidade Federal do Paraná (UFPR), foi ministro-conselheiro na Embaixada do Brasil em Paris e serviu em Caracas, Quito e na missão brasileira junto aos organismos internacionais em Genebra.</p>\n\n<p>Faleiro tem atuado nos últimos anos em temas estratégicos relativos à política externa e à soberania nacional. Também participa do planejamento, da preparação e da execução de encontros internacionais.</p>",
-   "imagem": "dados/imagens/em-despedida-ministro-mauro-vieira-diz-que-brasil-saiu-do-isolamento.jpeg",
-   "autor": "Bruno de Freitas Moura ─ Repórter da Agência Brasil",
-   "data_iso": "2026-12-20T17:35:00-03:00",
-   "editoria": "Política",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-despedida-ministro-mauro-vieira-diz-que-brasil-saiu-do-isolamento",
-   "tags": [
-    "MRE",
-    "Mauro Vieira"
-   ]
-  },
-  {
-   "id": "governo-federal-edita-medida-provisoria-para-proteger-depositos-no-brb",
-   "titulo": "Governo federal edita Medida Provisória para proteger depósitos no BRB",
-   "resumo": "O governo federal publicou uma Medida Provisória (MP) que estabelece um plano de emergência para proteger e garantir a disponibilidade do dinheiro oriundo de processos judiciais, órgãos públicos, dívidas com precatórios e requisições de...",
-   "corpo_html": "<p><strong>O governo federal publicou uma Medida Provisória (MP) que estabelece um plano de emergência para proteger e garantir a disponibilidade do dinheiro oriundo de processos judiciais, órgãos públicos, dívidas com precatórios e requisições de pequeno valor (RPVs) mantido no Banco de Brasília (BRB).</strong></p>\n\n<p>Assinada pelo presidente da República, Luiz Inácio Lula da Silva, e pelo secretário-executivo do Ministério da Fazenda, Rogério Ceron,<strong> a <a href=\"https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1408.htm\" target=\"_blank\" rel=\"noopener nofollow\">Medida Provisória nº 1.408/2026</a> cria uma regra provisória em consonância com o acordo que o ministro Luiz Fux, do Supremo Tribunal Federal (STF), <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-homologa-acordo-para-salvar-o-brb-e-manter-banco-publico\" target=\"_blank\" rel=\"noopener nofollow\">homologou na última sexta-feira</a> (18).</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-homologa-acordo-para-salvar-o-brb-e-manter-banco-publico\" target=\"_blank\" rel=\"noopener nofollow\">Fux homologa acordo para salvar o BRB e manter banco público.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brb-continuara-publico-apos-acordo-para-enfrentar-crise-diz-celina\" target=\"_blank\" rel=\"noopener nofollow\">BRB continuará público após acordo para enfrentar crise, diz Celina.</a></li></ul><strong>O acordo homologado por Fux foi firmado pelo Governo do Distrito Federal (GDF) - acionista controlador do banco estatal - e pela União, para tentar reestruturar financeiramente o BRB. </strong></p>\n\n<p>O banco público, fundado em 1964, enfrenta sua maior crise institucional, devido a perdas bilionárias em operações irregulares com o Banco Master, do qual comprou ativos sem valor. As perdas vieram a público após a Polícia Federal (PF) ter deflagrado a chamada Operação Compliance Zero, em maio de 2026.</p>\n\n<p><strong>Na prática, o acordo mantém o BRB sob controle do Distrito Federal, evitando a federalização ou a liquidação do banco.</strong> Em uma mensagem postada nas redes sociais, a governadora do Distrito Federal, Celina Leão, <a href=\"https://x.com/celinaleao/status/2134406450403267055\" target=\"_blank\" rel=\"noopener nofollow\">comemorou a publicação</a> da MP. Segundo ela, o texto “mantém o BRB como nosso banco” ao definir as regras do que foi pactuado.</p>\n\n<p>“É uma vitória histórica do povo do Distrito Federal”, escreveu Celina, agradecendo a “todos que colaboraram para esse desfecho”.</p>\n\nNova Estatal\n\n<p><strong>A solução encontrada estabelece que o GDF deverá criar uma empresa pública, não financeira, para a qual deverá ser transferida a totalidade dos depósitos judiciais e precatórios, bem como requisições de pequeno valor e fianças de tribunais de justiça que tenham contratos ou convênios administrativos com o BRB.</strong></p>\n\n<p>Em contrapartida, a futura estatal assumirá todas as obrigações relativas à preservação da integridade e disponibilidade dos recursos, bem como à proteção dos direitos de seus titulares e à continuidade da regular prestação jurisdicional.</p>\n\n<p>A transferência de ativos, ou “segregação patrimonial”, totaliza cerca de R$ 24 bilhões em obrigações relacionadas aos depósitos financeiros, quantia esta que será retirada do balanço do BRB, “de modo que não remanesçam no banco o saldo da carteira nem os efeitos das provisões”.</p>\n\n<p>A MP estabelece que, além de transferir os ativos de que trata o acordo homologado por Fux, “sem dedução de provisão de qualquer natureza”, o GDF deverá destinar à nova estatal bens públicos e metade (50%) dos dividendos obrigatórios que receber do BRB, a título de remuneração pelo capital investido, na condição de acionista controlador do banco.</p>\n\nEmpréstimo\n\n<p>O acordo homologado pelo ministro Luiz Fux prevê que a Caixa socorrerá o BRB com um empréstimo de R$ 3 bilhões. O financiamento terá prazo de dez anos, com juros limitados a 100% da taxa média do Certificado de Depósito Interbancário (CDI). O pagamento será realizado por meio da cessão de direitos creditórios ou de outros ativos financeiros pertencentes ao governo distrital.</p>\n\n<p>Para tanto, a Caixa integrará os órgãos de administração da futura empresa distrital que assumirá as obrigações do BRB e celebrará novos convênios ou contratos com os cinco tribunais de justiça que mantêm dinheiro depositado no BRB. A efetivação do acordo ainda depende da adesão integral desses tribunais (do Distrito Federal, Alagoas, Bahia, Maranhão e Paraíba).</p>\n\n<p>O acordo também prevê a criação de um fundo de reserva para honrar os depósitos judiciais de tribunais estaduais no BRB. Esse fundo será formado pelo aumento nominal a cada ano do Fundo Constitucional do DF (FCDF).</p>",
-   "imagem": "dados/imagens/governo-federal-edita-medida-provisoria-para-proteger-depositos-no-brb.jpg",
-   "autor": "Alex Rodrigues - Repórter da Agência Brasil",
-   "data_iso": "2026-12-20T17:19:00-03:00",
-   "editoria": "Política",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-federal-edita-medida-provisoria-para-proteger-depositos-no-brb",
-   "tags": [
-    "BRB",
-    "Banco Master",
-    "stf"
-   ]
-  },
-  {
    "id": "arthur-sales-do-mamelodi-sundowns-e-internado-apos-pancada-na-cabeca",
    "titulo": "Arthur Sales, do Mamelodi Sundowns, é internado após pancada na cabeça",
    "resumo": "O brasileiro Arthur Sales, atleta do clube sul-africano Mamelodi Sundowns, recentemente vice-campeão do Intercontinental de clubes contra o PSG, foi internado após sofrer um choque de cabeça no treinamento do time neste sábado (19). O...",
@@ -1327,24 +1472,6 @@ window.GM_DADOS = {
     "Esportes",
     "Arthur Sales",
     "Mamelodi Sundowns"
-   ]
-  },
-  {
-   "id": "lula-reprova-submissao-lideres-estrangeiros-e-propoe-bloco-regional",
-   "titulo": "Lula reprova submissão a líderes estrangeiros e propõe bloco regional",
-   "resumo": "O presidente Luiz Inácio Lula da Silva criticou neste domingo (20) lideranças políticas que adotam uma postura submissa frente a governantes estrangeiros na expectativa de obter apoio político ou econômico externo. Durante uma transmissão...",
-   "corpo_html": "<p><strong>O presidente Luiz Inácio Lula da Silva criticou neste domingo (20) lideranças políticas que adotam uma postura submissa frente a governantes estrangeiros na expectativa de obter apoio político ou econômico externo.</strong></p>\n\n<p>Durante uma transmissão ao vivo no Youtube, mediada pelo deputado federal André Janones (Rede-MG), Lula questionou <a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-09/escudo-das-americas-usa-carteis-para-barrar-china-dizem-especialistas\" target=\"_blank\" rel=\"noopener nofollow\">o chamado Escudo das Américas</a> - uma coalizão liderada pelos Estados Unidos e que reúne mais de uma dezena de países latino-americanos com o alegado objetivo de combater cartéis de drogas – e defendeu a integração dos países da América do Sul em um bloco coeso para negociar em igualdade de condições com outras regiões do mundo.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-09/escudo-das-americas-usa-carteis-para-barrar-china-dizem-especialistas\" target=\"_blank\" rel=\"noopener nofollow\">Escudo das Américas usa cartéis para barrar China, dizem especialistas.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-reune-lideres-mundiais-no-sul-da-florida-para-cupula-do-g20\" target=\"_blank\" rel=\"noopener nofollow\">Trump reúne líderes mundiais no sul da Flórida para cúpula do G20.</a></li></ul>“Se um presidente acha que tem que lamber botas de outro presidente porque acha que [assim] vai ter ajuda, não vai ter”, disse Lula, afirmando que o reconhecimento internacional e a atração de parcerias dependem de seriedade administrativa, previsibilidade institucional e responsabilidade na condução da economia interna.</p>\n\n<blockquote>\n<p>“Quem não se respeita não merece respeito. Ficar achando que não sei quem vai ajudar, é mentira. Não vai. As pessoas vão ajudar se você tiver seriedade, se o seu país tiver previsibilidade, se você estiver cuidando seriamente da sua economia. Se não, não adianta criar Escudo de Proteção das Américas como o Trump fez com os países da América do Sul”, acrescentou o presidente</p>\n</blockquote>\n\n<p><strong>Ele também propôs a união dos países da América do Sul como instrumento de força nas negociações entre blocos regionais.</strong></p>\n\n<p>“Sou favorável a criar um bloco forte para negociarmos com outros blocos, como o asiático e o europeu. Para podermos disputar em igualdade de condições”, finalizou Lula.</p>",
-   "imagem": "dados/imagens/lula-reprova-submissao-lideres-estrangeiros-e-propoe-bloco-regional.jpg",
-   "autor": "Alex Rodrigues - Repórter da Agência Brasil",
-   "data_iso": "2026-12-20T15:12:00-03:00",
-   "editoria": "Política",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-reprova-submissao-lideres-estrangeiros-e-propoe-bloco-regional",
-   "tags": [
-    "Lula",
-    "Escudo das Américas",
-    "Estados Unidos",
-    "Donald Trump"
    ]
   },
   {
@@ -1397,24 +1524,6 @@ window.GM_DADOS = {
     "História africana",
     "exposição",
     "Maranhão"
-   ]
-  },
-  {
-   "id": "apos-estragos-de-sabado-rio-tem-previsao-de-mais-pancadas-de-chuvas",
-   "titulo": "Após estragos de sábado, Rio tem previsão de mais pancadas de chuvas",
-   "resumo": "O estado do Rio de Janeiro tem previsão de ocorrência de mais pancadas de chuva neste domingo (20), dia seguinte ao temporal que deixou diversas regiões com árvores derrubadas, pontos de desabamento e risco de alagamentos. Desde às 17h de...",
-   "corpo_html": "<p><strong>O estado do Rio de Janeiro tem previsão de ocorrência de mais pancadas de chuva neste domingo (20), dia seguinte ao temporal que deixou diversas regiões com árvores derrubadas, pontos de desabamento e risco de alagamentos.</strong></p>\n\n<p><strong>Desde às 17h de sábado (19), a capital fluminense opera em estágio 2 de vigilância, em uma escala que vai até 5.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-do-rio-alerta-para-possivel-chuva-forte-na-capital\" target=\"_blank\" rel=\"noopener nofollow\">Defesa Civil do Rio alerta para possível chuva forte na capital.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-alerta-para-temporais-em-mogi-piracicaba-e-campinas\" target=\"_blank\" rel=\"noopener nofollow\">Defesa Civil alerta para temporais em Mogi, Piracicaba e Campinas.</a></li></ul>De acordo com o Centro de Operações e Resiliência da Prefeitura do Rio (COR-Rio), o nível 2 representa riscos de ocorrências de alto impacto na cidade.</p>\n\n<p><strong>A cidade opera também no nível 3 de calor,</strong> em uma gradação que vai até 5, o que representa índices de calor alto – de 36ºC a 40ºC ─ com previsão de permanência ou aumento por, ao menos, três dias seguidos.</p>\n\n<p>De acordo com o Sistema Alerta Rio, serviço de meteorologia da prefeitura do Rio, áreas de instabilidade em diferentes níveis em conjunto com o calor vão influenciar o tempo neste domingo.</p>\n\n<p>O resultado é a previsão de pancadas de chuva a partir da tarde, acompanhadas de raios e rajadas de vento moderado (entre 18,6 km/h a 51,9 km/h).</p>\n\n<p>O céu deve ficar de parcialmente nublado a nublado e as temperaturas devem ficar elevadas, com máxima prevista de 38ºC.</p>\n\nTemporal de sábado\n\n<p><strong>No sábado, houve registro de ventos de até 112,7 km/h na zona oeste da cidade. </strong>Acima de 76 km/h, os ventos são classificados como “muito fortes”.</p>\n\n<p>De acordo com a prefeitura, houve 50 registros de queda de árvores sobre fiação no sábado.</p>\n\n<p>O governo do estado informou que o Corpo de Bombeiros precisou atender 206 ocorrências em 24 horas, sendo 156 pedidos de corte de árvores e seis de deslizamento/desabamento.</p>\n\n<p>Até as 19h35 de sábado, a Defesa Civil Estadual emitiu 45 alertas severos para 41 cidades. Foram 31 alertas de chuvas intensas, 12 relacionados ao risco de alagamentos, um de inundação e um de enxurrada.</p>\n\n<p>As mensagens orientavam a população sobre as condições de risco e reforçavam a importância de seguir as recomendações de segurança.</p>\n\n<p>O sistema de sirenes com o aviso de chuva foi acionado em três municípios: Duque de Caxias e Magé, na região metropolitana, e Teresópolis, na região serrana.</p>\n\nRisco hidrológico\n\n<p><strong>De acordo com o governo estadual, 29 municípios apresentam risco hidrológico alto, isto é elevada probabilidade de ocorrência de alagamentos, enxurradas e transbordamentos de rios e córregos.</strong></p>\n\n<p>As cidades são: Araruama, Belford Roxo, Bom Jesus do Itabapoana, Cabo Frio, Casimiro de Abreu, Comendador Levy Gasparian, Duque de Caxias, Guapimirim, Itaboraí, Itaperuna, Japeri, Macaé, Magé, Mangaratiba, Maricá, Mesquita, Nilópolis, Nova Iguaçu, Paraíba do Sul, Queimados, Rio das Ostras, Rio de Janeiro, São Gonçalo, São João de Meriti, Sapucaia, Seropédica, Trajano de Moraes, Três Rios e Varre-Sai.</p>\n\nRecomendações\n\n<p><strong>Em caso de chuvas:</strong></p>\n\n<ul>\n\t<li>Dirija com velocidade reduzida;</li>\n\t<li>Mantenha os faróis acesos;</li>\n\t<li>Evite áreas alagadas;</li>\n\t<li>Não force a travessia com o carro;</li>\n\t<li>Em caso de emergência, ligue 199 (Defesa Civil) ou 193 (Corpo de Bombeiros).</li>\n</ul>\n\n<p><strong>Em caso de raios:</strong></p>\n\n<ul>\n\t<li>Evite locais abertos e esportes ao ar livre, especialmente no mar;</li>\n\t<li>Não se abrigue debaixo de árvores ou coberturas metálicas;</li>\n\t<li>Evite ficar próximo a encostas ou lugares altos sem proteção.</li>\n</ul>\n\n<p><strong>Em caso de ventos fortes:</strong></p>\n\n<ul>\n\t<li>Feche portas e janelas;</li>\n\t<li>Não se abrigue debaixo de árvores ou coberturas metálicas;</li>\n\t<li>Não estacione perto de torres de transmissão e placas de propaganda;</li>\n\t<li>Evite contato com cabos ou redes elétricas caídas.</li>\n</ul>",
-   "imagem": "dados/imagens/apos-estragos-de-sabado-rio-tem-previsao-de-mais-pancadas-de-chuvas.jpg",
-   "autor": "Bruno de Freitas Moura ─ Repórter da Agência Brasil",
-   "data_iso": "2026-12-20T12:10:00-03:00",
-   "editoria": "Meio Ambiente",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/apos-estragos-de-sabado-rio-tem-previsao-de-mais-pancadas-de-chuvas",
-   "tags": [
-    "chuvas",
-    "Rio de Janeiro",
-    "temporais",
-    "emergência ambiental"
    ]
   },
   {
@@ -1609,24 +1718,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "defesa-civil-do-rio-alerta-para-possivel-chuva-forte-na-capital",
-   "titulo": "Defesa Civil do Rio alerta para possível chuva forte na capital",
-   "resumo": "A Defesa Civil da cidade do Rio de Janeiro enviou na tarde deste sábado (19) um alerta severo, via SMS, aos cidadãos, sobre a previsão de chuva moderada a forte com raios na capital fluminense. A recomendação também pede que a população...",
-   "corpo_html": "<p>A Defesa Civil da cidade do Rio de Janeiro enviou na tarde deste sábado (19) um alerta severo, via SMS, aos cidadãos, sobre a previsão de chuva moderada a forte com raios na capital fluminense.<strong> A recomendação também pede que a população evite áreas alagadas. </strong></p><!-- scald=483531:cheio_8colunas -->\n            \n        \n    <!-- END scald=483531 -->\n<!--copyright=483531-->Alerta da Defesa Civil em celulares do Rio de Janeiro neste sábado (19). Foto: <strong>Print Defesa Cívil - RJ</strong><!--END copyright=483531-->\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/sao-paulo-tem-mais-de-21-mil-pessoas-desalojadas-pelas-chuvas\" target=\"_blank\" rel=\"noopener nofollow\">São Paulo tem mais de 2,1 mil pessoas desalojadas pelas chuvas.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-alerta-para-temporais-em-mogi-piracicaba-e-campinas\" target=\"_blank\" rel=\"noopener nofollow\">Defesa Civil alerta para temporais em Mogi, Piracicaba e Campinas.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/inmet-emite-alerta-laranja-para-tempestades-em-quatro-estados\" target=\"_blank\" rel=\"noopener nofollow\">Inmet emite alerta laranja para tempestades em quatro estados.</a></li></ul>Em um sábado abafado, o município do Rio de Janeiro teve o Nível 3 de Calor acionado às 13h, pelo Centro de Operações e Resiliência da prefeitura do Rio (COR-Rio).O patamar indica temperatura entre 36 graus Celsius (º C) e 40º C, com previsão de permanência ou aumento por, pelo menos, três dias seguidos.</p>\n\n<p>O tempo neste sábado será influenciado por áreas de instabilidades em diferentes níveis da atmosfera, em conjunto com o calor e umidade.<strong> Rajadas de vento moderado a forte podem ocorrer, com a possibilidade de serem pontualmente muito fortes no período da noite</strong>.</p>\n\n<p>No domingo (20), a previsão é de céu nublado a parcialmente nublado, com pancadas de chuva a partir da tarde, acompanhadas de raios e rajadas de vento moderado. As temperaturas estarão elevadas, variando entre a mínima de 24º C e a máxima de 38º C.</p>\n\n<p>A Defesa Civil de Petrópolis, na Região Serrana do estado Rio, também divulgou um alerta, às 13h deste sábado (19), para previsão de chuva moderada a ocasionalmente forte, com raios e rajadas de vento.</p>\n\nRecomendações da Defesa Civil\n\n<ul>\n\t<li>Não trafegar em áreas inundadas;</li>\n\t<li>Ficar atento aos sinais de deslizamento.</li>\n\t<li>Em caso de raios: desligar aparelhos elétricos, ficar longe de tomadas e não ficar em áreas descampadas.</li>\n\t<li>Em caso de rajadas de vento: evitar áreas abertas e ficar longe de árvores, estruturas metálicas ou objetos soltos.</li>\n\t<li>Números de emergência: 199 (Defesa Civil) ou 193 (Corpo de Bombeiros).</li>\n\t<li>Acompanhar os comunicados oficiais da Defesa Civil.</li>\n</ul>",
-   "imagem": "dados/imagens/defesa-civil-do-rio-alerta-para-possivel-chuva-forte-na-capital.jpg",
-   "autor": "Douglas Corrêa - repórter da Agência Brasil",
-   "data_iso": "2026-12-19T17:05:00-03:00",
-   "editoria": "Meio Ambiente",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-do-rio-alerta-para-possivel-chuva-forte-na-capital",
-   "tags": [
-    "temporal",
-    "Defesa Civil",
-    "chuva forte",
-    "Rio de Janeiro"
-   ]
-  },
-  {
    "id": "brasil-deve-registrar-menor-numero-de-casos-de-malaria-em-48-anos",
    "titulo": "Brasil deve registrar menor número de casos de malária em 48 anos",
    "resumo": "O Brasil deve encerrar 2026 com o menor número de casos de malária dos últimos 48 anos, segundo balanço apresentado durante a Reunião Nacional de Malária, realizada em Brasília nos dias 17 e 18 de dezembro. Até 8 de dezembro, foram...",
@@ -1679,23 +1770,6 @@ window.GM_DADOS = {
     "Eduardo Tagliaferro",
     "TSE",
     "vazamento de dados"
-   ]
-  },
-  {
-   "id": "moraes-revoga-prisao-de-ex-chefe-da-policia-civil-do-rio",
-   "titulo": "Moraes revoga prisão de ex-chefe da Polícia Civil do Rio",
-   "resumo": "O delegado Marcos Vinicius Amim, ex-secretário de Polícia Civil do Rio de Janeiro, teve a prisão revogada por decisão do ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF). Ele deixou a Cadeia Pública Constantino Cokotós, em...",
-   "corpo_html": "<p>O delegado Marcos Vinicius Amim, ex-secretário de Polícia Civil do Rio de Janeiro, teve a prisão revogada por decisão do ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF). Ele deixou a Cadeia Pública Constantino Cokotós, em Niterói, na Região Metropolitana do Rio, neste sábado (19) pela manhã.</p>\n\n<p>O alvará de soltura foi expedido na sexta-feira (18), convertendo a prisão preventiva em liberdade provisória com medidas cautelares, como o uso de tornozeleira eletrônica.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-voltara-ao-caso-brumadinho-no-dia-em-que-o-desatre-fara-8-anos\" target=\"_blank\" rel=\"noopener nofollow\">STF fará audiência para discutir reparação a vítimas de Brumadinho.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dosimetria-ja-reduziu-penas-de-107-condenados-por-atos-golpistas\" target=\"_blank\" rel=\"noopener nofollow\">Dosimetria já reduziu penas de 107 condenados por atos golpistas.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027\" target=\"_blank\" rel=\"noopener nofollow\">STF mantém início da reforma tributária em janeiro de 2027.</a></li></ul><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-07/ex-prefeito-e-ex-secretario-de-policia-civil-sao-alvos-da-pf-no-rio\" target=\"_blank\" rel=\"noopener nofollow\">Amim estava com a prisão preventiva decretada desde 15 de outubro de 2026, na 8ª fase da Operação Unha e Carne</a>, deflagrada pela Polícia Federal contra o envolvimento de agentes públicos e políticos com uma organização criminosa que usava uma rede de postos de combustíveis na Região Metropolitana do Rio para lavar dinheiro.</p>\n\n<p>As investigações apontam que o grupo é suspeito de movimentar mais de R$ 7,6 bilhões em seis anos, e o delegado Marcos Amim teria usado o cargo para oferecer proteção institucional.</p>",
-   "imagem": "dados/imagens/moraes-revoga-prisao-de-ex-chefe-da-policia-civil-do-rio.jpg",
-   "autor": "Douglas Corrêa - Repórter da Agência Brasil",
-   "data_iso": "2026-12-19T14:08:00-03:00",
-   "editoria": "Justiça",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-revoga-prisao-de-ex-chefe-da-policia-civil-do-rio",
-   "tags": [
-    "stf",
-    "polícia civil",
-    "Alexandre de Moraes"
    ]
   },
   {
@@ -2013,19 +2087,6 @@ window.GM_DADOS = {
    "tags": []
   },
   {
-   "id": "1855204",
-   "titulo": "Em Dia Internacional, ONU diz que migração bem gerida é força para o bem",
-   "resumo": "São 168 milhões de trabalhadores vivendo fora de seus países de origem em movimento que impulsiona desenvolvimento de diversas formas; para secretário-geral, migração traz prosperidade e faz parte de mundo interconectado; remessas impactam...",
-   "corpo_html": "São 168 milhões de trabalhadores vivendo fora de seus países de origem em movimento que impulsiona desenvolvimento de diversas formas; para secretário-geral, migração traz prosperidade e faz parte de mundo interconectado; remessas impactam 1 bilhão de pessoas.",
-   "imagem": "dados/imagens/1855204.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-18T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855204",
-   "tags": []
-  },
-  {
    "id": "dialogos-que-marcaram-o-ano",
    "titulo": "Diálogos que marcaram o ano",
    "resumo": "“Diálogos para entender o que é real” foi o tema do Pauta Pública em 2026. Para fechar o ano, preparamos uma retrospectiva com os destaques da temporada: conversas que buscaram entender como as disputas de narrativas ganharam uma nova...",
@@ -2042,22 +2103,6 @@ window.GM_DADOS = {
     "direitos humanos",
     "Inteligência Artificial",
     "política"
-   ]
-  },
-  {
-   "id": "mortes-de-bebes-por-virus-sincicial-cai-38-entre-2025-e-2026",
-   "titulo": "Mortes de bebês por vírus sincicial cai 38% entre 2025 e 2026",
-   "resumo": "As mortes de bebês menores de seis meses associadas ao vírus sincicial respiratório (VSR) caiu 38,6% entre 2025 e 2026. De acordo com o Ministério da Saúde, até a semana epidemiológica 47 de 2026, o país registrou 113 mortes de bebês pelo...",
-   "corpo_html": "<p><strong>As mortes de bebês menores de seis meses associadas ao vírus sincicial respiratório (VSR) caiu 38,6% entre 2025 e 2026.</strong> De acordo com o Ministério da Saúde, até a semana epidemiológica 47 de 2026, o país registrou 113 mortes de bebês pelo vírus no Sistema Único de Saúde (SUS). Em 2025, no mesmo período, o número de óbitos chegou a 184. </p>\n\n<p><strong>Os casos graves da doença também caíram de 21.068 em 2025 para 11.766 em 2026. Uma redução de 44,2%. </strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-07/campanha-alerta-sobre-imunizacao-contra-virus-que-causa-bronquiolite\" target=\"_blank\" rel=\"noopener nofollow\">Campanha alerta sobre imunização contra vírus que causa bronquiolite.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-05/brasil-vacina-mais-de-1-milhao-de-gestantes-contra-vsr-em-bebes\" target=\"_blank\" rel=\"noopener nofollow\">Brasil vacina mais de 1 milhão de gestantes contra VSR em bebês.</a></li></ul><strong>A redução, segundo o ministério,<a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-05/brasil-vacina-mais-de-1-milhao-de-gestantes-contra-vsr-em-bebes\" target=\"_blank\" rel=\"noopener nofollow\"> está relacionada à vacinação</a>.</strong> O SUS começou a imunizar mulheres grávidas para o VSR em dezembro de 2025. Desde então, mais de 2,1 milhão de doses foram aplicadas em gestantes de todo o país com o objetivo de proteger os bebês nos seis primeiros meses de vida.  </p>\n\n<p>Entre as crianças de até 4 anos também houve redução de 29,6% no número de mortes e 19,3% na quantidade de casos graves da doença entre 2025 e 2026. </p>\n\n<p>O vírus sincicial respiratório (VSR) é uma das principais causas de bronquiolite e pneumonia em bebês e crianças. Também pode levar a quadros de pneumonia grave, insuficiência respiratória e descompensação de problemas cardíacos e respiratórios em idosos.  </p>",
-   "imagem": "dados/imagens/mortes-de-bebes-por-virus-sincicial-cai-38-entre-2025-e-2026.jpg",
-   "autor": "Iara Balduino - Repórter da Agência Brasil",
-   "data_iso": "2026-12-17T21:15:00-03:00",
-   "editoria": "Saúde",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mortes-de-bebes-por-virus-sincicial-cai-38-entre-2025-e-2026",
-   "tags": [
-    "VSR",
-    "Ministério da Saúde"
    ]
   },
   {
@@ -2209,45 +2254,6 @@ window.GM_DADOS = {
     "Athletico-PR",
     "Sorteio"
    ]
-  },
-  {
-   "id": "1855203",
-   "titulo": "Com 1 milhão de civis sob cerco no Iêmen, ONU fala em catástrofe humanitária",
-   "resumo": "População da cidade de Taiz está retida em zona de guerra e isolada de suprimentos essenciais; tráfego de caminhões caiu 80% e custo da cesta básica subiu 75%; chefe de Direitos Humanos pediu reabertura de rotas e entrada de ajuda...",
-   "corpo_html": "População da cidade de Taiz está retida em zona de guerra e isolada de suprimentos essenciais; tráfego de caminhões caiu 80% e custo da cesta básica subiu 75%; chefe de Direitos Humanos pediu reabertura de rotas e entrada de ajuda humanitária.",
-   "imagem": "dados/imagens/1855203.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-17T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855203",
-   "tags": []
-  },
-  {
-   "id": "1855200",
-   "titulo": "Brasil tem que enfrentar desigualdades estruturais para vencer pobreza, diz relatora",
-   "resumo": "Especialista em direitos humanos encerrou visita de nove dias ao país; Elena Díaz Galán lembra que mais de 52 milhões de brasileiros são pobres enquanto 9,8 milhões vivem em extrema pobreza; violência, discriminação e acesso desigual a...",
-   "corpo_html": "Especialista em direitos humanos encerrou visita de nove dias ao país; Elena Díaz Galán lembra que mais de 52 milhões de brasileiros são pobres enquanto 9,8 milhões vivem em extrema pobreza; violência, discriminação e acesso desigual a serviços agravam situação.",
-   "imagem": "dados/imagens/1855200.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-17T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855200",
-   "tags": []
-  },
-  {
-   "id": "1855196",
-   "titulo": "Pequenos agricultores, em Moçambique, já sentem efeitos de um forte El Niño",
-   "resumo": "Plantio já está sendo adiado devido à falta de chuvas; Fundo Internacional para o Desenvolvimento Agrícola, Ifad, atua no país para fortalecer a resiliência dos agricultores aos choques climáticos.",
-   "corpo_html": "Plantio já está sendo adiado devido à falta de chuvas; Fundo Internacional para o Desenvolvimento Agrícola, Ifad, atua no país para fortalecer a resiliência dos agricultores aos choques climáticos.",
-   "imagem": "dados/imagens/1855196.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-17T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855196",
-   "tags": []
   },
   {
    "id": "professor-andre-aires-espancado-no-rio-recebe-alta-hospitalar",
