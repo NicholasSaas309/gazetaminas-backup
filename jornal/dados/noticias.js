@@ -8,7 +8,7 @@ window.GM_DADOS = {
   "Brasil de Fato"
  ],
  "credito_fonte": "Agência Brasil • ONU News • Agência Pública • Brasil de Fato",
- "atualizado_em": "2026-12-23T18:17:50.077758+00:00",
+ "atualizado_em": "2026-12-23T23:35:30.851273+00:00",
  "editorias": [
   "Política",
   "Economia",
@@ -24,16 +24,614 @@ window.GM_DADOS = {
  ],
  "noticias": [
   {
-   "id": "operacao-contra-ataques-em-brasilia-prende-suspeito-com-bombas-em-sp",
-   "titulo": "Operação contra ataques em Brasília prende suspeito com bombas em SP",
-   "resumo": "O integrante de suposto grupo investigado por planejar ataques violentos contra autoridades e prédios públicos em Brasília (DF) foi detido em flagrante, em Diadema, na Grande São Paulo, nesta quarta-feira (23). Segundo a Polícia Civil do...",
-   "corpo_html": "<p><strong>O integrante de suposto grupo investigado por planejar ataques violentos contra autoridades e prédios públicos em Brasília (DF) foi detido em flagrante, em Diadema, na Grande São Paulo, nesta quarta-feira (23).</strong></p>\n\n<p>Segundo a Polícia Civil do Distrito Federal (PCDF), com o homem - cujo nome não foi divulgado - foram encontrados um fuzil e artefatos explosivos que poderiam ser empregados em eventual atentado político no dia da posse presidencial.</p>\n\n<blockquote>\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/operacao-busca-15-suspeitos-de-planejar-ataques-em-brasilia\" target=\"_blank\" rel=\"noopener nofollow\">Operação busca 15 suspeitos de planejar ataques em Brasília.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-rodoviaria-federal-inicia-operacao-natal-nesta-quinta-feira\" target=\"_blank\" rel=\"noopener nofollow\">Polícia Rodoviária Federal inicia Operação Natal nesta quinta-feira.</a></li></ul>“Eram explosivos com potencial danoso gigantesco”, afirmou o coordenador de Inteligência da Polícia Civil, Maurílio Coelho.</p>\n</blockquote>\n\n<p>De acordo com o delegado, o material recolhido ainda vai ser periciado, mas análise preliminar já indicou que um dos artefatos apreendidos, montado com pregos e parafusos, tinha “altíssimo caráter danoso”, podendo causar estragos e ferir pessoas em um raio de ao menos 5 metros.</p>\n\n<p><strong>Os grupos de troca de mensagens se organizavam de forma sofisticada, com intenção de cometer atos extremistas no Distrito Federal. O homem detido se apresentava como instrutor de tiro, embora não seja cadastrado na Polícia Federal (PF), informou o delegado.</strong></p>\n\n<p>A Justiça Federal autorizou buscas e apreensões em endereços ligados a mais14 indivíduos, apontados como lideranças de grupos investigados na <strong>Operação Anti Impetum</strong>. Um dos alvos da primeira fase da operação foi expulso da corporação policial ainda no curso de formação.</p>\n\n<p>“Neste momento, não queremos falar muito sobre o ex-policial, por conta de um aspecto que vai ser muito importante para o futuro das investigações”, disse o delegado. Com as provas recolhidas hoje, a polícia vai aprofundar a apuração sobre os grupos que reuniam “centenas de pessoas\", incluindo um <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-10/homem-e-preso-ao-tentar-inavadir-sede-do-stf-em-brasilia\" target=\"_blank\" rel=\"noopener nofollow\">homem detido em outubro deste ano</a> ao tentar pular a grade do Supremo Tribunal Federal (STF).</p>\n\n<p>“Não dá para todos serem alvo da investigação inicial, porque alguns são espectadores. Há organizadores nos grupos de mensagem, administradores e os que compartilham dados concretos ali”, explicou Coelho.</p>\n\n<p><strong>As diligências foram cumpridas em sete estados: SP, GO, MG, PR, PE, MT, RJ e SC. Embora nenhum dos investigados seja morador do Distrito Federal - onde não foram cumpridos mandados judiciais - a coordenação coube à PCDF, porque eles planejavam atentados na capital federal.</strong></p>\n\n<p>A operação contou com o apoio das policias civis de oito estados, além da Polícia Federal, da Agência Brasileira de Inteligência (Abin) e do Ministério da Justiça e Segurança Pública.</p>\n\n<p><strong>Os agentes apreenderam, em Abreu e Lima (PE), uma arma de fogo de fabricação caseira, calibre 22. Com o investigado também foi encontrado material que serviria para a fabricação de armas artesanais</strong>.</p>\n\n<p><strong>Até a publicação desta reportagem, as autoridades avaliavam se decretavam a prisão em flagrante do homem, o que depende da perícia sobre o potencial lesivo da arma.</strong></p>\n\n<p>Em outro estado, por determinação judicial, a polícia apreende armas com registro regular de colecionador, atirador desportivo e caçador (CAC). Celulares e outros dispositivos eletrônicos  recolhidos vão passar por extração de dados para o aprofundamento do inquérito.</p>\n\nPosse presidencial\n\n<p><strong>Embora a operação ocorra a poucos dias da posse presidencial, marcada para 5 de janeiro de 2027, a polícia informa que até o momento não há elementos concretos que confirmem o planejamento de ataque específico na data da cerimônia de posse do presidente eleito.</strong></p>\n\n<p>“Nos elementos que subsidiaram a operação não há indicação clara de que os atos estavam sendo preparados para a data da posse presidencial”, afirmou o diretor do Departamento de Inteligência, Tecnologia e Gestão da Informação da PCDF, Kleber Júnior.</p>\n\n<p><strong>Inicialmente, os investigados vão responder por associação criminosa, porte de explosivo (no caso do preso em São Paulo) e, em alguns casos, por racismo. O processo tramita na Justiça Federal, após o Tribunal de Justiça do Distrito Federal declinar da competência.</strong></p>",
-   "imagem": "dados/imagens/operacao-contra-ataques-em-brasilia-prende-suspeito-com-bombas-em-sp.jpg",
+   "id": "fachin-ameacas-membros-do-stf-afrontam-independencia-do-judiciario",
+   "titulo": "Fachin: ameaças a membros do STF afrontam independência do Judiciário",
+   "resumo": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, repudiou nesta quarta-feira (23) planos de ações violentas contra autoridades e prédios públicos revelados a menos de um mês da posse presidencial, em 5 de janeiro. O...",
+   "corpo_html": "<p>O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, repudiou nesta quarta-feira (23) planos de ações violentas contra autoridades e prédios públicos revelados a menos de um mês da posse presidencial, em 5 de janeiro. <a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/suspeito-de-planejar-ataques-em-brasilia-e-preso-com-fuzil-e-explosivo\" target=\"_blank\" rel=\"noopener nofollow\">O planejamento foi desmontado pela Operação Anti Impetum, deflagrada em oito estados com a coordenação da Polícia Civil do Distrito Federal (PCDF)</a>.</p>\n\n<blockquote>\n<p>\"A Presidência do STF ressalta que ameaças dirigidas a integrantes da Corte transcendem a esfera pessoal e constituem uma afronta à independência do Poder Judiciário, ao livre exercício da jurisdição e à ordem democrática\", informou o STF, por meio de nota oficial.</p>\n</blockquote>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/operacao-busca-15-suspeitos-de-planejar-ataques-em-brasilia\" target=\"_blank\" rel=\"noopener nofollow\">Operação busca 15 suspeitos de planejar ataques em Brasília.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/suspeito-de-planejar-ataques-em-brasilia-e-preso-com-fuzil-e-explosivo\" target=\"_blank\" rel=\"noopener nofollow\">Suspeito de planejar ataques em Brasília é preso com fuzil e explosivo.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/grupo-suspeito-de-planejar-ataques-no-df-mantinha-banco-de-talentos\" target=\"_blank\" rel=\"noopener nofollow\">Grupo suspeito de planejar ataques no DF mantinha 'banco de talentos'.</a></li></ul>No comunicado, Fachin manifesta solidariedade aos ministros da Corte, reafirma o compromisso com a defesa da integridade institucional do tribunal e reconhece a importância da atuação preventiva e coordenada dos órgãos de inteligência e das forças de segurança pública.</p>\n\n<p>\"Nenhuma ameaça ou tentativa de intimidação afastará o Supremo Tribunal Federal do cumprimento da missão constitucional. A Corte seguirá exercendo as atribuições com independência, firmeza e serenidade, em defesa da Constituição e do Estado Democrático de Direito\", prossegue a nota.</p>\n\nPosse presidencial\n\n<p><strong>Embora a operação ocorra a poucos dias da posse presidencial, marcada para 5 de janeiro de 2027, a Polícia Civil informa que até o momento não há elementos concretos que confirmem o planejamento de ataque específico na data da cerimônia de posse do presidente eleito.</strong></p>\n\n<p>\"Nos elementos que subsidiaram a operação não há indicação clara de que os atos estavam sendo preparados para a data da posse presidencial\", afirmou o diretor do Departamento de Inteligência, Tecnologia e Gestão da Informação da PCDF, Kleber Júnior.</p>\n\n<p>Inicialmente, os investigados vão responder por associação criminosa, porte de explosivo (no caso do preso em São Paulo) e, em alguns casos, por racismo. O processo tramita na Justiça Federal, após o Tribunal de Justiça do Distrito Federal declinar da competência.</p>\n\nPrisão em flagrante\n\n<p>No cumprimento dos mandados, um integrante do grupo investigado por planejar os ataques violentos foi detido em flagrante, em Diadema, na Grande São Paulo.</p>\n\n<p>Segundo a Polícia Civil, com o suspeito foram encontrados um fuzil e artefatos explosivos que poderiam ser empregados em eventual atentado político no dia da posse presidencial. O nome do indivíduo não foi divulgado e, segundo o setor de inteligência policial, o potencial de dano dos explosivos era \"gigantesco\".</p>\n\n<p>De acordo com o delegado Maurílio Coelho, da PCDF, o material recolhido ainda vai ser periciado, mas análise preliminar já indicou que um dos artefatos apreendidos, montado com pregos e parafusos, podia causar estragos e ferir pessoas em um raio de ao menos cinco metros.</p>\n\nRede criminosa\n\n<p>Os grupos de troca de mensagens se organizavam de forma sofisticada, com intenção de cometer atos extremistas no Distrito Federal. O homem detido se apresentava como instrutor de tiro, embora não seja cadastrado na Polícia Federal (PF), informou o delegado.</p>\n\n<p>A Justiça Federal autorizou buscas e apreensões em endereços ligados a mais 14 indivíduos, apontados como lideranças de grupos investigados na Operação Anti Impetum. Um dos alvos da primeira fase da operação foi expulso da corporação policial ainda no curso de formação.</p>\n\n<p><strong>As diligências foram cumpridas em oito estados: São Paulo, Goiás, Minas Gerais, Paraná, Pernambuco, Mato Grosso, Rio de Janeiro e Santa Catarina</strong>. Embora nenhum dos investigados seja morador do Distrito Federal ─ onde não foram cumpridos mandados judiciais ─ a coordenação coube à PCDF porque os atentados seriam na capital federal.</p>\n\n<p>A operação contou com o apoio das polícias civis dos estados, além da Polícia Federal, da Agência Brasileira de Inteligência (Abin) e do Ministério da Justiça e Segurança Pública.</p>\n\n<p>Os agentes apreenderam, em Abreu e Lima (PE), uma arma de fogo de fabricação caseira, calibre 22. Com o investigado, também foi encontrado material que serviria para a fabricação de armas artesanais.</p>",
+   "imagem": "dados/imagens/fachin-ameacas-membros-do-stf-afrontam-independencia-do-judiciario.jpg",
+   "autor": "Pedro Rafael - repórter da Agência Brasil",
+   "data_iso": "2026-12-23T20:26:00-03:00",
+   "editoria": "Justiça",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-ameacas-membros-do-stf-afrontam-independencia-do-judiciario",
+   "tags": [
+    "stf",
+    "Supremo Tribunal Federal",
+    "Edson Fachin",
+    "Operação Anti Impetum"
+   ]
+  },
+  {
+   "id": "dolar-cai-para-r-564-apos-confirmacao-de-equipe-economica",
+   "titulo": "Dólar cai para R$ 5,64 após confirmação de equipe econômica",
+   "resumo": "O dólar fechou em leve baixa frente ao real nesta quarta-feira (23), e a bolsa encerrou o último pregão antes do Natal em alta. A confirmação dos nomes que integrarão a equipe econômica do futuro ministro da Fazenda, Luiz Carlos Trabuco,...",
+   "corpo_html": "<p>O dólar fechou em leve baixa frente ao real nesta quarta-feira (23), e a bolsa encerrou o último pregão antes do Natal em alta. A confirmação dos nomes que integrarão a <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-anuncia-equipe-economica-do-ministerio-da-fazenda\" target=\"_blank\" rel=\"noopener nofollow\">equipe econômica</a> do futuro ministro da Fazenda, Luiz Carlos Trabuco, contribuiu para o desempenho positivo dos ativos brasileiros.</p>\n\n<p>No exterior, o petróleo recuou cerca de 3,5%, interrompendo uma sequência de quatro sessões de valorização. O aumento dos estoques e declarações do presidente Donald Trump estimularam a queda.</p>\n\nPrincipais números\n\n<ul>\n\t<li>Dólar comercial: R$ 5,648 (-0,10%);</li>\n\t<li>Dólar na semana: -0,22%;</li>\n\t<li>Dólar em dezembro: +1,43%;</li>\n\t<li>Índice DXY: 98,21 pontos (+0,21%);</li>\n\t<li>Ibovespa: 166.987,43 pontos (+0,63%);</li>\n\t<li>Ibovespa na semana: +1,17%;</li>\n\t<li>Ibovespa no ano: +3,64%;</li>\n\t<li>Petróleo tipo Brent: US$ 90,65 (-3,46%);</li>\n\t<li>Petróleo WTI: US$ 81,29 (-3,62%).</li>\n</ul>\n\nCâmbio\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-apreende-produtos-com-indicios-de-irregularidades-no-rio\" target=\"_blank\" rel=\"noopener nofollow\">Receita apreende produtos com indícios de irregularidades no Rio.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-anuncia-equipe-economica-do-ministerio-da-fazenda\" target=\"_blank\" rel=\"noopener nofollow\">Trabuco anuncia equipe econômica do Ministério da Fazenda.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mte-240-mil-pessoas-ainda-nao-sacaram-o-abono-salarial-de-2026\" target=\"_blank\" rel=\"noopener nofollow\">MTE: 240 mil pessoas ainda não sacaram o abono salarial de 2026.</a></li></ul>O dólar comercial encerrou a sessão em queda de 0,1%, cotado a R$ 5,648. Durante a tarde, após a confirmação dos integrantes da futura equipe econômica, a moeda americana chegou à mínima de R$ 5,639 por volta das 9h45.</p>\n\n<p><strong>No acumulado da semana, a divisa recuou 0,22%. Em dezembro, porém, registra valorização de 1,43%, enquanto a alta acumulada no ano chega a 2,89%.</strong></p>\n\n<p>O movimento ocorreu em uma sessão de liquidez reduzida, marcada pela repercussão do anúncio dos nomes escolhidos por Trabuco, que receberam aval do presidente Luiz Inácio Lula da Silva.</p>\n\n<p>Entre as indicações estão Samuel Pessôa, para a Secretaria de Política Econômica; Felipe Salto, para o Tesouro Nacional; George Santoro, para a Secretaria-Executiva; e Laura Carvalho, para a Secretaria de Reformas Econômicas.</p>\n\n<p><strong>No cenário externo, o dólar ganhou força pela manhã após a divulgação de dados de inflação dos Estados Unidos. </strong>O índice de preços de gastos com consumo pessoal (PCE), indicador acompanhado pelo Federal Reserve (Fed), e seu núcleo apresentaram resultados anuais 0,1 ponto porcentual acima das expectativas do mercado.</p>\n\n<p>Ao longo do pregão, entretanto, o fortalecimento global da moeda perdeu intensidade. O índice DXY, que mede o desempenho do dólar diante de moedas fortes, subiu 0,21%.</p>\n\n<p>No Brasil, o <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-previa-da-inflacao-sobe-067-em-dezembro\" target=\"_blank\" rel=\"noopener nofollow\">IBGE divulgou o IPCA-15</a> de dezembro, que registrou alta de 0,67%, ante avanço de 0,22% em novembro, em linha com as projeções do mercado.</p>\n\nIbovespa avança\n\n<p><strong>O Ibovespa encerrou o pregão com alta de 0,63%, aos 166.987,43 pontos, depois de alcançar a máxima de 167.098,37 pontos durante o dia. </strong>O desempenho positivo foi impulsionado pela repercussão da composição da futura equipe econômica e pela valorização das bolsas de Nova York.</p>\n\n<p><strong>Com o resultado desta quarta-feira, o principal índice da B3 acumulou alta de 1,17% na semana. No ano, o avanço chega a 3,64%.</strong></p>\n\n<p>O giro financeiro somou R$ 14 bilhões, em uma sessão de negociações reduzidas pela proximidade do feriado de Natal.</p>\n\n<p>O índice chegou a ensaiar uma queda durante a manhã, pressionado principalmente pelas ações de petroleiras, em meio ao recuo dos preços do petróleo no mercado internacional. Durante a tarde, ganhou força após o anúncio dos nomes que integrarão a equipe econômica.</p>\n\nPetróleo recua 3%\n\n<p><strong>Os contratos futuros de petróleo fecharam em forte queda nesta quarta-feira, interrompendo uma sequência de quatro sessões consecutivas de valorização.</strong> A <em>commodity</em> foi pressionada pelo fortalecimento do dólar, pelo aumento dos estoques americanos e pela redução das preocupações com uma possível ação militar dos Estados Unidos contra o Irã.</p>\n\n<p><strong>Referência para as negociações internacionais, o barril do tipo Brent para fevereiro caiu 3,46%, para US$ 90,65.</strong></p>\n\n<p>O petróleo do tipo WTI, negociado nos Estados Unidos recuou 3,62%, encerrando a US$ 81,29 por barril.</p>\n\n<p>A queda ganhou força após o presidente dos Estados Unidos, Donald Trump, afirmar que não há planos de ação militar contra o Irã neste momento. A declaração foi feita depois de uma reunião, na Flórida, com o primeiro-ministro de Israel, Gadi Eisenkot.</p>\n\n<p>Outro fator de pressão foi a divulgação dos dados de estoques americanos. Os volumes de petróleo bruto aumentaram na semana passada, contrariando as expectativas de queda.</p>\n\n<p>* com informações da Reuters</p>",
+   "imagem": "dados/imagens/dolar-cai-para-r-564-apos-confirmacao-de-equipe-economica.jpg",
+   "autor": "Wellton Máximo - Repórter da Agência Brasil",
+   "data_iso": "2026-12-23T20:13:00-03:00",
+   "editoria": "Economia",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-564-apos-confirmacao-de-equipe-economica",
+   "tags": [
+    "Dólar",
+    "Mercado Financeiro",
+    "Câmbio",
+    "Ibovespa"
+   ]
+  },
+  {
+   "id": "ex-ministro-de-bolsonaro-paulo-guedes-e-indiciado-pela-pf-por-piramide-financeira-com-crip",
+   "titulo": "Ex-ministro de Bolsonaro, Paulo Guedes é indiciado pela PF por pirâmide financeira com criptomoedas",
+   "resumo": "A Polícia Federal (PF) no Paraná indiciou, nesta quarta-feira (23), o ex-ministro da Economia Paulo Guedes e outras 14 pessoas por crimes contra o sistema financeiro envolvendo criptomoedas. O ex-ministro de Jair Bolsonaro foi alvo da...",
+   "corpo_html": "A Polícia Federal (PF) no Paraná indiciou, nesta quarta-feira (23), o ex-ministro da Economia Paulo Guedes e outras 14 pessoas por crimes contra o sistema financeiro envolvendo criptomoedas. O ex-ministro de Jair Bolsonaro foi alvo da Operação Iznop, de 1º de dezembro, que investiga a OnilX, empresa suspeita de captar irregularmente recursos de investidores por […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/23/ex-ministro-de-bolsonaro-paulo-guedes-e-indiciado-pela-pf-por-piramide-financeira-com-criptomoedas/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-23T23:01:18+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/23/ex-ministro-de-bolsonaro-paulo-guedes-e-indiciado-pela-pf-por-piramide-financeira-com-criptomoedas/",
+   "tags": [
+    "Economia",
+    "8 milhões",
+    "áudios apreendidos",
+    "bolsonaro",
+    "cláusulas de governança",
+    "Comissão de Valores Mobiliários"
+   ]
+  },
+  {
+   "id": "wellington-dias-deixara-ministerio-para-ser-lider-do-governo-no-senado",
+   "titulo": "Wellington Dias deixará ministério para ser líder do governo no Senado",
+   "resumo": "O senador Wellington Dias (PT-PI) deixará o Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome (MDS) para assumir a liderança do governo no Senado. Dias ocupou a pasta ao longo dos quatro anos do atual mandato do...",
+   "corpo_html": "<p><strong>O senador Wellington Dias (PT-PI) deixará o Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome (MDS) para assumir a liderança do governo no Senado. </strong></p>\n\n<p>Dias ocupou a pasta ao longo dos quatro anos do atual mandato do presidente Luiz Inácio Lula da Silva. Em nota divulgada nesta quarta-feira (23), a assessoria do parlamentar confirmou o convite do presidente e destacou a disposição do senador em aprovar os projetos prioritários do governo na próxima legislatura.</p>\n\n<blockquote>\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/bndes-seleciona-instituicoes-para-o-restaura-rio-doce\" target=\"_blank\" rel=\"noopener nofollow\">BNDES seleciona instituições para o Restaura Rio Doce.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camilo-santana-assume-casa-civil-lula-anuncia-mais-nove-ministros\" target=\"_blank\" rel=\"noopener nofollow\">Camilo Santana assume Casa Civil; Lula anuncia mais nove ministros.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-rui-costa-no-ministerio-de-minas-e-energia\" target=\"_blank\" rel=\"noopener nofollow\">Lula anuncia Rui Costa no Ministério de Minas e Energia.</a></li></ul>\"Wellington Dias recebe a nova missão com entusiasmo e senso de responsabilidade. Com muito diálogo e articulação política, trabalhará para fortalecer a base do governo, construir consensos e garantir a aprovação das propostas e dos projetos prioritários do presidente Lula \", informou.</p>\n</blockquote>\n\n<p>Em breve balanço à frente do MDS, Wellington Dias destacou o fato de o Brasil ter saído novamente do Mapa da Fome da ONU e ter alcançado o menor índice de pobreza da série histórica medida pelo Instituto Brasileiro de Geografia e Estatística (IBGE).</p>\n\n<p>A pasta que cuida da área social, incluindo programas como o Bolsa Família, será comandada a partir do ano que vem pela deputada federal Gleisi Hoffmann (PT-PR), cuja <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camilo-santana-assume-casa-civil-lula-anuncia-mais-nove-ministros\" target=\"_blank\" rel=\"noopener nofollow\">indicação por Lula também foi oficializada</a> nesta quarta-feira pelo Palácio do Planalto, juntamente com outros nove nomes de integrantes da Esplanada dos Ministérios do próximo governo.  </p>",
+   "imagem": "dados/imagens/wellington-dias-deixara-ministerio-para-ser-lider-do-governo-no-senado.jpg",
+   "autor": "Pedro Rafael Vilela - Repórter da Agência Brasil",
+   "data_iso": "2026-12-23T19:44:00-03:00",
+   "editoria": "Política",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/wellington-dias-deixara-ministerio-para-ser-lider-do-governo-no-senado",
+   "tags": [
+    "Wellington Dias",
+    "MDS",
+    "Lula"
+   ]
+  },
+  {
+   "id": "rio-registra-41degc-nesta-quarta-e-aciona-nivel-calor-5-pela-1a-vez",
+   "titulo": "Rio registra 41°C nesta quarta e aciona nível Calor 5 pela 1ª vez",
+   "resumo": "A cidade do Rio de Janeiro chegou nesta quarta-feira (23) ao estágio de Calor 5 pela primeira vez desde que a escala foi criada pela prefeitura, em 2024. A temperatura máxima registrada foi de 41°C, às 12h, no Aeroporto de Jacarepaguá, na...",
+   "corpo_html": "<p>A cidade do Rio de Janeiro chegou nesta quarta-feira (23) ao estágio de Calor 5 pela primeira vez desde que a escala foi criada pela prefeitura, em 2024. <strong>A temperatura máxima registrada foi de 41°C, às 12h, no Aeroporto de Jacarepaguá, na zona sudoeste.</strong></p>\n\n<p>O nível Calor 5 é o mais crítico e alerta para a possibilidade de a temperatura superar os 44 graus Celsius (°C) por ao menos duas horas por dia, além de previsão ou registro de ao menos dois dias com índice de calor maior que 40°C.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/alerta-sonoro-sobre-calor-extremo-foi-o-primeiro-ja-emitido-no-rio\" target=\"_blank\" rel=\"noopener nofollow\">Alerta sonoro sobre calor extremo foi o primeiro já emitido no Rio.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/onda-de-calor-df-e-15-estados-devem-esquentar-5oc-acima-da-media\" target=\"_blank\" rel=\"noopener nofollow\">Onda de calor: DF e 15 estados devem esquentar 5ºC acima da média.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-do-rio-alerta-municipios-para-cuidados-com-calor-extremo\" target=\"_blank\" rel=\"noopener nofollow\">Governo do Rio alerta municípios para cuidados com calor extremo.</a></li></ul>Um alerta sonoro foi enviado pela Defesa Civil aos celulares na cidade por volta das 18h, recomendando cuidado redobrado com idosos, crianças e animais de estimação. <a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/alerta-sonoro-sobre-calor-extremo-foi-o-primeiro-ja-emitido-no-rio\" target=\"_blank\" rel=\"noopener nofollow\">Essa foi a segunda vez nesta semana que o sistema <em>Cell Broadcast </em>foi usado para alertar sobre o calor</a>.</p><!-- scald=483726:cheio_8colunas -->\n            \n        \n    <!-- END scald=483726 -->\n<!--copyright=483726-->Alerta da Defesa Civil sobre alta temperatura no Rio de Janeiro. Foto: Defesa Civil/Reprodução - <strong>Defesa Civil/Reprodução</strong><!--END copyright=483726-->\n\n<p>O município divulgará boletins meteorológicos a cada seis horas sobre a onda de calor, além de um boletim epidemiológico em até 72 horas após o fim do fenômeno climático.</p>\n\n<p>Além disso, a administração municipal recomenda que a população busque postos de resfriamento e hidratação em prédios públicos e também em unidades de saúde. A lista dos locais está disponível na página <a href=\"https://cor.rio/\" target=\"_blank\" rel=\"noopener nofollow\">COR.Rio</a>.</p>\n\nOnda de calor\n\n<p><strong>O calor registrado nesta semana não se restringe ao Rio de Janeiro </strong>e levou <a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/onda-de-calor-df-e-15-estados-devem-esquentar-5oc-acima-da-media\" target=\"_blank\" rel=\"noopener nofollow\">o Instituto Nacional de Meteorologia (Inmet) a emitir um alerta de grande perigo</a> para áreas do Nordeste, do Centro-Oeste e do Sudeste do Brasil. </p>\n\n<p>O alerta é também o mais alto na escala de risco adotada pelo instituto, que prevê temperaturas 5 graus Celsius (°C) acima da média no Distrito Federal em 15 estados, por um período maior do que cinco dias. </p>\n\nRiscos à saúde\n\n<p>A Secretaria Municipal de Saúde do Rio de Janeiro orienta que a população fique atenta aos sinais do estresse térmico no corpo:</p>\n\n<ul>\n\t<li>queimaduras pela exposição solar;</li>\n\t<li>suor excessivo, que pode causar desidratação; </li>\n\t<li>insolação, que pode acontecer inclusive na sombra; </li>\n\t<li>alterações no metabolismo, como a interferência na pressão arterial e a descompensação cardiovascular. </li>\n</ul>\n\n<p><strong>Sintomas como tontura, fraqueza, sede intensa mesmo após ingestão de líquidos ou dor de cabeça forte e persistente devem ser interpretados como motivos para procurar uma unidade de saúde imediatamente.</strong></p>\n\n<p>A SMS recomenda beber bastante água, dar preferência a locais frescos e procurar refrescar a pele com borrifadas de água, lavagem do rosto e compressas frias em áreas de dobra, como pescoço e axilas.</p>\n\nRecomendações\n\n<p>Com o calor extremo, as recomendações do Centro de Operações da Prefeitura do Rio de Janeiro (COR) são:</p>\n\n<ul>\n\t<li>mesmo sem ter sede, aumentar a ingestão de água ou de sucos de frutas naturais, sem adição de açúcar;</li>\n\t<li>consumir alimentos leves, como frutas e saladas;</li>\n\t<li>usar roupas leves e frescas;</li>\n\t<li>evitar bebidas alcoólicas com elevado teor de açúcar;</li>\n\t<li>acompanhar as informações sobre os níveis de calor junto ao COR e à Secretaria Municipal de Saúde;</li>\n\t<li>usar filtro solar e evitar exposição direta ao sol, em especial, das 10h às 16h;</li>\n\t<li>não deixar de tomar medicamentos de rotina.</li>\n</ul>\n\n<p><strong>Sobre esse último ponto, a prefeitura alertou que as pessoas com hipertensão, diabetes ou insuficiência cardíaca podem ser as mais prejudicadas com o calor.</strong></p>\n\n<blockquote>\n<p>“Em caso de mal-estar, tontura ou demais sintomas provocados em decorrência do estresse térmico, procure uma unidade municipal de saúde”, indicou o Centro de Operações.</p>\n</blockquote>\n\n<p><em>*colaborou o repórter Douglas Corrêa.</em></p>",
+   "imagem": "dados/imagens/rio-registra-41degc-nesta-quarta-e-aciona-nivel-calor-5-pela-1a-vez.jpg",
+   "autor": "Agência Brasil*",
+   "data_iso": "2026-12-23T19:41:00-03:00",
+   "editoria": "Meio Ambiente",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-registra-41degc-nesta-quarta-e-aciona-nivel-calor-5-pela-1a-vez",
+   "tags": [
+    "Onda de Calor",
+    "Calor Extremo",
+    "prefeitura do Rio",
+    "Rio de Janeiro"
+   ]
+  },
+  {
+   "id": "a-semente-de-uma-esperanca-radiante-na-etiopia",
+   "titulo": "A semente de uma esperança radiante na Etiópia",
+   "resumo": "Sob o discurso da unidade nacional, o bloco governante da Etiópia mantém seus privilégios por meio da desapropriação de terras e da mão de obra barata; a tarefa inacabada é unir os direitos nacionais ao poder popular contra a exploração....",
+   "corpo_html": "Sob o discurso da unidade nacional, o bloco governante da Etiópia mantém seus privilégios por meio da desapropriação de terras e da mão de obra barata; a tarefa inacabada é unir os direitos nacionais ao poder popular contra a exploração. Queridas amigas e amigos, Saudações do Instituto Tricontinental de Pesquisa Social. Em novembro de 1969, […]\n<p><a href=\"https://www.brasildefato.com.br/colunista/vijay-prashad/2026/12/23/a-semente-de-uma-esperanca-radiante-na-etiopia/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Vijay Prashad",
+   "data_iso": "2026-12-23T22:34:33+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/colunista/vijay-prashad/2026/12/23/a-semente-de-uma-esperanca-radiante-na-etiopia/",
+   "tags": [
+    "agricultura na Etiópia",
+    "artista Dagim Abebe",
+    "brasil de fato",
+    "colonização na África",
+    "conflito em Tigré",
+    "conflitos étnicos na Etiópia"
+   ]
+  },
+  {
+   "id": "queimadas-no-para-impulsionam-degradacao-florestal-na-amazonia",
+   "titulo": "Queimadas no Pará impulsionam degradação florestal na Amazônia",
+   "resumo": "A Amazônia sofreu uma degradação florestal de 1.873 quilômetros quadrados (km²) em novembro, uma área 24 vezes maior do que a registrada no mesmo mês do ano passado, quando 78 km² foram afetados. O aumento ocorreu, de acordo com o Imazon,...",
+   "corpo_html": "<p><strong>A Amazônia sofreu uma degradação florestal de 1.873 quilômetros quadrados (km²) em novembro, uma área 24 vezes maior do que a registrada no mesmo mês do ano passado, quando 78 km² foram afetados</strong>.</p>\n\n<p>O aumento ocorreu, de acordo com o Imazon, devido às queimadas no Pará, estado onde ficam. nove dos 10 municípios mais degradados em novembro, como Mojuí dos Campos, Uruará e Monte Alegre na liderança.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/bndes-seleciona-instituicoes-para-o-restaura-rio-doce\" target=\"_blank\" rel=\"noopener nofollow\">BNDES seleciona instituições para o Restaura Rio Doce.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/alerta-sonoro-sobre-calor-extremo-foi-o-primeiro-ja-emitido-no-rio\" target=\"_blank\" rel=\"noopener nofollow\">Alerta sonoro sobre calor extremo foi o primeiro já emitido no Rio.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-do-rio-alerta-municipios-para-cuidados-com-calor-extremo\" target=\"_blank\" rel=\"noopener nofollow\">Governo do Rio alerta municípios para cuidados com calor extremo.</a></li></ul><strong>O fenômeno da degradação ambiental, explica o instituto, é causado por queimadas e exploração de madeira, diferente do desmatamento, que é a remoção completa da vegetação.</strong></p>\n\n<p>Segundo os dados do Sistema de Alerta de Desmatamento (SAD) do Imazon, que monitora a região por imagens de satélite desde 2008, essa foi a segunda maior área degradada dos últimos 18 anos para um mês de novembro em toda a Amazônia e a maior no Pará de toda a série histórica para o período.</p>\n\n<p><strong>Só no estado do Pará, foram registrados 1.567 km² de degradação florestal em novembro, área maior do que a da cidade de São Paulo e equivalente a 84% de toda a área degradada na Amazônia.</strong></p>\n\n<p>Pesquisadora do Imazon, Larissa Amorim explica que, embora os maiores registros de queimadas, em geral, aconteçam entre setembro e outubro, o mês de novembro foi marcado por intensa ocorrência de incêndios florestais na Amazônia.</p>\n\n<blockquote>\n<p>“No Pará, a situação merece atenção especial. Cidades do Arquipélago do Marajó e o município de Santarém, por exemplo, sofrem com uma péssima qualidade do ar e com incêndios diários de grandes proporções”, explica Larissa, em nota.</p>\n</blockquote>\n\n<p>Segundo conta a pesquisadora, esse cenário contribui para o avanço da degradação florestal e reforça a necessidade de se intensificar as ações de prevenção, monitoramento e combate aos incêndios, especialmente nas regiões mais vulneráveis.</p>\n\n<p><strong>No acumulado de janeiro a novembro de 2026, a degradação florestal atingiu 6.823 km² de vegetação, aumento de 56% em relação ao mesmo período do ano passado, quando 4.360 km² foram degradados. </strong>O maior registro da série histórica para esse acumulado ocorreu em 2024, com 35.751 km².</p>\n\nAumento do desmatamento\n\n<p><strong>O desmatamento, que remove toda a vegetação, chamado de “corte raso”, chegou a 194 km² em novembro deste ano. O número representa aumento de 62% em comparação com o mesmo período do ano passado, quando 120 km² foram derrubados.</strong></p>\n\n<p>Já na comparação com novembro de 2022, quando a Amazônia teve a maior área desmatada para o mês desde 2008 - de 590 km² - o registrado em 2026 é 67% menor.</p>\n\n<p>Segundo levantamento do Imazon, os estados amazônicos com maior participação no desmatamento foram Pará, com 42%; Mato Grosso, com 17%; e Roraima, com 16%. Esses três estados concentram 75% de toda a derrubada detectada na região durante o mês de novembro.</p>\n\n<p>“O Pará está há sete meses consecutivos sendo o estado que mais desmatou a Amazônia em 2026. De maio a novembro, ele ocupou o topo da lista entre os nove estados amazônicos”, destaca Raíssa Ferreira, pesquisadora do Imazon.</p>\n\n<p><strong>Além disso, entre os dez municípios que mais desmataram a Amazônia em novembro, cinco são do Pará, três de Roraima, um de Mato Grosso e um do Amazonas.</strong></p>\n\n<p>“É necessário que órgãos responsáveis em nível estadual e federal reforcem as medidas de combate a essa prática no território paraense, que vem perdendo grandes áreas de floresta e tendo sua biodiversidade fortemente afetada”, acrescenta a pesquisadora.</p>\n\n<p>No acumulado de janeiro a novembro, a Amazônia teve uma derrubada de 2.911 km², o que representa aumento de 10% em relação ao mesmo período de 2025, quando a área desmatada foi de 2.647 km². Já na comparação com 2022, ano em que foi registrado o maior desmatamento desde 2008 no período, a área desmatada em 2026 é 72% menor.</p>",
+   "imagem": "dados/imagens/queimadas-no-para-impulsionam-degradacao-florestal-na-amazonia.jpg",
+   "autor": "Camila Boehm - Repórter da Agência Brasil",
+   "data_iso": "2026-12-23T19:26:00-03:00",
+   "editoria": "Meio Ambiente",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/queimadas-no-para-impulsionam-degradacao-florestal-na-amazonia",
+   "tags": [
+    "Amazônia",
+    "Desmatamento",
+    "Imazon"
+   ]
+  },
+  {
+   "id": "bndes-seleciona-instituicoes-para-o-restaura-rio-doce",
+   "titulo": "BNDES seleciona instituições para o Restaura Rio Doce",
+   "resumo": "O Banco Nacional de Desenvolvimento Econômico e Social (BNDES) divulgou nesta quarta-feira (23) o resultado final do Restaura Rio Doce. O processo seletivo de restauração ambiental prevê investimentos de até R$ 618,75 milhões na Bacia do...",
+   "corpo_html": "<p><strong>O Banco Nacional de Desenvolvimento Econômico e Social (BNDES) divulgou nesta quarta-feira (23) o resultado final do Restaura Rio Doce. </strong></p>\n\n<p><strong>O processo seletivo de restauração ambiental prevê investimentos de até R$ 618,75 milhões na Bacia do Rio Doce.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bndes-e-ipea-firmam-convenio-para-monitorar-acoes-do-fundo-rio-doce\" target=\"_blank\" rel=\"noopener nofollow\">BNDES e Ipea firmam convênio para monitorar ações do Fundo Rio Doce.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-10/pesca-na-foz-do-rio-doce-volta-ser-liberada-depois-de-dez-anos\" target=\"_blank\" rel=\"noopener nofollow\">Pesca na foz do Rio Doce volta a ser liberada depois de dez anos.</a></li></ul>O Restaura Rio Doce é uma iniciativa de restauração ecológica e produtiva em 12,5 mil hectares, distribuídos por cinco regiões de Minas Gerais e do Espírito Santo.</p>\n\n<p><strong>Cinco instituições foram classificadas e cada uma delas vai atuar em uma das regiões abrangidas pelo edital.</strong></p>\n\n<p>As instituições classificadas são: Núcleo de Assessoria às Comunidades Atingidas por Barragens (Nacab), o Centro de Informação e Assessoria Técnica (Ciaat), o Instituto Terra, o Instituto de Pesquisas Ecológicas (IPÊ) e o Centro de Formação Francisca Veras (CFFV).</p>\n\n<p>Os recursos são provenientes do Fundo Rio Doce, administrado pelo BNDES e criado no âmbito do Novo Acordo do Rio Doce, homologado em 2024, para financiar ações de reparação e compensação dos danos decorrentes do rompimento da barragem de Fundão, ocorrido em Mariana (MG), em novembro de 2015.</p>\n\nRegiões abrangidas\n\n<p>Foram definidas em edital cinco regiões da Bacia do Rio Doce. Quatro delas abrangem conjuntos de sub-bacias hidrográficas. Já a quinta contempla assentamentos da reforma agrária em Minas Gerais e no Espírito Santo.</p>\n\n<p>São elas:</p>\n\n<ul>\n\t<li>Região 1 – Bacia do Rio Piranga e Bacia do Rio Piracicaba (Minas Gerais);</li>\n\t<li>Região 2 – Bacia do Rio Santo Antônio e Bacia do Rio Suaçuí (Minas Gerais);</li>\n\t<li>Região 3 – Bacia do Rio Caratinga e Bacia do Rio Manhuaçu (Minas Gerais);</li>\n\t<li>Região 4 – Bacia do Rio Guandu, Bacia do Rio Santa Maria do Doce e Bacia do Pontões e Lagoas do Rio Doce (Espírito Santo); e</li>\n\t<li>Região 5 – Assentamentos da reforma agrária nos Estados de Minas Gerais e do Espírito Santo localizadas nas regiões descritas acima.</li>\n</ul>\n\n<p>Cada região poderá receber até R$ 123,75 milhões para ações que incluem a restauração de aproximadamente 2,5 mil hectares, além de iniciativas complementares de conservação do solo e da água, fortalecimento das cadeias produtivas e desenvolvimento da bioeconomia.</p>\n\n<p><strong>De acordo com o BNDES, as propostas classificadas ainda vão passar por análise técnica e jurídica do banco</strong>. A contratação dependerá da aprovação pelas instâncias competentes.</p>\n\n<p>Mais informações podem ser encontradas no <a href=\"https://www.bndes.gov.br/wps/portal/site/home/transparencia/fundos-governamentais/fundo-rio-doce/edital-restaura-rio-doce\" target=\"_blank\" rel=\"noopener nofollow\">edital</a>, disponível no site do BNDES.</p>",
+   "imagem": "dados/imagens/bndes-seleciona-instituicoes-para-o-restaura-rio-doce.jpg",
+   "autor": "Agência Brasil",
+   "data_iso": "2026-12-23T18:56:00-03:00",
+   "editoria": "Meio Ambiente",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/bndes-seleciona-instituicoes-para-o-restaura-rio-doce",
+   "tags": [
+    "Rio Doce",
+    "Restaura Rio Doce",
+    "BNDES",
+    "Minas Gerais",
+    "Espírito Santo"
+   ]
+  },
+  {
+   "id": "receita-apreende-produtos-com-indicios-de-irregularidades-no-rio",
+   "titulo": "Receita apreende produtos com indícios de irregularidades no Rio",
+   "resumo": "A Receita Federal apreendeu nesta semana cinco contêineres com 111 toneladas de mercadorias durante ações de fiscalização no Porto do Rio de Janeiro. As cargas, avaliadas em R$ 50 milhões e provenientes da China, apresentavam indícios de...",
+   "corpo_html": "<p>A Receita Federal apreendeu nesta semana cinco contêineres com 111 toneladas de mercadorias durante ações de fiscalização no Porto do Rio de Janeiro.</p>\n\n<p><strong>As cargas, avaliadas em R$ 50 milhões e provenientes da China, apresentavam indícios de falsa declaração de conteúdo e violações de direitos de propriedade intelectual</strong>.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-abre-consulta-lote-da-malha-fina-do-imposto-de-renda\" target=\"_blank\" rel=\"noopener nofollow\">Receita abre consulta a lote da malha fina do Imposto de renda.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pf-indicia-paulo-guedes-por-suspeita-de-fraude-com-criptomoedas\" target=\"_blank\" rel=\"noopener nofollow\">PF indicia Paulo Guedes por suspeita de fraude com criptomoedas.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/pf-faz-operacao-em-enderecos-ligados-flavio-bolsonaro-e-willer-tomaz\" target=\"_blank\" rel=\"noopener nofollow\">PF faz operação em endereços ligados a Flávio Bolsonaro e Willer Tomaz.</a></li></ul>Entre os produtos apreendidos estavam grandes quantidades de camisas de times de futebol e óculos de sol com indícios de falsificação, confirmada pelos representantes das marcas envolvidas.</p>\n\n<p>A fiscalização identificou ainda aproximadamente 100 mil adesivos com logotipos de marcas conhecidas do setor de vestuário e moda, que poderiam ser utilizados para conferir aparência de autenticidade a produtos de outras origens.</p>\n\n<p>Também foram encontradas maquiagens e produtos dermocosméticos com suspeita de falsificação, além de cartões de memória, todos não declarados na documentação de importação.</p>\n\n<p>Materiais escolares não declarados, como cadernos e canetas com estampas de personagens de marcas e franquias conhecidas, foram igualmente apreendidos. A possível reprodução não autorizada desses elementos visuais está sob verificação.</p>\n\n<p>O órgão acrescenta que foram localizados 500 aparelhos celulares nos contêineres, mas esses produtos estavam identificados e serão considerados na apuração das irregularidades aduaneiras.</p>\n\nRiscos\n\n<p>A Receita Federal alerta que a comercialização de produtos falsificados pode representar riscos à saúde dos consumidores.</p>\n\n<p>Óculos de sol sem proteção adequada contra a radiação ultravioleta (UV) podem comprometer a saúde ocular, enquanto maquiagens e dermocosméticos sem comprovação de origem, autenticidade e regularidade sanitária podem prejudicar a saúde.</p>",
+   "imagem": "dados/imagens/receita-apreende-produtos-com-indicios-de-irregularidades-no-rio.jpg",
+   "autor": "Douglas Corrêa - repórter da Agência Brasil",
+   "data_iso": "2026-12-23T18:06:00-03:00",
+   "editoria": "Economia",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-apreende-produtos-com-indicios-de-irregularidades-no-rio",
+   "tags": [
+    "Receita Federal",
+    "Porto do Rio de Janeiro",
+    "Rio de Janeiro"
+   ]
+  },
+  {
+   "id": "grupo-suspeito-de-planejar-ataques-no-df-mantinha-banco-de-talentos",
+   "titulo": "Grupo suspeito de planejar ataques no DF mantinha 'banco de talentos'",
+   "resumo": "Os investigados na Operação Anti Impetum, que a Polícia Civil do Distrito Federal (PCDF) deflagrou nesta quarta-feira (23), mantinham uma espécie de “banco de talentos” informal para catalogar as habilidades de integrantes dos grupos de...",
+   "corpo_html": "<p><strong>Os investigados na Operação Anti Impetum, que a Polícia Civil do Distrito Federal (PCDF) deflagrou nesta quarta-feira (23), mantinham uma espécie de “banco de talentos” informal para catalogar as habilidades de integrantes dos grupos de trocas de mensagens em que planejavam ataques contra autoridades e prédios públicos em Brasília (DF).</strong></p>\n\n<p>“Eles cadastravam o talento de cada um. 'O que você sabe fazer? Você sabe manusear arma de fogo? Sabe fazer coquetel molotov?'”, detalhou o coordenador de Inteligência da PCDF, delegado Maurílio Coelho, durante entrevista coletiva em que apresentou o balanço preliminar da operação.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/suspeito-de-planejar-ataques-em-brasilia-e-preso-com-fuzil-e-explosivo\" target=\"_blank\" rel=\"noopener nofollow\">Suspeito de planejar ataques em Brasília é preso com fuzil e explosivo.</a></li></ul>“Eles pegavam esses talentos e direcionavam para que os demais soubessem a quem procurar [conforme a necessidade]. 'Ah! Preciso aprender mais sobre bombas'. 'Ah! Preciso aprender mais sobre a arma de fogo'”, acrescentou o delegado.</p>\n\n<p><strong>Segundo Coelho, “centenas” de pessoas integravam quatro grupos de troca de mensagens instantâneas que tratavam como real a possibilidade de viajarem à capital federal com o propósito de cometer atos extremistas.</strong></p>\n\n<p>“Isso seria feito por meio da utilização de bombas, explosivos, de ataques. E não só a órgãos públicos, mas também a sistema de transporte, por exemplo, o que impactaria a população do Distrito Federal”, disse Coelho. </p>\n\n<p>Ele explicou que as primeiras informações sobre a ação dos grupos foram levantadas pelo Laboratório de Operações Cibernéticas (CiberLab), do Ministério da Justiça e Segurança Pública (MJSP), e pela Agência Brasileira de Inteligência (Abin).</p>\n\n<p>“Mas a operação foi tocada pela PCDF porque, desde a [deflagração da operação] Rede Interrompida, em agosto deste ano, estabelecemos a teoria de que Brasília é o centro de gravidade para ações extremistas de indivíduos contrários ao Estado Democrático de Direito”, disse o delegado, se <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-08/mj-detalha-operacao-para-desarticular-ataques-brasilia\" target=\"_blank\" rel=\"noopener nofollow\">referindo a uma operação anterior</a>, também contra pessoas que discutiam, em grupos do Telegram, planos para invadir prédios públicos e cometer atentados a bombas durante o período eleitoral.</p>\n\n<p><strong>Segundo Coelho, os alvos da ação policial desta quarta-feira trocavam mensagens há pelo menos três meses. Nos grupos, os investigados pregavam o fim do Estado, o qual consideram uma instituição “falida”.</strong></p>\n\n<blockquote>\n<p>“São indivíduos que, muitas vezes, não têm nenhum partido político, não mencionam um lado ou outro. Eles são simplesmente contra o Estado. Pregam uma anarquia com a população no poder”, acrescentou o delegado.</p>\n</blockquote>\n\n<p>As mensagens que as autoridades policiais interceptaram indicam que, além de atacar prédios públicos e a infraestrutura distrital, os investigados mencionavam, constantemente, o desejo de matar autoridades, especialmente do Poder Judiciário.</p>\n\n<p>“Eles não falavam nomes de pessoas, mas citavam cargos. Por exemplo juízes, políticos e ministros, especialmente ministros do Supremo Tribunal Federal.”</p>\n\nAção\n\n<p><strong>Coordenada pela PCDF, a Operação <em>Anti Impetum</em> contou com o apoio das policias civis de oito estados, além da Polícia Federal, da Agência Brasileira de Inteligência (Abin) e do Ministério da Justiça e Segurança Pública.</strong></p>\n\n<p>Os mandados judiciais contra 15 suspeitos de atuar como líderes da rede interestadual foram cumpridos em oito estados: Goiás, Minas Gerais, Paraná, Pernambuco, Mato Grosso, Rio de Janeiro, Santa Catarina e São Paulo.</p>\n\n<p>Em Diadema, na Grande São Paulo, um homem foi detido em flagrante. Em sua casa, os policiais encontraram um fuzil e artefatos explosivos.</p>\n\n<p>Em Abreu e Lima (PE), os agentes apreenderam uma arma de fogo de fabricação caseira, calibre .22, encontrada na casa de um dos investigados que, nos grupos, compartilhava informações sobre como produzir armamentos.</p>\n\n<p>Também estão entre os alvos da operação um homem que, em outubro deste ano, <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-10/homem-e-preso-ao-tentar-inavadir-sede-do-stf-em-brasilia\" target=\"_blank\" rel=\"noopener nofollow\">pulou a grade de segurança</a> do Supremo Tribunal Federal (STF) fazendo declarações desconexas e de cunho reivindicatório, além de um indivíduo expulso de uma corporação policial ainda durante o curso de formação.</p>\n\n<p>“Nesse momento, não queremos falar muito sobre esse ex-policial por conta de um aspecto da operação que vai ser muito importante para o futuro [das investigações]”, disse o delegado, revelando que, com as provas recolhidas hoje, a PCDF vai aprofundar as investigações.</p>\n\n<p>Celulares e outros dispositivos eletrônicos recolhidos durante as buscas passarão por extração de dados para o aprofundamento do inquérito.</p>\n\nPosse presidencial\n\n<p>Ainda que a operação ocorra a poucos dias da posse presidencial, marcada para 5 de janeiro de 2027, a PCDF informou que, até o momento, não há elementos concretos que confirmem o planejamento de ataque específico na data da cerimônia de posse do presidente eleito.</p>\n\n<p>“Nos elementos que subsidiaram a operação não há indicação clara de que os atos estavam sendo preparados para a data da posse presidencial”, afirmou o diretor do Departamento de Inteligência, Tecnologia e Gestão da Informação da PCDF, Kleber Júnior.</p>\n\n<p>Em nota, o Palácio do Planalto garantiu que as <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/planalto-afirma-que-seguranca-para-a-posse-de-lula-esta-garantida\" target=\"_blank\" rel=\"noopener nofollow\">forças de segurança estão preparadas para assegurar</a> a proteção da população, das autoridades e das delegações nacionais e internacionais que estarão em Brasília nos próximos dias, para a posse do presidente Luiz Inácio Lula da Silva.</p>",
+   "imagem": "dados/imagens/grupo-suspeito-de-planejar-ataques-no-df-mantinha-banco-de-talentos.jpg",
+   "autor": "Alex Rodrigues – Repórter da Agência Brasil",
+   "data_iso": "2026-12-23T17:55:00-03:00",
+   "editoria": "Justiça",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/grupo-suspeito-de-planejar-ataques-no-df-mantinha-banco-de-talentos",
+   "tags": [
+    "polícia civil",
+    "Distrito Federal",
+    "Operação Anti Impetu"
+   ]
+  },
+  {
+   "id": "queremos-deitar-sem-medo-de-despejo-comunidade-irma-dorothy-marcha-por-reforma-agraria-no-",
+   "titulo": "‘Queremos deitar sem medo de despejo’: comunidade Irmã Dorothy marcha por reforma agrária no Paraná",
+   "resumo": "Mais de 300 camponesas e camponeses da comunidade Irmã Dorothy e dezenas de outros assentados e acampados do Movimento dos Trabalhadores Rurais Sem Terra (MST) do município de Barbosa Ferraz (PR) e região marcharam por cerca de 2...",
+   "corpo_html": "Mais de 300 camponesas e camponeses da comunidade Irmã Dorothy e dezenas de outros assentados e acampados do Movimento dos Trabalhadores Rurais Sem Terra (MST) do município de Barbosa Ferraz (PR) e região marcharam por cerca de 2 quilômetros na manhã da terça-feira (22) pelo direito à terra e pela reforma agrária. A principal reivindicação […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/23/queremos-deitar-sem-medo-de-despejo-comunidade-irma-dorothy-marcha-por-reforma-agraria-no-parana/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-23T20:53:08+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/23/queremos-deitar-sem-medo-de-despejo-comunidade-irma-dorothy-marcha-por-reforma-agraria-no-parana/",
+   "tags": [
+    "Reforma Agrária",
+    "acampamento irmã dorothy",
+    "agricultura familiar",
+    "agricultura sustentável",
+    "audiência pública",
+    "Barbosa Ferraz"
+   ]
+  },
+  {
+   "id": "edital-destina-r-150-mil-a-pequenos-empreendedores-de-canoas-esteio-e-novo-hamburgo",
+   "titulo": "Edital destina R$ 150 mil a pequenos empreendedores de Canoas, Esteio e Novo Hamburgo",
+   "resumo": "Iniciativa vai selecionar 15 projetos, com repasse de R$ 10 mil para cada proposta; inscrições seguem até 26 de fevereiro de 2027 Fonte",
+   "corpo_html": "Iniciativa vai selecionar 15 projetos, com repasse de R$ 10 mil para cada proposta; inscrições seguem até 26 de fevereiro de 2027\n<p><a href=\"https://www.brasildefato.com.br/2026/12/23/edital-destina-r-150-mil-a-pequenos-empreendedores-de-canoas-esteio-e-novo-hamburgo/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-23T20:48:56+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/23/edital-destina-r-150-mil-a-pequenos-empreendedores-de-canoas-esteio-e-novo-hamburgo/",
+   "tags": [
+    "Geral",
+    "26 de fevereiro de 2027",
+    "ABEFI",
+    "acompanhamento técnico",
+    "apoio a empreendedores",
+    "autonomia financeira"
+   ]
+  },
+  {
+   "id": "lula-assina-indulto-de-natal-que-exclui-crimes-contra-a-democracia",
+   "titulo": "Lula assina indulto de Natal que exclui crimes contra a democracia",
+   "resumo": "O presidente Luiz Inácio Lula da Silva assinou o decreto de indulto natalino de 2026. O ato, publicado no Diário Oficial da União (DOU) desta quarta-feira (23), concede perdão ou redução de pena para quem se enquadra em critérios...",
+   "corpo_html": "<p>O presidente Luiz Inácio Lula da Silva assinou o decreto de indulto natalino de 2026. O ato, publicado no <em>Diário Oficial da União (DOU)</em> desta quarta-feira (23), concede perdão ou redução de pena para quem se enquadra em critérios específicos. <strong>Este ano, a medida não será aplicada a quem cumpre pena por crimes hediondos, enquadrados na Lei Antifacção, estupro, feminicídio, violência contra a mulher e por atentados ao Estado Democrático de Direito, entre outros.</strong></p>\n\n<p>O indulto natalino é um benefício concedido pelo presidente da República, com o perdão ou redução da pena. <strong>A concessão não é automática e depende de análise individual do juiz da execução penal.</strong></p>\n\n<p>Este ano, também não receberão o indulto as pessoas condenadas, por tortura, racismo, por crimes financeiros e por crimes contra a administração pública, quando a pena for inferior a quatro anos de prisão; condenados por crimes de organização criminosa; de manter alguém em condição análoga à escravidão e contra o sistema financeiro nacional, quando a pena foi maior que 4 anos de prisão.</p>\n\n<p>A medida não se aplica aos condenados por peculato, corrupção e prevaricação, quando a pena foi maior que 4 anos de prisão; abuso de autoridade; quem praticou crime contra crianças e adolescentes, a exemplo da exploração sexual; crimes ambientais; e os previstos no Código Penal Militar.</p>\n\n<p><strong>Têm preferência para receber o perdão mulheres que não tenham cometido crimes com violência ou grave ameaça, nem falta grave durante a detenção e que sejam: mães de filhos menores de 16 anos; avós responsáveis por netos com menos de 16 anos. </strong></p>\n\n<p>Também se enquadram para receber o indulto avós responsáveis por netos com menos de 16 anos de idade; idosas ou que tenham alguma deficiência. Mulheres idosas ou jovens condenadas por crimes sem violência ou grave ameaça que tenham mais de 60 anos ou menos de 21 anos e que já tenham cumprido um oitavo da pena.</p>\n\n<p>Mulheres com deficiência condenadas por crimes cometidos sem violência ou grave ameaça e que sejam consideradas pessoas com deficiência, sem precisar ter cumprido tempo mínimo da pena.</p>\n\n<p>O indulto também prevê a redução da pena para os casos de mulheres condenadas por crimes sem violência ou grave ameaça que são reincidentes, desde que condenadas a até oito anos.</p>\n\n<p>Nestes caos poderá ser aplicada a redução de um quarto da pena, desde que tenham cumprido pelo menos um terço da condenação.</p>\n\n<p>Mulheres não reincidentes com filhos menores de 16 anos ou com deficiência ou doença crônica grave. Elas poderão ter a redução de dois terços da pena, desde que tenham cumprido um quinto da condenação.</p>\n\n<p>A medida vale ainda para mulheres reincidentes com filhos menores de 16 anos ou com deficiência ou doença crônica grave. O decreto prevê a redução de metade da pena, desde que tenham cumprido um quinto da condenação.</p>\n\n<p>O decreto concede ainda indulto coletivo a quem foi preso por crimes sem violência ou grave ameaça: com condenações de até 8 anos e que tenha cumprido um quinto da pena para não reincidentes ou um terço para reincidentes ou condenados até 12 anos, cumpridos um terço da pena para os não reincidentes e pela metade nos caos de reincidência.</p>\n\n<p>Também são contemplados condenados que tenham cumprido 15 anos ininterruptos de prisão, se não reincidentes, ou 20 anos, se reincidentes.</p>\n\n<p>O decreto também prevê o benefício para quem está no regime semiaberto, aberto ou em livramento condicional, desde que atendam determinados critérios.</p>\n\n<p>Pessoas condenadas ao pagamento de multa poderão receber o indulto quando o valor da multa não ultrapassar o mínimo estabelecido pelo Ministério da Fazenda para a cobrança judicial de dívidas com a União; e quando o valor for superior a esse limite, mas a pessoa condenada não tiver condições financeiras de pagar.</p>",
+   "imagem": "dados/imagens/lula-assina-indulto-de-natal-que-exclui-crimes-contra-a-democracia.jpg",
+   "autor": "Luciano Nascimento - Repórter da Agência Brasil",
+   "data_iso": "2026-12-23T17:39:00-03:00",
+   "editoria": "Política",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-assina-indulto-de-natal-que-exclui-crimes-contra-a-democracia",
+   "tags": [
+    "Indulto de Natal",
+    "Presidente Lula",
+    "Decreto",
+    "redução da pena",
+    "8 de janeiro",
+    "Golpe de Estado"
+   ]
+  },
+  {
+   "id": "lula-oficializa-mais-dez-nomes-para-2027-com-camilo-santana-benedita-da-silva-e-rui-costa",
+   "titulo": "Lula oficializa mais dez nomes para 2027, com Camilo Santana, Benedita da Silva e Rui Costa",
+   "resumo": "O presidente Luiz Inácio Lula da Silva (PT) oficializou nesta quarta-feira (23) mais dez nomes que integrarão a estrutura do governo federal no próximo mandato. Os indicados somam-se às confirmações feitas anteriormente e assumirão os...",
+   "corpo_html": "O presidente Luiz Inácio Lula da Silva (PT) oficializou nesta quarta-feira (23) mais dez nomes que integrarão a estrutura do governo federal no próximo mandato. Os indicados somam-se às confirmações feitas anteriormente e assumirão os cargos a partir de janeiro de 2027. As nomeações abrangem pastas centrais do núcleo do governo, além de órgãos de […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/23/lula-oficializa-mais-dez-nomes-para-2027-com-camilo-santana-benedita-da-silva-e-rui-costa/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-23T20:28:16+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/23/lula-oficializa-mais-dez-nomes-para-2027-com-camilo-santana-benedita-da-silva-e-rui-costa/",
+   "tags": [
+    "advocacia pública",
+    "benedita da silva",
+    "brasil de fato",
+    "camilo santana",
+    "casa civil",
+    "controle governamental"
+   ]
+  },
+  {
+   "id": "camilo-santana-assume-casa-civil-lula-anuncia-mais-nove-ministros",
+   "titulo": "Camilo Santana assume Casa Civil; Lula anuncia mais nove ministros",
+   "resumo": "O Palácio do Planalto anunciou nesta quarta-feira (23) novos nomes de ministros que farão parte do próximo governo do presidente Luiz Inácio Lula da Silva, a partir de janeiro de 2027. A lista inclui principalmente lideranças petistas,...",
+   "corpo_html": "<p><strong>O Palácio do Planalto anunciou nesta quarta-feira (23) novos nomes de ministros que farão parte do próximo governo do presidente Luiz Inácio Lula da Silva, a partir de janeiro de 2027.</strong><br>\n<br>\nA lista inclui principalmente lideranças petistas, como o senador Camilo Santana (PT-CE), que assumirá a Casa Civil; a deputada federal Gleisi Hoffmann (PT-PR), que será titular do Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome; e o deputado federal Reginaldo Lopes (PT-MG), indicado para a Secretaria de Comunicação Social da Presidência da República (Secom).</p>\n\n<p><strong>A também deputada federal Benedita da Silva (PT-RJ), em fim de mandato na Câmara, será ministra dos Direitos e Proteção à Pessoa Idosa, nova pasta a ser criada pelo presidente Lula</strong>. Outra novidade é a deputada federal Jack Rocha (PT-ES), no Ministério da Igualdade Racial.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/trabuco-aceita-convite-de-lula-para-comandar-fazenda-diz-planalto\" target=\"_blank\" rel=\"noopener nofollow\">Trabuco aceita convite de Lula para comandar a Fazenda, diz Planalto.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros\" target=\"_blank\" rel=\"noopener nofollow\">Lula anuncia Audo Faleiro no MRE e permanência de mais três ministros.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-rui-costa-no-ministerio-de-minas-e-energia\" target=\"_blank\" rel=\"noopener nofollow\">Lula anuncia Rui Costa no Ministério de Minas e Energia.</a></li></ul>O presidente Lula também oficializou Miriam Belchior na futura Secretaria de Projetos Estratégicos para o Desenvolvimento e Soberania da Presidência da República. Atualmente, Miriam ocupa a chefia da Casa Civil.</p>\n\n<p>Ministros que já ocupam seus cargos também tiveram a continuidade oficializada, como Guilherme Boulos (PT-SP), na Secretaria-Geral da Presidência da República; Jorge Messias, na Advocacia-Geral da União; e Vinicius Carvalho, na Controladoria-Geral da União (CGU).</p>\n\n<p>Um pouco mais cedo, o senador eleito Rui Costa, ex-ministro da Casa Civil, <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-rui-costa-no-ministerio-de-minas-e-energia\" target=\"_blank\" rel=\"noopener nofollow\">também foi anunciado como o próximo ministro</a> de Minas e Energia (MME), sucedendo Alexandre Silveira.</p>\n\nNomes confirmados\n\n<p><strong>Com esta atualização, chegam a 18 o número de ministros confirmados para o quarto governo Lula.</strong></p>\n\n<p>No último fim de semana, o presidente já havia confirmado que os atuais ministros Esther Dweck (Gestão e Inovação em Serviços Públicos), Luiz Marinho (Trabalho e Emprego) e Margareth Menezes (Cultura) <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros\" target=\"_blank\" rel=\"noopener nofollow\">permanecerão nos cargos que ocupam</a>.</p>\n\n<p>Já para o Ministério das Relações Exteriores, Lula indicou o embaixador Audo Araújo Faleiro, que substituirá o também embaixador Mauro Vieira.</p>\n\n<p>Na semana anterior, Lula já tinha <a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/lula-anuncia-que-padilha-permanecera-frente-do-ministerio-da-saude\" target=\"_blank\" rel=\"noopener nofollow\">confirmado a permanência no cargo</a> do atual ministro da Saúde, Alexandre Padilha, e anunciado o banqueiro Luiz Carlos Trabuco para comandar o Ministério da Fazenda.</p>\n\n<p>Além disso, o presidente já tinha anunciado o convite ao atual ministro do Desenvolvimento, Indústria, Comércio e Serviços (MDIC), Márcio Elias Rosa, <a href=\"http://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-anuncia-marcio-fernando-elias-rosa-para-ministro-da-defesa\" target=\"_blank\" rel=\"noopener nofollow\">para assumir o Ministério da Defesa</a>, e ao vice-presidente <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/futuro-ministro-da-seguranca-alckmin-garante-firmeza-contra-o-crime\" target=\"_blank\" rel=\"noopener nofollow\">Geraldo Alckmin para comandar o novo</a> Ministério da Segurança Pública.</p>\n\nBase governista\n\n<p>Embora o número total de ministérios do próximo governo ainda não esteja definido, o que foi anunciado até agora não representa a parcela completa das indicações a serem preenchidas pelo presidente Lula.</p>\n\n<p>Segundo reportagens publicadas pela imprensa, a composição da nova Esplanada prevê a ampliação do espaço de partidos de centro e centro-direita, incluindo legendas que apoiaram candidaturas adversárias na última eleição, em uma tentativa de fortalecer a base governista no Congresso Nacional.</p>\n\n<p>A estratégia busca garantir maior sustentação parlamentar em um cenário considerado mais desafiador a partir de 2027, especialmente no Senado, que terá uma composição mais inclinada à direita e maior presença da oposição bolsonarista.<br>\n </p>\n\nVeja a lista dos ministros confirmados\n\n<p><strong>Camilo Santana </strong> — Casa Civil</p>\n\n<p><strong>Gleisi Hoffmann </strong>— Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome</p>\n\n<p><strong>Reginaldo Lopes</strong> — Secretaria de Comunicação Social da Presidência da República (Secom)</p>\n\n<p><strong>Benedita da Silva</strong> — Ministério dos Direitos e Proteção à Pessoa Idosa</p>\n\n<p><strong>Jack Rocha</strong> — Ministério da Igualdade Racial</p>\n\n<p><strong>Miriam Belchior</strong> — Secretaria de Projetos Estratégicos para o Desenvolvimento e Soberania da Presidência da República</p>\n\n<p><strong>Guilherme Boulos </strong>— Secretaria-Geral da Presidência da República</p>\n\n<p><strong>Jorge Messias</strong> — Advocacia-Geral da União (AGU) </p>\n\n<p><strong>Vinicius Carvalho</strong> — Controladoria-Geral da União (CGU) </p>\n\n<p><strong>Rui Costa</strong> — Ministério de Minas e Energia (MME)</p>\n\n<p><strong>Esther Dweck</strong> — Ministério da Gestão e Inovação em Serviços Públicos</p>\n\n<p><strong>Luiz Marinho </strong>— Ministério do Trabalho e Emprego </p>\n\n<p><strong>Margareth Menezes</strong> — Ministério da Cultura </p>\n\n<p><strong>Audo Araújo Faleiro</strong> — Ministério das Relações Exteriores</p>\n\n<p><strong>Alexandre Padilha</strong> — Ministério da Saúde</p>\n\n<p><strong>Luiz Carlos Trabuco</strong> — Ministério da Fazenda</p>\n\n<p><strong>Márcio Elias Rosa </strong>— Ministério da Defesa </p>\n\n<p><strong>Geraldo Alckmin</strong> — Ministério da Segurança Pública </p>",
+   "imagem": "dados/imagens/camilo-santana-assume-casa-civil-lula-anuncia-mais-nove-ministros.jpg",
+   "autor": "Pedro Rafael Vilela – Repórter da Agência Brasil",
+   "data_iso": "2026-12-23T17:19:00-03:00",
+   "editoria": "Política",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camilo-santana-assume-casa-civil-lula-anuncia-mais-nove-ministros",
+   "tags": [
+    "Lula",
+    "ministérios",
+    "ministros",
+    "anúncio",
+    "Camilo Santana"
+   ]
+  },
+  {
+   "id": "remedio-de-alto-custo-contra-5-tipos-de-cancer-pode-chegar-ao-sus",
+   "titulo": "Remédio de alto custo contra 5 tipos de câncer pode chegar ao SUS",
+   "resumo": "O imunoterápico pembrolizumabe, que é de alto custo, pode chegar aos centros especializados de câncer do Sistema Único de Saúde (SUS) no primeiro semestre de 2027 para atender aproximadamente 10 mil pacientes que tratam cinco tipos de...",
+   "corpo_html": "<p><strong>O imunoterápico pembrolizumabe, que é de alto custo, pode chegar aos centros especializados de câncer do Sistema Único de Saúde (SUS) no primeiro semestre de 2027 para atender aproximadamente 10 mil pacientes que tratam cinco tipos de câncer. </strong></p>\n\n<p>A estimativa foi anunciada, nesta quarta-feira (23), pelo ministro da Saúde, Alexandre Padilha. </p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-05/saude-abre-consulta-publica-sobre-inclusao-de-remedio-contra-cancer\" target=\"_blank\" rel=\"noopener nofollow\">Saúde abre consulta pública sobre inclusão de remédio contra câncer.</a></li></ul>Ele fez o anúncio ao encerrar a primeira rodada do Comitê de Negociação de Preços do ministério. Atualmente, a prescrição dessa medicação já é aprovada pela Comissão Nacional de Incorporação de Tecnologias (Conitec) para o câncer do tipo melanoma. </p>\n\n<p>Os pacientes, no entanto, são atendidos principalmente a partir de ações judiciais. Agora, caso aprovado, conforme o ministério defende, a incorporação vai beneficiar também quem trata o câncer de mama, o de colo de útero, o de pulmão e o de esôfago.</p>\n\n<p>A projeção de alcançar 10 mil novos pacientes e o cronograma de chegada às unidades no primeiro semestre do ano que vem ainda não estão garantidos e dependem da deliberação da Conitec, conforme explicou o ministro. </p>\n\n<p>Padilha lembrou que um frasco custa cerca de R$ 15 mil no setor privado e tratamentos podem “exigir dezenas de unidades”.</p>\n\n<blockquote>\n<p>\"Isso seria inviável para praticamente mais de 90% das famílias brasileiras e passará a ser um direito garantido pelo SUS. A pessoa não vai precisar pagar absolutamente nada.\"</p>\n</blockquote>\n\n<p><strong>Ele ressaltou que o colegiado daquele órgão ainda vai analisar a incorporação das novas indicações na reunião extraordinária prevista para janeiro. </strong>Isso pode alterar o alcance final e também o ritmo da contratação.</p>\n\n<p>\"Inovação sem acesso nem deveria se chamar inovação. Uma inovação sem acesso é injustiça porque aprofunda a justiça de quem pode ter acesso àquela tecnologia pagando por ela e de quem não pode ter acesso por vários obstáculos\", declarou Padilha.</p>\n\nJudicialização\n\n<p><strong>O Comitê de Negociação de Preços foi criado para buscar melhores condições comerciais para o SUS.</strong> Entre os instrumentos disponíveis, está a possibilidade de recomendar acordos com descontos silenciados, como é o caso da compra desse medicamento. Esse mecanismo permite manter sob confidencialidade os valores negociados.</p>\n\n<p><strong>O pembrolizumabe inaugurou o mecanismo porque é o produto de maior volume de judicialização da pasta. </strong>O desembolso estimado é de cerca de R$ 125 milhões ao ano. A farmacêutica MSD aderiu voluntariamente ao mecanismo de negociação. </p>\n\n<blockquote>\n<p>\"A farmacêutica não só tem o registro no Brasil, mas detém a patente desse produto. Se o Ministério da Saúde for comprar esse produto, só tem uma empresa com a qual ele pode negociar\", afirmou o ministro..</p>\n</blockquote>\n\nDesconto sigiloso\n\n<p>Segundo Padilha, esse tipo de negociação ocorre também em outros sistemas nacionais de saúde, como Reino Unido, Espanha, Alemanha, França, Canadá e Portugal, além de 55 países que compõem a Organização para a Cooperação e Desenvolvimento Econômico (OCDE).</p>\n\n<blockquote>\n<p>“A gente está cumprindo todas as condições estabelecidas, e isso permite inclusive a ampliação das indicações\", respondeu.</p>\n</blockquote>\n\n<p>Ele acrescentou que o processo já é acompanhado e seguirá sob fiscalização dos tribunais de contas.</p>\n\n<p>Se houver aval da reunião extraordinária da Conitec em janeiro, o ministério seguirá para contratação direta e compra centralizada, com distribuição aos centros oncológicos ao longo do primeiro semestre de 2027.</p>\n\n<p>O secretário de Ciência, Tecnologia e Inovação em Saúde, Eduardo Jorge Oliveira, explicou que o comitê (criado no fim de julho) atua como suporte técnico para a Conitec em compras de medicamentos sob patente ou de alto custo. </p>\n\n<p>Ele contextualizou que existe um cenário de mais de R$ 30 bilhões anuais em aquisições do ministério e projeção de R$ 3 bilhões em judicialização neste ano de 2026. </p>\n\nNo setor privado\n\n<p>Já o diretor de relações institucionais da farmacêutica MSD, Rodrigo Cruz, acrescentou que o medicamento está no setor privado brasileiro desde 2016, com mais de 56 mil pacientes atendidos. </p>\n\n<p>Ele defendeu que essa imunoterapia tem menos eventos adversos em relação a quimioterapia e radioterapia e citou que o tratamento tem impacto no tratamento de doenças como o câncer de colo de útero (que causa 20 mortes diárias de mulheres no país).</p>",
+   "imagem": "dados/imagens/remedio-de-alto-custo-contra-5-tipos-de-cancer-pode-chegar-ao-sus.jpg",
+   "autor": "Luiz Cláudio Ferreira – Repórter da Agência Brasil",
+   "data_iso": "2026-12-23T16:55:00-03:00",
+   "editoria": "Saúde",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/remedio-de-alto-custo-contra-5-tipos-de-cancer-pode-chegar-ao-sus",
+   "tags": [
+    "Câncer",
+    "Ministério da Saúde",
+    "remédio de alto custo",
+    "Conitec",
+    "pembrolizumabe"
+   ]
+  },
+  {
+   "id": "governo-e-justica-reconhecem-erro-na-prisao-de-chineses-na-ditadura",
+   "titulo": "Governo e Justiça reconhecem erro na prisão de chineses na ditadura",
+   "resumo": "Apenas três dias depois do Brasil mergulhar nas trevas que durariam mais de 20 anos, nove cidadãos chineses sentiram a mão pesada da ditadura militar instaurada no país. Eram comerciantes, jornalistas e economistas, todos vivendo...",
+   "corpo_html": "<p>Apenas três dias depois do Brasil mergulhar nas trevas que durariam mais de 20 anos, nove cidadãos chineses sentiram a mão pesada da ditadura militar instaurada no país. Eram comerciantes, jornalistas e economistas, todos vivendo regularmente no Brasil. Mas isso não impediu o governo recém imposto de prendê-los e julgá-los sem respeitar o processo legal.</p>\n\n<p><strong>Wang Weizhen, Ju Qingdong, Hou Fazeng, Wang Zhi, Su Ziping, Zhang Baosheng, Wang Yaoting, Ma Yaozeng e Song Guibao foram arrancados das próprias casas no Rio de Janeiro, sem ordem judicial, em abril de 1964.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/funai-vai-usar-tecnologia-para-comprovar-presenca-ancestral-indigena\" target=\"_blank\" rel=\"noopener nofollow\">Funai vai usar tecnologia para comprovar presença ancestral indígena.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/crimes-contra-mulheres-tem-aumento-no-estado-de-sao-paulo\" target=\"_blank\" rel=\"noopener nofollow\">Crimes contra mulheres tem aumento no estado de São Paulo.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/natal-no-rj-plantao-judiciario-atendera-mulheres-vitimas-de-violencia\" target=\"_blank\" rel=\"noopener nofollow\">Natal no RJ: Plantão Judiciário atenderá mulheres vítimas de violência.</a></li></ul>Foram acusados de espionagem e “atividades subversivas”. Em janeiro de 1965, foram condenados a dez anos de reclusão. Meses depois, em abril, foram expulsos do Brasil antes mesmo do julgamento do recurso apresentado pela defesa. </p>\n\n<p><strong>E agora, 62 anos depois da prisão, a Justiça Militar e o Ministério da Justiça pedem desculpas aos nove chineses. Coube à presidente do Superior Tribunal Militar, a ministra Maria Elisabeth, formalizar o reconhecimento de um erro histórico.</strong></p>\n\n<blockquote>\n<p>“Reconheço, sem rodeios, que o Poder Judiciário Federal Castrense falhou. Falhou com o devido processo legal, falhou com a República Popular da China e falhou, sobretudo, com os cidadãos chineses e suas respectivas famílias. Não lhes garantiu um julgamento imparcial e uma resposta judicial em tempo razoável”, disse Maria Elisabeth.</p>\n</blockquote>\n\n<p>“’Inocentes não se indultam nem se expulsam; absolvem-se e respeitam-se.’ Sobral Pinto escreveu essa frase em fevereiro de 1965, quando pediu ao então Presidente da República Humberto de Alencar Castelo Branco que não expulsasse do país os nove cidadãos chineses antes do trânsito em julgado da decisão. Não foi ouvido. Tampouco, a Justiça Militar da União proferiu a palavra devida. Eu a profiro agora”, acrescentou.</p>\n\n<p><strong>Quingdong era jornalista da Agência de Notícias Xinhua e tinha sido convidado pelo governo para estar no Brasil junto com os demais comerciantes chineses. Mesmo depois do que passou, tentou visitar o Brasil com a família em 1997, mas teve o visto recusado.</strong></p>\n\n<p><strong>Foi apenas em agosto de 2024 que o Estado Brasileiro concedeu anistia política aos nove chineses. </strong>Em outubro deste ano, o Superior Tribunal Militar (STM) extinguiu a punibilidade de todos eles e determinou o arquivamento definitivo da ação penal. O processo ficou pendente por mais de 60 anos.</p>\n\n<p>Detalhes da prisão e do processo contra os nove chineses foram fartamente relatados no livro <em>Vaso dos Nove Chineses</em>, dos jornalistas Ciça Guedes e Murilo Fiúza.</p>\n\nSolenidade\n\n<p>Participaram da solenidade no STM, na última terça-feira (22), o embaixador da China no Brasil, Zhu Qingqiao, acompanhado do Adido de defesa Wang Zheng, do Conselheiro Liu Tao, do Adido adjunto Li Chão e do Secretário Dai Tianyu; a secretária nacional de Justiça do Ministério da Justiça e Segurança Pública, Maria Rosa Guimarães Loula; a ministra dos Direitos Humanos e Cidadania, Janine Melo; o presidente do Instituto João Goulart, João Vicente Goulart, além de advogados e representantes do sistema de Justiça.</p>\n\n<p>O embaixador chinês Zhu Qingqiao agradeceu o ato de reparação da Justiça. Para ele, o episódio deixou “uma sombra” nas relações entre os dois países.</p>\n\n<blockquote>\n<p>“A medida do governo brasileiro para esclarecer essa situação, reconhecer o erro político, é a afirmação da justiça e da verdade, que o governo chinês tem muito apreço”.</p>\n</blockquote>\n\n<p>A ministra dos Direitos Humanos e Cidadania, Janine Melo, agradeceu à Justiça Militar pela atitude. “A reparação da Justiça sobre esse caso complementa ações anteriores do governo neste sentido, e agradeço a ministra Maria Elizabeth por esse ato”.</p>\n\n<p><em>*Com informações do Superior Tribunal Militar</em></p>",
+   "imagem": "dados/imagens/governo-e-justica-reconhecem-erro-na-prisao-de-chineses-na-ditadura.jpg",
+   "autor": "Marcelo Brandão – Repórter da Agência Brasil*",
+   "data_iso": "2026-12-23T16:50:00-03:00",
+   "editoria": "Direitos Humanos",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/governo-e-justica-reconhecem-erro-na-prisao-de-chineses-na-ditadura",
+   "tags": [
+    "Ditadura Militar",
+    "STM",
+    "China"
+   ]
+  },
+  {
+   "id": "rama-completa-15-anos-e-fortalece-a-agroecologia-com-certificacao-participativa-na-regiao-",
+   "titulo": "Rama completa 15 anos e fortalece a agroecologia com certificação participativa na região Metropolitana de Porto Alegre",
+   "resumo": "Associação reúne 70 integrantes em quatro municípios e aposta na organização coletiva para fortalecer a produção orgânica e a agricultura familiar Fonte",
+   "corpo_html": "Associação reúne 70 integrantes em quatro municípios e aposta na organização coletiva para fortalecer a produção orgânica e a agricultura familiar\n<p><a href=\"https://www.brasildefato.com.br/2026/12/23/rama-completa-15-anos-e-fortalece-a-agroecologia-com-certificacao-participativa-na-regiao-metropolitana-de-porto-alegre/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-23T19:47:14+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/23/rama-completa-15-anos-e-fortalece-a-agroecologia-com-certificacao-participativa-na-regiao-metropolitana-de-porto-alegre/",
+   "tags": [
+    "Agroecologia",
+    "agricultores familiares",
+    "agricultura alternativa",
+    "agricultura colaborativa",
+    "agricultura comunitária",
+    "agricultura familiar"
+   ]
+  },
+  {
+   "id": "marina-silva-e-importante-para-consolidacao-do-brasil-como-lideranca-climatica-diz-coorden",
+   "titulo": "‘Marina Silva é importante para consolidação do Brasil como liderança climática’, diz coordenador do Observatório do Clima",
+   "resumo": "Os resultados positivos na diminuição do desmatamento na Amazônia e no Cerrado, as diversas ações com foco na mitigação das mudanças climáticas e, principalmente, o papel de protagonismo do Brasil nas discussões ambientais internacionais...",
+   "corpo_html": "Os resultados positivos na diminuição do desmatamento na Amazônia e no Cerrado, as diversas ações com foco na mitigação das mudanças climáticas e, principalmente, o papel de protagonismo do Brasil nas discussões ambientais internacionais nos últimos anos são as razões para que o nome da deputada federal Marina Silva (Rede-SP) volte para o Ministério do […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/23/marina-silva-e-importante-para-consolidacao-do-brasil-como-lideranca-climatica-diz-coordenador-do-observatorio-do-clima/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Ana Rosa Carrara",
+   "data_iso": "2026-12-23T19:36:38+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/23/marina-silva-e-importante-para-consolidacao-do-brasil-como-lideranca-climatica-diz-coordenador-do-observatorio-do-clima/",
+   "tags": [
+    "Rádio Brasil de Fato",
+    "1%",
+    "5 graus Celsius",
+    "adaptação climática",
+    "amazônia",
+    "ambientalismo no Brasil"
+   ]
+  },
+  {
+   "id": "chico-alencar-critica-religiao-gaiola-e-rebate-uso-da-fe-por-poder-e-dinheiro-ao-lancar-no",
+   "titulo": "Chico Alencar critica ‘religião gaiola’ e rebate uso da fé por poder e dinheiro ao lançar novo livro",
+   "resumo": "O deputado federal Chico Alencar (Psol-RJ) celebra a publicação de seu livro “Esperançário: breves reflexões para uma espiritualidade do nosso tempo” (Ação Editora). Com lançamento no último mês em eventos em Brasília, Rio de Janeiro e São...",
+   "corpo_html": "O deputado federal Chico Alencar (Psol-RJ) celebra a publicação de seu livro “Esperançário: breves reflexões para uma espiritualidade do nosso tempo” (Ação Editora). Com lançamento no último mês em eventos em Brasília, Rio de Janeiro e São Paulo, o volume compila reflexões sobre política e espiritualidade escritas durante a pandemia da covid-19. Em entrevista ao […]\n<p><a href=\"https://www.brasildefato.com.br/podcast/bem-viver/2026/12/23/chico-alencar-critica-religiao-gaiola-e-rebate-uso-da-fe-por-poder-e-dinheiro-ao-lancar-novo-livro/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Conversa Bem Viver",
+   "data_iso": "2026-12-23T19:34:17+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/podcast/bem-viver/2026/12/23/chico-alencar-critica-religiao-gaiola-e-rebate-uso-da-fe-por-poder-e-dinheiro-ao-lancar-novo-livro/",
+   "tags": [
+    "ação editora",
+    "betinho",
+    "chico alencar",
+    "compartilhamento espiritual",
+    "comunidade religiosa",
+    "crítica ao dinheiro na religião"
+   ]
+  },
+  {
+   "id": "radialista-mara-regia-entra-para-galeria-do-museu-da-imagem-e-do-som",
+   "titulo": "Radialista Mara Régia entra para galeria do Museu da Imagem e do Som",
+   "resumo": "A jornalista e radialista da Empresa Brasil de Comunicação (EBC) Mara Régia vai integrar a galeria do tradicional projeto “Depoimentos para a Posteridade”, promovido pela Fundação Museu da Imagem e do Som do Rio de Janeiro (MIS-RJ). A...",
+   "corpo_html": "<p>A jornalista e radialista da <strong>Empresa Brasil de Comunicação (EBC)</strong> Mara Régia vai integrar a galeria do tradicional projeto “Depoimentos para a Posteridade”, promovido pela Fundação Museu da Imagem e do Som do Rio de Janeiro (MIS-RJ). A <strong>honraria marca um momento simbólico na carreira da comunicadora, coincidindo com a celebração dos 45 anos do programa <em>Viva Maria</em>, apresentado por Mara Régia na Rádio Nacional.</strong></p>\n\n<p>Criada com o objetivo de preservar a memória cultural do Brasil, a série “Depoimentos para a Posteridade” reúne relatos de personalidades dos mais diversos campos da cultura. Desde 1966, o projeto pioneiro do MIS eterniza histórias que contribuem para construir a identidade do país.</p>\n\n<blockquote>\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2014-09/programa-viva-maria-da-ebc-completa-33-anos-e-e-homenageado-na-argentina\" target=\"_blank\" rel=\"noopener nofollow\">Programa Viva Maria, da Nacional, faz 33 anos e é homenageado na Argentina.</a></li></ul>“Este reconhecimento me toca ainda mais neste ano em que o programa Viva Maria completa 45 anos no ar. O contato chegou como uma oportunidade de revisitar minha trajetória, recordar os caminhos que me levaram aos microfones da Rádio Nacional de Brasília e compartilhar lembranças de uma história construída com muitas vozes”, comemora Mara Régia.</p>\n</blockquote>\n\n<p>O Museu da Imagem e do Som conta com um acervo de mais de mil depoimentos para a posteridade, entre eles os de João da Baiana, Donga, Pixinguinha e Chico Buarque. Estes relatos de grandes personalidades que deixaram sua marca na história do país representam um verdadeiro patrimônio cultural e são uma fonte valiosa para pesquisadores, músicos, escritores e estudiosos das mais variadas áreas.</p>",
+   "imagem": "dados/imagens/radialista-mara-regia-entra-para-galeria-do-museu-da-imagem-e-do-som.jpg",
+   "autor": "Agência Brasil",
+   "data_iso": "2026-12-23T16:33:00-03:00",
+   "editoria": "Cultura",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/radialista-mara-regia-entra-para-galeria-do-museu-da-imagem-e-do-som",
+   "tags": [
+    "Programa Viva Maria",
+    "Mara Régia",
+    "Rádio Nacional",
+    "Depoimentos para a Posteridade",
+    "MIS"
+   ]
+  },
+  {
+   "id": "o-guaiba-em-disputa-navegando-pelas-aguas-da-resistencia-ao-projeto-natureza",
+   "titulo": "O Guaíba em disputa: navegando pelas águas da resistência ao ‘Projeto Natureza’",
+   "resumo": "Nas águas do Guaíba, uma bandeira do Comitê em Defesa do Guaíba e da Pampa é estendida tendo, ao fundo, as chaminés da fábrica de celulose da multinacional chilena CMPC. A bordo do Seival, reconstrução do lanchão utilizado por Giuseppe...",
+   "corpo_html": "Nas águas do Guaíba, uma bandeira do Comitê em Defesa do Guaíba e da Pampa é estendida tendo, ao fundo, as chaminés da fábrica de celulose da multinacional chilena CMPC. A bordo do Seival, reconstrução do lanchão utilizado por Giuseppe Garibaldi durante a Revolução Farroupilha, integrantes de organizações socioambientais navegaram no último domingo (20) em […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/23/o-guaiba-em-disputa-navegando-pelas-aguas-da-resistencia-ao-projeto-natureza/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Rafael Rosa",
+   "data_iso": "2026-12-23T19:28:26+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/23/o-guaiba-em-disputa-navegando-pelas-aguas-da-resistencia-ao-projeto-natureza/",
+   "tags": [
+    "Opinião",
+    "ação civil pública",
+    "água do Guaíba",
+    "amigas da terra brasil",
+    "campos nativos da Pampa",
+    "celulose"
+   ]
+  },
+  {
+   "id": "alerta-sonoro-sobre-calor-extremo-foi-o-primeiro-ja-emitido-no-rio",
+   "titulo": "Alerta sonoro sobre calor extremo foi o primeiro já emitido no Rio",
+   "resumo": "O alerta sonoro da Defesa Civil municipal do Rio de Janeiro sobre o calor extremo, enviado pelo sistema Cell Broadcast na tarde de terça-feira (22), foi o primeiro já utilizado pela cidade para chamar a atenção para os cuidados com a alta...",
+   "corpo_html": "<p>O alerta sonoro da Defesa Civil municipal do Rio de Janeiro sobre o calor extremo, enviado pelo sistema <em>Cell Broadcast</em> na tarde de terça-feira (22), foi o primeiro já utilizado pela cidade para chamar a atenção para os cuidados com a alta temperatura.</p>\n\n<p>O envio ocorreu às 13h30, informando que a <a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/prefeitura-do-rio-preve-calor-de-40oc-por-ao-menos-tres-dias-seguidos\" target=\"_blank\" rel=\"noopener nofollow\">cidade havia entrado no nível Calor 4</a>, que se caracteriza quando há registro de temperaturas muito elevadas, entre 40 graus Celsius (°C) e 44°C, com previsão de continuidade ou aumento por, pelo menos, três dias seguidos.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/onda-de-calor-df-e-15-estados-devem-esquentar-5oc-acima-da-media\" target=\"_blank\" rel=\"noopener nofollow\">Onda de calor: DF e 15 estados devem esquentar 5ºC acima da média.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-do-rio-alerta-municipios-para-cuidados-com-calor-extremo\" target=\"_blank\" rel=\"noopener nofollow\">Governo do Rio alerta municípios para cuidados com calor extremo.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/prefeitura-do-rio-preve-calor-de-40oc-por-ao-menos-tres-dias-seguidos\" target=\"_blank\" rel=\"noopener nofollow\">Prefeitura do Rio prevê calor de 40ºC por ao menos três dias seguidos.</a></li></ul>O único registro anterior de Calor 4 na cidade foi em 17 de fevereiro de 2025, mas os avisos de alerta naquele dia foram feitos por meio de SMS e WhatsApp. A escala com níveis de calor foi criada em 2024.</p>\n\n<p>A tecnologia de envio de alertas em massa é resultado de uma determinação da Agência Nacional de Telecomunicações (Anatel), encaminhada às operadoras de telefonia móvel, em outubro de 2022.</p>\n\n<p>Chamado de Defesa Civil Alerta, o <em>Cell Broadcast</em> transmite mensagens de texto em formato <em>pop-up</em> diretamente na tela do celular, interrompendo o que estiver sendo acessado no momento.</p>\n\nPrevisão de calor\n\n<p>Entre quinta-feira (24) e domingo (27), a previsão é de que a cidade permaneça com céu claro a parcialmente nublado, com ventos fracos a moderados e sem ocorrência de chuva. <strong>As temperaturas continuarão elevadas, com máximas em torno dos 40°C.</strong></p>\n\n<p>A cidade continua sob o nível Calor 4, que é um dos níveis mais críticos em uma escala que vai até o Calor 5.</p>\n\n<p>“No nível 4, a prefeitura intensifica as ações de proteção à população para reduzir os efeitos das altas temperaturas e garantir assistência a quem precisar. As ações envolvem principalmente a ampliação dos espaços de resfriamento e hidratação, o atendimento de pessoas que apresentam sintomas relacionados ao calor e o reforço das orientações de saúde”, informou o Centro de Operações e Resiliência da Prefeitura do Rio (COR.Rio).</p>\n\n<p>A lista de pontos disponíveis para resfriamento e hidratação da cidade pode ser consultada no <em>site</em> <a href=\"http://COR.Rio\" target=\"_blank\" rel=\"noopener nofollow\">COR.Rio</a>.</p>\n\nRecomendações\n\n<p>Com o calor extremo, as recomendações do Centro de Operações da Prefeitura do Rio de Janeiro (COR) são:</p>\n\n<ul>\n\t<li>mesmo sem ter sede, aumentar a ingestão de água ou de sucos de frutas naturais, sem adição de açúcar;</li>\n\t<li>consumir alimentos leves, como frutas e saladas;</li>\n\t<li>usar roupas leves e frescas;</li>\n\t<li>evitar bebidas alcoólicas com elevado teor de açúcar;</li>\n\t<li>acompanhar as informações sobre os níveis de calor junto ao COR e à Secretaria Municipal de Saúde.</li>\n\t<li>evitar exposição direta ao sol, em especial, das 10h às 16h.</li>\n\t<li>não deixar de tomar medicamentos de rotina.</li>\n</ul>\n\n<p>Sobre esse último ponto, a prefeitura alertou que <strong>as pessoas com hipertensão, diabetes ou insuficiência cardíaca podem ser as mais prejudicadas com o calor</strong>.</p>\n\n<blockquote>\n<p>“Em caso de mal-estar, tontura ou demais sintomas provocados em decorrência do estresse térmico, procure uma unidade municipal de saúde”, indicou o Centro de Operações.</p>\n</blockquote>",
+   "imagem": "dados/imagens/alerta-sonoro-sobre-calor-extremo-foi-o-primeiro-ja-emitido-no-rio.jpg",
+   "autor": "Cristina Índio do Brasil - repórter da Agência Brasil",
+   "data_iso": "2026-12-23T16:25:00-03:00",
+   "editoria": "Meio Ambiente",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/alerta-sonoro-sobre-calor-extremo-foi-o-primeiro-ja-emitido-no-rio",
+   "tags": [
+    "Onda de Calor",
+    "Calor Extremo",
+    "Defesa Civil",
+    "Rio de Janeiro"
+   ]
+  },
+  {
+   "id": "crimes-contra-mulheres-tem-aumento-no-estado-de-sao-paulo",
+   "titulo": "Crimes contra mulheres tem aumento no estado de São Paulo",
+   "resumo": "O estado de São Paulo registrou 22 mulheres vítimas de feminicídio no mês de outubro deste ano, mesmo número registrado em outubro do ano passado. Apesar do resultado inalterado, todos os registros de violência contra a mulher que não...",
+   "corpo_html": "<p><strong>O estado de São Paulo registrou 22 mulheres vítimas de feminicídio no mês de outubro deste ano, mesmo número registrado em outubro do ano passado.</strong></p>\n\n<p>Apesar do resultado inalterado, todos os registros de violência contra a mulher que não levam a óbito tiveram aumento no período.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/natal-no-rj-plantao-judiciario-atendera-mulheres-vitimas-de-violencia\" target=\"_blank\" rel=\"noopener nofollow\">Natal no RJ: Plantão Judiciário atenderá mulheres vítimas de violência.</a></li></ul>A <strong>Agência Brasil</strong> utilizou os dados mais atualizados do portal da Secretaria da Segurança Pública do Estado de São Paulo (SSP-SP). No balanço da pasta, estão listados 17 tipos de crimes contra a mulher, excetuados os que resultaram na morte da vítima. Confira alguns números:</p>\n\n<p><strong>Em outubro deste ano, o número de medidas protetivas de Urgência (MPUs) descumpridas chegou a 2.673. O resultado revela aumento de 36,3% em relação ao mesmo mês de 2025, quando houve 1.961 registros.</strong></p>\n\n<p><strong>Os casos de tentativa de homicídio também tiveram aumento, passando de 99 para 126, na mesma base de comparação, o que representa alta de 27,27%. </strong></p>\n\n<p>O crime de lesão corporal dolosa registrou aumento de 20%, passando de 5.838 no ano passado para 7.006 registros em outubro deste ano.</p>\n\n<p>As ocorrências de estupro somaram chegaram a 306, o que significa aumento de 10,46% em relação ao mesmo mês do ano passado, quando houve 277 registros. Já o número de invasão de domicílio aumentou 42,53%, passando de 308 para 439 casos.</p>\n\n<p>Os registros de violência psicológica contra a mulher chegaram a 965 casos, um aumento de 74,18% em relação a outubro de 2025, quando foram 554 registros. Os casos de divulgação de fotos ou vídeos íntimos aumentaram 18,39%, passando de 87 para 103.</p>\n\n<p>Os registros de calúnia, difamação e injúria também tiveram alta no período, passando de 6.488 para 7.228, o que representa acréscimo de 11,4%.<br>\n </p>\n\n<!-- scald=473736:sem_processamento {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=473736 -->",
+   "imagem": "dados/imagens/crimes-contra-mulheres-tem-aumento-no-estado-de-sao-paulo.jpg",
+   "autor": "Camila Boehm – Repórter da Agência Brasil",
+   "data_iso": "2026-12-23T16:19:00-03:00",
+   "editoria": "Direitos Humanos",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/crimes-contra-mulheres-tem-aumento-no-estado-de-sao-paulo",
+   "tags": [
+    "violência contra mulher",
+    "Feminicídio"
+   ]
+  },
+  {
+   "id": "botafogo-anuncia-paulo-pezzolano-como-tecnico-na-campanha-da-serie-b",
+   "titulo": "Botafogo anuncia Paulo Pezzolano como técnico na campanha da Série B",
+   "resumo": "O uruguaio Paulo Pezzolano, de 43 anos, é o novo técnico do time masculino do Botafogo para a campanha da Série B do Campeonato Brasileiro de 2027. O anúncio foi feito pelo clube nesta quarta-feira (23). O contrato do treinador irá até...",
+   "corpo_html": "<p>O uruguaio Paulo Pezzolano, de 43 anos, é o novo técnico do time masculino do Botafogo para a campanha da Série B do Campeonato Brasileiro de 2027. O anúncio foi feito pelo clube nesta quarta-feira (23). O contrato do treinador irá até dezembro de 2027, podendo se renovado por mais um ano, caso o Alvinegro retorne à elite do futebol nacional.</p>\n\n<p>Pezzolano substituirá Tite, que deixou o clube no início deste mês, após o rebaixamento do time carioca para a segunda divisão. O último trabalho do técnico uruguaio foi à frente do Internacional, onde permaneceu de janeiro a setembro deste ano. Teve 47,8% de aproveitamento no clube gaúcho (em 46 partidas, foram 18 vitórias, 12 empates e 16 derrotas), que meses sofreria o rebaixamento para a Série B.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/inter-e-rebaixado-e-botafogo-cai-pela-4-vez\" target=\"_blank\" rel=\"noopener nofollow\">Brasileirão: Inter é rebaixado e Botafogo cai pela quarta vez.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/tres-ultimas-vagas-para-copa-feminina-2027-serao-decididas-em-marrocos\" target=\"_blank\" rel=\"noopener nofollow\">Três últimas vagas para Copa Feminina 2027 serão decididas em Marrocos.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/fla-e-palmeiras-abrem-2027-com-decisao-da-supercopa-rei-em-brasilia\" target=\"_blank\" rel=\"noopener nofollow\">Fla e Palmeiras abrem 2027 com decisão da Supercopa Rei em Brasília.</a></li></ul>No entanto, o treinador é reconhecido pelo sucesso em reconduzir clubes rebaixados à primeira divisão. Em 2022, comandou o Cruzeiro ao título da Série B. Na sequência, Pezzolano assumiu o comando do Real Valladolid na temporada 2023/24 e liderou a equipe ao vice-campeonato da LaLiga 2 (equivalente à Série B do Brasileiro).</p>\n\n<p>Ex-jogador, Pezzolano estreou como técnico no Montevideo City Torque em 2017, quando o time ocupava a segunda divisão, e logo na primeira temporada ajudou o clube a levantar a taça e retornar à elite no ano seguinte.</p>\n\n<p>O treinador dirigirá o Alvinegro junto com Gonzalo Alvarez (preparador físico), Andrés Rodales (auxiliar técnico) e Manuel Ramas (analista de desempenho).</p>",
+   "imagem": "dados/imagens/botafogo-anuncia-paulo-pezzolano-como-tecnico-na-campanha-da-serie-b.jpg",
+   "autor": "Agência Brasil",
+   "data_iso": "2026-12-23T16:07:00-03:00",
+   "editoria": "Esporte",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/botafogo-anuncia-paulo-pezzolano-como-tecnico-na-campanha-da-serie-b",
+   "tags": [
+    "Esportes",
+    "Paulo Pezzolando",
+    "técnico",
+    "Botafogo",
+    "Série B",
+    "campeonato brasileiro"
+   ]
+  },
+  {
+   "id": "governo-do-rio-alerta-municipios-para-cuidados-com-calor-extremo",
+   "titulo": "Governo do Rio alerta municípios para cuidados com calor extremo",
+   "resumo": "O Centro de Informações Estratégicas de Vigilância em Saúde (Cievs) emitiu um alerta aos 92 municípios fluminenses sobre os riscos à saúde provocados pelo excesso de calor. Com a proximidade do Natal e a previsão de temperaturas elevadas,...",
+   "corpo_html": "<p>O Centro de Informações Estratégicas de Vigilância em Saúde (Cievs) emitiu um alerta aos 92 municípios fluminenses sobre os riscos à saúde provocados pelo excesso de calor. Com a proximidade do Natal e a previsão de temperaturas elevadas, a Secretaria de Estado de Saúde (SES-RJ) pede que os cuidados com a população sejam reforçados, sobretudo com os grupos mais vulneráveis e quem trabalha exposto ao sol.</p>\n\n<p>O documento orienta gestores e profissionais de saúde a <strong>prepararem os serviços para o possível aumento de casos de desidratação, insolação e outros agravos ligados ao calor</strong>. Também recomenda a criação de espaços climatizados e pontos de hidratação para acolher trabalhadores ao ar livre e pessoas em situação de rua.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/prefeitura-do-rio-preve-calor-de-40oc-por-ao-menos-tres-dias-seguidos\" target=\"_blank\" rel=\"noopener nofollow\">Prefeitura do Rio prevê calor de 40ºC por ao menos três dias seguidos.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/onda-de-calor-df-e-15-estados-devem-esquentar-5oc-acima-da-media\" target=\"_blank\" rel=\"noopener nofollow\">Onda de calor: DF e 15 estados devem esquentar 5ºC acima da média.</a></li></ul>“Nosso estudo demonstra que, durante eventos de calor severo e extremo, há um aumento significativo da mortalidade. Por isso, é fundamental que a rede de saúde esteja preparada e que as equipes acompanhem de perto quem mais precisa de atenção, como idosos, crianças, pessoas acamadas e pacientes com doenças crônicas”, afirmou a subsecretária de Vigilância e Atenção Primária à Saúde da SES-RJ, Silvia Carvalho.</p>\n\n<p>O alerta ocorre em meio à previsão de calor intenso no estado. Na tarde de ontem (22), a <a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/prefeitura-do-rio-preve-calor-de-40oc-por-ao-menos-tres-dias-seguidos\" target=\"_blank\" rel=\"noopener nofollow\">capital fluminense entrou no nível de Calor 4</a>, alerta acionado pela prefeitura quando há previsão de permanência de temperaturas acima de 40ºC por ao menos três dias consecutivos.</p>\n\nCuidados recomendados\n\n<p>As autoridades de Saúde orientam que a população fique atenta aos sinais do estresse térmico no corpo:</p>\n\n<ul>\n\t<li>queimaduras pela exposição solar;</li>\n\t<li>suor excessivo, que pode causar desidratação; </li>\n\t<li>insolação, que pode acontecer inclusive na sombra; </li>\n\t<li>alterações no metabolismo, como a interferência na pressão arterial e a descompensação cardiovascular. </li>\n</ul>\n\n<p>Sintomas como tontura, fraqueza, sede intensa mesmo após ingestão de líquidos ou dor de cabeça forte e persistente devem ser interpretados como motivos para procurar uma unidade de saúde imediatamente.</p>\n\n<p>A recomendação é beber bastante água, dar preferência a locais frescos e procurar refrescar a pele com borrifadas de água, lavagem do rosto e compressas frias em áreas de dobra, como pescoço e axilas.</p>",
+   "imagem": "dados/imagens/governo-do-rio-alerta-municipios-para-cuidados-com-calor-extremo.jpg",
+   "autor": "Douglas Corrêa - Repórter da Agência Brasil",
+   "data_iso": "2026-12-23T15:54:00-03:00",
+   "editoria": "Meio Ambiente",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-do-rio-alerta-municipios-para-cuidados-com-calor-extremo",
+   "tags": [
+    "Calor",
+    "Rio de Janeiro",
+    "onda de calor"
+   ]
+  },
+  {
+   "id": "onda-de-calor-df-e-15-estados-devem-esquentar-5oc-acima-da-media",
+   "titulo": "Onda de calor: DF e 15 estados devem esquentar 5ºC acima da média",
+   "resumo": "O Instituto Nacional de Meteorologia (Inmet) emitiu um alerta de grande perigo nesta quarta-feira (23) para uma onda de calor que atinge áreas do Nordeste, do Centro-Oeste e do Sudeste do Brasil. As temperaturas elevadas representam riscos...",
+   "corpo_html": "<p>O Instituto Nacional de Meteorologia (Inmet) emitiu um alerta de grande perigo nesta quarta-feira (23) para uma onda de calor que atinge áreas do Nordeste, do Centro-Oeste e do Sudeste do Brasil. As temperaturas elevadas representam riscos à saúde.</p>\n\n<p><strong>O alerta é o mais alto na escala de risco adotada pelo instituto. A previsão é de temperaturas 5 graus Celsius (°C) acima da média, por um período maior do que cinco dias. </strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/prefeitura-do-rio-preve-calor-de-40oc-por-ao-menos-tres-dias-seguidos\" target=\"_blank\" rel=\"noopener nofollow\">Prefeitura do Rio prevê calor de 40ºC por ao menos três dias seguidos.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/com-349degc-sao-paulo-tem-recorde-de-calor-do-ano-nesta-terca-feira\" target=\"_blank\" rel=\"noopener nofollow\">Com 34,9°C, São Paulo tem recorde de calor do ano nesta terça-feira.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/acao-humana-responde-por-511-das-mortes-por-calor-entre-pobres\" target=\"_blank\" rel=\"noopener nofollow\">Ação humana responde por 51,1% das mortes por calor entre pobres.</a></li></ul>Segundo o comunicado do Inmet, <strong>o alerta entrou em vigor às 12h25 de terça-feira (22) e vale até as 18h de segunda-feira (28). </strong></p>\n\n<p>A abrangência geográfica inclui o Distrito Federal (DF) e 15 estados: </p>\n\n<ul>\n\t<li>Alagoas;</li>\n\t<li>Bahia; </li>\n\t<li>Ceará; </li>\n\t<li>Espírito Santo; </li>\n\t<li>Goiás; </li>\n\t<li>Maranhão; </li>\n\t<li>Mato Grosso; </li>\n\t<li>Mato Grosso do Sul; </li>\n\t<li>Minas Gerais; </li>\n\t<li>Paraíba; </li>\n\t<li>Pernambuco; </li>\n\t<li>Piauí; </li>\n\t<li>Rio de Janeiro; </li>\n\t<li>São Paulo;</li>\n\t<li>Tocantins.</li>\n</ul>\n\n<!-- scald=483718:cheio_8colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483718 -->\nInmet emite alerta de grande perigo para o calor. Foto: <strong>Inmet/divulgação</strong><!--END copyright=483718-->\n\nChuvas\n\n<p>Ainda de acordo com o Inmet, durante a semana do Natal, as chuvas ficarão concentradas em áreas restritas do país. Até domingo (27), as precipitações devem ocorrer principalmente no extremo sul do Rio Grande do Sul e em áreas da região Norte, enquanto, nas demais regiões, os episódios serão isolados e irregulares. </p>\n\n<p><strong>No Rio Grande do Sul, as chuvas estão previstas até o Natal (25), especialmente na faixa de fronteira com o Uruguai</strong>. As instabilidades podem ocorrer também na área central do estado. Entre as localidades que poderão registrar precipitações mais intensas estão Uruguaiana, Bagé, Pelotas, Rio Grande e Santa Vitória do Palmar.</p>\n\n<p><strong>Na região Norte, a combinação de calor e elevada umidade na Amazônia favorece a ocorrência de chuvas, principalmente no setor oeste</strong>.</p>\n\n<p>As precipitações devem atingir o Amazonas, o Acre, o oeste e o norte de Rondônia, o oeste do Pará e áreas do sul de Roraima. No Amapá, também são esperadas pancadas de chuva, principalmente entre o norte e o leste do estado.</p>",
+   "imagem": "dados/imagens/onda-de-calor-df-e-15-estados-devem-esquentar-5oc-acima-da-media.jpg",
+   "autor": "Luciano Nascimento - repórter da Agência Brasil",
+   "data_iso": "2026-12-23T15:52:00-03:00",
+   "editoria": "Meio Ambiente",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/onda-de-calor-df-e-15-estados-devem-esquentar-5oc-acima-da-media",
+   "tags": [
+    "emergência ambiental",
+    "onda de calor",
+    "Inmet",
+    "El Niño",
+    "Calor Extremo"
+   ]
+  },
+  {
+   "id": "natal-no-rj-plantao-judiciario-atendera-mulheres-vitimas-de-violencia",
+   "titulo": "Natal no RJ: Plantão Judiciário atenderá mulheres vítimas de violência",
+   "resumo": "Mesmo durante o recesso de Natal e Ano-Novo, o Judiciário fluminense terá plantão para atendimento às mulheres vítimas de violência doméstica e familiar. O recesso começou no último dia 20 e vai até o dia 6 de janeiro de 2027. Durante esse...",
+   "corpo_html": "<p><strong>Mesmo durante o recesso de Natal e Ano-Novo, o Judiciário fluminense terá plantão para atendimento às mulheres vítimas de violência doméstica e familiar.</strong></p>\n\n<p>O recesso começou no último dia 20 e vai até o dia 6 de janeiro de 2027. Durante esse período, a apreciação dos pedidos de medidas protetivas de urgência, o atendimento às mulheres em situação de risco e o encaminhamento à rede de proteção estão mantidos. </p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/mulheres-obtiveram-163-mais-medidas-protetivas-no-tj-rj-em-10-anos\" target=\"_blank\" rel=\"noopener nofollow\">Mulheres obtiveram 163% mais medidas protetivas no TJ-RJ em 10 anos.</a></li></ul>Os Juizados de Violência Doméstica e Familiar contra a Mulher funcionarão em regime de plantão durante o horário do expediente forense.</p>\n\n<p><strong>No período noturno, nos fins de semana e feriados, as demandas urgentes são encaminhadas ao Plantão Judiciário, na Rua Dom Manuel, na Praça XV, em frente ao prédio do Museu da Justiça. </strong></p>\n\n<p>A juíza titular do V Juizado de Violência Doméstica e Familiar contra a Mulher, Luciana Fiala chama a atenção para a importância da manutenção desses serviços durante as festividades de fim de ano.</p>\n\n<p>“As pessoas, às vezes, abusam de bebidas alcoólicas e a gente percebe um aumento da violência contra a mulher durante essas datas festivas. A vítima precisa saber que existe o Plantão Judiciário, saber que ela pode acessar o aplicativo Maria da Penha Virtual”, destacou a magistrada. </p>\n\nMedidas protetivas\n\n<p>Sem precisar sair de casa, as mulheres podem solicitar medidas protetivas de urgência por meio do <a href=\"https://mariadapenhavirtual.com.br/\" target=\"_blank\" rel=\"noopener nofollow\">aplicativo Maria da Penha Virtual</a>. Pela ferramenta, é possível relatar a situação de violência, anexar documentos, fotografias e mensagens e encaminhar o pedido diretamente ao juízo competente. </p>\n\n<p>As solicitações também poderão ser feitas por meio das delegacias de polícia, da Delegacia Especializada no Atendimento à Mulher (Deam) Virtual ou da Defensoria Pública, que atua no Plantão Judiciário. </p>\n\n<blockquote>\n<p>“É muito importante que esses serviços não parem. É preciso que a mulher saiba e que confie nesses serviços e não deixe de fazer a denúncia”, ressaltou a juíza Luciana Fiala. </p>\n</blockquote>\n\nAcolhimento\n\n<p>A Central Judiciária de Acolhimento da Mulher Vítima de Violência Doméstica (Cejuvida), localizada no mesmo endereço do Plantão Judiciário, também manterá seus serviços de acolhimento, orientação e encaminhamento à rede de proteção durante o recesso. O atendimento da Central ocorre, exclusivamente, durante o funcionamento do Plantão Judiciário. </p>\n\n<p><strong>Nos casos de risco grave e iminente de feminicídio, as mulheres poderão ser encaminhadas para abrigamento sigiloso. De caráter excepcional, a medida segue protocolos de segurança e depende da avaliação das equipes multidisciplinares dos serviços que integram a rede de proteção. </strong></p>\n\n<p>As mulheres que necessitarem de acolhimento poderão procurar, além da Cejuvida, os <a href=\"https://www.rj.gov.br/secmulher/servicos\" target=\"_blank\" rel=\"noopener nofollow\">centros de referência municipais</a> ou o Centro Integrado de Atendimento à Mulher Márcia Lyra.  </p>\n\n<p>Nos casos em que não estiverem presentes os requisitos para o abrigamento sigiloso, alternativas de proteção poderão ser avaliadas, como o acolhimento não sigiloso ou o aluguel social. </p>\n\n<p>É importante destacar que, em casos de emergência, é essencial ligar para a Polícia Militar pelo telefone 190. </p>",
+   "imagem": "dados/imagens/natal-no-rj-plantao-judiciario-atendera-mulheres-vitimas-de-violencia.jpg",
+   "autor": "Douglas Corrêa – Repórter da Agência Brasil",
+   "data_iso": "2026-12-23T15:41:00-03:00",
+   "editoria": "Direitos Humanos",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/natal-no-rj-plantao-judiciario-atendera-mulheres-vitimas-de-violencia",
+   "tags": [
+    "violência contra mulher",
+    "Violência Doméstica",
+    "Plantão Judiciário",
+    "Natal",
+    "Ano-Novo"
+   ]
+  },
+  {
+   "id": "lula-anuncia-rui-costa-no-ministerio-de-minas-e-energia",
+   "titulo": "Lula anuncia Rui Costa no Ministério de Minas e Energia",
+   "resumo": "O senador eleito Rui Costa será o próximo ministro de Minas e Energia (MME) do governo federal, a partir de janeiro de 2027. O anúncio foi oficializado nesta quarta-feira (23), após reunião do presidente Luiz Inácio Lula da Silva com Costa...",
+   "corpo_html": "<p><strong>O senador eleito Rui Costa será o próximo ministro de Minas e Energia (MME) do governo federal, a partir de janeiro de 2027. </strong></p>\n\n<p>O anúncio foi oficializado nesta quarta-feira (23), após reunião do presidente Luiz Inácio Lula da Silva com Costa e o atual ministro de Minas e Energia, Alexandre Silveira, ocorrida no Palácio da Alvorada.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/planalto-afirma-que-seguranca-para-a-posse-de-lula-esta-garantida\" target=\"_blank\" rel=\"noopener nofollow\">Planalto afirma que segurança para a posse de Lula está garantida.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-anuncia-equipe-economica-do-ministerio-da-fazenda\" target=\"_blank\" rel=\"noopener nofollow\">Trabuco anuncia equipe econômica do Ministério da Fazenda.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ministro-defende-frente-ampla-com-lealdade-lula-no-congresso\" target=\"_blank\" rel=\"noopener nofollow\">Ministro defende frente ampla com lealdade a Lula no Congresso.</a></li></ul>Filiado ao PT, Rui Costa foi eleito senador pelo estado na Bahia nas últimas eleições. Entre 2023 e meados de 2026, ele ocupou o cargo de ministro-chefe da Casa Civil no governo Lula.</p>\n\n<p>No encontro, segundo nota à imprensa divulgada pelo Planalto, o presidente agradeceu os quatro anos de trabalho de Silveira à frente do MME, \"enfatizou sua competência e a capacidade de negociar e resistir a pressões num setor muito estratégico para o país\".</p>\n\n<p>Segundo o comunicado, Silveira também entregou ao presidente um livro com o balanço de gestão e ressaltou a implementação dos programas Gás do Povo e Luz do Povo, além da reforma do setor elétrico.</p>\n\n<p>Rui Costa parabenizou Silveira pelas realizações dos últimos quatro anos e se comprometeu a seguir fortalecendo o setor energético no Brasil.</p>\n\nNomes confirmados\n\n<p>Com este anúncio, chegam a nove o número de ministros confirmados para o quarto governo Lula. No último fim de semana, o <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros\" target=\"_blank\" rel=\"noopener nofollow\">presidente confirmou</a> que os atuais ministros Esther Dweck (Gestão e Inovação em Serviços Públicos), Luiz Marinho (Trabalho e Emprego) e Margareth Menezes (Cultura) permanecerão nos cargos que ocupam. Já para o Ministério das Relações Exteriores, Lula indicou o embaixador Audo Araújo Faleiro, que substituirá o também embaixador Mauro Vieira.</p>\n\n<p>Na semana anterior, Lula já tinha confirmado a <a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/lula-anuncia-que-padilha-permanecera-frente-do-ministerio-da-saude\" target=\"_blank\" rel=\"noopener nofollow\">permanência no cargo do atual ministro da Saúde, Alexandre Padilha</a>, e anunciado o banqueiro Luiz Carlos Trabuco para comandar o Ministério da Fazenda.</p>\n\n<p>Além disso, o presidente já tinha anunciado o convite ao atual ministro do Desenvolvimento, Indústria, Comércio e Serviços (MDIC), Márcio Elias Rosa, para assumir o <a href=\"http://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-anuncia-marcio-fernando-elias-rosa-para-ministro-da-defesa\" target=\"_blank\" rel=\"noopener nofollow\">Ministério da Defesa</a>, e ao vice-presidente Geraldo Alckmin para comandar o novo <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/futuro-ministro-da-seguranca-alckmin-garante-firmeza-contra-o-crime\" target=\"_blank\" rel=\"noopener nofollow\">Ministério da Segurança Pública</a>.</p>\n\n<p>Embora o número total de ministérios do próximo governo ainda não esteja definido, o que foi anunciado até agora ainda representa uma parcela das indicações a serem preenchidas pelo presidente Lula. Segundo reportagens publicadas pela imprensa, a montagem da nova Esplanada prevê a ampliação do espaço de partidos de centro e centro-direita, incluindo legendas que apoiaram candidaturas adversárias na última eleição, em uma tentativa de fortalecer a base governista no Congresso Nacional.</p>\n\n<p>A estratégia busca garantir maior sustentação parlamentar em um cenário considerado mais desafiador a partir de 2027, especialmente no Senado, que terá uma composição mais inclinada à direita e maior presença da oposição bolsonarista.</p>",
+   "imagem": "dados/imagens/lula-anuncia-rui-costa-no-ministerio-de-minas-e-energia.jpeg",
+   "autor": "Pedro Rafael Vilela - Repórter da Agência Brasil",
+   "data_iso": "2026-12-23T15:36:00-03:00",
+   "editoria": "Política",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-rui-costa-no-ministerio-de-minas-e-energia",
+   "tags": [
+    "Lula",
+    "ministério de minas e energia",
+    "Rui Costa"
+   ]
+  },
+  {
+   "id": "lula-confirma-rui-costa-no-comando-do-ministerio-de-minas-e-energia",
+   "titulo": "Lula confirma Rui Costa no comando do Ministério de Minas e Energia",
+   "resumo": "O Palácio do Planalto anunciou nesta quarta-feira (23) que o senador eleito Rui Costa (PT-BA) assumirá o comando do Ministério de Minas e Energia no próximo mandato do presidente Luiz Inácio Lula da Silva (PT). Ele substituirá Alexandre...",
+   "corpo_html": "O Palácio do Planalto anunciou nesta quarta-feira (23) que o senador eleito Rui Costa (PT-BA) assumirá o comando do Ministério de Minas e Energia no próximo mandato do presidente Luiz Inácio Lula da Silva (PT). Ele substituirá Alexandre Silveira, atual titular da pasta, que deve ser realocado para outro ministério na próxima gestão. A escolha […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/23/lula-confirma-rui-costa-no-comando-do-ministerio-de-minas-e-energia/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-23T18:35:42+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/23/lula-confirma-rui-costa-no-comando-do-ministerio-de-minas-e-energia/",
+   "tags": [
+    "14 graus",
+    "1461 Trabzon FK",
+    "36 graus",
+    "AEK Atenas",
+    "Al-Ahli Saudi",
+    "Al-Nassr"
+   ]
+  },
+  {
+   "id": "pf-indicia-paulo-guedes-por-suspeita-de-fraude-com-criptomoedas",
+   "titulo": "PF indicia Paulo Guedes por suspeita de fraude com criptomoedas",
+   "resumo": "A Polícia Federal (PF) indiciou nesta quarta-feira (23) o ex-ministro da Economia Paulo Guedes por oferta irregular de valores mobiliários. O economista é alvo da Operação Iznop, que investiga uma organização criminosa suspeita de cometer...",
+   "corpo_html": "<p>A Polícia Federal (PF) indiciou nesta quarta-feira (23) o ex-ministro da Economia Paulo Guedes por oferta irregular de valores mobiliários.</p>\n\n<p><strong>O economista é alvo da Operação Iznop, que investiga uma organização criminosa suspeita de cometer crimes contra o Sistema Financeiro Nacional</strong>. Esse grupo estaria captando de forma fraudulenta recursos de investidores em criptomoedas.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/pf-faz-operacao-em-enderecos-ligados-flavio-bolsonaro-e-willer-tomaz\" target=\"_blank\" rel=\"noopener nofollow\">PF faz operação em endereços ligados a Flávio Bolsonaro e Willer Tomaz.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-arquiva-inquerito-sobre-interferencia-de-bolsonaro-na-pf\" target=\"_blank\" rel=\"noopener nofollow\">Moraes arquiva inquérito sobre interferência de Bolsonaro na PF.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/operacao-da-pf-e-do-mprj-mira-nucleo-financeiro-de-milicia-no-rio\" target=\"_blank\" rel=\"noopener nofollow\">Operação da PF e do MPRJ mira núcleo financeiro de milícia no Rio.</a></li></ul>Guedes foi indiciado junto com outras 14 pessoas. A duas também foi atribuído o crime de lavagem transnacional de capitais, mas a Polícia Federal não confirmou se o ex-ministro é uma delas.</p>\n\n<p>Segundo a PF, as investigações apontam que o grupo teria estruturado uma ampla rede empresarial e comercial para oferecer ao público produtos de investimento vinculados ao mercado de criptoativos que possuíam características de títulos negociáveis, mas eram ofertados sem autorização da Comissão de Valores Mobiliários (CVM).</p>\n\n<p><strong>Os produtos financeiros ofertados prometiam rentabilidades mensais elevadas e constantes, em patamares muito superiores às aplicações de renda fixa</strong>. Não havia registro de períodos de rentabilidade negativa ou de perdas para os investidores.</p>\n\n<p>A organização, segundo as investigações da PF, utilizava plataforma própria, escritórios credenciados, gestores, assessores, ações de marketing, eventos e outros mecanismos de aproximação e construção de confiança junto aos clientes e a outros potenciais investidores.</p>\n\nEx-ministro da Economia\n\n<p>Durante seu período como ministro da Economia, no governo de Jair Bolsonaro, entre 2019 e 2022, Paulo Guedes tinha contrato de consultoria com uma empresa investigada na Operação Iznop. Essa empresa atua no ramo de criptoativos e investimentos digitais, com funcionamento concentrado no Paraná e em São Paulo.</p>\n\n<p><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/operacao-da-pf-investiga-organizacao-por-fraudes-com-criptomoedas\" target=\"_blank\" rel=\"noopener nofollow\">As investigações da PF já haviam cumprido dezenas de mandados de busca e apreensão no início de dezembro</a>. Na ocasião, houve pedido da PF à Justiça e ao Ministério Público para tornar Paulo Guedes alvo de busca e apreensão, mas o pedido foi negado.</p>\n\n<p>A PF ainda vai instaurar outros 12 inquéritos autônomos para aprofundar as investigações sobre os núcleos da organização criminosa e a eventual prática de outros crimes.</p>\n\nOutro lado\n\n<p><strong>Em nota, a defesa de Paulo Guedes negou qualquer irregularidade de seu cliente</strong>. Segundo seus advogados, o contrato da empresa do ex-ministro, a PG&amp;A, é “absolutamente regular”. A nota ainda afirma que a Polícia Federal confunde uma relação comercial comum de consultoria prestada por Guedes com suposta prática de crimes.</p>\n\n<p>“[O relatório] não individualiza atos de oferta irregular de valores mobiliários praticados por Paulo Guedes, tampouco demonstra sua ciência acerca da alegada irregularidade. E o motivo é simples: não há tais elementos no inquérito, porque Paulo Guedes não fez oferta de qualquer ativo nem participou de qualquer irregularidade.”</p>",
+   "imagem": "dados/imagens/pf-indicia-paulo-guedes-por-suspeita-de-fraude-com-criptomoedas.jpg",
+   "autor": "Marcelo Brandão - repórter da Agência Brasil",
+   "data_iso": "2026-12-23T15:34:00-03:00",
+   "editoria": "Justiça",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pf-indicia-paulo-guedes-por-suspeita-de-fraude-com-criptomoedas",
+   "tags": [
+    "Paulo Guedes",
+    "criptoativos",
+    "Polícia Federal",
+    "Operação Iznop"
+   ]
+  },
+  {
+   "id": "trabuco-anuncia-equipe-economica-do-ministerio-da-fazenda",
+   "titulo": "Trabuco anuncia equipe econômica do Ministério da Fazenda",
+   "resumo": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, anunciou nesta quarta-feira (23) os nomes que vão integrar a equipe econômica do quarto mandato do presidente Luiz Inácio Lula da Silva. A composição reúne profissionais com experiência no...",
+   "corpo_html": "<p>O futuro ministro da Fazenda, Luiz Carlos Trabuco, anunciou nesta quarta-feira (23) os nomes que vão integrar a equipe econômica do quarto mandato do presidente Luiz Inácio Lula da Silva.</p>\n\n<p>A composição reúne profissionais com experiência no setor público, no mercado financeiro e na pesquisa acadêmica, além de diferentes perspectivas sobre a política fiscal e o papel do Estado na economia<strong>.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fazenda-trabuco-mantera-chefes-da-receita-federal-e-da-pgfn\" target=\"_blank\" rel=\"noopener nofollow\">Fazenda: Trabuco manterá chefes da Receita Federal e da PGFN.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-defende-ajustes-continuos-e-preve-divida-mais-barata\" target=\"_blank\" rel=\"noopener nofollow\">Trabuco defende ajustes contínuos e prevê dívida mais barata.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/durigan-dividira-com-trabuco-decisoes-sobre-nova-pec-fiscal\" target=\"_blank\" rel=\"noopener nofollow\">Durigan dividirá com Trabuco decisões sobre nova PEC fiscal.</a></li></ul>O anúncio ocorreu após reunião entre Trabuco e Lula no Palácio da Alvorada, em Brasília.<strong> Entre os principais escolhidos estão George Santoro, para a Secretaria Executiva; Felipe Salto, para o Tesouro Nacional; Samuel Pessôa, para a Secretaria de Política Econômica; e Laura Carvalho, para a Secretaria de Reformas Econômicas.</strong></p>\n\n<p>A equipe também terá Rodrigo Toneto na chefia de gabinete e Bráulio Borges como secretário-adjunto de Política Econômica.</p>\n\nQuem são os escolhidos\n\n<p>• George Santoro: atual ministro dos Transportes, assumirá a Secretaria Executiva, segundo cargo na hierarquia da Fazenda. Foi secretário da Fazenda de Alagoas e atuou na administração tributária do Rio de Janeiro.</p>\n\n<p>• Felipe Salto: comandará o Tesouro Nacional. Economista, foi diretor-executivo da Instituição Fiscal Independente (IFI), vinculada ao Senado, e secretário da Fazenda e Planejamento de São Paulo.</p>\n\n<p>• Samuel Pessôa: ficará à frente da Secretaria de Política Econômica. Pesquisador do Instituto Brasileiro de Economia da Fundação Getulio Vargas (FGV Ibre) e do BTG Pactual, é conhecido por defender mudanças estruturais nas contas públicas, mas com preservação de políticas sociais.</p>\n\n<p>• Laura Carvalho: professora da Universidade de São Paulo (USP), assumirá a Secretaria de Reformas Econômicas. Defende o investimento público e a distribuição de renda como instrumentos de crescimento econômico.</p>\n\n<p>• Rodrigo Toneto: atual subsecretário de Política Fiscal da Fazenda, será chefe de gabinete do futuro ministro.</p>\n\n<p>• Bráulio Borges: integrará a Secretaria de Política Econômica como secretário-adjunto.</p>\n\nContinuidade na Fazenda\n\n<p>Trabuco também confirmou a permanência de integrantes da atual gestão em áreas estratégicas do ministério.</p>\n\n<p>Robinson Barreirinhas continuará à frente da Receita Federal, enquanto Anelize Almeida permanecerá no comando da Procuradoria-Geral da Fazenda Nacional (PGFN).</p>\n\n<p>Daniele Corrêa Cardoso seguirá responsável pela área de Prêmios e Apostas, e Cristiana Reis continuará à frente da Secretaria Extraordinária do Mercado de Carbono. Essas duas áreas poderão passar por mudanças na estrutura administrativa.</p>\n\n<p>A manutenção de Barreirinhas e Anelize ocorre durante a implementação da reforma tributária sobre o consumo, que exigirá adaptações na arrecadação e na administração dos tributos federais.</p>\n\nDiferentes visões econômicas\n\n<p>A equipe combina economistas com posições distintas sobre a condução da política fiscal e a participação do Estado na economia.</p>\n\n<p>Salto e Pessôa defendem medidas de ajuste das contas públicas e mudanças nas regras de crescimento das despesas. Para eles, o controle do endividamento é importante para criar condições para a redução dos juros e a retomada do crescimento sustentável.</p>\n\n<p>Laura Carvalho, por sua vez, tem trajetória acadêmica associada à defesa do investimento público e de políticas de distribuição de renda. A economista critica estratégias de ajuste concentradas em cortes de gastos sociais e investimentos.</p>\n\n<p>A escolha dos nomes indica a tentativa de reunir diferentes perspectivas na formulação da política econômica. A atuação conjunta das secretarias será importante para definir prioridades e propostas do novo comando da Fazenda.</p>\n\nDesafios para 2027\n\n<p>A equipe assumirá em um <strong>cenário de desaceleração econômica, inflação resistente e pressão sobre as contas públicas.</strong> Entre as principais questões que estarão na agenda do ministério estão:</p>\n\n<p>• Crescimento econômico: encontrar medidas para estimular a atividade e a produtividade;</p>\n\n<p>• Dívida pública: conter o avanço do endividamento e preservar a capacidade de financiamento do governo;</p>\n\n<p>• Política fiscal: conciliar o controle das despesas com os investimentos e programas sociais;</p>\n\n<p>• Juros e inflação: contribuir para a criação de condições econômicas que permitam a redução sustentável da taxa básica de juros;</p>\n\n<p>• Reforma tributária: conduzir a implementação das mudanças no sistema de arrecadação.</p>\n\n<p>Trabuco terá de articular as propostas da equipe com as prioridades do governo Lula e negociar medidas com o Congresso Nacional. O desafio será conciliar equilíbrio fiscal, crescimento econômico e manutenção das políticas públicas.</p>",
+   "imagem": "dados/imagens/trabuco-anuncia-equipe-economica-do-ministerio-da-fazenda.jpg",
+   "autor": "Wellton Máximo – Repórter da Agência Brasil",
+   "data_iso": "2026-12-23T15:22:00-03:00",
+   "editoria": "Economia",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-anuncia-equipe-economica-do-ministerio-da-fazenda",
+   "tags": [
+    "ministro da Fazenda",
+    "Luiz Carlos Trabuco",
+    "equipe econômica",
+    "presidente Luiz Inácio Lula da Silva",
+    "dívida pública"
+   ]
+  },
+  {
+   "id": "suspeito-de-planejar-ataques-em-brasilia-e-preso-com-fuzil-e-explosivo",
+   "titulo": "Suspeito de planejar ataques em Brasília é preso com fuzil e explosivo",
+   "resumo": "Um integrante do grupo investigado por planejar ataques violentos contra autoridades e prédios públicos em Brasília (DF) foi detido em flagrante, em Diadema, na Grande São Paulo, nesta quarta-feira (23). Segundo a Polícia Civil do Distrito...",
+   "corpo_html": "<p><strong>Um integrante do grupo investigado por planejar ataques violentos contra autoridades e prédios públicos em Brasília (DF) foi detido em flagrante, em Diadema, na Grande São Paulo, nesta quarta-feira (23).</strong></p>\n\n<p>Segundo a Polícia Civil do Distrito Federal (PCDF), com o homem - cujo nome não foi divulgado - foram encontrados um fuzil e artefatos explosivos que poderiam ser empregados em eventual atentado político no dia da posse presidencial.</p>\n\n<blockquote>\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/operacao-busca-15-suspeitos-de-planejar-ataques-em-brasilia\" target=\"_blank\" rel=\"noopener nofollow\">Operação busca 15 suspeitos de planejar ataques em Brasília.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/planalto-afirma-que-seguranca-para-a-posse-de-lula-esta-garantida\" target=\"_blank\" rel=\"noopener nofollow\">Planalto afirma que segurança para a posse de Lula está garantida.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-rodoviaria-federal-inicia-operacao-natal-nesta-quinta-feira\" target=\"_blank\" rel=\"noopener nofollow\">Polícia Rodoviária Federal inicia Operação Natal nesta quinta-feira.</a></li></ul>“Eram explosivos com potencial danoso gigantesco”, afirmou o coordenador de Inteligência da Polícia Civil, Maurílio Coelho.</p>\n</blockquote>\n\n<p>De acordo com o delegado, o material recolhido ainda vai ser periciado, mas análise preliminar já indicou que um dos artefatos apreendidos, montado com pregos e parafusos, podia causar estragos e ferir pessoas em um raio de ao menos 5 metros.</p>\n\n<p><strong>Os grupos de troca de mensagens se organizavam de forma sofisticada, com intenção de cometer atos extremistas no Distrito Federal. O homem detido se apresentava como instrutor de tiro, embora não seja cadastrado na Polícia Federal (PF), informou o delegado.</strong></p>\n\n<p>A Justiça Federal autorizou buscas e apreensões em endereços ligados a mais14 indivíduos, apontados como lideranças de grupos investigados na <strong>Operação Anti Impetum</strong>. Um dos alvos da primeira fase da operação foi expulso da corporação policial ainda no curso de formação.</p>\n\n<p>“Neste momento, não queremos falar muito sobre o ex-policial, por conta de um aspecto que vai ser muito importante para o futuro das investigações”, disse o delegado. Com as provas recolhidas hoje, a polícia vai aprofundar a apuração sobre os grupos que reuniam “centenas de pessoas\", incluindo um <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-10/homem-e-preso-ao-tentar-inavadir-sede-do-stf-em-brasilia\" target=\"_blank\" rel=\"noopener nofollow\">homem detido em outubro deste ano</a> ao tentar pular a grade do Supremo Tribunal Federal (STF).</p>\n\n<p>“Não dá para todos serem alvo da investigação inicial, porque alguns são espectadores. Há organizadores nos grupos de mensagem, administradores e os que compartilham dados concretos ali”, explicou Coelho.</p>\n\n<p><strong>As diligências foram cumpridas em oito estados: SP, GO, MG, PR, PE, MT, RJ e SC. Embora nenhum dos investigados seja morador do Distrito Federal - onde não foram cumpridos mandados judiciais - a coordenação coube à PCDF, porque eles planejavam atentados na capital federal.</strong></p>\n\n<p>A operação contou com o apoio das policias civis dos estados, além da Polícia Federal, da Agência Brasileira de Inteligência (Abin) e do Ministério da Justiça e Segurança Pública.</p>\n\n<p><strong>Os agentes apreenderam, em Abreu e Lima (PE), uma arma de fogo de fabricação caseira, calibre 22. Com o investigado também foi encontrado material que serviria para a fabricação de armas artesanais</strong>.</p>\n\n<p><strong>Até a publicação desta reportagem, as autoridades avaliavam se decretavam a prisão em flagrante do homem, o que depende da perícia sobre o potencial lesivo da arma.</strong></p>\n\n<p>Em outro estado, por determinação judicial, a polícia apreende armas com registro regular de colecionador, atirador desportivo e caçador (CAC). Celulares e outros dispositivos eletrônicos  recolhidos vão passar por extração de dados para o aprofundamento do inquérito.</p>\n\nPosse presidencial\n\n<p><strong>Embora a operação ocorra a poucos dias da posse presidencial, marcada para 5 de janeiro de 2027, a polícia informa que até o momento não há elementos concretos que confirmem o planejamento de ataque específico na data da cerimônia de posse do presidente eleito.</strong></p>\n\n<p>“Nos elementos que subsidiaram a operação não há indicação clara de que os atos estavam sendo preparados para a data da posse presidencial”, afirmou o diretor do Departamento de Inteligência, Tecnologia e Gestão da Informação da PCDF, Kleber Júnior.</p>\n\n<p><strong>Inicialmente, os investigados vão responder por associação criminosa, porte de explosivo (no caso do preso em São Paulo) e, em alguns casos, por racismo. O processo tramita na Justiça Federal, após o Tribunal de Justiça do Distrito Federal declinar da competência.</strong></p>",
+   "imagem": "dados/imagens/suspeito-de-planejar-ataques-em-brasilia-e-preso-com-fuzil-e-explosivo.jpg",
    "autor": "Alex Rodrigues - Repórter da Agência Brasil",
    "data_iso": "2026-12-23T15:10:00-03:00",
    "editoria": "Geral",
    "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/operacao-contra-ataques-em-brasilia-prende-suspeito-com-bombas-em-sp",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/suspeito-de-planejar-ataques-em-brasilia-e-preso-com-fuzil-e-explosivo",
    "tags": [
     "Operação Anti Impetum",
     "PCDF",
@@ -100,26 +698,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "congresso-promulga-decreto-que-dificulta-aborto-legal-para-meninas-vitimas-de-estupro",
-   "titulo": "Congresso promulga decreto que dificulta aborto legal para meninas vítimas de estupro",
-   "resumo": "O Congresso Nacional promulgou, nesta quarta-feira (23), o decreto legislativo que dificulta o acesso ao aborto legal para crianças e adolescentes vítimas de violência sexual. O texto suspende a Resolução 258/2024 do Conselho Nacional dos...",
-   "corpo_html": "O Congresso Nacional promulgou, nesta quarta-feira (23), o decreto legislativo que dificulta o acesso ao aborto legal para crianças e adolescentes vítimas de violência sexual. O texto suspende a Resolução 258/2024 do Conselho Nacional dos Direitos da Criança e do Adolescente (Conanda), que orientava o atendimento humanizado dessas meninas. Por se tratar de decreto legislativo, […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/23/congresso-promulga-decreto-que-dificulta-aborto-legal-para-meninas-vitimas-de-estupro/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-23T15:57:24+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/23/congresso-promulga-decreto-que-dificulta-aborto-legal-para-meninas-vitimas-de-estupro/",
-   "tags": [
-    "Direitos",
-    "aborto em adolescentes",
-    "aborto em meninas",
-    "aborto legal",
-    "aborto legal no Brasil",
-    "aborto legal para meninas"
-   ]
-  },
-  {
    "id": "planalto-afirma-que-seguranca-para-a-posse-de-lula-esta-garantida",
    "titulo": "Planalto afirma que segurança para a posse de Lula está garantida",
    "resumo": "O Palácio do Planalto afirmou que as forças de segurança estão preparadas para assegurar a proteção da população, das autoridades e das delegações nacionais e internacionais que estarão em Brasília nos próximos dias para a posse do...",
@@ -155,26 +733,6 @@ window.GM_DADOS = {
     "São Paulo",
     "mortos",
     "resgate"
-   ]
-  },
-  {
-   "id": "dez-dias-apos-chegada-de-oleo-praias-atingidas-no-litoral-nordestino-ja-estao-quase-100-li",
-   "titulo": "Dez dias após chegada de óleo, praias atingidas no litoral nordestino já estão quase 100% limpas; investigação segue aberta",
-   "resumo": "Os moradores do litoral da região Nordeste do Brasil viram ressurgir, desde o último dia 13, manchas de óleo nas praias, especialmente da Paraíba, Pernambuco e Rio Grande do Norte. O óleo trouxe lembranças ruins de um trauma recente,...",
-   "corpo_html": "Os moradores do litoral da região Nordeste do Brasil viram ressurgir, desde o último dia 13, manchas de óleo nas praias, especialmente da Paraíba, Pernambuco e Rio Grande do Norte. O óleo trouxe lembranças ruins de um trauma recente, especialmente para aquelas e aqueles que vivem do turismo e da pesca artesanal. Foram atingidas pelo […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/23/dez-dias-apos-chegada-de-oleo-praias-atingidas-no-litoral-nordestino-ja-estao-quase-100-limpas-investigacao-segue-aberta/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-23T15:28:37+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/23/dez-dias-apos-chegada-de-oleo-praias-atingidas-no-litoral-nordestino-ja-estao-quase-100-limpas-investigacao-segue-aberta/",
-   "tags": [
-    "Socioambiental",
-    "manchas de óleo",
-    "óleo nas praias",
-    "paraíba",
-    "pernambuco",
-    "praias"
    ]
   },
   {
@@ -249,66 +807,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "na-justica-estado-de-pernambuco-nega-responsabilidade-pela-fachada-de-predio-do-cinema-sao",
-   "titulo": "Na Justiça, Estado de Pernambuco nega responsabilidade pela fachada de prédio do Cinema São Luiz",
-   "resumo": "A entrada do Cinema São Luiz e seu emblemático letreiro vermelho são um dos elementos mais cativantes da paisagem da Rua da Aurora, no bairro da Boa Vista, de forte presença no imaginário local e ganhando importantes projeções nacionais e...",
-   "corpo_html": "A entrada do Cinema São Luiz e seu emblemático letreiro vermelho são um dos elementos mais cativantes da paisagem da Rua da Aurora, no bairro da Boa Vista, de forte presença no imaginário local e ganhando importantes projeções nacionais e internacionais nos últimos anos. Mas basta um olhar ligeiramente mais acima para localizar um contraste […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/23/na-justica-estado-de-pernambuco-nega-responsabilidade-pela-fachada-de-predio-do-cinema-sao-luiz/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Rostand Tiago",
-   "data_iso": "2026-12-23T14:22:40+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/23/na-justica-estado-de-pernambuco-nega-responsabilidade-pela-fachada-de-predio-do-cinema-sao-luiz/",
-   "tags": [
-    "Cultura",
-    "cinema são luiz",
-    "condomínio do Duarte Coelho",
-    "condomínio inadimplente",
-    "conservação do imóvel",
-    "conservação do patrimônio"
-   ]
-  },
-  {
-   "id": "rosario-do-sul-rs-perde-emenda-de-r-398-mil-destinada-a-catadores-e-caso-e-denunciado-ao-m",
-   "titulo": "Rosário do Sul (RS) perde emenda de R$ 398 mil destinada a catadores e caso é denunciado ao MP",
-   "resumo": "Rosário do Sul (RS) deixou de receber uma emenda parlamentar de R$ 398 mil destinada à construção de um galpão de triagem para catadores de materiais recicláveis. O caso foi denunciado ao Ministério Público e ao Ministério do Meio Ambiente...",
-   "corpo_html": "Rosário do Sul (RS) deixou de receber uma emenda parlamentar de R$ 398 mil destinada à construção de um galpão de triagem para catadores de materiais recicláveis. O caso foi denunciado ao Ministério Público e ao Ministério do Meio Ambiente e Mudança do Clima pelo Grupo de Amigos da Associação de Catadores do município, que […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/23/rosario-do-sul-rs-perde-emenda-de-r-398-mil-destinada-a-catadores-e-caso-e-denunciado-ao-mp/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-23T14:07:38+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/23/rosario-do-sul-rs-perde-emenda-de-r-398-mil-destinada-a-catadores-e-caso-e-denunciado-ao-mp/",
-   "tags": [
-    "Cidades",
-    "Associação de Catadores",
-    "auxílio financeiro",
-    "caminhão municipal",
-    "catadores de recicláveis",
-    "Coleta Seletiva"
-   ]
-  },
-  {
-   "id": "russia-e-ucrania-intensificam-ataques-as-vesperas-da-tregua-de-natal-e-ano-novo",
-   "titulo": "Rússia e Ucrânia intensificam ataques às vésperas da trégua de Natal e Ano Novo",
-   "resumo": "A Rússia e a Ucrânia intensificaram os ataques mútuos nesta quarta-feira (23), poucas horas antes do início de uma trégua temporária de Natal e Ano Novo. Enquanto forças russas lançaram mísseis e drones contra Kiev e outras cidades...",
-   "corpo_html": "A Rússia e a Ucrânia intensificaram os ataques mútuos nesta quarta-feira (23), poucas horas antes do início de uma trégua temporária de Natal e Ano Novo. Enquanto forças russas lançaram mísseis e drones contra Kiev e outras cidades ucranianas, autoridades de Moscou afirmaram ter interceptado centenas de drones ucranianos em diferentes regiões do país, incluindo […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/23/russia-e-ucrania-intensificam-ataques-as-vesperas-da-tregua-de-natal-e-ano-novo/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Serguei Monin",
-   "data_iso": "2026-12-23T14:03:32+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/23/russia-e-ucrania-intensificam-ataques-as-vesperas-da-tregua-de-natal-e-ano-novo/",
-   "tags": [
-    "Internacional",
-    "acordos de trégua",
-    "armas de precisão",
-    "ataques",
-    "ataques a cidades",
-    "Ataques a Infraestrutura"
-   ]
-  },
-  {
    "id": "bombeiros-confirmam-morte-em-imovel-que-desabou-na-grande-sp",
    "titulo": "Bombeiros confirmam morte em imóvel que desabou na Grande SP",
    "resumo": "O Corpo de Bombeiros localizou o corpo de uma mulher no imóvel de três andares que desabou em Franco da Rocha, na Grande São Paulo, na madrugada desta quarta-feira (23). Os bombeiros continuam buscando mais duas pessoas que estão...",
@@ -324,26 +822,6 @@ window.GM_DADOS = {
     "desabamento",
     "São Paulo",
     "morte"
-   ]
-  },
-  {
-   "id": "ipca-15-sobe-067-em-dezembro-e-fecha-2026-em-508-acima-do-teto-da-meta",
-   "titulo": "IPCA-15 sobe 0,67% em dezembro e fecha 2026 em 5,08%, acima do teto da meta",
-   "resumo": "O Índice Nacional de Preços ao Consumidor Amplo-15 (IPCA-15), considerado a prévia da inflação oficial do país, subiu 0,67% em dezembro e encerrou 2026 com alta acumulada de 5,08%. Os dados foram divulgados nesta quarta-feira (23) pelo...",
-   "corpo_html": "O Índice Nacional de Preços ao Consumidor Amplo-15 (IPCA-15), considerado a prévia da inflação oficial do país, subiu 0,67% em dezembro e encerrou 2026 com alta acumulada de 5,08%. Os dados foram divulgados nesta quarta-feira (23) pelo Instituto Brasileiro de Geografia e Estatística (IBGE). O resultado mensal acelerou 0,45 ponto percentual em relação a novembro, […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/23/ipca-15-sobe-067-em-dezembro-e-fecha-2026-em-508-acima-do-teto-da-meta/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-23T13:47:21+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/23/ipca-15-sobe-067-em-dezembro-e-fecha-2026-em-508-acima-do-teto-da-meta/",
-   "tags": [
-    "Economia",
-    "água e esgoto",
-    "alimentos",
-    "alimentos fora de casa",
-    "alimentos no domicílio",
-    "aumento de preços"
    ]
   },
   {
@@ -364,26 +842,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "policia-civil-do-df-mira-rede-suspeita-de-planejar-ataques-em-brasilia-as-vesperas-da-poss",
-   "titulo": "Polícia Civil do DF mira rede suspeita de planejar ataques em Brasília às vésperas da posse de Lula",
-   "resumo": "A Polícia Civil do Distrito Federal (PCDF) deflagrou, nesta quarta-feira (23), uma operação contra uma rede suspeita de planejar ações violentas em Brasília (DF) em período próximo à posse do presidente Luiz Inácio Lula da Silva (PT),...",
-   "corpo_html": "A Polícia Civil do Distrito Federal (PCDF) deflagrou, nesta quarta-feira (23), uma operação contra uma rede suspeita de planejar ações violentas em Brasília (DF) em período próximo à posse do presidente Luiz Inácio Lula da Silva (PT), marcada para 5 de janeiro. Segundo a governadora do DF, Celina Leão (PP), duas pessoas foram presas. Batizada […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/23/policia-civil-do-df-mira-rede-suspeita-de-planejar-ataques-em-brasilia-as-vesperas-da-posse-de-lula/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-23T13:39:51+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/23/policia-civil-do-df-mira-rede-suspeita-de-planejar-ataques-em-brasilia-as-vesperas-da-posse-de-lula/",
-   "tags": [
-    "Cidades",
-    "abin",
-    "aeroporto de 2022",
-    "Aeroporto de Brasília",
-    "Aquisição de armas",
-    "artefato explosivo"
-   ]
-  },
-  {
    "id": "ibge-previa-da-inflacao-sobe-067-em-dezembro",
    "titulo": "Prévia da inflação acelera em dezembro e faz ano fechar em 5,08%",
    "resumo": "A prévia da inflação oficial em dezembro ficou em 0,67%, o que representa aceleração em relação ao mês anterior, quando marcou 0,22%. O resultado levou o Índice Nacional de Preços ao Consumidor Amplo 15 (IPCA-15) a fechar o ano em 5,08%....",
@@ -399,26 +857,6 @@ window.GM_DADOS = {
     "aceleração",
     "Inflação Oficial",
     "Dezembro"
-   ]
-  },
-  {
-   "id": "assassinato-de-vanessa-gomes-mulher-trans-mobiliza-coletivos-por-justica-em-lajeado-rs",
-   "titulo": "Assassinato de Vanessa Gomes, mulher trans, mobiliza coletivos por justiça em Lajeado (RS)",
-   "resumo": "Lajeado está discutindo o caso de Vanessa Gomes, o assassinato de uma mulher trans de 25 anos. Nos meios de comunicação da cidade, a repercussão continua, assim como as críticas à cobertura do crime: por que foi divulgado o nome morto de...",
-   "corpo_html": "Lajeado está discutindo o caso de Vanessa Gomes, o assassinato de uma mulher trans de 25 anos. Nos meios de comunicação da cidade, a repercussão continua, assim como as críticas à cobertura do crime: por que foi divulgado o nome morto de Vanessa, desrespeitando a identidade de gênero da vítima? Ela morreu no Hospital Bruno […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/23/assassinato-de-vanessa-gomes-mulher-trans-mobiliza-coletivos-por-justica-em-lajeado-rs/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Eugênio Bortolon",
-   "data_iso": "2026-12-23T13:23:43+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/23/assassinato-de-vanessa-gomes-mulher-trans-mobiliza-coletivos-por-justica-em-lajeado-rs/",
-   "tags": [
-    "Geral",
-    "assassinato de Vanessa",
-    "assassinato em Lajeado",
-    "assassinato no Rio Grande do Sul",
-    "Assassinato Vanessa Gomes",
-    "Brasil e violência trans"
    ]
   },
   {
@@ -442,26 +880,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "casa-de-tres-andares-desaba-em-franco-da-rocha-na-grande-sao-paulo",
-   "titulo": "Casa de três andares desaba em Franco da Rocha, na Grande São Paulo",
-   "resumo": "Uma casa de três andares desabou na madrugada desta quarta-feira (23) no município de Franco da Rocha, na Grande São Paulo, devido a chuvas que atingiram a região. Uma adolescente de 17 anos foi resgatada com vida, até o momento. Ela foi...",
-   "corpo_html": "Uma casa de três andares desabou na madrugada desta quarta-feira (23) no município de Franco da Rocha, na Grande São Paulo, devido a chuvas que atingiram a região. Uma adolescente de 17 anos foi resgatada com vida, até o momento. Ela foi socorrida pelo Serviço de Atendimento Móvel de Urgência (Samu) e encaminhada ao Pronto-Socorro […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/23/casa-de-tres-andares-desaba-em-franco-da-rocha-na-grande-sao-paulo/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Vitor Abdala",
-   "data_iso": "2026-12-23T12:57:23+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/23/casa-de-tres-andares-desaba-em-franco-da-rocha-na-grande-sao-paulo/",
-   "tags": [
-    "Crise Climática",
-    "acidente em Franco da Rocha",
-    "alagamentos na região",
-    "bombeiros",
-    "busca por vítimas",
-    "chuva em Franco da Rocha"
-   ]
-  },
-  {
    "id": "operacao-busca-15-suspeitos-de-planejar-ataques-em-brasilia",
    "titulo": "Operação busca 15 suspeitos de planejar ataques em Brasília",
    "resumo": "A Polícia Civil do Distrito Federal faz nesta quarta-feira (23) uma operação contra 15 suspeitos de se mobilizar e planejar ataques em período próximo à posse do presidente Luiz Inácio Lula da Silva, em janeiro de 2027. Os mandados da...",
@@ -476,26 +894,6 @@ window.GM_DADOS = {
     "Operação Anti Impetum",
     "ataques",
     "posse presidencial"
-   ]
-  },
-  {
-   "id": "escolha-de-trabuco-para-a-fazenda-e-otima-ou-boa-para-34-e-ruim-ou-pessima-para-19-diz-dat",
-   "titulo": "Escolha de Trabuco para a Fazenda é ótima ou boa para 34% e ruim ou péssima para 19%, diz Datafolha",
-   "resumo": "A escolha do banqueiro Luiz Carlos Trabuco para comandar o Ministério da Fazenda no quarto mandato do presidente Luiz Inácio Lula da Silva (PT) é considerada ótima ou boa por 34% dos brasileiros, segundo pesquisa Datafolha divulgada nesta...",
-   "corpo_html": "A escolha do banqueiro Luiz Carlos Trabuco para comandar o Ministério da Fazenda no quarto mandato do presidente Luiz Inácio Lula da Silva (PT) é considerada ótima ou boa por 34% dos brasileiros, segundo pesquisa Datafolha divulgada nesta quarta-feira (23). Para 32%, a indicação é regular, e 19% a classificam como ruim ou péssima. Outros […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/23/escolha-de-trabuco-para-a-fazenda-e-otima-ou-boa-para-34-e-ruim-ou-pessima-para-19-diz-datafolha/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-23T12:24:13+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/23/escolha-de-trabuco-para-a-fazenda-e-otima-ou-boa-para-34-e-ruim-ou-pessima-para-19-diz-datafolha/",
-   "tags": [
-    "ajuste fiscal",
-    "apoio eleitoral",
-    "avaliação da população",
-    "bolsa de valores",
-    "bolsonaristas",
-    "brasil de fato"
    ]
   },
   {
@@ -744,23 +1142,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "celina-envia-camara-projeto-para-executar-reestruturacao-do-brb",
-   "titulo": "Celina envia à Câmara projeto para executar reestruturação do BRB",
-   "resumo": "A governadora do Distrito Federal, Celina Leão, encaminhou à Câmara Legislativa do Distrito Federal (CLDF) um projeto de lei que estabelece mecanismos para executar o acordo firmado entre o Governo do DF e a União para enfrentar a crise...",
-   "corpo_html": "<p><strong>A governadora do Distrito Federal, Celina Leão, encaminhou à Câmara Legislativa do Distrito Federal (CLDF) um projeto de lei que estabelece mecanismos para executar o acordo firmado entre o Governo do DF e a União para enfrentar a crise financeira do Banco de Brasília (BRB). </strong>A proposta foi enviada em regime de urgência e deve ser votada pelos deputados distritais nesta quarta-feira (23).</p>\n\n<p>O acordo foi <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-homologa-acordo-para-salvar-o-brb-e-manter-banco-publico\" target=\"_blank\" rel=\"noopener nofollow\">homologado pelo ministro Luiz Fux</a>, do Supremo Tribunal Federal (STF), em 18 de dezembro. Entre as medidas previstas, está a criação de uma empresa pública não financeira, que ficará responsável por administrar e quitar obrigações atualmente mantidas pelo BRB, principalmente depósitos judiciais, depósitos administrativos e precatórios.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-abre-consulta-lote-da-malha-fina-do-imposto-de-renda\" target=\"_blank\" rel=\"noopener nofollow\">Receita abre consulta a lote da malha fina do Imposto de renda.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/sumula-do-stf-vai-barrar-pautas-bomba-em-todas-esferas\" target=\"_blank\" rel=\"noopener nofollow\">Súmula do STF vai barrar pautas-bomba em todas as esferas.</a></li></ul><strong>Na prática, a operação pretende retirar parte dessas obrigações e os ativos problemáticos relacionados ao Banco Master do balanço do BRB, criando uma estrutura separada para administrar os recursos e realizar os pagamentos.</strong></p>\n\nComo funcionará nova estatal\n\n<p>A empresa pública receberá dois grupos de ativos e obrigações:</p>\n\n<ul>\n\t<li>Obrigações do BRB: depósitos judiciais e administrativos, precatórios, requisições de pequeno valor (RPVs) e fianças vinculadas a contratos com tribunais.</li>\n\t<li>Ativos do Banco Master: carteiras e outros ativos originados de operações com o conglomerado Master, que serão transferidos pelo valor contábil bruto, sem desconto das provisões para possíveis perdas.</li>\n</ul>\n\n<p>A nova companhia poderá cobrar, renegociar, administrar e vender os ativos recebidos, inclusive em negociações com o responsável pela liquidação do conglomerado Master.</p>\n\n<p><strong>A estatal não poderá captar depósitos, conceder operações financeiras privativas de bancos ou atuar como instituição financeira. </strong>Sua existência será temporária, com encerramento previsto após a quitação das obrigações e a liquidação dos ativos.</p>\n\nDepósitos judiciais\n\n<p>Os valores pertencentes a processos judiciais não poderão ser reduzidos nem ter a destinação alterada por causa da transferência.</p>\n\n<p>Além disso, ordens de saque já expedidas pela Justiça continuarão válidas. Até que o dinheiro seja liberado, os saldos terão rendimento correspondente ao maior valor entre a remuneração da poupança e a prevista no respectivo processo judicial, conforme as regras do projeto.</p>\n\nOrigem dos recursos\n\n<p>O projeto prevê a criação de um Fundo de Reserva Extraordinário, que ficará responsável por garantir o pagamento das obrigações transferidas à estatal.</p>\n\n<p>O fundo será abastecido por diferentes fontes:</p>\n\n<ul>\n\t<li>Recursos obtidos com a cobrança, administração e venda dos ativos recebidos do BRB</li>\n\t<li>Pelo menos 25% da remuneração calculada pela taxa Selic sobre determinados depósitos judiciais</li>\n\t<li>70% dos novos depósitos judiciais do Tribunal de Justiça do Distrito Federal e Territórios (TJDFT) em processos nos quais o Distrito Federal seja parte, conforme as regras legais</li>\n\t<li>Parcelas disponíveis dos fundos de participação dos Estados (FPE) e dos Municípios (FPM) destinadas ao DF</li>\n\t<li>Aportes anuais do GDF equivalentes ao crescimento nominal do Fundo Constitucional do Distrito Federal (FCDF).</li>\n</ul>\n\n<p>O patrimônio da nova empresa também poderá incluir imóveis públicos e 50% dos dividendos obrigatórios distribuídos pelo BRB ao governo distrital.</p>\n\nEmpréstimo da Caixa\n\n<p><strong>Caso o fundo não tenha dinheiro suficiente para cumprir os pagamentos, o governo distrital poderá contratar uma operação de crédito com a Caixa Econômica Federal.</strong></p>\n\n<p>Como garantia, poderão ser utilizadas receitas do FPE e do FPM destinadas ao Distrito Federal. O projeto não estabelece um limite financeiro para essa operação.</p>\n\n<p>A contratação terá dispensa de análise prévia do Tesouro Nacional, conforme autorização do STF. A União, entretanto, não será garantidora nem assumirá a dívida.</p>\n\n<p>A proposta também prevê um comitê gestor com representantes do Conselho Nacional de Justiça (CNJ), da Caixa e do governo distrital. O grupo será responsável por acompanhar a execução do acordo e estabelecer as regras de funcionamento do fundo.</p>\n\nReestruturação do BRB\n\n<p>Em paralelo à tramitação do projeto, Celina Leão informou que adiou a reunião com os servidores do BRB, inicialmente prevista para quarta-feira (23). Segundo a governadora, o encontro ocorrerá após a conclusão do plano de compliance (regras de governança) e reestruturação pedido pelo presidente do banco, Nelson Antônio de Souza.</p>\n\n<p>O acordo busca preservar o BRB como instituição pública, enquanto estabelece mecanismos para enfrentar os impactos financeiros das operações envolvendo o Banco Master.</p>",
-   "imagem": "dados/imagens/celina-envia-camara-projeto-para-executar-reestruturacao-do-brb.jpg",
-   "autor": "Wellton Máximo - Repórter da Agência Brasil",
-   "data_iso": "2026-12-22T18:01:00-03:00",
-   "editoria": "Economia",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/celina-envia-camara-projeto-para-executar-reestruturacao-do-brb",
-   "tags": [
-    "BRB",
-    "Celina Leão",
-    "cldf"
-   ]
-  },
-  {
    "id": "goias-registra-primeira-morte-por-mpox-26-casos-sao-investigados",
    "titulo": "Goiás registra primeira morte por Mpox; 26 casos são investigados",
    "resumo": "A Secretaria de Saúde de Goiás confirmou, nesta terça-feira (22), a primeira morte por Mpox no estado. Com isso, somam-se seis mortes em todo o país, com três no Rio de Janeiro e duas em São Paulo. Goiás tem 41 casos confirmados e 26 casos...",
@@ -1002,21 +1383,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "defesa-civil-de-sao-paulo-alerta-para-temporais-em-partes-do-estado",
-   "titulo": "Defesa Civil de São Paulo alerta para temporais em partes do estado",
-   "resumo": "Partes do estado de São Paulo podem ter temporais localizados nesta terça-feira (22), segundo aviso divulgado pela Defesa Civil Estadual. Os locais com possibilidade de chuvas fortes são as faixas leste, central e norte paulistas. De...",
-   "corpo_html": "<p>Partes do estado de São Paulo podem ter temporais localizados nesta terça-feira (22), segundo aviso divulgado pela Defesa Civil Estadual. Os locais com possibilidade de chuvas fortes são as faixas leste, central e norte paulistas. </p>\n\n<p>De acordo com a Defesa Civil, a previsão para hoje inclui calor intenso em todo o estado, com tempo aberto pela manhã. Mas à tarde e à noite a temperatura alta e a umidade podem favorecer a ocorrência de pancadas de chuva.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-do-rio-alerta-para-chuva-intensa-na-maior-parte-do-estado\" target=\"_blank\" rel=\"noopener nofollow\">Defesa Civil do Rio alerta para chuva intensa na maior parte do estado.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/bombeiros-encontram-mais-dois-corpos-apos-chuvas-em-juiz-de-fora\" target=\"_blank\" rel=\"noopener nofollow\">Bombeiros encontram mais dois corpos após chuvas em Juiz de Fora.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/verao-sob-o-efeito-do-el-nino-tera-calor-excessivo-e-chuvas-extremas\" target=\"_blank\" rel=\"noopener nofollow\">Verão sob efeito do El Niño terá calor excessivo e chuvas extremas.</a></li></ul><strong>O estado de São Paulo tem sido castigado por chuvas nos últimos dias. Temporais têm provocado alagamentos, deslizamentos e destruição de infraestrutura, além de causar problemas como engarrafamentos e interrupção do tráfego de trens. </strong></p>\n\n<p>Várias pessoas precisaram deixar suas casas e até procurar abrigos públicos em diversos municípios, nos últimos dias. As chuvas também provocaram pelo menos dez mortes, apenas neste mês, no estado, de acordo com a Defesa Civil.</p>\n\nResto do país\n\n<p><strong>O Instituto Nacional de Meteorologia (Inmet) também divulgou três alertas para hoje. Um é de <a href=\"https://avisos.inmet.gov.br/56793\" target=\"_blank\" rel=\"noopener nofollow\">perigo de tempestade</a> (aviso laranja) para todo o Rio Grande do Sul e partes dos estados de Santa Catarina, Paraná e Mato Grosso do Sul.</strong></p>\n\n<p>A previsão é de chuva entre 30 e 60 milímetros (mm) por hora ou 50 a 100 mm por dia, com ventos intensos de até 100 quilômetros por hora (km/h) e queda de granizo. Há riscos de corte de energia elétrica, estragos em plantações, quedas de árvores e alagamentos. </p>\n\n<p><strong>Em Santa Catarina, o aviso vale para as regiões serrana, oeste, sul, Vale do Itajaí e grande Florianópolis. </strong>No Paraná, as possíveis áreas afetadas são o noroeste, sudoeste, oeste, centro-sul e centro ocidental. Em Mato Grosso do Sul, o alerta é para o sudeste.</p>\n\nPerigo Potencial\n\n<p><strong>Mais dois alertas são de <a href=\"https://avisos.inmet.gov.br/56789\" target=\"_blank\" rel=\"noopener nofollow\">perigo potencial</a> (aviso amarelo), em que há possibilidade de chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos de até 60 km/h e queda de granizo em São Paulo e em partes de mais 13 estados</strong>: incluindo o restante das áreas do Paraná e de Santa Catarina que ficaram de fora do aviso laranja, e partes do Rio de Janeiro, de Minas Gerais, Mato Grosso do Sul, Goiás, Mato Grosso, do Tocantins, Pará, Amazonas, de Rondônia e do Acre.</p>\n\n<p><a href=\"https://avisos.inmet.gov.br/56794\" target=\"_blank\" rel=\"noopener nofollow\">Outro alerta</a> é de perigo potencial de chuvas intensas em parte do Amapá, que inclui nove municípios das regiões norte e sul do estado, incluindo a capital Macapá. </p>",
-   "imagem": "dados/imagens/defesa-civil-de-sao-paulo-alerta-para-temporais-em-partes-do-estado.jpg",
-   "autor": "Vitor Abdala - Repórter da Agência Brasil",
-   "data_iso": "2026-12-22T09:33:00-03:00",
-   "editoria": "Meio Ambiente",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-de-sao-paulo-alerta-para-temporais-em-partes-do-estado",
-   "tags": [
-    "undefined"
-   ]
-  },
-  {
    "id": "sao-paulo-distribui-2800-frascos-de-vacina-contra-virus-mpox",
    "titulo": "São Paulo distribui 2,8 mil frascos de vacina contra vírus Mpox",
    "resumo": "O estado de São Paulo distribuiu nesta semana mais 2,8 mil frascos do imunizante contra o vírus Mpox. A maior parte das doses (2 mil) foi encaminhada para a capital paulista, onde há maior número de pessoas com indicação para receber a...",
@@ -1051,45 +1417,6 @@ window.GM_DADOS = {
     "Estoque",
     "Queda",
     "Alerta"
-   ]
-  },
-  {
-   "id": "lei-da-mata-atlantica-completa-20-anos-com-floresta-em-recuperacao",
-   "titulo": "Lei da Mata Atlântica completa 20 anos com floresta em recuperação",
-   "resumo": "Nesse dia 22 de dezembro, a Lei da Mata Atlântica completa 20 anos consolidando os principais efeitos da regulamentação da Constituição Federal no seu artigo que reconhece o bioma como patrimônio nacional: menos desmatamento e mais...",
-   "corpo_html": "<p>Nesse dia 22 de dezembro, a Lei da Mata Atlântica completa 20 anos consolidando os principais efeitos da regulamentação da Constituição Federal no seu artigo que reconhece o bioma como patrimônio nacional: menos desmatamento e mais restauração.</p>\n\n<p>Sancionada em 2006 após 14 anos de debate no Congresso Nacional, a <a href=\"https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11428.htm\" target=\"_blank\" rel=\"noopener nofollow\">Lei 11.428</a>, conhecida como Lei da Mata Atlântica, delimitou o domínio do bioma, proibiu o desmatamento de florestas primárias e criou regras para o uso sustentável dos recursos existentes na floresta.</p>\n\n<p>Segundo a diretora de Políticas Públicas da Fundação SOS Mata Atlântica, Malu Ribeiro, o efeito imediato observado foi a queda abrupta da devastação do que ainda restava de vegetação nativa.</p>\n\n<blockquote>\n<p>“Era um desmatamento que vinha na ordem de mais de 100 mil hectares ano, ou seja, hoje, se continuássemos nesse ritmo, nós não teríamos mais Mata Atlântica no Brasil”, diz.</p>\n</blockquote>\n\n<!-- scald=483571:medio_4colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483571 -->\n<!--copyright=483571-->Diretora de políticas públicas da Fundação SOS Mata Atlântica, Malu Ribeiro - Foto: <strong>Léo Barrilari/Divulgação</strong><!--END copyright=483571--><br>\n\n<p>De acordo com a ambientalista, nos primeiros meses após a sanção da lei o desmatamento caiu para cerca de 10 mil hectares ao ano e a maior parte do que continuou a ser derrubado não era mais de floresta madura e sim de vegetação secundária, ou seja, em regeneração.</p>\n\n<p>“Agora, neste ano que se comemora os 20 anos da lei e de sua aplicação tivemos a menor taxa de desmatamento, ficando em cerca de 8 mil hectares”, reforça Malu Ribeiro.</p>\n\nHistória\n\n<p>O diretor executivo da Fundação SOS Mata Atlântica, Luís Fernando Pinto, recorda que o processo de sensibilização das pessoas e construção da legislação é muito anterior a 2006 e retoma o período de criação da própria Fundação SOS Mata Atlântica.</p>\n\n<p>Em 1986, um grupo de ambientalistas com diferentes formações, apostou no conhecimento científico a na educação ambiental para incidir nas políticas públicas e articular diferentes setores sociais para defender os últimos remanescentes de Mata Atlântica no país.</p>\n\n<blockquote>\n<p>“A primeira conquista foi que a Mata Atlântica foi reconhecida na Constituição de 88, no Artigo 225, como Patrimônio Nacional. A partir disso, começa o processo de propor uma lei específica para proteger a Mata Atlântica”, relembra.</p>\n</blockquote>\n\n<p>Com o reconhecimento, o debate sobre a importância da conservação do bioma ganhou força e mobilizou outros setores da sociedade para que a Constituição Federal fosse regulamentada, e a realidade da Mata Atlântica pudesse ser revelada.</p>\n\n<p>“Em 1989, começou uma parceria com o Inpe, o Instituto Nacional de Pesquisas Espaciais, para mapear a Mata Atlântica e monitorar o seu desmatamento. Era uma iniciativa pioneira de mapeamento de uma floresta tropical e monitoramento do seu desmatamento”, conta Pinto.</p>\n\n<p><strong>Os estudos recuperaram dados desde 1985 e as informações qualificadas subsidiaram o trabalho de convencimento de políticos e da própria população. </strong></p>\n\n<p>“Ainda no final dos anos 1980, a fundação mobilizou muitas pessoas, criou o logotipo e a campanha Estão Tirando o Verde da Nossa Terra”, lembra o diretor.</p>\n\n<!-- scald=483572:medio_4colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483572 -->\n<!--copyright=483572-->Diretor executivo da Fundação SOS Mata Atlântica, Luís Fernando Pinto - Foto: <strong>Léo Barrilari/Divulgação</strong><!--END copyright=483572--><br>\n\n<p>Em 1992, um dos fundadores da SOS Mata Atlântica, o deputado Fábio Feldmann (PSDB-SP), propôs o Projeto de Lei 3.285/92 que viria a ser aprovado 14 anos depois, após muita resistência da bancada ruralista no Congresso Nacional.</p>\n\nMobilização Social\n\n<p>A sensibilização da população que vive no bioma e também se juntou ao movimento foi decisiva para a aprovação da lei e os resultados que sucederam, diz Malu Ribeiro.</p>\n\n<p>“Temos que lembrar que 70% da população do Brasil vive no bioma Mata Atlântica. Então é uma floresta que ocorre nos sete estados mais adensados, com grandes regiões metropolitanas, nos estados mais industrializados, portanto, com maior pressão sobre a floresta”, diz.</p>\n\nRegeneração\n\n<p>De acordo com dados da Coleção 11 de mapas anuais de cobertura e uso da terra do MapBiomas, que reúne dados do Inpe no período entre 1985 e 2025, <strong>nos vinte anos que antecedem a lei, o bioma perdeu cerca de 3,3 milhões de hectares</strong>.</p>\n\n<p><strong>Nos vinte anos seguintes, considerando as oscilações entre perdas e ganhos, a Mata Atlântica voltou a recuperar pouco mais de 300 mil hectares.</strong></p>\n\n<p>Segundo Luís Fernando Pinto, a sanção do <a href=\"https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12651.htm\" target=\"_blank\" rel=\"noopener nofollow\">Código Florestal</a> em 2012 fortaleceu a Lei da Mata Atlântica no aspecto de reflorestamento.</p>\n\n<blockquote>\n<p>“O Código Florestal obriga a recuperação de muitas áreas que foram desmatadas ilegalmente. Ele não explica sozinho a redução do desmatamento, mas ele ajuda a explicar, junto com a Lei da Mata Atlântica, a recuperação da vegetação nativa do bioma e do Brasil como um todo”, diz.</p>\n</blockquote>\n\n<p>Apesar do avanço na recomposição, Malu Ribeiro explica que a regeneração do bioma é lenta, o que torna o processo frágil e exige ainda mais empenho de conservação.</p>\n\n<p>“As áreas em estágio de regeneração podem ter supressão de vegetação com licenciamento ambiental. Então, às vezes, o que acontece é que essas áreas que vêm sendo recuperadas, tanto restaurada por plantio direto, por esforços da sociedade, ou por regeneração natural, ela vai poder, em tese, ser suprimida nos próximos anos”, diz.</p>\n\n<p>Para a ambientalista, a emergência climática exige um olhar mais atendo para essas áreas de floresta secundária no sentido de proteger especialmente aquelas que têm função mais nobre como as que guardam nascentes, abastecem aquíferos e seguram encostas, por exemplo.<br>\n </p>\n\n<!-- scald=468367:cheio_8colunas -->\n            \n        \n    <!-- END scald=468367 -->\nOs viadutos da Rodovia dos Imigrantes, inaugurada em 1976 e ampliada com a segunda pista em 2002, atravessam uma das áreas mais preservadas da Mata Atlântica - <strong>Rafa Neddermeyer/Agência Brasil</strong><!--END copyright=468367-->\n\n<p>Um dos caminhos apontados pela fundação passa pela valorização da floresta em pé, com a geração de renda associada à conservação, além da ampliação de instrumentos financeiros que garantam o pagamento por serviços ambientais.</p>\n\n<blockquote>\n<p>“Embora a gente tenha muito a celebrar, porque a restauração florestal traz esses compromissos com o acordo do clima, também é preciso reconhecer economicamente quem protege, quem restaura, quem conserva”, destaca Malu Ribeiro.</p>\n</blockquote>\n\nDesafios\n\n<p>Considerando tudo que já havia sido desmatado antes da lei e as perdas e ganhos da recomposição, <strong>a Mata Atlântica permanece sendo o bioma com menor percentual de vegetação nativa remanescente. Restam apenas 32% da cobertura verde que mantém ecossistemas, espécies e clima em equilíbrio.</strong></p>\n\n<p>De acordo Malu Ribeiro, a ameaça vai além do ambiente natural. Nos últimos anos, o bioma voltou a entrar em disputa no campo legal.</p>\n\n<p>As mudanças na Lei Geral do Licenciamento Ambiental (<a href=\"https://www2.camara.leg.br/legin/fed/lei/2025/lei-15190-8-agosto-2025-797833-publicacaooriginal-176089-pl.html\" target=\"_blank\" rel=\"noopener nofollow\">Lei 15.190/2025</a>) impõem uma flexibilização aos parágrafos 1º e 2º do Artigo 14 da Lei da Mata Atlântica. Com isso, caíram as exigências de autorização prévia para desmatamento de vegetação em estágio avançado de regeneração.</p>\n\n<p>A gravidade dessa e de outras mudanças <a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-02/lei-do-licenciamento-ambiental-entra-em-vigor-com-acoes-no-stf-0\" target=\"_blank\" rel=\"noopener nofollow\">levaram o assunto à análise</a> do Supremo Tribunal Federal e até nova decisão, a flexibilização segue suspensa, mas demonstra a pressão sobre o bioma.</p>\n\n<p>“A gente precisa estar em constante vigília, em constante ação de mobilização e informação da sociedade para que a floresta em pé seja, de fato, reconhecida pelos serviços que ela presta para a sociedade”, conclui Malu Ribeiro.</p>",
-   "imagem": "dados/imagens/lei-da-mata-atlantica-completa-20-anos-com-floresta-em-recuperacao.jpg",
-   "autor": "Fabíola Sinimbú – Repórter da Agência Brasil",
-   "data_iso": "2026-12-22T07:21:00-03:00",
-   "editoria": "Meio Ambiente",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/lei-da-mata-atlantica-completa-20-anos-com-floresta-em-recuperacao",
-   "tags": [
-    "Mata Atlântica",
-    "Lei da Mata Atlântica",
-    "Preservação",
-    "Instituto SOS Mata Atlântica",
-    "Bioma"
-   ]
-  },
-  {
-   "id": "receita-abre-consulta-lote-da-malha-fina-do-imposto-de-renda",
-   "titulo": "Receita abre consulta a lote da malha fina do Imposto de renda",
-   "resumo": "Cerca de 141 mil contribuintes que caíram na malha fina e regularizaram as pendências com o Fisco podem saber se receberão restituição. A Receita Federal libera, às 10h desta terça-feira (22), a consulta ao lote da malha fina de dezembro....",
-   "corpo_html": "<p>Cerca de 141 mil contribuintes que caíram na malha fina e regularizaram as pendências com o Fisco podem saber se receberão restituição. <strong>A Receita Federal libera, às 10h desta terça-feira (22), a consulta ao lote da malha fina de dezembro. </strong></p>\n\n<p>O lote também contempla restituições residuais de anos anteriores. Ao todo, 141.594 contribuintes receberão R$ 498,5 milhões. Desse total, R$ 332,27 milhões irão para contribuintes com prioridade legal no reembolso.</p>\n\n<p>As restituições estão distribuídas da seguinte forma:</p>\n\n<ul>\n\t<li>90.968 contribuintes que usaram a declaração pré-preenchida e/ou optaram simultaneamente por receber a restituição via Pix (prioridade não prevista por lei);</li>\n\t<li>24.690 contribuintes de 60 a 79 anos (prioridade legal);</li>\n\t<li>11.402 contribuintes sem prioridade;</li>\n\t<li>5.678 contribuintes cuja maior fonte de renda seja o magistério (prioridade legal);</li>\n\t<li>5.195 contribuintes acima de 80 anos (prioridade legal);</li>\n\t<li>3.661 contribuintes com deficiência física ou mental ou doença grave (prioridade legal).</li>\n</ul>\n\n<p>A consulta pode ser feita na <a href=\"https://www.gov.br/receitafederal/pt-br\" target=\"_blank\" rel=\"noopener nofollow\">página da Receita Federal na internet</a>. Basta o contribuinte clicar em Meu Imposto de Renda e, em seguida, no botão Consultar a Restituição.</p>\n\n<p>Também é possível fazer a consulta no aplicativo da Receita Federal para <em>tablets</em> e <em>smartphones</em>.</p>\n\nPagamento\n\n<p><strong>O pagamento será feito em 30 de dezembro, na conta ou na chave Pix do tipo CPF informada na declaração do Imposto de Renda. </strong></p>\n\n<p>Caso o contribuinte não esteja na lista, deverá entrar no <a href=\"https://cav.receita.fazenda.gov.br/\" target=\"_blank\" rel=\"noopener nofollow\">Centro Virtual de Atendimento ao Contribuinte</a> (e-CAC) e tirar o extrato da declaração. <strong>Se verificar uma pendência, pode enviar uma declaração retificadora e esperar os próximos lotes da malha fina.</strong></p>\n\n<p>Se, por algum motivo, a restituição não for depositada na conta informada na declaração, como no caso de conta desativada, os valores ficarão disponíveis para resgate por até um ano no Banco do Brasil.</p>\n\n<p>Nesse caso, o cidadão poderá agendar o crédito em qualquer conta bancária em seu nome, por meio do <a href=\"https://www.bb.com.br/irpf\" target=\"_blank\" rel=\"noopener nofollow\">Portal BB</a> ou ligando para a Central de Relacionamento do banco, nos telefones 4004-0001 (capitais), 0800-729-0001 (demais localidades) e 0800-729-0088 (telefone especial exclusivo para deficientes auditivos).</p>\n\n<p>Caso o contribuinte não resgate o valor de sua restituição depois de um ano, deverá requerer o valor no Portal e-CAC. Ao entrar na página, o cidadão deve acessando o menu Declarações e Demonstrativos, clicar em Meu Imposto de Renda e, em seguida, no campo Solicitar restituição não resgatada na rede bancária.</p>",
-   "imagem": "dados/imagens/receita-abre-consulta-lote-da-malha-fina-do-imposto-de-renda.jpg",
-   "autor": "Wellton Máximo – Repórter da Agência Brasil",
-   "data_iso": "2026-12-22T06:54:00-03:00",
-   "editoria": "Economia",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-abre-consulta-lote-da-malha-fina-do-imposto-de-renda",
-   "tags": [
-    "Imposto de Renda",
-    "IRPF 2026",
-    "Receita Federal",
-    "Restituição",
-    "Lote Residual",
-    "Fisco"
    ]
   },
   {
@@ -1258,26 +1585,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "sumula-do-stf-vai-barrar-pautas-bomba-em-todas-esferas",
-   "titulo": "Súmula do STF vai barrar pautas-bomba em todas as esferas",
-   "resumo": "Por unanimidade, o Supremo Tribunal Federal (STF) aprovou uma súmula vinculante para conter as “pautas-bomba”, propostas que aumentam gastos ou benefícios fiscais sem apresentar o impacto nas contas públicas ou compensações. A proposta foi...",
-   "corpo_html": "<p>Por unanimidade, o Supremo Tribunal Federal (STF) aprovou uma súmula vinculante para conter as “pautas-bomba”, propostas que  aumentam gastos ou benefícios fiscais sem apresentar o impacto nas contas públicas ou compensações.</p>\n\n<p>A proposta foi apresentada pelo ministro Gilmar Mendes e teve relatoria do presidente da Corte, Edson Fachin. O julgamento foi concluído na sexta-feira (18) em plenário virtual.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/gilmar-mendes-vota-contra-guerra-de-decisoes-monocraticas-no-stf\" target=\"_blank\" rel=\"noopener nofollow\">Gilmar Mendes vota contra guerra de decisões monocráticas no STF.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses\" target=\"_blank\" rel=\"noopener nofollow\">Toffoli homologa acordo que adia reforma tributária em dois meses.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-tornar-obsolescencia-programada-uma-pratica-abusiva\" target=\"_blank\" rel=\"noopener nofollow\">Congresso aprova tornar obsolescência programada uma prática abusiva.</a></li></ul>A regra vale para a União, os estados, o Distrito Federal e os municípios. <strong>Com a publicação oficial, a súmula deverá ser obrigatoriamente observada pelos órgãos do Judiciário e pela administração pública em todas as esferas de governo</strong>.</p>\n\nO que muda?\n\n<p>O entendimento estabelece que será inconstitucional qualquer lei ou ato normativo que:</p>\n\n<ul>\n\t<li>Crie ou aumente despesas obrigatórias sem estimativa de impacto orçamentário e financeiro;</li>\n\t<li>Conceda novos benefícios fiscais sem apresentar os efeitos da medida nas contas públicas;</li>\n\t<li>Amplie ou prorrogue incentivos tributários sem cumprir as exigências fiscais.</li>\n</ul>\n\n<p>A estimativa deverá ser apresentada durante a tramitação da proposta legislativa, antes de sua aprovação definitiva.</p>\n\n<p>Além disso, deverão ser respeitadas as exigências da Lei de Responsabilidade Fiscal (LRF), incluindo a indicação de medidas compensatórias nos casos em que forem obrigatórias.</p>\n\nO que são pautas-bomba?\n\n<p><strong>O termo é usado para identificar projetos que aumentam os gastos públicos ou reduzem a arrecadação do governo sem apresentar mecanismos adequados para compensar esses efeitos.</strong></p>\n\n<p>Na prática, são propostas que podem comprometer o orçamento e dificultar o cumprimento das metas fiscais. Entre os exemplos estão:</p>\n\n<ul>\n\t<li>Projetos que criam despesas obrigatórias para o governo;</li>\n\t<li>Concessão de benefícios tributários que reduzem a arrecadação;</li>\n\t<li>Ampliação ou prorrogação de incentivos fiscais sem previsão de compensação.</li>\n</ul>\n\n<p><strong>A nova regra não proíbe a criação de despesas ou benefícios fiscais</strong>. Ela exige que os impactos sejam calculados e que as condições previstas na legislação sejam cumpridas.</p>\n\nComo funciona?\n\n<p>A exigência está prevista no artigo 113 do Ato das Disposições Constitucionais Transitórias (ADCT), incluído pela Emenda Constitucional 95, de 2016.</p>\n\n<p>Esse dispositivo determina que propostas legislativas capazes de aumentar despesas obrigatórias ou reduzir receitas sejam acompanhadas de estimativa de impacto orçamentário e financeiro.</p>\n\n<p>A <a href=\"https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm\" target=\"_blank\" rel=\"noopener nofollow\">Lei de Responsabilidade Fiscal</a>, de 2000, estabelece condições adicionais para a criação de despesas e a concessão de benefícios tributários.</p>\n\n<p>No caso de renúncia de receita, a legislação prevê alternativas, como demonstrar que a perda de arrecadação foi considerada no orçamento e não comprometerá as metas fiscais ou adotar medidas de compensação.</p>\n\nQual o alcance?\n\n<p>A súmula vinculante consolida o entendimento do STF e impede que órgãos públicos e tribunais adotem interpretações contrárias à orientação estabelecida pela Corte.</p>\n\n<p>A medida também poderá facilitar o questionamento judicial de leis aprovadas sem o cumprimento das exigências fiscais.</p>\n\n<p>O ministro Flávio Dino acompanhou a aprovação, mas defendeu que o texto também deixe explícita a aplicação das regras a atos administrativos normativos dos Poderes Legislativo e Judiciário e de órgãos autônomos, inclusive em questões remuneratórias.</p>\n\nQuando começa a valer?\n\n<p>Apesar da aprovação pelo plenário, a súmula vinculante depende de publicação oficial para produzir seus efeitos obrigatórios.</p>\n\n<p>A partir daí, o entendimento deverá orientar decisões judiciais e a atuação da administração pública em todo o país.</p>\n\n<p>A iniciativa busca reduzir a insegurança jurídica, evitar a criação de despesas sem planejamento e reforçar a responsabilidade fiscal na elaboração de políticas públicas.</p>",
-   "imagem": "dados/imagens/sumula-do-stf-vai-barrar-pautas-bomba-em-todas-esferas.jpg",
-   "autor": "Wellton Máximo - Repórter da Agência Brasil",
-   "data_iso": "2026-12-21T19:34:00-03:00",
-   "editoria": "Economia",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/sumula-do-stf-vai-barrar-pautas-bomba-em-todas-esferas",
-   "tags": [
-    "stf",
-    "Gastos Públicos",
-    "Pauta-Bomba",
-    "Congresso",
-    "Judiciário",
-    "súmula vinculante"
-   ]
-  },
-  {
    "id": "numero-de-identidades-digitais-de-criancas-chega-2-milhoes-no-pais",
    "titulo": "Número de identidades digitais de crianças chega a 2 milhões no país",
    "resumo": "O governo federal divulgou nesta segunda-feira (21) que mais de dois milhões de versões digitais da Carteira de Identidade Nacional (CIN) de crianças de até 6 anos de idade já foram incorporadas à carteira de documentos do Gov.br por mães,...",
@@ -1332,65 +1639,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "governo-aponta-reducao-de-oleo-no-litoral-de-tres-estados-do-nordeste",
-   "titulo": "Governo aponta redução de óleo no litoral de três estados do Nordeste",
-   "resumo": "Equipes que monitoram a presença de óleo no litoral de estados do Nordeste identificaram no último domingo (20) uma redução do material disperso, informou nesta segunda-feira (21) o Ministério do Meio Ambiente e Mudança do Clima. O...",
-   "corpo_html": "<p>Equipes que monitoram a presença de óleo no litoral de estados do Nordeste identificaram no último domingo (20) uma redução do material disperso, informou nesta segunda-feira (21) o Ministério do Meio Ambiente e Mudança do Clima. O problema afeta a costa da Paraíba, de Pernambuco e do Rio Grande do Norte.</p>\n\n<p>Em nota, <strong>a pasta afirma que não foram mais identificadas manchas de óleo no mar</strong>. Nas vistorias, os servidores de diferentes órgãos públicos federais, estaduais e municipais encontraram apenas “pequenas pelotas e fragmentos de óleo, endurecidos ou pastosos, dispersos na areia, principalmente na linha alcançada pelas marés”.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/novas-manchas-de-oleo-devem-chegar-ao-litoral-da-paraiba\" target=\"_blank\" rel=\"noopener nofollow\">Novas manchas de óleo devem chegar ao litoral da Paraíba.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/satelites-indicam-mais-duas-manchas-de-oleo-no-litoral-do-nordeste\" target=\"_blank\" rel=\"noopener nofollow\">Satélites indicam mais duas manchas de óleo no litoral do Nordeste.</a></li></ul>O ministério explica que o Grupo de Acompanhamento e Avaliação (GAA) não considerou necessário acionar o Plano Nacional de Contingência para Incidentes de Poluição por Óleo em Águas sob Jurisdição Nacional (PNC), porque <strong>o material localizado cobria menos de 1% da superfície de areia em todos os trechos vistoriados</strong>. </p>\n\n<p>Essa condição é classificada como mera presença de vestígios, o menor grau de cobertura adotado na classificação internacional e pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama).</p>\n\n<p>O GAA é formado por representantes do Ibama, da Marinha do Brasil e da Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP). Também integram o grupo os ministérios da Saúde e da Pesca e Aquicultura (MPA) e o Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio).</p>\n\n<p>Para os integrantes do GAA, a redução dos registros verificada no domingo, <strong>a pequena quantidade de resíduos encontrados nas praias e a ausência de manchas no mar reforçam a avaliação de que a ocorrência não está associada a um derramamento de óleo de grandes proporções</strong>.</p>\n\nÓleo em reservas de proteção\n\n<p>De acordo com o ICMBio, também não foi identificada, no último fim de semana, nenhuma nova mancha de óleo na Área de Proteção Ambiental (APA) da Barra do Rio Mamanguape, na Paraíba, nem na Reserva Extrativista (Resex) Acaú-Goiana, na divisa entre Paraíba e Pernambuco.</p>\n\n<p>Na semana passada, as duas unidades de conservação foram atingidas pelo material. Na APA da Barra do Rio Mamanguape, desde o dia 13, foram recolhidos 25,55 kg de resíduos oleosos. Já na Resex Acaú-Goiana, onde a prefeitura está monitorando e removendo óleo da água com o apoio do ICMBio, caranguejos foram afetados.</p>\n\n<p><strong>As Capitanias dos Portos da Paraíba, de Pernambuco e do Rio Grande do Norte instauraram inquéritos administrativos para apurar as circunstâncias da ocorrência</strong>. A Superintendência da Polícia Federal na Paraíba também está apurando o caso.</p>\n\n<p>A ANP não identificou relatos de vazamentos em instalações reguladas que possam estar relacionados às manchas. Marinha e Ibama coletaram amostras do material, que vão ser submetidas a análises laboratoriais a fim de tentar identificar a procedência por meio das características químicas.</p>\n\n<p>Nesta segunda-feira, durante reunião do GAA, representantes dos ministérios da Saúde, da Pesca e Aquicultura e do Meio Ambiente e Mudança do Clima discutiram as medidas necessárias para avaliar eventuais riscos relacionados ao consumo de pescado nas áreas atingidas, com atenção especial aos mariscos.</p>\n\nPreocupação\n\n<p>Também nesta segunda-feira, ao participar da <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governador-de-sergipe-presidira-o-consorcio-nordeste-em-2027\" target=\"_blank\" rel=\"noopener nofollow\">última reunião do Consórcio Nordeste</a> neste ano, em Brasília, a governadora de Pernambuco, Raquel Lyra, disse a jornalistas que o problema preocupa, embora seja pontual.</p>\n\n<p>“A gente vem acompanhando muito de perto […], monitorando, acompanhando, retirando aquilo que já dá para retirar para que haja o mínimo de impacto possível no meio ambiente”, comentou a governadora.</p>\n\n<p>Raquel Lyra destacou que a extensão do atual problema está longe de lembrar o desastre ambiental que, em 2019, atingiu mais de 720 localidades nos nove estados do Nordeste, além do Espírito Santo e do Rio de Janeiro.</p>\n\n<p>A governadora disse acreditar que o incidente ambiental não vai afetar a temporada de férias de verão.</p>\n\n<p>“Importante dizer que [o problema] ainda está isolado. É diferente do que aconteceu anos atrás, quando a gente teve o litoral todo tomado por manchas de óleo. Agora, está pontual. Então, estamos acreditando que vamos continuar batendo o recorde de turistas”, finalizou a governadora.</p>",
-   "imagem": "dados/imagens/governo-aponta-reducao-de-oleo-no-litoral-de-tres-estados-do-nordeste.jpg",
-   "autor": "Alex Rodrigues - Repórter da Agência Brasil",
-   "data_iso": "2026-12-21T18:39:00-03:00",
-   "editoria": "Meio Ambiente",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-aponta-reducao-de-oleo-no-litoral-de-tres-estados-do-nordeste",
-   "tags": [
-    "Óleo",
-    "Vazamento de Óleo",
-    "Nordeste",
-    "paraiba",
-    "Pernambuco",
-    "Rio Grande do Norte"
-   ]
-  },
-  {
-   "id": "defesa-civil-do-rio-alerta-para-chuva-intensa-na-maior-parte-do-estado",
-   "titulo": "Defesa Civil do Rio alerta para chuva intensa na maior parte do estado",
-   "resumo": "A Defesa Civil do Rio de Janeiro emitiu nesta segunda-feira (21) um novo alerta meteorológico de chuvas intensas para a maior parte do estado. O aviso, divulgado às 11h20 e com validade até 2h de terça-feira (22), abrange todos os...",
-   "corpo_html": "<p>A Defesa Civil do Rio de Janeiro emitiu nesta segunda-feira (21) um novo alerta meteorológico de chuvas intensas para a maior parte do estado. </p>\n\n<p><strong>O aviso, divulgado às 11h20 e com validade até 2h de terça-feira (22), abrange todos os municípios, exceto os do Norte e Noroeste Fluminense.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/bombeiros-encontram-mais-dois-corpos-apos-chuvas-em-juiz-de-fora\" target=\"_blank\" rel=\"noopener nofollow\">Bombeiros encontram mais dois corpos após chuvas em Juiz de Fora.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/verao-sob-o-efeito-do-el-nino-tera-calor-excessivo-e-chuvas-extremas\" target=\"_blank\" rel=\"noopener nofollow\">Verão sob efeito do El Niño terá calor excessivo e chuvas extremas.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/apos-estragos-de-sabado-rio-tem-previsao-de-mais-pancadas-de-chuvas\" target=\"_blank\" rel=\"noopener nofollow\">Após estragos de sábado, Rio tem previsão de mais pancadas de chuvas.</a></li></ul>A previsão indica pancadas isoladas de chuva moderada a forte, acompanhadas de raios e possibilidade de granizo, em função da atuação de áreas de instabilidade.</p>\n\n<p>Desde sábado (19), a Secretaria de Estado de Defesa Civil e o Corpo de Bombeiros Militar do Rio de Janeiro registraram 101 acionamentos relacionados às chuvas, sendo 97 para o corte de árvores e quatro para deslizamentos de terra e desabamentos de residências.</p>\n\nAngra dos Reis\n\n<p>O caso mais grave ocorreu em Angra dos Reis, no litoral sul, onde um muro de contenção construído pelo governo do estado em 2010 desabou, interditando 35 imóveis. Não houve vítimas. </p>\n\n<p>De acordo com a Defesa Civil municipal de Angra, a interdição tem a finalidade de proteger 32 famílias, que somam 86 pessoas, além de 18 animais de estimação.</p>\n\n<p>“Nossa prioridade é salvar vidas. Por isso, reforçamos que os moradores não devem permanecer nos imóveis interditados nem retornar a eles enquanto não houver liberação da Defesa Civil”, explicou o secretário de Defesa Civil de Angra, Fábio Júnior.</p>\n\n<p>Para acolher quem precisou sair de casa, a prefeitura criou um abrigo temporário no Centro Comunitário do São Bento. Segundo o município, o espaço recebeu dez pessoas de duas famílias, com oferta de alimentação, colchões, materiais de higiene e atendimento médico e psicológico.</p>\n\n<p>A Secretaria de Obras e Habitação já iniciou a demolição de imóveis comprometidos, mas o serviço precisou ser suspenso devido ao encharcamento do solo, para preservar a segurança dos trabalhadores e da comunidade.</p>\n\nPetrópolis\n\n<p>Na região serrana, a Defesa Civil de Petrópolis emitiu um alerta, às 12h50 desta segunda-feira (21), para previsão de chuva moderada a pontualmente forte, podendo vir com raios e rajadas de vento. A prefeitura recomenda:</p>\n\n<ul>\n\t<li>Não trafegar em áreas inundadas;</li>\n\t<li>Ficar atento aos sinais de deslizamento;</li>\n\t<li>Em caso de raios: desligar aparelhos elétricos, ficar longe de tomadas e evitar áreas descampadas;</li>\n\t<li>Em caso de rajadas de vento: evitar áreas abertas; ficar longe de árvores, estruturas metálicas ou objetos soltos;</li>\n\t<li>Em caso de emergência: ligar 199 (Defesa Civil) ou 193 (Corpo de Bombeiros); </li>\n\t<li>Acompanhar os comunicados oficiais da Defesa Civil.</li>\n</ul>",
-   "imagem": "dados/imagens/defesa-civil-do-rio-alerta-para-chuva-intensa-na-maior-parte-do-estado.jpg",
-   "autor": "Douglas Corrêa - Repórter da Agência Brasil",
-   "data_iso": "2026-12-21T18:14:00-03:00",
-   "editoria": "Meio Ambiente",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-do-rio-alerta-para-chuva-intensa-na-maior-parte-do-estado",
-   "tags": [
-    "Defesa Civil",
-    "Chuvas",
-    "Temporais",
-    "Angra dos Reis",
-    "Petrópolis",
-    "Rio de Janeiro"
-   ]
-  },
-  {
-   "id": "congresso-aprova-tornar-obsolescencia-programada-uma-pratica-abusiva",
-   "titulo": "Congresso aprova tornar obsolescência programada uma prática abusiva",
-   "resumo": "A Câmara dos Deputados aprovou nesta segunda-feira (21) uma proposta para classificar como prática abusiva a obsolescência programada e a recusa a realizar a manutenção de produto que tenha sido previamente reparado fora das assistências...",
-   "corpo_html": "<p>A Câmara dos Deputados aprovou nesta segunda-feira (21) uma proposta para classificar como prática abusiva a obsolescência programada e a recusa a realizar a manutenção de produto que tenha sido previamente reparado fora das assistências técnicas autorizadas.</p>\n\n<p>O <a href=\"https://www25.senado.leg.br/web/atividade/materias/-/materia/162652\" target=\"_blank\" rel=\"noopener nofollow\">Projeto de Lei (PL) 805/2024</a> inclui a obsolescência programada no Código de Defesa do Consumidor e entrará em vigor se receber a sanção do presidente da República, Luiz Inácio Lula da Silva.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/camara-aprova-exigencia-de-educador-fisico-em-academias-veja-regras\" target=\"_blank\" rel=\"noopener nofollow\">Câmara aprova exigência de educador físico em academias; veja regras.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-pl-que-proibe-recusa-de-abertura-de-conta-politicos\" target=\"_blank\" rel=\"noopener nofollow\">Câmara aprova PL que proíbe recusa de abertura de conta a políticos.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/pl-dos-mercados-digitais-e-aprovado-no-senado-e-segue-para-sancao\" target=\"_blank\" rel=\"noopener nofollow\">PL dos Mercados Digitais é aprovado no Senado e segue para sanção.</a></li></ul>Essa prática ocorre quando fabricante ou fornecedor manipula artificialmente a durabilidade de um produto ou seus componentes.</p>\n\nCódigo de Defesa do Consumidor\n\n<p><strong>O Código de Defesa do Consumidor passará a explicitar como direitos do consumidor a proteção contra a obsolescência programada e a livre escolha sobre o local de reparo dos produtos adquiridos</strong>, ficando ao seu critério a decisão sobre a preservação da garantia de fábrica. </p>\n\n<p>A exceção será para a obsolescência decorrente de norma estatal.</p>\n\n<p>O relator do projeto, Júlio Arcoverde (PP-PI), argumentou que a obsolescência programada não se resume à fabricação de bens com menor durabilidade.</p>\n\n<p>Para o parlamentar, ela também se manifesta quando o próprio fornecedor cria obstáculos à manutenção, inclusive com a adoção de mecanismos tecnológicos que dificultam ou impedem o conserto fora das redes autorizadas. </p>\n\n<p>“Não parece razoável que um bem ainda passível de utilização tenha de ser descartado simplesmente porque o acesso a uma peça, a uma ferramenta ou a uma informação técnica foi restringido, assim como não se justifica que o consumidor fique condicionado a recorrer exclusivamente à assistência técnica indicada pelo fabricante”, afirmou.</p>\n\nDireito ao reparo\n\n<p>O projeto também trata do direito ao reparo e da proibição do chamado pareamento de peças. Pela proposta, <strong>deverá ser garantido aos consumidores, direta ou indiretamente, o acesso a ferramentas, peças sobressalentes, informações e manuais explicativos necessários ao reparo dos produtos comercializados</strong>.</p>\n\n<p>Essa obrigação caberá tanto ao fabricante, ao produtor e ao construtor, nacional ou estrangeiro, quanto ao importador. </p>\n\n<p>Essas ferramentas e peças sobressalentes devem ter sua oferta garantida por um prazo mínimo de cinco anos, contado da inserção do produto no mercado de consumo. As empresas que desrespeitarem o direito ao reparo poderão ser multadas entre R$ 10 mil e R$ 50 mil.</p>",
-   "imagem": "dados/imagens/congresso-aprova-tornar-obsolescencia-programada-uma-pratica-abusiva.jpg",
-   "autor": "Luciano Nascimento - repórter da Agência Brasil",
-   "data_iso": "2026-12-21T17:45:00-03:00",
-   "editoria": "Política",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-tornar-obsolescencia-programada-uma-pratica-abusiva",
-   "tags": [
-    "obsolescência programada",
-    "Congresso Nacional",
-    "Câmara dos Deputados",
-    "tecnologia",
-    "Assistência Técnica"
-   ]
-  },
-  {
    "id": "anvisa-proibe-venda-de-produto-antimofo-sem-registro-sanitario",
    "titulo": "Anvisa proíbe venda de produto antimofo, sem registro sanitário",
    "resumo": "A Agência Nacional de Vigilância Sanitária (Anvisa) determinou a apreensão do produto Stop Mofo, comercializado em marketplaces na internet, como sites de revenda e também no Instagram. O produto, indicado para retirar mofo de superfícies...",
@@ -1407,42 +1655,6 @@ window.GM_DADOS = {
     "Stop Mofo",
     "Vulcão Poderoso",
     "registro sanitário"
-   ]
-  },
-  {
-   "id": "governador-de-sergipe-presidira-o-consorcio-nordeste-em-2027",
-   "titulo": "Governador de Sergipe presidirá o Consórcio Nordeste em 2027",
-   "resumo": "O governador de Sergipe, Fábio Mitidieri (PSD), foi eleito para presidir o Consórcio Nordeste em 2027. O grupo reúne, desde 2019, os nove estados da região com o objetivo de estimular a cooperação, atrair investimentos e viabilizar...",
-   "corpo_html": "<p><strong>O governador de Sergipe, Fábio Mitidieri (PSD), foi eleito para presidir o Consórcio Nordeste em 2027. O grupo reúne, desde 2019, os nove estados da região com o objetivo de estimular a cooperação, atrair investimentos e viabilizar projetos conjuntos.</strong></p>\n\n<p>Mitidieri foi eleito por unanimidade <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governadores-do-nordeste-discutem-recursos-crise-climatica-com-uniao\" target=\"_blank\" rel=\"noopener nofollow\">durante a última reunião</a> do colegiado, realizada nesta segunda-feira (21), em Brasília (DF).</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governadores-do-nordeste-discutem-recursos-crise-climatica-com-uniao\" target=\"_blank\" rel=\"noopener nofollow\">Governadores do Nordeste discutem recursos e crise climática com União.</a></li></ul>Ao agradecer a seus pares, o novo presidente do consórcio comentou que o próximo ano será “desafiador” para todo o Brasil, mas que as lideranças políticas nordestinas seguirão atuando para “transformar oportunidades em ações concretas que ajudem a desenvolver a região”.</p>\n\n<blockquote>\n<p>“Sabemos que será um ano em que o governo federal já sinalizou que teremos alguns desafios, arrocho, um pouco de arrumação da casa, como se diz. A Região Nordeste está à disposição para colaborar, mas sem perder de foco as nossas prioridades, nossas demandas”, afirmou Mitidieri.</p>\n</blockquote>\n\n<p>Ao falar sobre os “desafios de infraestrutura” e as oportunidades regionais, Mitidieri destacou que o Nordeste tem um papel estratégico para a promoção do desenvolvimento nacional.</p>\n\n<p>“Uma região que tem quase 30% da população e apenas 14% do PIB. Que tem desafios de infraestrutura, mas também tem muitas oportunidades”, disse o governador sergipano.</p>\n\nReunião\n\n<!-- scald=483565:cheio_8colunas -->\n            \n        \n    <!-- END scald=483565 -->\nO governador de Sergipe, Fábio Mitidieri, durante reunião do Consórcio Nordeste para debater investimentos e agenda climática - Foto: <strong>Bruno Peres/Agência Brasil</strong><!--END copyright=483565--><br>\n\n<p>Além de Mitidieri, participaram da reunião desta segunda, presencialmente, o governador da Bahia, Jerônimo Rodrigues, e a governadora de Pernambuco, Raquel Lyra, além do secretário estadual de Comunicação de Alagoas, Wendel Palhares.</p>\n\n<p>Já a governadora do Rio Grande do Norte, Fátima Bezerra, e os governadores da Paraíba, Lucas Ribeiro, e do Piauí, Rafael Fonteles, bem como a vice-governadora do Ceará, Jade Romero, participaram virtualmente do encontro, que também contou com a participação de parlamentares nordestinos e da ministra da Casa Civil, Miriam Belchior, que deixou o local sem falar com a imprensa.</p>\n\n<p>De acordo com Mitidieri, a conversa com a ministra serviu para alinhar o diálogo entre o governo federal e os mandatários nordestinos.</p>\n\n<p>“A ministra Miriam veio trazer a palavra do governo federal, mas também ouvir os nossos anseios para o ano de 2027 e, por que não dizer, para os próximos quatro anos”, comentou o governador.</p>\n\n<p>Segundo ele, entre os “temas relevantes” abordados com a ministra estão os investimentos na região e as ações de enfrentamento às emergências climáticas.</p>\n\n<p>O tema de maior urgência, contudo, foi o impacto dos efeitos do El Niño na região. Segundo o governador sergipano, o fenômeno climático intensificou os problemas decorrentes da costumeira estiagem que, neste ano, está se prolongando além do habitual.</p>\n\n<p>De acordo com Mitidieri, diante do “momento difícil” que está afetando o cotidiano da população, a ministra “abriu as portas do governo federal” para buscar o encaminhamento de soluções rápidas, como a ampliação do serviço de carros-pipa, a oferta de material forrageiro, a construção de cisternas e a renegociação de dívidas rurais — aliadas a obras estruturantes de longo prazo, entre elas novas adutoras, a transposição e a revitalização do Rio São Francisco.</p>\n\n<p>“Mas não havia a possibilidade de a gente sair daqui, hoje, com fatos concretos, a não ser o compromisso real de que, nos próximos dias e meses, possamos transformar os pleitos [dos governadores] em ações concretas”, acrescentou Mitidieri. </p>",
-   "imagem": "dados/imagens/governador-de-sergipe-presidira-o-consorcio-nordeste-em-2027.jpg",
-   "autor": "Alex Rodrigues – Repórter da Agência Brasil",
-   "data_iso": "2026-12-21T17:31:00-03:00",
-   "editoria": "Política",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governador-de-sergipe-presidira-o-consorcio-nordeste-em-2027",
-   "tags": [
-    "Consórcio Nordeste",
-    "Fábio Mitidieri",
-    "El Niño",
-    "Seca",
-    "Estiagem"
-   ]
-  },
-  {
-   "id": "plenario-do-stf-vai-avaliar-adiamento-da-reforma-tributaria-para-marco",
-   "titulo": "Plenário do STF vai avaliar adiamento da reforma tributária para março",
-   "resumo": "O plenário virtual do Supremo Tribunal Federal (STF) avalia, a partir das 18h desta segunda (21), a decisão do ministro Dias Toffoli de aprovar acordo para adiar o início da reforma tributária para 1º de março de 2027. A sessão foi...",
-   "corpo_html": "<p><strong>O plenário virtual do Supremo Tribunal Federal (STF) avalia, a partir das 18h desta segunda (21), a decisão do ministro Dias Toffoli de aprovar acordo para adiar o início da reforma tributária para 1º de março de 2027.</strong></p>\n\n<p>A sessão foi convocada pelo presidente do STF, ministro Edson Fachin. O término está previsto para as 18h de terça (22).</p>\n\nConfederações e União em acordo\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-aprova-acordo-de-r-1-bilhao-entre-uniao-e-rondonia\" target=\"_blank\" rel=\"noopener nofollow\">STF aprova acordo de R$ 1 bilhão entre União e Rondônia.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-reduz-penas-de-mais-27-condenados-por-atos-golpistas\" target=\"_blank\" rel=\"noopener nofollow\">Moraes reduz penas de mais 27 condenados por atos golpistas .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-condena-ex-assessor-de-moraes-11-anos-de-prisao\" target=\"_blank\" rel=\"noopener nofollow\">STF condena ex-assessor de Moraes a 11 anos de prisão.</a></li></ul>O acordo de adiamento foi firmado entre a União, o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e confederações nacionais representativas dos setores econômicos. </p>\n\n<p><strong>O entendimento prevê o adiamento do início da cobrança da Contribuição sobre Bens e Serviços (CBS), da aplicação das novas alíquotas do Imposto sobre Bens e Serviços (IBS) e da implementação do Imposto Seletivo (IS), inicialmente previstos para 1º de janeiro de 2027.</strong></p>\n\nCircunstâncias\n\n<p><strong>Toffoli destacou, na decisão, que os próprios representantes da administração tributária passaram a reconhecer os riscos de “insegurança jurídica” se houvesse cobrança a partir de janeiro. </strong>O ministro considerou que as circunstâncias legitimam o acordo.</p>\n\n<blockquote>\n<p>\"Nesse contexto, a solução consensual de conflitos apresenta-se muitas vezes como valoroso instrumento para que as partes alcancem solução mais adequada e justa a seus conflitos, o que por vezes propicia mais amplo acesso à Justiça\", escreveu o ministro.</p>\n</blockquote>\n\n<p>Ele acrescentou que o acordo contribui com a “pacificação social” ao reconhecer a complexidade de implantação “de um novo regime tributário e se consideram as incertezas e as preocupações quanto aos riscos de elevação da carga tributária efetiva e aos impactos sobre os diversos setores da economia”.</p>\n\nAprimoramento\n\n<p>Segundo o acordo, os meses de janeiro e fevereiro do ano que vem vão ser destinados à continuidade dos testes, ao aprimoramento dos sistemas das administrações tributárias, à complementação normativa e à adaptação das empresas.</p>\n\n<p>Durante esse período, permanece em vigor o regime tributário de 2026, com a cobrança integral do PIS/Pasep, da Cofins, do IPI e do IOF-Seguros, além da manutenção da sistemática de tributação do ICMS e do ISS.</p>\n\n<p>Além da União e do Comitê Gestor do IBS, o acordo foi assinado pelas confederações nacionais da Indústria (CNI), da Agricultura e Pecuária do Brasil (CNA), do Comércio de Bens, Serviços e Turismo (CNC) e do Transporte (CNT), com a adesão da Confederação Nacional de Serviços (CNS).</p>",
-   "imagem": "dados/imagens/plenario-do-stf-vai-avaliar-adiamento-da-reforma-tributaria-para-marco.jpg",
-   "autor": "Luiz Cláudio Ferreira - Repórter da Agência Brasil",
-   "data_iso": "2026-12-21T16:32:00-03:00",
-   "editoria": "Justiça",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/plenario-do-stf-vai-avaliar-adiamento-da-reforma-tributaria-para-marco",
-   "tags": [
-    "stf",
-    "reforma tributária",
-    "Dias Toffolli"
    ]
   },
   {
@@ -1466,24 +1678,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "stf-aprova-acordo-de-r-1-bilhao-entre-uniao-e-rondonia",
-   "titulo": "STF aprova acordo de R$ 1 bilhão entre União e Rondônia",
-   "resumo": "O ministro Gilmar Mendes, do Supremo Tribunal Federal (STF), aprovou oficialmente um acordo entre a Advocacia Geral da União (AGU) e o governo de Rondônia, no valor de R$ 1 bilhão, que prevê uma redução de dívida daquele estado. Segundo...",
-   "corpo_html": "<p><strong>O ministro Gilmar Mendes, do Supremo Tribunal Federal (STF), aprovou oficialmente um acordo entre a Advocacia Geral da União (AGU) e o governo de Rondônia, no valor de R$ 1 bilhão, que prevê uma redução de dívida daquele estado.</strong></p>\n\n<p><strong>Segundo explica a AGU, a ação trata da transferência para os quadros federais de servidores do extinto território e do ressarcimento dos salários pagos pelo Estado.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-reduz-penas-de-mais-27-condenados-por-atos-golpistas\" target=\"_blank\" rel=\"noopener nofollow\">Moraes reduz penas de mais 27 condenados por atos golpistas .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/comeca-hoje-julgamento-sobre-decisoes-monocraticas-no-stf\" target=\"_blank\" rel=\"noopener nofollow\">Começa hoje julgamento sobre decisões monocráticas no STF.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-condena-ex-assessor-de-moraes-11-anos-de-prisao\" target=\"_blank\" rel=\"noopener nofollow\">STF condena ex-assessor de Moraes a 11 anos de prisão.</a></li></ul>No documento que celebrou o acordo, o advogado-geral da União, Jorge Messias, destacou que, ao optar pelo consenso, o governo encerra um processo que poderia se estender “por anos até a execução final”.</p>\n\n<p>Para o governador de Rondônia, Marcos Rocha, a pacto serve de exemplo e legado para todo o país. O processo é considerado o maior da história da unidade federativa e envolve mais de 5 mil servidores.</p>\n\n<p><strong>Para chegar ao valor global de R$ 1 bilhão, a equipe técnica da AGU analisou mais de dois milhões de lançamentos de folha de pagamento. O montante cobre tanto as obrigações vencidas quanto as que ainda seriam pagas.</strong></p>\n\n<p>“Em vez de gerar precatórios ou desembolso imediato em espécie, o crédito será utilizado para amortizar o contrato de refinanciamento da dívida de Rondônia com a União, cujo saldo devedor supera R$ 2,86 bilhões”, apontou a AGU.</p>\n\nControvérsia\n\n<p>A controvérsia começou quando houve a transição administrativa após a criação do estado de Rondônia. Servidores públicos ligados ao antigo Território Federal passaram a ter o direito constitucional de optar pela transposição aos quadros da União.</p>\n\n<p>Enquanto havia análise de processos, o estado de Rondônia arcou com a remuneração desses trabalhadores.</p>\n\n<p>A ação chegou ao STF em 2018 e teve decisão definitiva em fevereiro de 2024. A União foi condenada a concluir as análises e a ressarcir o Estado.</p>\n\n<p>Além da definição dos valores, a União se comprometeu a concluir, até 31 de julho de 2028, a avaliação administrativa de 1,6 mil termos de opção pendentes.</p>",
-   "imagem": "dados/imagens/stf-aprova-acordo-de-r-1-bilhao-entre-uniao-e-rondonia.jpg",
-   "autor": "Luiz Cláudio Ferreira - Repórter da Agência Brasil",
-   "data_iso": "2026-12-21T15:54:00-03:00",
-   "editoria": "Justiça",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-aprova-acordo-de-r-1-bilhao-entre-uniao-e-rondonia",
-   "tags": [
-    "Rondônia",
-    "stf",
-    "AGU",
-    "Gilmar Mendes"
-   ]
-  },
-  {
    "id": "inep-divulga-resultados-individuais-do-encceja-2026",
    "titulo": "Inep divulga resultados individuais do Encceja 2026",
    "resumo": "O Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (Inep) tornou públicos, nesta segunda-feira (21), os resultados individuais do Exame Nacional para Certificação de Competências de Jovens e Adultos (Encceja) 2026....",
@@ -1499,61 +1693,6 @@ window.GM_DADOS = {
     "Encceja 2026",
     "resultados individuais",
     "Página do Participante"
-   ]
-  },
-  {
-   "id": "acao-humana-responde-por-511-das-mortes-por-calor-entre-pobres",
-   "titulo": "Ação humana responde por 51,1% das mortes por calor entre pobres",
-   "resumo": "Um estudo inédito estima que cerca de 75,8 mil pessoas de baixa renda morreram no país por causas associadas ao calor provocado pela ação humana no período de 2000 a 2018. Isso equivale a uma média de 11 mortes por dia. A estimativa...",
-   "corpo_html": "<p><strong>Um estudo inédito estima que cerca de 75,8 mil pessoas de baixa renda morreram no país por causas associadas ao calor provocado pela ação humana no período de 2000 a 2018. Isso equivale a uma média de 11 mortes por dia.</strong></p>\n\n<p><strong>A estimativa corresponde a pouco mais da metade (51,1%) do total de mortes associadas ao calor entre pessoas de baixa renda.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/bombeiros-encontram-mais-dois-corpos-apos-chuvas-em-juiz-de-fora\" target=\"_blank\" rel=\"noopener nofollow\">Bombeiros encontram mais dois corpos após chuvas em Juiz de Fora.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/entenda-o-solsticio-de-verao-fenomeno-que-marca-o-inicio-da-estacao\" target=\"_blank\" rel=\"noopener nofollow\">Entenda o solstício de verão, fenômeno que marca o início da estação.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/verao-sob-o-efeito-do-el-nino-tera-calor-excessivo-e-chuvas-extremas\" target=\"_blank\" rel=\"noopener nofollow\">Verão sob efeito do El Niño terá calor excessivo e chuvas extremas.</a></li></ul>Isso significa que, em um cenário hipotético sem a influência humana no clima, o número de mortes por causas associadas ao calor seria de 70,3 mil, em vez de 146,1 mil.</p>\n\n<p>Os dados fazem parte do estudo <a href=\"https://www.sciencedirect.com/science/article/pii/S2542519626001117?ref=pdf_download&amp;amp;fr=RR-2&amp;amp;rr=a6d7a01b1a1bc377\" target=\"_blank\" rel=\"noopener nofollow\">Mortalidade Relacionada ao Calor Atribuível às Mudanças Climáticas Induzidas pelo Homem</a>, publicado na edição de novembro da revista científica internacional The Lancet Planetary Health.</p>\n\n<p>A publicação é dedicada a pesquisas que investigam as relações entre a saúde humana, o meio ambiente e as mudanças climáticas.</p>\n\n<p>Para chegar à estimativa, os pesquisadores reuniram os registros de mortes por causas não acidentais e os agruparam por dia e por região geográfica imediata.</p>\n\n<p>Eles estimaram como a mortalidade varia conforme a temperatura e utilizaram modelos estatísticos para calcular quantas mortes relacionadas ao calor seriam atribuíveis às mudanças climáticas provocadas pela ação humana. </p>\n\n<p>Para isso, compararam dois cenários climáticos simulados: um que considera a influência humana sobre o clima e outro que considera apenas forças naturais.</p>\n\n<p>O estudo foi conduzido por instituições brasileiras e estrangeiras: Universidade de Bristol e Escola de Higiene e Medicina Tropical de Londres (Reino Unido), Fundação Oswaldo Cruz, Universidade do Estado do Rio de Janeiro (Uerj), Instituto Nacional de Pesquisas Espaciais (Inpe), Universidade Federal de Alagoas (Ufal), Universidade Federal da Bahia (UFBA) e a Universidade Federal Fluminense (UFF).</p>\n\nFoco na baixa renda\n\n<p>Para chegar aos resultados, os autores utilizaram dados sobre o comportamento do clima e informações sobre mortes de pessoas incluídas no Cadastro Único para Programas Sociais (CadÚnico), registro oficial do governo para identificar famílias de baixa renda.</p>\n\n<p>O universo do estudo englobou cerca de 132 milhões de pessoas. O número de 75,8 mil mortes equivale a 2,17% do total de óbitos por causas não acidentais de pessoas de baixa renda no período de 19 anos.</p>\n\n<p>Os acadêmicos sinalizam que as quase 75,8 mil mortes são uma estimativa central. O intervalo de confiança de 95% do estudo vai de 20,2 mil a 170,5 mil mortes.</p>\n\n<p><strong>Os pesquisadores projetaram também os dados para a população como um todo, chegando à estimativa de 1,1 milhão de mortes por calor, sendo 490,7 mil (43,7%) atribuídas à mudança climática.</strong></p>\n\n<p>Esse número de mortes relacionadas à interferência humana no clima representa 2,7% das mortes não acidentais.</p>\n\nAção humana\n\n<p>Segundo o estudo, a ação humana responde por 0,89°C (Celsius) do aquecimento médio registrado no Brasil entre 2000 e 2018, em relação ao período de 1961 a 1990.</p>\n\n<p>Para chegar ao valor, os pesquisadores compararam as temperaturas observadas com simulações de modelos climáticos com e sem emissões humanas.</p>\n\n<p>O estudo atribui o aquecimento ao conjunto das influências da humanidade sobre o clima, especialmente às emissões de gases de efeito estufa (GEE), sem detalhar a contribuição de cada atividade ou setor.</p>\n\nEscolha do Brasil\n\n<p>Uma das coordenadoras da pesquisa, a professora do Departamento de Estatística da UFF, Ludmilla da Silva Viana Jacobson, contextualiza que o tamanho do Brasil é um dos motivos pelos quais o estudo foi realizado no país.</p>\n\n<blockquote>\n<p>“O Brasil foi escolhido pela qualidade dos nossos dados, pela dimensão territorial e pelas vulnerabilidades. A experiência que nós temos de análise de grandes bancos de dados era algo que o grupo sabia que aqui seria um êxito”, diz.</p>\n</blockquote>\n\n<p>O levantamento teve apoio do <em>Wellcome Trust</em>, fundação filantrópica global sediada em Londres, que financia pesquisas científicas e iniciativas voltadas a resolver desafios urgentes de saúde.</p>\n\nAdaptação e mitigação\n\n<p>Os acadêmicos apontam que os resultados do levantamento indicam a necessidade de medidas de adaptação e mitigação das mudanças climáticas.</p>\n\n<p>“Este trabalho destaca a necessidade urgente de implementar políticas de adaptação ao calor para proteger a população brasileira, particularmente os grupos mais vulneráveis, e a necessidade de uma ação global ambiciosa de mitigação das mudanças climáticas”.</p>",
-   "imagem": "dados/imagens/acao-humana-responde-por-511-das-mortes-por-calor-entre-pobres.jpg",
-   "autor": "Bruno de Freitas Moura ─ Repórter da Agência Brasil",
-   "data_iso": "2026-12-21T15:30:00-03:00",
-   "editoria": "Meio Ambiente",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/acao-humana-responde-por-511-das-mortes-por-calor-entre-pobres",
-   "tags": [
-    "Aquecimento Global",
-    "Calor",
-    "The Lancet Planetary Health"
-   ]
-  },
-  {
-   "id": "regulamentacao-da-inteligencia-artificial-fica-para-fevereiro",
-   "titulo": "Regulamentação da Inteligência Artificial fica para fevereiro",
-   "resumo": "O presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), anunciou que a votação do Projeto de Lei (PL) 2338/23, que institui a Lei Geral de Inteligência Artificial (LGIA), foi adiada para a próxima legislatura, em fevereiro do...",
-   "corpo_html": "<p>O presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), anunciou que a votação do Projeto de Lei (PL) 2338/23, que institui a Lei Geral de Inteligência Artificial (LGIA), foi adiada para a próxima legislatura, em fevereiro do próximo ano. <strong>A expectativa é que o texto seja votado na primeira semana do mês. A decisão foi tomada durante reunião do colégio de líderes com representantes de diferentes setores empresariais nesta segunda-feira (21).</strong></p>\n\n<blockquote>\n<p>“Com relação ao projeto da inteligência artificial, nós estamos aqui atendendo o apelo das lideranças, dos setores econômicos organizados do nosso país e, em comum acordo com o colégio de líderes, pactuamos que a votação fica para fevereiro de 2027”, disse Motta ao anunciar o adiamento da votação.</p>\n</blockquote>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-11/festival-discute-uso-de-inteligencia-artificial-na-montagem-de-filmes\" target=\"_blank\" rel=\"noopener nofollow\">Festival discute uso de inteligência artificial na montagem de filmes.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/educacao/noticia/2026-10/docentes-usam-inteligencia-artificial-para-inovar-e-engajar-alunos\" target=\"_blank\" rel=\"noopener nofollow\">Docentes usam inteligência artificial para inovar e engajar alunos.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-09/eleicao-e-inteligencia-artificial-e-o-tema-do-caminhos-da-reportagem\" target=\"_blank\" rel=\"noopener nofollow\">Eleição e inteligência artificial é o tema do Caminhos da Reportagem.</a></li></ul>O <strong>projeto estabelece regras para o desenvolvimento e o uso responsável da inteligência artificial e medidas de incentivo à tecnologia, além de estabelecer direitos aos usuários, prever a proteção de direitos autorais, entre outros pontos.</strong></p>\n\n<p>Inicialmente, a expectativa era que a proposta que já tramitou em uma comissão especial da Câmara há dois anos, fosse votado na sexta-feira passada (18). Diante da diplomação de parlamentares em diferentes estados, no mesmo dia, a sessão foi cancelada e transferida para esta segunda-feira.<strong> Segundo o presidente da Câmara, o adiamento dará mais tempo para o relator da proposta, Agnaldo Ribeiro (PP-PB) debater a matéria com diferentes segmentos.</strong></p>\n\n<p>A deputada Laura Carneiro (PSD-RJ) agradeceu o adiamento, argumentando que a medida dá mais tempo para construir consenso em torno da proposta.</p>\n\n<blockquote>\n<p>“A gente vai votar a matéria só em fevereiro, mas, recebendo o documento com uma semana antes, para que, em janeiro, o relator tenha, em conjunto com todas as entidades, a possibilidade de construir os consensos em função das emendas que nós apresentamos. E eu tenho certeza que nós teremos no Brasil a melhor das leis que tratam da regulação de IA”, disse.</p>\n</blockquote>\n\n<p>O líder da federação PT-PCdoB-PV) Pedro Uczai (PT-SC) afirmou que a bancada estava pronta para votar e disse esperar que o adiamento não resulte em alterações no texto em razão do <em>lobby das big techs</em> de tecnologia.</p>\n\n<blockquote>\n<p>“O Brasil pode ser um grande protagonista na produção científica e tecnológica em inteligência artificial. Na construção política, houve adiamento, o projeto vai ser votado na primeira semana de fevereiro e queremos avançar nesta matéria”, disse.</p>\n</blockquote>\n\n<p>“Os setores econômicos, os poderosos, as grandes <em>big techs</em> têm legitimidade para tentar incidir, para tentar interferir, para tentar modificar e produzir retrocessos. Mas nós vamos reafirmar a democracia brasileira, a soberania brasileira, os direitos autorais e a possibilidade de o Brasil ter a sua indústria, a sua ciência e inovação em inteligência artificial”, completou.</p>\n\n<p><strong>A mesma observação foi feita pelo deputado Tarcísio Motta (Psol-RJ). O parlamentar disse entender o argumento de dar mais tempo para analisar a proposta, mas receou que a iniciativa tenha sido feita em razão da defesa dos interesses das grandes empresas de tecnologia.</strong></p>\n\n<p>“Entendemos o apelo dos demais líderes por mais tempo para analisar. Nós não esperamos que isso não seja fruto do <em>lobby </em>das grandes <em>big techs </em>para impedir que a gente avance na regulamentação da IA, com soberania e determinação e que defenda os interesses do nosso país”, defendeu o deputado.</p>\n\nPL da Misoginia e Microempreendedor individual\n\n<p><strong>Motta também anunciou o adiamento da votação de outros dois projetos: o PL 896/23, que equipara a misoginia — ódio ou aversão às mulheres — ao crime de racismo. O texto torna a prática inafiançável e imprescritível. O texto já passou pelo Senado e, se for aprovado pela Câmara sem alterações, pode seguir para sanção presidencial.</strong></p>\n\n<p>Outro projeto adiado é o Projeto de Lei Complementar (PLP) 108/21, do Senado, que aumenta de R$ 81 mil para R$ 130 mil o limite de receita bruta anual para enquadramento como Microempreendedor Individual (MEI).</p>\n\n<p>O texto também permite que o microempreendedor contrate até dois empregados. Atualmente, a legislação autoriza a contratação de apenas um trabalhador.</p>",
-   "imagem": "dados/imagens/regulamentacao-da-inteligencia-artificial-fica-para-fevereiro.jpg",
-   "autor": "Luciano Nascimento - Repórter da Agência Brasil",
-   "data_iso": "2026-12-21T14:35:00-03:00",
-   "editoria": "Política",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/regulamentacao-da-inteligencia-artificial-fica-para-fevereiro",
-   "tags": [
-    "Presidente da Câmara dos Deputados",
-    "Hugo Motta",
-    "Regulamentação",
-    "inteligência artificial",
-    "incentivo à tecnologia"
-   ]
-  },
-  {
-   "id": "bombeiros-encontram-mais-dois-corpos-apos-chuvas-em-juiz-de-fora",
-   "titulo": "Bombeiros encontram mais dois corpos após chuvas em Juiz de Fora",
-   "resumo": "Mais dois corpos foram encontrados em Juiz de Fora, em MInas Gerais, depois que fortes chuvas causaram desabamentos e deslizamentos no último domingo (20). A informação foi divulgada nesta segunda-feira (21) pelo Corpo de Bombeiros de...",
-   "corpo_html": "<p>Mais dois corpos foram encontrados em Juiz de Fora, em MInas Gerais, depois que fortes chuvas causaram desabamentos e deslizamentos no último domingo (20). A informação foi divulgada nesta segunda-feira (21) pelo Corpo de Bombeiros de Minas Gerais, que contabiliza <strong>quatro mortes depois do temporal</strong>.</p>\n\n<p>As vítimas estavam em uma casa que desabou no bairro Borboleta. Os corpos são de um homem adulto, cuja idade não foi divulgada, e de uma criança de 10 anos.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/chuvas-deixam-dois-mortos-e-dois-desaparecidos-em-juiz-de-fora\" target=\"_blank\" rel=\"noopener nofollow\">Chuvas deixam dois mortos e dois desaparecidos em Juiz de Fora .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/verao-sob-o-efeito-do-el-nino-tera-calor-excessivo-e-chuvas-extremas\" target=\"_blank\" rel=\"noopener nofollow\">Verão sob efeito do El Niño terá calor excessivo e chuvas extremas.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/apos-estragos-de-sabado-rio-tem-previsao-de-mais-pancadas-de-chuvas\" target=\"_blank\" rel=\"noopener nofollow\">Após estragos de sábado, Rio tem previsão de mais pancadas de chuvas.</a></li></ul>No imóvel, havia pelo menos outras seis pessoas, que conseguiram sobreviver à tragédia. </p>\n\n<p><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/chuvas-deixam-dois-mortos-e-dois-desaparecidos-em-juiz-de-fora\" target=\"_blank\" rel=\"noopener nofollow\">O desabamento de outra casa, no bairro Granbery, fez mais duas vítimas, que tiveram seus corpos localizados ainda no domingo</a>. Segundo os bombeiros, os mortos eram um homem de 58 anos e uma mulher de 60 anos.</p>\n\n<p>A filha do casal, uma jovem de 25 anos, foi resgatada com vida.</p>",
-   "imagem": "dados/imagens/bombeiros-encontram-mais-dois-corpos-apos-chuvas-em-juiz-de-fora.jpg",
-   "autor": "Vitor Abdala - repórter da Agência Brasil",
-   "data_iso": "2026-12-21T13:39:00-03:00",
-   "editoria": "Meio Ambiente",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/bombeiros-encontram-mais-dois-corpos-apos-chuvas-em-juiz-de-fora",
-   "tags": [
-    "Chuva",
-    "Temporal",
-    "Minas Gerais",
-    "Juiz de Fora",
-    "Desabamento"
    ]
   },
   {
@@ -1573,45 +1712,6 @@ window.GM_DADOS = {
     "Mortes Violentas",
     "Sistema Nacional de Informações de Segurança Pública",
     "Sinesp"
-   ]
-  },
-  {
-   "id": "moraes-reduz-penas-de-mais-27-condenados-por-atos-golpistas",
-   "titulo": "Moraes reduz penas de mais 27 condenados por atos golpistas",
-   "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), revisou, nesta segunda-feira (21), as penas de mais 27 condenados pelos atos golpistas de 8 de janeiro de 2023, quando apoiadores do ex-presidente Jair Bolsonaro invadiram...",
-   "corpo_html": "<p>O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), revisou, nesta segunda-feira (21), as penas de mais 27 condenados pelos atos golpistas de 8 de janeiro de 2023, quando apoiadores do ex-presidente Jair Bolsonaro invadiram e depredaram as sedes dos Três Poderes, em Brasília.</p>\n\n<p><strong>Com isso, já são 134 os condenados que tiveram as penas revisadas para baixo por Moraes, com base na aplicação da Lei da Dosimetria (<a href=\"https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15402.htm\" target=\"_blank\" rel=\"noopener nofollow\">Lei 15.402/2026</a>)</strong>. Na quinta-feira (18), foram 37 processos despachados, seguidos de 30, na sexta-feira (19) e 40, no sábado (19).</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dosimetria-ja-reduziu-penas-de-107-condenados-por-atos-golpistas\" target=\"_blank\" rel=\"noopener nofollow\">Dosimetria já reduziu penas de 107 condenados por atos golpistas.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-reduz-mais-30-penas-de-condenados-por-atos-golpistas-de-81\" target=\"_blank\" rel=\"noopener nofollow\">Moraes reduz mais 30 penas de condenados por atos golpistas de 8/1.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/ao-validar-lei-da-dosimetria-stf-abre-caminho-para-reducoes-de-pena\" target=\"_blank\" rel=\"noopener nofollow\">Ao validar Lei da Dosimetria, STF abre caminho para reduções de pena .</a></li></ul>A análise é feita com prioridade para condenados presos e aqueles com as menores penas, informou o gabinete do ministro. Todas as decisões podem ser encontradas no <a href=\"https://noticias.stf.jus.br/postsnoticias/8-de-janeiro-confira-o-recalculo-das-penas-dos-condenados/\" target=\"_blank\" rel=\"noopener nofollow\">portal do STF</a>.</p>\n\n<p><strong>O novo cálculo tem por base os critérios definidos no julgamento que validou a Lei da Dosimetria. A análise foi encerrada na terça-feira (15) pelo plenário do STF. </strong>Prevaleceu o voto do relator, o próprio Moraes, que validou parcialmente os novos critérios relativos aos crimes contra o Estado Democrático de Direito. </p>\n\n<p><strong>Pelas novas regras, quando mais de um crime tiver sido cometido a partir de um mesmo ato, prevalece apenas a pena do crime mais grave, sem a necessidade de se somar as penas de cada crime, entre outras mudanças. </strong></p>\n\n<p>Isso permite aglutinar os crimes de tentativa de abolir o Estado Democrático de Direito e o de golpe de Estado, se tiverem sido praticados em um mesmo contexto. </p>\n\n<p>Outra mudança diz respeito aos crimes cometidos no contexto de multidão: pela decisão do plenário, fica aberta a possibilidade de que, nesses casos, haja atenuante e a consequente redução de pena. A hipótese, contudo, deve ser analisada caso a caso. </p>\n\n<p><strong>A legislação também alterou os critérios para a progressão de regime de todos os presos.</strong> Uma das principais mudanças foi a retirada dos crimes contra o Estado Democrático de Direito do rol de delitos praticados mediante violência e grave ameaça, o que reduziu de um quarto para um sexto o tempo mínimo de cumprimento de pena para a concessão do benefício. </p>\n\n<p><strong>A decisão do plenário do STF beneficia diretamente 454 condenados pelos atos golpistas de 8 de janeiro, além dos condenados pela trama golpista que tentou manter Bolsonaro no poder.</strong></p>\n\n<p>Para que a nova legislação tenha efeito, porém, é preciso que cada condenado apresente recurso ao juiz responsável por supervisionar sua execução penal. No caso do 8 de janeiro e da trama golpista, esse magistrado é o próprio Alexandre de Moraes. </p>",
-   "imagem": "dados/imagens/moraes-reduz-penas-de-mais-27-condenados-por-atos-golpistas.jpg",
-   "autor": "Luciano Nascimento - Repórter da Agência Brasil",
-   "data_iso": "2026-12-21T13:04:00-03:00",
-   "editoria": "Justiça",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-reduz-penas-de-mais-27-condenados-por-atos-golpistas",
-   "tags": [
-    "Atos Golpistas",
-    "Condenados",
-    "Revisão",
-    "Penas",
-    "Lei da Dosimetria",
-    "stf"
-   ]
-  },
-  {
-   "id": "governadores-do-nordeste-discutem-recursos-crise-climatica-com-uniao",
-   "titulo": "Governadores do Nordeste discutem recursos e crise climática com União",
-   "resumo": "Governadores, governadoras e representantes dos nove estados da região Nordeste participam, nesta segunda-feira (21), de uma reunião do Consórcio Nordeste – grupo criado em 2019 para estimular a cooperação regional, atrair investimentos e...",
-   "corpo_html": "<p><strong>Governadores, governadoras e representantes dos nove estados da região Nordeste participam, nesta segunda-feira (21), de uma reunião do Consórcio Nordeste – grupo criado em 2019 para estimular a cooperação regional, atrair investimentos e viabilizar projetos conjuntos.</strong></p>\n\n<p>O encontro deve contar com a participação da ministra da Casa Civil, Miriam Belchior, e servirá para que governadoras, governadores e seus representantes discutam investimentos estratégicos e ações de enfrentamento às emergências climáticas. O ministro do Planejamento e Orçamento, Bruno Moretti, também foi convidado, mas não pôde comparecer. </p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/conheca-governadores-senadores-eleitos-e-os-deputados-mais-votados\" target=\"_blank\" rel=\"noopener nofollow\">Conheça governadores e senadores eleitos e os deputados mais votados.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-08/saiba-quais-sao-atribuicoes-dos-governadores-e-vice-governadores\" target=\"_blank\" rel=\"noopener nofollow\">Saiba quais são as atribuições dos governadores e vice-governadores.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-11/desafio-das-mudancas-climaticas-mobiliza-setor-do-turismo-de-natureza\" target=\"_blank\" rel=\"noopener nofollow\">Desafio das mudanças climáticas mobiliza setor do turismo de natureza.</a></li></ul><strong>Segundo a assessoria participam da reunião, presencialmente, em Brasília (DF), os governadores da Bahia, Jerônimo Rodrigues; de Pernambuco, Raquel Lyra, e de Sergipe, Fabio Mitidieri, além do secretário estadual de Comunicação de Alagoas, Wendel Palhares.</strong></p>\n\n<p>Já a governadora do Rio Grande do Norte, Fátima Bezerra, e os governadores da Paraíba, Lucas Ribeiro, e do Piauí, Rafael Fonteles, bem como Jade Romero, vice-governadora do Ceará participam virtualmente do encontro, que também deve contar com as participações de parlamentares nordestinos.</p>\n\n<p>Entre as prioridades em termos de investimentos na região, o <strong>Consórcio Nordeste defende a ampliação de linhas de transmissão e da infraestrutura logística, a atração de indústrias de matriz renovável, o adensamento tecnológico e o avanço dos projetos da Chamada Nordeste, que busca fomentar planos de negócios que contemplem a realização de investimentos estratégicos vinculados à política Nova Indústria Brasil.</strong></p>\n\n<p>Sobre ações de enfrentamento às emergências climáticas, os <strong>participantes pretendem debater e pactuar medidas conjuntas entre os estados diante dos impactos do <em>El Niño</em> e das mudanças climáticas na região.</strong></p>\n\n<p>Os integrantes do consórcio também vão eleger o novo presidente do colegiado para o ano de 2027 e trocar experiências de boas práticas em políticas públicas desenvolvidas pelos estados nordestinos, como o <a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-08/estados-do-nordeste-tentam-atrair-investimentos-para-caatinga-na-cop17\" target=\"_blank\" rel=\"noopener nofollow\">Fundo Caatinga</a> – criado para combater o desmatamento e recuperar áreas degradadas –, além de deliberar sobre resoluções internas do colegiado.</p>\n\n<p><strong>“Unidos, os estados ganham mais força para garantir investimentos e projetos que melhoram a vida do povo nordestino”, afirmou o </strong><a href=\"https://x.com/Jeronimoba13/status/2134959569382326386\" target=\"_blank\" rel=\"noopener nofollow\">governador da Bahia, Jerônimo Rodrigues</a><strong>, em uma publicação nas redes sociais.</strong></p>",
-   "imagem": "dados/imagens/governadores-do-nordeste-discutem-recursos-crise-climatica-com-uniao.jpg",
-   "autor": "Alex Rodrigues - Repórter da Agência Brasil",
-   "data_iso": "2026-12-21T11:36:00-03:00",
-   "editoria": "Política",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governadores-do-nordeste-discutem-recursos-crise-climatica-com-uniao",
-   "tags": [
-    "governadores",
-    "Nordeste",
-    "Investimentos",
-    "União",
-    "Mudanças Climáticas"
    ]
   },
   {
@@ -1951,23 +2051,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "ministerio-da-saude-entrega-sp-3-mil-frascos-de-vacina-contra-mpox",
-   "titulo": "Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox",
-   "resumo": "O Ministério da Saúde entregou nesta sexta-feira (18) três mil frascos da vacina contra a mpox ao estado de São Paulo, que concentra o maior número de casos confirmados no país. Com a aplicação intradérmica, cada frasco permite até cinco...",
-   "corpo_html": "<p><strong>O Ministério da Saúde entregou nesta sexta-feira (18) três mil frascos da vacina contra a mpox ao estado de São Paulo, que concentra o maior número de casos confirmados no país. </strong>Com a aplicação intradérmica, cada frasco permite até cinco aplicações, segundo a pasta.</p>\n\n<p>As doses entregues fazem parte de um novo lote de 25 mil doses da vacina contra a mpox, quantitativo total que o fabricante do imunizante havia disponibilizado ao Brasil. As primeiras remessas estão sendo destinadas a 18 estados que concentram o maior número de casos da doença ou necessitam reforçar seus estoques locais. </p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mpox-entenda-sintomas-transmissao-vacinacao-e-tratamento\" target=\"_blank\" rel=\"noopener nofollow\">Mpox: entenda sintomas, transmissão, vacinação e tratamento.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-confirma-segunda-morte-por-mpox-em-2026\" target=\"_blank\" rel=\"noopener nofollow\">São Paulo confirma segunda morte por mpox em 2026.</a></li></ul><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no WhatsApp</a></p>\n\n<p>“A mpox é uma doença diferente e exige uma estratégia diferente, pois não há recomendação da Organização Mundial da Saúde para a vacinação em massa. Então, a estratégia precisa ser muito bem integrada e bem comunicada. Estamos em contato direto com as autoridades de saúde dos estados para fazer esse enfrentamento”, explicou o secretário-executivo do Ministério da Saúde, Adriano Massuda Massuda.</p>\n\nCenário epidemiológico\n\n<p><strong>Em 2026, o Brasil registrou 3.185 casos de mpox e 5 óbitos decorrentes da doença. </strong>No ano passado, foram 1.081 casos e 2 óbitos. Em 2022, quando houve o pico da doença no país, foram contabilizados 10.591 casos e 14 óbitos.</p>\n\n<p>No estado de São Paulo, em 2026, foram registrados 993 casos e dois óbitos. Neste ano, o estado aplicou 3.120 doses da vacina contra a mpox, das quais 959 foram administradas em dezembro, até o dia 16.</p>\n\nQuem pode se vacinar\n\n<p>A Organização Mundial da Saúde (OMS) não recomenda a vacinação em massa e sim dos grupos de pessoas mais vulneráveis. A mpox é uma doença que evolui para casos graves em pessoas com baixíssima imunidade, especialmente pessoas com HIV/aids com baixa contagem de linfócitos CD4.</p>\n\n<p><strong>Segundo o Ministério da Saúde, para o público mais vulnerável, é fundamental a manutenção do seu tratamento para preservar a imunidade e evitar formas graves de mpox. </strong></p>\n\n<p>Desde ontem (17), o Sistema Único de Saúde (SUS) passou a recomendar a aplicação via subcutânea, prioritariamente, para pessoas vivendo com HIV/aids (PVHA) com contagem de linfócitos T-CD4+ inferior a 200 células/mm³. </p>\n\n<p>A vacinação também é recomendada ao grupo de todas as PVHA com CD4 acima de 200, usuários da profilaxia pré-exposição ao HIV (PrEP), profissionais de laboratório, que manipulam amostras de mpox, e pessoas de 18 a 49 anos após exposição de médio ou alto risco a casos suspeitos, prováveis ou confirmados. </p>\n\n<p>“As pessoas que fazem parte dos grupos elegíveis à vacinação devem procurar o serviço de saúde onde já são acompanhadas. A vacinação não substitui as demais medidas de prevenção”, destacou o ministério, em nota.</p>\n\nComo a mpox é transmitida\n\n<p><strong>A principal forma de transmissão é o contato direto com a pele, com as lesões ou as secreções de uma pessoa infectada. </strong></p>\n\n<p>O vírus também pode passar por contato íntimo, inclusive em relações sexuais; por beijos e abraços que envolvam áreas com lesões; pelo compartilhamento de roupas, toalhas, lençóis e utensílios; por gotículas respiratórias em contato próximo e prolongado; e por animais infectados.</p>\n\nComo se prevenir\n\n<ul>\n\t<li>Evite contato físico próximo com pessoas com suspeita ou confirmação de mpox;</li>\n\t<li>Não toque em lesões, feridas ou crostas de pessoas infectadas;</li>\n\t<li>Não compartilhe roupas, toalhas, lençóis, escovas de dente, talheres e outros objetos pessoais;</li>\n\t<li>Lave as mãos com frequência, com água e sabão, ou use álcool em gel; evite contato com objetos e superfícies que possam estar contaminados;</li>\n\t<li>Procure atendimento ao apresentar sintomas e siga as orientações dos profissionais e</li>\n\t<li>Vacine-se, se fizer parte dos grupos indicados.</li>\n</ul>",
-   "imagem": "dados/imagens/ministerio-da-saude-entrega-sp-3-mil-frascos-de-vacina-contra-mpox.jpeg",
-   "autor": "Agência Brasil",
-   "data_iso": "2026-12-18T20:42:00-03:00",
-   "editoria": "Saúde",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-entrega-sp-3-mil-frascos-de-vacina-contra-mpox",
-   "tags": [
-    "mpox",
-    "Ministério da Saúde",
-    "vacinas"
-   ]
-  },
-  {
    "id": "inscricoes-para-o-sisu-2027-estarao-abertas-de-19-23-de-janeiro",
    "titulo": "Inscrições para o Sisu 2027 estarão abertas de 19 a 23 de janeiro",
    "resumo": "O Ministério da Educação (MEC) publicou nesta sexta-feira (18) o edital do processo seletivo do Sistema de Seleção Unificada (Sisu) 2027. As inscrições são gratuitas e deverão ser feitas de 19 a 23 de janeiro, exclusivamente pela internet,...",
@@ -2118,22 +2201,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "reveillon-da-paulista-tera-shows-de-joelma-alcione-pericles-e-jao",
-   "titulo": "Réveillon da Paulista terá shows de Joelma, Alcione, Péricles e Jão",
-   "resumo": "O Réveillon da Avenida Paulista, em São Paulo, terá 14 horas de shows gratuitos e 16 minutos de queima de fogos silenciosos. A festa terá início às 7h da manhã do dia 31 de dezembro, com a apresentação da dupla de DJs Dubdogz, que vai se...",
-   "corpo_html": "<p><strong>O Réveillon da Avenida Paulista, em São Paulo, terá 14 horas de shows gratuitos e 16 minutos de queima de fogos silenciosos. </strong>A festa terá início às 7h da manhã do dia 31 de dezembro, com a apresentação da dupla de DJs Dubdogz, que vai se apresentar durante a 101ª Corrida Internacional de São Silvestre.</p>\n\n<p>Depois disso, às 13h, a festa prossegue com apresentações religiosas de Flavio Vitor Jr., Frei Gilson e Padre Marcelo Rossi. No final da tarde, o palco reunirá cantores como Lauana Prado, Joelma, Jão, e Alcione. A cantora Baby do Brasil vai encerrar a festa, com apresentação prevista para 1h40.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-11/temporada-de-reveillon-do-rio-comeca-antes-do-natal-e-vai-ate-dia-3\" target=\"_blank\" rel=\"noopener nofollow\">Temporada de réveillon do Rio começa antes do Natal e vai até dia 3.</a></li></ul>Já o cantor Péricles será o responsável pela contagem regressiva para a virada do ano, se apresentando em um especial de pagode dos anos 90 ao lado de Márcio Art, Salgadinho e Netinho de Paula. Segundo a prefeitura, a queima de fogos será silenciosa e deve durar em torno de 16 minutos.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da<strong> Agência Brasil</strong> no WhatsApp</a></p>\n\n<p><strong>De acordo com a Fundação Getúlio Vargas (FGV), a última edição do Réveillon da Paulista reuniu 2,1 milhões de pessoas e injetou R$ 1,4 bilhão na economia. Cerca de 40% desse público era formado por pessoas de fora da capital.</strong></p>\n\n<p>Os shows na Avenida Paulista:</p>\n\n<ul>\n\t<li>• 7h – Dubdogz</li>\n\t<li>• 13h – Flavio Vitor Jr.</li>\n\t<li>• 14h30 – Frei Gilson</li>\n\t<li>• 15h45 – Padre Marcelo Rossi</li>\n\t<li>• 17h20 – Lauana Prado</li>\n\t<li>• 18h40 – Joelma</li>\n\t<li>• 20h – Jão</li>\n\t<li>• 22h – Alcione</li>\n\t<li>• 23h20 – Péricles, Márcio Art, Salgadinho e Netinho de Paula</li>\n\t<li>• 1h40 – Baby do Brasil</li>\n</ul>",
-   "imagem": "dados/imagens/reveillon-da-paulista-tera-shows-de-joelma-alcione-pericles-e-jao.jpg",
-   "autor": "Elaine Patricia Cruz – Repórter da Agência Brasil",
-   "data_iso": "2026-12-17T20:06:00-03:00",
-   "editoria": "Cultura",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/reveillon-da-paulista-tera-shows-de-joelma-alcione-pericles-e-jao",
-   "tags": [
-    "Reveillon da Paulista",
-    "São Paulo"
-   ]
-  },
-  {
    "id": "o-que-a-gente-faz-e-o-medo-precisamos-falar-sobre-a-mpox",
    "titulo": "‘O que a gente faz? E o medo?’: precisamos falar sobre a mpox",
    "resumo": "Ele chegou ao hospital com uma queixa bastante comum: “corpo ruim” e dor de garganta. Eram aqueles dias logo após o segundo turno das eleições de 2026, quando a apreensão pela possível vitória de Flávio Bolsonaro deu lugar à euforia pela...",
@@ -2150,42 +2217,6 @@ window.GM_DADOS = {
     "política",
     "saúde",
     "saúde pública"
-   ]
-  },
-  {
-   "id": "estudantes-da-uerj-denunciam-racismo-em-grupo-de-whatsapp",
-   "titulo": "Estudantes da Uerj denunciam racismo em grupo de WhatsApp",
-   "resumo": "A Universidade do Estado do Rio de Janeiro (Uerj) abriu um processo de apuração sobre comentários racistas publicados em um grupo de WhatsApp criado para acolher calouros da Faculdade de Direito. Em nota divulgada nesta quinta-feira (17),...",
-   "corpo_html": "<p>A Universidade do Estado do Rio de Janeiro (Uerj) abriu um processo de apuração sobre comentários racistas publicados em um grupo de <em>WhatsApp </em>criado para acolher calouros da Faculdade de Direito. Em nota divulgada nesta quinta-feira (17), a universidade afirmou que <strong>\"o teor das colocações dos estudantes é absolutamente inaceitável\"</strong>. </p>\n\n<p>As mensagens foram enviadas há cerca de seis meses, mas vieram a público recentemente após terem sido denunciadas por universitários.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-11/camara-aprova-protocolo-nacional-para-combater-racismo-nas-escolas\" target=\"_blank\" rel=\"noopener nofollow\">Câmara aprova protocolo nacional para combater racismo nas escolas.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/presenca-de-negros-na-pos-graduacao-chega-35-brancos-sao-maioria\" target=\"_blank\" rel=\"noopener nofollow\">Presença de negros na pós-graduação chega a 35%; brancos são maioria.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-09/justica-aumenta-indenizacao-estudantes-vitimas-de-racismo-na-uerj\" target=\"_blank\" rel=\"noopener nofollow\">Justiça aumenta indenização a estudantes vítimas de racismo na Uerj.</a></li></ul><strong>O alvo era um estudante negro que teve a cor da pele associada à criminalidade</strong>. Entre as ofensas, estavam expressões como \"mais provável de ser preso”, “o mais bandido” e “isso não é hora de preto tá falando\".</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil </strong>no WhatsApp</a></p>\n\n<p>\"A universidade repudia este comportamento e está mobilizada desde o primeiro momento para identificação, escuta dos envolvidos, responsabilização e implementação de novas ações de conscientização sobre o combate a diferentes formas de preconceito. A Ouvidoria da Uerj já foi acionada sobre a denúncia e está apurando o caso com máxima celeridade e cuidado\", diz a Uerj, em nota.  </p>\n\n<p>Na nota, a universidade reitera que não tolera o racismo, a injúria racial, o capacitismo e as demais manifestações discriminatórias.</p>\n\n<p>\"O fato de esta ocorrência ter se dado em grupo privado do ambiente digital não diminui a sua gravidade\", acrescenta. </p>\n\n<p><a href=\"https://agenciabrasil.ebc.com.br/educacao/noticia/2025-12/cotas-raciais-da-uerj-completam-22-anos-e-mudam-trajetorias-de-vida\" target=\"_blank\" rel=\"noopener nofollow\">A Uerj foi a primeira instituição do país a implantar um sistema de cotas raciais em processos seletivos de ingresso nos cursos de graduação</a>.</p>\n\nMedidas adotadas\n\n<p>De acordo com a Uerj, <strong>a direção da Faculdade de Direito instaurou procedimento análogo ao de uma sindicância para reunir os elementos da denúncia e está tratando a situação também em uma perspectiva pedagógica</strong>, propondo o debate com todo o corpo discente, servidores e docentes sobre a importância de respeitar as diferenças e agir em cumprimento às leis.</p>\n\n<p>A Superintendência de Equidade Étnico-racial e de Gênero tem se reunido com representações estudantis e coletivos interessados em discutir a questão, no contexto da Política Institucional de Combate aos Assédios e Discriminações, Racismo e Injúria Racial, que, por sua vez, é estruturada para a escuta e o acolhimento sigiloso, a apuração séria dos fatos e a implementação de ações educativas e preventivas no combate a essas violências.</p>\n\n<p>A universidade diz ainda que a Comissão Permanente de Combate aos Assédios, Discriminações, Racismo e Injúria Racial tem atuado na prevenção e na educação para a consciência sobre esses e outros preconceitos e a necessidade de mudança. </p>\n\nProjeto de lei \n\n<p>Mobilizados pelo caso, os deputados federais Talíria Petrone (PSOL-RJ) e Orlando Silva (PCdoB-SP) propuseram, nesta quinta-feira, na Câmara dos Deputados, um projeto de lei que estabelece a obrigatoriedade da criação de comissões permanentes de enfrentamento ao racismo nas instituições de ensino superior, com participação de estudantes, professores e técnicos administrativos, assegurando o protagonismo da população negra e dos coletivos negros.</p>\n\n<p>As instituições também deverão criar e divulgar protocolos específicos de acolhimento às vítimas, garantindo atendimento humanizado, escuta qualificada, orientação sobre direitos, proteção contra retaliações e encaminhamento para assistência psicossocial e jurídica, quando necessário.</p>\n\n<p>O texto prevê ainda medidas para identificar e combater a discriminação nas relações acadêmicas e de trabalho, nas práticas pedagógicas, nos processos de avaliação e nos mecanismos de acesso e permanência estudantil.</p>\n\nRacismo é crime\n\n<p>O racismo é crime imprescritível e inafiançável, previsto na Constituição e na <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l7716.htm\" target=\"_blank\" rel=\"noopener nofollow\">Lei 7.716/1989</a>,  apelidada de Lei Caó, em referência ao militante e político negro Carlos Alberto Oliveira dos Santos, o Caó.</p>\n\n<p>Ocorrências de racismo, injúria racial ou discriminação racial podem ser registradas de forma presencial ou online em delegacia comum ou especializada.</p>\n\n<p>As denúncias podem ser feitas pelo Disque Direitos Humanos - Disque 100. O serviço funciona diariamente, 24 horas por dia, incluindo sábados, domingos e feriados. As ligações podem ser feitas de todo o Brasil, por meio de discagem direta e gratuita, de qualquer terminal telefônico fixo ou móvel, bastando discar 100. </p>\n\n<p>O canal oficial de denúncias do Ministério da Igualdade Racial (MIR) é ouvidoria@igualdaderacial.gov.br.</p>",
-   "imagem": "dados/imagens/estudantes-da-uerj-denunciam-racismo-em-grupo-de-whatsapp.jpg",
-   "autor": "Mariana Tokarnia - Repórter da Agência Brasil",
-   "data_iso": "2026-12-17T18:19:00-03:00",
-   "editoria": "Direitos Humanos",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/estudantes-da-uerj-denunciam-racismo-em-grupo-de-whatsapp",
-   "tags": [
-    "racismo",
-    "população negra",
-    "Uerj",
-    "universidade pública"
-   ]
-  },
-  {
-   "id": "programa-caminhos-da-reportagem-vence-premio-de-tvs-latinoamericanas",
-   "titulo": "Programa Caminhos da Reportagem vence prêmio de TVs latinoamericanas",
-   "resumo": "O programa Caminhos da Reportagem, da TV Brasil, venceu na noite de terça-feira (15) o Prêmio TAL 2026, na categoria Conteúdo com perspectiva de Gênero e Diversidade. O programa vencedor foi A Nova Roupa do Machismo, veiculado em março de...",
-   "corpo_html": "<p>O programa <em>Caminhos da Reportagem</em>, da <strong>TV Brasil</strong>, venceu na noite de terça-feira (15) o Prêmio TAL 2026, na categoria Conteúdo com perspectiva de Gênero e Diversidade. O programa vencedor foi<em> A Nova Roupa do Machismo</em>, veiculado em março de 2026, e que já foi destaque em outras <a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/caminhos-da-reportagem-da-tv-brasil-vence-premio-feac-de-jornalismo\" target=\"_blank\" rel=\"noopener nofollow\">premiações</a>. </p>\n\n<p>Anualmente, a Rede TAL premia os melhores conteúdos produzidos pelas emissoras públicas, educativas e culturais da América Latina. O grupo é composta hoje por 104 canais, de 20 países, entre eles a <strong>Empresa Brasil de Comunicação (EBC)</strong>. </p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ebc-lanca-edital-de-r-70-milhoes-para-o-audiovisual-independente\" target=\"_blank\" rel=\"noopener nofollow\">EBC e Ancine lançam edital para produções audiovisuais independentes.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/ebc-aprova-politica-de-diversidade-e-inclusao\" target=\"_blank\" rel=\"noopener nofollow\">EBC aprova política de diversidade e inclusão .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-passa-exibir-caminhos-da-reportagem-aos-sabados\" target=\"_blank\" rel=\"noopener nofollow\">TV Brasil passa a exibir Caminhos da Reportagem aos sábados.</a></li></ul><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no WhatsApp</a></p>\n\n<p><strong>Assista ao programa premiado</strong></p><p>O episódio <em>A Nova Roupa do Machismo</em> foi um trabalho de imersão em conteúdos online, entre memes, ameaças, vazamento de dados, comentários, postagens e deepfakes pornográficas, para entender as estratégias usadas para transformar mulheres de destaque em alvos virtuais.<br>\n<br>\nA reportagem mostrou como o discurso de ódio gera engajamento e lucro a quem comete esse tipo de crime online, com o aval das plataformas digitais. Foram entrevistadas mulheres que sofrem esse tipo de perseguição e que têm a coragem de expor a misoginia que percorre as redes sociais, num evidente reflexo do que ocorre na realidade do país.  </p>\n\n<blockquote>\n<p>\"Receber esse prêmio é uma honra para a nossa equipe. Fortalece ainda mais o Caminhos da Reportagem e o projeto de TV pública brasileira, que em 2027 completa 20 anos. E vencer o TAL falando sobre violência de gênero, um tema tão delicado e importante, em um país onde os índices de feminicídio são alarmantes, é ainda mais gratificante”, afirma a repórter Ana Graziela Aguiar.</p>\n</blockquote>\n\n<p>Além de Ana Graziela, a equipe do programa é composta por Acácio Barros (produção); JM Barboza (reportagem cinematográfica); Yuri Ledesma (​​​​​​​técnico operacional), Rafael Carvalho (auxílio técnico); Carina Dourado (edição); Rivaldo Martins (montagem e finalização de imagens) e Aleixo Leite (arte). </p>",
-   "imagem": "dados/imagens/programa-caminhos-da-reportagem-vence-premio-de-tvs-latinoamericanas.jpg",
-   "autor": "Agência Brasil",
-   "data_iso": "2026-12-17T15:20:00-03:00",
-   "editoria": "Direitos Humanos",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/programa-caminhos-da-reportagem-vence-premio-de-tvs-latinoamericanas",
-   "tags": [
-    "TV Brasil",
-    "EBC",
-    "caminhos da reportagem",
-    "violência contra a mulher"
    ]
   },
   {
@@ -2206,23 +2237,6 @@ window.GM_DADOS = {
     "santos",
     "Athletico-PR",
     "Sorteio"
-   ]
-  },
-  {
-   "id": "professor-andre-aires-espancado-no-rio-recebe-alta-hospitalar",
-   "titulo": "Professor André Aires, espancado no Rio, recebe alta hospitalar",
-   "resumo": "Depois de passar 32 dias internado, o professor e escritor André Aires, de 42 anos, recebeu alta nesta quarta-feira (16) do Hospital Municipal Miguel Couto, na Gávea, zona sul da cidade. O educador foi barbaramente espancado por vários...",
-   "corpo_html": "<p><strong>Depois de passar 32 dias internado, o professor e escritor André Aires, de 42 anos, recebeu alta nesta quarta-feira (16) do Hospital Municipal Miguel Couto, na Gávea, zona sul da cidade.</strong></p>\n\n<p>O educador foi barbaramente <a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-11/policia-do-rio-prende-mais-dois-envolvidos-em-agressoes-professor\" target=\"_blank\" rel=\"noopener nofollow\">espancado por vários homens</a>, após tentar defender uma mulher, que era espancada e ligar para a polícia. A Polícia Militar foi acionada, ficou poucos minutos no local e foi embora.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/professor-andre-aires-espancado-no-rio-deixa-cti-apos-18-dias\" target=\"_blank\" rel=\"noopener nofollow\">Professor André Aires, espancado no Rio, deixa a CTI após 18 dias.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-11/manifestantes-reunem-se-na-lapa-para-cobrar-justica-por-andre-aires\" target=\"_blank\" rel=\"noopener nofollow\">Manifestantes reúnem-se na Lapa para cobrar justiça por André Aires.</a></li></ul>Assim que os policiais saíram, o grupo ligado ao agressor perseguiu André e o companheiro, fizeram ofensas homofóbicas e iniciaram o espancamento.  A vítima levou chutes, socos, cadeiradas e foi arrastado para fora praticamente desacordado. </p>\n\n<p><strong>André Aires foi levado em estado grave ao Hospital Municipal Miguel Couto, onde passou por cirurgia, ficou em coma induzido, precisou de traqueostomia. </strong>Ele <a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/professor-andre-aires-espancado-no-rio-deixa-cti-apos-18-dias\" target=\"_blank\" rel=\"noopener nofollow\">deixou o CTI no início do mês</a>. </p>\n\n<p>Em comunicado divulgado nas redes sociais, a família e apoiadores celebraram a recuperação do professor, mas informaram que André precisou mudar de endereço por medida de segurança contra possíveis represálias dos agressores. </p>",
-   "imagem": "dados/imagens/professor-andre-aires-espancado-no-rio-recebe-alta-hospitalar.jpg",
-   "autor": "Douglas Corrêa - Repórter da Agência Brasil",
-   "data_iso": "2026-12-16T21:30:00-03:00",
-   "editoria": "Direitos Humanos",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/professor-andre-aires-espancado-no-rio-recebe-alta-hospitalar",
-   "tags": [
-    "André Aires",
-    "Violência",
-    "Homofobia"
    ]
   },
   {
@@ -2410,26 +2424,6 @@ window.GM_DADOS = {
     "aviões",
     "Colisão",
     "solo"
-   ]
-  },
-  {
-   "id": "calderano-encerra-2026-com-titulo-inedito-para-o-pais-no-wtt-finals",
-   "titulo": "Calderano encerra 2026 com título inédito para o país no WTT Finals",
-   "resumo": "Após iniciar a temporada como vice-líder do ranking mundial, o mesatenista brasileiro fechou 2026 com o título inédito para o Brasil na disputa de simples masculina do WTT Finals, torneio que reúne os 16 melhores da temporada. Na final...",
-   "corpo_html": "<p>Após iniciar a temporada como vice-líder do ranking mundial, o mesatenista brasileiro fechou 2026 com o título inédito para o Brasil na disputa de simples masculina do WTT Finals, torneio que reúne os 16 melhores da temporada. Na final disputada no último domingo (14), em Hong Kong, o carioca de 30 anos derrotou o japonês Shunsuke Togami (6º no ranking) por 4 set a 3, com parciais de 9/11, 11/8, 7/11, 11/9, 11/5, 9/11 e 11/2.</p>\n\n<p>Após a conquista, Calderano detalhou a estratégia adotada para derrotar o asiático na decisão.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/calderano-vence-chines-de-virada-e-avanca-quartas-do-wtt-finals\" target=\"_blank\" rel=\"noopener nofollow\">Calderano vence chinês de virada e avança às quartas do WTT Finals .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-02/hugo-calderano-vira-numero-2-do-mundo-e-1o-sul-americano-na-posicao\" target=\"_blank\" rel=\"noopener nofollow\">Hugo Calderano vira número 2 do mundo e 1º sul-americano na posição.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-07/dupla-calderashi-avanca-final-do-wtt-star-contender-em-sao-paulo\" target=\"_blank\" rel=\"noopener nofollow\">Dupla \"Calderashi\" avança à final do WTT Star Contender em São Paulo.</a></li></ul>\"Muitas vezes, as pessoas veem os melhores momentos, os rallies espetaculares, mas o tênis de mesa é um jogo muito decidido no saque, na recepção e nos detalhes. Quando você reúne dois jogadores com tanta potência, muitas vezes o objetivo é não deixar o outro atacar primeiro. São esses pequenos pontos que fazem a diferença no final. Acho que foi uma decisão muito tática, e o nível foi subindo do início ao fim”, ressaltou o brasileiro em depoimento ao site da Confederação Brasileira de Tênis de Mesa (CBTM).</p>\n\n<blockquote>\n\n \n\n \n\n \n\n \n\n<a href=\"https://www.instagram.com/reel/Dg5aPcKSfUe/?utm_source=ig_embed&amp;amp;utm_campaign=loading\" target=\"_blank\" rel=\"noopener nofollow\"></a>\n\n<a href=\"https://www.instagram.com/reel/Dg5aPcKSfUe/?utm_source=ig_embed&amp;amp;utm_campaign=loading\" target=\"_blank\" rel=\"noopener nofollow\">Ver esse post no Instagram</a>\n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n<p><a href=\"https://www.instagram.com/reel/Dg5aPcKSfUe/?utm_source=ig_embed&amp;amp;utm_campaign=loading\" target=\"_blank\" rel=\"noopener nofollow\">Um post compartilhado por World Table Tennis (@wtt)</a></p>\n\n</blockquote>\n\n<p>Calderano iniciou o WTT finals na sétima posição do ranking. Até chegar à decisão, enfileirou vitórias implacáveis contra adversários de peso. Despachou o número 1 do mundo, o japonês Sora Matsushima (4 sets a 0) nas quartas de final e,  na semi. Eliminou o chinês Chuquin Wang (4 sets a 1), atual vice-líder do ranking e campeão do WTT Finals do ano passado.</p>\n\n<p>&gt;&gt; Siga o canal da Agência Brasil no <a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">WhatsApp</a></p>\n\n<p>“É um título muito especial, principalmente depois de um ano com tantos altos e baixos\", analisou o carioca, que após levantar a taça no domingo (13) subiu para a quinta posição no <a href=\"https://www.ittf.com/wp-content/uploads/2026/12/2026_51_SEN_MS.html\" target=\"_blank\" rel=\"noopener nofollow\"><strong>ranking da Federação Internacional de Tênis de Mesa (ITTF).</strong></a></p>\n\n<p>Em fevereiro, pela primeira vez na carreira, Calderano alcançou a vice-liderança do ranking e também tornou-se o primeiro atleta das Américas a ocupar o segundo lugar na lista da ITTF. Na ocasião, ele ascendeu terceira para a segunda colocação após faturar o bronze no WTT Star Contender em Doha (Catar). Depois, Calderano oscilou em algumas competições. Mesmo assim, arrematou os troféus de simples da ITTF Americas Cup, do WTT Star Contender São José dos Campos e do Campeonato Pan-Americano. Também foi campeão inédito nas duplas mistas ao lado da paulista Bruna Takahashi Singapore Smash.</p>\n\n<p>“Tive alguns problemas de saúde, problemas pessoais, várias coisas aconteceram. São situações sobre as quais não costumo falar para todo mundo, mas são coisas da vida. Sempre mantive a cabeça muito forte, fui resiliente, e acho que isso me torna cada vez mais forte. Consigo superar essas adversidades e buscar maneiras de continuar melhorando\", concluiu o mesatenista.</p>",
-   "imagem": "dados/imagens/calderano-encerra-2026-com-titulo-inedito-para-o-pais-no-wtt-finals.jpg",
-   "autor": "Agência Brasil",
-   "data_iso": "2026-12-14T20:01:00-03:00",
-   "editoria": "Esporte",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/calderano-encerra-2026-com-titulo-inedito-para-o-pais-no-wtt-finals",
-   "tags": [
-    "Esportes",
-    "Hugo Calderano",
-    "título inédito",
-    "WTT Finals",
-    "Campeão",
-    "Ranking Mundial"
    ]
   },
   {
