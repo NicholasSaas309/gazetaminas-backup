@@ -8,7 +8,7 @@ window.GM_DADOS = {
   "Brasil de Fato"
  ],
  "credito_fonte": "Agência Brasil • ONU News • Agência Pública • Brasil de Fato",
- "atualizado_em": "2026-12-23T11:53:51.001138+00:00",
+ "atualizado_em": "2026-12-23T18:17:50.077758+00:00",
  "editorias": [
   "Política",
   "Economia",
@@ -24,10 +24,502 @@ window.GM_DADOS = {
  ],
  "noticias": [
   {
+   "id": "operacao-contra-ataques-em-brasilia-prende-suspeito-com-bombas-em-sp",
+   "titulo": "Operação contra ataques em Brasília prende suspeito com bombas em SP",
+   "resumo": "O integrante de suposto grupo investigado por planejar ataques violentos contra autoridades e prédios públicos em Brasília (DF) foi detido em flagrante, em Diadema, na Grande São Paulo, nesta quarta-feira (23). Segundo a Polícia Civil do...",
+   "corpo_html": "<p><strong>O integrante de suposto grupo investigado por planejar ataques violentos contra autoridades e prédios públicos em Brasília (DF) foi detido em flagrante, em Diadema, na Grande São Paulo, nesta quarta-feira (23).</strong></p>\n\n<p>Segundo a Polícia Civil do Distrito Federal (PCDF), com o homem - cujo nome não foi divulgado - foram encontrados um fuzil e artefatos explosivos que poderiam ser empregados em eventual atentado político no dia da posse presidencial.</p>\n\n<blockquote>\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/operacao-busca-15-suspeitos-de-planejar-ataques-em-brasilia\" target=\"_blank\" rel=\"noopener nofollow\">Operação busca 15 suspeitos de planejar ataques em Brasília.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-rodoviaria-federal-inicia-operacao-natal-nesta-quinta-feira\" target=\"_blank\" rel=\"noopener nofollow\">Polícia Rodoviária Federal inicia Operação Natal nesta quinta-feira.</a></li></ul>“Eram explosivos com potencial danoso gigantesco”, afirmou o coordenador de Inteligência da Polícia Civil, Maurílio Coelho.</p>\n</blockquote>\n\n<p>De acordo com o delegado, o material recolhido ainda vai ser periciado, mas análise preliminar já indicou que um dos artefatos apreendidos, montado com pregos e parafusos, tinha “altíssimo caráter danoso”, podendo causar estragos e ferir pessoas em um raio de ao menos 5 metros.</p>\n\n<p><strong>Os grupos de troca de mensagens se organizavam de forma sofisticada, com intenção de cometer atos extremistas no Distrito Federal. O homem detido se apresentava como instrutor de tiro, embora não seja cadastrado na Polícia Federal (PF), informou o delegado.</strong></p>\n\n<p>A Justiça Federal autorizou buscas e apreensões em endereços ligados a mais14 indivíduos, apontados como lideranças de grupos investigados na <strong>Operação Anti Impetum</strong>. Um dos alvos da primeira fase da operação foi expulso da corporação policial ainda no curso de formação.</p>\n\n<p>“Neste momento, não queremos falar muito sobre o ex-policial, por conta de um aspecto que vai ser muito importante para o futuro das investigações”, disse o delegado. Com as provas recolhidas hoje, a polícia vai aprofundar a apuração sobre os grupos que reuniam “centenas de pessoas\", incluindo um <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-10/homem-e-preso-ao-tentar-inavadir-sede-do-stf-em-brasilia\" target=\"_blank\" rel=\"noopener nofollow\">homem detido em outubro deste ano</a> ao tentar pular a grade do Supremo Tribunal Federal (STF).</p>\n\n<p>“Não dá para todos serem alvo da investigação inicial, porque alguns são espectadores. Há organizadores nos grupos de mensagem, administradores e os que compartilham dados concretos ali”, explicou Coelho.</p>\n\n<p><strong>As diligências foram cumpridas em sete estados: SP, GO, MG, PR, PE, MT, RJ e SC. Embora nenhum dos investigados seja morador do Distrito Federal - onde não foram cumpridos mandados judiciais - a coordenação coube à PCDF, porque eles planejavam atentados na capital federal.</strong></p>\n\n<p>A operação contou com o apoio das policias civis de oito estados, além da Polícia Federal, da Agência Brasileira de Inteligência (Abin) e do Ministério da Justiça e Segurança Pública.</p>\n\n<p><strong>Os agentes apreenderam, em Abreu e Lima (PE), uma arma de fogo de fabricação caseira, calibre 22. Com o investigado também foi encontrado material que serviria para a fabricação de armas artesanais</strong>.</p>\n\n<p><strong>Até a publicação desta reportagem, as autoridades avaliavam se decretavam a prisão em flagrante do homem, o que depende da perícia sobre o potencial lesivo da arma.</strong></p>\n\n<p>Em outro estado, por determinação judicial, a polícia apreende armas com registro regular de colecionador, atirador desportivo e caçador (CAC). Celulares e outros dispositivos eletrônicos  recolhidos vão passar por extração de dados para o aprofundamento do inquérito.</p>\n\nPosse presidencial\n\n<p><strong>Embora a operação ocorra a poucos dias da posse presidencial, marcada para 5 de janeiro de 2027, a polícia informa que até o momento não há elementos concretos que confirmem o planejamento de ataque específico na data da cerimônia de posse do presidente eleito.</strong></p>\n\n<p>“Nos elementos que subsidiaram a operação não há indicação clara de que os atos estavam sendo preparados para a data da posse presidencial”, afirmou o diretor do Departamento de Inteligência, Tecnologia e Gestão da Informação da PCDF, Kleber Júnior.</p>\n\n<p><strong>Inicialmente, os investigados vão responder por associação criminosa, porte de explosivo (no caso do preso em São Paulo) e, em alguns casos, por racismo. O processo tramita na Justiça Federal, após o Tribunal de Justiça do Distrito Federal declinar da competência.</strong></p>",
+   "imagem": "dados/imagens/operacao-contra-ataques-em-brasilia-prende-suspeito-com-bombas-em-sp.jpg",
+   "autor": "Alex Rodrigues - Repórter da Agência Brasil",
+   "data_iso": "2026-12-23T15:10:00-03:00",
+   "editoria": "Geral",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/operacao-contra-ataques-em-brasilia-prende-suspeito-com-bombas-em-sp",
+   "tags": [
+    "Operação Anti Impetum",
+    "PCDF",
+    "Distrito Federal",
+    "ataques em Brasília"
+   ]
+  },
+  {
+   "id": "funai-vai-usar-tecnologia-para-comprovar-presenca-ancestral-indigena",
+   "titulo": "Funai vai usar tecnologia para comprovar presença ancestral indígena",
+   "resumo": "Um acordo de cooperação técnica entre a Fundação Nacional dos Povos Indígenas (Funai) e o Museu da Amazônia (Musa), firmado nesta quarta-feira (23), vai reforçar o processo de demarcação e proteção de terras indígenas com o uso de uma...",
+   "corpo_html": "<p>Um acordo de cooperação técnica entre a Fundação Nacional dos Povos Indígenas (Funai) e o Museu da Amazônia (Musa), firmado nesta quarta-feira (23), vai reforçar o processo de demarcação e proteção de terras indígenas com o uso de uma tecnologia que vai mapear os territórios e identificar sinais arqueológicos da presença de ancestrais.</p>\n\n<p>O acerto prevê a utilização do Lidar (<em>Light Detection and Ranging, </em>termo em inglês para<em> </em>detecção e medição de distância por luz), uma ferramenta que coleta dados, mede distâncias e gera mapas tridimensionais de alta precisão por meio de pulsos de <em>laser</em>. <strong>A proposta é produzir evidências em áreas onde há escassez de documentação, para comprovar a presença no território</strong>.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/apenas-4-em-cada-10-brasileiros-conhecem-alguma-etnia-indigena\" target=\"_blank\" rel=\"noopener nofollow\">Apenas 4 em cada 10 brasileiros conhecem alguma etnia indígena.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/raoni-ensinou-que-alegria-tambem-e-forma-de-resistencia-diz-professor\" target=\"_blank\" rel=\"noopener nofollow\">Raoni ensinou que alegria também é forma de resistência, diz professor.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/encontro-no-rio-debate-futuro-da-literatura-indigena-no-brasil\" target=\"_blank\" rel=\"noopener nofollow\">Encontro no Rio debate futuro da literatura indígena no Brasil.</a></li></ul>Segundo a presidente da Funai, Lucia Baré, a identificação de antigas aldeias, redes de estradas, geoglifos e áreas de terra preta subsidiará políticas públicas indigenistas.</p>\n\n<p>“Pode contribuir para os processos de demarcação de terras indígenas ao revelar evidências da ocupação ancestral desses territórios, muitas das quais permanecem ocultas sob a cobertura florestal”, diz.</p>\n\nProteção e memória\n\n<p>O equipamento pode ser empregado de forma remota, com o uso de drones e outros veículos menos invasivos, que poderão acessar áreas preservadas, sem a necessidade de desmatamento.</p>\n\n<p>De acordo com o coordenador do projeto de mapeamento na Funai, João Francisco Maria, <strong>o uso da ferramenta permite muitas outras aplicações além da regularização fundiária, como o monitoramento e a proteção de povos indígenas em isolamento voluntário e o resgate da memória e do patrimônio histórico dos povos indígenas</strong>.</p>\n\n<p>Além disso, as informações levantadas podem dar mais robustez a processos de licenciamento ambiental, acrescentando o componente ancestral indígena.</p>\n\n<p>“A Funai sai na frente com essa iniciativa inovadora, no âmbito da administração pública, que aproveita o potencial do Lidar para ampliar o impacto das políticas indigenistas”, diz.</p>\n\n<p>Francisco Maria também reforça que a regulação do uso da ferramenta de forma mais ampla ainda é necessária, mas que, no termo do acordo com o Musa, foi assegurada à Funai a exclusividade sobre a aplicação dos dados e dos produtos gerados.</p>\n\n<p>O Musa será o financiador do projeto e também atuará no compartilhamento da tecnologia e do conhecimento adquirido no projeto <em>Amazônia Revelada: mapeando legados culturais</em>, coordenado pelo arqueólogo Eduardo Góes Neves, em parceria com pesquisadores e comunidades tradicionais da floresta.</p>\n\n<p>Os trabalhos de mapeamento serão iniciados nos estados do Amazonas e do Acre, a partir de um plano de trabalho e cronograma a serem elaborados em conjunto entre o Musa e as diretorias da Funai.</p>",
+   "imagem": "dados/imagens/funai-vai-usar-tecnologia-para-comprovar-presenca-ancestral-indigena.jpg",
+   "autor": "Fabíola Sinimbú - repórter da Agência Brasil",
+   "data_iso": "2026-12-23T14:29:00-03:00",
+   "editoria": "Direitos Humanos",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/funai-vai-usar-tecnologia-para-comprovar-presenca-ancestral-indigena",
+   "tags": [
+    "Povos Indígenas",
+    "demarcação de terra indígena",
+    "funai",
+    "museu da amazônia"
+   ]
+  },
+  {
+   "id": "frei-gustavo-medela-cobra-papel-do-estado-pelos-mais-pobres-e-critica-consumismo-no-natal",
+   "titulo": "Frei Gustavo Medela cobra papel do Estado pelos mais pobres e critica consumismo no Natal",
+   "resumo": "A solidariedade mobilizada no período natalino precisa resultar em cobrança permanente por políticas públicas e em compromisso cotidiano com a população mais vulnerável ao longo de 2027. A avaliação é do frade franciscano Frei Gustavo...",
+   "corpo_html": "A solidariedade mobilizada no período natalino precisa resultar em cobrança permanente por políticas públicas e em compromisso cotidiano com a população mais vulnerável ao longo de 2027. A avaliação é do frade franciscano Frei Gustavo Medela, que também criticou o peso do consumismo nas celebrações de fim de ano em entrevista ao Conexão BdF, da […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/23/frei-gustavo-medela-cobra-papel-do-estado-pelos-mais-pobres-e-critica-consumismo-no-natal/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-23T17:17:39+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/23/frei-gustavo-medela-cobra-papel-do-estado-pelos-mais-pobres-e-critica-consumismo-no-natal/",
+   "tags": [
+    "Geral",
+    "Ações Solidárias",
+    "amparo aos pobres",
+    "assistência social",
+    "ceias comunitárias",
+    "celebrações de fim de ano"
+   ]
+  },
+  {
+   "id": "direitos-humanos-com-participacao-popular-um-balanco-da-nossa-atuacao-na-comissao-de-cidad",
+   "titulo": "Direitos humanos com participação popular: um balanço da nossa atuação na Comissão de Cidadania, Direitos humanos e Participação Popular na Alepe",
+   "resumo": "No dia 10 de dezembro de 2026, data em que celebramos os 78 anos da Declaração Universal dos Direitos Humanos, a Assembleia Legislativa de Pernambuco (Alepe) realizou uma sessão solene para marcar o encerramento de um ciclo. Digo...",
+   "corpo_html": "No dia 10 de dezembro de 2026, data em que celebramos os 78 anos da Declaração Universal dos Direitos Humanos, a Assembleia Legislativa de Pernambuco (Alepe) realizou uma sessão solene para marcar o encerramento de um ciclo. Digo encerramento apenas porque estamos em fim de legislatura, mas esta celebração significou, acima de tudo, a reafirmação […]\n<p><a href=\"https://www.brasildefato.com.br/colunista/dani-portela/2026/12/23/direitos-humanos-com-participacao-popular-um-balanco-da-nossa-atuacao-na-comissao-de-cidadania-direitos-humanos-e-participacao-popular-na-alepe/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Dani Portela",
+   "data_iso": "2026-12-23T17:02:39+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/colunista/dani-portela/2026/12/23/direitos-humanos-com-participacao-popular-um-balanco-da-nossa-atuacao-na-comissao-de-cidadania-direitos-humanos-e-participacao-popular-na-alepe/",
+   "tags": [
+    "alepe",
+    "comissão de direitos humanos",
+    "democracia e direitos humanos",
+    "direitos humanos",
+    "pernambuco",
+    "recife"
+   ]
+  },
+  {
+   "id": "congresso-promulga-decreto-que-dificulta-aborto-legal-para-meninas-vitimas-de-estupro",
+   "titulo": "Congresso promulga decreto que dificulta aborto legal para meninas vítimas de estupro",
+   "resumo": "O Congresso Nacional promulgou, nesta quarta-feira (23), o decreto legislativo que dificulta o acesso ao aborto legal para crianças e adolescentes vítimas de violência sexual. O texto suspende a Resolução 258/2024 do Conselho Nacional dos...",
+   "corpo_html": "O Congresso Nacional promulgou, nesta quarta-feira (23), o decreto legislativo que dificulta o acesso ao aborto legal para crianças e adolescentes vítimas de violência sexual. O texto suspende a Resolução 258/2024 do Conselho Nacional dos Direitos da Criança e do Adolescente (Conanda), que orientava o atendimento humanizado dessas meninas. Por se tratar de decreto legislativo, […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/23/congresso-promulga-decreto-que-dificulta-aborto-legal-para-meninas-vitimas-de-estupro/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-23T15:57:24+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/23/congresso-promulga-decreto-que-dificulta-aborto-legal-para-meninas-vitimas-de-estupro/",
+   "tags": [
+    "Direitos",
+    "aborto em adolescentes",
+    "aborto em meninas",
+    "aborto legal",
+    "aborto legal no Brasil",
+    "aborto legal para meninas"
+   ]
+  },
+  {
+   "id": "planalto-afirma-que-seguranca-para-a-posse-de-lula-esta-garantida",
+   "titulo": "Planalto afirma que segurança para a posse de Lula está garantida",
+   "resumo": "O Palácio do Planalto afirmou que as forças de segurança estão preparadas para assegurar a proteção da população, das autoridades e das delegações nacionais e internacionais que estarão em Brasília nos próximos dias para a posse do...",
+   "corpo_html": "<p>O Palácio do Planalto afirmou que as forças de segurança estão preparadas para assegurar a proteção da população, das autoridades e das delegações nacionais e internacionais que estarão em Brasília nos próximos dias para a posse do presidente Luiz Inácio Lula da Silva, marcada para o dia 5 de janeiro. A manifestação ocorreu após a deflagração da <a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/operacao-busca-15-suspeitos-de-planejar-ataques-em-brasilia\" target=\"_blank\" rel=\"noopener nofollow\">Operação Anti Impetum, da Polícia Civil do Distrito Federal, contra 15 suspeitos de planejar ataques</a> na capital federal.</p>\n\n<p>Em nota, o governo disse que a operação demonstra a efetividade do trabalho integrado das instituições na identificação antecipada de potenciais ameaças, permitindo a adoção de medidas antes que eventuais ações violentas se concretizem.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/operacao-busca-15-suspeitos-de-planejar-ataques-em-brasilia\" target=\"_blank\" rel=\"noopener nofollow\">Operação busca 15 suspeitos de planejar ataques em Brasília.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mpf-processa-influenciador-e-redes-sociais-por-ataques-ana-elisa\" target=\"_blank\" rel=\"noopener nofollow\">MPF processa influenciador e redes sociais por ataques a Ana Elisa .</a></li></ul>Ainda segundo o governo, o planejamento de segurança da posse presidencial envolve o trabalho permanente e coordenado dos órgãos de inteligência e das forças de segurança, com ações de monitoramento, avaliação de riscos e prevenção.</p>\n\n<p>Nesta quarta-feira (23), foram cumpridos mandados em oito estados: Goiás, Rio de Janeiro, Santa Catarina, Pernambuco, São Paulo, Minas Gerais, Paraná e Mato Grosso.</p>\n\n<p>Os policiais investigam uma rede interestadual articulada por meio de grupos de mensagens e redes sociais, para ações violentas contra instituições públicas situadas em Brasília, em período próximo à posse presidencial. Entre os locais mencionados nas comunicações analisadas estão o Congresso Nacional, o Senado Federal, o Palácio do Planalto, aeroportos e o metrô de Brasília.</p>\n\n<p>Os alvos da operação são suspeitos de participar de uma estrutura que envolve mobilização, administração de grupos, recrutamento, financiamento, logística, treinamento, aquisição de armas e munições, além do planejamento das ações violentas.</p>\n\n<p>A operação contou com o apoio da inteligência da Polícia Federal e das Polícias Civis de Pernambuco, São Paulo, Rio de Janeiro e Goiás, a partir de informações encaminhadas pelo Laboratório de Operações Cibernéticas (CiberLab) do Ministério da Justiça e Segurança Pública (MJSP) e pela Agência Brasileira de Inteligência (Abin).</p>",
+   "imagem": "dados/imagens/planalto-afirma-que-seguranca-para-a-posse-de-lula-esta-garantida.jpg",
+   "autor": "Luciano Nascimento - Repórter da Agência Brasil",
+   "data_iso": "2026-12-23T12:56:00-03:00",
+   "editoria": "Política",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/planalto-afirma-que-seguranca-para-a-posse-de-lula-esta-garantida",
+   "tags": [
+    "Operação Anti Impetum",
+    "Polícia Civil do DF",
+    "posse do Presidente Lula",
+    "suspeitos",
+    "ataques"
+   ]
+  },
+  {
+   "id": "sobe-para-dois-numero-de-mortos-em-desabamento-na-grande-sp",
+   "titulo": "Sobe para dois número de mortos em desabamento na Grande SP",
+   "resumo": "O Corpo de Bombeiros encontrou o corpo de uma segunda vítima do desabamento de uma casa de três andares, ocorrido na madrugada desta quarta-feira (23) em Franco da Rocha, na Grande São Paulo. De acordo com os bombeiros, as vítimas são duas...",
+   "corpo_html": "<p>O Corpo de Bombeiros encontrou o corpo de uma segunda vítima do desabamento de uma casa de três andares, ocorrido na madrugada desta quarta-feira (23) em Franco da Rocha, na Grande São Paulo. De acordo com os bombeiros, as vítimas são duas mulheres.</p>\n\n<p><strong>Elas seriam a mãe e a avó da adolescente de 17 anos que foi resgatada, com vida, mais cedo.</strong> Com a ajuda de cães farejadores, os bombeiros prosseguem com as buscas pelo pai da jovem, que ainda estaria sob os escombros.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/casa-de-tres-andares-desaba-na-grande-sao-paulo\" target=\"_blank\" rel=\"noopener nofollow\">Casa de três andares desaba na Grande São Paulo.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/bombeiros-confirmam-morte-em-imovel-que-desabou-na-grande-sp\" target=\"_blank\" rel=\"noopener nofollow\">Bombeiros confirmam morte em imóvel que desabou na Grande SP.</a></li></ul><strong>A Defesa Civil interditou preventivamente quatro imóveis que ficam na parte superior do talude que deslizou e provocou o desabamento.</strong> As famílias foram encaminhadas para as casas de parentes.</p>\n\n<p>Segundo a Defesa Civil, as chuvas podem ter sido o motivo do desabamento.</p>",
+   "imagem": "dados/imagens/sobe-para-dois-numero-de-mortos-em-desabamento-na-grande-sp.jpg",
+   "autor": "Vitor Abdala - Repórter da Agência Brasil",
+   "data_iso": "2026-12-23T12:49:00-03:00",
+   "editoria": "Geral",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/sobe-para-dois-numero-de-mortos-em-desabamento-na-grande-sp",
+   "tags": [
+    "casa",
+    "desabamento",
+    "São Paulo",
+    "mortos",
+    "resgate"
+   ]
+  },
+  {
+   "id": "dez-dias-apos-chegada-de-oleo-praias-atingidas-no-litoral-nordestino-ja-estao-quase-100-li",
+   "titulo": "Dez dias após chegada de óleo, praias atingidas no litoral nordestino já estão quase 100% limpas; investigação segue aberta",
+   "resumo": "Os moradores do litoral da região Nordeste do Brasil viram ressurgir, desde o último dia 13, manchas de óleo nas praias, especialmente da Paraíba, Pernambuco e Rio Grande do Norte. O óleo trouxe lembranças ruins de um trauma recente,...",
+   "corpo_html": "Os moradores do litoral da região Nordeste do Brasil viram ressurgir, desde o último dia 13, manchas de óleo nas praias, especialmente da Paraíba, Pernambuco e Rio Grande do Norte. O óleo trouxe lembranças ruins de um trauma recente, especialmente para aquelas e aqueles que vivem do turismo e da pesca artesanal. Foram atingidas pelo […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/23/dez-dias-apos-chegada-de-oleo-praias-atingidas-no-litoral-nordestino-ja-estao-quase-100-limpas-investigacao-segue-aberta/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-23T15:28:37+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/23/dez-dias-apos-chegada-de-oleo-praias-atingidas-no-litoral-nordestino-ja-estao-quase-100-limpas-investigacao-segue-aberta/",
+   "tags": [
+    "Socioambiental",
+    "manchas de óleo",
+    "óleo nas praias",
+    "paraíba",
+    "pernambuco",
+    "praias"
+   ]
+  },
+  {
+   "id": "inmetro-um-em-cada-5-produtos-de-natal-fiscalizados-estao-irregulares",
+   "titulo": "Inmetro: um em cada 5 produtos de Natal fiscalizados estão irregulares",
+   "resumo": "O Instituto Nacional de Metrologia, Qualidade e Tecnologia (Inmetro) fiscalizou 1.153.049 produtos durante a Operação Natal Seguro 2026. Ao todo, toram identificados 205.211 itens com irregularidade, o equivalente a 17,8% do que foi...",
+   "corpo_html": "<p><strong>O Instituto Nacional de Metrologia, Qualidade e Tecnologia (Inmetro) fiscalizou 1.153.049 produtos durante a Operação Natal Seguro 2026. </strong></p>\n\n<p><strong>Ao todo, toram identificados 205.211 itens com irregularidade, o equivalente a 17,8% do que foi vistoriado em todo o país.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-rodoviaria-federal-inicia-operacao-natal-nesta-quinta-feira\" target=\"_blank\" rel=\"noopener nofollow\">Polícia Rodoviária Federal inicia Operação Natal nesta quinta-feira.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/superlua-na-antevespera-de-natal-sera-maior-desde-fevereiro-de-2019\" target=\"_blank\" rel=\"noopener nofollow\">Superlua na antevéspera de Natal será a maior desde fevereiro de 2019.</a></li></ul>A ação foi realizada durante o mês de novembro, em parceria com órgãos que integram a Rede Brasileira de Metrologia Legal e Qualidade do Inmetro.</p>\n\n<p>O objetivo é garantir que o consumidor não seja lesado durante as compras de Natal, e que haja concorrência justa e leal entre os comerciantes nas relações de consumo.</p>\n\n<p>Segundo o presidente do Inmetro, Márcio André Brito, a fiscalização do órgão é complementar ao olhar atento do consumidor em relação às informações disponíveis nos produtos e em suas embalagens.</p>\n\n<blockquote>\n<p>“A escolha consciente, somada ao trabalho realizado pelo Inmetro e pelos órgãos delegados, contribui para prevenir riscos e garantir mais segurança nas relações de consumo.”</p>\n</blockquote>\n\nItens\n\n<p>Na operação, foram vistoriados itens como brinquedos, bicicletas de uso infantil, artigos de iluminação natalina e alimentos típicos das festas de fim de ano.</p>\n\n<p>De acordo com o órgão, <strong>os principais problemas identificados foram ausência do Selo do Inmetro, falta de informações obrigatórias e a quantidade inferior ao declarado nas embalagens.</strong></p>\n\n<p>Os brinquedos foram a categoria com maior número de unidades irregulares. Foram 196.414, entre os 1.027.260 fiscalizados, o equivalente a 19,12%.</p>\n\n<p>Já a bicicleta de uso infantil foi, em termos percentuais, a categoria mais irregular. Com 46,23% das unidades irregulares, o equivalente a 3.669 unidades das 7.936 fiscalizadas.</p>\n\n<p>Na categoria iluminação de natal, apenas 117 unidades de mangueiras luminosas estavam irregulares, do total de 15.327 unidades fiscalizadas.</p>\n\nAlimentos\n\n<p>Os alimentos embalados na ausência do consumidor, como panetones, <em>chester</em>, peru, tender, pernil, azeites e frutas cristalizadas, também foram fiscalizados na operação, para constatar se os produtos pré-medidos correspondiam à quantidade informada no rótulo.</p>\n\n<p>Nesse tipo de vistoria, foram identificadas 1.871 unidades com irregularidades. Entre eles 505 azeites e 386 panetones, que apresentaram principalmente ausência da indicação quantitativa na embalagem e diferenças entre a quantidade declarada e o conteúdo verificado.</p>",
+   "imagem": "dados/imagens/inmetro-um-em-cada-5-produtos-de-natal-fiscalizados-estao-irregulares.jpg",
+   "autor": "Fabíola Sinimbú – Repórter da Agência Brasil",
+   "data_iso": "2026-12-23T12:09:00-03:00",
+   "editoria": "Geral",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/inmetro-um-em-cada-5-produtos-de-natal-fiscalizados-estao-irregulares",
+   "tags": [
+    "Inmetro",
+    "Operação Natal Seguro"
+   ]
+  },
+  {
+   "id": "paraguai-declara-catastrofe-climatica-em-todo-o-pais",
+   "titulo": "Paraguai declara catástrofe climática em todo o país",
+   "resumo": "O presidente do Paraguai, Pedro Alliana, declarou nesta quarta-feira (23) uma catástrofe climática em todo o país. A medida, segundo ele, permitirá ao governo mobilizar as Forças Armadas para auxiliar nos trabalhos de retirada e resgate em...",
+   "corpo_html": "<p>O presidente do Paraguai, Pedro Alliana, declarou nesta quarta-feira (23) uma catástrofe climática em todo o país. A medida, segundo ele, permitirá ao governo mobilizar as Forças Armadas para auxiliar nos trabalhos de retirada e resgate em meio a inundações generalizadas.</p>\n\n<p>O El Niño mais intenso já registrado está provocando fortes chuvas em grande parte da América do Sul e causou graves inundações no Paraguai.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/verao-sob-o-efeito-do-el-nino-tera-calor-excessivo-e-chuvas-extremas\" target=\"_blank\" rel=\"noopener nofollow\">Verão sob efeito do El Niño terá calor excessivo e chuvas extremas.</a></li></ul>Segundo o relatório atualizado da Administração Nacional de Navegação e Portos, o rio Paraguai voltou a ter seu nível elevado em aproximadamente 15 centímetros, nas estações de medição localizadas nas principais cidades ao longo de sua margem.</p>\n\n<p>Concepción registrou uma alta de 15 centímetros, atingindo 9,65 metros. Assunção, por sua vez, apresentou uma subida de 15 centímetros nas últimas 24 horas, alcançando um nível de 8,82 metros.</p>\n\n<p>Alberdi foi um dos pontos que registrou a maior elevação, de 22 centímetros, chegando a uma altura de 9,56 metros, enquanto Pilar atingiu 8,81 metros, com um aumento de 16 centímetros nas últimas horas.</p>\n\nDesaceleração no norte\n\n<p>Nas últimas 24 horas, as estações localizadas no Chaco e em parte do norte da região Oriental registraram uma desaceleração na elevação do nível das águas.</p>\n\n<p>A estação de Fuerte Olimpo registrou uma alta de 6,75 metros, dois centímetros a menos do que na medição anterior. Situação semelhante ocorreu na estação de Isla Margarita, que registra atualmente máxima de 7,31 metros.</p>\n\n<p>Em Vallemí, o nível das águas permaneceu inalterado no último período de avaliação, mantendo-se em 7,84 metros de altura.</p>\n\nFronteiras\n\n<p>As fortes chuvas provocaram a cheia de rios e levaram ao fechamento temporário de uma importante passagem na fronteira com a Argentina na segunda-feira (21).</p>\n\n<p>A ponte internacional San Ignacio de Loyola, que liga a cidade paraguaia de José Falcón à argentina Clorinda, foi interditada após os rios Paraguai e Pilcomayo transbordarem.</p>\n\n<p>As enchentes deixaram caminhões parados, ruas alagadas e residentes em situação de risco.</p>\n\n<p>As chuvas também provocaram estragos do outro lado da fronteira com o Brasil, no estado de Mato Grosso do Sul, que faz divisa com o Paraguai. Extensas áreas da cidade de Fátima do Sul ficaram inundadas.</p>\n\n<p>Segundo o governo estadual, equipes de emergência foram mobilizadas após um fim de semana de chuvas intensas. Cerca de 40 municípios declararam situação de emergência.</p>\n\n<p><em>*Com informações da Reuters e da Medios del Estado</em></p>",
+   "imagem": "dados/imagens/paraguai-declara-catastrofe-climatica-em-todo-o-pais.jpg",
+   "autor": "Agência Brasil*",
+   "data_iso": "2026-12-23T11:48:00-03:00",
+   "editoria": "Internacional",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/paraguai-declara-catastrofe-climatica-em-todo-o-pais",
+   "tags": [
+    "Emergência Ambiental",
+    "Paraguai",
+    "Cheias",
+    "El Niño",
+    "Catástrofe Climática",
+    "eventos climátios extremos"
+   ]
+  },
+  {
+   "id": "mte-240-mil-pessoas-ainda-nao-sacaram-o-abono-salarial-de-2026",
+   "titulo": "MTE: 240 mil pessoas ainda não sacaram o abono salarial de 2026",
+   "resumo": "Cerca de 240 mil pessoas deixaram de sacar o abono salarial de 2026, informou o Ministério do Trabalho e Emprego (MTE). Segundo a pasta, 239.683 pagamentos ainda estão pendentes de saque, totalizando aproximadamente R$ 263,3 milhões. Os...",
+   "corpo_html": "<p><strong>Cerca de 240 mil pessoas deixaram de sacar o abono salarial de 2026, informou o Ministério do Trabalho e Emprego (MTE). Segundo a pasta, 239.683 pagamentos ainda estão pendentes de saque, totalizando aproximadamente R$ 263,3 milhões.</strong></p>\n\n<p>Os trabalhadores têm até o dia 30 de dezembro de 2026 para retirar os valores. Os saques podem ser feitos nas agências da Caixa Econômica Federal e do Banco do Brasil.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-previa-da-inflacao-sobe-067-em-dezembro\" target=\"_blank\" rel=\"noopener nofollow\">Prévia da inflação acelera em dezembro e faz ano fechar em 5,08%.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/anac-amplia-presenca-de-fiscais-em-19-aeroportos-do-pais\" target=\"_blank\" rel=\"noopener nofollow\">Anac amplia presença de fiscais em 19 aeroportos do país.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/rio-espera-receber-11-milhao-de-turistas-nas-proximas-duas-semanas\" target=\"_blank\" rel=\"noopener nofollow\">Rio espera receber 1,1 milhão de turistas nas próximas duas semanas.</a></li></ul>Segundo o ministério, até o dia 21 de dezembro foram emitidas 26.873.350 ordens de pagamento no valor total de R$ 33,42 bilhões. Os valores são referentes ao ano-base 2024 e às revisões de exercícios anteriores. Do total, 26.633.667 pagamentos já foram feitos, correspondendo a R$ 33,16 bilhões. A taxa de cobertura do benefício alcançou 99,11%.</p>\n\n<p><strong>O estado de São Paulo concentra o maior número de benefícios ainda não sacados, com 33.344 pagamentos. Na sequência, estão Minas Gerais, com 31.940, e Rio de Janeiro, com 19.965.</strong></p>\n\n<p>O valor do benefício é proporcional ao período trabalhado no ano-base, variando de R$ 136,00 a R$ 1.621,00 em 2026. Os trabalhadores vinculados ao PIS recebem o pagamento do abono salarial pela Caixa Econômica Federal. Pelo Banco do Brasil recebem aqueles vinculados ao Pasep.</p>\n\n<p>Os trabalhadores podem consultar o direito ao benefício pelo aplicativo carteira de trabalho digital ou pelo portal Gov.br. Na carteira de trabalho digital, basta acessar a opção benefícios, selecionar abono salarial e consultar as informações referentes ao exercício de 2026. </p>\n\n<p><strong>Vale destacar que o encerramento do calendário anual não implica a perda automática do direito ao abono salarial. O prazo prescricional para recebimento do benefício é de cinco anos, contados da data da primeira disponibilização para pagamento.</strong></p>\n\n<p>As informações sobre a regularização do pagamento podem ser obtidas nas superintendências regionais do Trabalho e Emprego ou pela Central Alô Trabalho, no telefone 158.</p>\n\nQuem tem direito\n\n<p><strong>Têm direito ao abono salarial 2026 os trabalhadores que atendem aos seguintes requisitos:</strong></p>\n\n<ul>\n\t<li>estar cadastrado no PIS/Pasep há pelo menos cinco anos, contados a partir do primeiro vínculo com empregador contribuinte;</li>\n\t<li>ter recebido remuneração média mensal de até R$ 2.766,00 no ano-base 2024;</li>\n\t<li>ter exercido atividade remunerada por, no mínimo, 30 dias, consecutivos ou não, durante o ano-base;</li>\n\t<li>ter os dados informados corretamente pelo empregador no eSocial.</li>\n</ul>",
+   "imagem": "dados/imagens/mte-240-mil-pessoas-ainda-nao-sacaram-o-abono-salarial-de-2026.jpg",
+   "autor": "Luciano Nascimento - Repórter da Agência Brasil",
+   "data_iso": "2026-12-23T11:40:00-03:00",
+   "editoria": "Economia",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mte-240-mil-pessoas-ainda-nao-sacaram-o-abono-salarial-de-2026",
+   "tags": [
+    "Abono salarial 2026",
+    "trabalhadores",
+    "Caixa",
+    "Banco do Brasil"
+   ]
+  },
+  {
+   "id": "prefeito-do-rio-sanciona-taxa-do-turismo-na-cidade-0",
+   "titulo": "Prefeito do Rio sanciona taxa do turismo na cidade",
+   "resumo": "Os visitantes que forem ao Rio de Janeiro na Semana Santa deverão pagar a cobrança diária de turismo da cidade, de até R$ 20. O prefeito do Rio, Eduardo Cavaliere, sancionou, sem vetos, a lei que institui a Taxa de Promoção e Fomento ao...",
+   "corpo_html": "<p>Os visitantes que forem ao Rio de Janeiro na Semana Santa deverão pagar a cobrança diária de turismo da cidade, de até R$ 20. O prefeito do Rio, Eduardo Cavaliere, sancionou, sem vetos, a lei que institui a Taxa de Promoção e Fomento ao Turismo (TPFT).</p>\n\n<p><strong>Publicada no <em>Diário Oficial do Município</em> nesta quarta-feira (23), a lei tem prazo mínimo de 90 dias para entrar em vigor.</strong></p>\n\n<blockquote>\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/oscar-do-turismo-rio-e-eleito-melhor-destino-de-praia-sul-americano\" target=\"_blank\" rel=\"noopener nofollow\">Oscar do Turismo: Rio é eleito melhor destino de praia sul-americano.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/camara-do-rio-aprova-taxa-para-turistas-que-se-hospedarem-na-cidade\" target=\"_blank\" rel=\"noopener nofollow\">Câmara do Rio aprova taxa para turistas que se hospedarem na cidade.</a></li></ul>“Esta lei entra em vigor na data de sua publicação, produzindo efeitos quanto à incidência da Taxa de Promoção e Fomento ao Turismo - TPFT a partir do primeiro dia do exercício financeiro subsequente ao de sua publicação, observado o prazo mínimo de noventa dias, contados da data de sua publicação”, diz o texto da sanção do prefeito.</p>\n</blockquote>\n\n<p><strong>Os turistas que moram no exterior terão que pagar R$ 20,00 por dia de hospedagem ou estadia de curta duração</strong>, com o limite de até sete dias por permanência em um mesmo período contínuo na capital fluminense.</p>\n\n<p><strong>Esse valor será reduzido em 50% para visitantes residentes em outros estados do Brasil, independentemente de sua nacionalidade</strong>. Haverá redução ainda de 10% após o quinto dia de um mesmo período contínuo de hospedagem ou estadia de curta duração e passa para menos 25% no sexto e no sétimo dias para os dois tipos de visitantes.</p>\n\n<p><strong>O valor será atualizado anualmente na</strong> forma da legislação municipal aplicável à atualização monetária dos tributos municipais.</p>\n\n<p>A lei, de autoria do vereador Márcio Ribeiro (PSD) e da Comissão de Constituição, Justiça e Redação da Câmara dos Vereadores do Rio de Janeiro, define que estão isentos do pagamento da TPFT os contribuintes com residência habitual no estado do Rio de Janeiro; menores de 12 anos; e os trabalhadores envolvidos em eventos que ocorrerem no município, com realização comprovada por declaração do organizador.</p>\n\n<p><strong>A cobrança será feita a turistas que se hospedarem em hotéis e pousadas</strong> e ainda, conforme o texto da sanção, nas modalidades de alojamento temporário “oferecidas mediante remuneração, ainda que disponibilizadas por pessoas físicas ou por intermédio de plataformas digitais”.</p>\n\n<p>A TPFT terá que ser paga também pelos passageiros de cruzeiros marítimos que desembarquem no município para realizar atividades de visitação turística. “Os dias de efetiva visitação turística dos passageiros de cruzeiros marítimos equiparam-se aos dias de hospedagem”.</p>\n\n<p>O recolhimento da cobrança poderá ser feito de forma única ou por dia, conforme o período de incidência da taxa. É proibida a exigência de recolhimento da taxa equivalente ao período cujo pagamento tenha sido devidamente comprovado.</p>\n\n<p>Os responsáveis tributários pela cobrança e pelo recolhimento da TPFT serão os prestadores de serviços de hospedagem, independentemente de sua forma de constituição; os locadores de imóveis destinados à locação por temporada ou estadia de curta duração; as pessoas físicas ou jurídicas que intermedeiam operações de hospedagem ou de locação por temporada ou estadia de curta duração, inclusive por meio de plataformas digitais, quando responsáveis pelo recebimento dos respectivos pagamentos; e as operadoras de cruzeiros marítimos.</p>\n\n<p>O texto informa ainda que a cobrança da taxa não será condição para o ingresso ou a circulação dos visitantes no território municipal, “nem para o livre acesso às praias e ao mar, observada a legislação federal”.</p>\n\nDebates\n\n<p>A criação da taxa gerou muito debate na Câmara dos Vereadores do Rio, com a resistência de parlamentares contrários à cobrança, mas acabou sendo aprovada, em segunda discussão, no dia 10 de dezembro. Os recursos serão destinados ao Fundo Municipal de Turismo. A justificativa do vereador Márcio Ribeiro, ao propor a nova taxa, foi de que o município tem gastos relevantes com conservação e os visitantes precisavam contribuir para reduzir esse impacto.</p>",
+   "imagem": "dados/imagens/prefeito-do-rio-sanciona-taxa-do-turismo-na-cidade-0.jpg",
+   "autor": "Cristina Índio do Brasil - Repórter da Agência Brasil",
+   "data_iso": "2026-12-23T11:34:00-03:00",
+   "editoria": "Economia",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prefeito-do-rio-sanciona-taxa-do-turismo-na-cidade-0",
+   "tags": [
+    "Rio de Janeiro",
+    "taxa do turismo",
+    "Sanção"
+   ]
+  },
+  {
+   "id": "na-justica-estado-de-pernambuco-nega-responsabilidade-pela-fachada-de-predio-do-cinema-sao",
+   "titulo": "Na Justiça, Estado de Pernambuco nega responsabilidade pela fachada de prédio do Cinema São Luiz",
+   "resumo": "A entrada do Cinema São Luiz e seu emblemático letreiro vermelho são um dos elementos mais cativantes da paisagem da Rua da Aurora, no bairro da Boa Vista, de forte presença no imaginário local e ganhando importantes projeções nacionais e...",
+   "corpo_html": "A entrada do Cinema São Luiz e seu emblemático letreiro vermelho são um dos elementos mais cativantes da paisagem da Rua da Aurora, no bairro da Boa Vista, de forte presença no imaginário local e ganhando importantes projeções nacionais e internacionais nos últimos anos. Mas basta um olhar ligeiramente mais acima para localizar um contraste […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/23/na-justica-estado-de-pernambuco-nega-responsabilidade-pela-fachada-de-predio-do-cinema-sao-luiz/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Rostand Tiago",
+   "data_iso": "2026-12-23T14:22:40+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/23/na-justica-estado-de-pernambuco-nega-responsabilidade-pela-fachada-de-predio-do-cinema-sao-luiz/",
+   "tags": [
+    "Cultura",
+    "cinema são luiz",
+    "condomínio do Duarte Coelho",
+    "condomínio inadimplente",
+    "conservação do imóvel",
+    "conservação do patrimônio"
+   ]
+  },
+  {
+   "id": "rosario-do-sul-rs-perde-emenda-de-r-398-mil-destinada-a-catadores-e-caso-e-denunciado-ao-m",
+   "titulo": "Rosário do Sul (RS) perde emenda de R$ 398 mil destinada a catadores e caso é denunciado ao MP",
+   "resumo": "Rosário do Sul (RS) deixou de receber uma emenda parlamentar de R$ 398 mil destinada à construção de um galpão de triagem para catadores de materiais recicláveis. O caso foi denunciado ao Ministério Público e ao Ministério do Meio Ambiente...",
+   "corpo_html": "Rosário do Sul (RS) deixou de receber uma emenda parlamentar de R$ 398 mil destinada à construção de um galpão de triagem para catadores de materiais recicláveis. O caso foi denunciado ao Ministério Público e ao Ministério do Meio Ambiente e Mudança do Clima pelo Grupo de Amigos da Associação de Catadores do município, que […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/23/rosario-do-sul-rs-perde-emenda-de-r-398-mil-destinada-a-catadores-e-caso-e-denunciado-ao-mp/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-23T14:07:38+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/23/rosario-do-sul-rs-perde-emenda-de-r-398-mil-destinada-a-catadores-e-caso-e-denunciado-ao-mp/",
+   "tags": [
+    "Cidades",
+    "Associação de Catadores",
+    "auxílio financeiro",
+    "caminhão municipal",
+    "catadores de recicláveis",
+    "Coleta Seletiva"
+   ]
+  },
+  {
+   "id": "russia-e-ucrania-intensificam-ataques-as-vesperas-da-tregua-de-natal-e-ano-novo",
+   "titulo": "Rússia e Ucrânia intensificam ataques às vésperas da trégua de Natal e Ano Novo",
+   "resumo": "A Rússia e a Ucrânia intensificaram os ataques mútuos nesta quarta-feira (23), poucas horas antes do início de uma trégua temporária de Natal e Ano Novo. Enquanto forças russas lançaram mísseis e drones contra Kiev e outras cidades...",
+   "corpo_html": "A Rússia e a Ucrânia intensificaram os ataques mútuos nesta quarta-feira (23), poucas horas antes do início de uma trégua temporária de Natal e Ano Novo. Enquanto forças russas lançaram mísseis e drones contra Kiev e outras cidades ucranianas, autoridades de Moscou afirmaram ter interceptado centenas de drones ucranianos em diferentes regiões do país, incluindo […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/23/russia-e-ucrania-intensificam-ataques-as-vesperas-da-tregua-de-natal-e-ano-novo/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Serguei Monin",
+   "data_iso": "2026-12-23T14:03:32+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/23/russia-e-ucrania-intensificam-ataques-as-vesperas-da-tregua-de-natal-e-ano-novo/",
+   "tags": [
+    "Internacional",
+    "acordos de trégua",
+    "armas de precisão",
+    "ataques",
+    "ataques a cidades",
+    "Ataques a Infraestrutura"
+   ]
+  },
+  {
+   "id": "bombeiros-confirmam-morte-em-imovel-que-desabou-na-grande-sp",
+   "titulo": "Bombeiros confirmam morte em imóvel que desabou na Grande SP",
+   "resumo": "O Corpo de Bombeiros localizou o corpo de uma mulher no imóvel de três andares que desabou em Franco da Rocha, na Grande São Paulo, na madrugada desta quarta-feira (23). Os bombeiros continuam buscando mais duas pessoas que estão...",
+   "corpo_html": "<p>O Corpo de Bombeiros localizou o corpo de uma mulher no imóvel de três andares que desabou em Franco da Rocha, na Grande São Paulo, na madrugada desta quarta-feira (23).<strong> Os bombeiros continuam buscando mais duas pessoas que estão desaparecidas.</strong></p>\n\n<p><strong>Mais cedo, uma adolescente foi resgatada com vida dos escombros</strong>. Mais três pessoas estariam no imóvel no momento do desabamento: o pai, a mãe e a avó da jovem.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/casa-de-tres-andares-desaba-na-grande-sao-paulo\" target=\"_blank\" rel=\"noopener nofollow\">Casa de três andares desaba na Grande São Paulo.</a></li></ul><strong>Por enquanto, os bombeiros não sabem dizer se o corpo encontrado é da mãe ou da avó. Neste momento, eles tentam retirar os últimos escombros sobre a vítima para conseguir retirar o corpo.</strong></p>\n\n<p>As buscas seguem pelos outros dois desaparecidos, de acordo com o Corpo de Bombeiros.</p>",
+   "imagem": "dados/imagens/bombeiros-confirmam-morte-em-imovel-que-desabou-na-grande-sp.jpg",
+   "autor": "Vitor Abdala - Repórter da Agência Brasil",
+   "data_iso": "2026-12-23T10:49:00-03:00",
+   "editoria": "Geral",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/bombeiros-confirmam-morte-em-imovel-que-desabou-na-grande-sp",
+   "tags": [
+    "casa",
+    "desabamento",
+    "São Paulo",
+    "morte"
+   ]
+  },
+  {
+   "id": "ipca-15-sobe-067-em-dezembro-e-fecha-2026-em-508-acima-do-teto-da-meta",
+   "titulo": "IPCA-15 sobe 0,67% em dezembro e fecha 2026 em 5,08%, acima do teto da meta",
+   "resumo": "O Índice Nacional de Preços ao Consumidor Amplo-15 (IPCA-15), considerado a prévia da inflação oficial do país, subiu 0,67% em dezembro e encerrou 2026 com alta acumulada de 5,08%. Os dados foram divulgados nesta quarta-feira (23) pelo...",
+   "corpo_html": "O Índice Nacional de Preços ao Consumidor Amplo-15 (IPCA-15), considerado a prévia da inflação oficial do país, subiu 0,67% em dezembro e encerrou 2026 com alta acumulada de 5,08%. Os dados foram divulgados nesta quarta-feira (23) pelo Instituto Brasileiro de Geografia e Estatística (IBGE). O resultado mensal acelerou 0,45 ponto percentual em relação a novembro, […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/23/ipca-15-sobe-067-em-dezembro-e-fecha-2026-em-508-acima-do-teto-da-meta/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-23T13:47:21+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/23/ipca-15-sobe-067-em-dezembro-e-fecha-2026-em-508-acima-do-teto-da-meta/",
+   "tags": [
+    "Economia",
+    "água e esgoto",
+    "alimentos",
+    "alimentos fora de casa",
+    "alimentos no domicílio",
+    "aumento de preços"
+   ]
+  },
+  {
+   "id": "policia-rodoviaria-federal-inicia-operacao-natal-nesta-quinta-feira",
+   "titulo": "Polícia Rodoviária Federal inicia Operação Natal nesta quinta-feira",
+   "resumo": "A Polícia Rodoviária Federal (PRF) inicia à zero hora desta quinta-feira (24) a Operação Natal, nas rodovias federais do país. Com reforço do efetivo de policiais e maior fiscalização, a ação vai até o dia 27 de dezembro. Durante o...",
+   "corpo_html": "<p>A Polícia Rodoviária Federal (PRF) inicia à zero hora desta quinta-feira (24) a Operação Natal, nas rodovias federais do país. Com reforço do efetivo de policiais e maior fiscalização, a ação vai até o dia 27 de dezembro.</p>\n\n<p><strong>Durante o período, os policiais atuarão em pontos estratégicos das rodovias, equipados com viaturas, etilômetros para identificar o consumo de álcool pelos motoristas, além de radares portáteis.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ministerio-da-seguranca-publica-fica-com-pf-e-prf-abin-vai-para-o-mj\" target=\"_blank\" rel=\"noopener nofollow\">Ministério da Segurança Pública fica com PF e PRF; Abin vai para o MJ.</a></li></ul>Este ano, a operação tem como foco a segurança da viagem em família. Além de identificar condutas de risco, o trabalho também tem como objetivo garantir o transporte adequado de passageiros, animais de estimação e acomodação adequada de bagagens.</p>\n\n<p><strong>De acordo com nota divulgada pela corporação, o excesso de passageiros compromete a visibilidade do motorista, dificulta manobras evasivas, sobrecarrega o sistema de suspensão e aumenta o risco de lesões graves ou fatais em colisões e freadas bruscas</strong>.</p>\n\n<blockquote>\n<p>“Não dá para transportar as crianças de qualquer forma só porque são pequenas e facilmente cabem no banco traseiro. Também não dá para convidar mais um parente e extrapolar a lotação do veículo” destaca o comunicado.</p>\n</blockquote>\n\n<p><strong>Dados divulgados pela PRF somam 8.683 motoristas flagrados transportando passageiros em número superior à capacidade do veículo, somente entre janeiro e novembro de 2026</strong>. Nos doze meses de 2025, foram mais 9.876 flagrantes.</p>\n\n<p>A infração é considerada média pelo Código de Trânsito Brasileiro, mas conduz a outra infração grave, que é a falta de uso de cinto de segurança. Nos 11 primeiros meses de 2026, 113.481 motoristas foram flagrados sem usar o equipamento e 66.887 por conduzirem passageiros sem o cinto de segurança.</p>\n\n<p><strong>O número de flagrantes de motoristas sem o dispositivo já ultrapassou os 111.885 flagrados durante todo o ano de 2025 e o de condutores levando passageiros sem cinto já se aproxima dos 69.204, identificados no ano anterior.</strong></p>\n\n<p>Outra infração gravíssima causada pelo transporte de passageiros acima da capacidade é a falta do uso de dispositivos de retenção de crianças adequados à idade, peso e altura, como por exemplo o bebê-conforto, a cadeirinha e o assento de elevação.</p>\n\n<p><strong>Nos primeiros 11 meses de 2026, o transporte irregular de crianças levou à autuação de 20.595 motoristas, enquanto em 2025, ao longo de todo o ano, foram registradas 22.692 infrações dessa natureza.</strong></p>\n\nAnimais de estimação\n\n<p><strong>Os animais de estimação, também chamados de pets, também devem ser transportados adequadamente, sem que fiquem soltos no veículo</strong>. Para isso, é necessário o uso de caixas apropriadas, com cinto de segurança peitoral específico ou assentos adaptados.</p>\n\n<p>De acordo com a PRF, levar o animal na parte externa do veículo configura infração grave e dirigir com o animal à esquerda do condutor, entre os braços ou pernas também é considerado infração média.</p>\n\n<p><strong>As malas devem ser acomodadas no porta-malas, respeitando o limite de peso e de volume do veículo</strong>. Nunca devem ultrapassar a altura do encosto do banco traseiro, nem bloquear a visão do motorista.</p>\n\n<p>Itens soltos no interior do veículo também podem causar acidentes ao rolarem para baixo de um dos pedais, ou ao serem arremessados em situações de emergência, o que também pode ocorrer com bagagens externas não afixadas nos equipamentos adequados. A falta de cuidado com as bagagens também pode gerar infração grave de trânsito. </p>\n\n<blockquote>\n<p>“Os animais de estimação, ainda que fiquem mais calmos, não podem viajar no colo do seu tutor. E bagagens, que normalmente não são poucas, devem ser colocadas no compartimento adequado”, destaca a nota da PRF.</p>\n</blockquote>",
+   "imagem": "dados/imagens/policia-rodoviaria-federal-inicia-operacao-natal-nesta-quinta-feira.jpeg",
+   "autor": "Fabíola Sinimbú - Repórter da Agência Brasil",
+   "data_iso": "2026-12-23T10:42:00-03:00",
+   "editoria": "Geral",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-rodoviaria-federal-inicia-operacao-natal-nesta-quinta-feira",
+   "tags": [
+    "Polícia Rodoviária Federal",
+    "Estradas",
+    "Operação Natal"
+   ]
+  },
+  {
+   "id": "policia-civil-do-df-mira-rede-suspeita-de-planejar-ataques-em-brasilia-as-vesperas-da-poss",
+   "titulo": "Polícia Civil do DF mira rede suspeita de planejar ataques em Brasília às vésperas da posse de Lula",
+   "resumo": "A Polícia Civil do Distrito Federal (PCDF) deflagrou, nesta quarta-feira (23), uma operação contra uma rede suspeita de planejar ações violentas em Brasília (DF) em período próximo à posse do presidente Luiz Inácio Lula da Silva (PT),...",
+   "corpo_html": "A Polícia Civil do Distrito Federal (PCDF) deflagrou, nesta quarta-feira (23), uma operação contra uma rede suspeita de planejar ações violentas em Brasília (DF) em período próximo à posse do presidente Luiz Inácio Lula da Silva (PT), marcada para 5 de janeiro. Segundo a governadora do DF, Celina Leão (PP), duas pessoas foram presas. Batizada […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/23/policia-civil-do-df-mira-rede-suspeita-de-planejar-ataques-em-brasilia-as-vesperas-da-posse-de-lula/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-23T13:39:51+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/23/policia-civil-do-df-mira-rede-suspeita-de-planejar-ataques-em-brasilia-as-vesperas-da-posse-de-lula/",
+   "tags": [
+    "Cidades",
+    "abin",
+    "aeroporto de 2022",
+    "Aeroporto de Brasília",
+    "Aquisição de armas",
+    "artefato explosivo"
+   ]
+  },
+  {
+   "id": "ibge-previa-da-inflacao-sobe-067-em-dezembro",
+   "titulo": "Prévia da inflação acelera em dezembro e faz ano fechar em 5,08%",
+   "resumo": "A prévia da inflação oficial em dezembro ficou em 0,67%, o que representa aceleração em relação ao mês anterior, quando marcou 0,22%. O resultado levou o Índice Nacional de Preços ao Consumidor Amplo 15 (IPCA-15) a fechar o ano em 5,08%....",
+   "corpo_html": "<p><strong>A prévia da inflação oficial em dezembro ficou em 0,67%, o que representa aceleração em relação ao mês anterior, quando marcou 0,22%. O resultado levou o Índice Nacional de Preços ao Consumidor Amplo 15 (IPCA-15) a fechar o ano em 5,08%.</strong></p>\n\n<p>Os dados foram divulgados nesta quarta-feira (23) pelo Instituto Brasileiro de Geografia e Estatística (IBGE).</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/anac-amplia-presenca-de-fiscais-em-19-aeroportos-do-pais\" target=\"_blank\" rel=\"noopener nofollow\">Anac amplia presença de fiscais em 19 aeroportos do país.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix\" target=\"_blank\" rel=\"noopener nofollow\">BC comunica exposição de dados de 471 mil chaves Pix.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/celina-envia-camara-projeto-para-executar-reestruturacao-do-brb\" target=\"_blank\" rel=\"noopener nofollow\">Celina envia à Câmara projeto para executar reestruturação do BRB.</a></li></ul>O resultado de dezembro veio abaixo da mediana das expectativas de mercado levantadas pela agência Bloomberg (intervalo de 0,55% a 0,77%; mediana de 0,68%), de acordo com a Secretaria da Política Econômica do Ministério da Fazenda.</p>\n\n<p><strong>A alta de 5,08% fica acima do limite de tolerância do Banco Central (BC), que é de 3% ao ano, com intervalo de 1,5 ponto percentual (p.p.) para mais ou para menos, ou seja, indo até 4,5%.</strong></p>\n\n<p>A meta é considerada descumprida se o índice de 12 meses ficar seis meses seguidos fora da janela de tolerância.</p>\n\n<p><strong>O IPCA-15 acumulado até dezembro é o maior desde setembro de 2025 (5,32%). Levando em consideração apenas os anos fechados, é o mais acentuado desde 2022 (5,90%).</strong></p>\n\n<p>Em dezembro, o preço dos alimentos e bebidas foi o que mais forçou a alta da prévia da inflação. O grupo subiu 1,34%, representando impacto de 0,3 ponto percentual, ou seja, quase metade do IPCA-15 do mês.</p>\n\n<p><strong>Dos dez preços de subitens (produto ou serviço) que mais pressionaram a prévia para cima, seis são do grupo alimentação e bebidas:</strong></p>\n\n<ul>\n\t<li>Passagem aérea: 12,47% (impacto de 0,09 p.p.)</li>\n\t<li>Tomate: 16,52% (0,07 p.p.)</li>\n\t<li>Carnes: 2,47% (0,07 p.p.)</li>\n\t<li>Energia elétrica residencial: 1,39% (0,06 p.p.)</li>\n\t<li>Seguro voluntário de veículo: 5,60% (0,04 p.p.)</li>\n\t<li>Refeição: 1,07% (0,04 p.p.)</li>\n\t<li>Cebola: 15,76% (0,03 p.p.)</li>\n\t<li>Lanche: 1,34% (0,03 p.p.)</li>\n\t<li>Batata-inglesa: 11,81% (0,02 p.p.)</li>\n\t<li>Transporte por aplicativo: 7,56% (0,02 p.p.)</li>\n</ul>\n\n<p>Nas últimas divulgações, o IBGE tem apontado que <a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/el-nino-e-ciclo-do-gado-afetam-precos-e-elevam-inflacao-de-novembro\" target=\"_blank\" rel=\"noopener nofollow\">questões climáticas relacionadas ao El Niño e o ciclo da pecuária têm afetado a oferta de alimentos</a>, elevando o preço de alguns produtos. </p>\n\n<p><strong>Já a conta de luz subiu por causa de reajustes tarifários de algumas das áreas pesquisadas.</strong></p>\n\nInfluência no ano\n\n<p><strong>No acumulado dos 12 meses de 2026, os alimentos também são o grupo que mais subiu no IPCA-15:</strong></p>\n\n<ul>\n\t<li>Alimentação e bebidas: 8,13%</li>\n\t<li>Habitação: 4,30%</li>\n\t<li>Artigos de residência: 2,99%</li>\n\t<li>Vestuário: 2,97%</li>\n\t<li>Transportes: 2,61%</li>\n\t<li>Saúde e cuidados pessoais: 5,38%</li>\n\t<li>Despesas pessoais: 5,82%</li>\n\t<li>Educação: 5,96%</li>\n\t<li>Comunicação: 4,37%</li>\n</ul>\n\nÍndice\n\n<p><strong>O IPCA-15 tem basicamente a mesma metodologia do IPCA, a chamada inflação oficial, que serve de base para a política de meta de inflação do governo. </strong></p>\n\n<p>A diferença está no período de coleta de preços e na abrangência geográfica. Na prévia, a pesquisa é feita e divulgada antes mesmo de acabar o mês de referência. Em relação à divulgação atual, o período de coleta foi de 17 de novembro a 15 de dezembro.</p>\n\n<p><strong>Ambos os índices levam em consideração uma cesta de produtos e serviços para famílias com rendimentos entre um e 40 salários mínimos. Atualmente o valor do mínimo é R$ 1.621.</strong></p>\n\n<p>O IPCA-15 coleta preços de 367 produtos e serviços (10 a menos que o IPCA) em 11 localidades do país (as regiões metropolitanas do Rio de Janeiro, Porto Alegre, Belo Horizonte, Recife, São Paulo, Belém, Fortaleza, Salvador e Curitiba, além de Brasília e Goiânia); e o IPCA, 16 localidades (inclui Vitória, Campo Grande, Rio Branco, São Luís e Aracaju). </p>\n\n<p><strong>O IPCA cheio de dezembro e, consequentemente, o de 2026 serão divulgados em 12 de janeiro.</strong></p>\n\n<p>O boletim Focus divulgado na última segunda-feira (21), sondagem do Banco Central (BC) com instituições do mercado financeiro, sinalizou que o<a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-aumenta-expectativa-de-inflacao-em-2027-mas-reduz-de-juros\" target=\"_blank\" rel=\"noopener nofollow\"> mercado espera que a inflação de 2026 fique em 5,20%</a>. </p>",
+   "imagem": "dados/imagens/ibge-previa-da-inflacao-sobe-067-em-dezembro.jpg",
+   "autor": "Bruno de Freitas Moura ─ Repórter da Agência Brasil",
+   "data_iso": "2026-12-23T10:36:00-03:00",
+   "editoria": "Economia",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-previa-da-inflacao-sobe-067-em-dezembro",
+   "tags": [
+    "Prévia da Inflação",
+    "aceleração",
+    "Inflação Oficial",
+    "Dezembro"
+   ]
+  },
+  {
+   "id": "assassinato-de-vanessa-gomes-mulher-trans-mobiliza-coletivos-por-justica-em-lajeado-rs",
+   "titulo": "Assassinato de Vanessa Gomes, mulher trans, mobiliza coletivos por justiça em Lajeado (RS)",
+   "resumo": "Lajeado está discutindo o caso de Vanessa Gomes, o assassinato de uma mulher trans de 25 anos. Nos meios de comunicação da cidade, a repercussão continua, assim como as críticas à cobertura do crime: por que foi divulgado o nome morto de...",
+   "corpo_html": "Lajeado está discutindo o caso de Vanessa Gomes, o assassinato de uma mulher trans de 25 anos. Nos meios de comunicação da cidade, a repercussão continua, assim como as críticas à cobertura do crime: por que foi divulgado o nome morto de Vanessa, desrespeitando a identidade de gênero da vítima? Ela morreu no Hospital Bruno […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/23/assassinato-de-vanessa-gomes-mulher-trans-mobiliza-coletivos-por-justica-em-lajeado-rs/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Eugênio Bortolon",
+   "data_iso": "2026-12-23T13:23:43+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/23/assassinato-de-vanessa-gomes-mulher-trans-mobiliza-coletivos-por-justica-em-lajeado-rs/",
+   "tags": [
+    "Geral",
+    "assassinato de Vanessa",
+    "assassinato em Lajeado",
+    "assassinato no Rio Grande do Sul",
+    "Assassinato Vanessa Gomes",
+    "Brasil e violência trans"
+   ]
+  },
+  {
+   "id": "forcas-armadas-dos-eua-afirmam-ter-atacado-embarcacao-no-caribe",
+   "titulo": "Forças Armadas dos EUA afirmam ter atacado embarcação no Caribe",
+   "resumo": "As Forças Armadas dos Estados Unidos (EUA) informaram, nessa terça-feira (22), que duas pessoas morreram em ataque a uma embarcação no Caribe. É o mais recente de uma série de ataques que, segundo Washington, têm como alvo...",
+   "corpo_html": "<p>As Forças Armadas dos Estados Unidos (EUA) informaram, nessa terça-feira (22), que duas pessoas morreram em ataque a uma embarcação no Caribe. É o mais recente de uma série de ataques que, segundo Washington, têm como alvo “narcoterroristas”, mas que especialistas em direitos humanos condenam como execuções extrajudiciais.</p>\n\n<p><strong>O Comando Sul dos EUA disse, na rede social X, que “executou um ataque letal e cinético contra uma embarcação veloz que operava ao longo de rotas estabelecidas de narcotráfico no Caribe”.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-03/estados-unidos-anunciam-novo-ataque-contra-embarcacao-no-pacifico\" target=\"_blank\" rel=\"noopener nofollow\">Estados Unidos anunciam novo ataque contra embarcação no Pacífico.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-07/pf-e-marinha-apreendem-drogas-em-embarcacao-na-costa-do-suriname\" target=\"_blank\" rel=\"noopener nofollow\">PF e Marinha apreendem drogas em embarcação na costa do Suriname.</a></li></ul>Citou o que chamou de “informações de inteligência confirmadas” para alegar que a embarcação estava ativamente envolvida no tráfico de drogas, sem fornecer mais detalhes.</p>\n\n<p><strong>O Comando Sul informou que duas pessoas foram mortas, descrevendo-as como “narcoterroristas”.</strong></p>\n\n<p>O governo do presidente Donald Trump tem afirmado que as embarcações atingidas desde setembro de 2025 transportavam narcóticos.</p>\n\n<p><strong>Os ataques dos EUA a essas embarcações no Caribe e no Pacífico Oriental já mataram mais de 250 pessoas.</strong></p>\n\n<p>Especialistas e defensores dos direitos humanos, tanto nos EUA quanto no exterior, têm questionado a legalidade dos ataques.</p>\n\n<p><strong>A organização não governamental (ONG) Human Rights Watch, a Anistia Internacional e especialistas independentes da Organização das Nações Unidas (ONU) consideram os ataques execuções extrajudiciais ilegais</strong>, enquanto a União Americana pelas Liberdades Civis (Aclu) classificou as alegações do governo Trump contra aqueles que são alvo dos ataques como “afirmações infundadas e alarmistas”.</p>\n\n<p>Ben Saul, relator especial da ONU para direitos humanos e contraterrorismo, afirmou que há “motivos razoáveis para acreditar” que esses ataques “constituíram crimes contra a humanidade, especificamente homicídio, nos termos do direito internacional”.</p>\n\n<p><em><strong>*É proibida a reprodução deste conteúdo.</strong></em></p>",
+   "imagem": "dados/imagens/forcas-armadas-dos-eua-afirmam-ter-atacado-embarcacao-no-caribe.jpg",
+   "autor": "Kanishka Singh - Repórter da Reuters*",
+   "data_iso": "2026-12-23T10:00:00-03:00",
+   "editoria": "Internacional",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/forcas-armadas-dos-eua-afirmam-ter-atacado-embarcacao-no-caribe",
+   "tags": [
+    "EUA",
+    "ataque",
+    "Embarcação",
+    "caribe",
+    "mortes",
+    "drogas"
+   ]
+  },
+  {
+   "id": "casa-de-tres-andares-desaba-em-franco-da-rocha-na-grande-sao-paulo",
+   "titulo": "Casa de três andares desaba em Franco da Rocha, na Grande São Paulo",
+   "resumo": "Uma casa de três andares desabou na madrugada desta quarta-feira (23) no município de Franco da Rocha, na Grande São Paulo, devido a chuvas que atingiram a região. Uma adolescente de 17 anos foi resgatada com vida, até o momento. Ela foi...",
+   "corpo_html": "Uma casa de três andares desabou na madrugada desta quarta-feira (23) no município de Franco da Rocha, na Grande São Paulo, devido a chuvas que atingiram a região. Uma adolescente de 17 anos foi resgatada com vida, até o momento. Ela foi socorrida pelo Serviço de Atendimento Móvel de Urgência (Samu) e encaminhada ao Pronto-Socorro […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/23/casa-de-tres-andares-desaba-em-franco-da-rocha-na-grande-sao-paulo/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Vitor Abdala",
+   "data_iso": "2026-12-23T12:57:23+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/23/casa-de-tres-andares-desaba-em-franco-da-rocha-na-grande-sao-paulo/",
+   "tags": [
+    "Crise Climática",
+    "acidente em Franco da Rocha",
+    "alagamentos na região",
+    "bombeiros",
+    "busca por vítimas",
+    "chuva em Franco da Rocha"
+   ]
+  },
+  {
+   "id": "operacao-busca-15-suspeitos-de-planejar-ataques-em-brasilia",
+   "titulo": "Operação busca 15 suspeitos de planejar ataques em Brasília",
+   "resumo": "A Polícia Civil do Distrito Federal faz nesta quarta-feira (23) uma operação contra 15 suspeitos de se mobilizar e planejar ataques em período próximo à posse do presidente Luiz Inácio Lula da Silva, em janeiro de 2027. Os mandados da...",
+   "corpo_html": "<p><strong>A Polícia Civil do Distrito Federal faz nesta quarta-feira (23) uma operação contra 15 suspeitos de se mobilizar e planejar ataques em período próximo à posse do presidente Luiz Inácio Lula da Silva, em janeiro de 2027.</strong> Os mandados da operação Anti Impetum estão sendo cumpridos em oito estados: Goiás, Rio de Janeiro, Santa Catarina, Pernambuco, São Paulo, Minas Gerais, Paraná e Mato Grosso.</p>\n\n<p>A Divisão de Prevenção e Combate ao Extremismo Violento (DPCEV) da Polícia Civil do DF investiga uma rede interestadual articulada por meio de grupos de mensagens e redes sociais, para ações violentas contra instituições públicas situadas em Brasília, em período próximo à posse presidencial.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/superlua-na-antevespera-de-natal-sera-maior-desde-fevereiro-de-2019\" target=\"_blank\" rel=\"noopener nofollow\">Superlua na antevéspera de Natal será a maior desde fevereiro de 2019.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/seis-em-cada-dez-roubos-na-capital-paulista-tem-celulares-como-alvo\" target=\"_blank\" rel=\"noopener nofollow\">Seis em cada dez roubos na capital paulista têm celulares como alvo.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-investiga-morte-durante-abordagem-da-guarda-civil-de-sao-paulo\" target=\"_blank\" rel=\"noopener nofollow\">Polícia investiga morte durante abordagem da Guarda Civil de São Paulo.</a></li></ul><strong>Entre os locais mencionados nas comunicações analisadas estão o Congresso Nacional, o Senado Federal, o Palácio do Planalto, aeroportos e o metrô de Brasília.</strong></p>\n\n<p>Os alvos da operação são suspeitos de participar de uma estrutura que envolve mobilização, administração de grupos, recrutamento, financiamento, logística, treinamento, aquisição de armas e munições, além do planejamento das ações violentas.</p>\n\n<p><strong>As comunicações entre os suspeitos indicam intenção de deslocamento para o Distrito Federal e mobilização de participantes para os ataques.</strong></p>\n\n<p>As investigações contaram com apoio do Laboratório de Operações Cibernéticas (CiberLab), do Ministério da Justiça e Segurança Pública, e da Agência Brasileira de Inteligência (Abin). A ação desta quarta-feira também tem apoio da Polícia Federal e das polícias civis onde estão sendo cumpridos os mandados.</p>",
+   "imagem": "dados/imagens/operacao-busca-15-suspeitos-de-planejar-ataques-em-brasilia.jpeg",
+   "autor": "Vitor Abdala - Repórter da Agência Brasil",
+   "data_iso": "2026-12-23T09:31:00-03:00",
+   "editoria": "Geral",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/operacao-busca-15-suspeitos-de-planejar-ataques-em-brasilia",
+   "tags": [
+    "Operação Anti Impetum",
+    "ataques",
+    "posse presidencial"
+   ]
+  },
+  {
+   "id": "escolha-de-trabuco-para-a-fazenda-e-otima-ou-boa-para-34-e-ruim-ou-pessima-para-19-diz-dat",
+   "titulo": "Escolha de Trabuco para a Fazenda é ótima ou boa para 34% e ruim ou péssima para 19%, diz Datafolha",
+   "resumo": "A escolha do banqueiro Luiz Carlos Trabuco para comandar o Ministério da Fazenda no quarto mandato do presidente Luiz Inácio Lula da Silva (PT) é considerada ótima ou boa por 34% dos brasileiros, segundo pesquisa Datafolha divulgada nesta...",
+   "corpo_html": "A escolha do banqueiro Luiz Carlos Trabuco para comandar o Ministério da Fazenda no quarto mandato do presidente Luiz Inácio Lula da Silva (PT) é considerada ótima ou boa por 34% dos brasileiros, segundo pesquisa Datafolha divulgada nesta quarta-feira (23). Para 32%, a indicação é regular, e 19% a classificam como ruim ou péssima. Outros […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/23/escolha-de-trabuco-para-a-fazenda-e-otima-ou-boa-para-34-e-ruim-ou-pessima-para-19-diz-datafolha/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-23T12:24:13+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/23/escolha-de-trabuco-para-a-fazenda-e-otima-ou-boa-para-34-e-ruim-ou-pessima-para-19-diz-datafolha/",
+   "tags": [
+    "ajuste fiscal",
+    "apoio eleitoral",
+    "avaliação da população",
+    "bolsa de valores",
+    "bolsonaristas",
+    "brasil de fato"
+   ]
+  },
+  {
+   "id": "superlua-na-antevespera-de-natal-sera-maior-desde-fevereiro-de-2019",
+   "titulo": "Superlua na antevéspera de Natal será a maior desde fevereiro de 2019",
+   "resumo": "Os observadores da Lua vão perceber nesta antevéspera de Natal (23) um fenômeno que o Observatório Nacional tem chamado de “presente de Natal”. A superlua na noite desta quarta-feira, que avançará para a madrugada da véspera de Natal (24),...",
+   "corpo_html": "<p>Os observadores da Lua vão perceber nesta antevéspera de Natal (23) um fenômeno que o <a href=\"https://www.gov.br/observatorio/pt-br/assuntos/noticias/lua\" target=\"_blank\" rel=\"noopener nofollow\">Observatório Nacional</a> tem chamado de “presente de Natal”. </p>\n\n<p><strong>A superlua na noite desta quarta-feira, que avançará para a madrugada da véspera de Natal (24), será a maior desde fevereiro de 2019, de acordo com a instituição, vinculada ao Ministério da Ciência, Tecnologia e Inovação (MCTI).</strong></p>\n\nTrajetória explica\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/entenda-o-solsticio-de-verao-fenomeno-que-marca-o-inicio-da-estacao\" target=\"_blank\" rel=\"noopener nofollow\">Entenda o solstício de verão, fenômeno que marca o início da estação.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-08/nasa-lanca-novo-e-poderoso-telescopio-espacial-roman-da-florida\" target=\"_blank\" rel=\"noopener nofollow\">Nasa lança novo e poderoso Telescópio Espacial Nancy Roman da Flórida.</a></li></ul><strong>O Observatório Nacional explica que a órbita da Lua ao redor da Terra não é um círculo perfeito, mas sim uma elipse, isto é, como um círculo “esticado”, em forma oval.</strong></p>\n\n<p>Isso permite entender por que, ao longo do mês, o astro passa por um ponto de maior afastamento (o apogeu) e por outro de máxima aproximação (o perigeu) da Terra.</p>\n\n<blockquote>\n<p>“Quando a fase cheia coincide com esse perigeu mais próximo, ocorre o que popularmente chamamos de Superlua”, descreve o Observatório Nacional.</p>\n</blockquote>\n\n<p>O termo foi criado pelo astrólogo Richard Nolle, em 1979.</p>\n\nHora certa\n\n<p><strong>A Lua atinge oficialmente a fase cheia às 22h28 do dia 23 (horário de Brasília). Poucas horas depois, às 5h29 do dia 24 (horário de Brasília), ela cruza o perigeu a cerca de 356.649 quilômetros da Terra, distância equivalente a cerca de nove voltas ao redor do planeta.</strong></p>\n\n<p>Essa proximidade faz com que a Lua pareça até 14% maior e 30% mais brilhante do que uma Lua cheia no apogeu.</p>\n\nAjudinha do cérebro\n\n<p><strong>O fenômeno será visível a olho nu em qualquer lugar do país. Basta olhar para o horizonte leste logo após o pôr do Sol, tanto no fim da tarde do dia 23 quanto na própria tarde da véspera de Natal.</strong></p>\n\n<p>O nosso cérebro contribui para a dimensão do fenômeno. O Observatório Nacional explica que, quando a Lua desponta baixa no céu, entra em ação um efeito conhecido pelos cientistas como ilusão lunar.</p>\n\n<blockquote>\n<p>“Ao enxergar o astro próximo a referências terrestres (como prédios, morros, árvores ou a linha do mar), nosso cérebro interpreta que ele é muito maior do que quando está alto no firmamento”, detalha.</p>\n</blockquote>\n\nSuperluas de 2027\n\n<p><strong>Uma Lua cheia na época do Natal só voltará a acontecer em 2034, exatamente no dia 25 de dezembro.</strong></p>\n\n<p>Em 2027, haverá duas superluas. A primeira e maior será logo nos primeiros dias do ano, em 22 de janeiro.</p>\n\n<p>A Lua cheia ocorrerá a cerca de 357,6 mil quilômetros da Terra, menos de 15 horas depois da passagem pelo perigeu.</p>\n\n<p><strong>A observação será mais favorável nas noites de 21 para 22 e de 22 para 23 de janeiro.</strong></p>\n\nSuperlua e eclipse\n\n<p><strong>Em 20 de fevereiro, haverá dois fenômenos em apenas uma noite. Um eclipse lunar começará às 18h12, atingirá o máximo às 20h13 e terminará às 22h13.</strong></p>\n\n<p>O eclipse lunar ocorre quando a Lua atravessa a sombra da Terra e fica temporariamente escurecida.</p>\n\n<p>Será visível no Brasil, mas, por ser penumbral, o escurecimento será discreto.</p>\n\n<p>A Lua cheia ocorrerá às 20h23, a cerca de 363,3 mil quilômetros da Terra. Ela é considerada superlua pelo critério de estar a pelo menos 90% de proximidade do perigeu, embora não atenda ao limite de 360 mil quilômetros adotado pelo Observatório Nacional.</p>",
+   "imagem": "dados/imagens/superlua-na-antevespera-de-natal-sera-maior-desde-fevereiro-de-2019.jpg",
+   "autor": "Bruno de Freitas Moura - Repórter da Agência Brasil",
+   "data_iso": "2026-12-23T09:12:00-03:00",
+   "editoria": "Geral",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/superlua-na-antevespera-de-natal-sera-maior-desde-fevereiro-de-2019",
+   "tags": [
+    "Superlua",
+    "Natal",
+    "Observatório Nacional"
+   ]
+  },
+  {
    "id": "policia-investiga-morte-durante-abordagem-da-guarda-civil-de-sao-paulo",
    "titulo": "Polícia investiga morte durante abordagem da Guarda Civil de São Paulo",
    "resumo": "A Polícia Civil de São Paulo investiga a morte de um homem de 38 anos, depois de uma abordagem da Guarda Civil Metropolitana (GCM), na capital paulista, nesta terça-feira (22). Carlos Antonio da Silva passou mal, depois que os agentes...",
-   "corpo_html": "<p>A Polícia Civil de São Paulo investiga a morte de um homem de 38 anos, depois de uma abordagem da Guarda Civil Metropolitana (GCM), na capital paulista, nesta terça-feira (22). Carlos Antonio da Silva passou mal, depois que os agentes municipais usaram spray de pimenta contra ele.</p>\n\n<p><strong>O Distrito Policial de Pinheiros (14ª DP) está tratando o caso como morte suspeita, uma vez que não há, neste momento, como estabelecer uma relação direta entre o uso da substância e o óbito de Carlos Antonio.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-civil-e-gaeco-fazem-operacao-contra-pcc-em-sao-paulo\" target=\"_blank\" rel=\"noopener nofollow\">Polícia Civil e Gaeco fazem operação contra PCC em São Paulo.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/ouvidor-da-policia-cobra-acionamento-automatico-de-cameras-da-pm-de-sp\" target=\"_blank\" rel=\"noopener nofollow\">Ouvidor da Polícia cobra acionamento automático de câmeras da PM de SP.</a></li></ul>De acordo com o boletim de ocorrência, a GCM foi acionada por funcionários do terminal multimodal de Pinheiros, na zona oeste da cidade, para lidar com <strong>Carlos Antonio, que estaria alterado mentalmente e transitando pela área destinada ao trânsito de ônibus.</strong></p>\n\n<p><strong>Depois de os agentes usarem spray de pimenta e algemarem o homem, ele passou mal e chegou a ser socorrido inicialmente por um funcionário do metrô e posteriormente pelo Serviço de Atendimento Móvel de Urgência (Samu), mas acabou morrendo.</strong></p>\n\n<p>A Polícia Civil acionou a perícia, requisitou exames ao Instituto de Criminalística e também submeteu o corpo a necropsia pelo Instituto Médico Legal (IML). Também foram requisitadas imagens captadas pelas câmeras de segurança do terminal para análise.</p>",
+   "corpo_html": "<p>A Polícia Civil de São Paulo investiga a morte de um homem de 38 anos, depois de uma abordagem da Guarda Civil Metropolitana (GCM), na capital paulista, nesta terça-feira (22). Carlos Antonio da Silva passou mal, depois que os agentes municipais usaram spray de pimenta contra ele.</p>\n\n<p><strong>O Distrito Policial de Pinheiros (14ª DP) está tratando o caso como morte suspeita, uma vez que não há, neste momento, como estabelecer uma relação direta entre o uso da substância e o óbito de Carlos Antonio.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-civil-e-gaeco-fazem-operacao-contra-pcc-em-sao-paulo\" target=\"_blank\" rel=\"noopener nofollow\">Polícia Civil e Gaeco fazem operação contra PCC em São Paulo.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/ouvidor-da-policia-cobra-acionamento-automatico-de-cameras-da-pm-de-sp\" target=\"_blank\" rel=\"noopener nofollow\">Ouvidor da Polícia cobra acionamento automático de câmeras da PM de SP.</a></li></ul>De acordo com o boletim de ocorrência, a GCM foi acionada por funcionários do terminal multimodal de Pinheiros, na zona oeste da cidade, para lidar com <strong>Carlos Antonio, que estaria alterado mentalmente e transitando pela área destinada ao trânsito de ônibus.</strong></p>\n\n<p><strong>Depois de os agentes usarem spray de pimenta e algemarem o homem, ele passou mal e chegou a ser socorrido inicialmente por um funcionário do metrô e posteriormente pelo Serviço de Atendimento Móvel de Urgência (Samu), mas acabou morrendo.</strong></p>\n\n<p>A Polícia Civil acionou a perícia, requisitou exames ao Instituto de Criminalística e também submeteu o corpo a necropsia pelo Instituto Médico Legal (IML). Também foram requisitadas imagens captadas pelas câmeras de segurança do terminal para análise.</p>\n\n<p><strong>A Secretaria Municipal de Segurança Urbana informou, em nota, que a Corregedoria Geral da GCM já iniciou diligências para o procedimento administrativo que vai apurar as circunstâncias dos fatos e eventuais responsabilidades funcionais.</strong></p>",
    "imagem": "dados/imagens/policia-investiga-morte-durante-abordagem-da-guarda-civil-de-sao-paulo.jpg",
    "autor": "Agência Brasil",
    "data_iso": "2026-12-23T08:28:00-03:00",
@@ -103,46 +595,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "retrospectiva-em-virada-geopolitica-a-china-fez-os-estados-unidos-irem-ao-seu-encontro-em-",
-   "titulo": "Retrospectiva: em virada geopolítica, a China fez os Estados Unidos irem ao seu encontro em 2026",
-   "resumo": "No ano em que a China lembrou os 90 anos da Longa Marcha, o Partido Comunista deu novas demonstrações de que lidera o país que é a principal referência industrial, econômica, tecnológica e, cada vez mais, política e social do mundo. O...",
-   "corpo_html": "No ano em que a China lembrou os 90 anos da Longa Marcha, o Partido Comunista deu novas demonstrações de que lidera o país que é a principal referência industrial, econômica, tecnológica e, cada vez mais, política e social do mundo. O Brasil, por sua vez, viu no país asiático um aliado estratégico. Ainda que […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/23/retrospectiva-em-virada-geopolitica-a-china-fez-os-estados-unidos-irem-ao-seu-encontro-em-2026/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Janelson Ferreira",
-   "data_iso": "2026-12-23T09:00:00+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/23/retrospectiva-em-virada-geopolitica-a-china-fez-os-estados-unidos-irem-ao-seu-encontro-em-2026/",
-   "tags": [
-    "Internacional",
-    "#IA",
-    "15º Plano Quinquenal",
-    "21º Congresso",
-    "áfrica",
-    "agricultura familiar"
-   ]
-  },
-  {
-   "id": "apos-reuniao-com-novo-premie-de-israel-trump-diz-que-nao-ha-plano-imediato-para-o-ira",
-   "titulo": "Após reunião com novo premiê de Israel, Trump diz que não há ‘plano imediato’ para o Irã",
-   "resumo": "O presidente dos Estados Unidos, Donald Trump, afirmou nesta terça-feira (22) que não há um “plano imediato” para lidar com o Irã, segundo informações da agência AFP. A declaração foi dada logo após o primeiro encontro presencial entre...",
-   "corpo_html": "O presidente dos Estados Unidos, Donald Trump, afirmou nesta terça-feira (22) que não há um “plano imediato” para lidar com o Irã, segundo informações da agência AFP. A declaração foi dada logo após o primeiro encontro presencial entre Trump e o novo primeiro-ministro de Israel, Gadi Eisenkot, realizado no resort de Mar-a-Lago, na Flórida. Ao […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/22/apos-reuniao-com-novo-premie-de-israel-trump-diz-que-nao-ha-plano-imediato-para-o-ira/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-23T00:51:10+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/22/apos-reuniao-com-novo-premie-de-israel-trump-diz-que-nao-ha-plano-imediato-para-o-ira/",
-   "tags": [
-    "Internacional",
-    "armas nucleares",
-    "benjamin netanyahu",
-    "conflito Irã-Israel",
-    "conflito no Oriente Médio",
-    "crise no Irã"
-   ]
-  },
-  {
    "id": "brasil-aceita-embaixador-dos-eua-e-paises-fecham-acordo",
    "titulo": "Brasil aceita embaixador dos EUA e países fecham acordo",
    "resumo": "O governo brasileiro divulgou, nesta terça (22), que vai conceder o aval (agrément) para que o embaixador Daniel Perez, indicado pelos Estados Unidos, atue em Brasília. Com a decisão, os países entraram em acordo para que o visto...",
@@ -161,46 +613,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "apos-meses-de-impasse-diplomatico-brasil-aceita-embaixador-de-trump",
-   "titulo": "Após meses de impasse diplomático, Brasil aceita embaixador de Trump",
-   "resumo": "Após quase seis meses de impasse diplomático, Brasil e Estados Unidos fecharam um acordo nesta terça-feira (22), dando aval à indicação do embaixador estadunidense Daniel Perez e à restauração do visto da representante brasileira em...",
-   "corpo_html": "Após quase seis meses de impasse diplomático, Brasil e Estados Unidos fecharam um acordo nesta terça-feira (22), dando aval à indicação do embaixador estadunidense Daniel Perez e à restauração do visto da representante brasileira em Washington, Maria Luiza Viotti. O acordo, anunciado em Departamento de Justiça dos EUA, aconteceu após uma conversa entre o secretário […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/22/apos-meses-de-impasse-diplomatico-brasil-aceita-embaixador-de-trump/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-23T00:47:42+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/22/apos-meses-de-impasse-diplomatico-brasil-aceita-embaixador-de-trump/",
-   "tags": [
-    "Internacional",
-    "acordo diplomático",
-    "brasil",
-    "Brasil-EUA",
-    "comércio internacional",
-    "cooperação internacional"
-   ]
-  },
-  {
-   "id": "falha-na-linha-privatizada-8-diamante-obriga-passageiros-a-andar-pelos-trilhos-e-gera-espe",
-   "titulo": "Falha na linha privatizada 8-Diamante obriga passageiros a andar pelos trilhos e gera espera de 45 minutos",
-   "resumo": "Uma falha de energia na Linha 8-Diamante, operada pela ViaMobilidade, provocou a parada dos trens no fim da tarde desta terça-feira (22) na Grande São Paulo. Com a paralisação dos serviços, alguns passageiros foram obrigados a andar pelos...",
-   "corpo_html": "Uma falha de energia na Linha 8-Diamante, operada pela ViaMobilidade, provocou a parada dos trens no fim da tarde desta terça-feira (22) na Grande São Paulo. Com a paralisação dos serviços, alguns passageiros foram obrigados a andar pelos trilhos, e a espera por um trem chegou a até 45 minutos na estação Domingos de Moraes, […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/22/falha-na-linha-privatizada-8-diamante-obriga-passageiros-a-andar-pelos-trilhos-e-gera-espera-de-45-minutos/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-22T23:49:43+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/22/falha-na-linha-privatizada-8-diamante-obriga-passageiros-a-andar-pelos-trilhos-e-gera-espera-de-45-minutos/",
-   "tags": [
-    "Cidades",
-    "chuva dentro dos trens",
-    "cptm",
-    "espera de passageiros",
-    "estação Carapicuíba",
-    "estação Domingos de Moraes"
-   ]
-  },
-  {
    "id": "zanin-antecipa-voto-e-stf-tem-2-1-para-limitar-decisoes-individuais",
    "titulo": "Zanin antecipa voto, e STF tem 2 a 1 para limitar decisões individuais",
    "resumo": "O ministro Cristiano Zanin antecipou voto nesta terça-feira (22) e acompanhou o entendimento de Gilmar Mendes a favor de limitar decisões monocráticas (decisões individuais de ministros) no Supremo Tribunal Federal (STF). Com a...",
@@ -215,26 +627,6 @@ window.GM_DADOS = {
     "stf",
     "Cristiano Zanin",
     "decisões monocráticas"
-   ]
-  },
-  {
-   "id": "com-3379-casos-de-mpox-brasil-reforca-importancia-da-vacinacao",
-   "titulo": "Com 3.379 casos de Mpox, Brasil reforça importância da vacinação",
-   "resumo": "O Brasil já contabilizou 3.379 casos de mpox em 2026. Desse total, 351 pessoas diagnosticadas com a doença infecciosa causada pelo Monkeypox virus tiveram que ser hospitalizadas. Cinco pessoas morreram: três no Rio de Janeiro e duas em São...",
-   "corpo_html": "O Brasil já contabilizou 3.379 casos de mpox em 2026. Desse total, 351 pessoas diagnosticadas com a doença infecciosa causada pelo Monkeypox virus tiveram que ser hospitalizadas. Cinco pessoas morreram: três no Rio de Janeiro e duas em São Paulo. Os dados foram divulgados pelo Ministério da Saúde nesta terça-feira (22). Segundo a pasta, 94,3% […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/22/com-3379-casos-de-mpox-brasil-reforca-importancia-da-vacinacao/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Alex Rodrigues",
-   "data_iso": "2026-12-22T23:32:51+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/22/com-3379-casos-de-mpox-brasil-reforca-importancia-da-vacinacao/",
-   "tags": [
-    "Saúde",
-    "brasil",
-    "campanha de vacinação",
-    "casos de mpox",
-    "Ceará e Mpox",
-    "contato de alto risco com Mpox."
    ]
   },
   {
@@ -332,41 +724,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "serao-4-anos-diferenciados-para-a-reforma-agraria-veja-como-foi-encontro-do-mst-com-lula",
-   "titulo": "‘Serão 4 anos diferenciados para a reforma agrária’: veja como foi encontro do MST com Lula",
-   "resumo": "Integrantes do Movimento dos Trabalhadores Rurais Sem Terra (MST) se reuniram nesta terça-feira (22) com o presidente Luiz Inácio Lula da Silva para discutir as pautas da reforma agrária. “Esses quatro anos serão diferenciados para o campo...",
-   "corpo_html": "Integrantes do Movimento dos Trabalhadores Rurais Sem Terra (MST) se reuniram nesta terça-feira (22) com o presidente Luiz Inácio Lula da Silva para discutir as pautas da reforma agrária. “Esses quatro anos serão diferenciados para o campo brasileiro e para a reforma agrária”, afirmou Gilmar Mauro, da Coordenação Nacional do MST, após a reunião que […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/22/serao-4-anos-diferenciados-para-a-reforma-agraria-veja-como-foi-encontro-do-mst-com-lula/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Luis Indriunas",
-   "data_iso": "2026-12-22T21:30:25+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/22/serao-4-anos-diferenciados-para-a-reforma-agraria-veja-como-foi-encontro-do-mst-com-lula/",
-   "tags": [
-    "assentamento de famílias rurais",
-    "assentamentos rurais",
-    "brasil de fato",
-    "compromisso com a reforma agrária",
-    "desapropriação",
-    "desapropriação de terras"
-   ]
-  },
-  {
-   "id": "pms-agridem-mulher-em-batalha-de-rima-e-tentam-prender-mc-ao-relatarem-flagrante-sem-prova",
-   "titulo": "PMs agridem mulher em batalha de rima e tentam prender MC ao relatarem flagrante sem provas",
-   "resumo": "Policiais militares tiveram negada uma tentativa de prender dois jovens que participariam de uma batalha de rima em Uberlândia, no interior de Minas Gerais, após um vídeo colocar em xeque a conduta dos agentes. Na filmagem, um dos PMs...",
-   "corpo_html": "Policiais militares tiveram negada uma tentativa de prender dois jovens que participariam de uma batalha de rima em Uberlândia, no interior de Minas Gerais, após um vídeo colocar em xeque a conduta dos agentes. Na filmagem, um dos PMs aparece agredindo a jovem presa na ocasião. O caso ocorreu no dia 8 de dezembro. Os […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/22/pms-agridem-mulher-em-batalha-de-rima-e-tentam-prender-mc-ao-relatarem-flagrante-sem-provas/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Paulo Batistella",
-   "data_iso": "2026-12-22T21:12:46+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/22/pms-agridem-mulher-em-batalha-de-rima-e-tentam-prender-mc-ao-relatarem-flagrante-sem-provas/",
-   "tags": [
-    "Segurança Pública"
-   ]
-  },
-  {
    "id": "policiais-sao-denunciados-por-obstruir-cameras-na-operacao-contencao",
    "titulo": "Policiais são denunciados por obstruir câmeras na Operação Contenção",
    "resumo": "Quatro policiais militares do Batalhão de Operações Policiais Especiais (Bope) do Rio de Janeiro foram denunciados por impedirem as câmeras corporais de registrarem a incursão na área de mata do Complexo da Penha, durante a Operação...",
@@ -424,26 +781,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "xadrez-no-senado-impasse-sobre-posse-de-quatro-senadores-pode-ajudar-a-reeleger-davi-alcol",
-   "titulo": "Xadrez no Senado: impasse sobre posse de quatro senadores pode ajudar a reeleger Davi Alcolumbre",
-   "resumo": "Quatro senadores eleitos em outubro enfrentam questionamentos judiciais que podem adiar ou impedir suas posses em 1º de fevereiro de 2027, data em que também ocorre a eleição para a presidência do Senado. Os processos envolvem Deltan...",
-   "corpo_html": "Quatro senadores eleitos em outubro enfrentam questionamentos judiciais que podem adiar ou impedir suas posses em 1º de fevereiro de 2027, data em que também ocorre a eleição para a presidência do Senado. Os processos envolvem Deltan Dallagnol (Novo-PR), Marcel van Hattem (Novo-RS), Lahesio Bonfim (Novo-MA) e Marina JHC (PSDB-AL). Essas ausências no início da […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/22/xadrez-no-senado-impasse-sobre-posse-de-quatro-senadores-pode-ajudar-a-reeleger-davi-alcolumbre/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-22T20:59:36+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/22/xadrez-no-senado-impasse-sobre-posse-de-quatro-senadores-pode-ajudar-a-reeleger-davi-alcolumbre/",
-   "tags": [
-    "albolumbre",
-    "bloco de oposição",
-    "davi alcolumbre",
-    "deltan dallagnol",
-    "Denúncia criminal",
-    "diplomação senador"
-   ]
-  },
-  {
    "id": "mostra-com-80-obras-de-picasso-circula-pelo-pais-e-chega-ao-rio",
    "titulo": "Mostra com 80 obras de Picasso circula pelo país e chega ao Rio",
    "resumo": "Na manhã desta terça-feira (22), uma fila com dezenas de pessoas se formava do lado de fora da Galeria Vão, novo espaço cultural que fica no Centro de Ciências e Culturas do Sesc RJ, na região central do Rio de Janeiro. A espera do público...",
@@ -459,23 +796,6 @@ window.GM_DADOS = {
     "Sesc",
     "exposição",
     "Rio de Janeiro"
-   ]
-  },
-  {
-   "id": "interesse-proprio-politico-e-corrupcao-max-telesca-traca-panorama-sobre-a-crise-no-judicia",
-   "titulo": "‘Interesse próprio, político e corrupção’: Max Telesca traça panorama sobre a crise no Judiciário",
-   "resumo": "Ao fazer um balanço sobre a atuação do Poder Judiciário brasileiro e, em especial, do Supremo Tribunal Federal (STF), a discussão central passará por uma crise de credibilidade enfrentada pelos ministros da Corte. Essa é a opinião do...",
-   "corpo_html": "Ao fazer um balanço sobre a atuação do Poder Judiciário brasileiro e, em especial, do Supremo Tribunal Federal (STF), a discussão central passará por uma crise de credibilidade enfrentada pelos ministros da Corte. Essa é a opinião do advogado especialista em tribunais superiores Max Telesca, para quem o desgaste atual não é acidental, mas resultado […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/22/interesse-proprio-politico-e-corrupcao-max-telesca-traca-panorama-sobre-a-crise-no-judiciario/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Ana Rosa Carrara",
-   "data_iso": "2026-12-22T20:28:35+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/22/interesse-proprio-politico-e-corrupcao-max-telesca-traca-panorama-sobre-a-crise-no-judiciario/",
-   "tags": [
-    "lula",
-    "stf",
-    "Suprema Corte"
    ]
   },
   {
@@ -536,26 +856,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "base-em-daxing-mostra-como-a-china-leva-robos-e-economia-digital-ao-brasil-e-a-america-lat",
-   "titulo": "Base em Daxing mostra como a China leva robôs e economia digital ao Brasil e à América Latina",
-   "resumo": "Robôs quadrúpedes que entram em áreas de difícil acesso, acompanham bombeiros em operações reais e inspecionam instalações elétricas. Equipamentos de limpeza que automatizam tarefas cotidianas. Durante uma visita à Base de Inovação e...",
-   "corpo_html": "Robôs quadrúpedes que entram em áreas de difícil acesso, acompanham bombeiros em operações reais e inspecionam instalações elétricas. Equipamentos de limpeza que automatizam tarefas cotidianas. Durante uma visita à Base de Inovação e Serviços para a Internacionalização de Empresas da Economia Digital, no distrito de Daxing, em Pequim, foi possível conhecer essas tecnologias e conversar […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/22/base-em-daxing-mostra-como-a-china-leva-robos-e-economia-digital-ao-brasil-e-a-america-latina/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Bruno Falci",
-   "data_iso": "2026-12-22T20:00:21+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/22/base-em-daxing-mostra-como-a-china-leva-robos-e-economia-digital-ao-brasil-e-a-america-latina/",
-   "tags": [
-    "Internacional",
-    "adaptação de tecnologia",
-    "américa latina",
-    "americalatina",
-    "Assistência Técnica",
-    "automação"
-   ]
-  },
-  {
    "id": "brasileira-se-torna-primeira-mestra-surdocega-da-america-latina",
    "titulo": "Brasileira se torna primeira mestra surdocega da América Latina",
    "resumo": "O ano era 1992, a cidade era Itabuna, no sul da Bahia. Grávida de seis meses, Sandra Farias deu à luz duas meninas, Janinne e Jéssica. Em decorrência da prematuridade do parto, Janinne ficou surdocega. Em busca de profissionais que...",
@@ -570,46 +870,6 @@ window.GM_DADOS = {
     "Janinne Pires Farias",
     "Ufob",
     "pessoa surdocega"
-   ]
-  },
-  {
-   "id": "nao-e-muito-grande-para-voce-lua-bernardo-quebra-estereotipos-no-contrabaixo-e-celebra-alb",
-   "titulo": "‘Não é muito grande para você?’: Lua Bernardo quebra estereótipos no contrabaixo e celebra álbum de estreia",
-   "resumo": "A cantora, compositora e contrabaixista Lua Bernardo realizou em 2026 o sonho de uma longa caminhada: seu primeiro álbum, “boia e ilumina”, foi lançado de forma independente, com nove canções inéditas. Em entrevista ao programa Conversa...",
-   "corpo_html": "A cantora, compositora e contrabaixista Lua Bernardo realizou em 2026 o sonho de uma longa caminhada: seu primeiro álbum, “boia e ilumina”, foi lançado de forma independente, com nove canções inéditas. Em entrevista ao programa Conversa Bem Viver, da Rádio Brasil de Fato, ela narra como superou desafios para bancar seu trabalho. “É muito difícil […]\n<p><a href=\"https://www.brasildefato.com.br/podcast/bem-viver/2026/12/22/nao-e-muito-grande-para-voce-lua-bernardo-quebra-estereotipos-no-contrabaixo-e-celebra-album-de-estreia/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Conversa Bem Viver",
-   "data_iso": "2026-12-22T19:41:24+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/podcast/bem-viver/2026/12/22/nao-e-muito-grande-para-voce-lua-bernardo-quebra-estereotipos-no-contrabaixo-e-celebra-album-de-estreia/",
-   "tags": [
-    "álbum de estreia",
-    "artista independente",
-    "boia e ilumina",
-    "cantora",
-    "carreira artística",
-    "compositora"
-   ]
-  },
-  {
-   "id": "temporais-no-rs-tem-rajadas-de-ate-130-kmh-e-deixam-mais-de-300-casas-destelhadas",
-   "titulo": "Temporais no RS têm rajadas de até 130 km/h e deixam mais de 300 casas destelhadas",
-   "resumo": "Uma sequência de temporais acompanhados de fortes vendavais provocou estragos em diferentes regiões do Rio Grande do Sul na madrugada e na manhã desta terça-feira (22). Em Alegrete, na Fronteira Oeste, mais de 300 residências foram...",
-   "corpo_html": "Uma sequência de temporais acompanhados de fortes vendavais provocou estragos em diferentes regiões do Rio Grande do Sul na madrugada e na manhã desta terça-feira (22). Em Alegrete, na Fronteira Oeste, mais de 300 residências foram destelhadas, enquanto em Jóia, no Noroeste do estado, as rajadas de vento chegaram a 130 km/h, segundo a MetSul […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/22/temporais-no-rs-tem-rajadas-de-ate-130-kmh-e-deixam-mais-de-300-casas-destelhadas/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-22T19:24:38+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/22/temporais-no-rs-tem-rajadas-de-ate-130-kmh-e-deixam-mais-de-300-casas-destelhadas/",
-   "tags": [
-    "Geral",
-    "alagamentos no RS",
-    "alerta de tempestades",
-    "alerta meteorológico RS",
-    "calor no verão RS",
-    "chuva em Quaraí"
    ]
   },
   {
@@ -690,24 +950,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "papa-nomeia-cardeal-sergio-da-rocha-como-arcebispo-de-sao-paulo",
-   "titulo": "Papa nomeia cardeal Sergio da Rocha como arcebispo de São Paulo",
-   "resumo": "O novo Arcebispo Metropolitano de São Paulo, o cardeal Sergio da Rocha, foi nomeado pelo papa Leão XIV nesta terça-feira (22). Até então, ele ocupava a função de Arcebispo Metropolitano de São Salvador da Bahia e Primaz do Brasil. Dom...",
-   "corpo_html": "<p><strong>O novo Arcebispo Metropolitano de São Paulo, o cardeal Sergio da Rocha, foi nomeado pelo papa Leão XIV nesta terça-feira (22). Até então, ele ocupava a função de Arcebispo Metropolitano de São Salvador da Bahia e Primaz do Brasil.</strong></p>\n\n<p><strong>Dom Sergio sucederá o cardeal Odilo Pedro Scherer, que conduzia a Arquidiocese desde 2007.</strong> Após completar 75 anos, em setembro de 2024, dom Odilo havia apresentado ao Papa sua renúncia ao governo pastoral da Arquidiocese, conforme prevê o Código de Direito Canônico.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/papa-sauda-cessar-fogos-de-natal-na-ucrania-e-clama-por-paz-justa\" target=\"_blank\" rel=\"noopener nofollow\">Papa saúda cessar-fogos de Natal na Ucrânia e clama por paz justa.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ele-nos-abencoou-diz-estudante-de-musica-que-tocou-para-o-papa\" target=\"_blank\" rel=\"noopener nofollow\">\"Ele nos abençoou\", diz estudante de música que tocou para o papa.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/papa-incentiva-catolicos-denunciarem-suspeitas-de-abuso-sexual\" target=\"_blank\" rel=\"noopener nofollow\">Papa incentiva católicos a denunciarem suspeitas de abuso sexual.</a></li></ul><strong>Na mesma ocasião, o papa nomeou dom Odilo Administrador Apostólico da Arquidiocese de São Paulo, função que exercerá até a posse do novo arcebispo.</strong></p>\n\n<p>Dom Sergio da Rocha será o oitavo Arcebispo Metropolitano de São Paulo. Sua posse está prevista para 13 de fevereiro de 2027, às 15h, na Catedral Metropolitana Nossa Senhora da Assunção, localizada na Praça da Sé, capital paulista.</p>",
-   "imagem": "dados/imagens/papa-nomeia-cardeal-sergio-da-rocha-como-arcebispo-de-sao-paulo.jpg",
-   "autor": "Camila Boehm - Repórter da Agência Brasil",
-   "data_iso": "2026-12-22T12:19:00-03:00",
-   "editoria": "Geral",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/papa-nomeia-cardeal-sergio-da-rocha-como-arcebispo-de-sao-paulo",
-   "tags": [
-    "Papa Leão XIV",
-    "novo Arcebispo Metropolitano de São Paulo",
-    "Cardeal Sergio da Rocha",
-    "cardeal Odilo Pedro Scherer"
-   ]
-  },
-  {
    "id": "moraes-reduz-pena-de-mais-50-condenados-por-tentativa-de-golpe",
    "titulo": "Moraes reduz pena de mais 50 condenados por tentativa de golpe",
    "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), despachou a revisão das penas de mais 50 condenados pelos atos golpistas de 8 de janeiro de 2023, quando apoiadores do ex-presidente Jair Bolsonaro invadiram e depredaram...",
@@ -743,24 +985,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "identidade-visual-da-plataforma-sougov-passa-por-mudanca",
-   "titulo": "Identidade visual da plataforma SouGov passa por mudança",
-   "resumo": "A plataforma SouGov, utilizada por servidores do governo federal para gestão de pessoas, tem nova identidade visual. A mudança começa a ser implantada nesta terça-feira (22) com a atualização da marca no aplicativo, sem interrupção dos...",
-   "corpo_html": "<p>A plataforma SouGov, utilizada por servidores do governo federal para gestão de pessoas, tem nova identidade visual. A mudança começa a ser implantada nesta terça-feira (22) com a atualização da marca no aplicativo, sem interrupção dos serviços.</p>\n\n<p><strong>De acordo com nota divulgada pelo Ministério da Gestão e da Inovação em Serviços Públicos (MGI), além de fortalecer a marca, a nova identidade visual também busca diferenciar a ferramenta da plataforma Gov.Br, que reúne serviços públicos para todos os cidadãos.</strong></p>\n\n<blockquote>\n<p>“O projeto se estrutura em quatro pilares: facilitar, aproximar, evoluir e confiar. O visual escolhido é moderno e adaptável em vários formatos”, destaca o comunicado.</p>\n</blockquote>\n\n<p><strong>A nova marca traz o nome da ferramenta SouGov, com as duas letras “o” formando uma figura humana estilizada. O objetivo é reforçar a ideia das pessoas no centro dos serviços digitais prestados.</strong></p>\n\n<p>No fundo da marca, a cor azul foi mantida em um tom mais claro e intenso, aumentando o contraste com as cores branco e amarelo das letras e facilitando a leitura e a acessibilidade.</p>\n\n<p><strong>De acordo com o MGI, a nova identidade visual foi desenvolvida por equipes que já trabalham com a ferramenta e o apoio de uma consultoria especializada, que desenvolveram juntos diagnóstico, estudo, oficina de desenvolvimento das propostas e avaliação para escolha da marca.</strong></p>\n\n<p>As mudanças nos demais espaços da ferramenta, como documentos e materiais institucionais, ocorrerão de forma gradual, sem interferir na oferta dos serviços.</p>\n\nPlataforma\n\n<p><strong>Disponível em aplicativo e na versão web, a plataforma SouGov existe desde 2021, com o objetivo de reunir na mesma ferramenta serviços necessários à vida funcional de servidores e servidoras.</strong></p>\n\n<p>Por meio da ferramenta é possível consultar contracheque, solicitar férias e benefícios, além de atualizar dados cadastrais e acessar documentos funcionais.</p>",
-   "imagem": "dados/imagens/identidade-visual-da-plataforma-sougov-passa-por-mudanca.jpeg",
-   "autor": "Fabíola Sinimbú - Repórter da Agência Brasil",
-   "data_iso": "2026-12-22T11:28:00-03:00",
-   "editoria": "Geral",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/identidade-visual-da-plataforma-sougov-passa-por-mudanca",
-   "tags": [
-    "SouGov",
-    "Plataforma",
-    "Mudança",
-    "Identidade Visual"
-   ]
-  },
-  {
    "id": "andre-mendonca-suspende-julgamento-de-decisoes-monocraticas",
    "titulo": "André Mendonça suspende julgamento de decisões monocráticas",
    "resumo": "O ministro do Supremo Tribunal Federal (STF), André Mendonça, solicitou prazo maior, por meio de pedido de vista, para votar sobre os limites das decisões monocráticas, que permitem aos juízes tomar decisões individuais contrárias às...",
@@ -793,114 +1017,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "pf-faz-operacao-em-enderecos-ligados-flavio-bolsonaro-e-willer-tomaz",
-   "titulo": "PF faz operação em endereços ligados a Flávio Bolsonaro e Willer Tomaz",
-   "resumo": "Policiais federais cumprem nesta terça-feira (21) mandados judiciais contra suspeitos de envolvimento em esquema de lavagem de dinheiro de apostas esportivas. Entre os alvos estão endereços ligados ao senador Flávio Bolsonaro (PL-RJ) e ao...",
-   "corpo_html": "<p><strong>Policiais federais cumprem nesta terça-feira (21) mandados judiciais contra suspeitos de envolvimento em esquema de lavagem de dinheiro de apostas esportivas. Entre os alvos estão endereços ligados ao senador Flávio Bolsonaro (PL-RJ) e ao advogado Willer Tomaz.</strong></p>\n\n<p>A operação Aposta Fugaz cumpre 16 mandados de busca e apreensão e cinco de busca pessoal, expedidos pelo Supremo Tribunal Federal (STF), no Distrito Federal e nos estados do Rio de Janeiro, São Paulo e Paraná, de acordo com a Polícia Federal (PF).</p>\n\n<!-- scald=483612:cheio_8colunas -->\n            \n        \n    <!-- END scald=483612 -->\nPF mira Willer Tomaz e escritório de Flávio Bolsonaro em operação contra lavagem de dinheiro.<strong> Foto: PF/Divulgação</strong><!--END copyright=483612-->\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-civil-e-gaeco-fazem-operacao-contra-pcc-em-sao-paulo\" target=\"_blank\" rel=\"noopener nofollow\">Polícia Civil e Gaeco fazem operação contra PCC em São Paulo.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/prefeitura-do-rio-lanca-plano-municipal-de-seguranca-publica\" target=\"_blank\" rel=\"noopener nofollow\">Prefeitura do Rio lança plano municipal de segurança pública.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/gilmar-mendes-vota-contra-guerra-de-decisoes-monocraticas-no-stf\" target=\"_blank\" rel=\"noopener nofollow\">Gilmar Mendes vota contra guerra de decisões monocráticas no STF.</a></li></ul><strong>A PF investiga uma estrutura voltada à ocultação e à dissimulação de recursos potencialmente ilícitos, através de empresas, instituições de pagamentos, contas de laranjas e plataformas de apostas esportivas. </strong></p>\n\n<p>Foram identificadas movimentações financeiras de alto valor, com a circulação de dinheiro entre diferentes empresas, contas pessoais e plataformas de apostas. <strong>A PF investiga ainda possíveis irregularidades na contratação de serviços e no credenciamento de operadoras no setor lotérico estadual.</strong></p>\n\n<p>Por meio de nota divulgada por sua assessoria, Willer Tomaz disse confiar no Poder Judiciário e nas instituições do país. \"Ser investigado não significa ser culpado. A investigação é o meio adequado para esclarecer os fatos, e ele tem certeza de que tudo será esclarecido.\"</p>\n\n<p>Segundo a nota, não houve lavagem de dinheiro nem qualquer outra irregularidade. \"Todas as operações dele e de suas empresas são lícitas, foram documentadas e declaradas às autoridades competentes\", informa a nota divulgada pela assessoria.</p>\n\n<p>A <strong>Agência Brasil</strong> ainda aguarda contato da assessoria do senador Flávio Bolsonaro.</p>",
-   "imagem": "dados/imagens/pf-faz-operacao-em-enderecos-ligados-flavio-bolsonaro-e-willer-tomaz.jpg",
-   "autor": "Agência Brasil",
-   "data_iso": "2026-12-22T09:21:00-03:00",
-   "editoria": "Geral",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/pf-faz-operacao-em-enderecos-ligados-flavio-bolsonaro-e-willer-tomaz",
-   "tags": [
-    "Agência Brasil",
-    "mandados juciciais",
-    "flavio bolsonaro",
-    "Willer Tomaz"
-   ]
-  },
-  {
-   "id": "policia-civil-e-gaeco-fazem-operacao-contra-pcc-em-sao-paulo",
-   "titulo": "Polícia Civil e Gaeco fazem operação contra PCC em São Paulo",
-   "resumo": "A Polícia Civil, por meio do Departamento Estadual de Investigações Criminais (Deic) e o Ministério Público de São Paulo, por meio do Grupo de Atuação Especial de Combate ao Crime Organizado (Gaeco), fazem, na manhã desta terça-feira (22),...",
-   "corpo_html": "<p>A Polícia Civil, por meio do Departamento Estadual de Investigações Criminais (Deic) e o Ministério Público de São Paulo, por meio do Grupo de Atuação Especial de Combate ao Crime Organizado (Gaeco), fazem, na manhã desta terça-feira (22), operação contra o Primeiro Comando da Capital (PCC).</p>\n\n<p><strong>A investigação combate os crimes de tráfico de drogas e lavagem de dinheiro feitos pela organização</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/policia-civil-prende-lider-de-milicia-no-rio-de-janeiro\" target=\"_blank\" rel=\"noopener nofollow\">Polícia Civil prende líder de milícia no Rio de Janeiro.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/policia-civil-prende-homem-que-fornecia-fuzis-traficantes-da-rocinha\" target=\"_blank\" rel=\"noopener nofollow\">Polícia Civil prende homem que fornecia fuzis a traficantes da Rocinha.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/ouvidor-da-policia-cobra-acionamento-automatico-de-cameras-da-pm-de-sp\" target=\"_blank\" rel=\"noopener nofollow\">Ouvidor da Polícia cobra acionamento automático de câmeras da PM de SP.</a></li></ul><strong>A ação, que leva o nome de Operação Pegasus, cumpre 21 mandados de busca e apreensão na capital paulista, na grande São Paulo e na Baixada Santista (litoral).</strong></p>\n\n<p>As autoridades atuam com base em conversas obtidas com autorização judicial, relatórios de inteligência financeira e provas de outros inquéritos policiais.</p>\n\n<p><strong>Segundo as investigações, a polícia desvendou esquema de tráfico de entorpecentes praticado pelo PCC por meio de vias aéreas e terrestres.</strong> Também identificou o uso de empresas para lavagem de dinheiro.</p>\n\n<p>A operação de hoje busca asfixiar o PCC financeira e economicamente.</p>",
-   "imagem": "dados/imagens/policia-civil-e-gaeco-fazem-operacao-contra-pcc-em-sao-paulo.jpg",
-   "autor": "Agência Brasil",
-   "data_iso": "2026-12-22T09:02:00-03:00",
-   "editoria": "Geral",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-civil-e-gaeco-fazem-operacao-contra-pcc-em-sao-paulo",
-   "tags": [
-    "Operação Pegasus",
-    "polícia civil",
-    "Gaeco",
-    "São Paulo",
-    "PCC",
-    "Crime Organizado"
-   ]
-  },
-  {
-   "id": "1855230",
-   "titulo": "Crianças ucranianas passam seu quinto Natal fugindo da guerra",
-   "resumo": "Unicef alerta para aumento de 79% nas vítimas infantis; menores estão passando boa parte da infância em abrigos e escolas subterrâneas; alertas de ataque aéreo afetaram em média dezenas horas de aprendizado em toda a Ucrânia em apenas um...",
-   "corpo_html": "Unicef alerta para aumento de 79% nas vítimas infantis; menores estão passando boa parte da infância em abrigos e escolas subterrâneas; alertas de ataque aéreo afetaram em média dezenas horas de aprendizado em toda a Ucrânia em apenas um trimestre.",
-   "imagem": "dados/imagens/1855230.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-22T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855230",
-   "tags": []
-  },
-  {
-   "id": "1855221",
-   "titulo": "ONU pede ação urgente contra risco de fome no Sudão do Sul",
-   "resumo": "Agências precisam de apoio com envio de alimentação, nutrição e meios de subsistência para prevenir a fome e salvar vidas antes do período de escassez, momento em que a crise pode se agravar.",
-   "corpo_html": "Agências precisam de apoio com envio de alimentação, nutrição e meios de subsistência para prevenir a fome e salvar vidas antes do período de escassez, momento em que a crise pode se agravar.",
-   "imagem": "dados/imagens/1855221.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-22T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855221",
-   "tags": []
-  },
-  {
-   "id": "1855217",
-   "titulo": "Agência da ONU afirma que comida no Haiti é questão de estabilidade política",
-   "resumo": "Diretor executivo do Programa Mundial de Alimentos diz que paz e segurança alimentar caminham juntas; WFP informou que 650 mil crianças receberam merenda escolar; em nota separada, chefe de agência humanitária da ONU pediu proteção para...",
-   "corpo_html": "Diretor executivo do Programa Mundial de Alimentos diz que paz e segurança alimentar caminham juntas; WFP informou que 650 mil crianças receberam merenda escolar; em nota separada, chefe de agência humanitária da ONU pediu proteção para famílias afetadas por aumento da violência.",
-   "imagem": "dados/imagens/1855217.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-22T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855217",
-   "tags": []
-  },
-  {
-   "id": "1855225",
-   "titulo": "Agência da ONU debate navegação em meio a conflitos e avanços tecnológicos",
-   "resumo": "Comitê de Segurança Marítima da OMI abordou ataques contra embarcações comerciais em áreas de tensão; chefe da organização defendeu mecanismo para aumentar proteção de marinheiros; especialistas avançam em regulação de navios autônomos.",
-   "corpo_html": "Comitê de Segurança Marítima da OMI abordou ataques contra embarcações comerciais em áreas de tensão; chefe da organização defendeu mecanismo para aumentar proteção de marinheiros; especialistas avançam em regulação de navios autônomos.",
-   "imagem": "dados/imagens/1855225.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-22T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855225",
-   "tags": []
-  },
-  {
-   "id": "bancos-terao-horarios-especiais-de-funcionamento-no-fim-do-ano",
-   "titulo": "Bancos terão horários especiais de funcionamento no fim do ano",
-   "resumo": "As agências bancárias terão horários especiais de atendimento durante as festas de fim de ano. Segundo a Federação Brasileira de Bancos (Febraban), não haverá atendimento presencial nos dias 25 e 31 de dezembro e 1º de janeiro. O Pix, no...",
-   "corpo_html": "<p><strong>As agências bancárias terão horários especiais de atendimento durante as festas de fim de ano. Segundo a Federação Brasileira de Bancos (Febraban), não haverá atendimento presencial nos dias 25 e 31 de dezembro e 1º de janeiro. </strong>O Pix, no entanto, funcionará normalmente, inclusive nos feriados.</p>\n\n<p><strong>Na véspera de Natal, quinta-feira (24), as agências funcionarão das 9h às 11h nos estados que seguem o horário de Brasília. </strong>Nas localidades com diferença de uma ou duas horas em relação à capital federal, o atendimento será das 8h às 10h, no horário local.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/maioria-dos-consumidor-deixa-compras-de-natal-para-ultima-semana\" target=\"_blank\" rel=\"noopener nofollow\">Maioria dos consumidores deixa compras de Natal para a última semana.</a></li></ul><strong>O último dia de atendimento presencial em 2026 será 30 de dezembro, quarta-feira, com expediente e compensações bancárias normais.</strong></p>\n\n<p>No dia 31, não haverá atendimento nas agências nem compensações bancárias, como transferências por TED. Apenas operações internas entre instituições financeiras serão feitas.</p>\n\n<p>As compensações também estarão suspensas no Natal e no Ano-Novo. As agências não abrirão nos sábados, 26 de dezembro e 2 de janeiro.</p>\n\n<p>As salas de autoatendimento poderão funcionar, conforme decisão de cada banco. <strong>O atendimento presencial será retomado na segunda-feira, 4 de janeiro de 2027.</strong></p>\n\nPagamentos\n\n<p>Durante o período, os clientes poderão utilizar aplicativos e <em>internet banking</em> para pagamentos, agendamentos e transferências por Pix, que funciona 24 horas por dia, inclusive nos feriados.</p>\n\n<p>Contas de água, energia elétrica e telefone com vencimento nos dias 25 e 31 de dezembro e 1º de janeiro poderão ser pagas no dia útil seguinte, sem acréscimo. Já os tributos e impostos com vencimento nessas datas deverão ser pagos antecipadamente para evitar juros e multas.</p>\n\n<p>“Os canais digitais, como aplicativos e <em>internet banking</em>, funcionam normalmente para pagamentos, transferências via Pix e agendamentos durante todo o recesso”, afirma o diretor de Serviços e Segurança da Febraban, Raphael Mielle.</p>\n\n<p>Boletos bancários também poderão ser pagos pelo Débito Direto Autorizado (DDA), para clientes cadastrados como sacados eletrônicos.</p>\n\n<p>Confira o horário de funcionamento dos bancos neste final de ano: </p>\n\n<ul>\n\t<li>Quinta-feira (24/12): das 9h às 11h (fuso de Brasília); das 8h às 10h (estados com diferença de uma ou duas horas, no horário local)</li>\n\t<li>Sexta e sábado (25 e 26/12): fechado</li>\n\t<li>Quarta-feira (30/12): expediente normal</li>\n\t<li>Quinta-feira a domingo (31/12 a 3/1): fechado</li>\n\t<li>Segunda-feira (4/1): expediente normal</li>\n</ul>\n\n<p>Informações úteis:</p>\n\n<ul>\n\t<li>Pix: funciona normalmente, inclusive nos feriados.</li>\n\t<li>TED: sem compensação em 25 e 31/12 e 1º/1.</li>\n\t<li>Contas de consumo: pagamento no próximo dia útil, sem acréscimo.</li>\n\t<li>Tributos: antecipar pagamentos para evitar multas e juros.</li>\n</ul>",
-   "imagem": "dados/imagens/bancos-terao-horarios-especiais-de-funcionamento-no-fim-do-ano.jpg",
-   "autor": "Pedro Peduzzi – Repórter da Agência Brasil",
-   "data_iso": "2026-12-22T08:23:00-03:00",
-   "editoria": "Geral",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/bancos-terao-horarios-especiais-de-funcionamento-no-fim-do-ano",
-   "tags": [
-    "Natal",
-    "Ano Novo",
-    "Febraban",
-    "funcionamento de bancos"
-   ]
-  },
-  {
    "id": "sao-paulo-distribui-2800-frascos-de-vacina-contra-virus-mpox",
    "titulo": "São Paulo distribui 2,8 mil frascos de vacina contra vírus Mpox",
    "resumo": "O estado de São Paulo distribuiu nesta semana mais 2,8 mil frascos do imunizante contra o vírus Mpox. A maior parte das doses (2 mil) foi encaminhada para a capital paulista, onde há maior número de pessoas com indicação para receber a...",
@@ -915,23 +1031,6 @@ window.GM_DADOS = {
     "mpox",
     "vacinas",
     "São Paulo"
-   ]
-  },
-  {
-   "id": "prefeitura-do-rio-lanca-plano-municipal-de-seguranca-publica",
-   "titulo": "Prefeitura do Rio lança plano municipal de segurança pública",
-   "resumo": "A prefeitura do Rio apresentou, nessa segunda-feira (21), o plano municipal de segurança pública que estabelece as diretrizes da política pública para os próximos dez anos. Com ações integradas, uso de tecnologia e inteligência,...",
-   "corpo_html": "<p>A prefeitura do Rio apresentou, nessa segunda-feira (21), o plano municipal de segurança pública que estabelece as diretrizes da política pública para os próximos dez anos. <strong>Com ações integradas, uso de tecnologia e inteligência, policiamento preventivo, ordenamento urbano e políticas sociais de prevenção à violência, o plano busca ampliar à atuação do município, de forma complementar ao trabalho das forças de segurança do estado.</strong></p>\n\n<blockquote>\n<p>“Esse plano municipal de segurança coloca de forma clara para a sociedade as metas, as políticas que a gente vai perseguir, os resultados que buscamos. E isso permite que a sociedade carioca possa cobrar, afirmou o prefeito Eduardo Cavaliere.</p>\n</blockquote>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/futuro-ministro-da-seguranca-alckmin-garante-firmeza-contra-o-crime\" target=\"_blank\" rel=\"noopener nofollow\">Futuro ministro da Segurança, Alckmin garante firmeza contra o crime.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ministerio-da-seguranca-publica-fica-com-pf-e-prf-abin-vai-para-o-mj\" target=\"_blank\" rel=\"noopener nofollow\">Ministério da Segurança Pública fica com PF e PRF; Abin vai para o MJ.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-assina-medida-provisoria-que-cria-ministerio-da-seguranca-publico\" target=\"_blank\" rel=\"noopener nofollow\">Lula assina medida provisória que cria Ministério da Segurança Pública.</a></li></ul><strong>Segundo ele, o vice-presidente Geraldo Alckmin, que será o ministro da Segurança Pública, já disse que “o modelo implementado na cidade do Rio será exemplo para o Brasil nas forças municipais”.</strong></p>\n\n<p>O Plano Estratégico de Segurança Pública (Perto) consolida iniciativas em execução, estabelece novos programas e define metas e compromissos que poderão ser acompanhados pela população. A proposta é transformar a segurança pública em política permanente e transversal, envolvendo também áreas como educação, assistência social, proteção à mulher, conservação dos espaços públicos e mobilidade urbana.</p>\n\nAções\n\n<p><strong>O combate às atividades econômicas ilegais que financiam organizações criminosas envolvem ações contra construções irregulares e receptação de produtos roubados e furtados, fiscalização de ferros-velhos e ordenamento do espaço público.</strong></p>\n\n<p>De 2021 a 2025, a prefeitura fez 5.568 demolições de construções irregulares, cerca de 70% delas em áreas sob controle de organizações criminosas, gerando prejuízo estimado de R$ 1,8 bilhão ao mercado imobiliário ilegal. As operações de fiscalização também resultaram na apreensão de 138 toneladas de fios e cobre e na interdição de aproximadamente 160 estabelecimentos.</p>\n\n<p><strong>O Programa Estratégico de Monitoramento de Construções Irregulares contará com um sistema integrado de informações do licenciamento de obras, do Disque Denúncia, da Central 1746 e das ações municipais de fiscalização e demolição.</strong></p>\n\nPrevenção\n\n<p><strong>O programa prevê a ampliação e integração de programas e serviços que atuam sobre fatores sociais associados à violência, com atenção especial a crianças, adolescentes, jovens, mulheres e pessoas em situação de vulnerabilidade social.</strong></p>\n\n<p>Entre as iniciativas existentes estão os programas Pequenos Cariocas, voltado à infância, e Passo a Passo, direcionado a adolescentes e jovens; a Ronda Escolar; a Ronda Maria da Penha; a rede de acolhimento e assistência social à população em situação de rua; e as ações de fiscalização e segurança viária. A Ronda Maria da Penha já contabiliza 76.670 ações de acolhimento, 14.459 mulheres assistidas e 147 prisões.</p>\n\nIntegração\n\n<p><strong>O modelo de gestão integrada do PERTO prevê a definição de prioridades a partir da análise de dados e o acompanhamento dos resultados</strong>. A Força Municipal atua no policiamento preventivo, enquanto a Guarda Municipal contribui para a proteção dos espaços públicos, das escolas e das mulheres vítimas de violência. A Civitas Rio oferece suporte tecnológico e de inteligência por meio do monitoramento e da análise de informações.</p>\n\n<p>Os órgãos de ordem pública, licenciamento urbano e fiscalização atuam no combate às construções irregulares, à receptação e às atividades econômicas ilegais. Os responsáveis pela conservação, iluminação e manutenção dos espaços públicos realizam intervenções orientadas pelos diagnósticos de segurança.</p>\n\n<p><strong>Na educação, as ações são voltadas à proteção do ambiente escolar e do patrimônio público.</strong> Os órgãos de assistência social e de proteção à mulher atuam na prevenção à violência, no acolhimento e no acompanhamento de pessoas em situação de vulnerabilidade. Na mobilidade urbana, as iniciativas envolvem segurança no transporte público, fiscalização e ordenamento do trânsito.</p>",
-   "imagem": "dados/imagens/prefeitura-do-rio-lanca-plano-municipal-de-seguranca-publica.jpg",
-   "autor": "Douglas Corrêa - Repórter da Agência Brasil",
-   "data_iso": "2026-12-22T08:02:00-03:00",
-   "editoria": "Geral",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/prefeitura-do-rio-lanca-plano-municipal-de-seguranca-publica",
-   "tags": [
-    "Segurança Pública",
-    "Programa",
-    "Rio de Janeiro"
    ]
   },
   {
@@ -1233,25 +1332,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "gilmar-mendes-vota-contra-guerra-de-decisoes-monocraticas-no-stf",
-   "titulo": "Gilmar Mendes vota contra guerra de decisões monocráticas no STF",
-   "resumo": "O ministro do Supremo Tribunal Federal (STF) Gilmar Mendes votou contra decisões monocráticas que cassem decisões anteriores de outros ministros da Corte. O julgamento sobre os limites das decisões monocráticas – decisão tomada por um...",
-   "corpo_html": "<p><strong>O ministro do Supremo Tribunal Federal (STF) Gilmar Mendes votou contra decisões monocráticas que cassem decisões anteriores de outros ministros da Corte.</strong></p>\n\n<p>O julgamento sobre os limites das decisões monocráticas – decisão tomada por um ministro, sem apreciação do colegiado – teve início na tarde desta segunda-feira (21).</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/comeca-hoje-julgamento-sobre-decisoes-monocraticas-no-stf\" target=\"_blank\" rel=\"noopener nofollow\">Começa hoje julgamento sobre decisões monocráticas no STF.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-faz-apelo-para-tse-definir-situacao-de-dallagnol\" target=\"_blank\" rel=\"noopener nofollow\">Fachin faz apelo para TSE definir situação de Dallagnol.</a></li></ul>Ele foi o primeiro a votar em um julgamento aberto pelo presidente da Corte, Edson Fachin, a pedido do próprio Gilmar Mendes. O decano apresentou questão de ordem para definir os limites de atuação dos ministros da Corte.</p>\n\n<p><strong>O objetivo é evitar que os magistrados suspendam ou modifiquem, individualmente, decisões de outros ministros.</strong></p>\n\n<p>O <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/comeca-hoje-julgamento-sobre-decisoes-monocraticas-no-stf\" target=\"_blank\" rel=\"noopener nofollow\">julgamento teve início às 12h de hoje</a>, com término marcado para as 12h de 8 janeiro de 2027.</p>\n\n<p><strong>Gilmar Mendes defendeu que se leve ao Plenário da Corte, ou a uma das duas turmas, a decisão sobre manter ou não a decisão tomada por um ministro. </strong></p>\n\n<blockquote>\n<p>“A meu ver, um ministro não pode, em processo de sua relatoria, cassar ou suspender a decisão de outro, salvo em hipóteses excepcionalíssimas que a jurisprudência admite”.</p>\n</blockquote>\n\n<p>Em seu voto, o ministro fala em risco de desestabilização institucional e em censura a decisões de outros ministros. Para ele, tal prática divide o Supremo Tribunal Federal, quando se espera um ambiente de previsibilidade na aplicação das normas.</p>\n\n<p>“A decisão, por sua própria natureza, carrega grave potencial de desestabilização institucional, na medida em que se trata da atuação unipessoal de um ministro da Corte a fim de censurar a decisão monocrática de outro, em feitos que não guardam entre si nenhuma vinculação processual (litispendência, conexão, continência)”, disse.</p>\n\n<blockquote>\n<p>“Não há – nem nunca houve – hierarquia entre membros do Supremo. Procedimentos dessa natureza desagregam a Corte e esvaziam a previsibilidade que se espera na aplicação de suas normas regimentais”, acrescentou.</p>\n</blockquote>\n\nImpasse\n\n<p><strong>O julgamento foi aberto após sequência de decisões sobre a diplomação do ex-procurador e senador eleito pelo Paraná Deltan Dallagnol (Novo). </strong></p>\n\n<p>O ministro Flávio Dino <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-suspende-diplomacao-de-deltan-dallagnol-como-senador-pelo-pr\" target=\"_blank\" rel=\"noopener nofollow\">havia determinado a suspensão</a> da diplomação de Dallagnol como senador eleito pelo Paraná. A decisão de Dino foi confirmada pela Primeira Turma do STF.</p>\n\n<p>Dallagnol recebeu o diploma durante cerimônia realizada em Curitiba, no dia 17 de dezembro, após uma decisão do ministro Luiz Fux. <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-manda-tre-do-parana-diplomar-deltan-dallagnol-como-senador\" target=\"_blank\" rel=\"noopener nofollow\">Ele derrubou a ordem de Dino e autorizou a diplomação</a>.</p>\n\nLei Ficha Limpa\n\n<p>A discussão sobre a candidatura de Deltan Dallagnol começou nas eleições de 2022. Em 2023, o próprio TSE cassou o mandato de Dallagnol como deputado federal.</p>\n\n<p><strong>Na ocasião, a Corte Eleitoral entendeu que ele pediu exoneração do cargo de procurador da República para evitar o afastamento e o consequente enquadramento na Lei da Ficha Limpa.</strong></p>\n\n<p>Dallagnol pediu exoneração do Ministério Público Federal (MPF) quando respondia a 15 procedimentos disciplinares no Conselho Nacional do Ministério Público (CNMP), todos relacionados à sua atuação na Lava Jato.</p>\n\n<p>Naquele momento, o então procurador já havia sido punido com penas de advertência e censura, o que tornava mais provável que uma nova punição resultasse em demissão. O TSE entendeu, assim, que Dallagnol tentou burlar a legislação para escapar da inelegibilidade.</p>\n\n<p>Pela Lei da Ficha Limpa, ficam inelegíveis por oito anos os membros do Ministério Público que tenham perdido o cargo por sentença ou pedido exoneração durante a tramitação de processo disciplinar.</p>",
-   "imagem": "dados/imagens/gilmar-mendes-vota-contra-guerra-de-decisoes-monocraticas-no-stf.jpg",
-   "autor": "Marcelo Brandão – repórter da Agência Brasil",
-   "data_iso": "2026-12-21T18:57:00-03:00",
-   "editoria": "Geral",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/gilmar-mendes-vota-contra-guerra-de-decisoes-monocraticas-no-stf",
-   "tags": [
-    "Deltan Dallagnol",
-    "Lei da Fica Limpa",
-    "decisões monocráticas",
-    "stf",
-    "guerra de liminares"
-   ]
-  },
-  {
    "id": "governo-aponta-reducao-de-oleo-no-litoral-de-tres-estados-do-nordeste",
    "titulo": "Governo aponta redução de óleo no litoral de três estados do Nordeste",
    "resumo": "Equipes que monitoram a presença de óleo no litoral de estados do Nordeste identificaram no último domingo (20) uma redução do material disperso, informou nesta segunda-feira (21) o Ministério do Meio Ambiente e Mudança do Clima. O...",
@@ -1439,21 +1519,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses",
-   "titulo": "Toffoli homologa acordo que adia reforma tributária em dois meses",
-   "resumo": "O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), homologou nesta segunda-feira (21) o acordo que adia de 1º de janeiro para 1º de março de 2027 o início da cobrança efetiva dos novos tributos da reforma tributária sobre o...",
-   "corpo_html": "<p>O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), homologou nesta segunda-feira (21) o acordo que adia de 1º de janeiro para 1º de março de 2027 o início da <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria\" target=\"_blank\" rel=\"noopener nofollow\">cobrança efetiva dos novos tributos</a> da reforma tributária sobre o consumo. A decisão tem efeito imediato, mas ainda será submetida à análise do plenário da Corte.</p>\n\n<p><strong>O acordo foi firmado entre o governo federal e confederações do setor produtivo, que apontaram dificuldades operacionais e pendências na regulamentação do novo sistema tributário.</strong> Com a mudança, o período de testes da Contribuição sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS) será prorrogado por dois meses. A cobrança do Imposto Seletivo (IS), conhecido como Imposto do Pecado, também começará em março.</p>\n\nPor que houve adiamento?\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo\" target=\"_blank\" rel=\"noopener nofollow\">Setor produtivo elogia adiamento da reforma tributária pelo governo.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria\" target=\"_blank\" rel=\"noopener nofollow\">Governo aceita aumentar período de testes da reforma tributária.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027\" target=\"_blank\" rel=\"noopener nofollow\">STF mantém início da reforma tributária em janeiro de 2027.</a></li></ul><strong>As entidades empresariais alegaram que parte dos contribuintes ainda não estava preparada para cumprir as exigências do novo modelo tributário.</strong> No sábado (19), após o governo propor o adiamento da reforma tributária, quatro confederações de setor produtivo <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo\" target=\"_blank\" rel=\"noopener nofollow\">elogiaram a medida.</a></p>\n\n<p>Na decisão, Toffoli citou levantamento apresentado pelas confederações indicando que, até 17 de dezembro, 43% dos contribuintes que não fazem parte do Simples Nacional ainda não destacavam a CBS em todos os documentos fiscais emitidos.</p>\n\n<p>O ministro também considerou que o reconhecimento, pelo próprio governo, dos riscos operacionais da implementação em janeiro representou um fato novo na análise do caso.</p>\n\n<p><strong>O adiamento foi classificado como excepcional, único e improrrogável. Governo e entidades também se comprometeram a não apresentar novos pedidos com base nas mesmas circunstâncias.</strong></p>\n\nImpacto nas contas\n\n<p><strong>A postergação poderá custar de R$ 8,8 bilhões a R$ 11,3 bilhões aos cofres federais em 2027, segundo documento enviado pela Advocacia-Geral da União ao STF</strong>. A estimativa considera a perda de arrecadação, compensada parcialmente pela diminuição de repasses para fundos criados pela reforma tributária.</p>\n\n<p>Em receitas adicionais que estavam previstas para janeiro e fevereiro, o adiamento fará o governo perder de R$ 14,4 bilhões a R$ 16,9 bilhões.</p>\n\n<p><strong>Para compensar parte desse impacto, o acordo prevê reduzir em aproximadamente R$ 10,2 bilhões os repasses a dois fundos criados pela reforma:</strong></p>\n\n<p>•    R$ 5,6 bilhões: Fundo de Compensação das Perdas com a substituição do Imposto sobre Produtos Industrializados (IPI) pelo Imposto Seletivo;</p>\n\n<p>•    R$ 4,6 bilhões: Fundo de Compensação de Benefícios Fiscais do Imposto sobre Circulação de Mercadorias e Serviços.</p>\n\n<p><strong>A Receita Federal e o Tesouro Nacional deverão calcular os efeitos definitivos da mudança e identificar os ajustes necessários no Orçamento de 2027.</strong></p>\n\nImpostos mantidos\n\n<p><strong>Durante os dois meses de adiamento, continuarão valendo as regras tributárias vigentes em 31 de dezembro de 2026.</strong></p>\n\n<p>Isso significa que permanecerão as cobranças de:</p>\n\n<p>•    Programa de Integração Social (PIS) e Programa de Formação do Patrimônio do Servidor Público (Pasep);</p>\n\n<p>•    Contribuição para o Financiamento da Seguridade Social (Cofins);</p>\n\n<p>•    Imposto sobre Produtos Industrializados (IPI);</p>\n\n<p>•    Imposto sobre Operações Financeiras (IOF) sobre seguros;</p>\n\n<p>•    Imposto sobre Circulação de Mercadorias e Serviços (ICMS), administrado pelos estados;</p>\n\n<p>•    Imposto sobre Serviços (ISS), administrado pelos municípios.</p>\n\nComo funciona a reforma?\n\n<p><strong>A reforma tributária, aprovada pelo Congresso em 2023, prevê a substituição gradual dos atuais impostos sobre o consumo por um modelo de Imposto sobre Valor Agregado (IVA) dual.</strong></p>\n\n<p>O novo sistema será composto por dois tributos principais:</p>\n\n<p>•    CBS: de competência federal, substituirá o PIS e a Cofins.</p>\n\n<p>•    IBS: de competência compartilhada entre estados e municípios, substituirá o ICMS e o ISS.</p>\n\n<p><strong>Também será criado o Imposto Seletivo, aplicado a produtos e serviços considerados prejudiciais à saúde ou ao meio ambiente.</strong></p>\n\n<p>A transição para o novo modelo será gradual, com implementação integral prevista para 2033.</p>\n\nMudança no STF\n\n<p><strong>O adiamento representa uma mudança no entendimento anterior do Supremo. Na quarta-feira (16), Toffoli havia <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027\" target=\"_blank\" rel=\"noopener nofollow\">rejeitado pedidos de adiamento</a> apresentados pelo setor produtivo. Na sexta-feira (18), a maioria dos ministros confirmou essa posição.</strong></p>\n\n<p>Após o governo apresentar o novo acordo, por meio da Advocacia-Geral da União (AGU), o ministro homologou a proposta individualmente e pediu a convocação de nova sessão extraordinária do plenário virtual.</p>\n\n<p><strong>A decisão busca evitar insegurança jurídica para empresas e contribuintes no início de 2027, enquanto as instituições ajustam os procedimentos necessários à implantação do novo sistema tributário.</strong></p>",
-   "imagem": "dados/imagens/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses.jpg",
-   "autor": "Wellton Máximo - Repórter da Agência Brasil",
-   "data_iso": "2026-12-21T14:46:00-03:00",
-   "editoria": "Economia",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses",
-   "tags": [
-    "undefined"
-   ]
-  },
-  {
    "id": "regulamentacao-da-inteligencia-artificial-fica-para-fevereiro",
    "titulo": "Regulamentação da Inteligência Artificial fica para fevereiro",
    "resumo": "O presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), anunciou que a votação do Projeto de Lei (PL) 2338/23, que institui a Lei Geral de Inteligência Artificial (LGIA), foi adiada para a próxima legislatura, em fevereiro do...",
@@ -1470,22 +1535,6 @@ window.GM_DADOS = {
     "Regulamentação",
     "inteligência artificial",
     "incentivo à tecnologia"
-   ]
-  },
-  {
-   "id": "pix-bate-recorde-e-supera-331-milhoes-de-transacoes-em-um-dia",
-   "titulo": "Pix bate recorde e supera 331 milhões de transações em um dia",
-   "resumo": "Sistema de transferências instantâneas do Banco Central (BC), o Pix bateu novo recorde na última sexta-feira (18), data limite para o pagamento da segunda parcela do décimo terceiro. Pela primeira vez, a modalidade superou a marca de 331...",
-   "corpo_html": "<p><strong>Sistema de transferências instantâneas do Banco Central (BC), o Pix bateu novo recorde na última sexta-feira (18), data limite para o pagamento da segunda parcela do décimo terceiro. Pela primeira vez, a modalidade superou a marca de 331 milhões de transações em 24 horas.</strong></p>\n\n<p>Somente no último dia 18, foram feitas 331,3 milhões de transferências via Pix para usuários finais. <strong>Segundo o BC, a movimentação em volume de dinheiro atingiu R$ 220,7 bilhões em um único dia.</strong></p>\n\n<blockquote>\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/caixa-passa-pagar-premios-de-loterias-pix-em-apostas-digitais\" target=\"_blank\" rel=\"noopener nofollow\">Caixa passa a pagar prêmios de loterias via Pix em apostas digitais.</a></li></ul>“O resultado é mais uma demonstração da importância do Pix como infraestrutura digital pública, para o funcionamento da economia nacional”, informou o BC em comunicado.</p>\n</blockquote>\n\n<p>O recorde diário anterior tinha sido registrado em 4 de dezembro, com 330,5 milhões de transações num único dia. Naquela data, a movimentação somou R$ 188,2 bilhões. </p>\n\nPix\n\n<p><strong>Criado em novembro de 2020, o Pix acumulou no fim de novembro 188,4 milhões de usuários, </strong>conforme as estatísticas mensais mais recentes.</p>\n\n<p>Desse total, 169,3 milhões eram pessoas físicas; e 19,05 milhões, pessoas jurídicas.</p>\n\n<p>No mês passado, segundo os dados consolidados mais recentes, <strong>o sistema alcançou a marca de R$ 3,86 trilhões movimentados.</strong></p>",
-   "imagem": "dados/imagens/pix-bate-recorde-e-supera-331-milhoes-de-transacoes-em-um-dia.jpg",
-   "autor": "Wellton Máximo – Repórter da Agência Brasil",
-   "data_iso": "2026-12-21T13:41:00-03:00",
-   "editoria": "Economia",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pix-bate-recorde-e-supera-331-milhoes-de-transacoes-em-um-dia",
-   "tags": [
-    "PIX",
-    "banco central"
    ]
   },
   {
@@ -1566,26 +1615,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "mercado-aumenta-expectativa-de-inflacao-em-2027-mas-reduz-de-juros",
-   "titulo": "Mercado aumenta expectativa de inflação em 2027 e reduz a de juros",
-   "resumo": "O mercado financeiro aumentou as projeções para a inflação e o dólar ao fim de 2027 e reduziu as estimativas de crescimento da economia e da taxa básica de juros. As previsões estão no penúltimo boletim Focus de 2026, divulgado nesta...",
-   "corpo_html": "<p>O mercado financeiro aumentou as projeções para a inflação e o dólar ao fim de 2027 e reduziu as estimativas de crescimento da economia e da taxa básica de juros.</p>\n\n<p>As previsões estão no penúltimo boletim Focus de 2026, divulgado nesta segunda-feira (21). O relatório é uma sondagem sobre os principais indicadores econômicos do país, que o Banco Central (BC) faz semanalmente com agentes do mercado financeiro, como bancos, gestoras de recursos e corretoras.</p>\n\nInflação acima do teto da meta\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-financeiro-eleva-previsao-da-inflacao-para-52-este-ano\" target=\"_blank\" rel=\"noopener nofollow\">Mercado financeiro eleva previsão da inflação para 5,2% este ano.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/el-nino-e-ciclo-do-gado-afetam-precos-e-elevam-inflacao-de-novembro\" target=\"_blank\" rel=\"noopener nofollow\">El Niño e ciclo do gado afetam preços e elevam a inflação de novembro.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inpc-inflacao-que-corrige-salarios-acumula-489-em-12-meses\" target=\"_blank\" rel=\"noopener nofollow\">INPC: inflação que corrige salários acumula 4,89% em 12 meses.</a></li></ul><strong>De acordo com o Focus, a expectativa</strong> <strong>mediana do mercado para o Índice Nacional de Preços ao Consumidor Amplo (IPCA) em 2027 passou de 5,32%, na semana passada, para 5,38%. Para 2026, o relatório manteve a projeção</strong> <strong>de 5,20%</strong></p>\n\n<p>O IPCA é o índice de inflação oficial do país. Tanto a projeção de 2026 quanto a de 2027 estão acima da meta do governo, que é de 3% no acumulado de 12 meses, com margem de tolerância de 1,5 ponto percentual (p.p.) para mais ou para menos, isto é, o teto da meta vai a 4,5%.</p>\n\n<p>A meta é considerada descumprida se o acumulado de 12 meses ficar seis meses seguidos acima do teto.</p>\n\n<p><strong>No último dia 11, o Instituto Brasileiro de Geografia e Estatística (IBGE) mostrou que o <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inflacao-oficial-fica-em-036-em-novembro-puxada-por-alimentos\" target=\"_blank\" rel=\"noopener nofollow\">IPCA até novembro </a>alcançou 4,82% em 12 meses, configurando o terceiro mês seguido acima do limite.</strong></p>\n\n<p><strong>Na próxima quarta-feira (23) o IBGE divulgará o IPCA-15 de dezembro. O índice é considerado a prévia da inflação.</strong></p>\n\n<p>De acordo com a previsão do Focus, a inflação brasileira terminará 2028 (4,07%) e 2029 (4%) dentro do intervalo de tolerância.</p>\n\nJuros\n\n<p><strong>A principal ferramenta do BC para tentar controlar a inflação é a taxa básica de juros da economia, a Selic, estabelecida pelo Comitê de Política Monetária (Copom) do BC a cada 45 dias.</strong></p>\n\n<p>Apesar de enxergar aumento na projeção de inflação, o mercado financeiro reduziu a estimativa da Selic para 2027, passando de 13% ao ano para 12,75%.</p>\n\n<p><strong>Na última reunião do Copom, em 9 de dezembro, o colegiado decidiu manter a Selic em 13,75% pela segunda vez seguida</strong>. O próximo encontro deliberativo será nos dias 26 e 27 de janeiro.</p>\n\n<p>O <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-e-centrais-sindicais-criticam-manutencao-da-taxa-selic\" target=\"_blank\" rel=\"noopener nofollow\">setor produtivo</a> reclama da Selic em patamares altos, uma vez que, quanto maior o juro, mais caro fica o crédito e menor é a propensão ao consumo e aos investimentos, o que tende a esfriar a economia e reduzir as pressões inflacionárias.</p>\n\n<p><strong>O Copom sustenta que o cenário internacional, ainda marcado pela guerra no Oriente Médio, a instabilidade no câmbio e o fenômeno climático El Niño, com reflexos na produção agrícola, justificam a <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-mantem-juros-basicos-em-1375-ao-ano-por-segunda-vez-seguida\" target=\"_blank\" rel=\"noopener nofollow\">manutenção da taxa</a>.</strong> </p>\n\n<p>O mercado manteve as estimativas para a Selic em 2028 (11%) e 2029 (10,5%).</p>\n\nCâmbio\n\n<p><strong>Os agentes do mercado financeiro consideram que o dólar terminará 2026 em R$ 5,68, patamar em linha com a cotação no início desta segunda-feira</strong>. No Focus da semana passada, a projeção era de R$ 5,60.</p>\n\n<p>Para 2027, a estimativa passou de R$ 5,50 para R$ 5,55.</p>\n\nPIB\n\n<p>O boletim Focus apresenta também estimativa de variação do Produto Interno Bruto, o PIB, que representa o valor total dos bens e serviços finais produzidos no país em determinado período.</p>\n\n<p><strong>Para 2026, o mercado acredita em crescimento de 1,69%. Na semana passada, era 1,70%. É a décima semana seguida de recuo na projeção para o ano que vem.</strong></p>\n\n<p>Para 2027, a projeção passou de 0,7% para 0,6%, o que significa desaceleração na comparação com este ano.</p>\n\n<p><strong>O <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/economia-brasileira-recua-04-no-terceiro-trimestre-mostra-ibge\" target=\"_blank\" rel=\"noopener nofollow\">resultado oficial do PIB</a> de 2026 será divulgado pelo IBGE em 2 de março</strong>. A divulgação mais recente do instituto, referente ao terceiro trimestre, mostrou alta de 2% no acumulado de quatro trimestres.</p>",
-   "imagem": "dados/imagens/mercado-aumenta-expectativa-de-inflacao-em-2027-mas-reduz-de-juros.jpg",
-   "autor": "Bruno de Freitas Moura - Repórter da Agência Brasil",
-   "data_iso": "2026-12-21T10:45:00-03:00",
-   "editoria": "Economia",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-aumenta-expectativa-de-inflacao-em-2027-mas-reduz-de-juros",
-   "tags": [
-    "Boletim Focus",
-    "banco central",
-    "bc",
-    "Inflação",
-    "PIB",
-    "Juros"
-   ]
-  },
-  {
    "id": "programa-pe-de-meia-paga-mais-uma-parcela-estudantes-do-ensino-medio",
    "titulo": "Programa Pé-de-Meia paga mais uma parcela a estudantes do ensino médio",
    "resumo": "A parcela do Programa Pé-de-Meia, do Ministério da Educação, no valor de R$ 200, relativa ao mês de outubro, começa a ser paga nesta segunda-feira (21). Os estudantes do ensino médio regulares receberão a nona parcela mensal por frequência...",
@@ -1605,71 +1634,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "1855227",
-   "titulo": "Conselho de Segurança recomenda primeira secretária-geral interina da ONU",
-   "resumo": "Órgão adotou resolução recomendando que a Assembleia Geral o nome de Catherine Pollard como secretária-geral interina, enquanto prossegue o processo de sucessão de António Guterres; Pollard, da Guiana, é subsecretária-geral para Estratégia...",
-   "corpo_html": "Órgão adotou resolução recomendando que a Assembleia Geral o nome de Catherine Pollard como secretária-geral interina, enquanto prossegue o processo de sucessão de António Guterres; Pollard, da Guiana, é subsecretária-geral para Estratégia de Gestão, Políticas e Conformidade.",
-   "imagem": "dados/imagens/1855227.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-21T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855227",
-   "tags": []
-  },
-  {
-   "id": "1855220",
-   "titulo": "China emite alerta sobre infecções por coronavírus do tipo Mers-CoV",
-   "resumo": "Agente viral tem origem em camelos e dromedários infectados e causa síndrome respiratória do Oriente Médio; doença é conhecida desde 2012; três casos foram identificados na cidade chinesa de Urumqi, e um deles resultou em morte.",
-   "corpo_html": "Agente viral tem origem em camelos e dromedários infectados e causa síndrome respiratória do Oriente Médio; doença é conhecida desde 2012; três casos foram identificados na cidade chinesa de Urumqi, e um deles resultou em morte.",
-   "imagem": "dados/imagens/1855220.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-21T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855220",
-   "tags": []
-  },
-  {
-   "id": "1855207",
-   "titulo": "Estudo revela pedidos de crianças brasileiras a Papai Noel no Natal",
-   "resumo": "Pesquisadora francesa analisou cartas enviadas aos Correios em tradição que começou na década de 1950, na França, e se estendeu a outros países para levar alegria aos remetentes mirins; pedidos variam pelo globo.",
-   "corpo_html": "Pesquisadora francesa analisou cartas enviadas aos Correios em tradição que começou na década de 1950, na França, e se estendeu a outros países para levar alegria aos remetentes mirins; pedidos variam pelo globo.",
-   "imagem": "dados/imagens/1855207.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-21T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855207",
-   "tags": []
-  },
-  {
-   "id": "1855215",
-   "titulo": "Unicef: infância no Afeganistão tem barreiras à educação e alimentação",
-   "resumo": "Porta-voz da agência da ONU, James Elder, afirma que número de menores em desnutrição aguda é o maior já registrado em um único ano; meninas são proibidas de frequentar escola pelo regime Talibã, que controla o poder; corte de verbas...",
-   "corpo_html": "Porta-voz da agência da ONU, James Elder, afirma que número de menores em desnutrição aguda é o maior já registrado em um único ano; meninas são proibidas de frequentar escola pelo regime Talibã, que controla o poder; corte de verbas agrava insegurança alimentar que deve chegar a 40% dos afegãos em 2027.",
-   "imagem": "dados/imagens/1855215.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-21T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855215",
-   "tags": []
-  },
-  {
-   "id": "1855183",
-   "titulo": "Fundo de formação profissional da Guiné-Bissau entra em fase-piloto em 2027",
-   "resumo": "Foco da iniciativa serão jovens e mulheres nas áreas das economias verde e azul; atuação ocorrerá nas cidades de Bissau, Bafatá e Gabú; Projeto Direct quer alinhar formação profissional ao mercado de trabalho.",
-   "corpo_html": "Foco da iniciativa serão jovens e mulheres nas áreas das economias verde e azul; atuação ocorrerá nas cidades de Bissau, Bafatá e Gabú; Projeto Direct quer alinhar formação profissional ao mercado de trabalho.",
-   "imagem": "dados/imagens/1855183.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-21T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855183",
-   "tags": []
-  },
-  {
    "id": "pocas-de-garimpo-contaminadas-por-cianeto-ameacam-indigenas-na-amazonia",
    "titulo": "Poças de garimpo contaminadas por cianeto ameaçam indígenas na Amazônia",
    "resumo": "Altamente letal para seres humanos e animais, o cianeto utilizado na mineração ilegal de ouro na Amazônia desponta como um novo desafio na Terra Indígena (TI) Raposa Serra do Sol, em Roraima. O território tem sido invadido por garimpeiros...",
@@ -1687,24 +1651,6 @@ window.GM_DADOS = {
     "meio ambiente",
     "povos indígenas",
     "saúde"
-   ]
-  },
-  {
-   "id": "com-seu-jorge-e-pabllo-veja-lista-final-de-shows-na-posse-de-lula",
-   "titulo": "Com Seu Jorge e Pabllo, veja lista final de shows na posse de Lula",
-   "resumo": "Os cantores Seu Jorge, Pabllo Vittar, Ney Matogrosso, Alceu Valença, Gloria Groove e Tati Quebra Barraco fazem parte da nova lista de artistas que se apresentarão em shows no Festival do Brasil, programação cultural que marcará a cerimônia...",
-   "corpo_html": "<p>Os cantores Seu Jorge, Pabllo Vittar, Ney Matogrosso, Alceu Valença, Gloria Groove e Tati Quebra Barraco fazem parte da nova lista de artistas que se apresentarão em shows no Festival do Brasil, programação cultural que marcará a cerimônia de posse do presidente Luiz Inácio Lula da Silva, no dia 5 de janeiro, em Brasília.</p>\n\n<p>A relação dos novos nomes foi divulgada neste domingo (20) pela Coordenação da Posse Presidencial 2027, durante live realizada pelo presidente.</p>\n\n<p>Com a nova relação, a lista definitiva de atrações chega a 77 nomes. Serão oito grandes shows na Esplanada dos Ministérios.</p>\n\n<p>De acordo com os organizadores, o mix de artistas inclui nomes de diferentes gerações, regiões e estilos musicais, “celebrando a diversidade e a riqueza da cultura brasileira”.</p>\n\n<p>A coordenação reforçou que nenhum artista receberá cachê para participar da programação. As despesas do festival serão viabilizadas por meio de patrocínios captados por meio de uma chamada pública da Agência Brasileira de Promoção Internacional do Turismo (Embratur).</p>\n\n<p>De acordo com a instituição pública federal, a chamada é direcionada a empresas privadas interessadas em associar as marcas delas à promoção da imagem do Brasil no exterior.</p>\n\n<p>A chamada pública termina na próxima quarta-feira (23). Na sequência, todas as marcas serão divulgadas.</p>\n\n<p>Confira a relação de atrações confirmadas no Festival do Brasil:</p>\n\n<p>Ney Matogrosso</p>\n\n<p>Marina Lima</p>\n\n<p>Liniker</p>\n\n<p>Igor Kannário</p>\n\n<p>Alceu Valença</p>\n\n<p>Zeca Pagodinho</p>\n\n<p>Jão</p>\n\n<p>Maria Rita</p>\n\n<p>Roger Waters e Mona Miari</p>\n\n<p>Daniela Mercury</p>\n\n<p>Nando Reis</p>\n\n<p>Pabllo Vittar</p>\n\n<p>Manu Chao</p>\n\n<p>Seu Jorge</p>\n\n<p>Fafá de Belém</p>\n\n<p>Tom Morello</p>\n\n<p>Geraldo Azevedo</p>\n\n<p>Margareth Menezes</p>\n\n<p>Chico César</p>\n\n<p>Priscila Senna</p>\n\n<p>Teresa Cristina</p>\n\n<p>Diogo Nogueira</p>\n\n<p>Plebe Rude</p>\n\n<p>Gloria Groove</p>\n\n<p>Luedji Luna</p>\n\n<p>Fernanda Takai</p>\n\n<p>Lia de Itamaracá</p>\n\n<p>Fernanda Abreu</p>\n\n<p>Maria Gadú</p>\n\n<p>Zélia Duncan</p>\n\n<p>Zeca Baleiro</p>\n\n<p>Gaby Amarantos</p>\n\n<p>Mc Cabelinho</p>\n\n<p>Fresno</p>\n\n<p>Baco Exu do Blues</p>\n\n<p>Duda Beat</p>\n\n<p>Paulinho Moska</p>\n\n<p>Xamã</p>\n\n<p>Black Pantera</p>\n\n<p>Nação Zumbi</p>\n\n<p>Baianasystem</p>\n\n<p>Roberta Sá</p>\n\n<p>Tati Quebra Barraco</p>\n\n<p>Johnny Hooker</p>\n\n<p>Ego Kill Talent</p>\n\n<p>Andreas Kisser</p>\n\n<p>Dead Fish</p>\n\n<p>Don L</p>\n\n<p>Rodrigo Koala</p>\n\n<p>Rappin’Hood</p>\n\n<p>Gog</p>\n\n<p>Ju Moraes</p>\n\n<p>Delacruz</p>\n\n<p>Ebony</p>\n\n<p>Tássia Reis</p>\n\n<p>Drik Barbosa</p>\n\n<p>Tasha &amp; Tracie</p>\n\n<p>Michele Andrade</p>\n\n<p>A Cor do Som</p>\n\n<p>Xênia França</p>\n\n<p>Rapadura</p>\n\n<p>Jup do Bairro</p>\n\n<p>Katú Mirim</p>\n\n<p>Kaê Guajajara</p>\n\n<p>Urias</p>\n\n<p>Ju Strassacapa</p>\n\n<p>Jessica Caitano</p>\n\n<p>Mestrinho</p>\n\n<p>Rita Benneditto</p>\n\n<p>Djuena Tikuna</p>\n\n<p>Luiza Martins</p>\n\n<p>Juliana Linhares</p>\n\n<p>Kleber Lucas</p>\n\n<p>Sophie Charlotte</p>\n\n<p>Alice Carvalho</p>\n\n<p>Cannibal (Devotos)</p>\n\n<p>Coruja</p>",
-   "imagem": "dados/imagens/com-seu-jorge-e-pabllo-veja-lista-final-de-shows-na-posse-de-lula.jpg",
-   "autor": "Bruno de Freitas Moura - Repórter da Agência Brasil",
-   "data_iso": "2026-12-20T18:02:00-03:00",
-   "editoria": "Política",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/com-seu-jorge-e-pabllo-veja-lista-final-de-shows-na-posse-de-lula",
-   "tags": [
-    "presidente Lula",
-    "Posse de Lula",
-    "posse presidencial",
-    "Festival do Brasil"
    ]
   },
   {
@@ -2133,45 +2079,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "1855214",
-   "titulo": "Conselho de Segurança quer mais rigor para punir assassinatos de boinas-azuis",
-   "resumo": "Órgão da ONU debateu desafios para responsabilizar autores de ataques contra forças de paz; relatório do secretário-geral aponta que desde 2013, apenas 127 pessoas foram condenadas pelas mortes de 35 soldados das Nações Unidas.&nbsp;",
-   "corpo_html": "Órgão da ONU debateu desafios para responsabilizar autores de ataques contra forças de paz; relatório do secretário-geral aponta que desde 2013, apenas 127 pessoas foram condenadas pelas mortes de 35 soldados das Nações Unidas.&nbsp;",
-   "imagem": "dados/imagens/1855214.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-18T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855214",
-   "tags": []
-  },
-  {
-   "id": "1855209",
-   "titulo": "RD Congo: Ataques em hospitais fazem ebola se espalhar ainda mais",
-   "resumo": "Atuação de grupos armados gera medo aos moradores e aos profissionais de saúde; pacientes e pessoas com suspeita de infecção fogem em busca de segurança, mas levam consigo a doença, dificultando ações de controle e rastreamento; violência...",
-   "corpo_html": "Atuação de grupos armados gera medo aos moradores e aos profissionais de saúde; pacientes e pessoas com suspeita de infecção fogem em busca de segurança, mas levam consigo a doença, dificultando ações de controle e rastreamento; violência impede congoleses de chegar a unidades de saúde.&nbsp;",
-   "imagem": "dados/imagens/1855209.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-18T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855209",
-   "tags": []
-  },
-  {
-   "id": "1855175",
-   "titulo": "Índia precisa efetivar direitos de pessoas com deficiência, diz relatora da ONU",
-   "resumo": "Recomendações da especialista independente sobre o tema incluem dados confiáveis, autonomia e independência, emprego em áreas como IA e foco em mulheres e meninas; relatora especial da ONU defende ainda o reforço de direitos do grupo.&nbsp;",
-   "corpo_html": "Recomendações da especialista independente sobre o tema incluem dados confiáveis, autonomia e independência, emprego em áreas como IA e foco em mulheres e meninas; relatora especial da ONU defende ainda o reforço de direitos do grupo.&nbsp;",
-   "imagem": "dados/imagens/1855175.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-18T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855175",
-   "tags": []
-  },
-  {
    "id": "dialogos-que-marcaram-o-ano",
    "titulo": "Diálogos que marcaram o ano",
    "resumo": "“Diálogos para entender o que é real” foi o tema do Pauta Pública em 2026. Para fechar o ano, preparamos uma retrospectiva com os destaques da temporada: conversas que buscaram entender como as disputas de narrativas ganharam uma nova...",
@@ -2316,24 +2223,6 @@ window.GM_DADOS = {
     "André Aires",
     "Violência",
     "Homofobia"
-   ]
-  },
-  {
-   "id": "cacique-raoni-e-enterrado-em-aldeia-depois-de-dois-dias-de-cerimonias",
-   "titulo": "Cacique Raoni é enterrado em aldeia depois de dois dias de cerimônias",
-   "resumo": "O corpo do cacique Raoni Metuktire foi enterrado nesta quarta-feira (16) na aldeia Piaraçú, na Terra Indígena Capoto/Jarinã, no estado de Mato Grosso. O líder Mẽbêngôkre (Kayapó) morreu na segunda-feira (14), aos 94 anos, depois de...",
-   "corpo_html": "<p>O corpo do cacique Raoni Metuktire foi enterrado nesta quarta-feira (16) na aldeia Piaraçú, na Terra Indígena Capoto/Jarinã, no estado de Mato Grosso. <a href=\"https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2026-12/morre-aos-94-anos-o-lider-indigena-raoni\" target=\"_blank\" rel=\"noopener nofollow\">O líder Mẽbêngôkre (Kayapó) morreu na segunda-feira (14)</a>, aos 94 anos, depois de enfrentar complicações de saúde decorrentes de um câncer no aparelho digestório.</p>\n\n<p>Durante o dia, autoridades estiveram na aldeia para prestar homenagens ao cacique. Entre elas, o ministro dos Povos Indígenas, Eloy Terena, a deputada federal Sônia Guajajara (PSOL/SP), a ministra dos Direitos Humanos e Cidadania, Janine Mello, a presidente da Fundação Nacional dos Povos Indígenas (Funai), Lúcia Alberta Baré, e o ex-presidente do Superior Tribunal de Justiça (STJ), Benjamin Herman.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/lula-decreta-luto-oficial-de-tres-dias-pela-morte-do-cacique-raoni\" target=\"_blank\" rel=\"noopener nofollow\">Lula decreta luto oficial de três dias pela morte do cacique Raoni.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/raoni-ensinou-que-alegria-tambem-e-forma-de-resistencia-diz-professor\" target=\"_blank\" rel=\"noopener nofollow\">Raoni ensinou que alegria também é forma de resistência, diz professor.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/imprensa-internacional-destaca-legado-de-raoni-na-defesa-da-amazonia\" target=\"_blank\" rel=\"noopener nofollow\">Imprensa internacional destaca legado de Raoni na defesa da Amazônia.</a></li></ul><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/aldeias-do-xingu-preparam-cerimonias-para-se-despedir-do-cacique-raoni\" target=\"_blank\" rel=\"noopener nofollow\">As cerimônias fúnebres duraram quase dois dias</a>. Depois de ser velado na noite de segunda-feira (14), na Câmara Municipal de Peixoto de Azevedo (MT), o corpo foi trasladado para a aldeia Kubekokre, localizada na Terra Indígena Menkragnoti, entre os estados do Pará e do Mato Grosso. Em seguida, chegou à aldeia Piaraçú.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no WhatsApp</a></p>\n\n<p>Segundo o Instituto Raoni, as cerimônias tiveram cantos e danças escolhidas de acordo com a memória coletiva em torno do líder. Familiares e companheiros de trajetória conduziram os ritos, ao evocar os vínculos de afeto e pertencimento que marcaram a sua existência. Depois, na noite de terça (15), houve um velório mais reservado na residência dos familiares.</p>\n\n<!-- scald=483180:cheio_8colunas -->\n            \n        \n    <!-- END scald=483180 -->\n<!--copyright=483180-->Indígenas levam caixão com corpo do cacique Raoni, em Piaraçú, na Terra Indígena Capoto/Jarinã Foto: <strong>REUTERS/Adriano Machado/Proibida reprodução</strong><!--END copyright=483180-->\n\nHistória de luta\n\n<p>O Instituto Raoni destaca que o cacique dedicou sua vida à defesa dos territórios indígenas, à construção da paz e à proteção da vida na Terra. A atuação ficou ainda mais intensa depois do primeiro contato dele com a sociedade não indígena, em 1954, por meio dos sertanistas Villas Bôas.</p>\n\n<p><strong>Raoni participou da conquista de direitos indígenas no Brasil, da demarcação de milhões de hectares de terras e da mobilização internacional pela proteção da Amazônia</strong>.</p>\n\n<p>Ao ganhar fama internacional, percorreu o mundo e levou ensinamentos dos ancestrais e as advertências que, como pajé, recebera “dos espíritos das águas, da floresta, do vento e do fogo sobre as consequências da destruição da natureza”.</p>\n\n<p>Segundo o Instituto, nas últimas semanas de vida, o cacique celebrou a assinatura da Portaria Declaratória da Terra Indígena Kapôt Nhĩnore, “território ancestral pelo qual lutou durante décadas e cuja demarcação permanece como um compromisso a ser cumprido”.</p>",
-   "imagem": "dados/imagens/cacique-raoni-e-enterrado-em-aldeia-depois-de-dois-dias-de-cerimonias.jpg",
-   "autor": "Rafael Cardoso - Repórter da Agência Brasil",
-   "data_iso": "2026-12-16T18:17:00-03:00",
-   "editoria": "Direitos Humanos",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/cacique-raoni-e-enterrado-em-aldeia-depois-de-dois-dias-de-cerimonias",
-   "tags": [
-    "Cacique Raonu",
-    "Povos Indígenas",
-    "terra indígena",
-    "Mato Grosso"
    ]
   },
   {
@@ -2598,42 +2487,6 @@ window.GM_DADOS = {
     "Cúpula do G20",
     "Miami",
     "Estados Unidos"
-   ]
-  },
-  {
-   "id": "trump-sanciona-projeto-que-evita-paralisacao-do-governo-dos-eua",
-   "titulo": "Trump sanciona projeto que evita paralisação do governo dos EUA",
-   "resumo": "O presidente dos Estados Unidos, Donald Trump, sancionou medida para evitar uma paralisação do governo que poderia causar sérios prejuízos, informou a Casa Branca neste sábado (13). O Senado norte-americano aprovou por 82 votos a 14 o...",
-   "corpo_html": "<p>O presidente dos Estados Unidos, Donald Trump, sancionou medida para evitar uma paralisação do governo que poderia causar sérios prejuízos, informou a Casa Branca neste sábado (13).</p>\n\n<p><strong>O Senado norte-americano aprovou por 82 votos a 14 o projeto de lei, que já havia passado pela Câmara no início desta semana, após um atraso de várias horas causado pelo senador republicano Rick Scott, da Flórida, que tentou, sem sucesso, anexar uma emenda que tornaria o horário de verão permanente.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/estados-unidos-entram-em-alerta-apos-sucessivas-panes-tecnologicas\" target=\"_blank\" rel=\"noopener nofollow\">Estados Unidos entram em alerta após sucessivas panes tecnológicas.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/eua-abrem-caminho-para-excluir-migrantes-ilegais-do-censo\" target=\"_blank\" rel=\"noopener nofollow\">EUA abrem caminho para excluir migrantes ilegais do censo.</a></li></ul>O projeto de lei de gastos prorroga o financiamento para órgãos federais até 19 de março, quando os democratas controlarão tanto a Câmara quanto o Senado. Ele mantém, em grande parte, o financiamento do governo nos níveis atuais, com verbas adicionais para a construção naval da Marinha e para programas militares cibernéticos e de inteligência artificial (IA).</p>\n\n<p><strong>O texto também daria a Trump controle sobre o Escritório de Direitos Autorais dos EUA, um benefício para empresas de IA que buscam políticas de propriedade intelectual mais permissivas.</strong></p>\n\n<p>A proposta de Scott sobre o horário de verão foi apoiada por Trump e aprovada pela Câmara dos Deputados no início deste ano. A proposta ficou paralisada no Senado diante da oposição de companhias aéreas e outros grupos. Trump manifestou apoio à legislação de Scott nas redes sociais, mas deixou claro que ela não deveria atrasar o financiamento do governo.</p>\n\n<p><strong>O Congresso paralisou o governo três vezes desde que Trump voltou ao cargo em janeiro de 2025, enquanto republicanos e democratas discutiam sobre sua repressão à imigração, seus cortes unilaterais de gastos e os custos da saúde.</strong></p>\n\n<p>Desta vez, os parlamentares fizeram questão de afirmar que não têm interesse em uma paralisação, mesmo enquanto discutiam sobre táticas. Alguns senadores tentaram incluir uma longa lista de itens de fim de ano no projeto de lei de gastos, mas não conseguiram.</p>\n\n<p>* (<em>Reportagem adicional de Ryan Patrick Jones</em>)</p>\n\n<p>* <em><strong>É proibida a reprodução deste conteúdo</strong></em>.</p>",
-   "imagem": "dados/imagens/trump-sanciona-projeto-que-evita-paralisacao-do-governo-dos-eua.jpg",
-   "autor": "David Morgan e Richard Cowan - Repórteres da Reuters*",
-   "data_iso": "2026-12-12T16:47:00-03:00",
-   "editoria": "Internacional",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-sanciona-projeto-que-evita-paralisacao-do-governo-dos-eua",
-   "tags": [
-    "Estados Unidos",
-    "EUA",
-    "projeto de gastos",
-    "Sanção",
-    "Donald Trump"
-   ]
-  },
-  {
-   "id": "britanica-considerada-pessoa-mais-velha-do-mundo-morre-aos-117-anos",
-   "titulo": "Britânica considerada a pessoa mais velha do mundo morre aos 117 anos",
-   "resumo": "Ethel Caterham, a britânica que detinha o título de pessoa mais velha já registrada no mundo, morreu aos 117 anos e 111 dias, anunciou o LongeviQuest, um banco de dados das pessoas mais velhas do mundo, nessa sexta-feira (11). O...",
-   "corpo_html": "<p>Ethel Caterham, a britânica que detinha o título de pessoa mais velha já registrada no mundo, morreu aos 117 anos e 111 dias, anunciou o LongeviQuest, um banco de dados das pessoas mais velhas do mundo, nessa sexta-feira (11).</p>\n\n<p><strong>O LongeviQuest disse que Caterham, que morava em Surrey, no sul da Inglaterra, morreu na quinta-feira (12).</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2024-01/longevidade-aumentou-em-quase-todo-o-mundo-mostra-estudo\" target=\"_blank\" rel=\"noopener nofollow\">Longevidade aumentou em quase todo o mundo, mostra estudo.</a></li></ul>No momento de sua morte, além de deter o título de pessoa mais velha do mundo, Caterham era a última sobrevivente nascida na década de 1900, a 10ª pessoa mais velha já registrada e era reconhecida como a britânica mais longeva da história, informou o LongeviQuest.</p>\n\n<p><strong>Nascida em 1909, três anos antes do naufrágio do Titanic, ela passou por duas guerras mundiais e sobreviveu à pandemia de covid-19 em 2020, após contrair o vírus aos 110 anos.</strong></p>\n\n<p>A morte de Caterham significa que a norte-americana Naomi Whitehead, com 116 anos e 77 dias, é agora a pessoa mais velha, acrescentou o LongeviQuest.</p>\n\n<p>*<em><strong> É proibida a reprodução deste conteúdo.</strong></em></p>",
-   "imagem": "dados/imagens/britanica-considerada-pessoa-mais-velha-do-mundo-morre-aos-117-anos.jpg",
-   "autor": "James Davey - Repórter da Reuters*",
-   "data_iso": "2026-12-12T16:36:00-03:00",
-   "editoria": "Internacional",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/britanica-considerada-pessoa-mais-velha-do-mundo-morre-aos-117-anos",
-   "tags": [
-    "britânica",
-    "mais velha do mundo",
-    "morte"
    ]
   }
  ]
