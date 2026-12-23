@@ -8,7 +8,7 @@ window.GM_DADOS = {
   "Brasil de Fato"
  ],
  "credito_fonte": "Agência Brasil • ONU News • Agência Pública • Brasil de Fato",
- "atualizado_em": "2026-12-22T23:59:42.522444+00:00",
+ "atualizado_em": "2026-12-23T04:48:01.092061+00:00",
  "editorias": [
   "Política",
   "Economia",
@@ -24,6 +24,84 @@ window.GM_DADOS = {
  ],
  "noticias": [
   {
+   "id": "apos-reuniao-com-novo-premie-de-israel-trump-diz-que-nao-ha-plano-imediato-para-o-ira",
+   "titulo": "Após reunião com novo premiê de Israel, Trump diz que não há ‘plano imediato’ para o Irã",
+   "resumo": "O presidente dos Estados Unidos, Donald Trump, afirmou nesta terça-feira (22) que não há um “plano imediato” para lidar com o Irã, segundo informações da agência AFP. A declaração foi dada logo após o primeiro encontro presencial entre...",
+   "corpo_html": "O presidente dos Estados Unidos, Donald Trump, afirmou nesta terça-feira (22) que não há um “plano imediato” para lidar com o Irã, segundo informações da agência AFP. A declaração foi dada logo após o primeiro encontro presencial entre Trump e o novo primeiro-ministro de Israel, Gadi Eisenkot, realizado no resort de Mar-a-Lago, na Flórida. Ao […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/22/apos-reuniao-com-novo-premie-de-israel-trump-diz-que-nao-ha-plano-imediato-para-o-ira/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-23T00:51:10+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/22/apos-reuniao-com-novo-premie-de-israel-trump-diz-que-nao-ha-plano-imediato-para-o-ira/",
+   "tags": [
+    "Internacional",
+    "armas nucleares",
+    "benjamin netanyahu",
+    "conflito Irã-Israel",
+    "conflito no Oriente Médio",
+    "crise no Irã"
+   ]
+  },
+  {
+   "id": "brasil-aceita-embaixador-dos-eua-e-paises-fecham-acordo",
+   "titulo": "Brasil aceita embaixador dos EUA e países fecham acordo",
+   "resumo": "O governo brasileiro divulgou, nesta terça (22), que vai conceder o aval (agrément) para que o embaixador Daniel Perez, indicado pelos Estados Unidos, atue em Brasília. Com a decisão, os países entraram em acordo para que o visto...",
+   "corpo_html": "<p><strong>O governo brasileiro divulgou, nesta terça (22), que vai conceder o aval (agrément</strong><strong>) para que o embaixador Daniel Perez, indicado pelos Estados Unidos, atue em Brasília.</strong></p>\n\n<p><strong>Com a decisão, os países entraram em acordo para que o visto diplomático da embaixadora Maria Luiza Viotti fosse restaurado para trabalhar em Washington.</strong></p>\n\nAcordo por telefone \n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/jazida-de-ouro-na-venezuela-e-objeto-de-disputa-no-governo-trump\" target=\"_blank\" rel=\"noopener nofollow\">Jazida de ouro na Venezuela é objeto de disputa no governo Trump.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/china-adverte-eua-para-que-nao-prejudiquem-relacoes-com-america-latina\" target=\"_blank\" rel=\"noopener nofollow\">China adverte EUA para que não prejudiquem relações com América Latina.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/projeteis-israelenses-atingem-deposito-da-onu-em-gaza-e-matam-tres\" target=\"_blank\" rel=\"noopener nofollow\">Projéteis israelenses atingem depósito da ONU em Gaza e matam três.</a></li></ul>O acordo foi selado em uma conversa por telefone entre o ministro das Relações Exteriores, Mauro Vieira, e o secretário de Estado dos Estados Unidos, <a href=\"https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-brazilian-foreign-minister-vieira-2/\" target=\"_blank\" rel=\"noopener nofollow\">Marco Rubio</a>, conforme foi divulgado pelos governos dos dois países em notas à imprensa.  </p>\n\n<p><strong>O <a href=\"https://www.gov.br/mre/pt-br/canais_atendimento/imprensa/notas-a-imprensa/telefonema-com-o-secretario-de-estado-marco-rubio\" target=\"_blank\" rel=\"noopener nofollow\">Itamaraty divulgou</a> que, com a chegada do novo embaixador ao Brasil, serão “iniciadas tratativas para regularizar a situação de vistos de outras autoridades brasileiras”. </strong></p>\n\n<p>Os documentos divulgados pelos governos têm teor semelhante e informam que serão retomadas negociações em áreas de interesse mútuo, como comércio e cooperação para o combate ao crime organizado transnacional.</p>\n\nTensão \n\n<p><strong>A decisão desta terça entre os governos ocorre mais de quatro meses depois que o governo americano revogou o visto da embaixadora Maria Luiza Viotti.</strong></p>\n\n<p>No dia 5 de agosto,  o presidente Lula classificou a decisão como impensável para países com 203 anos de relação diplomática.</p>\n\n<p><a href=\"https://tvbrasil.ebc.com.br/reporter-brasil/2026/08/revogacao-de-visto-amplia-crise-diplomatica-entre-brasil-e-eua\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt;Saiba mais o episódio</a></p>\n\n<p>Na ocasião, o Brasil rejeitou as justificativas apresentadas pelo governo americano e afirmou que a decisão foi motivada por razões ideológicas, incompatíveis com a relação entre dois países parceiros, e também acusou os Estados Unidos de tentarem interferir no processo eleitoral brasileiro.</p>\n\n<p>Os Estados Unidos justificaram, naquele momento, que o governo brasileiro ainda não havia dado o aval diplomático necessário para que Daniel Perez assumisse a embaixada americana em Brasília. A indicação de Perez foi feita pelo presidente Donald Trump em junho deste ano.</p>",
+   "imagem": "dados/imagens/brasil-aceita-embaixador-dos-eua-e-paises-fecham-acordo.jpg",
+   "autor": "Luiz Cláudio Ferreira - Repórter da Agência Brasil",
+   "data_iso": "2026-12-22T21:50:00-03:00",
+   "editoria": "Internacional",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-aceita-embaixador-dos-eua-e-paises-fecham-acordo",
+   "tags": [
+    "EUA",
+    "brasil",
+    "Itamaraty",
+    "Diplomacia"
+   ]
+  },
+  {
+   "id": "apos-meses-de-impasse-diplomatico-brasil-aceita-embaixador-de-trump",
+   "titulo": "Após meses de impasse diplomático, Brasil aceita embaixador de Trump",
+   "resumo": "Após quase seis meses de impasse diplomático, Brasil e Estados Unidos fecharam um acordo nesta terça-feira (22), dando aval à indicação do embaixador estadunidense Daniel Perez e à restauração do visto da representante brasileira em...",
+   "corpo_html": "Após quase seis meses de impasse diplomático, Brasil e Estados Unidos fecharam um acordo nesta terça-feira (22), dando aval à indicação do embaixador estadunidense Daniel Perez e à restauração do visto da representante brasileira em Washington, Maria Luiza Viotti. O acordo, anunciado em Departamento de Justiça dos EUA, aconteceu após uma conversa entre o secretário […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/22/apos-meses-de-impasse-diplomatico-brasil-aceita-embaixador-de-trump/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-23T00:47:42+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/22/apos-meses-de-impasse-diplomatico-brasil-aceita-embaixador-de-trump/",
+   "tags": [
+    "Internacional",
+    "acordo diplomático",
+    "brasil",
+    "Brasil-EUA",
+    "comércio internacional",
+    "cooperação internacional"
+   ]
+  },
+  {
+   "id": "falha-na-linha-privatizada-8-diamante-obriga-passageiros-a-andar-pelos-trilhos-e-gera-espe",
+   "titulo": "Falha na linha privatizada 8-Diamante obriga passageiros a andar pelos trilhos e gera espera de 45 minutos",
+   "resumo": "Uma falha de energia na Linha 8-Diamante, operada pela ViaMobilidade, provocou a parada dos trens no fim da tarde desta terça-feira (22) na Grande São Paulo. Com a paralisação dos serviços, alguns passageiros foram obrigados a andar pelos...",
+   "corpo_html": "Uma falha de energia na Linha 8-Diamante, operada pela ViaMobilidade, provocou a parada dos trens no fim da tarde desta terça-feira (22) na Grande São Paulo. Com a paralisação dos serviços, alguns passageiros foram obrigados a andar pelos trilhos, e a espera por um trem chegou a até 45 minutos na estação Domingos de Moraes, […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/22/falha-na-linha-privatizada-8-diamante-obriga-passageiros-a-andar-pelos-trilhos-e-gera-espera-de-45-minutos/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-22T23:49:43+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/22/falha-na-linha-privatizada-8-diamante-obriga-passageiros-a-andar-pelos-trilhos-e-gera-espera-de-45-minutos/",
+   "tags": [
+    "Cidades",
+    "chuva dentro dos trens",
+    "cptm",
+    "espera de passageiros",
+    "estação Carapicuíba",
+    "estação Domingos de Moraes"
+   ]
+  },
+  {
    "id": "zanin-antecipa-voto-e-stf-tem-2-1-para-limitar-decisoes-individuais",
    "titulo": "Zanin antecipa voto, e STF tem 2 a 1 para limitar decisões individuais",
    "resumo": "O ministro Cristiano Zanin antecipou voto nesta terça-feira (22) e acompanhou o entendimento de Gilmar Mendes a favor de limitar decisões monocráticas (decisões individuais de ministros) no Supremo Tribunal Federal (STF). Com a...",
@@ -38,6 +116,26 @@ window.GM_DADOS = {
     "stf",
     "Cristiano Zanin",
     "decisões monocráticas"
+   ]
+  },
+  {
+   "id": "com-3379-casos-de-mpox-brasil-reforca-importancia-da-vacinacao",
+   "titulo": "Com 3.379 casos de Mpox, Brasil reforça importância da vacinação",
+   "resumo": "O Brasil já contabilizou 3.379 casos de mpox em 2026. Desse total, 351 pessoas diagnosticadas com a doença infecciosa causada pelo Monkeypox virus tiveram que ser hospitalizadas. Cinco pessoas morreram: três no Rio de Janeiro e duas em São...",
+   "corpo_html": "O Brasil já contabilizou 3.379 casos de mpox em 2026. Desse total, 351 pessoas diagnosticadas com a doença infecciosa causada pelo Monkeypox virus tiveram que ser hospitalizadas. Cinco pessoas morreram: três no Rio de Janeiro e duas em São Paulo. Os dados foram divulgados pelo Ministério da Saúde nesta terça-feira (22). Segundo a pasta, 94,3% […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/22/com-3379-casos-de-mpox-brasil-reforca-importancia-da-vacinacao/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Alex Rodrigues",
+   "data_iso": "2026-12-22T23:32:51+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/22/com-3379-casos-de-mpox-brasil-reforca-importancia-da-vacinacao/",
+   "tags": [
+    "Saúde",
+    "brasil",
+    "campanha de vacinação",
+    "casos de mpox",
+    "Ceará e Mpox",
+    "contato de alto risco com Mpox."
    ]
   },
   {
@@ -433,86 +531,6 @@ window.GM_DADOS = {
     "armas nucleares",
     "benjamin netanyahu",
     "campanhas de bombardeio"
-   ]
-  },
-  {
-   "id": "invasao-de-cuba-e-possivel-mas-custo-politico-para-os-eua-seria-muito-alto-aponta-especial",
-   "titulo": "Invasão de Cuba é possível, mas custo político para os EUA seria muito alto, aponta especialista",
-   "resumo": "Com a ampliação das sanções contra Cuba e o sequestro do presidente da Venezuela, Nicolás Maduro, uma possível invasão dos Estados Unidos à ilha socialista é uma ameaça cada vez mais presente, mas represada pelas possíveis consequências...",
-   "corpo_html": "Com a ampliação das sanções contra Cuba e o sequestro do presidente da Venezuela, Nicolás Maduro, uma possível invasão dos Estados Unidos à ilha socialista é uma ameaça cada vez mais presente, mas represada pelas possíveis consequências políticas, avalia o especialista em comunicação política, Amauri Chamorro. “Eu acho que eles teriam sim a capacidade, eles […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/22/invasao-de-cuba-e-possivel-mas-custo-politico-para-os-eua-seria-muito-alto-aponta-especialista/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Ana Rosa Carrara",
-   "data_iso": "2026-12-22T18:59:29+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/22/invasao-de-cuba-e-possivel-mas-custo-politico-para-os-eua-seria-muito-alto-aponta-especialista/",
-   "tags": [
-    "Rádio Brasil de Fato",
-    "afeganistão",
-    "Amauri Chamorro",
-    "análise política",
-    "cálculo político",
-    "capacidade militar dos EUA"
-   ]
-  },
-  {
-   "id": "memorial-oliveira-silveira-ganha-novo-espaco-e-celebra-legado-na-casa-de-cultura-mario-qui",
-   "titulo": "Memorial Oliveira Silveira ganha novo espaço e celebra legado na Casa de Cultura Mario Quintana, em Porto Alegre",
-   "resumo": "Espaço reúne parte do acervo pessoal do escritor, jornalista e professor gaúcho, um dos articuladores da criação do 20 de Novembro como Dia da Consciência Negra Fonte",
-   "corpo_html": "Espaço reúne parte do acervo pessoal do escritor, jornalista e professor gaúcho, um dos articuladores da criação do 20 de Novembro como Dia da Consciência Negra\n<p><a href=\"https://www.brasildefato.com.br/2026/12/22/memorial-oliveira-silveira-ganha-novo-espaco-e-celebra-legado-na-casa-de-cultura-mario-quintana-em-porto-alegre/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Fabiana Reinholz",
-   "data_iso": "2026-12-22T18:43:05+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/22/memorial-oliveira-silveira-ganha-novo-espaco-e-celebra-legado-na-casa-de-cultura-mario-quintana-em-porto-alegre/",
-   "tags": [
-    "Cultura",
-    "20 de novembro",
-    "acervo cultural",
-    "afrofuturismo",
-    "arte e cultura negra",
-    "ativismo negro"
-   ]
-  },
-  {
-   "id": "russia-rechaca-acusacoes-de-envolvimento-em-explosoes-na-servia-entenda-o-caso",
-   "titulo": "Rússia rechaça acusações de envolvimento em explosões na Sérvia; entenda o caso",
-   "resumo": "O governo russo rejeitou as acusações de que seus serviços de inteligência estariam envolvidos nas explosões registradas em uma fábrica de artigos para defesa militar na Sérvia, em 12 de dezembro. As suspeitas foram levantadas por veículos...",
-   "corpo_html": "O governo russo rejeitou as acusações de que seus serviços de inteligência estariam envolvidos nas explosões registradas em uma fábrica de artigos para defesa militar na Sérvia, em 12 de dezembro. As suspeitas foram levantadas por veículos de comunicação dos Estados Unidos, que citaram avaliações de agências de inteligência estadunidenses sobre uma possível participação russa […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/22/russia-rechaca-acusacoes-de-envolvimento-em-explosoes-na-servia-entenda-o-caso/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Serguei Monin",
-   "data_iso": "2026-12-22T18:22:14+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/22/russia-rechaca-acusacoes-de-envolvimento-em-explosoes-na-servia-entenda-o-caso/",
-   "tags": [
-    "Internacional",
-    "8",
-    "acusações contra Rússia",
-    "acusações infundadas",
-    "acusações sem provas",
-    "análise de inteligência"
-   ]
-  },
-  {
-   "id": "justica-da-argentina-condena-equipe-medica-de-diego-maradona-pela-morte-do-ex-jogador",
-   "titulo": "Justiça da Argentina condena equipe médica de Diego Maradona pela morte do ex-jogador",
-   "resumo": "Mais de seis anos após a morte de Diego Armando Maradona e depois de um primeiro julgamento anulado por um escândalo judicial, a Justiça da província de Buenos Aires condenou nesta terça-feira (22) o neurocirurgião Leopoldo Luque a dez...",
-   "corpo_html": "Mais de seis anos após a morte de Diego Armando Maradona e depois de um primeiro julgamento anulado por um escândalo judicial, a Justiça da província de Buenos Aires condenou nesta terça-feira (22) o neurocirurgião Leopoldo Luque a dez anos de prisão e outros dez de impedimento de exercer a medicina, ao considerá-lo responsável pelo […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/22/justica-da-argentina-condena-equipe-medica-de-diego-maradona-pela-morte-do-ex-jogador/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-22T18:03:58+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/22/justica-da-argentina-condena-equipe-medica-de-diego-maradona-pela-morte-do-ex-jogador/",
-   "tags": [
-    "Internacional",
-    "acusação de homicídio",
-    "acusação de omissão",
-    "análise de culpa",
-    "argentina",
-    "condena médica"
    ]
   },
   {
@@ -2613,24 +2631,6 @@ window.GM_DADOS = {
     "britânica",
     "mais velha do mundo",
     "morte"
-   ]
-  },
-  {
-   "id": "eua-abrem-caminho-para-excluir-migrantes-ilegais-do-censo",
-   "titulo": "EUA abrem caminho para excluir migrantes ilegais do censo",
-   "resumo": "O governo dos Estados Unidos não é obrigado a contabilizar migrantes que se encontram ilegalmente no país em seu censo decenal, de acordo com memorando divulgado nessa sexta-feira (11) pelo Escritório de Assessoria Jurídica do Departamento...",
-   "corpo_html": "<p>O governo dos Estados Unidos não é obrigado a contabilizar migrantes que se encontram ilegalmente no país em seu censo decenal, de acordo com memorando divulgado nessa sexta-feira (11) pelo Escritório de Assessoria Jurídica do Departamento de Justiça.</p>\n\n<p><strong>O memorando, que serve de orientação para as agências federais, revogou documento do Departamento de Justiça de 1988 que exigia a contagem no censo de indivíduos que se encontram ilegalmente no país.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-08/estados-unidos-suspendem-pedidos-de-visto-imigrantes\" target=\"_blank\" rel=\"noopener nofollow\">Estados Unidos suspendem pedidos de visto a imigrantes de 75 países.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-07/papa-leao-pede-aos-eua-que-acolham-imigrantes-em-apelo-de-4-de-julho\" target=\"_blank\" rel=\"noopener nofollow\">Papa Leão pede aos EUA que acolham imigrantes em apelo de 4 de julho.</a></li></ul>O próximo censo completo está previsto para 2030.</p>\n\n<p><strong>O memorando divulgado na sexta-feira argumentou que a orientação anterior estava desatualizada. Isso poderia afetar significativamente a forma como os membros do Congresso e a ajuda federal aos estados são distribuídos.</strong></p>\n\n<p>Trump há muito critica a prática de incluir migrantes que vivem ilegalmente nos EUA na contagem nacional. Em seu primeiro mandato, ele tentou incluir uma pergunta sobre cidadania no censo de 2020, mas a Suprema Corte dos EUA impediu a medida, determinando que seu governo havia apresentado uma justificativa “forjada”.</p>\n\n<p><strong>As implicações da mudança podem ser amplas. O censo ajuda a determinar quantas cadeiras os estados recebem na Câmara dos Deputados e nos distritos legislativos estaduais</strong>. A exclusão de migrantes sem status legal poderia ter efeitos particularmente graves em estados como o Texas e a Califórnia, onde há grandes populações de imigrantes.</p>\n\n<p>O memorando poderia fornecer justificativa jurídica para uma proposta do governo Trump, de restringir o censo para incluir apenas cidadãos norte-americanos e residentes permanentes.</p>\n\n<p><strong>A 14ª emenda da Constituição dos EUA estabelece que os representantes políticos devem ser distribuídos com base no “número total de pessoas em cada estado”.</strong></p>\n\n<p>O memorando divulgado destaca o que significa estar “em” um estado para fins de contagem, concentrando-se na definição de um termo conhecido como “residência habitual”, que determina onde as pessoas são contadas.</p>\n\n<p><strong>O documento de 1988 afirmava que as pessoas que se encontram no país ilegalmente deveriam ser contadas, independentemente de sua situação</strong>. O governo Trump argumentou que essas pessoas não têm lealdade aos Estados Unidos e, portanto, não deveriam ser incluídas.</p>\n\n<blockquote>\n<p>“Dadas essas preocupações, vocês não devem continuar a se basear no memorando de 1988 como reflexo das visões atuais deste gabinete”, escreveu o procurador-geral adjunto T. Elliot Gaiser, a quem Trump recentemente tentou, sem sucesso, nomear como juiz federal.</p>\n</blockquote>\n\n<p>A orientação não pode ser contestada diretamente na Justiça, mas o Escritório do Censo, responsável pela contagem, pode enfrentar ações judiciais movidas por partes que aleguem ter sido prejudicadas pela implementação da mudança.</p>",
-   "imagem": "dados/imagens/eua-abrem-caminho-para-excluir-migrantes-ilegais-do-censo.jpg",
-   "autor": "Dan Rosenzweig-Ziff - Repórter da Reuters*",
-   "data_iso": "2026-12-12T15:58:00-03:00",
-   "editoria": "Internacional",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/eua-abrem-caminho-para-excluir-migrantes-ilegais-do-censo",
-   "tags": [
-    "Estados Unidos",
-    "EUA",
-    "censo",
-    "migrantes ilegais"
    ]
   }
  ]
