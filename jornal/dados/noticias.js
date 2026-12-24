@@ -8,7 +8,7 @@ window.GM_DADOS = {
   "Brasil de Fato"
  ],
  "credito_fonte": "Agência Brasil • ONU News • Agência Pública • Brasil de Fato",
- "atualizado_em": "2026-12-24T10:59:56.111229+00:00",
+ "atualizado_em": "2026-12-24T17:33:13.146598+00:00",
  "editorias": [
   "Política",
   "Economia",
@@ -23,6 +23,420 @@ window.GM_DADOS = {
   "Geral"
  ],
  "noticias": [
+  {
+   "id": "mais-um-natal-sem-despejo-mas-a-ameaca-continua",
+   "titulo": "Mais um natal sem despejo, mas a ameaça continua!",
+   "resumo": "Há dois anos, as famílias da Ocupação Paulo Freire, localizada no Residencial Solar Ville, bairro em Goiânia, comemoravam um mesmo feito: a conquista da suspensão de um despejo às vésperas do Natal. O contexto, porém, era bastante...",
+   "corpo_html": "Há dois anos, as famílias da Ocupação Paulo Freire, localizada no Residencial Solar Ville, bairro em Goiânia, comemoravam um mesmo feito: a conquista da suspensão de um despejo às vésperas do Natal. O contexto, porém, era bastante diferente e muita coisa aconteceu desde então. Conquista da luta das organizações e dos movimentos sociais reunidos na […]\n<p><a href=\"https://www.brasildefato.com.br/colunista/movimento-de-trabalhadoras-e-trabalhadores-por-direitos/2026/12/24/mais-um-natal-sem-despejo-mas-a-ameaca-continua/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "A Cidade é Nossa",
+   "data_iso": "2026-12-24T16:43:10+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/colunista/movimento-de-trabalhadoras-e-trabalhadores-por-direitos/2026/12/24/mais-um-natal-sem-despejo-mas-a-ameaca-continua/",
+   "tags": [
+    "comunidades de goiânia",
+    "csf tjgo",
+    "despejo",
+    "despejo 2024",
+    "despejo 2027",
+    "despejo e desigualdade racial"
+   ]
+  },
+  {
+   "id": "cuba-denuncia-guerra-psicologica-dos-eua-para-criar-clima-de-agressao-militar-iminente",
+   "titulo": "Cuba denuncia ‘guerra psicológica’ dos EUA para criar clima de agressão militar iminente",
+   "resumo": "O ministro das Relações Exteriores de Cuba, Bruno Rodríguez Parrilla, denunciou nesta quinta-feira (24) que o governo dos Estados Unidos promove uma intensa guerra psicológica contra a ilha, com a cumplicidade dos grandes meios de...",
+   "corpo_html": "O ministro das Relações Exteriores de Cuba, Bruno Rodríguez Parrilla, denunciou nesta quinta-feira (24) que o governo dos Estados Unidos promove uma intensa guerra psicológica contra a ilha, com a cumplicidade dos grandes meios de comunicação corporativos estadunidenses, para construir uma sensação de agressão militar iminente. “Não há dúvidas sobre a agressão multidimensional que o […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/24/cuba-denuncia-guerra-psicologica-dos-eua-para-criar-clima-de-agressao-militar-iminente/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-24T16:33:50+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/24/cuba-denuncia-guerra-psicologica-dos-eua-para-criar-clima-de-agressao-militar-iminente/",
+   "tags": [
+    "Internacional"
+   ]
+  },
+  {
+   "id": "justica-decreta-prisao-de-responsavel-por-obra-ao-lado-de-desabamento",
+   "titulo": "Justiça decreta prisão de responsável por obra ao lado de desabamento",
+   "resumo": "A Justiça de São Paulo decretou a prisão preventiva de um homem apontado como responsável por uma obra no terreno vizinho ao desmoronamento que deixou três mortos em Franco da Rocha, na Grande São Paulo. A prisão foi pedida pela Polícia...",
+   "corpo_html": "<p>A Justiça de São Paulo decretou a prisão preventiva de um homem apontado como responsável por uma obra no terreno vizinho ao desmoronamento que deixou três mortos em Franco da Rocha, na Grande São Paulo. A prisão foi pedida pela Polícia Civil, que investiga as circunstâncias do desabamento.</p>\n\n<p><strong>Equipes da Delegacia de Franco da Rocha tentam localizar o homem, de 66 anos. A suspeita é que a obra possa ter contribuído para o desabamento do imóvel vizinho, de três andares, ocorrido na madrugada dessa quarta-feira (23).</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/bombeiros-encontram-terceiro-corpo-em-desabamento-na-grande-sp\" target=\"_blank\" rel=\"noopener nofollow\">Bombeiros encontram terceiro corpo em desabamento na Grande SP.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/sobe-para-dois-numero-de-mortos-em-desabamento-na-grande-sp\" target=\"_blank\" rel=\"noopener nofollow\">Sobe para dois número de mortos em desabamento na Grande SP.</a></li></ul><strong>Três pessoas de uma mesma família estavam na casa no momento do desabamento. As vítimas são o pai, a mãe e a avó de uma adolescente, de 17 anos, que foi resgatada com vida.</strong></p>\n\n<p>Mais quatro imóveis vizinhos foram preventivamente interditados pela Defesa Civil. O caso foi registrado da Delegacia de Franco da Rocha como desabamento ou desmoronamento.</p>",
+   "imagem": "dados/imagens/justica-decreta-prisao-de-responsavel-por-obra-ao-lado-de-desabamento.jpg",
+   "autor": "Vitor Abdala - Repórter da Agência Brasil",
+   "data_iso": "2026-12-24T13:31:00-03:00",
+   "editoria": "Geral",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/justica-decreta-prisao-de-responsavel-por-obra-ao-lado-de-desabamento",
+   "tags": [
+    "Desabamento",
+    "São Paulo",
+    "Mortes",
+    "prisão"
+   ]
+  },
+  {
+   "id": "de-patrimonio-historico-a-fonte-de-renda-como-a-grande-muralha-da-china-impulsiona-o-desen",
+   "titulo": "De patrimônio histórico a fonte de renda: como a Grande Muralha da China impulsiona o desenvolvimento em Hebei",
+   "resumo": "Em Zhangjiakou, onde 602,1 mil pessoas superaram a pobreza até 2019, a valorização do patrimônio histórico e o turismo abrem novas oportunidades de trabalho e renda; em Dajingmen, artesãos encontram no movimento de visitantes condições...",
+   "corpo_html": "Em Zhangjiakou, onde 602,1 mil pessoas superaram a pobreza até 2019, a valorização do patrimônio histórico e o turismo abrem novas oportunidades de trabalho e renda; em Dajingmen, artesãos encontram no movimento de visitantes condições para desenvolver seus negócios e transmitir tradições culturais. Quando chegou à área cênica de Dajingmen, em Zhangjiakou, na província chinesa […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/24/de-patrimonio-historico-a-fonte-de-renda-como-a-grande-muralha-da-china-impulsiona-o-desenvolvimento-em-hebei/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Bruno Falci",
+   "data_iso": "2026-12-24T16:26:58+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/24/de-patrimonio-historico-a-fonte-de-renda-como-a-grande-muralha-da-china-impulsiona-o-desenvolvimento-em-hebei/",
+   "tags": [
+    "Internacional",
+    "artesanato chinês",
+    "artesãos locais",
+    "conservação do patrimônio",
+    "crescimento econômico",
+    "cultura imaterial"
+   ]
+  },
+  {
+   "id": "governo-publica-decreto-que-regulamenta-salario-paternidade",
+   "titulo": "Governo publica decreto que regulamenta salário-paternidade",
+   "resumo": "A Presidência da República publicou o decreto 13.213/2026, que regulamenta a Lei 15.371/2026, a qual amplia o período de licença-paternidade e institui o salário-paternidade, pela Previdência Social. A partir de 1º de janeiro, o...",
+   "corpo_html": "<p>A Presidência da República publicou o decreto 13.213/2026, que regulamenta a Lei 15.371/2026, a qual amplia o período de licença-paternidade e institui o salário-paternidade, pela Previdência Social. <strong>A partir de 1º de janeiro, o trabalhador que se tornar pai poderá se ausentar do trabalho por dez dias. Atualmente, a <a href=\"https://portaldalegislacao.presidencia.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13213.htm\" target=\"_blank\" rel=\"noopener nofollow\">licença</a> tem duração de apenas cinco dias.</strong> </p>\n\n<p><strong>Em 2028, a duração da licença passará a ser de 15 dias. Em 2019, chegará a 20 dias, de acordo com o decreto publicado nesta quarta-feira (23), no<em> Diário Oficial da União</em>.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-04/novos-prazos-para-licenca-paternidade-valem-partir-de-2027-entenda\" target=\"_blank\" rel=\"noopener nofollow\">Novos prazos para licença-paternidade valem a partir de 2027; entenda.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-03/saiba-o-que-muda-com-nova-licenca-paternidade-no-brasil\" target=\"_blank\" rel=\"noopener nofollow\">Saiba o que muda com a nova licença-paternidade no Brasil.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-03/lula-sanciona-lei-que-amplia-licenca-paternidade\" target=\"_blank\" rel=\"noopener nofollow\">Lula sanciona lei que amplia licença-paternidade.</a></li></ul>O decreto também regulamenta o pagamento do salário-paternidade, durante a licença. Para receber o benefício, não é necessário ter um número mínimo de contribuições, mas é preciso ter a <strong>qualidade de segurado do INSS.</strong></p>\n\n<p><strong>O pai pode receber o auxílio mesmo se a mãe receber o salário-maternidade.</strong> Para receber o salário-paternidade, no entanto, é preciso estar em uma das seguintes categorias: trabalhadores com carteira assinada, empregados domésticos, trabalhadores avulsos, contribuintes individuais (aqui se incluem os autônomos e microempreendedores individuais - MEI), segurados especiais (trabalhadores rurais), segurados facultativos (que contribuem para o INSS mesmo sem obrigação) e desempregados que ainda mantêm a qualidade de segurado.</p>\n\n<p><strong>O pagamento será feito pela empresa, no caso dos trabalhadores com carteira assinada, ou diretamente pela Previdência Social, conforme a categoria do segurado.</strong> Para receber o benefício, é necessário apresentar a certidão de nascimento, o termo de adoção ou o termo de guarda judicial para fins de adoção. O afastamento do trabalho ou de outras atividades remuneradas durante o período do benefício é obrigatório.</p>\n\n<p><strong>O pedido pode ser feito pelo <a href=\"http://meu.inss.gov.br\" target=\"_blank\" rel=\"noopener nofollow\"><em>site </em>do INSS</a>, pelo aplicativo Meu INSS ou pelo telefone 135. A central telefônica funciona de segunda a sábado, das 7h às 22h (horário de Brasília).</strong></p>",
+   "imagem": "dados/imagens/governo-publica-decreto-que-regulamenta-salario-paternidade.jpg",
+   "autor": "Agência Brasil",
+   "data_iso": "2026-12-24T12:43:00-03:00",
+   "editoria": "Direitos Humanos",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/governo-publica-decreto-que-regulamenta-salario-paternidade",
+   "tags": [
+    "salário-paternidade",
+    "Licença-Paternidade",
+    "governo",
+    "Decreto",
+    "Pagamento",
+    "trabalhador"
+   ]
+  },
+  {
+   "id": "defeso-do-caranguejo-uca-ja-esta-em-vigor-em-dez-estados-0",
+   "titulo": "Defeso do caranguejo-uçá já está em vigor em dez estados",
+   "resumo": "A captura, o transporte, beneficiamento, a industrialização e comercialização do caranguejo-uçá já está suspensa nos estados do Pará, Maranhão, Piauí, Ceará, Rio Grande do Norte, da Paraíba, de Pernambuco, Alagoas, Sergipe e da Bahia. Os...",
+   "corpo_html": "<p>A captura, o transporte, beneficiamento, a industrialização e comercialização do caranguejo-uçá já está suspensa nos estados do Pará, Maranhão, Piauí, Ceará, Rio Grande do Norte, da Paraíba, de Pernambuco, Alagoas, Sergipe e da Bahia.</p>\n\n<p><strong>Os períodos de defeso para proteção da espécie na chamada andada reprodutiva, quando o caranguejo-uçá deixa a sua toca para acasalar, foi <a href=\"https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=23/12/2026&amp;amp;jornal=515&amp;amp;pagina=410&amp;amp;totalArquivos=734\" target=\"_blank\" rel=\"noopener nofollow\">estabelecido em portaria</a> dos Ministérios da Pesca e Aquicultura (MPA) e do Meio Ambiente e Mudança do Clima (MMA).</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-05/pesquisadores-identificam-presenca-de-mercurio-e-chumbo-em-caranguejos\" target=\"_blank\" rel=\"noopener nofollow\">Pesquisadores identificam presença de mercúrio e chumbo em caranguejos.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/pesca-do-camarao-e-proibida-em-al-se-parte-da-bahia\" target=\"_blank\" rel=\"noopener nofollow\">Pesca do camarão marinho é proibida em AL, SE e parte da Bahia.</a></li></ul>A publicação estabelece a suspensão em três temporadas até 2029, sendo que na primeira temporada, para os anos de 2026/2027, <strong>a suspensão vai vigorar em seis períodos para os dez estados e em um período separado para o Maranhão, Piauí, Ceará, Rio Grande do Norte, Paraíba, Alagoas, Sergipe e Bahia.</strong></p>\n\n<p>Confira o calendário da primeira temporada:</p>\n\n<p>1º período - 23 de dezembro de 2026 a 28 de dezembro de 2026</p>\n\n<p>2º período - de 22 de janeiro de 2027 a 27 de janeiro de 2027</p>\n\n<p>3º período - de 20 de fevereiro de 2027 a 25 de fevereiro de 2027</p>\n\n<p>4º período - de 8 de março de 2027 a 13 de março de 2027 (Período exclusivo para MA, PI, CE, RN, PB, PE, AL, SE e BA)</p>\n\n<p>5º período - de 22 de março de 2027 a 27 de março de 2027</p>\n\n<p>6º período - de 6 de abril de 2027 a 11 de abril de 2027</p>\n\n<p>7º período - de 20 de abril de 2027 a 25 de abril de 2027</p>\n\n<p><strong>O estado do Amapá tem calendário próprio, que corresponde ao período de andada no estado</strong>. A primeira temporada de 2027 terá sete períodos, com início em 4 de julho, conforme o calendário a seguir:</p>\n\n<p>1º período - 4 de julho de 2027 a 9 de julho de 2027;</p>\n\n<p>2º período - 2 de agosto de 2027 a 7 de agosto de 2027;</p>\n\n<p>3º período - 31 de agosto de 2027 a 5 de setembro de 2027;</p>\n\n<p>4º período - 29 de setembro de 2027 a 4 de outubro de 2027;</p>\n\n<p>5º período - 15 de outubro de 2027 a 20 de outubro de 2027;</p>\n\n<p>6º período - 29 de outubro de 2027 a 3 de novembro de 2027; e</p>\n\n<p>7º período - de 14 de novembro de 2027 a 19 de novembro de 2027;</p>\n\n<p><strong>De acordo com nota do Ministério da Pesca e Aquicultura, a manutenção de caranguejo-uçá vivo em cativeiro ou de estoque congelado, inteiro ou em partes, para beneficiamento e comercialização no período, deve ser informada ao Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama).</strong></p>\n\n<p>Nesse caso, deve ser apresentada a Declaração de Estoque até o último dia útil que anteceder o início de cada período de defeso, conforme o modelo estabelecido na <a href=\"https://www.in.gov.br/en/web/dou/-/portaria-interministerial-mpa/mma-n-16-de-18-de-dezembro-de-2024-602959028\" target=\"_blank\" rel=\"noopener nofollow\">Portaria Interministerial</a> nº 16, de 18 de dezembro de 2024, do Ministério da Pesca e Aquicultura e do Ministério do Meio Ambiente e Mudança do Clima.</p>\n\n<p><strong>De acordo com nota divulgada pelo MPA, pescadores, comerciantes de pescado e demais integrantes da cadeia produtiva devem ficar atentos ao calendário e cumprir as restrições previstas na regulamentação.</strong></p>\n\n<p>Os demais períodos de suspensão para as próximas temporadas, entre dezembro de 2027 e novembro de 2029, podem ser consultados na <a href=\"https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=23/12/2026&amp;amp;jornal=515&amp;amp;pagina=410&amp;amp;totalArquivos=734\" target=\"_blank\" rel=\"noopener nofollow\">portaria deste ano</a> ou no <a href=\"https://www.gov.br/mpa/pt-br/assuntos/noticias/mpa-e-mma-estabelecem-calendario-de-defeso-do-caranguejo-uca-ate-2029\" target=\"_blank\" rel=\"noopener nofollow\"><em>site</em> do MPA</a>.</p>",
+   "imagem": "dados/imagens/defeso-do-caranguejo-uca-ja-esta-em-vigor-em-dez-estados-0.jpg",
+   "autor": "Fabíola Sinimbú - Repórter da Agência Brasil",
+   "data_iso": "2026-12-24T12:39:00-03:00",
+   "editoria": "Meio Ambiente",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defeso-do-caranguejo-uca-ja-esta-em-vigor-em-dez-estados-0",
+   "tags": [
+    "Caranguejo-uçá",
+    "Defeso",
+    "Captura",
+    "Proibição"
+   ]
+  },
+  {
+   "id": "ainda-mais-violento-rs-chega-a-81-feminicidios-em-2026-e-supera-marca-do-ano-passado",
+   "titulo": "Ainda mais violento: RS chega a 81 feminicídios em 2026 e supera marca do ano passado",
+   "resumo": "Investimento de R$ 71 milhões e recriação da Secretaria da Mulher não foram suficientes para estancar violência Fonte",
+   "corpo_html": "Investimento de R$ 71 milhões e recriação da Secretaria da Mulher não foram suficientes para estancar violência\n<p><a href=\"https://www.brasildefato.com.br/2026/12/24/ainda-mais-violento-rs-chega-a-81-feminicidios-em-2026-e-supera-marca-do-ano-passado/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redacao Sul 21",
+   "data_iso": "2026-12-24T15:18:09+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/24/ainda-mais-violento-rs-chega-a-81-feminicidios-em-2026-e-supera-marca-do-ano-passado/",
+   "tags": [
+    "Direitos Humanos",
+    "2026",
+    "81 feminicídios",
+    "aumento de feminicídios",
+    "campanhas contra violência",
+    "dados de feminicídio"
+   ]
+  },
+  {
+   "id": "governo-brasileiro-repudia-declaracoes-dos-eua-contra-cuba",
+   "titulo": "Governo brasileiro repudia declarações dos EUA contra Cuba",
+   "resumo": "O governo brasileiro repudiou as recentes ameaças dos Estados Unidos contra Cuba. Em nota divulgada na noite desta quarta-feira (23), o Ministério das Relações Exteriores critica a realização de exercícios militares pelos EUA, próximo ao...",
+   "corpo_html": "<p>O governo brasileiro repudiou as recentes ameaças dos Estados Unidos contra Cuba. <a href=\"https://www.gov.br/mre/pt-br/canais_atendimento/imprensa/notas-a-imprensa/ameacas-a-cuba\" target=\"_blank\" rel=\"noopener nofollow\">Em nota</a> divulgada na noite desta quarta-feira (23), o Ministério das Relações Exteriores critica a realização de exercícios militares pelos EUA, próximo ao território cubano.</p>\n\n<blockquote>\n<p>“O governo brasileiro, tendo em vista os princípios constitucionais da não intervenção e da autodeterminação, repudia as recentes declarações de autoridades estadunidenses alusivas ao uso da força contra Cuba”, afirma o Palácio do Planalto.</p>\n</blockquote>\n\n<p><strong>Para o governo federal, os exercícios militares estadunidenses se somam ao bloqueio econômico “imposto ilegalmente” à ilha e representam mais uma ameaça à paz e à segurança na América Latina e no Caribe.</strong></p>\n\n<blockquote>\n<p>“O governo brasileiro entende que toda e qualquer ação militar contra Cuba, ao arrepio do Direito Internacional, agravaria a tragédia humanitária provocada pelas medidas coercitivas unilaterais impostas ao país e que afligem o povo cubano”, acrescenta.</p>\n</blockquote>\n\n<p>“A escalada da situação em Cuba é mais uma evidência das graves consequências da paralisia do Conselho de Segurança das Nações Unidas e do enfraquecimento deliberado das instituições multilaterais”, finaliza o governo brasileiro.</p>\n\n<p><strong>O posicionamento do governo brasileiro ocorre em um momento em que se multiplicam, na imprensa, notícias sobre uma possível ação militar dos Estados Unidos contra Cuba. </strong>Na semana passada, o presidente Donald Trump afirmou que algo “muito dramático” acontecerá em Cuba dentro de dois anos ou menos e que haverá responsáveis cubanos que “não terão opção senão cair”. Trump, contudo, não comentou se a Casa Branca planeja uma operação militar contra o regime cubano.</p>\n\n<p>No último dia 19, ao discursar no encerramento da 8ª sessão ordinária da Assembleia Nacional do Poder Popular, o presidente de Cuba, Miguel Mario Díaz-Canel Bermúdez, sustentou que o <a href=\"https://pt.granma.cu/cuba/2026-12-21/o-povo-cubano-e-o-unico-senhor-do-seu-destino\" target=\"_blank\" rel=\"noopener nofollow\">povo cubano é o único senhor do seu destino</a>. De acordo com Díaz-Canel, 2026 ficará inscrito na história cubana como “um dos mais terríveis, senão o mais terrível”, devido ao acúmulo de ameaças e agressões contra a ilha.</p>\n\n<p>“Cuba não deseja um confronto com os Estados Unidos, como vem afirmando há quase sete décadas”, assegurou Díaz-Canel. “Estamos convencidos de que é possível chegar a um entendimento baseado no diálogo e que muitas questões de interesse para ambos os povos e países podem encontrar consenso, mas sem a expectativa ingênua e indigna de que Cuba renuncie às suas prerrogativas soberanas, à Revolução e ao socialismo.”</p>",
+   "imagem": "dados/imagens/governo-brasileiro-repudia-declaracoes-dos-eua-contra-cuba.jpg",
+   "autor": "Alex Rodrigues - Repórter da Agência Brasil",
+   "data_iso": "2026-12-24T12:17:00-03:00",
+   "editoria": "Internacional",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/governo-brasileiro-repudia-declaracoes-dos-eua-contra-cuba",
+   "tags": [
+    "Governo Brasileiro",
+    "declarações dos EUA",
+    "Cuba",
+    "exercícios militares"
+   ]
+  },
+  {
+   "id": "contra-retrocessos-do-congresso-ambientalistas-esperam-continuidade-de-politicas-de-lula-e",
+   "titulo": "Contra retrocessos do Congresso, ambientalistas esperam continuidade de políticas de Lula e Marina no Ministério",
+   "resumo": "O ano de 2026 deve ser o mais quente da história, por causa do Super El Niño intensificando os efeitos das mudanças climáticas. Quinze estados brasileiros e o Distrito Federal estão passando por uma onda de calor durante esta semana, que...",
+   "corpo_html": "O ano de 2026 deve ser o mais quente da história, por causa do Super El Niño intensificando os efeitos das mudanças climáticas. Quinze estados brasileiros e o Distrito Federal estão passando por uma onda de calor durante esta semana, que se deve prolongar até 1º de janeiro, segundo o Instituto Nacional de Meteorologia (Inmet). […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/24/contra-retrocessos-do-congresso-ambientalistas-esperam-continuidade-de-politicas-de-lula-e-marina-no-ministerio/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Luís Indriunas",
+   "data_iso": "2026-12-24T15:11:58+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/24/contra-retrocessos-do-congresso-ambientalistas-esperam-continuidade-de-politicas-de-lula-e-marina-no-ministerio/",
+   "tags": [
+    "agenda ambiental",
+    "agenda climática",
+    "amazônia",
+    "chuvas intensas",
+    "clarissa presotti",
+    "claudio angelo"
+   ]
+  },
+  {
+   "id": "decreto-que-fixa-salario-minimo-em-r-1743-e-publicado",
+   "titulo": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
+   "resumo": "A Presidência da República publicou o decreto que fixa o salário mínimo em R$ 1.743 a partir de 1º de janeiro. O documento foi publicado em edição extra do Diário Oficial da União nesta quarta-feira (23). O aumento, em relação ao salário...",
+   "corpo_html": "<p>A Presidência da República publicou o decreto que fixa o salário mínimo em R$ 1.743 a partir de 1º de janeiro. O documento foi publicado em edição extra do <a href=\"https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13219.htm\" target=\"_blank\" rel=\"noopener nofollow\"><em>Diário Oficial da União</em></a> nesta quarta-feira (23). </p>\n\n<p><strong>O aumento, em relação ao salário mínimo atual (R$ 1.621), é de R$ 122, ou seja, 7,5%.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/salario-minimo-deve-chegar-r-1743-em-2027\" target=\"_blank\" rel=\"noopener nofollow\">Salário mínimo deve chegar a R$ 1.743 em 2027.</a></li></ul><strong>Segundo o decreto, o valor diário do salário mínimo corresponderá a R$ 58,10</strong>. Para uma carga horária semanal de 42 horas, o valor por hora será de R$ 8,30. Para uma carga semanal de 40 horas, limite máximo de trabalho ordinário a partir de 16 de dezembro, será de R$ 8,72.</p>",
+   "imagem": "dados/imagens/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado.jpg",
+   "autor": "Vitor Abdala - Repórter da Agência Brasil",
+   "data_iso": "2026-12-24T12:06:00-03:00",
+   "editoria": "Economia",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado",
+   "tags": [
+    "Salário Mínimo",
+    "2027",
+    "Diário Oficial"
+   ]
+  },
+  {
+   "id": "prf-intensifica-fiscalizacao-nas-rodovias-que-cortam-o-rio",
+   "titulo": "PRF intensifica fiscalização nas rodovias que cortam o Rio",
+   "resumo": "A fiscalização nas rodovias federais que cortam o estado do Rio de Janeiro durante o feriado de Natal é intensificada pela Polícia Rodoviária Federal (PRF). A Operação Natal, que começou nesta quinta-feira (24), vai atér domingo (27),...",
+   "corpo_html": "<p>A fiscalização nas rodovias federais que cortam o estado do Rio de Janeiro durante o feriado de Natal é intensificada pela Polícia Rodoviária Federal (PRF). A Operação Natal, que começou nesta quinta-feira (24), vai atér domingo (27), período em que a expectativa é de aumento no fluxo de veículos em razão das viagens e confraternizações de fim de ano.</p>\n\n<p><strong>Entre as as prioridades da fiscalização está o uso obrigatório do cinto de segurança por todos os ocupantes dos veículos, inclusive no banco traseiro</strong>. Também haverá atenção especial ao transporte de crianças, verificando a utilização correta dos dispositivos de retenção, como bebê-conforto, cadeirinha e assento de elevação, conforme a idade, o peso e a altura.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/operacao-rodovida-da-prf-comeca-nesta-sexta-e-vai-ate-14-de-fevereiro\" target=\"_blank\" rel=\"noopener nofollow\">Operação Rodovida da PRF começa nesta sexta e vai até 14 de fevereiro.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ministerio-da-seguranca-publica-fica-com-pf-e-prf-abin-vai-para-o-mj\" target=\"_blank\" rel=\"noopener nofollow\">Ministério da Segurança Pública fica com PF e PRF; Abin vai para o MJ.</a></li></ul><strong>Além dessas infrações, os policiais rodoviários federais vão fiscalizar comportamentos que representam riscos à segurança viária, como excesso de velocidade, ultrapassagens proibidas, embriaguez ao volante e uso do celular durante a condução.</strong></p>\n\n<p>A operação integra as ações da Operação Rodovida, iniciativa nacional da PRF voltada à prevenção de acidentes e à redução de mortes no trânsito durante os períodos de maior movimentação nas rodovias.</p>\n\n<p><strong>Em caso de emergência nas rodovias federais, a PRF pode ser acionada pelo telefone 191.</strong></p>",
+   "imagem": "dados/imagens/prf-intensifica-fiscalizacao-nas-rodovias-que-cortam-o-rio.jpg",
+   "autor": "Douglas Corrêa - Repórter da Agência Brasil",
+   "data_iso": "2026-12-24T11:43:00-03:00",
+   "editoria": "Geral",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/prf-intensifica-fiscalizacao-nas-rodovias-que-cortam-o-rio",
+   "tags": [
+    "PRF",
+    "Operação Natal",
+    "Rio de Janeiro",
+    "Fiscalização"
+   ]
+  },
+  {
+   "id": "stj-julga-2056-casos-de-feminicidio-e-violencia-contra-a-mulher-em-2026",
+   "titulo": "STJ julga 2.056 casos de feminicídio e violência contra a mulher em 2026",
+   "resumo": "O Superior Tribunal de Justiça (STJ) julgou 2.056 casos relacionados a feminicídios e violência doméstica e familiar contra a mulher ao longo de 2026, ano em que a Lei Maria da Penha completou duas décadas. A informação foi publicada nesta...",
+   "corpo_html": "O Superior Tribunal de Justiça (STJ) julgou 2.056 casos relacionados a feminicídios e violência doméstica e familiar contra a mulher ao longo de 2026, ano em que a Lei Maria da Penha completou duas décadas. A informação foi publicada nesta quinta-feira (24) pela coluna Painel, do jornal Folha de S.Paulo. De acordo com os dados […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/24/stj-julga-2056-casos-de-feminicidio-e-violencia-contra-a-mulher-em-2026/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-24T14:41:51+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/24/stj-julga-2056-casos-de-feminicidio-e-violencia-contra-a-mulher-em-2026/",
+   "tags": [
+    "Geral",
+    "aumento de demanda judicial",
+    "aumento de processos",
+    "casos de violência contra a mulher",
+    "casos judiciais",
+    "dados de 2026"
+   ]
+  },
+  {
+   "id": "amigos-mobilizam-campanha-de-apoio-a-jornalista-rosina-duarte-e-ao-fotografo-luiz-abreu",
+   "titulo": "Amigos mobilizam campanha de apoio à jornalista Rosina Duarte e ao fotógrafo Luiz Abreu",
+   "resumo": "A jornalista Rosina Duarte e o fotógrafo Luiz Abreu, referências na comunicação popular gaúcha, são alvo de uma campanha de solidariedade após terem bens levados da residência onde vivem, no bairro Belém Novo, na zona sul de Porto Alegre....",
+   "corpo_html": "A jornalista Rosina Duarte e o fotógrafo Luiz Abreu, referências na comunicação popular gaúcha, são alvo de uma campanha de solidariedade após terem bens levados da residência onde vivem, no bairro Belém Novo, na zona sul de Porto Alegre. Segundo relato divulgado pelo médico César Graeff Santos, amigo da família, foram levados telefones, dinheiro, cartões, […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/24/amigos-mobilizam-campanha-de-apoio-a-jornalista-rosina-duarte-e-ao-fotografo-luiz-abreu/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-24T14:37:12+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/24/amigos-mobilizam-campanha-de-apoio-a-jornalista-rosina-duarte-e-ao-fotografo-luiz-abreu/",
+   "tags": [
+    "Geral",
+    "25 anos de Boca de Rua",
+    "Agência Livre Alice",
+    "Amaro de Duarte Abreu",
+    "Apoio a Artistas",
+    "apoio à comunidade"
+   ]
+  },
+  {
+   "id": "camara-legislativa-do-df-aprova-criacao-de-empresa-para-assumir-obrigacoes-do-brb",
+   "titulo": "Câmara Legislativa do DF aprova criação de empresa para assumir obrigações do BRB",
+   "resumo": "A Câmara Legislativa do Distrito Federal (CLDF) aprovou, nesta quarta-feira (23), em primeiro e segundo turnos, o Projeto de Lei nº 2.567/2026, que autoriza o Governo do Distrito Federal (GDF) a criar uma empresa pública não financeira...",
+   "corpo_html": "A Câmara Legislativa do Distrito Federal (CLDF) aprovou, nesta quarta-feira (23), em primeiro e segundo turnos, o Projeto de Lei nº 2.567/2026, que autoriza o Governo do Distrito Federal (GDF) a criar uma empresa pública não financeira para assumir obrigações atualmente vinculadas ao Banco de Brasília (BRB). A proposta, encaminhada pela governadora Celina Leão (PP) […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/24/camara-legislativa-do-df-aprova-criacao-de-empresa-para-assumir-obrigacoes-do-brb/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Kennedy Cruz",
+   "data_iso": "2026-12-24T14:35:47+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/24/camara-legislativa-do-df-aprova-criacao-de-empresa-para-assumir-obrigacoes-do-brb/",
+   "tags": [
+    "Economia",
+    "Câmara Legislativa Distrito Federal"
+   ]
+  },
+  {
+   "id": "onda-de-calor-coloca-15-estados-e-df-sob-aviso-de-grande-perigo-rio-pode-ter-40c",
+   "titulo": "Onda de calor coloca 15 estados e DF sob aviso de grande perigo; Rio pode ter 40°C",
+   "resumo": "Uma massa de ar quente mantém grande parte do país sob onda de calor no feriado de Natal e deve prolongar as temperaturas elevadas até o dia 1º de janeiro, com registros entre 5°C e 7°C acima da média climatológica em áreas das cinco...",
+   "corpo_html": "Uma massa de ar quente mantém grande parte do país sob onda de calor no feriado de Natal e deve prolongar as temperaturas elevadas até o dia 1º de janeiro, com registros entre 5°C e 7°C acima da média climatológica em áreas das cinco regiões. O Instituto Nacional de Meteorologia (Inmet) emitiu aviso de grande […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/24/onda-de-calor-coloca-15-estados-e-df-sob-aviso-de-grande-perigo-rio-pode-ter-40c/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-24T14:27:16+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/24/onda-de-calor-coloca-15-estados-e-df-sob-aviso-de-grande-perigo-rio-pode-ter-40c/",
+   "tags": [
+    "Crise Climática",
+    "alagoas",
+    "alerta de calor",
+    "alerta de saúde",
+    "aviso de grande perigo",
+    "bahia"
+   ]
+  },
+  {
+   "id": "calor-deve-predominar-na-maior-parte-do-pais",
+   "titulo": "Onda de calor predomina em grande parte do país neste Natal",
+   "resumo": "Altas temperaturas devem predominar em grande parte do país, especialmente nas regiões Centro-Oeste, Sudeste, Sul e interior do Nordeste. Nesses locais, o Instituto Nacional de Meteorologia (Inmet) anunciou alerta de grande perigo por...",
+   "corpo_html": "<p><strong>Altas temperaturas devem predominar em grande parte do país, especialmente nas regiões Centro-Oeste, Sudeste, Sul e interior do Nordeste. </strong>Nesses locais, o Instituto Nacional de Meteorologia (Inmet) anunciou alerta de grande perigo por conta da onda de calor que deve permanecer até segunda-feira (28). As temperaturas podem ficar até 5 °C acima da média para o período em alguns locais.</p>\n\n<p>No dia de Natal e no último final de semana de 2026, o Brasil terá poucas chuvas, especialmente no interior do país. <strong>Apenas o oeste da região Norte e o extremo sul da Região Sul terão chuvas nos próximos dias, informa o Inmet.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-registra-41degc-nesta-quarta-e-aciona-nivel-calor-5-pela-1a-vez\" target=\"_blank\" rel=\"noopener nofollow\">Rio registra 41°C nesta quarta e aciona nível Calor 5 pela 1ª vez.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/alerta-sonoro-sobre-calor-extremo-foi-o-primeiro-ja-emitido-no-rio\" target=\"_blank\" rel=\"noopener nofollow\">Alerta sonoro sobre calor extremo foi o primeiro já emitido no Rio.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/onda-de-calor-df-e-15-estados-devem-esquentar-5oc-acima-da-media\" target=\"_blank\" rel=\"noopener nofollow\">Onda de calor: DF e 15 estados devem esquentar 5ºC acima da média.</a></li></ul><strong>No Norte do país, as chuvas devem se concentrar especialmente nos estados do Amazonas, Acre, no oeste e norte de Rondônia, no oeste do Pará e em áreas do sul de Roraima.</strong> No sudeste do Pará e no Tocantins, as chuvas podem ocorrer de forma mais isolada. Em Boa vista a temperatura máxima chega a 37 °C.</p>\n\n<p><strong>Na Região Sul, as chuvas ficarão concentradas no centro-sul do estado do Rio Grande do Sul, com atenção especial para a faixa de fronteira com o Uruguai.</strong> Nas demais áreas do estado, em Santa Catarina e no Paraná pode chover com menos intensidade. Em Florianópolis a máxima chega a 37 °C.</p>\n\n<p><strong>No Centro-Oeste brasileiro o calor e a umidade podem formar nuvens e provocar chuvas isoladas em alguns locais de Goiás e do Mato Grosso.</strong> <strong>Em Cuiabá, os termômetros podem atingir os 39 °C.</strong></p>\n\n<p><strong>Na Região Sudeste, as chuvas isoladas também podem cair sobre o Triângulo Mineiro e no norte de São Paulo. No Rio de Janeiro, a temperatura máxima pode chegar a 40 °C.</strong></p>\n\n<p><strong>No Nordeste do país as chuvas localizadas podem ocorrer apenas no litoral do Maranhão e do Ceará, em outras regiões do Maranhão e do Piauí.</strong> O calor e baixa umidade exigem atenção no interior da região, alcançando até o norte de Minas-Gerais, no Centro-Oeste. A maior temperatura entre as capitais será em Teresina, onde os termômetros podem chegar a 39 °C.</p>",
+   "imagem": "dados/imagens/calor-deve-predominar-na-maior-parte-do-pais.jpg",
+   "autor": "Fabíola Sinimbú - Repórter da Agência Brasil",
+   "data_iso": "2026-12-24T11:22:00-03:00",
+   "editoria": "Meio Ambiente",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/calor-deve-predominar-na-maior-parte-do-pais",
+   "tags": [
+    "regiões Centro-Oeste",
+    "Sudeste",
+    "Sul",
+    "Calor",
+    "Temperaturas"
+   ]
+  },
+  {
+   "id": "o-que-o-urbanismo-de-juiz-de-fora-deveria-aprender-com-2026",
+   "titulo": "O que o urbanismo de Juiz de Fora deveria aprender com 2026?",
+   "resumo": "Este artigo começa com uma pergunta que insiste. Depois de um ano que abriu com a maior catástrofe climática da história de Juiz de Fora e de duas cidades vizinhas, Matias Barbosa e Ubá, e que fecha com novos desabamentos, novos...",
+   "corpo_html": "Este artigo começa com uma pergunta que insiste. Depois de um ano que abriu com a maior catástrofe climática da história de Juiz de Fora e de duas cidades vizinhas, Matias Barbosa e Ubá, e que fecha com novos desabamentos, novos desaparecidos, novas interdições, o que deveríamos ter aprendido? Em fevereiro de 2026, 73 pessoas […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/24/o-que-o-urbanismo-de-juiz-de-fora-deveria-aprender-com-2026/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Raquel von Randow",
+   "data_iso": "2026-12-24T13:54:11+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/24/o-que-o-urbanismo-de-juiz-de-fora-deveria-aprender-com-2026/",
+   "tags": [
+    "Opinião",
+    "áreas de risco em Juiz de Fora",
+    "Compra Assistida em Juiz de Fora",
+    "desabamentos em Juiz de Fora",
+    "desabrigados em Juiz de Fora",
+    "desaparecidos em Juiz de Fora"
+   ]
+  },
+  {
+   "id": "bombas-de-israel-frio-e-fome-mais-de-380-criancas-morreram-em-gaza-apos-cessar-fogo-apoiad",
+   "titulo": "Bombas de Israel, frio e fome: mais de 380 crianças morreram em Gaza após cessar-fogo apoiado pelos EUA",
+   "resumo": "O Fundo das Nações Unidas para a Infância da ONU (UNICEF) informou que 387 crianças palestinas foram mortas em ataques israelenses na Faixa de Gaza desde que o cessar-fogo apoiado pelos EUA entrou em vigor, em outubro de 2025. A agência...",
+   "corpo_html": "O Fundo das Nações Unidas para a Infância da ONU (UNICEF) informou que 387 crianças palestinas foram mortas em ataques israelenses na Faixa de Gaza desde que o cessar-fogo apoiado pelos EUA entrou em vigor, em outubro de 2025. A agência também confirmou que mais cinco bebês morreram de hipotermia após a chegada do inverno. […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/24/bombas-de-israel-frio-e-fome-mais-de-380-criancas-morreram-em-gaza-apos-cessar-fogo-apoiado-pelos-eua/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-24T13:53:18+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/24/bombas-de-israel-frio-e-fome-mais-de-380-criancas-morreram-em-gaza-apos-cessar-fogo-apoiado-pelos-eua/",
+   "tags": [
+    "Internacional",
+    "acampamentos Gaza",
+    "ajuda humanitária Gaza",
+    "assassinatos seletivos",
+    "ataques a civis",
+    "ataques israelenses"
+   ]
+  },
+  {
+   "id": "2026-o-ano-em-que-vivemos-em-perigo-analise-dos-jornalistas-do-sul21-matinal-e-bdf-rs",
+   "titulo": "2026, o ano em que vivemos em perigo: análise dos jornalistas do Sul21, Matinal e BdF RS",
+   "resumo": "O ano que está terminando deixou fortes e impactantes recordações no eleitorado brasileiro. A começar pela derrota do chamado campo democrático na primeira rodada das eleições presidenciais, evento que seria superado pela inédita e...",
+   "corpo_html": "O ano que está terminando deixou fortes e impactantes recordações no eleitorado brasileiro. A começar pela derrota do chamado campo democrático na primeira rodada das eleições presidenciais, evento que seria superado pela inédita e sensacional reviravolta no segundo turno e que colocou o Brasil nas manchetes dos principais jornais do mundo. Lula termina o ano […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/24/2026-o-ano-em-que-vivemos-em-perigo-analise-dos-jornalistas-do-sul21-matinal-e-bdf-rs/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-24T13:53:00+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/24/2026-o-ano-em-que-vivemos-em-perigo-analise-dos-jornalistas-do-sul21-matinal-e-bdf-rs/",
+   "tags": [
+    "Entrevistas",
+    "ajuste fiscal",
+    "alexandre garcia",
+    "ana estrázulas",
+    "análise política",
+    "aposentadorias no Brasil"
+   ]
+  },
+  {
+   "id": "bombeiros-encontram-terceiro-corpo-em-desabamento-na-grande-sp",
+   "titulo": "Bombeiros encontram terceiro corpo em desabamento na Grande SP",
+   "resumo": "O Corpo de Bombeiros encontrou, na madrugada desta quinta-feira (24), o corpo da terceira pessoa que perdeu a vida do desabamento ocorrido em Franco da Rocha, na Grande São Paulo. A vítima é um homem adulto. Os corpos de duas mulheres já...",
+   "corpo_html": "<p>O Corpo de Bombeiros encontrou, na madrugada desta quinta-feira (24), o corpo da terceira pessoa que perdeu a vida do desabamento ocorrido em Franco da Rocha, na Grande São Paulo. <strong>A vítima é um homem adulto.</strong> Os corpos de duas mulheres já tinham sido resgatados na própria quarta-feira (23), dia do incidente. </p>\n\n<p>As <strong>vítimas são parte de uma mesma família, que morava em uma casa de três andares. Uma adolescente de 17 anos foi resgatada com vida. Os mortos seriam o pai, a mãe e a avó da jovem.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/sobe-para-dois-numero-de-mortos-em-desabamento-na-grande-sp\" target=\"_blank\" rel=\"noopener nofollow\">Sobe para dois número de mortos em desabamento na Grande SP.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/pai-e-dois-filhos-morrem-em-desabamento-de-casa-em-sao-paulo\" target=\"_blank\" rel=\"noopener nofollow\">Pai e dois filhos morrem em desabamento de casa em São Paulo.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/predio-em-chamas-esta-sob-risco-de-desabamento-proximo-25-de-marco\" target=\"_blank\" rel=\"noopener nofollow\">Prédio em chamas está sob risco de desabamento próximo à 25 de Março.</a></li></ul>Pelo menos quatro imóveis que ficam na parte de cima do talude que deslizou e derrubou o imóvel foram preventivamente interditados pela Defesa Civil.</p>",
+   "imagem": "dados/imagens/bombeiros-encontram-terceiro-corpo-em-desabamento-na-grande-sp.jpg",
+   "autor": "Vitor Abdala - Repórter da Agência Brasil",
+   "data_iso": "2026-12-24T10:41:00-03:00",
+   "editoria": "Geral",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/bombeiros-encontram-terceiro-corpo-em-desabamento-na-grande-sp",
+   "tags": [
+    "Grande São Paulo",
+    "Desabamento",
+    "Franco da Rocha",
+    "Corpo de Bombeiros"
+   ]
+  },
+  {
+   "id": "tv-brasil-e-radio-nacional-exibem-especial-de-natal-de-teresa-cristina",
+   "titulo": "TV Brasil e Rádio Nacional exibem especial de Natal de Teresa Cristina",
+   "resumo": "Para celebrar a noite de Natal, a TV Brasil e a Rádio Nacional levam ao ar um programa especial com a sambista Teresa Cristina, em um tributo a Cartola, nesta quinta-feira (24), às 23h. O espetáculo foi gravado em 12 de dezembro, no Teatro...",
+   "corpo_html": "<p>Para celebrar a noite de Natal, a <strong>TV Brasil</strong> e a <strong>Rádio Nacional</strong> levam ao ar um programa especial com a sambista Teresa Cristina, em um tributo a Cartola, nesta quinta-feira (24), às 23h.</p>\n\n<p>O espetáculo foi gravado em 12 de dezembro, no Teatro da Caixa Cultural, em Brasília, marcando o encerramento do <strong>17° Festival de Música da Rádio Nacional</strong>.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-transmite-tributo-nara-leao-neste-domingo-no-recordar-tv\" target=\"_blank\" rel=\"noopener nofollow\">TV Brasil transmite tributo a Nara Leão neste domingo, no Recordar TV.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-passa-exibir-caminhos-da-reportagem-aos-sabados\" target=\"_blank\" rel=\"noopener nofollow\">TV Brasil passa a exibir Caminhos da Reportagem aos sábados.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ebc-lanca-edital-de-r-70-milhoes-para-o-audiovisual-independente\" target=\"_blank\" rel=\"noopener nofollow\">EBC e Ancine lançam edital para produções audiovisuais independentes.</a></li></ul>O especial de Natal das emissoras públicas tem apresentação de Karina Carvalho e Mario Sartorello, com direção artística de Waldecir de Oliveira. Durante a atração, a cantora e compositora carioca interpreta clássicos de Cartola em uma formação intimista, acompanhada pelo violão de sete cordas de Samara Líbano. </p>\n\n<p>Uma das principais vozes do samba na atualidade, Teresa Cristina é conhecida por suas interpretações de clássicos do gênero e pela valorização da obra de grandes sambistas. A  artista também está à frente do programa <em>Samba na Gamboa</em>, exibido pela <strong>TV Brasil</strong>.</p>\n\nAo vivo e on demand\n\n<p>Acompanhe a programação da <strong>TV Brasil </strong>pelo canal aberto, TV por assinatura e parabólica. Sintonize: <a href=\"https://tvbrasil.ebc.com.br/comosintonizar\" target=\"_blank\" rel=\"noopener nofollow\">https://tvbrasil.ebc.com.br/comosintonizar</a>.</p>\n\n<p>Seus programas favoritos estão no <strong>TV Brasil Play</strong>, pelo site <a href=\"http://tvbrasilplay.com.br\" target=\"_blank\" rel=\"noopener nofollow\">http://tvbrasilplay.com.br</a> ou por aplicativo no smartphone. O app pode ser baixado gratuitamente e está disponível para Android e iOS. Assista também pela WebTV: <a href=\"https://tvbrasil.ebc.com.br/webtv\" target=\"_blank\" rel=\"noopener nofollow\">https://tvbrasil.ebc.com.br/webtv</a>.</p>\n\nSobre a Rádio Nacional \n\n<p>A marca faz parte da história do país e conta, atualmente, com oito emissoras próprias, em diferentes regiões do Brasil: <strong>Rádio Nacional do Rio de Janeiro, Rádio Nacional de São Paulo, Rádio Nacional de Brasília AM e FM, Rádio Nacional de Recife, Rádio Nacional de São Luís, Rádio Nacional da Amazônia e Rádio Nacional do Alto Solimões</strong>. </p>",
+   "imagem": "dados/imagens/tv-brasil-e-radio-nacional-exibem-especial-de-natal-de-teresa-cristina.jpg",
+   "autor": "EBC",
+   "data_iso": "2026-12-24T09:30:00-03:00",
+   "editoria": "Cultura",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-e-radio-nacional-exibem-especial-de-natal-de-teresa-cristina",
+   "tags": [
+    "TV Brasil",
+    "EBC",
+    "samba",
+    "Teresa Cristina",
+    "Cartola"
+   ]
+  },
+  {
+   "id": "natal-saiba-como-diferentes-religioes-celebram-o-nascimento-de-cristo",
+   "titulo": "Natal: saiba como diferentes religiões celebram o nascimento de Cristo",
+   "resumo": "No dia 25 de dezembro, cristãos de todo o mundo celebram o Natal, data que marca o nascimento de Jesus Cristo. Aqui no Brasil e em muitos países, o dia é rodeada por simbolismos: árvore, presépio, presentes, ceia. Mas nem todo mundo vive o...",
+   "corpo_html": "<p><strong>No dia 25 de dezembro, cristãos de todo o mundo celebram o Natal, data que marca o nascimento de Jesus Cristo.</strong> Aqui no Brasil e em muitos países, o dia é rodeada por simbolismos: árvore, presépio, presentes, ceia. Mas nem todo mundo vive o espírito natalino da mesma forma. </p>\n\n<p>Na Igreja Católica, a comemoração é permeada por rituais. Frei Flávio, reitor e pároco da Basílica Santuário São Francisco de Assis, em Brasília, diz que <strong>a data é, junto com a Páscoa, a mais importante celebração da Igreja. </strong></p>\n\n<p>A preparação começa quatro semanas antes, período chamado de Advento e que celebra “o Jesus que um dia esteve no mundo e que voltará”. </p>\n\n<p>Na semana anterior ao dia 25, há missas especiais com exaltação aos títulos de Jesus. No dia 24 os católicos participam da Missa do Galo, que tradicionalmente vai até a meia noite, quando os fiéis comemoram a chegada do Natal.</p>\n\n<p>“Mas em muitas cidades encerramos a missa antes, porque as pessoas querem festejar”, diz Frei Flávio ao emendar:</p>\n\n<blockquote>\n<p>“E está tudo bem, porque a Igreja quer que as pessoas comemorem mesmo a data, se reúnam com suas famílias e celebrem o amor e a paz”, diz. </p>\n</blockquote>\n\nTradições evangélicas\n\n<p><strong>Já nas igrejas protestantes, os rituais litúrgicos e mais tradicionais dão lugar a manifestações artísticas, como corais e encenações sobre o nascimento de Jesus. </strong></p>\n\n<p>A pastora Wall Moraes da Ruah, da Igreja Cristã de Brasília, explica que o costume de fazer cantatas e peças de teatro é comum em quase todos os segmentos evangélicos, independentes se são protestantes históricos, pentecostais ou neopentecostais.</p>\n\n<blockquote>\n<p>“Temos normalmente as bandas de música, as orquestras e os ensaios, que começam meses antes. Todos da igreja ficam envolvidos por muito tempo na preparação do Natal”, diz. </p>\n</blockquote>\n\n<p><strong>Há denominações, porém, que não celebram a data, como as Testemunhas de Jeová. </strong>Os seguidores da igreja dizem que os apóstolos não comemoravam o Natal, já que Jesus mandou que celebrassem sua morte e não seu nascimento. </p>\n\n<p>Evangélicos da Congregação Cristã do Brasil também não comemoram. O criador de conteúdo digital, Jessé Cabreúva, que congrega na igreja, diz que o motivo está na origem da data, baseada em antigas tradições pagãs. Além disso, segundo ele, a Bíblia não revela a data do nascimento de Jesus. </p>\n\nCristãos Ortodoxos\n\n<p>Entre os cristãos ortodoxos, o Natal também é celebrado com ritos litúrgicos. Alguns, porém, não comemoram no dia 25 de dezembro, mas sim em 7 de janeiro. O motivo é a adoção de calendários distintos.</p>\n\n<p>Algumas igrejas ortodoxas, como o Patriarcado de Jerusalém e das Igrejas Russa, Sérvia, da Geórgia e da Polônia conservam o antigo calendário juliano que, desde 1900, mantém uma diferença de 13 dias em relação ao calendário gregoriano. Por isso, o Natal ocorre em 13 de janeiro, que para eles, corresponde ao 25 de dezembro.  </p>\n\n<p>Segundo explica o Padre André (Sperandio), apesar da diferença de calendários, a fé que move todos os cristãos é a mesma. Na Igreja Ortodoxa, a Páscoa é a principal celebração do ano. Mas o Natal também tem grande importância: </p>\n\n<blockquote>\n<p>“Nós celebramos a visita de Deus na pessoa do menino Jesus. É uma oferta última que Deus nos faz de restauração. Então, celebramos a encarnação, o Natal, porque Jesus ressuscitou”. </p>\n</blockquote>\n\n<p>Assim como outros cristãos, a preparação para o Natal Ortodoxo também começa bem antes, no dia 15 de novembro, quando os fiéis iniciam um período de jejum e as liturgias se tornam especiais.</p>\n\n<p>Outra diferença é que as igrejas não usam presépios, que é uma tradição vinda do santo católico São Francisco. </p>\n\nReligiões não cristãs\n\n<p>A jornalista Débora Mesquita é praticante do Candomblé, religião de matriz africana que não comemora o Natal. Mesmo assim, ela conta que ama a data.</p>\n\n<p>“Eu gosto por causa da minha mãe. Ela fala que é o dia mais feliz do ano, que vive o ano inteiro pensando no Natal. É muito bonito.” </p>\n\n<p>A jormalista também afirma que consegue perceber semelhança entre o Natal e os rituais que os praticantes de Candomblé fazem para os Orixás.</p>\n\n<p>“Minha mãe diz que tem que fazer comida boa, fazer tudo bonito, porque é aniversário de Jesus. E eu penso: no Candomblé a gente dá o melhor para o nosso santo. A melhor louça, a melhor comida, e a gente faz aquela comida com muito amor. E ela [minha mãe] faz isso também para Jesus”, reflete. </p>\n\n<p>Já em algumas Casas de Umbanda, o Natal é celebrado. Isso ocorre por causa do sincretismo religioso com a tradição Católica, que associa Jesus à Oxalá. </p>\n\n<p>Os muçulmanos também não celebram o Natal. Em vídeos nas redes sociais, o Sheik Jihad Hassan Hammadeh, um dos principais porta-vozes da religião islâmica no Brasil, explica que os muçulmanos não devem comemorar o Natal, porque têm suas próprias datas religiosas. </p>\n\n<p>Ele afirma, porém, que os muçulmanos creem em Jesus como um grande profeta de Deus. Para o Islã, Jesus foi o penúltimo mensageiro antes de Maomé. E que os praticantes da religião devem respeitar a fé e as festas cristãs, incluindo o Natal.</p>\n\nTempo de Fraternidade\n\n<p>Independentemente das crenças e tradições, religiosos aproveitam o “espírito natalino” para transmitir mensagens de paz e união.</p>\n\n<p>Frei Flávio diz que o Natal é uma época para olharmos para os que mais necessitam.</p>\n\n<blockquote>\n<p>“Jesus vem para tirar a miséria da humanidade. A miséria do pecado, mas também da pobreza. Que todos possam ter alimento, porque Deus criou o ser humano para uma vida digna”, disse. </p>\n</blockquote>\n\n<p>Padre André também lembra que, em meio a tantas guerras, é preciso recuperar a paz.</p>\n\n<p>“O Natal nos convida à convivência fraterna, ao respeito mútuo e à tomada de consciência de que somos seres finitos no mundo e por isso não há justificativa para tanta vontade de poder, tanta injustiça e tanta desigualdade”, finaliza.</p>",
+   "imagem": "dados/imagens/natal-saiba-como-diferentes-religioes-celebram-o-nascimento-de-cristo.jpg",
+   "autor": "Iara Balduino – repórter da Agência Brasil",
+   "data_iso": "2026-12-24T09:15:00-03:00",
+   "editoria": "Cultura",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/natal-saiba-como-diferentes-religioes-celebram-o-nascimento-de-cristo",
+   "tags": [
+    "Natal",
+    "candomblé",
+    "Catolicismo",
+    "Igreja Católica Ortodoxa"
+   ]
+  },
   {
    "id": "1855246",
    "titulo": "ONU marca Dia Internacional contra o Crime Cibernético",
@@ -63,23 +477,22 @@ window.GM_DADOS = {
    "tags": []
   },
   {
-   "id": "eleicoes-no-brasil-tragedias-climaticas-e-protestos-pelo-mundo-15-imagens-que-marcaram-202",
-   "titulo": "Eleições no Brasil, tragédias climáticas e protestos pelo mundo: 15 imagens que marcaram 2026",
-   "resumo": "Marcado pela escalada da ofensiva militar dos Estados Unidos, por tragédias climáticas de grandes proporções e por mobilizações populares em diferentes partes do mundo, o ano de 2026 deixou imagens que ajudam a contar a história de um...",
-   "corpo_html": "Marcado pela escalada da ofensiva militar dos Estados Unidos, por tragédias climáticas de grandes proporções e por mobilizações populares em diferentes partes do mundo, o ano de 2026 deixou imagens que ajudam a contar a história de um período de intensas disputas políticas, dentro e fora do Brasil. Logo na madrugada de 3 de janeiro, […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/24/eleicoes-no-brasil-tragedias-climaticas-e-protestos-pelo-mundo-15-imagens-que-marcaram-2026/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-24T09:00:00+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/24/eleicoes-no-brasil-tragedias-climaticas-e-protestos-pelo-mundo-15-imagens-que-marcaram-2026/",
+   "id": "recordar-tv-especial-de-natal-celebra-clara-nunes-na-tv-brasil",
+   "titulo": "Recordar TV especial de Natal celebra Clara Nunes na TV Brasil",
+   "resumo": "Na noite de Natal, o Recordar TV ganha a voz e a presença luminosa de Clara Nunes, em uma edição do clássico programa É preciso cantar, da extinta TVE do Rio de Janeiro. Gravado em 1979 e preservado no acervo da TV Brasil, o especial vai...",
+   "corpo_html": "<p>Na noite de Natal, o <em>Recordar TV </em>ganha a voz e a presença luminosa de Clara Nunes, em uma edição do clássico programa <em>É preciso cantar,</em> da extinta <strong>TVE do Rio de Janeiro</strong>. Gravado em 1979 e preservado no acervo da <strong>TV Brasil</strong>, o especial vai ao ar nesta quinta-feira (24), às 22h30, na emissora pública.  </p>\n\n<p>Vestida de branco, entre os estúdios da <strong>TVE</strong> e os jardins do Parque da Cidade, Clara Nunes entoa o repertório do disco <em>Esperança</em>, além de outros sucessos. O programa tem interpretações memoráveis de canções como <em>Guerreira</em>, <em>Meu canto é o que eu tenho pra dar</em>, <em>Canto das três raças</em>, <em>A deusa dos orixás</em>, <em>Conto de areia</em> e <em>Você passa eu acho graça</em>.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-transmite-tributo-nara-leao-neste-domingo-no-recordar-tv\" target=\"_blank\" rel=\"noopener nofollow\">TV Brasil transmite tributo a Nara Leão neste domingo, no Recordar TV.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/recordar-tv-resgata-apresentacao-historica-de-belchior\" target=\"_blank\" rel=\"noopener nofollow\">Recordar TV resgata apresentação histórica de Belchior .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-11/recordar-tv-festeja-os-79-anos-da-sambista-alcione-neste-domingo\" target=\"_blank\" rel=\"noopener nofollow\">Recordar TV festeja os 79 anos da sambista Alcione neste domingo.</a></li></ul>A produção traz ainda uma história emocionante sobre a origem do título do álbum <em>Esperança</em>. Entre o repertório de samba, referências à religiosidade afro-brasileira, falas dirigidas às crianças e saudações natalinas, a edição preserva a estrutura e a linguagem televisiva dos anos 1970, para mostrar como o programa construía seu encontro com o público.</p>\n\nSobre o <em>Recordar TV</em>\n\n<p>O programa <em>Recordar TV</em> leva ao telespectador conteúdos que representam momentos importantes da memória da televisão brasileira a partir de material preservado pelo canal público com os registros feitos na época da <strong>TVE do Rio de Janeiro</strong>.</p>\n\n<p>Shows e grandes entrevistas musicais são revisitados em nova roupagem pela produção. O objetivo é tornar esses vídeos mantidos no acervo atraentes ao grande público e alvo da curiosidade daqueles que se interessam pelo panorama das mídias como um dos expoentes da cultura nacional.</p>\n\n<p>Apresentada pela jornalista Marília Arrigoni, a atração propõe uma aproximação renovada com o arquivo ao valorizar gravações históricas de produções musicais. A sequência de edições privilegia a expressiva memória musical diversa, rara e exclusiva gravada pela emissora desde os anos 1970.</p>\n\n<p>A temporada resgata apresentações de personalidades preservadas no acervo da <strong>Empresa Brasil de Comunicação</strong> (<strong>EBC</strong>) que faz a gestão da <strong>TV Brasil</strong>. O projeto reconhece nas próximas edições a obra de nomes como Luiz Gonzaga, Gal Costa, Baden Powell, Elis Regina, João Bosco, Elis Regina, Arlindo Cruz, Nara Leão, Elza Soares e Belchior, artistas que ajudaram a construir a história da música brasileira.</p>\n\n<p>Os episódios partem de um olhar atento sobre o material para revelar o que há de singular em cada registro. O programa convida o espectador a uma viagem pela televisão de outras épocas com seus cenários, repertórios, conversas e maneiras de apresentar a música. A proposta é preservar a atmosfera e a espontaneidade dos encontros originais.</p>\n\n<p>Com essa preciosidade no centro da narrativa, o <em>Recordar TV</em> traz um olhar diferenciado para imagens, sons e momentos que atravessaram o tempo. A faixa oferece uma nova experiência com esse patrimônio audiovisual para criar conexões entre aquelas sequências históricas e o público atual.</p>\n\n<p>Oportunidade para que a memória da televisão brasileira ganhe vida e encontre o presente, o programa tem direção de Linei Lopes e roteiro de Paulo Fernandes. Nova produção semanal da emissora, o Recordar TV tem horário alternativo nas quintas, às 22h30, e pode ser acompanhado também no <em>app</em> <strong>TV Brasil Play</strong>.</p>\n\n<p>Para as próximas semanas estão previstas edições temáticas do <em>Recordar TV</em> com grandes ícones da música, além de homenagens a artistas consagrados como Cartola, Elis Regina e João Bosco, entre outros que fizeram história na cena da cultura brasileira.</p>\n\nAo vivo e on demand\n\n<p>Acompanhe a programação da<strong> TV Brasil </strong>pelo canal aberto, TV por assinatura e parabólica. Sintonize: <a href=\"https://tvbrasil.ebc.com.br/comosintonizar\" target=\"_blank\" rel=\"noopener nofollow\">https://tvbrasil.ebc.com.br/comosintonizar</a>.</p>",
+   "imagem": "dados/imagens/recordar-tv-especial-de-natal-celebra-clara-nunes-na-tv-brasil.jpg",
+   "autor": "EBC",
+   "data_iso": "2026-12-24T08:40:00-03:00",
+   "editoria": "Cultura",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/recordar-tv-especial-de-natal-celebra-clara-nunes-na-tv-brasil",
    "tags": [
-    "Geral",
-    "2026",
-    "aiatolá Ali Khamenei",
-    "apagões em Cuba",
-    "ataque dos EUA",
-    "avalanche no nepal"
+    "EBC",
+    "TV Brasil",
+    "TVE do Rio de Janeiro",
+    "Recordar TV",
+    "Clara Nunes"
    ]
   },
   {
@@ -96,26 +509,6 @@ window.GM_DADOS = {
    "tags": [
     "Bandeira Tarifária",
     "Aneel"
-   ]
-  },
-  {
-   "id": "brasil-repudia-ameacas-dos-eua-contra-cuba-e-alerta-para-risco-de-escalada-na-regiao",
-   "titulo": "Brasil repudia ameaças dos EUA contra Cuba e alerta para risco de escalada na região",
-   "resumo": "O governo brasileiro divulgou uma nota oficial, por meio do Ministério das Relações Exteriores (Itamaraty), repudiando as recentes declarações de autoridades dos Estados Unidos que fazem referência ao uso da força contra Cuba. O...",
-   "corpo_html": "O governo brasileiro divulgou uma nota oficial, por meio do Ministério das Relações Exteriores (Itamaraty), repudiando as recentes declarações de autoridades dos Estados Unidos que fazem referência ao uso da força contra Cuba. O posicionamento, segundo a diplomacia brasileira, fundamenta-se nos princípios constitucionais da não intervenção e da autodeterminação dos povos. No comunicado, o Brasil […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/23/brasil-repudia-ameacas-dos-eua-contra-cuba-e-alerta-para-risco-de-escalada-na-regiao/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-24T00:47:39+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/23/brasil-repudia-ameacas-dos-eua-contra-cuba-e-alerta-para-risco-de-escalada-na-regiao/",
-   "tags": [
-    "Internacional",
-    "américa latina",
-    "apagões em Cuba",
-    "autodeterminação dos povos",
-    "bloqueio econômico",
-    "brasil"
    ]
   },
   {
@@ -155,26 +548,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "pela-primeira-vez-rio-entra-no-nivel-de-calor-5-com-temperaturas-acima-de-44c",
-   "titulo": "Pela primeira vez, Rio entra no nível de calor 5, com temperaturas acima de 44°C",
-   "resumo": "Por volta das 17h40 desta quarta-feira (23), moradores da cidade do Rio de Janeiro receberam nos seus celulares, pela primeira vez, o alerta de Nível de Calor 5, o mais alto da escala usada pela prefeitura. A cidade havia atingido o nível...",
-   "corpo_html": "Por volta das 17h40 desta quarta-feira (23), moradores da cidade do Rio de Janeiro receberam nos seus celulares, pela primeira vez, o alerta de Nível de Calor 5, o mais alto da escala usada pela prefeitura. A cidade havia atingido o nível 4 de calor na terça, a segunda vez desde o primeiro registro, em […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/23/pela-primeira-vez-rio-entra-no-nivel-de-calor-5-com-temperaturas-acima-de-44c/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-23T23:48:15+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/23/pela-primeira-vez-rio-entra-no-nivel-de-calor-5-com-temperaturas-acima-de-44c/",
-   "tags": [
-    "Cidades",
-    "alerta de calor",
-    "alertas meteorológicos",
-    "calor e desastres",
-    "calor e prevenção",
-    "calor e previsão meteorológica"
-   ]
-  },
-  {
    "id": "fachin-ameacas-membros-do-stf-afrontam-independencia-do-judiciario",
    "titulo": "Fachin: ameaças a membros do STF afrontam independência do Judiciário",
    "resumo": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, repudiou nesta quarta-feira (23) planos de ações violentas contra autoridades e prédios públicos revelados a menos de um mês da posse presidencial, em 5 de janeiro. O...",
@@ -193,26 +566,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "lula-assina-indulto-de-natal-mas-exclui-integrantes-de-faccao-e-crimes-contra-a-democracia",
-   "titulo": "Lula assina indulto de Natal, mas exclui integrantes de facção e crimes contra a democracia",
-   "resumo": "O presidente Luiz Inácio Lula da Silva assinou o decreto de indulto natalino de 2026. O ato, publicado no Diário Oficial da União (DOU) desta quarta-feira (23), concede perdão ou redução de pena para quem se enquadra em critérios...",
-   "corpo_html": "O presidente Luiz Inácio Lula da Silva assinou o decreto de indulto natalino de 2026. O ato, publicado no Diário Oficial da União (DOU) desta quarta-feira (23), concede perdão ou redução de pena para quem se enquadra em critérios específicos. Este ano, a medida não será aplicada a quem cumpre pena por crimes hediondos, enquadrados […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/23/lula-assina-indulto-de-natal-mas-exclui-integrantes-de-faccao-e-crimes-contra-a-democracia/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Luciano Nascimento",
-   "data_iso": "2026-12-23T23:20:25+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/23/lula-assina-indulto-de-natal-mas-exclui-integrantes-de-faccao-e-crimes-contra-a-democracia/",
-   "tags": [
-    "BdF",
-    "abuso de autoridade",
-    "análise individual do juiz",
-    "avós responsáveis por netos",
-    "Código Penal Militar",
-    "condenados com 15 anos de prisão"
-   ]
-  },
-  {
    "id": "dolar-cai-para-r-564-apos-confirmacao-de-equipe-economica",
    "titulo": "Dólar cai para R$ 5,64 após confirmação de equipe econômica",
    "resumo": "O dólar fechou em leve baixa frente ao real nesta quarta-feira (23), e a bolsa encerrou o último pregão antes do Natal em alta. A confirmação dos nomes que integrarão a equipe econômica do futuro ministro da Fazenda, Luiz Carlos Trabuco,...",
@@ -228,26 +581,6 @@ window.GM_DADOS = {
     "Mercado Financeiro",
     "Câmbio",
     "Ibovespa"
-   ]
-  },
-  {
-   "id": "ex-ministro-de-bolsonaro-paulo-guedes-e-indiciado-pela-pf-por-piramide-financeira-com-crip",
-   "titulo": "Ex-ministro de Bolsonaro, Paulo Guedes é indiciado pela PF por pirâmide financeira com criptomoedas",
-   "resumo": "A Polícia Federal (PF) no Paraná indiciou, nesta quarta-feira (23), o ex-ministro da Economia Paulo Guedes e outras 14 pessoas por crimes contra o sistema financeiro envolvendo criptomoedas. O ex-ministro de Jair Bolsonaro foi alvo da...",
-   "corpo_html": "A Polícia Federal (PF) no Paraná indiciou, nesta quarta-feira (23), o ex-ministro da Economia Paulo Guedes e outras 14 pessoas por crimes contra o sistema financeiro envolvendo criptomoedas. O ex-ministro de Jair Bolsonaro foi alvo da Operação Iznop, de 1º de dezembro, que investiga a OnilX, empresa suspeita de captar irregularmente recursos de investidores por […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/23/ex-ministro-de-bolsonaro-paulo-guedes-e-indiciado-pela-pf-por-piramide-financeira-com-criptomoedas/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-23T23:01:18+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/23/ex-ministro-de-bolsonaro-paulo-guedes-e-indiciado-pela-pf-por-piramide-financeira-com-criptomoedas/",
-   "tags": [
-    "Economia",
-    "8 milhões",
-    "áudios apreendidos",
-    "bolsonaro",
-    "cláusulas de governança",
-    "Comissão de Valores Mobiliários"
    ]
   },
   {
@@ -283,26 +616,6 @@ window.GM_DADOS = {
     "Calor Extremo",
     "prefeitura do Rio",
     "Rio de Janeiro"
-   ]
-  },
-  {
-   "id": "a-semente-de-uma-esperanca-radiante-na-etiopia",
-   "titulo": "A semente de uma esperança radiante na Etiópia",
-   "resumo": "Sob o discurso da unidade nacional, o bloco governante da Etiópia mantém seus privilégios por meio da desapropriação de terras e da mão de obra barata; a tarefa inacabada é unir os direitos nacionais ao poder popular contra a exploração....",
-   "corpo_html": "Sob o discurso da unidade nacional, o bloco governante da Etiópia mantém seus privilégios por meio da desapropriação de terras e da mão de obra barata; a tarefa inacabada é unir os direitos nacionais ao poder popular contra a exploração. Queridas amigas e amigos, Saudações do Instituto Tricontinental de Pesquisa Social. Em novembro de 1969, […]\n<p><a href=\"https://www.brasildefato.com.br/colunista/vijay-prashad/2026/12/23/a-semente-de-uma-esperanca-radiante-na-etiopia/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Vijay Prashad",
-   "data_iso": "2026-12-23T22:34:33+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/colunista/vijay-prashad/2026/12/23/a-semente-de-uma-esperanca-radiante-na-etiopia/",
-   "tags": [
-    "agricultura na Etiópia",
-    "artista Dagim Abebe",
-    "brasil de fato",
-    "colonização na África",
-    "conflito em Tigré",
-    "conflitos étnicos na Etiópia"
    ]
   },
   {
@@ -361,8 +674,8 @@ window.GM_DADOS = {
   {
    "id": "grupo-suspeito-de-planejar-ataques-no-df-mantinha-banco-de-talentos",
    "titulo": "Grupo suspeito de planejar ataques no DF mantinha 'banco de talentos'",
-   "resumo": "Os investigados na Operação Anti Impetum, que a Polícia Civil do Distrito Federal (PCDF) deflagrou nesta quarta-feira (23), mantinham uma espécie de “banco de talentos” informal para catalogar as habilidades de integrantes dos grupos de...",
-   "corpo_html": "<p><strong>Os investigados na Operação Anti Impetum, que a Polícia Civil do Distrito Federal (PCDF) deflagrou nesta quarta-feira (23), mantinham uma espécie de “banco de talentos” informal para catalogar as habilidades de integrantes dos grupos de trocas de mensagens em que planejavam ataques contra autoridades e prédios públicos em Brasília (DF).</strong></p>\n\n<p>“Eles cadastravam o talento de cada um. 'O que você sabe fazer? Você sabe manusear arma de fogo? Sabe fazer coquetel molotov?'”, detalhou o coordenador de Inteligência da PCDF, delegado Maurílio Coelho, durante entrevista coletiva em que apresentou o balanço preliminar da operação.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/suspeito-de-planejar-ataques-em-brasilia-e-preso-com-fuzil-e-explosivo\" target=\"_blank\" rel=\"noopener nofollow\">Suspeito de planejar ataques em Brasília é preso com fuzil e explosivo.</a></li></ul>“Eles pegavam esses talentos e direcionavam para que os demais soubessem a quem procurar [conforme a necessidade]. 'Ah! Preciso aprender mais sobre bombas'. 'Ah! Preciso aprender mais sobre a arma de fogo'”, acrescentou o delegado.</p>\n\n<p><strong>Segundo Coelho, “centenas” de pessoas integravam quatro grupos de troca de mensagens instantâneas que tratavam como real a possibilidade de viajarem à capital federal com o propósito de cometer atos extremistas.</strong></p>\n\n<p>“Isso seria feito por meio da utilização de bombas, explosivos, de ataques. E não só a órgãos públicos, mas também a sistema de transporte, por exemplo, o que impactaria a população do Distrito Federal”, disse Coelho. </p>\n\n<p>Ele explicou que as primeiras informações sobre a ação dos grupos foram levantadas pelo Laboratório de Operações Cibernéticas (CiberLab), do Ministério da Justiça e Segurança Pública (MJSP), e pela Agência Brasileira de Inteligência (Abin).</p>\n\n<p>“Mas a operação foi tocada pela PCDF porque, desde a [deflagração da operação] Rede Interrompida, em agosto deste ano, estabelecemos a teoria de que Brasília é o centro de gravidade para ações extremistas de indivíduos contrários ao Estado Democrático de Direito”, disse o delegado, se <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-08/mj-detalha-operacao-para-desarticular-ataques-brasilia\" target=\"_blank\" rel=\"noopener nofollow\">referindo a uma operação anterior</a>, também contra pessoas que discutiam, em grupos do Telegram, planos para invadir prédios públicos e cometer atentados a bombas durante o período eleitoral.</p>\n\n<p><strong>Segundo Coelho, os alvos da ação policial desta quarta-feira trocavam mensagens há pelo menos três meses. Nos grupos, os investigados pregavam o fim do Estado, o qual consideram uma instituição “falida”.</strong></p>\n\n<blockquote>\n<p>“São indivíduos que, muitas vezes, não têm nenhum partido político, não mencionam um lado ou outro. Eles são simplesmente contra o Estado. Pregam uma anarquia com a população no poder”, acrescentou o delegado.</p>\n</blockquote>\n\n<p>As mensagens que as autoridades policiais interceptaram indicam que, além de atacar prédios públicos e a infraestrutura distrital, os investigados mencionavam, constantemente, o desejo de matar autoridades, especialmente do Poder Judiciário.</p>\n\n<p>“Eles não falavam nomes de pessoas, mas citavam cargos. Por exemplo juízes, políticos e ministros, especialmente ministros do Supremo Tribunal Federal.”</p>\n\nAção\n\n<p><strong>Coordenada pela PCDF, a Operação <em>Anti Impetum</em> contou com o apoio das policias civis de oito estados, além da Polícia Federal, da Agência Brasileira de Inteligência (Abin) e do Ministério da Justiça e Segurança Pública.</strong></p>\n\n<p>Os mandados judiciais contra 15 suspeitos de atuar como líderes da rede interestadual foram cumpridos em oito estados: Goiás, Minas Gerais, Paraná, Pernambuco, Mato Grosso, Rio de Janeiro, Santa Catarina e São Paulo.</p>\n\n<p>Em Diadema, na Grande São Paulo, um homem foi detido em flagrante. Em sua casa, os policiais encontraram um fuzil e artefatos explosivos.</p>\n\n<p>Em Abreu e Lima (PE), os agentes apreenderam uma arma de fogo de fabricação caseira, calibre .22, encontrada na casa de um dos investigados que, nos grupos, compartilhava informações sobre como produzir armamentos.</p>\n\n<p>Também estão entre os alvos da operação um homem que, em outubro deste ano, <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-10/homem-e-preso-ao-tentar-inavadir-sede-do-stf-em-brasilia\" target=\"_blank\" rel=\"noopener nofollow\">pulou a grade de segurança</a> do Supremo Tribunal Federal (STF) fazendo declarações desconexas e de cunho reivindicatório, além de um indivíduo expulso de uma corporação policial ainda durante o curso de formação.</p>\n\n<p>“Nesse momento, não queremos falar muito sobre esse ex-policial por conta de um aspecto da operação que vai ser muito importante para o futuro [das investigações]”, disse o delegado, revelando que, com as provas recolhidas hoje, a PCDF vai aprofundar as investigações.</p>\n\n<p>Celulares e outros dispositivos eletrônicos recolhidos durante as buscas passarão por extração de dados para o aprofundamento do inquérito.</p>\n\nPosse presidencial\n\n<p>Ainda que a operação ocorra a poucos dias da posse presidencial, marcada para 5 de janeiro de 2027, a PCDF informou que, até o momento, não há elementos concretos que confirmem o planejamento de ataque específico na data da cerimônia de posse do presidente eleito.</p>\n\n<p>“Nos elementos que subsidiaram a operação não há indicação clara de que os atos estavam sendo preparados para a data da posse presidencial”, afirmou o diretor do Departamento de Inteligência, Tecnologia e Gestão da Informação da PCDF, Kleber Júnior.</p>\n\n<p>Em nota, o Palácio do Planalto garantiu que as <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/planalto-afirma-que-seguranca-para-a-posse-de-lula-esta-garantida\" target=\"_blank\" rel=\"noopener nofollow\">forças de segurança estão preparadas para assegurar</a> a proteção da população, das autoridades e das delegações nacionais e internacionais que estarão em Brasília nos próximos dias, para a posse do presidente Luiz Inácio Lula da Silva.</p>",
+   "resumo": "Os investigados na Operação Ante Impetum, que a Polícia Civil do Distrito Federal (PCDF) deflagrou nesta quarta-feira (23), mantinham uma espécie de “banco de talentos” informal para catalogar as habilidades de integrantes dos grupos de...",
+   "corpo_html": "<p><strong>Os investigados na Operação Ante Impetum, que a Polícia Civil do Distrito Federal (PCDF) deflagrou nesta quarta-feira (23), mantinham uma espécie de “banco de talentos” informal para catalogar as habilidades de integrantes dos grupos de trocas de mensagens em que planejavam ataques contra autoridades e prédios públicos em Brasília (DF).</strong></p>\n\n<p>“Eles cadastravam o talento de cada um. 'O que você sabe fazer? Você sabe manusear arma de fogo? Sabe fazer coquetel molotov?'”, detalhou o coordenador de Inteligência da PCDF, delegado Maurílio Coelho, durante entrevista coletiva em que apresentou o balanço preliminar da operação.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/suspeito-de-planejar-ataques-em-brasilia-e-preso-com-fuzil-e-explosivo\" target=\"_blank\" rel=\"noopener nofollow\">Suspeito de planejar ataques em Brasília é preso com fuzil e explosivo.</a></li></ul>“Eles pegavam esses talentos e direcionavam para que os demais soubessem a quem procurar [conforme a necessidade]. 'Ah! Preciso aprender mais sobre bombas'. 'Ah! Preciso aprender mais sobre a arma de fogo'”, acrescentou o delegado.</p>\n\n<p><strong>Segundo Coelho, “centenas” de pessoas integravam quatro grupos de troca de mensagens instantâneas que tratavam como real a possibilidade de viajarem à capital federal com o propósito de cometer atos extremistas.</strong></p>\n\n<p>“Isso seria feito por meio da utilização de bombas, explosivos, de ataques. E não só a órgãos públicos, mas também a sistema de transporte, por exemplo, o que impactaria a população do Distrito Federal”, disse Coelho. </p>\n\n<p>Ele explicou que as primeiras informações sobre a ação dos grupos foram levantadas pelo Laboratório de Operações Cibernéticas (CiberLab), do Ministério da Justiça e Segurança Pública (MJSP), e pela Agência Brasileira de Inteligência (Abin).</p>\n\n<p>“Mas a operação foi tocada pela PCDF porque, desde a [deflagração da operação] Rede Interrompida, em agosto deste ano, estabelecemos a teoria de que Brasília é o centro de gravidade para ações extremistas de indivíduos contrários ao Estado Democrático de Direito”, disse o delegado, se <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-08/mj-detalha-operacao-para-desarticular-ataques-brasilia\" target=\"_blank\" rel=\"noopener nofollow\">referindo a uma operação anterior</a>, também contra pessoas que discutiam, em grupos do Telegram, planos para invadir prédios públicos e cometer atentados a bombas durante o período eleitoral.</p>\n\n<p><strong>Segundo Coelho, os alvos da ação policial desta quarta-feira trocavam mensagens há pelo menos três meses. Nos grupos, os investigados pregavam o fim do Estado, o qual consideram uma instituição “falida”.</strong></p>\n\n<blockquote>\n<p>“São indivíduos que, muitas vezes, não têm nenhum partido político, não mencionam um lado ou outro. Eles são simplesmente contra o Estado. Pregam uma anarquia com a população no poder”, acrescentou o delegado.</p>\n</blockquote>\n\n<p>As mensagens que as autoridades policiais interceptaram indicam que, além de atacar prédios públicos e a infraestrutura distrital, os investigados mencionavam, constantemente, o desejo de matar autoridades, especialmente do Poder Judiciário.</p>\n\n<p>“Eles não falavam nomes de pessoas, mas citavam cargos. Por exemplo juízes, políticos e ministros, especialmente ministros do Supremo Tribunal Federal.”</p>\n\nAção\n\n<p><strong>Coordenada pela PCDF, a Operação <em>Ante Impetum</em> contou com o apoio das policias civis de oito estados, além da Polícia Federal, da Agência Brasileira de Inteligência (Abin) e do Ministério da Justiça e Segurança Pública.</strong></p>\n\n<p>Os mandados judiciais contra 15 suspeitos de atuar como líderes da rede interestadual foram cumpridos em oito estados: Goiás, Minas Gerais, Paraná, Pernambuco, Mato Grosso, Rio de Janeiro, Santa Catarina e São Paulo.</p>\n\n<p>Em Diadema, na Grande São Paulo, um homem foi detido em flagrante. Em sua casa, os policiais encontraram um fuzil e artefatos explosivos.</p>\n\n<p>Em Abreu e Lima (PE), os agentes apreenderam uma arma de fogo de fabricação caseira, calibre .22, encontrada na casa de um dos investigados que, nos grupos, compartilhava informações sobre como produzir armamentos.</p>\n\n<p>Também estão entre os alvos da operação um homem que, em outubro deste ano, <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-10/homem-e-preso-ao-tentar-inavadir-sede-do-stf-em-brasilia\" target=\"_blank\" rel=\"noopener nofollow\">pulou a grade de segurança</a> do Supremo Tribunal Federal (STF) fazendo declarações desconexas e de cunho reivindicatório, além de um indivíduo expulso de uma corporação policial ainda durante o curso de formação.</p>\n\n<p>“Nesse momento, não queremos falar muito sobre esse ex-policial por conta de um aspecto da operação que vai ser muito importante para o futuro [das investigações]”, disse o delegado, revelando que, com as provas recolhidas hoje, a PCDF vai aprofundar as investigações.</p>\n\n<p>Celulares e outros dispositivos eletrônicos recolhidos durante as buscas passarão por extração de dados para o aprofundamento do inquérito.</p>\n\nPosse presidencial\n\n<p>Ainda que a operação ocorra a poucos dias da posse presidencial, marcada para 5 de janeiro de 2027, a PCDF informou que, até o momento, não há elementos concretos que confirmem o planejamento de ataque específico na data da cerimônia de posse do presidente eleito.</p>\n\n<p>“Nos elementos que subsidiaram a operação não há indicação clara de que os atos estavam sendo preparados para a data da posse presidencial”, afirmou o diretor do Departamento de Inteligência, Tecnologia e Gestão da Informação da PCDF, Kleber Júnior.</p>\n\n<p>Em nota, o Palácio do Planalto garantiu que as <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/planalto-afirma-que-seguranca-para-a-posse-de-lula-esta-garantida\" target=\"_blank\" rel=\"noopener nofollow\">forças de segurança estão preparadas para assegurar</a> a proteção da população, das autoridades e das delegações nacionais e internacionais que estarão em Brasília nos próximos dias, para a posse do presidente Luiz Inácio Lula da Silva.</p>",
    "imagem": "dados/imagens/grupo-suspeito-de-planejar-ataques-no-df-mantinha-banco-de-talentos.jpg",
    "autor": "Alex Rodrigues – Repórter da Agência Brasil",
    "data_iso": "2026-12-23T17:55:00-03:00",
@@ -372,47 +685,7 @@ window.GM_DADOS = {
    "tags": [
     "polícia civil",
     "Distrito Federal",
-    "Operação Anti Impetu"
-   ]
-  },
-  {
-   "id": "queremos-deitar-sem-medo-de-despejo-comunidade-irma-dorothy-marcha-por-reforma-agraria-no-",
-   "titulo": "‘Queremos deitar sem medo de despejo’: comunidade Irmã Dorothy marcha por reforma agrária no Paraná",
-   "resumo": "Mais de 300 camponesas e camponeses da comunidade Irmã Dorothy e dezenas de outros assentados e acampados do Movimento dos Trabalhadores Rurais Sem Terra (MST) do município de Barbosa Ferraz (PR) e região marcharam por cerca de 2...",
-   "corpo_html": "Mais de 300 camponesas e camponeses da comunidade Irmã Dorothy e dezenas de outros assentados e acampados do Movimento dos Trabalhadores Rurais Sem Terra (MST) do município de Barbosa Ferraz (PR) e região marcharam por cerca de 2 quilômetros na manhã da terça-feira (22) pelo direito à terra e pela reforma agrária. A principal reivindicação […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/23/queremos-deitar-sem-medo-de-despejo-comunidade-irma-dorothy-marcha-por-reforma-agraria-no-parana/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-23T20:53:08+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/23/queremos-deitar-sem-medo-de-despejo-comunidade-irma-dorothy-marcha-por-reforma-agraria-no-parana/",
-   "tags": [
-    "Reforma Agrária",
-    "acampamento irmã dorothy",
-    "agricultura familiar",
-    "agricultura sustentável",
-    "audiência pública",
-    "Barbosa Ferraz"
-   ]
-  },
-  {
-   "id": "edital-destina-r-150-mil-a-pequenos-empreendedores-de-canoas-esteio-e-novo-hamburgo",
-   "titulo": "Edital destina R$ 150 mil a pequenos empreendedores de Canoas, Esteio e Novo Hamburgo",
-   "resumo": "Iniciativa vai selecionar 15 projetos, com repasse de R$ 10 mil para cada proposta; inscrições seguem até 26 de fevereiro de 2027 Fonte",
-   "corpo_html": "Iniciativa vai selecionar 15 projetos, com repasse de R$ 10 mil para cada proposta; inscrições seguem até 26 de fevereiro de 2027\n<p><a href=\"https://www.brasildefato.com.br/2026/12/23/edital-destina-r-150-mil-a-pequenos-empreendedores-de-canoas-esteio-e-novo-hamburgo/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-23T20:48:56+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/23/edital-destina-r-150-mil-a-pequenos-empreendedores-de-canoas-esteio-e-novo-hamburgo/",
-   "tags": [
-    "Geral",
-    "26 de fevereiro de 2027",
-    "ABEFI",
-    "acompanhamento técnico",
-    "apoio a empreendedores",
-    "autonomia financeira"
+    "Operação Ante Impetu"
    ]
   },
   {
@@ -433,26 +706,6 @@ window.GM_DADOS = {
     "redução da pena",
     "8 de janeiro",
     "Golpe de Estado"
-   ]
-  },
-  {
-   "id": "lula-oficializa-mais-dez-nomes-para-2027-com-camilo-santana-benedita-da-silva-e-rui-costa",
-   "titulo": "Lula oficializa mais dez nomes para 2027, com Camilo Santana, Benedita da Silva e Rui Costa",
-   "resumo": "O presidente Luiz Inácio Lula da Silva (PT) oficializou nesta quarta-feira (23) mais dez nomes que integrarão a estrutura do governo federal no próximo mandato. Os indicados somam-se às confirmações feitas anteriormente e assumirão os...",
-   "corpo_html": "O presidente Luiz Inácio Lula da Silva (PT) oficializou nesta quarta-feira (23) mais dez nomes que integrarão a estrutura do governo federal no próximo mandato. Os indicados somam-se às confirmações feitas anteriormente e assumirão os cargos a partir de janeiro de 2027. As nomeações abrangem pastas centrais do núcleo do governo, além de órgãos de […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/23/lula-oficializa-mais-dez-nomes-para-2027-com-camilo-santana-benedita-da-silva-e-rui-costa/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-23T20:28:16+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/23/lula-oficializa-mais-dez-nomes-para-2027-com-camilo-santana-benedita-da-silva-e-rui-costa/",
-   "tags": [
-    "advocacia pública",
-    "benedita da silva",
-    "brasil de fato",
-    "camilo santana",
-    "casa civil",
-    "controle governamental"
    ]
   },
   {
@@ -496,8 +749,8 @@ window.GM_DADOS = {
   {
    "id": "governo-e-justica-reconhecem-erro-na-prisao-de-chineses-na-ditadura",
    "titulo": "Governo e Justiça reconhecem erro na prisão de chineses na ditadura",
-   "resumo": "Apenas três dias depois do Brasil mergulhar nas trevas que durariam mais de 20 anos, nove cidadãos chineses sentiram a mão pesada da ditadura militar instaurada no país. Eram comerciantes, jornalistas e economistas, todos vivendo...",
-   "corpo_html": "<p>Apenas três dias depois do Brasil mergulhar nas trevas que durariam mais de 20 anos, nove cidadãos chineses sentiram a mão pesada da ditadura militar instaurada no país. Eram comerciantes, jornalistas e economistas, todos vivendo regularmente no Brasil. Mas isso não impediu o governo recém imposto de prendê-los e julgá-los sem respeitar o processo legal.</p>\n\n<p><strong>Wang Weizhen, Ju Qingdong, Hou Fazeng, Wang Zhi, Su Ziping, Zhang Baosheng, Wang Yaoting, Ma Yaozeng e Song Guibao foram arrancados das próprias casas no Rio de Janeiro, sem ordem judicial, em abril de 1964.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/funai-vai-usar-tecnologia-para-comprovar-presenca-ancestral-indigena\" target=\"_blank\" rel=\"noopener nofollow\">Funai vai usar tecnologia para comprovar presença ancestral indígena.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/crimes-contra-mulheres-tem-aumento-no-estado-de-sao-paulo\" target=\"_blank\" rel=\"noopener nofollow\">Crimes contra mulheres tem aumento no estado de São Paulo.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/natal-no-rj-plantao-judiciario-atendera-mulheres-vitimas-de-violencia\" target=\"_blank\" rel=\"noopener nofollow\">Natal no RJ: Plantão Judiciário atenderá mulheres vítimas de violência.</a></li></ul>Foram acusados de espionagem e “atividades subversivas”. Em janeiro de 1965, foram condenados a dez anos de reclusão. Meses depois, em abril, foram expulsos do Brasil antes mesmo do julgamento do recurso apresentado pela defesa. </p>\n\n<p><strong>E agora, 62 anos depois da prisão, a Justiça Militar e o Ministério da Justiça pedem desculpas aos nove chineses. Coube à presidente do Superior Tribunal Militar, a ministra Maria Elisabeth, formalizar o reconhecimento de um erro histórico.</strong></p>\n\n<blockquote>\n<p>“Reconheço, sem rodeios, que o Poder Judiciário Federal Castrense falhou. Falhou com o devido processo legal, falhou com a República Popular da China e falhou, sobretudo, com os cidadãos chineses e suas respectivas famílias. Não lhes garantiu um julgamento imparcial e uma resposta judicial em tempo razoável”, disse Maria Elisabeth.</p>\n</blockquote>\n\n<p>“’Inocentes não se indultam nem se expulsam; absolvem-se e respeitam-se.’ Sobral Pinto escreveu essa frase em fevereiro de 1965, quando pediu ao então Presidente da República Humberto de Alencar Castelo Branco que não expulsasse do país os nove cidadãos chineses antes do trânsito em julgado da decisão. Não foi ouvido. Tampouco, a Justiça Militar da União proferiu a palavra devida. Eu a profiro agora”, acrescentou.</p>\n\n<p><strong>Quingdong era jornalista da Agência de Notícias Xinhua e tinha sido convidado pelo governo para estar no Brasil junto com os demais comerciantes chineses. Mesmo depois do que passou, tentou visitar o Brasil com a família em 1997, mas teve o visto recusado.</strong></p>\n\n<p><strong>Foi apenas em agosto de 2024 que o Estado Brasileiro concedeu anistia política aos nove chineses. </strong>Em outubro deste ano, o Superior Tribunal Militar (STM) extinguiu a punibilidade de todos eles e determinou o arquivamento definitivo da ação penal. O processo ficou pendente por mais de 60 anos.</p>\n\n<p>Detalhes da prisão e do processo contra os nove chineses foram fartamente relatados no livro <em>Vaso dos Nove Chineses</em>, dos jornalistas Ciça Guedes e Murilo Fiúza.</p>\n\nSolenidade\n\n<p>Participaram da solenidade no STM, na última terça-feira (22), o embaixador da China no Brasil, Zhu Qingqiao, acompanhado do Adido de defesa Wang Zheng, do Conselheiro Liu Tao, do Adido adjunto Li Chão e do Secretário Dai Tianyu; a secretária nacional de Justiça do Ministério da Justiça e Segurança Pública, Maria Rosa Guimarães Loula; a ministra dos Direitos Humanos e Cidadania, Janine Melo; o presidente do Instituto João Goulart, João Vicente Goulart, além de advogados e representantes do sistema de Justiça.</p>\n\n<p>O embaixador chinês Zhu Qingqiao agradeceu o ato de reparação da Justiça. Para ele, o episódio deixou “uma sombra” nas relações entre os dois países.</p>\n\n<blockquote>\n<p>“A medida do governo brasileiro para esclarecer essa situação, reconhecer o erro político, é a afirmação da justiça e da verdade, que o governo chinês tem muito apreço”.</p>\n</blockquote>\n\n<p>A ministra dos Direitos Humanos e Cidadania, Janine Melo, agradeceu à Justiça Militar pela atitude. “A reparação da Justiça sobre esse caso complementa ações anteriores do governo neste sentido, e agradeço a ministra Maria Elizabeth por esse ato”.</p>\n\n<p><em>*Com informações do Superior Tribunal Militar</em></p>",
+   "resumo": "Apenas três dias depois de o Brasil mergulhar nas trevas que durariam mais de 20 anos, nove cidadãos chineses sentiram a mão pesada da ditadura militar instaurada no país. Eram comerciantes, jornalistas e economistas, todos vivendo...",
+   "corpo_html": "<p>Apenas três dias depois de o Brasil mergulhar nas trevas que durariam mais de 20 anos, nove cidadãos chineses sentiram a mão pesada da ditadura militar instaurada no país. Eram comerciantes, jornalistas e economistas, todos vivendo regularmente no Brasil. Mas isso não impediu o governo recém imposto de prendê-los e julgá-los sem respeitar o processo legal.</p>\n\n<p><strong>Wang Weizhen, Ju Qingdong, Hou Fazeng, Wang Zhi, Su Ziping, Zhang Baosheng, Wang Yaoting, Ma Yaozeng e Song Guibao foram arrancados das próprias casas no Rio de Janeiro, sem ordem judicial, em abril de 1964.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/funai-vai-usar-tecnologia-para-comprovar-presenca-ancestral-indigena\" target=\"_blank\" rel=\"noopener nofollow\">Funai vai usar tecnologia para comprovar presença ancestral indígena.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/crimes-contra-mulheres-tem-aumento-no-estado-de-sao-paulo\" target=\"_blank\" rel=\"noopener nofollow\">Crimes contra mulheres tem aumento no estado de São Paulo.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/natal-no-rj-plantao-judiciario-atendera-mulheres-vitimas-de-violencia\" target=\"_blank\" rel=\"noopener nofollow\">Natal no RJ: Plantão Judiciário atenderá mulheres vítimas de violência.</a></li></ul>Foram acusados de espionagem e “atividades subversivas”. Em janeiro de 1965, foram condenados a dez anos de reclusão. Meses depois, em abril, foram expulsos do Brasil antes mesmo do julgamento do recurso apresentado pela defesa. </p>\n\n<p><strong>E agora, 62 anos depois da prisão, a Justiça Militar e o Ministério da Justiça pedem desculpas aos nove chineses. Coube à presidente do Superior Tribunal Militar, a ministra Maria Elisabeth, formalizar o reconhecimento de um erro histórico.</strong></p>\n\n<blockquote>\n<p>“Reconheço, sem rodeios, que o Poder Judiciário Federal Castrense falhou. Falhou com o devido processo legal, falhou com a República Popular da China e falhou, sobretudo, com os cidadãos chineses e suas respectivas famílias. Não lhes garantiu um julgamento imparcial e uma resposta judicial em tempo razoável”, disse Maria Elisabeth.</p>\n</blockquote>\n\n<p>“’Inocentes não se indultam nem se expulsam; absolvem-se e respeitam-se.’ Sobral Pinto escreveu essa frase em fevereiro de 1965, quando pediu ao então Presidente da República Humberto de Alencar Castelo Branco que não expulsasse do país os nove cidadãos chineses antes do trânsito em julgado da decisão. Não foi ouvido. Tampouco, a Justiça Militar da União proferiu a palavra devida. Eu a profiro agora”, acrescentou.</p>\n\n<p><strong>Quingdong era jornalista da Agência de Notícias Xinhua e tinha sido convidado pelo governo para estar no Brasil junto com os demais comerciantes chineses. Mesmo depois do que passou, tentou visitar o Brasil com a família em 1997, mas teve o visto recusado.</strong></p>\n\n<p><strong>Foi apenas em agosto de 2024 que o Estado Brasileiro concedeu anistia política aos nove chineses. </strong>Em outubro deste ano, o Superior Tribunal Militar (STM) extinguiu a punibilidade de todos eles e determinou o arquivamento definitivo da ação penal. O processo ficou pendente por mais de 60 anos.</p>\n\n<p>Detalhes da prisão e do processo contra os nove chineses foram fartamente relatados no livro <em>O Caso dos Nove Chineses</em>, dos jornalistas Ciça Guedes e Murilo Fiúza.</p>\n\nSolenidade\n\n<p>Participaram da solenidade no STM, na última terça-feira (22), o embaixador da China no Brasil, Zhu Qingqiao, acompanhado do Adido de defesa Wang Zheng, do Conselheiro Liu Tao, do Adido adjunto Li Chão e do Secretário Dai Tianyu; a secretária nacional de Justiça do Ministério da Justiça e Segurança Pública, Maria Rosa Guimarães Loula; a ministra dos Direitos Humanos e Cidadania, Janine Melo; o presidente do Instituto João Goulart, João Vicente Goulart, além de advogados e representantes do sistema de Justiça.</p>\n\n<p>O embaixador chinês Zhu Qingqiao agradeceu o ato de reparação da Justiça. Para ele, o episódio deixou “uma sombra” nas relações entre os dois países.</p>\n\n<blockquote>\n<p>“A medida do governo brasileiro para esclarecer essa situação, reconhecer o erro político, é a afirmação da justiça e da verdade, que o governo chinês tem muito apreço”.</p>\n</blockquote>\n\n<p>A ministra dos Direitos Humanos e Cidadania, Janine Melo, agradeceu à Justiça Militar pela atitude. “A reparação da Justiça sobre esse caso complementa ações anteriores do governo neste sentido, e agradeço a ministra Maria Elizabeth por esse ato”.</p>\n\n<p><em>*Com informações do Superior Tribunal Militar</em></p>",
    "imagem": "dados/imagens/governo-e-justica-reconhecem-erro-na-prisao-de-chineses-na-ditadura.jpg",
    "autor": "Marcelo Brandão – Repórter da Agência Brasil*",
    "data_iso": "2026-12-23T16:50:00-03:00",
@@ -508,66 +761,6 @@ window.GM_DADOS = {
     "Ditadura Militar",
     "STM",
     "China"
-   ]
-  },
-  {
-   "id": "rama-completa-15-anos-e-fortalece-a-agroecologia-com-certificacao-participativa-na-regiao-",
-   "titulo": "Rama completa 15 anos e fortalece a agroecologia com certificação participativa na região Metropolitana de Porto Alegre",
-   "resumo": "Associação reúne 70 integrantes em quatro municípios e aposta na organização coletiva para fortalecer a produção orgânica e a agricultura familiar Fonte",
-   "corpo_html": "Associação reúne 70 integrantes em quatro municípios e aposta na organização coletiva para fortalecer a produção orgânica e a agricultura familiar\n<p><a href=\"https://www.brasildefato.com.br/2026/12/23/rama-completa-15-anos-e-fortalece-a-agroecologia-com-certificacao-participativa-na-regiao-metropolitana-de-porto-alegre/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-23T19:47:14+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/23/rama-completa-15-anos-e-fortalece-a-agroecologia-com-certificacao-participativa-na-regiao-metropolitana-de-porto-alegre/",
-   "tags": [
-    "Agroecologia",
-    "agricultores familiares",
-    "agricultura alternativa",
-    "agricultura colaborativa",
-    "agricultura comunitária",
-    "agricultura familiar"
-   ]
-  },
-  {
-   "id": "marina-silva-e-importante-para-consolidacao-do-brasil-como-lideranca-climatica-diz-coorden",
-   "titulo": "‘Marina Silva é importante para consolidação do Brasil como liderança climática’, diz coordenador do Observatório do Clima",
-   "resumo": "Os resultados positivos na diminuição do desmatamento na Amazônia e no Cerrado, as diversas ações com foco na mitigação das mudanças climáticas e, principalmente, o papel de protagonismo do Brasil nas discussões ambientais internacionais...",
-   "corpo_html": "Os resultados positivos na diminuição do desmatamento na Amazônia e no Cerrado, as diversas ações com foco na mitigação das mudanças climáticas e, principalmente, o papel de protagonismo do Brasil nas discussões ambientais internacionais nos últimos anos são as razões para que o nome da deputada federal Marina Silva (Rede-SP) volte para o Ministério do […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/23/marina-silva-e-importante-para-consolidacao-do-brasil-como-lideranca-climatica-diz-coordenador-do-observatorio-do-clima/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Ana Rosa Carrara",
-   "data_iso": "2026-12-23T19:36:38+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/23/marina-silva-e-importante-para-consolidacao-do-brasil-como-lideranca-climatica-diz-coordenador-do-observatorio-do-clima/",
-   "tags": [
-    "Rádio Brasil de Fato",
-    "1%",
-    "5 graus Celsius",
-    "adaptação climática",
-    "amazônia",
-    "ambientalismo no Brasil"
-   ]
-  },
-  {
-   "id": "chico-alencar-critica-religiao-gaiola-e-rebate-uso-da-fe-por-poder-e-dinheiro-ao-lancar-no",
-   "titulo": "Chico Alencar critica ‘religião gaiola’ e rebate uso da fé por poder e dinheiro ao lançar novo livro",
-   "resumo": "O deputado federal Chico Alencar (Psol-RJ) celebra a publicação de seu livro “Esperançário: breves reflexões para uma espiritualidade do nosso tempo” (Ação Editora). Com lançamento no último mês em eventos em Brasília, Rio de Janeiro e São...",
-   "corpo_html": "O deputado federal Chico Alencar (Psol-RJ) celebra a publicação de seu livro “Esperançário: breves reflexões para uma espiritualidade do nosso tempo” (Ação Editora). Com lançamento no último mês em eventos em Brasília, Rio de Janeiro e São Paulo, o volume compila reflexões sobre política e espiritualidade escritas durante a pandemia da covid-19. Em entrevista ao […]\n<p><a href=\"https://www.brasildefato.com.br/podcast/bem-viver/2026/12/23/chico-alencar-critica-religiao-gaiola-e-rebate-uso-da-fe-por-poder-e-dinheiro-ao-lancar-novo-livro/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Conversa Bem Viver",
-   "data_iso": "2026-12-23T19:34:17+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/podcast/bem-viver/2026/12/23/chico-alencar-critica-religiao-gaiola-e-rebate-uso-da-fe-por-poder-e-dinheiro-ao-lancar-novo-livro/",
-   "tags": [
-    "ação editora",
-    "betinho",
-    "chico alencar",
-    "compartilhamento espiritual",
-    "comunidade religiosa",
-    "crítica ao dinheiro na religião"
    ]
   },
   {
@@ -756,7 +949,7 @@ window.GM_DADOS = {
    "id": "suspeito-de-planejar-ataques-em-brasilia-e-preso-com-fuzil-e-explosivo",
    "titulo": "Suspeito de planejar ataques em Brasília é preso com fuzil e explosivo",
    "resumo": "Um integrante do grupo investigado por planejar ataques violentos contra autoridades e prédios públicos em Brasília (DF) foi detido em flagrante, em Diadema, na Grande São Paulo, nesta quarta-feira (23). Segundo a Polícia Civil do Distrito...",
-   "corpo_html": "<p><strong>Um integrante do grupo investigado por planejar ataques violentos contra autoridades e prédios públicos em Brasília (DF) foi detido em flagrante, em Diadema, na Grande São Paulo, nesta quarta-feira (23).</strong></p>\n\n<p>Segundo a Polícia Civil do Distrito Federal (PCDF), com o homem - cujo nome não foi divulgado - foram encontrados um fuzil e artefatos explosivos que poderiam ser empregados em eventual atentado político no dia da posse presidencial.</p>\n\n<blockquote>\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/operacao-busca-15-suspeitos-de-planejar-ataques-em-brasilia\" target=\"_blank\" rel=\"noopener nofollow\">Operação busca 15 suspeitos de planejar ataques em Brasília.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/planalto-afirma-que-seguranca-para-a-posse-de-lula-esta-garantida\" target=\"_blank\" rel=\"noopener nofollow\">Planalto afirma que segurança para a posse de Lula está garantida.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-rodoviaria-federal-inicia-operacao-natal-nesta-quinta-feira\" target=\"_blank\" rel=\"noopener nofollow\">Polícia Rodoviária Federal inicia Operação Natal nesta quinta-feira.</a></li></ul>“Eram explosivos com potencial danoso gigantesco”, afirmou o coordenador de Inteligência da Polícia Civil, Maurílio Coelho.</p>\n</blockquote>\n\n<p>De acordo com o delegado, o material recolhido ainda vai ser periciado, mas análise preliminar já indicou que um dos artefatos apreendidos, montado com pregos e parafusos, podia causar estragos e ferir pessoas em um raio de ao menos 5 metros.</p>\n\n<p><strong>Os grupos de troca de mensagens se organizavam de forma sofisticada, com intenção de cometer atos extremistas no Distrito Federal. O homem detido se apresentava como instrutor de tiro, embora não seja cadastrado na Polícia Federal (PF), informou o delegado.</strong></p>\n\n<p>A Justiça Federal autorizou buscas e apreensões em endereços ligados a mais14 indivíduos, apontados como lideranças de grupos investigados na <strong>Operação Anti Impetum</strong>. Um dos alvos da primeira fase da operação foi expulso da corporação policial ainda no curso de formação.</p>\n\n<p>“Neste momento, não queremos falar muito sobre o ex-policial, por conta de um aspecto que vai ser muito importante para o futuro das investigações”, disse o delegado. Com as provas recolhidas hoje, a polícia vai aprofundar a apuração sobre os grupos que reuniam “centenas de pessoas\", incluindo um <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-10/homem-e-preso-ao-tentar-inavadir-sede-do-stf-em-brasilia\" target=\"_blank\" rel=\"noopener nofollow\">homem detido em outubro deste ano</a> ao tentar pular a grade do Supremo Tribunal Federal (STF).</p>\n\n<p>“Não dá para todos serem alvo da investigação inicial, porque alguns são espectadores. Há organizadores nos grupos de mensagem, administradores e os que compartilham dados concretos ali”, explicou Coelho.</p>\n\n<p><strong>As diligências foram cumpridas em oito estados: SP, GO, MG, PR, PE, MT, RJ e SC. Embora nenhum dos investigados seja morador do Distrito Federal - onde não foram cumpridos mandados judiciais - a coordenação coube à PCDF, porque eles planejavam atentados na capital federal.</strong></p>\n\n<p>A operação contou com o apoio das policias civis dos estados, além da Polícia Federal, da Agência Brasileira de Inteligência (Abin) e do Ministério da Justiça e Segurança Pública.</p>\n\n<p><strong>Os agentes apreenderam, em Abreu e Lima (PE), uma arma de fogo de fabricação caseira, calibre 22. Com o investigado também foi encontrado material que serviria para a fabricação de armas artesanais</strong>.</p>\n\n<p><strong>Até a publicação desta reportagem, as autoridades avaliavam se decretavam a prisão em flagrante do homem, o que depende da perícia sobre o potencial lesivo da arma.</strong></p>\n\n<p>Em outro estado, por determinação judicial, a polícia apreende armas com registro regular de colecionador, atirador desportivo e caçador (CAC). Celulares e outros dispositivos eletrônicos  recolhidos vão passar por extração de dados para o aprofundamento do inquérito.</p>\n\nPosse presidencial\n\n<p><strong>Embora a operação ocorra a poucos dias da posse presidencial, marcada para 5 de janeiro de 2027, a polícia informa que até o momento não há elementos concretos que confirmem o planejamento de ataque específico na data da cerimônia de posse do presidente eleito.</strong></p>\n\n<p>“Nos elementos que subsidiaram a operação não há indicação clara de que os atos estavam sendo preparados para a data da posse presidencial”, afirmou o diretor do Departamento de Inteligência, Tecnologia e Gestão da Informação da PCDF, Kleber Júnior.</p>\n\n<p><strong>Inicialmente, os investigados vão responder por associação criminosa, porte de explosivo (no caso do preso em São Paulo) e, em alguns casos, por racismo. O processo tramita na Justiça Federal, após o Tribunal de Justiça do Distrito Federal declinar da competência.</strong></p>",
+   "corpo_html": "<p><strong>Um integrante do grupo investigado por planejar ataques violentos contra autoridades e prédios públicos em Brasília (DF) foi detido em flagrante, em Diadema, na Grande São Paulo, nesta quarta-feira (23).</strong></p>\n\n<p>Segundo a Polícia Civil do Distrito Federal (PCDF), com o homem - cujo nome não foi divulgado - foram encontrados um fuzil e artefatos explosivos que poderiam ser empregados em eventual atentado político no dia da posse presidencial.</p>\n\n<blockquote>\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/operacao-busca-15-suspeitos-de-planejar-ataques-em-brasilia\" target=\"_blank\" rel=\"noopener nofollow\">Operação busca 15 suspeitos de planejar ataques em Brasília.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/planalto-afirma-que-seguranca-para-a-posse-de-lula-esta-garantida\" target=\"_blank\" rel=\"noopener nofollow\">Planalto afirma que segurança para a posse de Lula está garantida.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-rodoviaria-federal-inicia-operacao-natal-nesta-quinta-feira\" target=\"_blank\" rel=\"noopener nofollow\">Polícia Rodoviária Federal inicia Operação Natal nesta quinta-feira.</a></li></ul>“Eram explosivos com potencial danoso gigantesco”, afirmou o coordenador de Inteligência da Polícia Civil, Maurílio Coelho.</p>\n</blockquote>\n\n<p>De acordo com o delegado, o material recolhido ainda vai ser periciado, mas análise preliminar já indicou que um dos artefatos apreendidos, montado com pregos e parafusos, podia causar estragos e ferir pessoas em um raio de ao menos 5 metros.</p>\n\n<p><strong>Os grupos de troca de mensagens se organizavam de forma sofisticada, com intenção de cometer atos extremistas no Distrito Federal. O homem detido se apresentava como instrutor de tiro, embora não seja cadastrado na Polícia Federal (PF), informou o delegado.</strong></p>\n\n<p>A Justiça Federal autorizou buscas e apreensões em endereços ligados a mais14 indivíduos, apontados como lideranças de grupos investigados na <strong>Operação Ante Impetum</strong>. Um dos alvos da primeira fase da operação foi expulso da corporação policial ainda no curso de formação.</p>\n\n<p>“Neste momento, não queremos falar muito sobre o ex-policial, por conta de um aspecto que vai ser muito importante para o futuro das investigações”, disse o delegado. Com as provas recolhidas hoje, a polícia vai aprofundar a apuração sobre os grupos que reuniam “centenas de pessoas\", incluindo um <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-10/homem-e-preso-ao-tentar-inavadir-sede-do-stf-em-brasilia\" target=\"_blank\" rel=\"noopener nofollow\">homem detido em outubro deste ano</a> ao tentar pular a grade do Supremo Tribunal Federal (STF).</p>\n\n<p>“Não dá para todos serem alvo da investigação inicial, porque alguns são espectadores. Há organizadores nos grupos de mensagem, administradores e os que compartilham dados concretos ali”, explicou Coelho.</p>\n\n<p><strong>As diligências foram cumpridas em oito estados: SP, GO, MG, PR, PE, MT, RJ e SC. Embora nenhum dos investigados seja morador do Distrito Federal - onde não foram cumpridos mandados judiciais - a coordenação coube à PCDF, porque eles planejavam atentados na capital federal.</strong></p>\n\n<p>A operação contou com o apoio das policias civis dos estados, além da Polícia Federal, da Agência Brasileira de Inteligência (Abin) e do Ministério da Justiça e Segurança Pública.</p>\n\n<p><strong>Os agentes apreenderam, em Abreu e Lima (PE), uma arma de fogo de fabricação caseira, calibre 22. Com o investigado também foi encontrado material que serviria para a fabricação de armas artesanais</strong>.</p>\n\n<p><strong>Até a publicação desta reportagem, as autoridades avaliavam se decretavam a prisão em flagrante do homem, o que depende da perícia sobre o potencial lesivo da arma.</strong></p>\n\n<p>Em outro estado, por determinação judicial, a polícia apreende armas com registro regular de colecionador, atirador desportivo e caçador (CAC). Celulares e outros dispositivos eletrônicos  recolhidos vão passar por extração de dados para o aprofundamento do inquérito.</p>\n\nPosse presidencial\n\n<p><strong>Embora a operação ocorra a poucos dias da posse presidencial, marcada para 5 de janeiro de 2027, a polícia informa que até o momento não há elementos concretos que confirmem o planejamento de ataque específico na data da cerimônia de posse do presidente eleito.</strong></p>\n\n<p>“Nos elementos que subsidiaram a operação não há indicação clara de que os atos estavam sendo preparados para a data da posse presidencial”, afirmou o diretor do Departamento de Inteligência, Tecnologia e Gestão da Informação da PCDF, Kleber Júnior.</p>\n\n<p><strong>Inicialmente, os investigados vão responder por associação criminosa, porte de explosivo (no caso do preso em São Paulo) e, em alguns casos, por racismo. O processo tramita na Justiça Federal, após o Tribunal de Justiça do Distrito Federal declinar da competência.</strong></p>",
    "imagem": "dados/imagens/suspeito-de-planejar-ataques-em-brasilia-e-preso-com-fuzil-e-explosivo.jpg",
    "autor": "Alex Rodrigues - Repórter da Agência Brasil",
    "data_iso": "2026-12-23T15:10:00-03:00",
@@ -764,7 +957,7 @@ window.GM_DADOS = {
    "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/suspeito-de-planejar-ataques-em-brasilia-e-preso-com-fuzil-e-explosivo",
    "tags": [
-    "Operação Anti Impetum",
+    "Operação Ante Impetum",
     "PCDF",
     "Distrito Federal",
     "ataques em Brasília"
@@ -792,7 +985,7 @@ window.GM_DADOS = {
    "id": "planalto-afirma-que-seguranca-para-a-posse-de-lula-esta-garantida",
    "titulo": "Planalto afirma que segurança para a posse de Lula está garantida",
    "resumo": "O Palácio do Planalto afirmou que as forças de segurança estão preparadas para assegurar a proteção da população, das autoridades e das delegações nacionais e internacionais que estarão em Brasília nos próximos dias para a posse do...",
-   "corpo_html": "<p>O Palácio do Planalto afirmou que as forças de segurança estão preparadas para assegurar a proteção da população, das autoridades e das delegações nacionais e internacionais que estarão em Brasília nos próximos dias para a posse do presidente Luiz Inácio Lula da Silva, marcada para o dia 5 de janeiro. A manifestação ocorreu após a deflagração da <a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/operacao-busca-15-suspeitos-de-planejar-ataques-em-brasilia\" target=\"_blank\" rel=\"noopener nofollow\">Operação Anti Impetum, da Polícia Civil do Distrito Federal, contra 15 suspeitos de planejar ataques</a> na capital federal.</p>\n\n<p>Em nota, o governo disse que a operação demonstra a efetividade do trabalho integrado das instituições na identificação antecipada de potenciais ameaças, permitindo a adoção de medidas antes que eventuais ações violentas se concretizem.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/operacao-busca-15-suspeitos-de-planejar-ataques-em-brasilia\" target=\"_blank\" rel=\"noopener nofollow\">Operação busca 15 suspeitos de planejar ataques em Brasília.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mpf-processa-influenciador-e-redes-sociais-por-ataques-ana-elisa\" target=\"_blank\" rel=\"noopener nofollow\">MPF processa influenciador e redes sociais por ataques a Ana Elisa .</a></li></ul>Ainda segundo o governo, o planejamento de segurança da posse presidencial envolve o trabalho permanente e coordenado dos órgãos de inteligência e das forças de segurança, com ações de monitoramento, avaliação de riscos e prevenção.</p>\n\n<p>Nesta quarta-feira (23), foram cumpridos mandados em oito estados: Goiás, Rio de Janeiro, Santa Catarina, Pernambuco, São Paulo, Minas Gerais, Paraná e Mato Grosso.</p>\n\n<p>Os policiais investigam uma rede interestadual articulada por meio de grupos de mensagens e redes sociais, para ações violentas contra instituições públicas situadas em Brasília, em período próximo à posse presidencial. Entre os locais mencionados nas comunicações analisadas estão o Congresso Nacional, o Senado Federal, o Palácio do Planalto, aeroportos e o metrô de Brasília.</p>\n\n<p>Os alvos da operação são suspeitos de participar de uma estrutura que envolve mobilização, administração de grupos, recrutamento, financiamento, logística, treinamento, aquisição de armas e munições, além do planejamento das ações violentas.</p>\n\n<p>A operação contou com o apoio da inteligência da Polícia Federal e das Polícias Civis de Pernambuco, São Paulo, Rio de Janeiro e Goiás, a partir de informações encaminhadas pelo Laboratório de Operações Cibernéticas (CiberLab) do Ministério da Justiça e Segurança Pública (MJSP) e pela Agência Brasileira de Inteligência (Abin).</p>",
+   "corpo_html": "<p>O Palácio do Planalto afirmou que as forças de segurança estão preparadas para assegurar a proteção da população, das autoridades e das delegações nacionais e internacionais que estarão em Brasília nos próximos dias para a posse do presidente Luiz Inácio Lula da Silva, marcada para o dia 5 de janeiro. A manifestação ocorreu após a deflagração da <a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/operacao-busca-15-suspeitos-de-planejar-ataques-em-brasilia\" target=\"_blank\" rel=\"noopener nofollow\">Operação Ante Impetum, da Polícia Civil do Distrito Federal, contra 15 suspeitos de planejar ataques</a> na capital federal.</p>\n\n<p>Em nota, o governo disse que a operação demonstra a efetividade do trabalho integrado das instituições na identificação antecipada de potenciais ameaças, permitindo a adoção de medidas antes que eventuais ações violentas se concretizem.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/operacao-busca-15-suspeitos-de-planejar-ataques-em-brasilia\" target=\"_blank\" rel=\"noopener nofollow\">Operação busca 15 suspeitos de planejar ataques em Brasília.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mpf-processa-influenciador-e-redes-sociais-por-ataques-ana-elisa\" target=\"_blank\" rel=\"noopener nofollow\">MPF processa influenciador e redes sociais por ataques a Ana Elisa .</a></li></ul>Ainda segundo o governo, o planejamento de segurança da posse presidencial envolve o trabalho permanente e coordenado dos órgãos de inteligência e das forças de segurança, com ações de monitoramento, avaliação de riscos e prevenção.</p>\n\n<p>Nesta quarta-feira (23), foram cumpridos mandados em oito estados: Goiás, Rio de Janeiro, Santa Catarina, Pernambuco, São Paulo, Minas Gerais, Paraná e Mato Grosso.</p>\n\n<p>Os policiais investigam uma rede interestadual articulada por meio de grupos de mensagens e redes sociais, para ações violentas contra instituições públicas situadas em Brasília, em período próximo à posse presidencial. Entre os locais mencionados nas comunicações analisadas estão o Congresso Nacional, o Senado Federal, o Palácio do Planalto, aeroportos e o metrô de Brasília.</p>\n\n<p>Os alvos da operação são suspeitos de participar de uma estrutura que envolve mobilização, administração de grupos, recrutamento, financiamento, logística, treinamento, aquisição de armas e munições, além do planejamento das ações violentas.</p>\n\n<p>A operação contou com o apoio da inteligência da Polícia Federal e das Polícias Civis de Pernambuco, São Paulo, Rio de Janeiro e Goiás, a partir de informações encaminhadas pelo Laboratório de Operações Cibernéticas (CiberLab) do Ministério da Justiça e Segurança Pública (MJSP) e pela Agência Brasileira de Inteligência (Abin).</p>",
    "imagem": "dados/imagens/planalto-afirma-que-seguranca-para-a-posse-de-lula-esta-garantida.jpg",
    "autor": "Luciano Nascimento - Repórter da Agência Brasil",
    "data_iso": "2026-12-23T12:56:00-03:00",
@@ -800,11 +993,11 @@ window.GM_DADOS = {
    "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/planalto-afirma-que-seguranca-para-a-posse-de-lula-esta-garantida",
    "tags": [
-    "Operação Anti Impetum",
+    "Operação Ante Impetum",
     "Polícia Civil do DF",
     "posse do Presidente Lula",
-    "suspeitos",
-    "ataques"
+    "Suspeitos",
+    "Ataques"
    ]
   },
   {
@@ -1070,26 +1263,6 @@ window.GM_DADOS = {
    "tags": []
   },
   {
-   "id": "policia-investiga-morte-durante-abordagem-da-guarda-civil-de-sao-paulo",
-   "titulo": "Polícia investiga morte durante abordagem da Guarda Civil de São Paulo",
-   "resumo": "A Polícia Civil de São Paulo investiga a morte de um homem de 38 anos, depois de uma abordagem da Guarda Civil Metropolitana (GCM), na capital paulista, nesta terça-feira (22). Carlos Antonio da Silva passou mal, depois que os agentes...",
-   "corpo_html": "<p>A Polícia Civil de São Paulo investiga a morte de um homem de 38 anos, depois de uma abordagem da Guarda Civil Metropolitana (GCM), na capital paulista, nesta terça-feira (22). Carlos Antonio da Silva passou mal, depois que os agentes municipais usaram spray de pimenta contra ele.</p>\n\n<p><strong>O Distrito Policial de Pinheiros (14ª DP) está tratando o caso como morte suspeita, uma vez que não há, neste momento, como estabelecer uma relação direta entre o uso da substância e o óbito de Carlos Antonio.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-civil-e-gaeco-fazem-operacao-contra-pcc-em-sao-paulo\" target=\"_blank\" rel=\"noopener nofollow\">Polícia Civil e Gaeco fazem operação contra PCC em São Paulo.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/ouvidor-da-policia-cobra-acionamento-automatico-de-cameras-da-pm-de-sp\" target=\"_blank\" rel=\"noopener nofollow\">Ouvidor da Polícia cobra acionamento automático de câmeras da PM de SP.</a></li></ul>De acordo com o boletim de ocorrência, a GCM foi acionada por funcionários do terminal multimodal de Pinheiros, na zona oeste da cidade, para lidar com <strong>Carlos Antonio, que estaria alterado mentalmente e transitando pela área destinada ao trânsito de ônibus.</strong></p>\n\n<p><strong>Depois de os agentes usarem spray de pimenta e algemarem o homem, ele passou mal e chegou a ser socorrido inicialmente por um funcionário do metrô e posteriormente pelo Serviço de Atendimento Móvel de Urgência (Samu), mas acabou morrendo.</strong></p>\n\n<p>A Polícia Civil acionou a perícia, requisitou exames ao Instituto de Criminalística e também submeteu o corpo a necropsia pelo Instituto Médico Legal (IML). Também foram requisitadas imagens captadas pelas câmeras de segurança do terminal para análise.</p>\n\n<p><strong>A Secretaria Municipal de Segurança Urbana informou, em nota, que a Corregedoria Geral da GCM já iniciou diligências para o procedimento administrativo que vai apurar as circunstâncias dos fatos e eventuais responsabilidades funcionais.</strong></p>",
-   "imagem": "dados/imagens/policia-investiga-morte-durante-abordagem-da-guarda-civil-de-sao-paulo.jpg",
-   "autor": "Agência Brasil",
-   "data_iso": "2026-12-23T08:28:00-03:00",
-   "editoria": "Geral",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-investiga-morte-durante-abordagem-da-guarda-civil-de-sao-paulo",
-   "tags": [
-    "Homem",
-    "Morte",
-    "São Paulo",
-    "polícia civil",
-    "investigação",
-    "spray de pimenta"
-   ]
-  },
-  {
    "id": "rui-tavares-as-guerras-culturais-nao-sao-opcionais",
    "titulo": "Rui Tavares: “As guerras culturais não são opcionais”",
    "resumo": "Historiador, escritor, ensaísta e ex-deputado da Assembleia Legislativa de Portugal, Rui Tavares tem uma produção variada, tendo publicado dez livros sobre história e política, como A Ironia do Projeto Europeu, Esquerda e Direita: Guia...",
@@ -1107,25 +1280,6 @@ window.GM_DADOS = {
     "Inteligência Artificial",
     "política",
     "redes sociais"
-   ]
-  },
-  {
-   "id": "casa-de-tres-andares-desaba-na-grande-sao-paulo",
-   "titulo": "Casa de três andares desaba na Grande São Paulo",
-   "resumo": "Uma casa de três andares desabou na madrugada desta quarta-feira (23) no município de Franco da Rocha, na Grande São Paulo, devido a chuvas que atingiram a região. Uma adolescente de 17 anos foi resgatada com vida, até o momento. Ela foi...",
-   "corpo_html": "<p>Uma casa de três andares desabou na madrugada desta quarta-feira (23) no município de Franco da Rocha, na Grande São Paulo, devido a chuvas que atingiram a região. <strong>Uma adolescente de 17 anos foi resgatada com vida, até o momento</strong>. Ela foi socorrida pelo Serviço de Atendimento Móvel de Urgência (Samu) e encaminhada ao Pronto-Socorro Municipal.</p>\n\n<p><strong>Com o apoio de cães farejadores, os bombeiros buscam mais três pessoas que estariam no imóvel no momento do desabamento: os pais da jovem e sua avó</strong>. O edifício fica no bairro Jardim Cruzeiro.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/semana-de-natal-tera-grande-volume-de-chuva-no-sul-e-seca-no-nordeste\" target=\"_blank\" rel=\"noopener nofollow\">Semana de Natal terá grande volume de chuva no Sul e seca no Nordeste.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-do-rio-alerta-para-chuva-intensa-na-maior-parte-do-estado\" target=\"_blank\" rel=\"noopener nofollow\">Defesa Civil do Rio alerta para chuva intensa na maior parte do estado.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/verao-sob-o-efeito-do-el-nino-tera-calor-excessivo-e-chuvas-extremas\" target=\"_blank\" rel=\"noopener nofollow\">Verão sob efeito do El Niño terá calor excessivo e chuvas extremas.</a></li></ul><strong>Nessa terça-feira (22), as chuvas geraram impactos na capital paulista e na região metropolitana</strong>. De acordo com o Corpo de Bombeiros, foram atendidos pelo menos sete chamados para desabamentos e/ou deslizamentos. Também foram registradas oito ocorrências de alagamentos e enchentes.</p>",
-   "imagem": "dados/imagens/casa-de-tres-andares-desaba-na-grande-sao-paulo.jpg",
-   "autor": "Vitor Abdala - Repórter da Agência Brasil",
-   "data_iso": "2026-12-23T07:45:00-03:00",
-   "editoria": "Geral",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/casa-de-tres-andares-desaba-na-grande-sao-paulo",
-   "tags": [
-    "chuva",
-    "São Paulo",
-    "casa",
-    "desabamento",
-    "desaparecidos"
    ]
   },
   {
@@ -1217,24 +1371,6 @@ window.GM_DADOS = {
     "Rio de Janeiro",
     "Defesa Civil",
     "El Niño"
-   ]
-  },
-  {
-   "id": "bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix",
-   "titulo": "BC comunica exposição de dados de 471 mil chaves Pix",
-   "resumo": "Um total de 471.843 chaves Pix de clientes da Neon Pagamentos S.A. tiveram dados expostos, informou nesta terça-feira (22) o Banco Central (BC). Esse foi o sétimo incidente com o Pix em 2026 e o 27º desde o lançamento do sistema...",
-   "corpo_html": "<p><strong>Um total de 471.843 chaves Pix de clientes da Neon Pagamentos S.A. tiveram dados expostos, informou nesta terça-feira (22) o Banco Central (BC).</strong> Esse foi o sétimo incidente com o Pix em 2026 e o 27º desde o lançamento do sistema instantâneo de pagamentos, em novembro de 2020.</p>\n\n<p>Segundo o BC, a exposição ocorreu de 1º de agosto a 27 de novembro e abrangeu as seguintes informações:</p>\n\n<ul>\n\t<li>nome do usuário;</li>\n\t<li>CPF;</li>\n\t<li>instituição de relacionamento;</li>\n\t<li>número da agência; </li>\n\t<li>número e tipo da conta;</li>\n\t<li>estatísticas de fraude do usuário;</li>\n\t<li>chave Pix.</li>\n</ul>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/celina-envia-camara-projeto-para-executar-reestruturacao-do-brb\" target=\"_blank\" rel=\"noopener nofollow\">Celina envia à Câmara projeto para executar reestruturação do BRB.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/bancos-terao-horarios-especiais-de-funcionamento-no-fim-do-ano\" target=\"_blank\" rel=\"noopener nofollow\">Bancos terão horários especiais de funcionamento no fim do ano.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-abre-consulta-lote-da-malha-fina-do-imposto-de-renda\" target=\"_blank\" rel=\"noopener nofollow\">Receita abre consulta a lote da malha fina do Imposto de renda.</a></li></ul><strong>O incidente, apontou o BC, ocorreu por causa de falhas pontuais em sistemas da instituição de pagamento. A exposição ocorreu em dados cadastrais, que não afetam a movimentação de dinheiro. Dados protegidos pelo sigilo bancário, como saldos, senhas e extratos, não foram expostos.</strong></p>\n\n<p>Embora o caso não precisasse ser comunicado por causa do baixo impacto potencial para os clientes, a autarquia esclareceu que decidiu divulgar o incidente em nome do “compromisso com a transparência”.</p>\n\n<p>Todas as pessoas que tiveram informações expostas serão avisadas por meio do aplicativo ou do internet banking da instituição. O Banco Central ressaltou que esses serão os únicos meios de aviso para a exposição das chaves Pix e pediu para os clientes desconsiderarem comunicações como chamadas telefônicas, SMS e avisos por aplicativos de mensagens e por e-mail.</p>\n\nInvestigação\n\n<p><strong>A exposição de dados não significa necessariamente que todas as informações tenham vazado, mas que ficaram visíveis para terceiros durante algum tempo e podem ter sido capturadas. </strong>O BC informou que o caso será investigado e que sanções poderão ser aplicadas. A legislação prevê multa, suspensão ou até exclusão do sistema do Pix, dependendo da gravidade do caso.</p>\n\n<p>Em todos os 27 incidentes com chaves Pix registrados até agora, foram expostas informações cadastrais, sem a exposição de senhas e de saldos bancários. Por determinação da Lei Geral de Proteção de Dados, a autoridade monetária <a href=\"https://www.bcb.gov.br/acessoinformacao/lgpd?modalAberto=registro_de_incidentes_com_dados_pessoais\" target=\"_blank\" rel=\"noopener nofollow\">mantém uma página</a> em que os cidadãos podem acompanhar incidentes relacionados com a chave Pix ou demais dados pessoais em poder do BC.</p>\n\n<p>Com 27 milhões de clientes em novembro, a Neon Pagamentos S.A. atua como banco digital e é classificada pelo BC como instituição de pagamento. A fintech oferece serviços como conta digital, cartões de pagamento, transferências e Pix. </p>\n\nNeon \n\n<p>Em nota, a Neon informou ter identificado um padrão incomum de consultas a dados cadastrais do Pix, mas descartou vazamento e uso de dados por terceiro. Segundo a instituição, a proteção dos dados dos clientes é uma prioridade, com revisão contínua dos protocolos de segurança e de monitoramento.</p>\n\n<p>\"Não identificamos vazamento de dados ou exposição de dados sensíveis ou protegidos por sigilo bancário, como senhas, saldos, extratos ou informações de movimentações financeiras. A instituição está adotando as medidas corretivas necessárias e atua em conformidade com a regulação do Banco Central e da Agência Nacional de Proteção de Dados\", informou a Neon.</p>",
-   "imagem": "dados/imagens/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix.jpg",
-   "autor": "Wellton Máximo - Repórter da Agência Brasil",
-   "data_iso": "2026-12-22T19:49:00-03:00",
-   "editoria": "Economia",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix",
-   "tags": [
-    "PIX",
-    "banco central",
-    "vazamento de dados",
-    "Neon Pagamentos"
    ]
   },
   {
@@ -1336,23 +1472,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "com-349degc-sao-paulo-tem-recorde-de-calor-do-ano-nesta-terca-feira",
-   "titulo": "Com 34,9°C, São Paulo tem recorde de calor do ano nesta terça-feira",
-   "resumo": "A temperatura na cidade de São Paulo chegou a 34,9°C nesta terça-feira (22) e é recorde de calor neste ano de 2026. A marca foi registrada no Mirante de Santana, estação meteorológica do Instituto Nacional de Meteorologia (Inmet), às 15h....",
-   "corpo_html": "<p><strong>A temperatura na cidade de São Paulo chegou a 34,9°C nesta terça-feira (22) e é recorde de calor neste ano de 2026. </strong>A marca foi registrada no Mirante de Santana, estação meteorológica do Instituto Nacional de Meteorologia (Inmet), às 15h.</p>\n\n<p>O índice máximo anterior era de 34,6°C, aferido no dia 10 de janeiro.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/semana-de-natal-tera-grande-volume-de-chuva-no-sul-e-seca-no-nordeste\" target=\"_blank\" rel=\"noopener nofollow\">Semana de Natal terá grande volume de chuva no Sul e seca no Nordeste.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-de-sao-paulo-alerta-para-temporais-em-partes-do-estado\" target=\"_blank\" rel=\"noopener nofollow\">Defesa Civil de São Paulo alerta para temporais em partes do estado.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/lei-da-mata-atlantica-completa-20-anos-com-floresta-em-recuperacao\" target=\"_blank\" rel=\"noopener nofollow\">Lei da Mata Atlântica completa 20 anos com floresta em recuperação.</a></li></ul><strong>O calor foi seguido de chuva forte que atingiu todas as regiões da cidade</strong>.</p>\n\n<p>Com a chuva forte e ventania, segundo a Enel São Paulo, às 16h50 havia 201 mil clientes sem energia, sendo mais de 63 mil na capital paulista e o restante na região metropolitana.</p>\n\n<p>Algumas regiões da cidade, como a zona leste, já registram alagamentos.</p>",
-   "imagem": "dados/imagens/com-349degc-sao-paulo-tem-recorde-de-calor-do-ano-nesta-terca-feira.jpg",
-   "autor": "Agência Brasil",
-   "data_iso": "2026-12-22T17:21:00-03:00",
-   "editoria": "Meio Ambiente",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/com-349degc-sao-paulo-tem-recorde-de-calor-do-ano-nesta-terca-feira",
-   "tags": [
-    "calor",
-    "São Paulo",
-    "meteorologia"
-   ]
-  },
-  {
    "id": "anvisa-proibe-venda-de-incensos-cosmeticos-e-produto-medico",
    "titulo": "Anvisa proíbe venda de incensos, cosméticos e produto médico",
    "resumo": "A Agência Nacional de Vigilância Sanitária (Anvisa) determinou, nesta terça-feira (22), a proibição de produtos como incensos, cosméticos e dispositivo médico. Ausência de regularização e fórmulas diferentes das aprovadas são alguns dos...",
@@ -1410,26 +1529,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "seis-em-cada-dez-roubos-na-capital-paulista-tem-celulares-como-alvo",
-   "titulo": "Seis em cada dez roubos na capital paulista têm celulares como alvo",
-   "resumo": "Um levantamento do Instituto Sou da Paz, com base em dados da Secretaria de Segurança Pública, mostrou que o roubo de celulares representou 60,9% do total de crimes de roubo de rua na cidade de São Paulo, de janeiro a outubro deste ano. A...",
-   "corpo_html": "<p><strong>Um levantamento do Instituto Sou da Paz, com base em dados da Secretaria de Segurança Pública, mostrou que o roubo de celulares representou 60,9% do total de crimes de roubo de rua na cidade de São Paulo, de janeiro a outubro deste ano. </strong></p>\n\n<p>A proporção se manteve estável e é similar às observadas nos dois anos anteriores: 60,4% em 2025 e 60,2% em 2024.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mais-de-500-celulares-sao-recuperados-em-operacao-no-rio\" target=\"_blank\" rel=\"noopener nofollow\">Mais de 500 celulares são recuperados em operação no Rio.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/estado-de-sp-tem-queda-em-roubos-de-celulares-entre-janeiro-e-setembro\" target=\"_blank\" rel=\"noopener nofollow\">Estado de SP tem queda em roubos de celulares entre janeiro e setembro.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-10/governo-cria-programa-nacional-para-bloquear-celulares-em-presidios\" target=\"_blank\" rel=\"noopener nofollow\">Governo cria programa nacional para bloquear celulares em presídios.</a></li></ul>Não estão incluídos nessa estatística, os roubos de veículos, de cargas e a banco. <strong>No caso dos furtos, a proporção é menor: 40,6% do total envolvem a subtração de aparelhos celulares.</strong></p>\n\n<p>A capital paulista registrou 42.622 roubos de celular (65% do total do estado) e 80.289 furtos desses equipamentos (68,3% do total do estado).</p>\n\n<p>De acordo com o Código Penal brasileiro, no furto não há confronto contra a vítima, enquanto no roubo há intimidação ou agressão<!--TgQPHd||||[]-->.</p>\n\nBairros\n\n<p><strong>O bairro de Pinheiros lidera o <em>ranking</em> de área com mais roubos e furtos de celular desde 2024.</strong> Em relação aos furtos, a localidade da zona oeste da cidade, concentra 5% do total da cidade. Em cinco anos, o furto desses aparelhos cresceu 91% no bairro, atingindo 4.147 ocorrências nos dez primeiros meses deste ano.</p>\n\n<p>Cinco bairros concentram um quinto dos furtos de celular na cidade: Pinheiros, Bela Vista, Consolação, Brás e Barra Funda.</p>\n\n<p>Em relação aos roubos, Pinheiros teve 1.289 ocorrências, ou seja, 3% do total da cidade no período. Pouco mais de 10% de todos os roubos desses equipamentos estão concentrados também em cinco bairros: Pinheiros, Capão Redondo, República, Consolação e Santo Amaro.</p>\n\n<p>Segundo o coordenador de projetos do Instituto Sou da Paz, Rafael Rocha, esses crimes têm impacto significativo na sensação de insegurança da população, porque o roubo ou furto do celular não é apenas uma perda material, mas também a exposição ao risco de golpes financeiros e à violação de informações pessoais. </p>\n\n<p>O levantamento do Instituto Sou da Paz mostra que de 2021 a 2023 os celulares ganharam espaço entre os bens visados por criminosos, com os roubos desse tipo de equipamento crescendo 35%, acima da alta de 5% dos roubos em geral.</p>\n\n<p>Com isso, o roubo de celulares, que representavam 51,9% do total desses delitos em 2021, passou a responder 66,6% em 2023. No período de 2024 a 2026, tanto os roubos de celular quanto os roubos em geral apresentaram movimentos semelhantes de queda. </p>",
-   "imagem": "dados/imagens/seis-em-cada-dez-roubos-na-capital-paulista-tem-celulares-como-alvo.jpg",
-   "autor": "Vitor Abdala – Repórter da Agência Brasil",
-   "data_iso": "2026-12-22T14:01:00-03:00",
-   "editoria": "Geral",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/seis-em-cada-dez-roubos-na-capital-paulista-tem-celulares-como-alvo",
-   "tags": [
-    "Roubo",
-    "Furto",
-    "Celular",
-    "São Paulo",
-    "Segurança Pública",
-    "Instituto Sou da Paz"
-   ]
-  },
-  {
    "id": "ministro-defende-frente-ampla-com-lealdade-lula-no-congresso",
    "titulo": "Ministro defende frente ampla com lealdade a Lula no Congresso",
    "resumo": "O ministro das Relações Institucionais, José Guimarães, defendeu nesta terça-feira (22) a manutenção de um governo de frente ampla no próximo mandato do presidente Luiz Inácio Lula da Silva. Ele afirmou que os partidos que irão integrar a...",
@@ -1446,24 +1545,6 @@ window.GM_DADOS = {
     "Frente Ampla",
     "Novo Governo",
     "Lula"
-   ]
-  },
-  {
-   "id": "semana-de-natal-tera-grande-volume-de-chuva-no-sul-e-seca-no-nordeste",
-   "titulo": "Semana de Natal terá grande volume de chuva no Sul e seca no Nordeste",
-   "resumo": "As regiões Sul, Norte e parte do Centro-Oeste e Sudeste terão uma semana de Natal de muita chuva, especialmente o sudeste gaúcho, onde os volumes podem ficar muito acima da média diária até o dia 28 de dezembro, informa o Instituto...",
-   "corpo_html": "<p><strong>As regiões Sul, Norte e parte do Centro-Oeste e Sudeste terão uma semana de Natal de muita chuva, </strong>especialmente o sudeste gaúcho, onde os volumes podem ficar muito acima da média diária até o dia 28 de dezembro, informa o Instituto Nacional de Meteorologia (Inmet).</p>\n\n<p><strong>Já na Região Nordeste e em grande parte do Centro-Oeste do país o calor e poucas chuvas devem prevalecer nos próximos dias, </strong>especialmente no interior do país.</p>\n\nChuvas\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/verao-sob-o-efeito-do-el-nino-tera-calor-excessivo-e-chuvas-extremas\" target=\"_blank\" rel=\"noopener nofollow\">Verão sob efeito do El Niño terá calor excessivo e chuvas extremas.</a></li></ul>No Sul do país, são esperados volumes que podem ultrapassar 200 milímetros (mm) no centro-sul do Rio Grande do Sul, podendo alcançar 300 mm em pontos isolados do sudeste gaúcho.</p>\n\n<p>Também chove com menos intensidade no oeste e centro-sul do Paraná, no litoral e no Meio-Oeste de Santa Catarina.</p>\n\n<p>Na Região Norte as chuvas mais intensas devem se concentrar no Amazonas e no Amapá, especialmente na região de Oiapoque. Também deve chover no Acre, centro-norte de Rondônia e sudeste do Pará, próximo à divisa com o Tocantins.</p>\n\n<p>No Sudeste brasileiro as chuvas devem se concentrar na faixa que abrange o centro-sul do Rio de Janeiro, o litoral e o centro-sul de São Paulo. Chove com menos intensidade no centro-norte de São Paulo, no Triângulo Mineiro, no centro-sul de Minas Gerais e no centro-sul e litoral norte do Espírito Santo.</p>\n\n<p>Na Região Centro-Oeste as chuvas ficarão concentradas no norte e noroeste de Mato Grosso e no noroeste de Goiás. Pode chover de forma isolada no sul e leste de Mato Grosso, em grande parte de Mato Grosso do Sul e na maior parte de Goiás</p>\n\nSeca\n\n<p>Na parte do Centro-Oeste que inclui o Pantanal, a divisa entre Mato Grosso e Mato Grosso do Sul, assim como no leste de Goiás e no Distrito Federal o calor e a seca devem prevalecer, com volumes inexpressivos de chuva durante os próximos dias.</p>\n\n<p>No Nordeste do país, especialmente em grande parte do sertão nordestino e em trechos do agreste, não deve chover.</p>\n\n<p>A seca também deve prevalecer na faixa litorânea, incluindo o centro-norte do Maranhão e um pequeno trecho entre a região Jaguaribana, no Ceará, e o oeste do Rio Grande do Norte, onde só haverá chuva fraca e passageira.</p>\n\n<p>A chuva chegará com um pouco mais de volume apenas no centro-sul do Maranhão no oeste do Piauí e no noroeste da Bahia, próximo à divisa com o Tocantins.   </p>",
-   "imagem": "dados/imagens/semana-de-natal-tera-grande-volume-de-chuva-no-sul-e-seca-no-nordeste.jpg",
-   "autor": "Agência Brasil",
-   "data_iso": "2026-12-22T12:19:00-03:00",
-   "editoria": "Meio Ambiente",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/semana-de-natal-tera-grande-volume-de-chuva-no-sul-e-seca-no-nordeste",
-   "tags": [
-    "meteorologia",
-    "previsão do tempo",
-    "Inmet",
-    "verão"
    ]
   },
   {
@@ -2048,44 +2129,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "presente-de-natal-vencedores-do-jabuti-compartilham-dicas-de-livros",
-   "titulo": "Presente de Natal: vencedores do Jabuti compartilham dicas de livros",
-   "resumo": "Com a chegada das festas de fim de ano, os livros ganham espaço entre as opções de presentes para o Natal e para confraternizações de amigo secreto. Com tantos títulos nas prateleiras e nas livrarias online, é difícil saber por onde...",
-   "corpo_html": "<p>Com a chegada das festas de fim de ano, os livros ganham espaço entre as opções de presentes para o Natal e para confraternizações de amigo secreto. Com tantos títulos nas prateleiras e nas livrarias online, é difícil saber por onde começar e acertar na escolha para cada perfil de leitor.</p>\n\n<p>Para ajudar nessa seleção, a <strong>Agência Brasil </strong>convidou autores brasileiros vencedores do Prêmio Jabuti 2026 para abrir suas estantes e compartilhar suas indicações de leituras.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/mec-livros-libera-retrospectiva-para-usuario-rever-leituras-do-ano\" target=\"_blank\" rel=\"noopener nofollow\">MEC Livros libera retrospectiva para usuário rever leituras do ano.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/encontro-no-rio-debate-futuro-da-literatura-indigena-no-brasil\" target=\"_blank\" rel=\"noopener nofollow\">Encontro no Rio debate futuro da literatura indígena no Brasil.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-10/ruy-castro-vence-premio-principal-do-jabuti-pela-2a-vez-consecutiva\" target=\"_blank\" rel=\"noopener nofollow\">Ruy Castro vence prêmio principal do Jabuti pela 2ª vez consecutiva.</a></li></ul>Se você está à procura de um presente ou quer iniciar uma nova leitura, descubra abaixo os motivos que levaram consagrados autores a sugerir essas obras como preferidas. </p>\n\nRuy Castro\n\n<!-- scald=342120:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=342120 -->\nO escritor Ruy Castro na abertura da exposição Rádio Sociedade: 100 anos de rádio no Brasil, na Casa da Ciência da UFRJ. Foto: <strong>Fernando Frazão/Arquivo Agência Brasil</strong><!--END copyright=342120-->\n\n<p>Ganhador na categoria livro do ano com a obra <em>Trincheira tropical: a Segunda Guerra Mundial no Rio </em>(Companhia das Letras), <a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-10/ruy-castro-vence-premio-principal-do-jabuti-pela-2a-vez-consecutiva\" target=\"_blank\" rel=\"noopener nofollow\">Ruy Castro</a> indica duas biografias: <em>Lacerda - Coração de tempestade Vol. 1</em> (1914-1955), de Mário Magalhães; e <em>Brizola Vol. 1 - Lobisomem contra o império</em>, de Karla Monteiro.</p>\n\n<p>“A vida de Lacerda e Brizola não cabe num livro, precisa de dois. Cada qual foi decisivo na política brasileira em duas épocas diferentes. Admiro Mário e Karla por terem se disposto a enfrentar aquelas feras e estou aqui babando à espera dos segundos volumes”, destacou Ruy Castro.</p>\n\nEliana Alves Cruz\n\n<!-- scald=355761:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=355761 -->\n<!--copyright=355761-->A escritora Eliana Alves Cruz, durante gravação do programa Trilha de Letras, da TV Brasil, na biblioteca da Maison de France. Foto: <strong>Tânia Rêgo/Arquivo Agência Brasil</strong><!--END copyright=355761-->\n\n<p>Autora do premiado <em>Meridiana</em> (Companhia das Letras), a escritora Eliana Alves Cruz, primeira mulher negra a vencer o Prêmio Jabuti na categoria romance literário, indica sua atual leitura: <em>A palavra Mágica</em>, de Isabel Allende.</p>\n\n<p>“Ela é uma autora importante para a América Latina e agora publicou este livro onde mistura memórias e reflexões sobre o próprio ato de escrever. Lembro do impacto que A casa dos espíritos teve para mim quando era jovem e está sendo interessante entender o processo de criação da autora”, contou Eliana que foi apresentadora do programa Trilha de Letras, da <strong>TV Brasil.</strong></p>\n\nAbáz\n\n<!-- scald=483274:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483274 -->\nAbáz Reis (nome literário de Jeferson Reis Santos) é um escritor baiano conhecido pela estreia premiada com o livro de contos Massaranduba. Foto: <strong>abazreis/ Instagram</strong><!--END copyright=483274-->\n\n<p>Vencedor do Prêmio Sesc de Literatura 2025 e da categoria conto no 68º Prêmio Jabuti 2026 com o seu livro de estreia <em>Massaranduba </em>(Editora Senac RJ), o escritor baiano radicado em São Paulo Abáz recomenda <em>Durou um momento, não teve fim</em>, de Gabriela Zambiazi.</p>\n\n<p>“É um livro de estreia que toca em temas difíceis, com uma linguagem sensível e doída. A autora consegue fugir de maniqueísmos rasos e apresenta uma anatomia da violência intergeracional e de gênero com bastante destreza. As personagens são bem amarradas em uma trama coerente e suas trajetórias nos deixam angustiados e sufocados”, relatou Abáz.</p>\n\nHumberto Werneck \n\n<!-- scald=483280:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483280 -->\n<!--copyright=483280-->Jornalista e escritor Humberto Werneck sugere o livro Massaranduba. Foto: - <strong>werneckhumberto/Instagram</strong><!--END copyright=483280-->\n\n<p>O jornalista e escritor Humberto Werneck, vencedor na categoria crônica com <em>Viagem no país da crônica </em>(Tinta-da-China), sugere como opção de presente o livro <em>Massaranduba</em>, de Abáz. </p>\n\n<p>“Um dos lançamentos de ficção brasileira que me encantaram neste ano é <em>Massaranduba</em>, livro de estreia do jovem contista baiano que assina Abáz. Não surpreende que tenha levado o Prêmio Sesc de 2025 e agora o Jabuti. São ótimas histórias, cada qual contada com mão de veterano dos bons”, destacou Humberto.</p>\n\n<blockquote>\n<p>“Na escrita de Abáz nada sobra e nada falta. Cada conto tem vida própria, mas há fios sutis que parecem costurar uns aos outros — e isto acende no leitor a impressão de ter nas mãos mais que um punhado de ótimas histórias.”</p>\n</blockquote>\n\nMariana Lobato Botter\n\n<!-- scald=483163:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483163 -->\n<!--copyright=483163-->Mariana Lobato Botter é diplomata, formada em direito pela USP e ganhadora da categoria estreante do Prêmio Jabuti 2026. Foto: <strong>livro.diverso/ Instagram</strong><!--END copyright=483163-->\n\n<p>Ganhadora do Jabuti na categoria estreante - romance com a obra <em>Pitangas Verdes </em>(Labrador), Mariana Lobato Botter sugere o livro <em>Clubes de leitura: Uma aposta nas pequenas revoluções</em>, de Luciana Gerbovic e Janine Durand.</p>\n\n<p>“Vou indicar um livro que ajuda a gente a encontrar outros livros. É um livro curto que me marcou na minha experiência como formadora de leitores. A proposta é que a mediadora crie condições para a conversa acontecer e dê espaço para que a leitura e as leituras de cada pessoa assumam o protagonismo”, contou Mariana.</p>\n\n<blockquote>\n<p>“Estamos vivendo um renascimento, muito necessário, da leitura no Brasil, e acredito que muito disso se deve aos clubes de leitura, um movimento encabeçado por mulheres. A pequena revolução do título está justamente aí. Quando a gente se reúne para conversar sobre um livro, descobre que outras pessoas leram coisas que a gente nem tinha notado, e isso dá vontade de continuar lendo cada vez mais.”</p>\n</blockquote>\n\nLuckas Iohanathan\n\n<!-- scald=483164:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483164 -->\nQuadrinista brasileiro, Luckas Iohanathan é bicampeão do Prêmio Jabuti na categoria histórias em quadrinhos. Foto: <strong>luckasiohanathan/ Instagram</strong><!--END copyright=483164-->\n\n<p>Natural de Mossoró (RN), o quadrinista e ilustrador Luckas Iohanathan,<strong> </strong>bicampeão do Prêmio Jabuti (2024 e 2026), sugere a história em quadrinhos<em> Todas as Pedras no Fundo do Rio</em>, de Wagner Willian.</p>\n\n<p>“Por ser uma obra em que o autor realiza a façanha de nos transportar para um país imaginário da América do Sul, no período Pós Segunda Guerra Mundial, flertando com a realidade e a ficção, com o passado e o presente, com o absurdo e o banal, construindo um verdadeiro épico dos quadrinhos, onde conseguimos reconhecer com inquietação, o Brasil em que vivemos hoje”, afirma Luckas, autor dos premiados <em>Ouroboros </em>(Comix Zone) e <em>Como Pedra</em>.</p>\n\nTathyana Viana\n\n<!-- scald=483166:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483166 -->\n<!--copyright=483166-->A escritora brasileira de literatura infantojuvenil Tathyana Viana é vencedora do Prêmio Jabuti 2026. Foto: <strong>tathyanaviana/ Instagram</strong><!--END copyright=483166-->\n\n<p>Vencedora na categoria juvenil com<em> A única da sala </em>(FTD), a escritora carioca Tathyana Viana sugere o livro <em>Eu sei por que o pássaro canta na gaiola</em>, de Maya Angelou.</p>\n\n<p>“Volto a esse livro muitas vezes. A força de suas palavras, para dar voz a uma menina que por muito tempo ficou calada, sempre emociona e me inspira a continuar escrevendo. Maya Angelou é uma voz poderosa que inspira quem quer contar histórias. Indico esse e todos os livros dela, sejam de poesia ou de prosa”, relatou Tathyana.</p>\n\nAlberto Martins\n\n<!-- scald=483165:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483165 -->\nAlberto Martins é autor de Boris e Marina. Vencedor do Prêmio Jabuti 2026 na categoria poesia, o livro parte de cartas reais trocadas no verão de 1926 por Boris Pasternak, Marina Tsvetáieva e Rainer Maria Rilke. Foto: <strong>Fósforo Editora/Divulgação</strong><!--END copyright=483165-->\n\n<p>Ganhador do Prêmio Jabuti 2026 na categoria poesia, o escritor Alberto Martins - autor de <em>Boris e Marina</em> (Companhia das Letras) - indica o livro <em>As Iluminações</em>, de Rimbaud.</p>\n\n<p>“Porque ali encontramos coisas assim: ‘Ele é a afeição e o presente já que fez a casa aberta ao inverno espumoso e ao rumor do verão —, ele que purificou as bebidas e os alimentos —, ele que é o encanto dos lugares fugidios e a delícia sobre-humana das estações’. Do poema Gênio”, lembrou Alberto.</p>",
-   "imagem": "dados/imagens/presente-de-natal-vencedores-do-jabuti-compartilham-dicas-de-livros.jpg",
-   "autor": "Camila Boehm - Repórter da Agência Brasil",
-   "data_iso": "2026-12-20T08:32:00-03:00",
-   "editoria": "Cultura",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/presente-de-natal-vencedores-do-jabuti-compartilham-dicas-de-livros",
-   "tags": [
-    "Livros",
-    "Literatura",
-    "Presentes de Natal",
-    "amigo oculto",
-    "presentes",
-    "Prêmio Jabuti 2026"
-   ]
-  },
-  {
-   "id": "conversa-com-o-autor-encerra-2026-com-especial-poetico-na-radio-mec",
-   "titulo": "Conversa com o Autor encerra 2026 com especial poético na Rádio MEC",
-   "resumo": "Um especial poético preparado como presente de fim de ano para os ouvintes marca o último episódio da temporada de 2026 do Conversa com o Autor. Na edição que a Rádio MEC leva ao ar neste domingo (20), às 12h30, a apresentadora Katy...",
-   "corpo_html": "<p>Um especial poético preparado como presente de fim de ano para os ouvintes marca o último episódio da temporada de 2026 do <em>Conversa com o Autor</em>. Na edição que a <strong>Rádio MEC</strong> leva ao ar neste domingo (20), às 12h30, a apresentadora Katy Navarro comanda uma seleção de leituras para festejar o Natal, o Ano Novo e as 36 edições com autores e autoras brasileiras que passaram pelo programa ao longo do ano. </p>\n\n<p><strong>A homenagem ganha forma por meio de versos de grandes nomes da literatura nacional, como Mário Quintana, Cora Coralina, Graça Graúna, Márcia Kambeba, Conceição Evaristo, Solano Trindade, Manoel de Barros, Alice Ruiz e Ruth Rocha. </strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ebc-lanca-edital-de-r-70-milhoes-para-o-audiovisual-independente\" target=\"_blank\" rel=\"noopener nofollow\">EBC e Ancine lançam edital para produções audiovisuais independentes.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/selecao-tv-brasil-2027-e-lancado-em-salvador-com-r-70-milhoes-do-fsa\" target=\"_blank\" rel=\"noopener nofollow\">Seleção TV Brasil 2027 é lançado em Salvador com R$ 70 milhões do FSA.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-11/ernesto-xavier-e-o-convidado-do-conversa-com-o-autor-deste-domingo\" target=\"_blank\" rel=\"noopener nofollow\">Ernesto Xavier é o convidado do Conversa com o Autor deste domingo.</a></li></ul>Partindo do olhar de que cada escritor enxerga a poesia sob suas próprias experiências com a linguagem, o tempo e o momento vivido, a edição evidencia o gênero como um encontro entre som, sentido, memória e emoção.</p>\n\n<p>O roteiro percorre versos que abordam o feminino, a ancestralidade indígena, a negritude, a esperança, o amor, a saudade, a dor e o olhar da criança, tocando temas universais com sensibilidade. </p>\n\nSobre o <em>Conversa com o Autor </em>\n\n<p>Apresentado e produzido pela jornalista Katy Navarro, são quase 30 minutos de uma conversa que gira em torno dos lançamentos, títulos, curiosidades, processo criativo, sugestões de obras, leituras e as diversas narrativas literárias dos autores brasileiros. Em 2023, o programa completou uma década. </p>\n\n<p>Os episódios da nova temporada também ficam disponíveis em formato de <em>videocast </em><a href=\"https://www.youtube.com/playlist?list=PL2p6kiBVIcJ0fSAbOtNK1_10J0w7CazC6\" target=\"_blank\" rel=\"noopener nofollow\">no canal da emissora pública no YouTube</a>. </p>\n\nSobre a <strong>Rádio MEC </strong>\n\n<p>Conhecida de norte a sul do país como \"A Rádio de Música Clássica do Brasil\", a <strong>Rádio MEC </strong>é consagrada pelo público por sua vocação direcionada à música de concerto. A tradicional estação dedica 80% de sua programação à música clássica e leva ao ar compositores brasileiros e internacionais de todos os tempos. </p>\n\n<p>A <strong>Rádio MEC</strong> oferece aos ouvintes a experiência de acompanhar repertórios segmentados, composições originais e produções qualificadas. Ainda há espaço também para faixas de jazz e música popular brasileira, combinação que garante a conquista de novos públicos e agrada a audiência cativa. </p>\n\n<p>Os ouvintes têm participação garantida e podem colaborar com sugestões para a programação da <strong>Rádio MEC</strong>. O público pode interagir pelas redes sociais e pelo WhatsApp. Para isso, basta que os interessados enviem mensagens de texto para o número (21) 99710-0537. </p>",
-   "imagem": "dados/imagens/conversa-com-o-autor-encerra-2026-com-especial-poetico-na-radio-mec.jpg",
-   "autor": "EBC",
-   "data_iso": "2026-12-20T08:01:00-03:00",
-   "editoria": "Cultura",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/conversa-com-o-autor-encerra-2026-com-especial-poetico-na-radio-mec",
-   "tags": [
-    "Conversa com o Autor",
-    "Rádio MEC",
-    "EBC",
-    "literatura"
-   ]
-  },
-  {
    "id": "brasil-deve-registrar-menor-numero-de-casos-de-malaria-em-48-anos",
    "titulo": "Brasil deve registrar menor número de casos de malária em 48 anos",
    "resumo": "O Brasil deve encerrar 2026 com o menor número de casos de malária dos últimos 48 anos, segundo balanço apresentado durante a Reunião Nacional de Malária, realizada em Brasília nos dias 17 e 18 de dezembro. Até 8 de dezembro, foram...",
@@ -2157,26 +2200,6 @@ window.GM_DADOS = {
     "Vacinação",
     "SUS",
     "Influenza"
-   ]
-  },
-  {
-   "id": "tv-brasil-celebra-leny-andrade-no-programa-cena-musical",
-   "titulo": "TV Brasil celebra Leny Andrade no programa Cena Musical",
-   "resumo": "Para homenagear a saudosa cantora Leny Andrade, ícone da música nacional e do jazz que deixou um legado inesquecível, marcado por sua voz inconfundível e interpretações memoráveis, o programa Cena Musical apresenta o show exclusivo \"Leny...",
-   "corpo_html": "<p><strong>Para homenagear a saudosa cantora Leny Andrade, ícone da música nacional e do jazz que deixou um legado inesquecível, marcado por sua voz inconfundível e interpretações memoráveis, o programa <em>Cena Musical</em> apresenta o <em>show</em> exclusivo <em>\"Leny Sempre Presente\" </em>neste sábado (19), às 23h, na TV Brasil. </strong></p>\n\n<p><strong>O projeto inédito reúne três grandes amigos da artista, de diferentes gerações, para celebrar sua trajetória e a influência da estrela que atravessa o tempo. O espetáculo traz Áurea Martins e Gilson Peranzzetta, contemporâneos de Leny Andrade, ao lado do jovem João Maia, afilhado das divas.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2023-07/morre-no-rio-cantora-leny-andrade-aos-80-anos\" target=\"_blank\" rel=\"noopener nofollow\">Morre, no Rio, a cantora Leny Andrade, aos 80 anos.</a></li></ul>No palco do Espaço Cultural BNDES, o trio revisita canções do vasto repertório interpretado por Leny Andrade. Entre as músicas, destaque para clássicos como <em>Estamos aí</em>, <em>As Rosas Não Falam</em>, <em>O Sol Nascerá</em>, <em>Alvorada</em>, <em>Wave</em> e<em> Rio</em>, entre outras canções.</p>\n\n<p>A<strong> performance combina emoção, alegria, saudade e histórias que mantêm viva a memória de uma das grandes vozes da música brasileira.</strong> Com apresentação de Bia Aparecida e direção artística de Waldecir de Oliveira, a produção foi gravada em novembro pela equipe da emissora pública.</p>\n\n<p><strong>Além de Áurea Martins e João Maia (vozes) e Gilson Peranzzetta (piano), o especial produzido para reverenciar a obra de Leny Andrade tem a participação dos artistas Ricardo Costa (bateria) e Alexandre Ribeiro Cavallo (baixo).</strong></p>\n\n<p>O conteúdo inédito fica disponível no app <strong>TV Brasil Play</strong> e no <strong>Youtube</strong> do canal. Na nova temporada, o Cena Musical traz depoimentos dos convidados e bastidores das gravações. A sequência este ano ainda reúne <em>shows</em> de Hercule Gomes e Moyseis Marques entre outros nomes do cancioneiro nacional.</p>\n\nSobre a produção\n\n<p>Lançado em 2007, o Cena Musical é um programa da <strong>TV Brasil</strong> que leva ao público performances inéditas da música nacional. <strong>Desde 2017, os <em>shows </em>são gravados no Espaço Cultural BNDES, no Rio de Janeiro.</strong> Os <em>shows</em> podem ser acompanhados no <em>app</em><strong><em> </em>TV Brasil Play</strong> e no <strong>Youtube</strong> da emissora pública. <strong>A atração tem horário alternativo aos sábados, às 23h.</strong></p>\n\n<p>A produção exibe espetáculos que revelam e celebram a diversidade e a riqueza da sonoridade brasileira.<strong> O comando da atual temporada é de Bia Aparecida, cantora, jornalista e apresentadora do canal público.</strong> Na nova leva de episódios, a atração exibe performances exclusivas de personalidades de vários gêneros. Waldecir de Oliveira faz a direção artística do programa.</p>\n\n<blockquote>\n<p>\"Estou muito feliz em celebrar a estreia de uma nova temporada do Cena Musical na TV Brasil. É muito especial apresentar um programa que acredita na força e na diversidade da música nacional e abre espaço, de forma democrática, para diferentes sons, sotaques, histórias e gerações\", conta Bia Aparecida.</p>\n</blockquote>\n\n<p><strong>A apresentadora considera a música uma das maiores riquezas culturais do país. </strong></p>\n\n<blockquote>\n<p>\"Ela é sofisticada, inventiva e profundamente conectada com quem somos. Os convidados mostram a grandeza e a diversidade desse cenário. O programa Cena Musical é esse lugar de encontro, descoberta e celebração da nossa cultura e estou bem animada para dividir essa nova temporada com o público\", completa.</p>\n</blockquote>\n\n<p>Diretor artístico da atração, Waldecir de Oliveira explica a proposta da nova temporada.</p>\n\n<blockquote>\n<p>\"O Cena Musical reafirma a sua importância como um espaço plural e necessário para a música brasileira. O programa amplia a visibilidade de artistas de diferentes regiões, estilos e trajetórias para valorizar a riqueza cultural do país e fortalecer a circulação da produção nacional para novos públicos\", afirma.</p>\n</blockquote>\n\nAo vivo e <em>on demand</em>\n\n<p>Acompanhe a programação da <strong>TV Brasil</strong> pelo canal aberto, <strong>TV </strong>por assinatura e parabólica. <strong>Sintonize</strong>: <a href=\"https://tvbrasil.ebc.com.br/comosintonizar\" target=\"_blank\" rel=\"noopener nofollow\">https://tvbrasil.ebc.com.br/comosintonizar</a>.</p>",
-   "imagem": "dados/imagens/tv-brasil-celebra-leny-andrade-no-programa-cena-musical.jpg",
-   "autor": "Agência Brasil",
-   "data_iso": "2026-12-19T09:04:00-03:00",
-   "editoria": "Cultura",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-celebra-leny-andrade-no-programa-cena-musical",
-   "tags": [
-    "Especial da TV Brasil",
-    "Leny Andrade",
-    "Cena Music",
-    "música brasileira",
-    "Áurea Martins",
-    "Gilson Peranzzetta"
    ]
   },
   {
@@ -2291,23 +2314,6 @@ window.GM_DADOS = {
     "mulheres",
     "saúde física e mental",
     "religião"
-   ]
-  },
-  {
-   "id": "ibge-4-milhoes-de-brasileiras-sofreram-violencia-sexual-ate-os-9-anos",
-   "titulo": "IBGE: 4 milhões de brasileiras sofreram violência sexual até os 9 anos",
-   "resumo": "No Brasil, 4 milhões de mulheres com idade entre 15 e 49 anos sofreram a primeira violência sexual até os 9 anos de idade e outras 2,7 milhões tinham entre 10 e 13 anos. Na mesma faixa etária, mais de 2 milhões de mulheres vivenciaram a...",
-   "corpo_html": "<p><strong>No Brasil, 4 milhões de mulheres com idade entre 15 e 49 anos sofreram a primeira violência sexual até os 9 anos de idade e outras 2,7 milhões tinham entre 10 e 13 anos. </strong></p>\n\n<p>Na mesma faixa etária, mais de 2 milhões de mulheres vivenciaram a primeira agressão sexual entre 14 e 18 anos. </p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/maioria-das-mulheres-ja-sofreu-assedio-ou-violencia-no-trabalho\" target=\"_blank\" rel=\"noopener nofollow\">Maioria das mulheres já sofreu assédio ou violência no trabalho.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-05/violencia-sexual-na-primeira-infancia-cresce-quatro-vezes-em-11-anos\" target=\"_blank\" rel=\"noopener nofollow\">Violência sexual na primeira infância cresce 4 vezes entre 2014 e 2024.</a></li></ul>Entre as 55,8 milhões de mulheres de 15 a 49 anos de idade, 10,7 milhões (19,2%) sofreram violência sexual alguma vez na vida.</p>\n\n<p>No grupo que abrange as mulheres com idade de 18 a 29 anos, 3,3 milhões sofreram violência sexual até os 18 anos, o que corresponde a 17,8% do contingente feminino nessa faixa etária.</p>\n\n<p>Os dados são da <em>Pesquisa Nacional em Demografia e Saúde: Características gerais, acesso e utilização ao serviço de saúde e violência contra a mulher (2023), </em>divulgada nesta sexta-feira (18) pelo Instituto Brasileiro de Geografia e Estatística (IBGE).</p>\n\n<p><strong>Entre as grandes regiões, as maiores prevalências de violência sexual ao longo da vida foram registradas no Norte (23,5%) e no Centro-Oeste (22,2%).</strong> Por outro lado, a Região Nordeste registrou a menor taxa (17,5%), seguida pelas regiões Sudeste (18,9%) e Sul (19,1%).</p>\n\n<blockquote>\n<p>“Esses números ressaltam a precocidade da vitimização sexual no país, iniciada em grande parte ainda na infância, em conformidade com os resultados da pesquisa sobre o perfil dos agressores, que revelam o peso expressivo de familiares e pessoas do círculo próximo de convivência da vítima”, analisa o IBGE.</p>\n</blockquote>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da Agência Brasil no WhatsApp</a></p>\n\nViolências\n\n<p><strong>Em 2023, 10,9 milhões (19,5%) de mulheres de 15 a 49 anos de idade disseram ter sofrido violência psicológica, física ou sexual no Brasil nos 12 meses anteriores à entrevista.</strong></p>\n\n<p>Sobre os três tipos de violência investigados na pesquisa, percebe-se:</p>\n\n<ul>\n\t<li>Violência psicológica: atingiu 18,3% das mulheres (10,2 milhões de vítimas);</li>\n\t<li>Violência física: atingiu 4,3% das mulheres (2,4 milhões de vítimas);</li>\n\t<li>Violência sexual: atingiu 2,2% das mulheres (1,2 milhão de vítimas).</li>\n</ul>\n\n<p><strong>A principal categoria de agressor foi a dos parceiros íntimos (maridos ou companheiros, atuais ou ex):</strong></p>\n\n<ul>\n\t<li>Violência psicológica: 37,3% dos agressores eram parceiros íntimos;</li>\n\t<li>Violência física: 54,5%;</li>\n\t<li>Violência sexual: 54,2%.</li>\n</ul>\n\n<p>Ao considerar os demais tipos de agressores, os percentuais variam mais conforme a natureza da violência.</p>\n\n<p>Pessoas conhecidas, que não eram familiares nem parceiros da vítima, ocuparam a segunda e a terceira posição entre os principais agressores na violência psicológica: outra pessoa conhecida do sexo feminino (18,1%) e outra pessoa conhecida do sexo masculino (17,4%). Destacam-se ainda as pessoas desconhecidas (de qualquer sexo) que representaram 13% desses agressores.</p>\n\n<p>Em relação à violência física, o segundo tipo de agressor mais frequente foi namorado ou ex-namorado (do sexo masculino) com 12,4% das respostas.</p>\n\n<p>Já na violência sexual, outra pessoa conhecida do sexo masculino representou 18,7% dos agressores, seguida de pessoa desconhecida (ambos os sexos) com 11,6% das respostas.</p>\n\n<p>Segundo o IBGE, conclui-se que a prevalência de agressores que eram parceiros íntimos do sexo masculino foi consideravelmente superior à das demais categorias, em consonância com a literatura internacional.</p>\n\n<p>Por grandes regiões, os percentuais oscilaram pouco em relação à média nacional: Sul (18,8%), Nordeste (19%), Sudeste (19,1%) e Centro-Oeste (20%). A Região Norte, por outro lado, apresentou um percentual mais elevado de vitimização (23,1%).</p>\n\nViolência psicológica\n\n<p><strong>No âmbito da violência psicológica, observou-se, por cor ou raça, maior prevalência entre as mulheres pretas (11,1%), seguidas pelas pardas (10,4%) e, em menor proporção, pelas mulheres brancas (9%).</strong></p>\n\n<p>Quanto ao nível de instrução, as maiores prevalências concentraram-se entre as mulheres de menor escolaridade — 13,6% entre aquelas sem instrução ou com ensino fundamental incompleto e 13,1% no grupo com ensino fundamental completo ou médio incompleto —, caindo para 6,9% entre as mulheres com ensino superior completo.</p>\n\n<p>Segundo a pesquisa, esse diferencial expressivo, com taxas que praticamente dobram entre os extremos de escolaridade, associa-se tanto à maior vulnerabilidade e dependência econômica em relação ao parceiro agressor quanto às barreiras de acesso à informação sobre direitos fundamentais e mecanismos de proteção legal previstos na legislação, o que amplia as dificuldades para o rompimento do ciclo de violência.</p>\n\n<p>No recorte por grupos de idade, registraram-se taxas mais elevadas entre as mulheres mais jovens do que entre as mais velhas. As maiores prevalências concentraram-se nas faixas de 20 a 24 anos (13%) e de 15 a 19 anos (12,4%), enquanto os menores percentuais foram observados nos grupos de 40 a 44 anos (9,7%) e de 45 a 49 anos (8,5%). Nas faixas intermediárias, as variações foram mais sutis, com maior prevalência entre as mulheres de 35 a 39 anos (10,6%) do que entre aquelas de 30 a 34 anos (9,1%).</p>\n\nViolência física\n\n<p><strong>No recorte por cor ou raça, observou-se maior vitimização entre as mulheres pretas (3,7%) e pardas (3,8%) em comparação às brancas (2,9%)</strong>, assim como foi observada maior proporção de vítimas com menor escolarização e mulheres mais jovens, conforme observado na violência psicológica.</p>\n\n<p>A taxa de vitimização das mulheres sem instrução ou com fundamental incompleto foi de 5%, ligeiramente inferior à daquelas com fundamental completo ou médio incompleto, que alcançou 5,2%, o maior patamar entre os níveis de escolaridade. Em contrapartida, entre as mulheres com nível superior completo, 2% sofreram agressão física de parceiro íntimo no período.</p>\n\n<p>Por faixa etária, a prevalência desse tipo de violência mostrou-se mais alta entre as mais jovens, atingindo 8,2% no grupo de 15 a 19 anos e 6,7% no de 20 a 24 anos. Já os menores percentuais foram observados nas faixas de 40 a 44 anos (2,7%) e de 45 a 49 anos de idade (2,5%).</p>\n\n<p>As mulheres mais jovens apresentam maior prevalência de violência física por fatores semelhantes aos observados para as mulheres com menor escolaridade. Há maior probabilidade de dependência econômica e menor autonomia financeira, uma vez que muitas se encontram fora do mercado de trabalho ou inseridas em ocupações mais precárias.</p>\n\n<p>Somam-se a isso o menor acesso a informações sobre mecanismos de proteção legal e a menor experiência para lidar com os primeiros sinais de uma relação violenta. Considerando todos esses elementos, pode-se entender a maior vulnerabilidade desse grupo, diz o IBGE.</p>\n\nViolência sexual\n\n<p><strong>Estimou-se em 657 mil o total de vítimas nos 12 meses anteriores à entrevista, o que representou uma prevalência de 1,7% entre as mulheres de 15 a 49 anos de idade.</strong></p>\n\n<p>A maior proporção foi observada na Região Norte (1,9%), seguida pelas regiões Nordeste e Centro-Oeste (ambas com 1,8%). No extremo oposto, a Região Sul (1,5%) registrou a menor taxa, enquanto a Região Sudeste (1,7%) igualou-se à média nacional.</p>\n\n<p>Por cor ou raça, também se verificou menor dispersão dos resultados, com taxas de 1,6% para as mulheres brancas, 1,7% para as pardas e 1,8% para as pretas.</p>\n\n<p>Quanto ao nível de instrução, a exemplo do que foi observado nas violências psicológica e física, a prevalência mostrou-se superior entre as mulheres de menor escolaridade: alcançou 2,4% entre aquelas sem instrução ou com fundamental incompleto, 2,1% no grupo com fundamental completo ou médio incompleto e 1,7% entre as mulheres com médio completo ou superior incompleto. A menor prevalência situou-se entre aquelas com superior completo (0,9% de vítimas no período).</p>\n\n<p>“No recorte etário, a prevalência também foi mais uniforme do que nas agressões psicológica e física, com exceção de um grupo que destoou expressivamente dos demais: entre as mulheres de 20 a 24 anos de idade, 3,6% sofreram violência sexual de parceiro íntimo nos 12 meses anteriores à entrevista, ao passo que nas outras faixas etárias esse percentual oscilou entre 1,3% e 1,9%”, afirma o IBGE.</p>\n\nFrequência das agressões\n\n<p>Os dados revelam que, na maioria dos casos, essas violências foram persistentes, pois apenas uma parcela menor das vítimas indicou episódios isolados em 12 meses.<strong> Para mais de 80% das vítimas de violência psicológica e sexual, a frequência foi de algumas vezes ou muitas vezes.</strong></p>\n\n<p><strong>Entre as vítimas de violência física, esse percentual foi menor, mas ainda elevado (70%).</strong> Para a maior parte das vítimas, esses não foram eventos únicos.</p>\n\n<p>A maioria das vítimas relatou ter sofrido agressões algumas vezes (54,2% no caso da violência psicológica, 47,6% da física e 59,7% da sexual). Já a opção muitas vezes foi mencionada por 26,6% das vítimas de violência psicológica, 22,4% das de violência física e 23,9% das de violência sexual.</p>\n\n<p>A ocorrência de um único episódio nos últimos 12 meses foi a menos frequente nos casos de violência psicológica (19,1%) e sexual (16,4%). Na violência física, esse percentual foi maior, chegando a 30%..</p>\n\nProcura por ajuda\n\n<p><strong>O estudo mostra que 4 milhões foram vítimas de violência psicológica, física ou sexual. Dessas, 1,8 milhão (44,5%) não procuraram qualquer tipo de ajuda, seja profissional/institucional ou de alguma pessoa conhecida (parentes, amigos etc.).</strong></p>\n\n<p>Entre as grandes regiões, todas apresentaram taxas em torno de 40% ou mais de mulheres vítimas que não buscaram ajuda. A Região Centro-Oeste registrou a menor taxa (40,5%), enquanto a Nordeste apresentou o maior percentual (47,5%).</p>\n\n<p>Por outro lado, embora a maior parte das mulheres tenha buscado alguma ajuda (55,5%), o tipo de ajuda variou consideravelmente.<strong> As vítimas recorreram, principalmente, a pessoas conhecidas (49,6%), em detrimento de ajuda profissional.</strong></p>\n\n<p>Entre as instituições e serviços especializados, 15,8% das vítimas procuraram alguma polícia, 6,1% ligaram para alguma central telefônica (exceto o 190) e 9,9% recorreram a profissionais de saúde ou assistência social. Ao analisar registros policiais para dimensionar a violência contra a mulher, deve-se considerar que apenas 15,8% das vítimas procuraram a polícia e que nem toda procura resulta em registro.</p>\n\n<p>A busca por ajuda policial ficou em 16% entre as vítimas de violência psicológica, subindo para 33% entre as de violência física e 28,9% entre as de violência sexual.</p>\n\n<p>Quanto ao acionamento do Ligue 180 ou de centrais semelhantes, os percentuais foram de 6,2% (psicológica), 13,8% (física) e 15,6% (sexual). A procura por profissionais de saúde ou da assistência social também foi superior nos casos de agressões físicas (14,5%) e sexuais (16,9%) em relação às psicológicas (10,1%).</p>\n\n<p>Segundo ao pesquisa, embora 50,1% das vítimas de agressão psicológica tenham recorrido a pessoas conhecidas, essa procura por não profissional foi ainda maior entre as vítimas de agressões físicas (66,1%) e sexuais (61,0%).</p>\n\n<p>\"Esses menores índices de procura observados na violência psicológica culminam em uma taxa de desassistência sensivelmente superior quando comparada à das agressões físicas e sexuais: 44,2% das vítimas de violência psicológica não procuraram qualquer tipo de ajuda, ante 24,5% das vítimas de violência física e 28,6% das de violência sexual”, aponta a pesquisa.</p>\n\n<!-- scald=473736:cheio_8colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=473736 -->\n<strong>Arte/Agência Brasil</strong><!--END copyright=473736-->\n\nMotivos para não procurar ajuda\n\n<p>Sob a perspectiva da busca por ajuda exclusivamente profissional, ou seja, desconsiderando as vítimas que recorreram apenas a pessoas conhecidas, a procura foi consideravelmente mais baixa. Cerca de 77,6% (3,1 milhões) das mulheres vítimas de violência psicológica, física ou sexual não procuraram qualquer instituição ou profissional.</p>\n\n<p><strong>Para esse grupo, os principais motivos para a não procura de apoio foram:</strong></p>\n\n<ul>\n\t<li>Não achava importante (50,7% das respostas);</li>\n\t<li>Resolveu ou vai resolver sem ajuda profissional (23,8%);</li>\n\t<li>Medo de piorar as agressões (8,6%);</li>\n\t<li>Vergonha de se expor (7,5%).</li>\n</ul>\n\n<p>Ao considerar a violência sexual praticada por outros agressores sem ser o parceiro íntimo, o contingente estimado foi de 583 mil mulheres violentadas, o que correspondeu a 1% da totalidade de mulheres de 15 a 49 anos de idade no país.</p>\n\n<p>Não foram observadas discrepâncias acentuadas entre as grandes regiões, com percentuais oscilando entre 1% (no Sudeste e no Centro-Oeste) e 1,2% (no Sul).</p>",
-   "imagem": "dados/imagens/ibge-4-milhoes-de-brasileiras-sofreram-violencia-sexual-ate-os-9-anos.jpg",
-   "autor": "Ana Cristina Campos – Repórter da Agência Brasil",
-   "data_iso": "2026-12-18T10:01:00-03:00",
-   "editoria": "Direitos Humanos",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/ibge-4-milhoes-de-brasileiras-sofreram-violencia-sexual-ate-os-9-anos",
-   "tags": [
-    "IBGE",
-    "violência sexual",
-    "Violência Contra a Mulher"
    ]
   },
   {
@@ -2611,25 +2617,6 @@ window.GM_DADOS = {
     "Terremoto",
     "Mortes",
     "casas destruídas"
-   ]
-  },
-  {
-   "id": "lula-viaja-para-o-g20-e-preve-reunioes-com-china-mexico-e-canada",
-   "titulo": "Lula viaja para o G20 e prevê reuniões com China, México e Canadá",
-   "resumo": "O presidente Luiz Inácio Lula da Silva embarca neste domingo (13) para Miami, nos Estados Unidos, onde participa da cúpula do G20, marcada para segunda-feira (14) e terça-feira (15). A previsão é que o avião presidencial decole de Brasília...",
-   "corpo_html": "<p><strong>O presidente Luiz Inácio Lula da Silva embarca neste domingo (13) para Miami, nos Estados Unidos, onde participa da cúpula do G20, marcada para segunda-feira (14) e terça-feira (15). A previsão é que o avião presidencial decole de Brasília nesta manhã, com retorno ao Brasil na madrugada de quarta-feira (16).</strong></p>\n\n<p>O G20 reúne as 19 maiores economias do planeta, mais União Europeia e União Africana. <strong>A agenda inclui uma reunião trilateral com a presidenta do México, Claudia Sheinbaum, e o primeiro-ministro do Canadá, Mark Carney. Lula também pretende se reunir com o presidente da China, Xi Jinping.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-pedidos-de-adiamento-da-escala-5x2\" target=\"_blank\" rel=\"noopener nofollow\">Lula contesta pedidos de adiamento da escala 5x2.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-defende-aprovacao-de-ajuste-fiscal-e-nega-reducao-de-beneficios\" target=\"_blank\" rel=\"noopener nofollow\">Lula defende aprovação de ajuste fiscal e nega redução de benefícios.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-enviara-projeto-para-regular-supersalarios-de-servidores\" target=\"_blank\" rel=\"noopener nofollow\">Lula diz que enviará projeto para regular supersalários de servidores.</a></li></ul>Os encontros foram anunciados por Lula durante uma transmissão ao vivo nas redes sociais, no sábado (12), ao lado do deputado federal André Janones (Rede-MG).</p>\n\n<p>“Tenho uma bilateral com o presidente Xi Jinping da China, e tenho uma trilateral com presidente do Canadá [Mark Carney] e a presidenta do México [Claudia Sheinbaum]”, afirmou.</p>\n\n<p>O presidente não detalhou os assuntos da conversa com o presidente da China. Em relação ao encontro com Sheinbaum e Carney, Lula disse que pretende melhorar as relações comerciais com Canadá e México. Entre os temas previstos para a reunião trilateral estão acordos comerciais, cooperação em defesa, minerais críticos e combate ao narcotráfico.</p>\n\nEncontro com sindicalistas\n\n<p><strong>Lula também anunciou uma reunião com representantes de sindicatos dos Estados Unidos. A previsão é receber entre 15 e 20 dirigentes para discutir as condições de trabalho no país.</strong></p>\n\n<p>“Vou ter uma novidade que o Trump não faz, eu vou fazer. Uma reunião com os trabalhadores americanos. Ou seja, eu vou receber uns 15 a 20 dirigentes sindicais americanos para discutir com eles como é que está a situação dos trabalhadores nos Estados Unidos”, disse, em referência ao presidente Donald Trump.</p>\n\n<p>Durante a cúpula, Lula também fará três discursos, cada um com duração máxima de cinco minutos. O presidente não informou quais temas pretende abordar nas intervenções.</p>\n\nPossível conversa com Trump\n\n<p><strong>Não há reunião formalmente marcada entre Lula e Trump, mas existe a expectativa de que os dois presidentes se encontrem em Miami</strong>. Em novembro, o ministro do Desenvolvimento, Indústria, Comércio e Serviços, Márcio Elias Rosa, avaliou como “muito provável” a realização do encontro.</p>\n\n<p>Na transmissão de sábado, <strong>Lula manifestou ainda interesse em conversar com Trump, Xi Jinping e o presidente da Rússia, Vladimir Putin, sobre os conflitos no Irã e na Ucrânia.</strong></p>\n\n<p>“Eu espero poder conversar nos Estados Unidos com os três grandes presidentes dos países grandes sobre a questão da paz”, afirmou. Esses encontros, porém, não foram confirmados na agenda oficial.</p>\n\nDivergências no G20\n\n<p>A cúpula ocorre em meio a divergências entre Brasil e Estados Unidos sobre propostas de energia e comércio internacional. O governo brasileiro defende referências às fontes alternativas e à transição energética, enquanto os americanos querem ampliar a oferta de energia sem incluir esses compromissos.</p>\n\n<p>Na área comercial, Washington propõe reduzir exigências regulatórias. O Brasil critica a resistência americana em discutir tarifas sobre produtos estrangeiros.</p>\n\n<p>Os impasses podem dificultar a construção de consenso e elevar o risco de a cúpula terminar sem uma declaração final conjunta.</p>\n\n<p>Na sexta-feira (12), o Ministério das Relações Exteriores da China confirmou a ida de Xi Jinping à reunião do G20. Segundo o órgão, o presidente chinês fará um discurso sobre propostas para estimular o crescimento econômico mundial. A participação ocorre em meio às negociações comerciais entre China e Estados Unidos.</p>",
-   "imagem": "dados/imagens/lula-viaja-para-o-g20-e-preve-reunioes-com-china-mexico-e-canada.jpg",
-   "autor": "Wellton Máximo - Repórter da Agência Brasil",
-   "data_iso": "2026-12-13T11:07:00-03:00",
-   "editoria": "Internacional",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-viaja-para-o-g20-e-preve-reunioes-com-china-mexico-e-canada",
-   "tags": [
-    "Lula",
-    "G20",
-    "Cúpula do G20",
-    "Miami",
-    "Estados Unidos"
    ]
   }
  ]
