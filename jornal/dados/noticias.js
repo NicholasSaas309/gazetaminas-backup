@@ -8,7 +8,7 @@ window.GM_DADOS = {
   "Brasil de Fato"
  ],
  "credito_fonte": "Agência Brasil • ONU News • Agência Pública • Brasil de Fato",
- "atualizado_em": "2026-12-23T23:35:30.851273+00:00",
+ "atualizado_em": "2026-12-24T00:32:17.284421+00:00",
  "editorias": [
   "Política",
   "Economia",
@@ -23,6 +23,44 @@ window.GM_DADOS = {
   "Geral"
  ],
  "noticias": [
+  {
+   "id": "camara-do-df-aprova-em-1o-turno-estatal-para-socorrer-brb",
+   "titulo": "Câmara do DF aprova em 1º turno estatal para socorrer BRB",
+   "resumo": "Por 17 votos a 7, a Câmara Legislativa do Distrito Federal (CLDF) aprovou, nesta quarta-feira (23), em primeiro turno, o projeto de lei que autoriza a criação de uma empresa pública para viabilizar a reestruturação financeira do Banco de...",
+   "corpo_html": "<p><strong>Por 17 votos a 7, a Câmara Legislativa do Distrito Federal (CLDF) aprovou, nesta quarta-feira (23), em primeiro turno, o projeto de lei que autoriza a criação de uma empresa pública para viabilizar a reestruturação financeira do Banco de Brasília (BRB). </strong></p>\n\n<p>A proposta foi <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/celina-envia-camara-projeto-para-executar-reestruturacao-do-brb\" target=\"_blank\" rel=\"noopener nofollow\">encaminhada um dia</a> antes pela governadora Celina Leão em regime de urgência.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camilo-santana-assume-casa-civil-lula-anuncia-mais-nove-ministros\" target=\"_blank\" rel=\"noopener nofollow\">Camilo Santana assume Casa Civil; Lula anuncia mais nove ministros.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-assina-indulto-de-natal-que-exclui-crimes-contra-a-democracia\" target=\"_blank\" rel=\"noopener nofollow\">Lula assina indulto de Natal que exclui crimes contra a democracia.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/wellington-dias-deixara-ministerio-para-ser-lider-do-governo-no-senado\" target=\"_blank\" rel=\"noopener nofollow\">Wellington Dias deixará ministério para ser líder do governo no Senado.</a></li></ul>A iniciativa integra o acordo firmado entre o Governo do Distrito Federal (GDF) e a União para enfrentar os efeitos das operações do BRB com o conglomerado Banco Master. O entendimento foi <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-homologa-acordo-para-salvar-o-brb-e-manter-banco-publico\" target=\"_blank\" rel=\"noopener nofollow\">homologado pelo ministro Luiz Fux</a>, do Supremo Tribunal Federal (STF), e prevê a transferência de ativos e obrigações do banco para uma nova estatal.</p>\n\n<p><strong>O projeto ainda precisa passar pela análise de destaques apresentados pelos deputados distritais e ser aprovado em segundo turno antes de seguir para as demais etapas de implementação.</strong></p>\n\n<p>A operação também depende do cumprimento das condições estabelecidas no acordo judicial e da participação dos tribunais envolvidos.</p>\n\n<p>Entre as medidas previstas está a criação de um Fundo de Reserva Extraordinário para garantir o pagamento de depósitos judiciais, precatórios e outras obrigações. O plano inclui ainda uma linha de crédito de até R$ 3 bilhões da Caixa Econômica Federal para dar liquidez ao BRB, com garantias oferecidas pelo governo distrital.</p>\n\nComo será a estatal\n\n<p>A nova empresa pública será vinculada à Secretaria de Estado de Economia do Distrito Federal. Terá natureza não financeira, será de caráter temporário e ficará responsável pela administração, recuperação e liquidação dos ativos e das obrigações transferidos pelo BRB.</p>\n\n<p>A estatal não poderá captar novos depósitos nem realizar atividades próprias de instituições financeiras. Sua dissolução está prevista para depois da quitação de todas as obrigações assumidas.</p>\n\n<p>Na operação, o BRB transferirá para a empresa pública:</p>\n\n<ul>\n\t<li>Depósitos judiciais;</li>\n\t<li>Depósitos administrativos;</li>\n\t<li>Precatórios;</li>\n\t<li>Requisições de Pequeno Valor (RPVs);</li>\n\t<li>Fianças vinculadas a tribunais.</li>\n</ul>\n\n<p>Em contrapartida, a estatal receberá ativos originários das operações realizadas com empresas do conglomerado Banco Master.</p>\n\nDepósitos judiciais\n\n<p>A operação envolve aproximadamente R$ 24 bilhões em depósitos judiciais, precatórios e outras obrigações que estavam sob administração do BRB e pertencem a tribunais do Distrito Federal e de dos seguintes estados: Alagoas, Bahia, Maranhão e Paraíba.</p>\n\n<p>A transferência não poderá alterar o valor nominal, a destinação ou a validade das ordens de levantamento já expedidas pela Justiça.</p>\n\n<p>Os saldos continuarão sendo remunerados pelo maior valor entre o rendimento da poupança e a remuneração estabelecida no respectivo processo judicial.</p>\n\nFundo de reserva\n\n<p>Para assegurar os pagamentos, será criado um Fundo de Reserva Extraordinário, administrado pela Caixa Econômica Federal, que também atuará como agente pagador.</p>\n\n<p>O fundo será abastecido com diferentes fontes de recursos, entre elas:</p>\n\n<ul>\n\t<li>Receitas da venda e recuperação dos ativos transferidos pelo BRB;</li>\n\t<li>Parte da remuneração pela taxa Selic incidente sobre os depósitos judiciais;</li>\n\t<li>Parcelas disponíveis do Fundo de Participação dos Estados e do Distrito Federal (FPE);</li>\n\t<li>Parcelas disponíveis do Fundo de Participação dos Municípios (FPM);</li>\n\t<li>Novos depósitos realizados pelo Tribunal de Justiça do Distrito Federal e dos Territórios (TJDFT);</li>\n\t<li>Aportes anuais do GDF equivalentes ao crescimento nominal do Fundo Constitucional do Distrito Federal.</li>\n</ul>\n\n<p>A administração ficará sob responsabilidade de um Comitê Gestor paritário, com representantes do Conselho Nacional de Justiça (CNJ), da Caixa e do governo distrital. O CNJ será responsável pela coordenação do colegiado.</p>\n\nCrédito de R$ 3 bilhões\n\n<p>O projeto também autoriza o Distrito Federal a oferecer garantias para uma linha de liquidez de até R$ 3 bilhões da Caixa Econômica Federal destinada ao BRB.</p>\n\n<p>O financiamento terá prazo de pagamento de até dez anos e busca reforçar a capacidade financeira do banco durante o processo de reestruturação.</p>\n\n<p>Entre as garantias previstas estão:</p>\n\n<ul>\n\t<li>Cotas subordinadas de fundos relacionados à dívida ativa do DF;</li>\n\t<li>Dividendos do BRB;</li>\n\t<li>Fundos municipais e estaduais;</li>\n\t<li>Outros direitos creditórios e ativos financeiros.</li>\n</ul>\n\n<p>As garantias representam ativos empenhados para cobrir eventuais inadimplências no empréstimo.</p>\n\n<p>A proposta também permite que o GDF contrate empréstimos adicionais junto à Caixa caso os recursos do Fundo de Reserva Extraordinário sejam insuficientes para cumprir os pagamentos. Nesse caso, parcelas disponíveis do Fundo de Participação dos Estados (FPE) e do Fundo de Participação dos Municípios (FPM) poderão ser usadas como garantia, sem necessidade de aval da União.</p>\n\nDecisão do STF\n\n<p>A operação foi negociada entre o governo distrital e a União e homologada pelo ministro Luiz Fux, do STF. O entendimento também foi formalizado por meio de uma medida provisória editada pelo governo federal.</p>\n\n<p><strong>O ministro flexibilizou exigências legais para a contratação da linha de crédito da Caixa, dispensando determinados requisitos e a verificação prévia da Secretaria do Tesouro Nacional.</strong></p>\n\n<p><strong>A execução do acordo continuará sob supervisão do Supremo. A eficácia integral das medidas depende também da aprovação dos tribunais de Justiça envolvidos.</strong></p>\n\nDeputados fazem críticas\n\n<p><strong>Durante a discussão da proposta, parlamentares contrários ao projeto questionaram a segurança jurídica da votação e os possíveis impactos financeiros para os cofres públicos do Distrito Federal.</strong></p>\n\n<p>O deputado Fábio Félix (PSOL) apontou problemas na previsão de participação semipresencial na sessão e afirmou que a medida poderia abrir margem para questionamentos judiciais.</p>\n\n<p><strong>Gabriel Magno (PT) criticou a possibilidade de transferir à população os custos de uma crise provocada pelas operações do banco.</strong></p>\n\n<p>Max Maciel (PSOL) também questionou a falta de informações detalhadas sobre o valor dos ativos que serão transferidos à estatal e alertou para o risco de a crise bancária se transformar em um problema fiscal para o DF.</p>\n\n<p><strong>Em defesa da proposta, o deputado Roosevelt Vilela (PL) argumentou que o acordo oferece uma alternativa para preservar o BRB sob controle do governo distrital e permitir o saneamento financeiro da instituição ao longo dos próximos anos.</strong></p>\n\nCrise do BRB\n\n<p>O BRB enfrenta dificuldades financeiras após operações realizadas com o conglomerado Banco Master, instituição ligada ao empresário Daniel Vorcaro.</p>\n\n<p>O banco ainda não havia divulgado o balanço financeiro de 2025, cujo prazo de publicação terminou em março de 2026. A divulgação depende de análise e validação por uma consultoria independente.</p>\n\n<p>Estimativas divulgadas anteriormente pelo Banco Central apontavam para um possível prejuízo de R$ 6,6 bilhões relacionado à exposição do BRB às operações com o Master.</p>\n\n<p>A criação da estatal e a transferência dos ativos e das obrigações fazem parte da estratégia negociada para reorganizar o balanço do banco, preservar sua capacidade operacional e garantir o pagamento dos recursos pertencentes a depositantes e tribunais.</p>",
+   "imagem": "dados/imagens/camara-do-df-aprova-em-1o-turno-estatal-para-socorrer-brb.jpg",
+   "autor": "Wellton Máximo - Repórter da Agência Brasil",
+   "data_iso": "2026-12-23T21:09:00-03:00",
+   "editoria": "Política",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-do-df-aprova-em-1o-turno-estatal-para-socorrer-brb",
+   "tags": [
+    "BRB",
+    "Banco Master",
+    "cldf",
+    "Operação Compliance Zero"
+   ]
+  },
+  {
+   "id": "pela-primeira-vez-rio-entra-no-nivel-de-calor-5-com-temperaturas-acima-de-44c",
+   "titulo": "Pela primeira vez, Rio entra no nível de calor 5, com temperaturas acima de 44°C",
+   "resumo": "Por volta das 17h40 desta quarta-feira (23), moradores da cidade do Rio de Janeiro receberam nos seus celulares, pela primeira vez, o alerta de Nível de Calor 5, o mais alto da escala usada pela prefeitura. A cidade havia atingido o nível...",
+   "corpo_html": "Por volta das 17h40 desta quarta-feira (23), moradores da cidade do Rio de Janeiro receberam nos seus celulares, pela primeira vez, o alerta de Nível de Calor 5, o mais alto da escala usada pela prefeitura. A cidade havia atingido o nível 4 de calor na terça, a segunda vez desde o primeiro registro, em […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/23/pela-primeira-vez-rio-entra-no-nivel-de-calor-5-com-temperaturas-acima-de-44c/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-23T23:48:15+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/23/pela-primeira-vez-rio-entra-no-nivel-de-calor-5-com-temperaturas-acima-de-44c/",
+   "tags": [
+    "Cidades",
+    "alerta de calor",
+    "alertas meteorológicos",
+    "calor e desastres",
+    "calor e prevenção",
+    "calor e previsão meteorológica"
+   ]
+  },
   {
    "id": "fachin-ameacas-membros-do-stf-afrontam-independencia-do-judiciario",
    "titulo": "Fachin: ameaças a membros do STF afrontam independência do Judiciário",
@@ -39,6 +77,26 @@ window.GM_DADOS = {
     "Supremo Tribunal Federal",
     "Edson Fachin",
     "Operação Anti Impetum"
+   ]
+  },
+  {
+   "id": "lula-assina-indulto-de-natal-mas-exclui-integrantes-de-faccao-e-crimes-contra-a-democracia",
+   "titulo": "Lula assina indulto de Natal, mas exclui integrantes de facção e crimes contra a democracia",
+   "resumo": "O presidente Luiz Inácio Lula da Silva assinou o decreto de indulto natalino de 2026. O ato, publicado no Diário Oficial da União (DOU) desta quarta-feira (23), concede perdão ou redução de pena para quem se enquadra em critérios...",
+   "corpo_html": "O presidente Luiz Inácio Lula da Silva assinou o decreto de indulto natalino de 2026. O ato, publicado no Diário Oficial da União (DOU) desta quarta-feira (23), concede perdão ou redução de pena para quem se enquadra em critérios específicos. Este ano, a medida não será aplicada a quem cumpre pena por crimes hediondos, enquadrados […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/23/lula-assina-indulto-de-natal-mas-exclui-integrantes-de-faccao-e-crimes-contra-a-democracia/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Luciano Nascimento",
+   "data_iso": "2026-12-23T23:20:25+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/23/lula-assina-indulto-de-natal-mas-exclui-integrantes-de-faccao-e-crimes-contra-a-democracia/",
+   "tags": [
+    "BdF",
+    "abuso de autoridade",
+    "análise individual do juiz",
+    "avós responsáveis por netos",
+    "Código Penal Militar",
+    "condenados com 15 anos de prisão"
    ]
   },
   {
@@ -108,7 +166,7 @@ window.GM_DADOS = {
    "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-registra-41degc-nesta-quarta-e-aciona-nivel-calor-5-pela-1a-vez",
    "tags": [
-    "Onda de Calor",
+    "onda de calor",
     "Calor Extremo",
     "prefeitura do Rio",
     "Rio de Janeiro"
@@ -655,46 +713,6 @@ window.GM_DADOS = {
     "demarcação de terra indígena",
     "funai",
     "museu da amazônia"
-   ]
-  },
-  {
-   "id": "frei-gustavo-medela-cobra-papel-do-estado-pelos-mais-pobres-e-critica-consumismo-no-natal",
-   "titulo": "Frei Gustavo Medela cobra papel do Estado pelos mais pobres e critica consumismo no Natal",
-   "resumo": "A solidariedade mobilizada no período natalino precisa resultar em cobrança permanente por políticas públicas e em compromisso cotidiano com a população mais vulnerável ao longo de 2027. A avaliação é do frade franciscano Frei Gustavo...",
-   "corpo_html": "A solidariedade mobilizada no período natalino precisa resultar em cobrança permanente por políticas públicas e em compromisso cotidiano com a população mais vulnerável ao longo de 2027. A avaliação é do frade franciscano Frei Gustavo Medela, que também criticou o peso do consumismo nas celebrações de fim de ano em entrevista ao Conexão BdF, da […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/23/frei-gustavo-medela-cobra-papel-do-estado-pelos-mais-pobres-e-critica-consumismo-no-natal/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-23T17:17:39+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/23/frei-gustavo-medela-cobra-papel-do-estado-pelos-mais-pobres-e-critica-consumismo-no-natal/",
-   "tags": [
-    "Geral",
-    "Ações Solidárias",
-    "amparo aos pobres",
-    "assistência social",
-    "ceias comunitárias",
-    "celebrações de fim de ano"
-   ]
-  },
-  {
-   "id": "direitos-humanos-com-participacao-popular-um-balanco-da-nossa-atuacao-na-comissao-de-cidad",
-   "titulo": "Direitos humanos com participação popular: um balanço da nossa atuação na Comissão de Cidadania, Direitos humanos e Participação Popular na Alepe",
-   "resumo": "No dia 10 de dezembro de 2026, data em que celebramos os 78 anos da Declaração Universal dos Direitos Humanos, a Assembleia Legislativa de Pernambuco (Alepe) realizou uma sessão solene para marcar o encerramento de um ciclo. Digo...",
-   "corpo_html": "No dia 10 de dezembro de 2026, data em que celebramos os 78 anos da Declaração Universal dos Direitos Humanos, a Assembleia Legislativa de Pernambuco (Alepe) realizou uma sessão solene para marcar o encerramento de um ciclo. Digo encerramento apenas porque estamos em fim de legislatura, mas esta celebração significou, acima de tudo, a reafirmação […]\n<p><a href=\"https://www.brasildefato.com.br/colunista/dani-portela/2026/12/23/direitos-humanos-com-participacao-popular-um-balanco-da-nossa-atuacao-na-comissao-de-cidadania-direitos-humanos-e-participacao-popular-na-alepe/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Dani Portela",
-   "data_iso": "2026-12-23T17:02:39+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/colunista/dani-portela/2026/12/23/direitos-humanos-com-participacao-popular-um-balanco-da-nossa-atuacao-na-comissao-de-cidadania-direitos-humanos-e-participacao-popular-na-alepe/",
-   "tags": [
-    "alepe",
-    "comissão de direitos humanos",
-    "democracia e direitos humanos",
-    "direitos humanos",
-    "pernambuco",
-    "recife"
    ]
   },
   {
@@ -1525,26 +1543,6 @@ window.GM_DADOS = {
     "TSE",
     "Salvador",
     "Crime Eleitoral"
-   ]
-  },
-  {
-   "id": "vanessa-dolce-de-faria-sera-secretaria-geral-do-itamaraty",
-   "titulo": "Vanessa Dolce de Faria será secretária-geral do Itamaraty",
-   "resumo": "O Ministério das Relações Exteriores confirmou nesta segunda-feira (21) a indicação da embaixadora Vanessa Dolce de Faria para o cargo de secretária-geral do Itamaraty. A diplomata integrará a equipe do futuro chanceler, Audo Faleiro,...",
-   "corpo_html": "<p>O Ministério das Relações Exteriores confirmou nesta segunda-feira (21) a indicação da embaixadora Vanessa Dolce de Faria para o cargo de secretária-geral do Itamaraty.</p>\n\n<p>A diplomata integrará a equipe do futuro chanceler, Audo Faleiro, <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros\" target=\"_blank\" rel=\"noopener nofollow\">escolhido pelo presidente Luiz Inácio Lula da Silva para comandar a pasta a partir de 2027</a>.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-11/itamaraty-diplomatas-indigenas-e-quilombolas-tomam-posse-pela-1o-vez\" target=\"_blank\" rel=\"noopener nofollow\">Itamaraty: diplomatas indígenas e quilombolas tomam posse pela 1º vez.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-despedida-ministro-mauro-vieira-diz-que-brasil-saiu-do-isolamento\" target=\"_blank\" rel=\"noopener nofollow\">Em despedida, ministro Mauro Vieira diz que Brasil saiu do isolamento.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros\" target=\"_blank\" rel=\"noopener nofollow\">Lula anuncia Audo Faleiro no MRE e permanência de mais três ministros.</a></li></ul><strong>A Secretaria-Geral é o segundo posto mais importante da hierarquia do Ministério das Relações Exteriores.</strong> Atualmente, a função é ocupada pela embaixadora Maria Laura da Rocha, que também atua como ministra interina durante o processo de transição.</p>\n\nAtuação em gênero\n\n<p><strong>Desde 2023, Vanessa Dolce de Faria ocupa o cargo de alta representante para temas de gênero no Itamaraty</strong>. Antes disso, foi assessora especial da ex-presidenta Dilma Rousseff.</p>\n\n<p>A indicação ocorre em meio a debates internos sobre a promoção da igualdade de gênero na carreira diplomática. A gestão de Mauro Vieira foi alvo de críticas por parte de integrantes do Itamaraty em relação ao avanço de mecanismos de paridade na estrutura do ministério.</p>\n\n<p>A embaixadora também participou de viagens presidenciais ao exterior e de atividades no Brasil ao lado da primeira-dama, Janja da Silva.</p>\n\nApoio de diplomatas\n\n<p>Durante a campanha eleitoral, em outubro, Dolce sofreu ataques do ex-deputado federal Eduardo Bolsonaro, que criticou a atuação dela em temas de gênero.</p>\n\n<p>Na ocasião, associações ligadas à carreira diplomática manifestaram solidariedade à embaixadora. A Associação das Mulheres Diplomatas Brasileiras (AMDB) defendeu o respeito à liberdade de manifestação, à integridade e ao exercício profissional dos servidores do Itamaraty, sem interferências externas ou intimidações.</p>\n\n<p>Em nota, a entidade também demonstrou preocupação com situações de exposição e constrangimento direcionadas a mulheres que integram a carreira diplomática. A associação reafirmou o compromisso com um ambiente institucional baseado no respeito, na pluralidade e nas garantias democráticas.</p>\n\n<p>O Observatório da Política Externa e Inserção Internacional do Brasil (OPEB) também saiu em defesa de Faria. A organização destacou a importância de diplomatas qualificadas na construção de uma política externa aberta ao diálogo, inclusiva e comprometida com a soberania nacional.</p>\n\nTransição no Itamaraty\n\n<p>A confirmação da futura secretária-geral ocorreu no mesmo dia em que o Ministério das Relações Exteriores iniciou oficialmente a transição para a mudança no comando da pasta.</p>\n\n<p>Nesta segunda-feira (21), Audo Faleiro reuniu-se com Maria Laura da Rocha e Vanessa Dolce de Faria. Segundo publicação do Itamaraty nas redes sociais, o encontro marcou o início do processo de transição na estrutura responsável pela condução da diplomacia brasileira.</p>\n\n<p>O nome de Faleiro foi anunciado por Lula no domingo (20), durante uma transmissão ao vivo. Na ocasião, o presidente elogiou o diplomata e afirmou que ele tem “muita qualidade” para assumir o ministério.</p>\n\nTrajetória de Faleiro\n\n<p>Atualmente, Faleiro é assessor-chefe adjunto da Assessoria Especial do Presidente da República, coordenada por Celso Amorim. Formado em agronomia pela Universidade Federal do Paraná (UFPR), ingressou na carreira diplomática em 1996.</p>\n\n<p>Ao longo da trajetória, foi ministro-conselheiro na Embaixada do Brasil em Paris e atuou nas representações brasileiras em Caracas, na Venezuela, e em Quito, no Equador. Também integrou a missão brasileira junto a organismos internacionais em Genebra, na Suíça.</p>\n\n<p>De 2009 a 2015, trabalhou na Assessoria Especial da Presidência da República, durante os governos de Lula e Dilma Rousseff. Em 2023, retornou ao Palácio do Planalto para atuar novamente no assessoramento presidencial.</p>\n\n<p>Mauro Vieira se despediu do cargo no domingo, após o anúncio do sucessor. <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-despedida-ministro-mauro-vieira-diz-que-brasil-saiu-do-isolamento\" target=\"_blank\" rel=\"noopener nofollow\">Em publicação nas redes sociais do Itamaraty</a>, agradeceu a Lula pela confiança e pelo apoio durante os quatro anos em que esteve à frente do ministério no terceiro mandato do presidente.</p>",
-   "imagem": "dados/imagens/vanessa-dolce-de-faria-sera-secretaria-geral-do-itamaraty.jpg",
-   "autor": "Wellton Máximo - Repórter da Agência Brasil",
-   "data_iso": "2026-12-21T20:18:00-03:00",
-   "editoria": "Política",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/vanessa-dolce-de-faria-sera-secretaria-geral-do-itamaraty",
-   "tags": [
-    "diplomacia",
-    "Itamaraty",
-    "equidade de gênero",
-    "Vanessa Dolce de Faria",
-    "Audo Faleiro",
-    "Ministério das Relações Exteriores"
    ]
   },
   {
