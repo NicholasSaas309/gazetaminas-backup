@@ -8,7 +8,7 @@ window.GM_DADOS = {
   "Brasil de Fato"
  ],
  "credito_fonte": "Agência Brasil • ONU News • Agência Pública • Brasil de Fato",
- "atualizado_em": "2026-12-24T03:49:36.926333+00:00",
+ "atualizado_em": "2026-12-24T10:59:56.111229+00:00",
  "editorias": [
   "Política",
   "Economia",
@@ -23,6 +23,65 @@ window.GM_DADOS = {
   "Geral"
  ],
  "noticias": [
+  {
+   "id": "1855246",
+   "titulo": "ONU marca Dia Internacional contra o Crime Cibernético",
+   "resumo": "Mais de dois terços da população mundial utilizaram a internet em 2023; criminosos utilizam vírus, links maliciosos, invadem contas para roubar dados, dinheiro e informações valiosas e depois, em muitos casos, pedir resgate.",
+   "corpo_html": "Mais de dois terços da população mundial utilizaram a internet em 2023; criminosos utilizam vírus, links maliciosos, invadem contas para roubar dados, dinheiro e informações valiosas e depois, em muitos casos, pedir resgate.",
+   "imagem": "dados/imagens/1855246.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-24T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855246",
+   "tags": []
+  },
+  {
+   "id": "1855243",
+   "titulo": "Quênia informa estar há mais de 40 dias sem qualquer caso de ebola",
+   "resumo": "Nação africana atuou para conter disseminação da doença, monitorando infectados e pessoas com quem entraram em contato direto; ao todo, foram nove notificações, com duas mortes e sete recuperações; OMS elogia ação conjunta entre governo,...",
+   "corpo_html": "Nação africana atuou para conter disseminação da doença, monitorando infectados e pessoas com quem entraram em contato direto; ao todo, foram nove notificações, com duas mortes e sete recuperações; OMS elogia ação conjunta entre governo, profissionais de saúde e população.&nbsp;",
+   "imagem": "dados/imagens/1855243.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-24T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855243",
+   "tags": []
+  },
+  {
+   "id": "1855237",
+   "titulo": "Missão de Apuração sobre Irã alerta para aumento da repressão",
+   "resumo": "Especialistas em direitos humanos divulgam comunicado um ano após protestos sobre crise econômica e a resposta brutal do governo; autoridades usam confrontos com Estados Unidos e Israel como “pretexto” para impor leis punitivas e pena de...",
+   "corpo_html": "Especialistas em direitos humanos divulgam comunicado um ano após protestos sobre crise econômica e a resposta brutal do governo; autoridades usam confrontos com Estados Unidos e Israel como “pretexto” para impor leis punitivas e pena de morte, diz texto.",
+   "imagem": "dados/imagens/1855237.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-24T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855237",
+   "tags": []
+  },
+  {
+   "id": "eleicoes-no-brasil-tragedias-climaticas-e-protestos-pelo-mundo-15-imagens-que-marcaram-202",
+   "titulo": "Eleições no Brasil, tragédias climáticas e protestos pelo mundo: 15 imagens que marcaram 2026",
+   "resumo": "Marcado pela escalada da ofensiva militar dos Estados Unidos, por tragédias climáticas de grandes proporções e por mobilizações populares em diferentes partes do mundo, o ano de 2026 deixou imagens que ajudam a contar a história de um...",
+   "corpo_html": "Marcado pela escalada da ofensiva militar dos Estados Unidos, por tragédias climáticas de grandes proporções e por mobilizações populares em diferentes partes do mundo, o ano de 2026 deixou imagens que ajudam a contar a história de um período de intensas disputas políticas, dentro e fora do Brasil. Logo na madrugada de 3 de janeiro, […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/24/eleicoes-no-brasil-tragedias-climaticas-e-protestos-pelo-mundo-15-imagens-que-marcaram-2026/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-24T09:00:00+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/24/eleicoes-no-brasil-tragedias-climaticas-e-protestos-pelo-mundo-15-imagens-que-marcaram-2026/",
+   "tags": [
+    "Geral",
+    "2026",
+    "aiatolá Ali Khamenei",
+    "apagões em Cuba",
+    "ataque dos EUA",
+    "avalanche no nepal"
+   ]
+  },
   {
    "id": "com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-janeiro",
    "titulo": "Com bandeira tarifária verde, energia não terá custo extra em janeiro",
@@ -531,26 +590,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "o-guaiba-em-disputa-navegando-pelas-aguas-da-resistencia-ao-projeto-natureza",
-   "titulo": "O Guaíba em disputa: navegando pelas águas da resistência ao ‘Projeto Natureza’",
-   "resumo": "Nas águas do Guaíba, uma bandeira do Comitê em Defesa do Guaíba e da Pampa é estendida tendo, ao fundo, as chaminés da fábrica de celulose da multinacional chilena CMPC. A bordo do Seival, reconstrução do lanchão utilizado por Giuseppe...",
-   "corpo_html": "Nas águas do Guaíba, uma bandeira do Comitê em Defesa do Guaíba e da Pampa é estendida tendo, ao fundo, as chaminés da fábrica de celulose da multinacional chilena CMPC. A bordo do Seival, reconstrução do lanchão utilizado por Giuseppe Garibaldi durante a Revolução Farroupilha, integrantes de organizações socioambientais navegaram no último domingo (20) em […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/23/o-guaiba-em-disputa-navegando-pelas-aguas-da-resistencia-ao-projeto-natureza/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Rafael Rosa",
-   "data_iso": "2026-12-23T19:28:26+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/23/o-guaiba-em-disputa-navegando-pelas-aguas-da-resistencia-ao-projeto-natureza/",
-   "tags": [
-    "Opinião",
-    "ação civil pública",
-    "água do Guaíba",
-    "amigas da terra brasil",
-    "campos nativos da Pampa",
-    "celulose"
-   ]
-  },
-  {
    "id": "alerta-sonoro-sobre-calor-extremo-foi-o-primeiro-ja-emitido-no-rio",
    "titulo": "Alerta sonoro sobre calor extremo foi o primeiro já emitido no Rio",
    "resumo": "O alerta sonoro da Defesa Civil municipal do Rio de Janeiro sobre o calor extremo, enviado pelo sistema Cell Broadcast na tarde de terça-feira (22), foi o primeiro já utilizado pela cidade para chamar a atenção para os cuidados com a alta...",
@@ -964,6 +1003,71 @@ window.GM_DADOS = {
     "Natal",
     "Observatório Nacional"
    ]
+  },
+  {
+   "id": "1855245",
+   "titulo": "Assembleia Geral da ONU aprova Catherine Pollard como secretária-geral interina",
+   "resumo": "Endossada por aclamação na Assembleia Geral, Pollard se torna a primeira mulher a liderar as Nações Unidas, mandato inicial segue até 28 de fevereiro; em discurso, ela disse que assume cargo com “um profundo sentimento de humildade”.",
+   "corpo_html": "Endossada por aclamação na Assembleia Geral, Pollard se torna a primeira mulher a liderar as Nações Unidas, mandato inicial segue até 28 de fevereiro; em discurso, ela disse que assume cargo com “um profundo sentimento de humildade”.",
+   "imagem": "dados/imagens/1855245.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-23T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855245",
+   "tags": []
+  },
+  {
+   "id": "1855239",
+   "titulo": "Guterres lembra que milhares de pessoas passarão Natal em países em guerra",
+   "resumo": "Líder da ONU descreve situações deploráveis de frio, fome e medo que assola populações acuadas por conflitos ao redor do globo; ele pediu ações concretas pela paz nesta época do ano e após; ao ser perguntado, disse ter \"ótima impressão\" de...",
+   "corpo_html": "Líder da ONU descreve situações deploráveis de frio, fome e medo que assola populações acuadas por conflitos ao redor do globo; ele pediu ações concretas pela paz nesta época do ano e após; ao ser perguntado, disse ter \"ótima impressão\" de Catherine Pollard, indicada a secretária-geral interina.",
+   "imagem": "dados/imagens/1855239.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-23T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855239",
+   "tags": []
+  },
+  {
+   "id": "1855233",
+   "titulo": "Português também é língua de ópera, diz tenor angolano Nelson Ebo",
+   "resumo": "Artista que brilhou em locais de concerto de renome mundial, como Carnegie Hall, quer transformar poesia lusófona em música lírica; ele diz que do semba de Angola à ópera, tudo cabe no português; Ebo foi descoberto ainda adolescente pelo...",
+   "corpo_html": "Artista que brilhou em locais de concerto de renome mundial, como Carnegie Hall, quer transformar poesia lusófona em música lírica; ele diz que do semba de Angola à ópera, tudo cabe no português; Ebo foi descoberto ainda adolescente pelo ex-secretário-geral da ONU, Kofi Annan.&nbsp;",
+   "imagem": "dados/imagens/1855233.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-23T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855233",
+   "tags": []
+  },
+  {
+   "id": "1855236",
+   "titulo": "ONU supera meta de ajuda humanitária e alcança 95 milhões de pessoas este ano",
+   "resumo": "Planejamento inicial era atender 87 milhões; apesar de apenas 46% das necessidades de financiamento terem sido entregues, foco em coordenação e parcerias gerou resultados acima do esperado; em 2027 a organização pretende auxiliar 148...",
+   "corpo_html": "Planejamento inicial era atender 87 milhões; apesar de apenas 46% das necessidades de financiamento terem sido entregues, foco em coordenação e parcerias gerou resultados acima do esperado; em 2027 a organização pretende auxiliar 148 milhões de pessoas afetadas por crises.&nbsp;",
+   "imagem": "dados/imagens/1855236.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-23T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855236",
+   "tags": []
+  },
+  {
+   "id": "1855232",
+   "titulo": "Agência propõe seguro climático contra efeitos do El Niño na América Latina e Caribe",
+   "resumo": "Fenômeno climático ameaça colheitas e segurança alimentar; proposta que ajudar mais 116 mil pessoas na Guatemala, no Haiti e em Honduras; meta é apoiar governos a se prepararem com serviços financeiros e sistemas de alerta precoce; até 16...",
+   "corpo_html": "Fenômeno climático ameaça colheitas e segurança alimentar; proposta que ajudar mais 116 mil pessoas na Guatemala, no Haiti e em Honduras; meta é apoiar governos a se prepararem com serviços financeiros e sistemas de alerta precoce; até 16 milhões a mais podem enfrentar fome aguda até final deste ano.",
+   "imagem": "dados/imagens/1855232.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-23T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855232",
+   "tags": []
   },
   {
    "id": "policia-investiga-morte-durante-abordagem-da-guarda-civil-de-sao-paulo",
@@ -1413,6 +1517,58 @@ window.GM_DADOS = {
     "stf",
     "decisões monocráticas"
    ]
+  },
+  {
+   "id": "1855230",
+   "titulo": "Crianças ucranianas passam seu quinto Natal fugindo da guerra",
+   "resumo": "Unicef alerta para aumento de 79% nas vítimas infantis; menores estão passando boa parte da infância em abrigos e escolas subterrâneas; alertas de ataque aéreo afetaram em média dezenas horas de aprendizado em toda a Ucrânia em apenas um...",
+   "corpo_html": "Unicef alerta para aumento de 79% nas vítimas infantis; menores estão passando boa parte da infância em abrigos e escolas subterrâneas; alertas de ataque aéreo afetaram em média dezenas horas de aprendizado em toda a Ucrânia em apenas um trimestre.",
+   "imagem": "dados/imagens/1855230.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-22T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855230",
+   "tags": []
+  },
+  {
+   "id": "1855221",
+   "titulo": "ONU pede ação urgente contra risco de fome no Sudão do Sul",
+   "resumo": "Agências precisam de apoio com envio de alimentação, nutrição e meios de subsistência para prevenir a fome e salvar vidas antes do período de escassez, momento em que a crise pode se agravar.",
+   "corpo_html": "Agências precisam de apoio com envio de alimentação, nutrição e meios de subsistência para prevenir a fome e salvar vidas antes do período de escassez, momento em que a crise pode se agravar.",
+   "imagem": "dados/imagens/1855221.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-22T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855221",
+   "tags": []
+  },
+  {
+   "id": "1855217",
+   "titulo": "Agência da ONU afirma que comida no Haiti é questão de estabilidade política",
+   "resumo": "Diretor executivo do Programa Mundial de Alimentos diz que paz e segurança alimentar caminham juntas; WFP informou que 650 mil crianças receberam merenda escolar; em nota separada, chefe de agência humanitária da ONU pediu proteção para...",
+   "corpo_html": "Diretor executivo do Programa Mundial de Alimentos diz que paz e segurança alimentar caminham juntas; WFP informou que 650 mil crianças receberam merenda escolar; em nota separada, chefe de agência humanitária da ONU pediu proteção para famílias afetadas por aumento da violência.",
+   "imagem": "dados/imagens/1855217.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-22T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855217",
+   "tags": []
+  },
+  {
+   "id": "1855225",
+   "titulo": "Agência da ONU debate navegação em meio a conflitos e avanços tecnológicos",
+   "resumo": "Comitê de Segurança Marítima da OMI abordou ataques contra embarcações comerciais em áreas de tensão; chefe da organização defendeu mecanismo para aumentar proteção de marinheiros; especialistas avançam em regulação de navios autônomos.",
+   "corpo_html": "Comitê de Segurança Marítima da OMI abordou ataques contra embarcações comerciais em áreas de tensão; chefe da organização defendeu mecanismo para aumentar proteção de marinheiros; especialistas avançam em regulação de navios autônomos.",
+   "imagem": "dados/imagens/1855225.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-22T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855225",
+   "tags": []
   },
   {
    "id": "sao-paulo-distribui-2800-frascos-de-vacina-contra-virus-mpox",
