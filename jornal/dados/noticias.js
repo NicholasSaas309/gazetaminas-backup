@@ -8,7 +8,7 @@ window.GM_DADOS = {
   "Brasil de Fato"
  ],
  "credito_fonte": "Agência Brasil • ONU News • Agência Pública • Brasil de Fato",
- "atualizado_em": "2026-12-25T16:54:43.864646+00:00",
+ "atualizado_em": "2026-12-25T21:42:54.505216+00:00",
  "editorias": [
   "Política",
   "Economia",
@@ -24,6 +24,148 @@ window.GM_DADOS = {
  ],
  "noticias": [
   {
+   "id": "exposicao-no-rio-traz-historia-de-quilombos-do-para-e-do-maranhao",
+   "titulo": "Exposição no Rio traz a história de quilombos do Pará e do Maranhão",
+   "resumo": "A exposição Entre Mares, Rios e Florestas: Ofícios Quilombolas no Pará e no Maranhão, dá ao visitante a oportunidade de conhecer e observar uma história cultural ancestral, que pela resiliência de seus representantes permanece para futuras...",
+   "corpo_html": "<p>A exposição <em>Entre Mares, Rios e Florestas: Ofícios Quilombolas no Pará e no Maranhão</em>, dá ao visitante a oportunidade de conhecer e observar uma história cultural ancestral, que pela resiliência de seus representantes permanece para futuras gerações, apesar de sofrer uma série de ameaças.</p>\n\n<p>Disponível na Galeria Mestre Vitalino, do Museu do Folclore Edson Cordeiro, no Catete, zona sul do Rio, a mostra traz vídeos, fotos, textos, objetos e apresenta um panorama documental, que revela a tradição de duas regiões distantes dentro do estado do Pará, em contato com a Amazônia e o estado do Maranhão.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-e-radio-nacional-exibem-especial-de-natal-de-teresa-cristina\" target=\"_blank\" rel=\"noopener nofollow\">TV Brasil e Rádio Nacional exibem especial de Natal de Teresa Cristina.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/natal-saiba-como-diferentes-religioes-celebram-o-nascimento-de-cristo\" target=\"_blank\" rel=\"noopener nofollow\">Natal: saiba como diferentes religiões celebram o nascimento de Cristo.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/recordar-tv-especial-de-natal-celebra-clara-nunes-na-tv-brasil\" target=\"_blank\" rel=\"noopener nofollow\">Recordar TV especial de Natal celebra Clara Nunes na TV Brasil.</a></li></ul>As visitas podem ser feitas até 27 de agosto de 2027, de terça a sexta-feira, das 10h às 18h. Sábados, domingos e feriados, das 11h às 17h. A entrada é gratuita</p>\n\n<p><strong>A mostra é resultado de pesquisas da antropóloga carioca Luciana Gonçalves de Carvalho, moradora há 17 anos de Santarém.</strong> Como pesquisadora da Universidade Federal do Oeste do Pará (Ufopa), desenvolveu os estudos por meio dos projetos Patrimônio Cultural-Natural de Quilombos: Novas Experimentações com o Inventário Nacional de Referências Culturais e Ensino com Foco em Gestão Territorial, Direitos Culturais e Desenvolvimento em Comunidades Quilombolas.</p>\n\n<p>Luciana é membro do Conselho Consultivo do Patrimônio Cultural, junto ao Iphan, e do Órgão de Avaliação da Convenção para Salvaguarda do Patrimônio Cultural Imaterial, junto à Unesco.</p>\n\n<p>“Foram documentados seis ofícios tradicionais em 47 comunidades quilombolas, distribuídas em 18 territórios localizados nos municípios de Santarém e Oriximiná, no Pará, e Icatu, no Maranhão”, explicou a antropóloga à <strong>Agência Brasil</strong>, acrescentando que a pesquisa foi feita em 2024 e 2025.</p>\n\nDificuldades\n\n<p><strong>Entre as descobertas mais importantes, a pesquisadora destacou os ofícios tradicionalmente praticados nas comunidades quilombolas que envolvem conhecimentos tradicionais e fazem parte do patrimônio cultural dessas comunidades, associados a recursos naturais e aos ciclos, das águas, dos animais e das plantas, além de técnicas corporais e métodos sustentáveis de manejo de ambientes florestais e aquáticos.</strong></p>\n\n<blockquote>\n<p>“Esse patrimônio cultural depende fundamentalmente da garantia de acesso ao território e da conservação da biodiversidade. A mera existência de unidades de conservação da natureza não só não garante a disponibilidade de recursos naturais; ao contrário, em alguns casos, as normas de gestão das unidades restringem o acesso dos quilombolas aos recursos dos quais sempre dependeram”, defendeu a pesquisadora.</p>\n</blockquote>\n\n<p>A antropóloga chamou atenção para o território quilombola Alto Trombetas II, em Oriximiná, onde há duas unidades de conservação, mas, ainda assim, sofre com a exploração externa.</p>\n\n<p>“Na Floresta Nacional Saracá-Taquera, a mineração de bauxita provocou a derrubada de tantas árvores de copaíba que, agora, para extrair o óleo, os quilombolas têm que se deslocar por duas semanas até chegar aos copaibais”, disse.</p>\n\n<p>Membro da Associação das Comunidades Remanescentes de Quilombo do Alto Trombetas II, em Oriximiná, no Oeste do Pará, Nelson Cordeiro entrou com pedido de novo mapeamento da região, que compreende nove territórios.</p>\n\n<p>“Estamos em busca de apoio para reverter a situação atual. As ações de reflorestamento não chegam a 10% do que já nos foi tomado. Daqui a 20 anos, pode ser que tudo esteja extinto. Mas creio muito na defesa da floresta. Talvez eu não veja, mas meus netos sim, e viverão numa área renovada”, contou em texto divulgado pelo Museu do Folclore.</p>\n\n<p>Outra área que também enfrenta problemas, apontada pela pesquisadora, é a dos quilombos de Santarém, onde a coleta de açaí e a pesca artesanal “estão ameaçadas pela expansão portuária, que agride os igapós e lagos”.</p>\n\n<p><strong>Em Santa Maria de Guaxenduba, mesmo estando dentro da Reserva Extrativista Baía do Tubarão, como relatou, “invasores realizam sobrepesca e extraem madeira do mangue, afetando a disponibilidade de caranguejos e mariscos para cata”.</strong></p>\n\n<p>O quilombo de Élida Torres, da Associação Quilombola de Santa Maria de Guaxenduba, Icatu, no Maranhão, tem 412 anos. Lá, mais de 100 famílias vivem da agricultura e da pesca. Élida lembrou que a região é histórica, porque em 1614 ocorreu a Batalha de Guaxenduba.  Há um forte em ruínas no local.</p>\n\n<p>“História essa que está sendo esquecida e poderia ser revitalizada, ser Patrimônio da Humanidade ou Patrimônio Histórico Cultural. Isso está se perdendo. Começou com essa luta que foi a Batalha de Guaxenduba e daí foi se criando o quilombo. A gente precisa preservar essa história. Que esse forte seja revitalizado, porque faz parte da nossa história de resistência também”, indicou à <strong>Agência Brasil</strong>.</p>\n\n<p>A região ainda enfrenta a especulação imobiliária. “Como aqui é uma praia, um quilombo que fica em frente ao mar, a especulação imobiliária é grandíssima. São pessoas vindo de fora fazendo propostas indecentes, querendo fazer resort, querendo tomar o nosso território a qualquer custo”, afirmou.</p>\n\nSugestões\n\n<p>Diante das ameaças, a pesquisadora sugeriu agilizar a titulação dos territórios quilombolas, uma vez que os processos na região levam mais de 20 anos; maior articulação entre Iphan e ICMBio em torno de medidas que viabilizem a proteção integrada do patrimônio cultural e natural das comunidades quilombolas, medidas que, conforme resumiu, hoje se conflitam; e promover a inserção e a valorização dos produtos quilombolas nos mercados, sem dependência de atravessadores.</p>\n\nExposição\n\n<p>Para Luciana, ocupar a Galeria Mestre Vitalino no Museu de Folclore com a exposição é uma oportunidade privilegiada para divulgar os resultados da pesquisa e o trabalho das comunidades.</p>\n\n<blockquote>\n<p>“É importante que as pessoas conheçam os trabalhos das comunidades e entendam os riscos envolvidos nos ofícios para aprender a valorizar produtos como o açaí e a castanha, por exemplo”, disse.</p>\n</blockquote>\n\n<p>A pesquisadora destacou que principalmente em um momento em que a Amazônia está passando por tantas queimadas, divulgar a região é fundamental.</p>\n\n<p>Para o Museu do Folclore, ao apresentar esses saberes e práticas, a exposição chama a atenção para a importância de garantir os direitos territoriais, preservar os ambientes naturais e possibilitar que as comunidades participem nas decisões sobre seus territórios.</p>\n\n<p>“Condições essenciais para que os conhecimentos tradicionais continuem a ser praticados, transmitidos e recriados”, apontou.</p>\n\n<p>Os recursos para a realização das pesquisas saíram do Programa Nacional do Patrimônio Imaterial do Instituto do Patrimônio Histórico e Artístico Nacional (Iphan) e do Programa de Desenvolvimento Acadêmico Abdias Nascimento, da Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (Capes).</p>",
+   "imagem": "dados/imagens/exposicao-no-rio-traz-historia-de-quilombos-do-para-e-do-maranhao.jpeg",
+   "autor": "Cristina Índio do Brasil - Repórter da Agência Brasil",
+   "data_iso": "2026-12-25T17:24:00-03:00",
+   "editoria": "Cultura",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/exposicao-no-rio-traz-historia-de-quilombos-do-para-e-do-maranhao",
+   "tags": [
+    "Museu do Folclore Edson Cordeiro",
+    "quilombolas",
+    "UFOPA",
+    "Pará",
+    "Maranhão"
+   ]
+  },
+  {
+   "id": "perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027",
+   "titulo": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
+   "resumo": "O perdão das dívidas previdenciárias dos microempreendedores individuais (MEIs) no ano que vem será automático e gratuito, sem a necessidade de solicitação. O cancelamento começará em 1º de janeiro de 2027 e beneficiará cerca de 4 milhões...",
+   "corpo_html": "<p>O perdão das dívidas previdenciárias dos microempreendedores individuais (MEIs) no ano que vem será automático e gratuito, sem a necessidade de solicitação.</p>\n\n<p><strong>O cancelamento começará em 1º de janeiro de 2027 e beneficiará cerca de 4 milhões de contribuintes</strong>, segundo a Procuradoria-Geral da Fazenda Nacional (PGFN).</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-06/mtur-microempreendedoras-vitimas-de-violencia-terao-credito-especial\" target=\"_blank\" rel=\"noopener nofollow\">Microempreendedoras vítimas de violência terão crédito especial.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-10/perdao-das-dividas-de-meis-e-medida-fiscal-necessaria-diz-ministro\" target=\"_blank\" rel=\"noopener nofollow\">Perdão das dívidas de MEIs é medida fiscal “necessária”, diz ministro.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-10/perdao-de-dividas-e-novo-teto-do-mei-entenda-o-que-muda\" target=\"_blank\" rel=\"noopener nofollow\">Perdão de dívidas e novo teto do MEI: entenda o que muda.</a></li></ul>Serão zerados os débitos federais do empreendedor com o Instituto Nacional do Seguro Social (INSS) vencidos até 13 de outubro de 2026.</p>\n\n<p>Tanto os inscritos na Dívida Ativa da União quanto os não inscritos e administrados pela Receita Federal estão incluídos no cancelamento. Juros e multas também serão abatidos. </p>\n\nDívida Ativa da União\n\n<p>No caso dos débitos inscritos na Dívida Ativa da União, basta acessar a página <a href=\"https://www.regularize.pgfn.gov.br/\" target=\"_blank\" rel=\"noopener nofollow\">Regularize</a> e verificar se o código de receita 1573 consta no extrato detalhado.</p>\n\n<p><strong>A PGFN recomenda que o contribuinte aguarde até 10 de janeiro para consultar se o saldo foi zerado no portal</strong>. As dívidas não inscritas podem ser acompanhadas no <em>site</em> de serviços da Receita Federal.</p>\n\nComo não perder o benefício\n\n<p>Para quem seguir com o MEI ativo, será necessário pagar em dia as parcelas do Documento de Arrecadação do Simples Nacional do MEI (DAS-MEI) de janeiro a junho de 2027. <strong>Caso haja atrasos no ano que vem, o benefício será perdido e as dívidas voltarão a ser cobradas.</strong></p>\n\n<p>O perdão não será automático para dívidas em discussão na Justiça. Segundo a Procuradoria, o contribuinte deverá desistir do processo, sem pagar honorários advocatícios. </p>\n\nRisco de golpes\n\n<p>O procurador-geral adjunto da Dívida Ativa da União e do Fundo de Garantia do Tempo de Serviço (FGTS) da PGFN, Theo Lucas Borges, alerta para possíveis golpes em nome do órgão.</p>\n\n<p><strong>A orientação é não clicar em links suspeitos, não fornecer dados pessoais ou bancários em <em>sites</em> não oficiais e utilizar apenas os canais de atendimento da Procuradoria e o portal de serviços da Receita Federal.</strong></p>\n\n<blockquote>\n<p>“Para ter acesso ao benefício, não é preciso pagar nenhuma taxa, nem contratar advogado ou contador. Será tudo automático e gratuito”, reforça o procurador.</p>\n</blockquote>\n\n<p><em>*Estagiária sob supervisão da jornalista Mariana Tokarnia.</em></p>",
+   "imagem": "dados/imagens/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027.jpg",
+   "autor": "Ana Beatriz Oliveira*",
+   "data_iso": "2026-12-25T17:05:00-03:00",
+   "editoria": "Economia",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027",
+   "tags": [
+    "MEI",
+    "microempreendedor individual",
+    "dívidas",
+    "PGFN",
+    "INSS"
+   ]
+  },
+  {
+   "id": "arborizacao-ajuda-reduzir-calor-extremo-nas-cidades-em-ate-8degc",
+   "titulo": "Arborização ajuda a reduzir calor extremo nas cidades em até 8°C",
+   "resumo": "Nesta quarta-feira (24), o Rio de Janeiro entrou, pela primeira vez na história, no nível 5 de calor, o estágio mais elevado do protocolo da prefeitura da capital. Mas o impacto não é igual para todo mundo. Uma análise da organização de...",
+   "corpo_html": "<p>Nesta quarta-feira (24), o Rio de Janeiro entrou, pela primeira vez na história, no nível 5 de calor, o estágio mais elevado do protocolo da prefeitura da capital. Mas o impacto não é igual para todo mundo.</p>\n\n<p>Uma análise da organização de pesquisa WRI Brasil, feita em mais de 60 cidades pelo mundo, mostra que <strong>muitas áreas que poderiam receber plantio estão subaproveitadas, principalmente ao longo das ruas.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/mato-grosso-do-sul-sofre-com-chuvas-duas-mortes-foram-confirmadas\" target=\"_blank\" rel=\"noopener nofollow\">Mato Grosso do Sul sofre com chuvas; duas mortes foram confirmadas.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/cidade-de-sao-paulo-registra-maior-temperatura-do-ano-369c\" target=\"_blank\" rel=\"noopener nofollow\">Cidade de São Paulo registra a maior temperatura do ano: 36,9ᵒC.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/santarem-volta-registrar-muita-fumaca-e-baixa-qualidade-do-ar\" target=\"_blank\" rel=\"noopener nofollow\">Santarém volta a registrar fumaça e baixa qualidade do ar.</a></li></ul><strong>O estudo revela também que bairros com alta cobertura de copas já provam que é possível resfriar o ambiente e diminuir bastante a exposição da população.</strong></p>\n\n<p><strong>Segundo os dados, as árvores podem melhorar o conforto térmico de 2°C até 8°C, </strong>com a sombra e a evapotranspiração, uma espécie de ar-condicionado natural. Um dos efeitos das altas temperaturas são as chamadas ilhas de calor, formadas pelo asfalto, pelo concreto e pela falta de sombras.</p>\n\n<p>O gestor público e idealizador do projeto de plantio de mudas Arboriza Já, Pedro Nassif, analisa a importância da educação ambiental e avalia que a desigualdade na arborização das cidades, em geral, é fruto de interesses elitistas:</p>\n\n<p>\"Quando nós vamos às escolas, quando nós conversamos com os adolescentes, com as crianças, com os jovens e adultos, o que a gente tenta fazer nesse momento é explicar essa diferença. É mostrar que arborização urbana é política, e meio ambiente tem que estar integrado na cidade e servir como infraestrutura para bairros melhores e mais valorizados.\"</p>\n\n<p>Quem mora em bairro com pouca arborização sente uma sensação térmica bem mais intensa do que quem vive em regiões com mais verde. </p>\n\nRio de Janeiro\n\n<p>No Rio de Janeiro, a Secretaria Municipal de Meio Ambiente e Clima estabeleceu a meta de plantar 200 mil mudas até 2028. Para isso, criou, em dezembro de 2025, o programa Planta Mais Rio, em parceria com a Fundação Parques e Jardins.</p>\n\n<p>A proposta é ampliar o verde em calçadas, praças e outros espaços públicos, com espécies nativas da Mata Atlântica, priorizando as zonas norte e oeste, que têm menor cobertura e sofrem mais com a crise climática.</p>\n\n<p><strong>O morador<a href=\"https://ambienteclima.prefeitura.rio/planta-mais-rio/\" target=\"_blank\" rel=\"noopener nofollow\"> pode pedir o plantio na rua</a> pela central 1746, por telefone, site, aplicativo ou WhatsApp.</strong></p>\n\n<p>De acordo com a prefeitura, em julho se somaram mais de 406 mil mudas plantadas desde 2023, contando com programas como o Planta+RIO, o Bosques Cariocas e o Refloresta Rio, que já ultrapassou 10,8 milhões mudas.</p>\n\n<p>Ouça na <strong>Radioagência Nacional</strong>:</p>\n\n<!-- scald=483802:cheio_8colunas -->\n    \n        \n            \n                \n            \n        \n    \n\n<!-- END scald=483802 -->\n<br>\n<!--END copyright=483802-->",
+   "imagem": "dados/imagens/arborizacao-ajuda-reduzir-calor-extremo-nas-cidades-em-ate-8degc.jpg",
+   "autor": "Tatiana Alves - Repórter da Rádio Nacional",
+   "data_iso": "2026-12-25T16:31:00-03:00",
+   "editoria": "Meio Ambiente",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/arborizacao-ajuda-reduzir-calor-extremo-nas-cidades-em-ate-8degc",
+   "tags": [
+    "calor",
+    "emergência ambiental",
+    "Arborização",
+    "Multimídia"
+   ]
+  },
+  {
+   "id": "banco-do-brasil-passa-vender-esim-dos-correios-por-aplicativo",
+   "titulo": "Banco do Brasil passa a vender eSIM dos Correios por aplicativo",
+   "resumo": "O Banco do Brasil (BB) passou a oferecer o eSIM Correios Celular no Shopping BB, marketplace integrado ao aplicativo da instituição. A novidade permite contratar linhas móveis pré-pagas diretamente pelo App BB, sem a necessidade de...",
+   "corpo_html": "<p><strong>O Banco do Brasil (BB) passou a oferecer o eSIM Correios Celular no Shopping BB, marketplace integrado ao aplicativo da instituição. A novidade permite contratar linhas móveis pré-pagas diretamente pelo App BB, sem a necessidade de adquirir um chip físico.</strong></p>\n\n<p>A funcionalidade utiliza a estrutura tecnológica já empregada na comercialização de gift cards (cartões de presente). Segundo o banco, o modelo facilita a inclusão de novos serviços e pode ser ampliado para outras ofertas e parceiros.</p>\n\nPlanos e contratação\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/calor-deve-predominar-na-maior-parte-do-pais\" target=\"_blank\" rel=\"noopener nofollow\">Onda de calor predomina em grande parte do país neste Natal .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/brincar-com-criancas-pode-ser-o-melhor-presente-diz-pesquisadora\" target=\"_blank\" rel=\"noopener nofollow\">Brincar com as crianças pode ser o melhor presente, diz pesquisadora .</a></li></ul><strong>Os planos disponíveis custam entre R$ 30 e R$ 75, com franquias de internet de 10 gigabytes (GB) a 35 GB. O eSIM tem custo inicial de R$ 5.</strong></p>\n\n<p><strong>Para contratar o serviço, o cliente deve consultar os planos no aplicativo, verificar se o smartphone é compatível com a tecnologia e concluir o pagamento. Após a confirmação, recebe um Código QR e um código para instalar o eSIM no aparelho.</strong></p>\n\n<p>A ativação da linha exige a realização de uma ligação, seguindo as orientações da Correios Celular.</p>\n\n<p>O pagamento pode ser feito por débito em conta-corrente ou poupança, cartão de crédito ou pontos Livelo.</p>\n\nServiços integrados\n\n<p>A chegada do eSIM amplia a oferta de soluções de telefonia disponíveis no Shopping BB. A plataforma já comercializa smartphones, oferece assinatura de aparelhos, seguros para celulares e recargas de linhas pré-pagas.</p>\n\n<p>Desde dezembro de 2024, os clientes também podem recarregar linhas da Correios Celular pelo aplicativo. Com a nova opção, passam a ter acesso à contratação de uma linha e às recargas posteriores em um único ambiente digital.</p>\n\n<p>A iniciativa também amplia os canais de distribuição da operadora, por meio de uma solução desenvolvida com parceiros responsáveis pela integração tecnológica e pela operação de telefonia.</p>\n\nMarketplace do banco\n\n<p>O Shopping BB é o marketplace do Banco do Brasil integrado ao aplicativo da instituição. A plataforma reúne lojas, marcas, produtos e serviços, além de oferecer benefícios como <em>cashback</em> (devolução parcial de compras), cartões de presentes, recargas e condições especiais de pagamento.</p>\n\n<p>A inclusão do eSIM faz parte da estratégia do banco de ampliar o ecossistema digital e diversificar os serviços disponíveis aos clientes.</p>",
+   "imagem": "dados/imagens/banco-do-brasil-passa-vender-esim-dos-correios-por-aplicativo.jpg",
+   "autor": "Wellton Máximo - Repórter da Agência Brasil",
+   "data_iso": "2026-12-25T16:02:00-03:00",
+   "editoria": "Geral",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/banco-do-brasil-passa-vender-esim-dos-correios-por-aplicativo",
+   "tags": [
+    "eSim",
+    "Correios",
+    "bb"
+   ]
+  },
+  {
+   "id": "mato-grosso-do-sul-sofre-com-chuvas-duas-mortes-foram-confirmadas",
+   "titulo": "Mato Grosso do Sul sofre com chuvas; duas mortes foram confirmadas",
+   "resumo": "O El Niño tem mexido com o clima em todo o país. Se em alguns estados o sol forte e o calor intenso têm predominado, como no Rio de Janeiro, Minas Gerais e Bahia, no Mato Grosso do Sul o cenário é diferente. O estado passa o Natal debaixo...",
+   "corpo_html": "<p>O <a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/verao-sob-o-efeito-do-el-nino-tera-calor-excessivo-e-chuvas-extremas\" target=\"_blank\" rel=\"noopener nofollow\">El Niño</a> tem mexido com o clima em todo o país. Se em alguns estados o sol forte e o calor intenso têm predominado, como no Rio de Janeiro, Minas Gerais e Bahia, <strong>no Mato Grosso do Sul o cenário é diferente. O estado passa o Natal debaixo d’água, com inundações em pelo menos 63 dos 79 municípios. Duas mortes foram confirmadas, ambas na cidade de Fátima do Sul.</strong></p>\n\n<blockquote>\n<p>“Esse é o mais grave: a perda de vidas, a perda de pessoas. Isso não tem como reconstituir. Temos um profundo pesar por essas pessoas que perderam a vida e por aquelas que perderam suas casas e agora estão sendo amparadas pelos municípios e pelo Estado”, disse o governador Eduardo Riedel.</p>\n</blockquote>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/cidade-de-sao-paulo-registra-maior-temperatura-do-ano-369c\" target=\"_blank\" rel=\"noopener nofollow\">Cidade de São Paulo registra a maior temperatura do ano: 36,9ᵒC.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/santarem-volta-registrar-muita-fumaca-e-baixa-qualidade-do-ar\" target=\"_blank\" rel=\"noopener nofollow\">Santarém volta a registrar fumaça e baixa qualidade do ar.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/ondas-de-calor-sao-desastres-silenciosos-alerta-pesquisadora\" target=\"_blank\" rel=\"noopener nofollow\">Ondas de calor são desastres silenciosos, alerta pesquisadora.</a></li></ul><strong>Mais da metade das cidades sul-mato-grossenses estão sob decreto de situação de emergência ou calamidade pública.</strong></p>\n\n<p>Entre os municípios mais atingidos, estão, além de Fátima do Sul, Bela Vista, Ponta Porã e Porto Murtinho. Aldeias indígenas na cidade de Antônio João também sofreram gravemente com as chuvas das últimas semanas. A Defesa Civil do estado tem percorrido vários municípios, entregando ajuda humanitária, como alimentos, roupas e produtos de limpeza.</p>\n\n<p>Várias rodovias foram obstruídas pelas enchentes. Segundo o governo do estado, em nota divulgada na última quarta-feira (23), 20 pontos em rodovias haviam sido liberados, e outras 31 ainda estavam obstruídas<strong>. Entre os pontos obstruídos, estão trechos das rodovias MS-384, MS-270, MS-382 e MS-164, entre eles a ponte sobre o Rio Dourado. O governo afirma trabalhar pela liberação.</strong></p>\n\nShow beneficente\n\n<p>Duplas sertanejas se mobilizaram e organizaram um show beneficente em Campo Grande, o Sertanejo por MS, para recolher doações para as famílias atingidas. O evento ocorrerá no próximo domingo (27) e tem o apoio do governo do estado. O ingresso é 1kg de alimento ou um kit de limpeza.</p>",
+   "imagem": "dados/imagens/mato-grosso-do-sul-sofre-com-chuvas-duas-mortes-foram-confirmadas.jpg",
+   "autor": "Marcelo Brandão – Repórter da Agência Brasil",
+   "data_iso": "2026-12-25T15:14:00-03:00",
+   "editoria": "Meio Ambiente",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/mato-grosso-do-sul-sofre-com-chuvas-duas-mortes-foram-confirmadas",
+   "tags": [
+    "Emergência Ambiental",
+    "El Niño",
+    "Mato Grosso do Sul"
+   ]
+  },
+  {
+   "id": "sindrome-respiratoria-aguda-grave-mantem-aumento-no-pais",
+   "titulo": "Síndrome Respiratória Aguda Grave mantém aumento no país",
+   "resumo": "A atualização do Boletim InfoGripe da Fiocruz mostra que os casos de Síndrome Respiratória Aguda Grave (SRAG) continuam com sinal de crescimento em todo o país. Divulgado nesta qunta-feira (24), o levantamento mostra que seis de 27 estados...",
+   "corpo_html": "<p><strong>A atualização do Boletim InfoGripe da Fiocruz mostra que os casos de Síndrome Respiratória Aguda Grave (SRAG) continuam com sinal de crescimento em todo o país.</strong></p>\n\n<p>Divulgado nesta qunta-feira (24), o levantamento mostra que seis de 27 estados apresentam incidência de SRAG em nível alerta, risco ou alto risco, com tendência de crescimento no longo prazo. São eles: Pará, Maranhão, Mato Grosso do Sul, Minas Gerais, Rio de Janeiro e Santa Catarina.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/covid-19-nova-variante-ja-se-espalhou-para-todas-regioes-do-brasil\" target=\"_blank\" rel=\"noopener nofollow\">Covid-19: nova variante já se espalhou para todas as regiões do Brasil.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-manda-recolher-alvejante-esmaltes-e-finalizador-de-cabelo\" target=\"_blank\" rel=\"noopener nofollow\">Anvisa manda recolher alvejante, esmaltes e finalizador de cabelo.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/cerca-de-95-dos-idosos-e-gestantes-estao-com-vacina-da-covid-atrasada\" target=\"_blank\" rel=\"noopener nofollow\">Cerca de 95% dos idosos e gestantes estão com vacina da covid atrasada.</a></li></ul>Conforme divulgou a Agência Fiocruz de Notícias, o aumento de SRAG no Mato Grosso do Sul, Minas Gerais e Rio de Janeiro continua sendo impulsionado pela covid-19. No Rio de Janeiro e no Pará, a influenza A também contribui para o incremento de SRAG. A análise é referente à Semana Epidemiológica (SE) 50 (13 a 19/12).</p>\n\n<p>Segundo o boletim, oito das 27 capitais brasileiras apresentam nível de atividade de SRAG em alerta, risco ou alto risco com sinal de crescimento na tendência de longo prazo até a SE 50.</p>\n\n<p>São elas: Belém (Pará), Belo Horizonte (Minas Gerais), Boa Vista (Roraima), Campo Grande (Mato Grosso do Sul), Florianópolis (Santa Catarina), João Pessoa (Paraíba), Porto Velho (Rondônia) e Rio de Janeiro (Rio de Janeiro).</p>\n\n<p>Com relação aos casos de SRAG por covid-19, permanece o aumento na região centro-sul e em alguns estados do Nordeste (Pernambuco, Sergipe, Paraíba e Ceará), atingindo níveis moderados a muito altos de incidência no Espírito Santo, Minas Gerais, Mato Grosso do Sul, Paraná, Santa Catarina e Rio de Janeiro.</p>\n\n<p>No Distrito Federal (DF) e na Bahia, os casos de SRAG por covid-19 mostram sinais de desaceleração do crescimento ou início de queda.</p>\n\n<p><strong>Segundo a análise, a incidência semanal média de SRAG por covid-19 é maior entre crianças menores de dois anos, enquanto a mortalidade é mais elevada entre os idosos.</strong></p>\n\n<p>Segundo o boletim, o aumento de SRAG por covid-19 coincide com a<a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/covid-19-nova-variante-ja-se-espalhou-para-todas-regioes-do-brasil\" target=\"_blank\" rel=\"noopener nofollow\"> maior frequência da variante PJ.2.1 do Sars-CoV-2 no país</a>. Levantamento do Instituto Oswaldo Cruz (IOC/Fiocruz) identificou essa variante em 17 unidades federativas. Os dados também indicam que essa se tornou a linhagem mais frequente entre as amostras de Sars-CoV-2 sequenciadas no Brasil.</p>\n\n<p><em>*Com informações da Agência Fiocruz de Notícias</em></p>",
+   "imagem": "dados/imagens/sindrome-respiratoria-aguda-grave-mantem-aumento-no-pais.jpg",
+   "autor": "Agência Brasil",
+   "data_iso": "2026-12-25T14:44:00-03:00",
+   "editoria": "Saúde",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sindrome-respiratoria-aguda-grave-mantem-aumento-no-pais",
+   "tags": [
+    "SRAG",
+    "Fiocruz Boletim Infogripe"
+   ]
+  },
+  {
+   "id": "triplice-fronteira-recebe-unidade-da-casa-da-mulher-brasileira",
+   "titulo": "Tríplice fronteira recebe unidade da Casa da Mulher Brasileira",
+   "resumo": "O Brasil ganhou a primeira Casa da Mulher Brasileira (CMB) de Fronteira do país. Conforme o Ministério das Mulheres (Mmulheres), a unidade, que foi inaugurada em Foz do Iguaçu, no Paraná, vai reunir em um único espaço, “serviços de...",
+   "corpo_html": "<p><strong>O Brasil ganhou a primeira Casa da Mulher Brasileira (CMB) de Fronteira do país. </strong>Conforme o Ministério das Mulheres (Mmulheres), a unidade, que foi inaugurada em Foz do Iguaçu, no Paraná, vai reunir em um único espaço, “serviços de acolhimento e triagem, atendimento psicossocial, alojamento de passagem e promoção da autonomia econômica.</p>\n\n<p><strong>Além disso, terá Delegacia Especializada de Atendimento à Mulher (DEAM), Patrulha Maria da Penha, Núcleo de Violência Doméstica e Familiar do Tribunal de Justiça, Defensoria Pública, promotoria especializada, brinquedoteca e central de transporte. Os serviços serão implantados gradativamente.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/brincar-com-criancas-pode-ser-o-melhor-presente-diz-pesquisadora\" target=\"_blank\" rel=\"noopener nofollow\">Brincar com as crianças pode ser o melhor presente, diz pesquisadora .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/governo-publica-decreto-que-regulamenta-salario-paternidade\" target=\"_blank\" rel=\"noopener nofollow\">Governo publica decreto que regulamenta salário-paternidade .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/governo-e-justica-reconhecem-erro-na-prisao-de-chineses-na-ditadura\" target=\"_blank\" rel=\"noopener nofollow\">Governo e Justiça reconhecem erro na prisão de chineses na ditadura.</a></li></ul>Os serviços vão fortalecer a rede de proteção, calculada pelo ministério em aproximadamente 154 mil mulheres e meninas.</p>\n\n<p>“Com a entrega da 14ª Casa da Mulher Brasileira, avançamos na ampliação da rede de proteção e reafirmamos o compromisso de fazer com que as políticas públicas cheguem às mulheres em todos os territórios”, destacou a ministra das Mulheres, Márcia Lopes, em texto do MMulheres..</p>\n\n<p><strong>A expectativa é alargar a rede de combate à violência contra as mulheres, levando em consideração as características específicas da tríplice fronteira entre Brasil, Paraguai e Argentina.</strong></p>\n\n<p>“Esta primeira unidade de fronteira tem um significado especial, porque reconhece as diferentes realidades vividas pelas mulheres, incluindo migrantes e estrangeiras. Ela reforça a necessidade de uma atuação integrada para garantir acolhimento, proteção, acesso à Justiça e o direito de viver sem violência”, completou Márcia Lopes.</p>\n\n<p>A iniciativa parte de uma parceria do MMulheres com a empresa de energia Itaipu Binacional; o Itaipu Parquetec, ecossistema de inovação que atua como parque tecnológico e Instituto de Ciência e Tecnologia (ICT); o governo do Paraná e a Prefeitura de Foz do Iguaçu (PR).</p>\n\n<p>O projeto desenvolvido pelo Itaipu Parquetec teve o investimento de R$ 11,1 milhões da Itaipu Binacional. Quando estiver em pleno funcionamento, a Casa construída em uma área de 1,6 mil m²  terá a capacidade de fazer até 1,6 mil atendimentos por mês.</p>\n\n<p>O Itaipu Parquetec conecta empresas, universidades, governos e a sociedade civil para impulsionar soluções inovadoras que contribuem para o desenvolvimento do território e geram bem-estar social. </p>\n\nImplantação\n\n<p>No período de transição de 45 dias, valendo a partir do início das atividades administrativas, o funcionamento será de segunda a sexta-feira, das 8h às 14h, para estruturação administrativa, instalação de sistemas, treinamento das equipes e pactuação dos fluxos de atendimento. Depois desse prazo, a Casa da Mulher Brasileira funcionará 24 horas por dia, sete dias por semana, de acordo com os regimes próprios de atendimento dos órgãos parceiros.</p>\n\n<p>“A data de início dos atendimentos pela Casa será divulgada oficialmente pela Secretaria Municipal da Mulher”, informou o MMulheres.</p>\n\n<p>Nessa fase de implantação da Casa, o atendimento às mulheres será realizado pelo CRAM, na Avenida Gramado, nº 209, Bairro Itaipu A, em regime de plantão. “Mulheres em situação de violência também podem buscar orientação gratuita pelo Ligue 180. Em caso de emergência, devem acionar a Polícia Militar pelo 190”, alertou o ministério.</p>\n\n<p>Por causa das particularidades sociais, culturais e linguísticas da região, o  MMulheres  prepara um Modelo de Atendimento Integral de Fronteira, que vai determinar a elaboração de protocolos especializados e mecanismos de cooperação. Para este trabalho, o ministério fez a formação inicial de cerca de 30 profissionais.</p>\n\n<p>Com a unidade de Foz do Iguaçu, o Paraná tem agora duas Casas da Mulher Brasileira. A outra é em Curitiba, inaugurada em junho de 2016. O estado tem também Centros de Referência da Mulher Brasileira em Francisco Beltrão e Guarapuava e unidades em implantação em Londrina e Pontal do Paraná.</p>\n\n<p>Os números mostram a necessidade da ampliação da rede de proteção e de investimentos em políticas públicas de prevenção e enfrentamento à violência contra as mulheres. De janeiro e novembro de 2026, foram registrados no Paraná 88 feminicídios e 159 tentativas de feminicídio, enquanto no ano anterior tinham sido 79 e 137, respectivamente.</p>\n\n<p>Desde 2023, o governo federal anunciou mais de R$ 323 milhões em investimentos em Casas e Centros de Referência da Mulher Brasileira. Somente em 2026, somaram R$ 77,8 milhões para a implementação desses equipamentos.</p>\n\n<p>“No período, foram inauguradas sete novas Casas da Mulher Brasileira, na Bahia, no Piauí, no Pará, no Tocantins, no Amapá, em Sergipe e no Paraná, além de 17 Centros de Referência da Mulher Brasileira, distribuídos por oito estados e pelo Distrito Federal”, informou o ministério.</p>\n\n<p>Segundo o MMulheres, a expansão faz parte das ações do Pacto Brasil contra o Feminicídio e a parceria com a Itaipu Binacional e o Itaipu Parquetec prevê também a implantação de uma Casa da Mulher Brasileira em Ponta Porã (MS), na fronteira com o Paraguai.</p>",
+   "imagem": "dados/imagens/triplice-fronteira-recebe-unidade-da-casa-da-mulher-brasileira.jpeg",
+   "autor": "Cristina Índio do Brasil - Repórter da Agência Brasil",
+   "data_iso": "2026-12-25T14:25:00-03:00",
+   "editoria": "Direitos Humanos",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/triplice-fronteira-recebe-unidade-da-casa-da-mulher-brasileira",
+   "tags": [
+    "Casa da Mulher Brasileira",
+    "MMulheres"
+   ]
+  },
+  {
+   "id": "datafolha-32-dos-brasileiros-tem-avaliacao-negativa-do-congresso-46-esperam-que-proxima-le",
+   "titulo": "Datafolha: 32% dos brasileiros tem avaliação negativa do Congresso; 46% esperam que próxima legislatura seja melhor",
+   "resumo": "O desempenho do Congresso Nacional, composto por deputados federais e senadores, é considerado ruim ou péssimo por 32% dos brasileiros, segundo pesquisa Datafolha divulgada nesta sexta-feira (25). Para outros 20%, a avaliação é positiva e...",
+   "corpo_html": "O desempenho do Congresso Nacional, composto por deputados federais e senadores, é considerado ruim ou péssimo por 32% dos brasileiros, segundo pesquisa Datafolha divulgada nesta sexta-feira (25). Para outros 20%, a avaliação é positiva e 43% consideram a atuação regular. Dentre os entrevistados que declararam ter votado em Luiz Inácio Lula da Silva (PT) nas […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/25/datafolha-32-dos-brasileiros-tem-avaliacao-negativa-do-congresso-46-esperam-que-proxima-legislatura-seja-melhor/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-25T16:25:19+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/25/datafolha-32-dos-brasileiros-tem-avaliacao-negativa-do-congresso-46-esperam-que-proxima-legislatura-seja-melhor/",
+   "tags": [
+    "2018",
+    "2022",
+    "2027",
+    "amostra de pesquisa",
+    "Avaliação do Congresso",
+    "avaliação dos eleitores"
+   ]
+  },
+  {
    "id": "nigeria-tumulto-mata-19-apos-boato-sobre-distribuicao-de-comida",
    "titulo": "Nigéria: tumulto mata 19 após boato sobre distribuição de comida",
    "resumo": "Pelo menos 19 pessoas morreram e 12 ficaram feridas durante um tumulto na cidade de Calabar, no sul da Nigéria, nesta sexta-feira (25), quando uma multidão se reuniu após a divulgação de informações falsas sobre uma distribuição de arroz...",
@@ -36,7 +178,7 @@ window.GM_DADOS = {
    "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/nigeria-tumulto-mata-19-apos-boato-sobre-distribuicao-de-comida",
    "tags": [
     "Nigéria",
-    "Fome",
+    "fome",
     "Natal"
    ]
   },
@@ -46,13 +188,13 @@ window.GM_DADOS = {
    "resumo": "Levantamento da Fiocruz, feito com base em dados da plataforma Gisaid até 20 de dezembro, mostrou que a linhagem PJ.2.1 do vírus Sars-CoV-2 (transmissor da covid-19) já se espalhou para todas as regiões do país. A variante, que chegou ao...",
    "corpo_html": "<p><strong>Levantamento da Fiocruz, feito com base em dados da plataforma Gisaid até 20 de dezembro, mostrou que a linhagem PJ.2.1 do vírus Sars-CoV-2 (transmissor da covid-19) já se espalhou para todas as regiões do país. </strong></p>\n\n<p>A variante, que chegou ao Brasil no final de agosto, está presente em 17 unidades da federação, incluindo todos os estados das regiões Sul, Sudeste e Centro-Oeste, Distrito Federal, Bahia, Sergipe, Paraíba, Pernambuco, Ceará e Rondônia.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-manda-recolher-alvejante-esmaltes-e-finalizador-de-cabelo\" target=\"_blank\" rel=\"noopener nofollow\">Anvisa manda recolher alvejante, esmaltes e finalizador de cabelo.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/cerca-de-95-dos-idosos-e-gestantes-estao-com-vacina-da-covid-atrasada\" target=\"_blank\" rel=\"noopener nofollow\">Cerca de 95% dos idosos e gestantes estão com vacina da covid atrasada.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/remedio-de-alto-custo-contra-5-tipos-de-cancer-pode-chegar-ao-sus\" target=\"_blank\" rel=\"noopener nofollow\">Remédio de alto custo contra 5 tipos de câncer pode chegar ao SUS.</a></li></ul>A PJ.2.1 foi identificada pela primeira vez no Canadá em maio de 2026, chamando a atenção de especialistas por conta da presença de mutações no genoma do vírus e pela disseminação ampliada nas Américas, inicialmente no Canadá e nos Estados Unidos.</p>\n\n<p><strong>Além disso, análise do Instituto Oswaldo Cruz (IOC/Fiocruz) indica que essa se tornou a linhagem mais frequente entre as amostras do vírus da covid-19 sequenciadas no Brasil.</strong></p>\n\n<p><strong>Conforme divulgou a Agência Fiocruz, de 15 de novembro a 12 de dezembro, entre 411 amostras analisadas no país, 273 apresentaram essa variante, ou seja, 66% do total. No mesmo período, linhagens da família XFG, que eram predominantes no país desde meados de 2025, responderam por 71 sequenciamentos, representando 17% do total.  </strong></p>\n\n<p>“Vemos claramente a transição de linhagens do Sars-CoV-2 em circulação no país, com a variante PJ.2.1 superando as linhagens da família XFG a partir da última semana de outubro”, afirmou a virologista Paola Cristina Resende, pesquisadora do IOC/Fiocruz e integrante do Grupo Consultivo Técnico sobre Evolução de Vírus da OMS, em entrevista ao Portal Fiocruz.</p>\n\n<p>Segundo a pesquisadora, o avanço da PJ.2.1 coincide com o período de aumento dos casos de covid-19 no Brasil. O mais recente Boletim InfoGripe da Fiocruz, desta quarta-feira (24) mostrou aumento de casos de Síndrome Respiratória Aguda Grave (SRAG) por covid-19 no Sudeste, Sul, Centro-Oeste e em parte do Nordeste.</p>\n\n<p>“A tendência de alta de casos de síndrome respiratória aguda grave por covid-19 vem sendo observada nos mesmos estados onde a PJ.2.1 foi detectada. No Norte, onde a variante foi identificada pontualmente em Rondônia, esse movimento não foi observado. Essa correlação não é suficiente para apontar a variante como a causadora do aumento da covid-19, mas sugere que ela pode estar contribuindo para esse cenário”, avaliou Paola.</p>\n\n<p><strong>Segundo a virologista, não há evidências de associação da variante PJ.2.1 com aumento da gravidade da doença e que as análises realizadas indicam que os testes de diagnóstico e vacinas atuais seguem eficazes.</strong></p>\n\n<p>“Ensaios em laboratório mostram maior facilidade de adesão e replicação dessa linhagem nas células e a coincidência do aumento de casos em diferentes países reforça a hipótese de maior transmissibilidade. Porém, ainda precisamos de estudos mais robustos para confirmar isso”, explicou.</p>\n\n<p>Ela acrescenta que a disseminação da variante não é motivo para pânico e que não há expectativa de um cenário semelhante ao da pandemia. No entanto, ela reforçou a importância das medidas de prevenção, como lavar as mãos, usar máscaras e se vacinar.</p>\n\n<p>*Com informações do Portal Fiocruz</p>",
    "imagem": "dados/imagens/covid-19-nova-variante-ja-se-espalhou-para-todas-regioes-do-brasil.jpg",
-   "autor": "Camila Boehm - Repórter da Agência Brasil",
+   "autor": "Agência Brasil",
    "data_iso": "2026-12-25T12:18:00-03:00",
    "editoria": "Saúde",
    "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/covid-19-nova-variante-ja-se-espalhou-para-todas-regioes-do-brasil",
    "tags": [
-    "InfoGripe",
+    "Infogripe",
     "Fiocruz",
     "covid-19"
    ]
@@ -618,26 +760,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "contra-retrocessos-do-congresso-ambientalistas-esperam-continuidade-de-politicas-de-lula-e",
-   "titulo": "Contra retrocessos do Congresso, ambientalistas esperam continuidade de políticas de Lula e Marina no Ministério",
-   "resumo": "O ano de 2026 deve ser o mais quente da história, por causa do Super El Niño intensificando os efeitos das mudanças climáticas. Quinze estados brasileiros e o Distrito Federal estão passando por uma onda de calor durante esta semana, que...",
-   "corpo_html": "O ano de 2026 deve ser o mais quente da história, por causa do Super El Niño intensificando os efeitos das mudanças climáticas. Quinze estados brasileiros e o Distrito Federal estão passando por uma onda de calor durante esta semana, que se deve prolongar até 1º de janeiro, segundo o Instituto Nacional de Meteorologia (Inmet). […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/24/contra-retrocessos-do-congresso-ambientalistas-esperam-continuidade-de-politicas-de-lula-e-marina-no-ministerio/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Luís Indriunas",
-   "data_iso": "2026-12-24T15:11:58+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/24/contra-retrocessos-do-congresso-ambientalistas-esperam-continuidade-de-politicas-de-lula-e-marina-no-ministerio/",
-   "tags": [
-    "agenda ambiental",
-    "agenda climática",
-    "amazônia",
-    "chuvas intensas",
-    "clarissa presotti",
-    "claudio angelo"
-   ]
-  },
-  {
    "id": "decreto-que-fixa-salario-minimo-em-r-1743-e-publicado",
    "titulo": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
    "resumo": "A Presidência da República publicou o decreto que fixa o salário mínimo em R$ 1.743 a partir de 1º de janeiro. O documento foi publicado em edição extra do Diário Oficial da União nesta quarta-feira (23). O aumento, em relação ao salário...",
@@ -1094,24 +1216,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "alerta-sonoro-sobre-calor-extremo-foi-o-primeiro-ja-emitido-no-rio",
-   "titulo": "Alerta sonoro sobre calor extremo foi o primeiro já emitido no Rio",
-   "resumo": "O alerta sonoro da Defesa Civil municipal do Rio de Janeiro sobre o calor extremo, enviado pelo sistema Cell Broadcast na tarde de terça-feira (22), foi o primeiro já utilizado pela cidade para chamar a atenção para os cuidados com a alta...",
-   "corpo_html": "<p>O alerta sonoro da Defesa Civil municipal do Rio de Janeiro sobre o calor extremo, enviado pelo sistema <em>Cell Broadcast</em> na tarde de terça-feira (22), foi o primeiro já utilizado pela cidade para chamar a atenção para os cuidados com a alta temperatura.</p>\n\n<p>O envio ocorreu às 13h30, informando que a <a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/prefeitura-do-rio-preve-calor-de-40oc-por-ao-menos-tres-dias-seguidos\" target=\"_blank\" rel=\"noopener nofollow\">cidade havia entrado no nível Calor 4</a>, que se caracteriza quando há registro de temperaturas muito elevadas, entre 40 graus Celsius (°C) e 44°C, com previsão de continuidade ou aumento por, pelo menos, três dias seguidos.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/onda-de-calor-df-e-15-estados-devem-esquentar-5oc-acima-da-media\" target=\"_blank\" rel=\"noopener nofollow\">Onda de calor: DF e 15 estados devem esquentar 5ºC acima da média.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-do-rio-alerta-municipios-para-cuidados-com-calor-extremo\" target=\"_blank\" rel=\"noopener nofollow\">Governo do Rio alerta municípios para cuidados com calor extremo.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/prefeitura-do-rio-preve-calor-de-40oc-por-ao-menos-tres-dias-seguidos\" target=\"_blank\" rel=\"noopener nofollow\">Prefeitura do Rio prevê calor de 40ºC por ao menos três dias seguidos.</a></li></ul>O único registro anterior de Calor 4 na cidade foi em 17 de fevereiro de 2025, mas os avisos de alerta naquele dia foram feitos por meio de SMS e WhatsApp. A escala com níveis de calor foi criada em 2024.</p>\n\n<p>A tecnologia de envio de alertas em massa é resultado de uma determinação da Agência Nacional de Telecomunicações (Anatel), encaminhada às operadoras de telefonia móvel, em outubro de 2022.</p>\n\n<p>Chamado de Defesa Civil Alerta, o <em>Cell Broadcast</em> transmite mensagens de texto em formato <em>pop-up</em> diretamente na tela do celular, interrompendo o que estiver sendo acessado no momento.</p>\n\nPrevisão de calor\n\n<p>Entre quinta-feira (24) e domingo (27), a previsão é de que a cidade permaneça com céu claro a parcialmente nublado, com ventos fracos a moderados e sem ocorrência de chuva. <strong>As temperaturas continuarão elevadas, com máximas em torno dos 40°C.</strong></p>\n\n<p>A cidade continua sob o nível Calor 4, que é um dos níveis mais críticos em uma escala que vai até o Calor 5.</p>\n\n<p>“No nível 4, a prefeitura intensifica as ações de proteção à população para reduzir os efeitos das altas temperaturas e garantir assistência a quem precisar. As ações envolvem principalmente a ampliação dos espaços de resfriamento e hidratação, o atendimento de pessoas que apresentam sintomas relacionados ao calor e o reforço das orientações de saúde”, informou o Centro de Operações e Resiliência da Prefeitura do Rio (COR.Rio).</p>\n\n<p>A lista de pontos disponíveis para resfriamento e hidratação da cidade pode ser consultada no <em>site</em> <a href=\"http://COR.Rio\" target=\"_blank\" rel=\"noopener nofollow\">COR.Rio</a>.</p>\n\nRecomendações\n\n<p>Com o calor extremo, as recomendações do Centro de Operações da Prefeitura do Rio de Janeiro (COR) são:</p>\n\n<ul>\n\t<li>mesmo sem ter sede, aumentar a ingestão de água ou de sucos de frutas naturais, sem adição de açúcar;</li>\n\t<li>consumir alimentos leves, como frutas e saladas;</li>\n\t<li>usar roupas leves e frescas;</li>\n\t<li>evitar bebidas alcoólicas com elevado teor de açúcar;</li>\n\t<li>acompanhar as informações sobre os níveis de calor junto ao COR e à Secretaria Municipal de Saúde.</li>\n\t<li>evitar exposição direta ao sol, em especial, das 10h às 16h.</li>\n\t<li>não deixar de tomar medicamentos de rotina.</li>\n</ul>\n\n<p>Sobre esse último ponto, a prefeitura alertou que <strong>as pessoas com hipertensão, diabetes ou insuficiência cardíaca podem ser as mais prejudicadas com o calor</strong>.</p>\n\n<blockquote>\n<p>“Em caso de mal-estar, tontura ou demais sintomas provocados em decorrência do estresse térmico, procure uma unidade municipal de saúde”, indicou o Centro de Operações.</p>\n</blockquote>",
-   "imagem": "dados/imagens/alerta-sonoro-sobre-calor-extremo-foi-o-primeiro-ja-emitido-no-rio.jpg",
-   "autor": "Cristina Índio do Brasil - repórter da Agência Brasil",
-   "data_iso": "2026-12-23T16:25:00-03:00",
-   "editoria": "Meio Ambiente",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/alerta-sonoro-sobre-calor-extremo-foi-o-primeiro-ja-emitido-no-rio",
-   "tags": [
-    "Onda de Calor",
-    "Calor Extremo",
-    "Defesa Civil",
-    "Rio de Janeiro"
-   ]
-  },
-  {
    "id": "crimes-contra-mulheres-tem-aumento-no-estado-de-sao-paulo",
    "titulo": "Crimes contra mulheres tem aumento no estado de São Paulo",
    "resumo": "O estado de São Paulo registrou 22 mulheres vítimas de feminicídio no mês de outubro deste ano, mesmo número registrado em outubro do ano passado. Apesar do resultado inalterado, todos os registros de violência contra a mulher que não...",
@@ -1145,23 +1249,6 @@ window.GM_DADOS = {
     "Botafogo",
     "Série B",
     "campeonato brasileiro"
-   ]
-  },
-  {
-   "id": "governo-do-rio-alerta-municipios-para-cuidados-com-calor-extremo",
-   "titulo": "Governo do Rio alerta municípios para cuidados com calor extremo",
-   "resumo": "O Centro de Informações Estratégicas de Vigilância em Saúde (Cievs) emitiu um alerta aos 92 municípios fluminenses sobre os riscos à saúde provocados pelo excesso de calor. Com a proximidade do Natal e a previsão de temperaturas elevadas,...",
-   "corpo_html": "<p>O Centro de Informações Estratégicas de Vigilância em Saúde (Cievs) emitiu um alerta aos 92 municípios fluminenses sobre os riscos à saúde provocados pelo excesso de calor. Com a proximidade do Natal e a previsão de temperaturas elevadas, a Secretaria de Estado de Saúde (SES-RJ) pede que os cuidados com a população sejam reforçados, sobretudo com os grupos mais vulneráveis e quem trabalha exposto ao sol.</p>\n\n<p>O documento orienta gestores e profissionais de saúde a <strong>prepararem os serviços para o possível aumento de casos de desidratação, insolação e outros agravos ligados ao calor</strong>. Também recomenda a criação de espaços climatizados e pontos de hidratação para acolher trabalhadores ao ar livre e pessoas em situação de rua.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/prefeitura-do-rio-preve-calor-de-40oc-por-ao-menos-tres-dias-seguidos\" target=\"_blank\" rel=\"noopener nofollow\">Prefeitura do Rio prevê calor de 40ºC por ao menos três dias seguidos.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/onda-de-calor-df-e-15-estados-devem-esquentar-5oc-acima-da-media\" target=\"_blank\" rel=\"noopener nofollow\">Onda de calor: DF e 15 estados devem esquentar 5ºC acima da média.</a></li></ul>“Nosso estudo demonstra que, durante eventos de calor severo e extremo, há um aumento significativo da mortalidade. Por isso, é fundamental que a rede de saúde esteja preparada e que as equipes acompanhem de perto quem mais precisa de atenção, como idosos, crianças, pessoas acamadas e pacientes com doenças crônicas”, afirmou a subsecretária de Vigilância e Atenção Primária à Saúde da SES-RJ, Silvia Carvalho.</p>\n\n<p>O alerta ocorre em meio à previsão de calor intenso no estado. Na tarde de ontem (22), a <a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/prefeitura-do-rio-preve-calor-de-40oc-por-ao-menos-tres-dias-seguidos\" target=\"_blank\" rel=\"noopener nofollow\">capital fluminense entrou no nível de Calor 4</a>, alerta acionado pela prefeitura quando há previsão de permanência de temperaturas acima de 40ºC por ao menos três dias consecutivos.</p>\n\nCuidados recomendados\n\n<p>As autoridades de Saúde orientam que a população fique atenta aos sinais do estresse térmico no corpo:</p>\n\n<ul>\n\t<li>queimaduras pela exposição solar;</li>\n\t<li>suor excessivo, que pode causar desidratação; </li>\n\t<li>insolação, que pode acontecer inclusive na sombra; </li>\n\t<li>alterações no metabolismo, como a interferência na pressão arterial e a descompensação cardiovascular. </li>\n</ul>\n\n<p>Sintomas como tontura, fraqueza, sede intensa mesmo após ingestão de líquidos ou dor de cabeça forte e persistente devem ser interpretados como motivos para procurar uma unidade de saúde imediatamente.</p>\n\n<p>A recomendação é beber bastante água, dar preferência a locais frescos e procurar refrescar a pele com borrifadas de água, lavagem do rosto e compressas frias em áreas de dobra, como pescoço e axilas.</p>",
-   "imagem": "dados/imagens/governo-do-rio-alerta-municipios-para-cuidados-com-calor-extremo.jpg",
-   "autor": "Douglas Corrêa - Repórter da Agência Brasil",
-   "data_iso": "2026-12-23T15:54:00-03:00",
-   "editoria": "Meio Ambiente",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-do-rio-alerta-municipios-para-cuidados-com-calor-extremo",
-   "tags": [
-    "Calor",
-    "Rio de Janeiro",
-    "onda de calor"
    ]
   },
   {
@@ -1348,24 +1435,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "mte-240-mil-pessoas-ainda-nao-sacaram-o-abono-salarial-de-2026",
-   "titulo": "MTE: 240 mil pessoas ainda não sacaram o abono salarial de 2026",
-   "resumo": "Cerca de 240 mil pessoas deixaram de sacar o abono salarial de 2026, informou o Ministério do Trabalho e Emprego (MTE). Segundo a pasta, 239.683 pagamentos ainda estão pendentes de saque, totalizando aproximadamente R$ 263,3 milhões. Os...",
-   "corpo_html": "<p><strong>Cerca de 240 mil pessoas deixaram de sacar o abono salarial de 2026, informou o Ministério do Trabalho e Emprego (MTE). Segundo a pasta, 239.683 pagamentos ainda estão pendentes de saque, totalizando aproximadamente R$ 263,3 milhões.</strong></p>\n\n<p>Os trabalhadores têm até o dia 30 de dezembro de 2026 para retirar os valores. Os saques podem ser feitos nas agências da Caixa Econômica Federal e do Banco do Brasil.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-previa-da-inflacao-sobe-067-em-dezembro\" target=\"_blank\" rel=\"noopener nofollow\">Prévia da inflação acelera em dezembro e faz ano fechar em 5,08%.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/anac-amplia-presenca-de-fiscais-em-19-aeroportos-do-pais\" target=\"_blank\" rel=\"noopener nofollow\">Anac amplia presença de fiscais em 19 aeroportos do país.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/rio-espera-receber-11-milhao-de-turistas-nas-proximas-duas-semanas\" target=\"_blank\" rel=\"noopener nofollow\">Rio espera receber 1,1 milhão de turistas nas próximas duas semanas.</a></li></ul>Segundo o ministério, até o dia 21 de dezembro foram emitidas 26.873.350 ordens de pagamento no valor total de R$ 33,42 bilhões. Os valores são referentes ao ano-base 2024 e às revisões de exercícios anteriores. Do total, 26.633.667 pagamentos já foram feitos, correspondendo a R$ 33,16 bilhões. A taxa de cobertura do benefício alcançou 99,11%.</p>\n\n<p><strong>O estado de São Paulo concentra o maior número de benefícios ainda não sacados, com 33.344 pagamentos. Na sequência, estão Minas Gerais, com 31.940, e Rio de Janeiro, com 19.965.</strong></p>\n\n<p>O valor do benefício é proporcional ao período trabalhado no ano-base, variando de R$ 136,00 a R$ 1.621,00 em 2026. Os trabalhadores vinculados ao PIS recebem o pagamento do abono salarial pela Caixa Econômica Federal. Pelo Banco do Brasil recebem aqueles vinculados ao Pasep.</p>\n\n<p>Os trabalhadores podem consultar o direito ao benefício pelo aplicativo carteira de trabalho digital ou pelo portal Gov.br. Na carteira de trabalho digital, basta acessar a opção benefícios, selecionar abono salarial e consultar as informações referentes ao exercício de 2026. </p>\n\n<p><strong>Vale destacar que o encerramento do calendário anual não implica a perda automática do direito ao abono salarial. O prazo prescricional para recebimento do benefício é de cinco anos, contados da data da primeira disponibilização para pagamento.</strong></p>\n\n<p>As informações sobre a regularização do pagamento podem ser obtidas nas superintendências regionais do Trabalho e Emprego ou pela Central Alô Trabalho, no telefone 158.</p>\n\nQuem tem direito\n\n<p><strong>Têm direito ao abono salarial 2026 os trabalhadores que atendem aos seguintes requisitos:</strong></p>\n\n<ul>\n\t<li>estar cadastrado no PIS/Pasep há pelo menos cinco anos, contados a partir do primeiro vínculo com empregador contribuinte;</li>\n\t<li>ter recebido remuneração média mensal de até R$ 2.766,00 no ano-base 2024;</li>\n\t<li>ter exercido atividade remunerada por, no mínimo, 30 dias, consecutivos ou não, durante o ano-base;</li>\n\t<li>ter os dados informados corretamente pelo empregador no eSocial.</li>\n</ul>",
-   "imagem": "dados/imagens/mte-240-mil-pessoas-ainda-nao-sacaram-o-abono-salarial-de-2026.jpg",
-   "autor": "Luciano Nascimento - Repórter da Agência Brasil",
-   "data_iso": "2026-12-23T11:40:00-03:00",
-   "editoria": "Economia",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mte-240-mil-pessoas-ainda-nao-sacaram-o-abono-salarial-de-2026",
-   "tags": [
-    "Abono salarial 2026",
-    "trabalhadores",
-    "Caixa",
-    "Banco do Brasil"
-   ]
-  },
-  {
    "id": "bombeiros-confirmam-morte-em-imovel-que-desabou-na-grande-sp",
    "titulo": "Bombeiros confirmam morte em imóvel que desabou na Grande SP",
    "resumo": "O Corpo de Bombeiros localizou o corpo de uma mulher no imóvel de três andares que desabou em Franco da Rocha, na Grande São Paulo, na madrugada desta quarta-feira (23). Os bombeiros continuam buscando mais duas pessoas que estão...",
@@ -1418,23 +1487,6 @@ window.GM_DADOS = {
     "caribe",
     "mortes",
     "drogas"
-   ]
-  },
-  {
-   "id": "operacao-busca-15-suspeitos-de-planejar-ataques-em-brasilia",
-   "titulo": "Operação busca 15 suspeitos de planejar ataques em Brasília",
-   "resumo": "A Polícia Civil do Distrito Federal faz nesta quarta-feira (23) uma operação contra 15 suspeitos de se mobilizar e planejar ataques em período próximo à posse do presidente Luiz Inácio Lula da Silva, em janeiro de 2027. Os mandados da...",
-   "corpo_html": "<p><strong>A Polícia Civil do Distrito Federal faz nesta quarta-feira (23) uma operação contra 15 suspeitos de se mobilizar e planejar ataques em período próximo à posse do presidente Luiz Inácio Lula da Silva, em janeiro de 2027.</strong> Os mandados da operação Anti Impetum estão sendo cumpridos em oito estados: Goiás, Rio de Janeiro, Santa Catarina, Pernambuco, São Paulo, Minas Gerais, Paraná e Mato Grosso.</p>\n\n<p>A Divisão de Prevenção e Combate ao Extremismo Violento (DPCEV) da Polícia Civil do DF investiga uma rede interestadual articulada por meio de grupos de mensagens e redes sociais, para ações violentas contra instituições públicas situadas em Brasília, em período próximo à posse presidencial.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/superlua-na-antevespera-de-natal-sera-maior-desde-fevereiro-de-2019\" target=\"_blank\" rel=\"noopener nofollow\">Superlua na antevéspera de Natal será a maior desde fevereiro de 2019.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/seis-em-cada-dez-roubos-na-capital-paulista-tem-celulares-como-alvo\" target=\"_blank\" rel=\"noopener nofollow\">Seis em cada dez roubos na capital paulista têm celulares como alvo.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-investiga-morte-durante-abordagem-da-guarda-civil-de-sao-paulo\" target=\"_blank\" rel=\"noopener nofollow\">Polícia investiga morte durante abordagem da Guarda Civil de São Paulo.</a></li></ul><strong>Entre os locais mencionados nas comunicações analisadas estão o Congresso Nacional, o Senado Federal, o Palácio do Planalto, aeroportos e o metrô de Brasília.</strong></p>\n\n<p>Os alvos da operação são suspeitos de participar de uma estrutura que envolve mobilização, administração de grupos, recrutamento, financiamento, logística, treinamento, aquisição de armas e munições, além do planejamento das ações violentas.</p>\n\n<p><strong>As comunicações entre os suspeitos indicam intenção de deslocamento para o Distrito Federal e mobilização de participantes para os ataques.</strong></p>\n\n<p>As investigações contaram com apoio do Laboratório de Operações Cibernéticas (CiberLab), do Ministério da Justiça e Segurança Pública, e da Agência Brasileira de Inteligência (Abin). A ação desta quarta-feira também tem apoio da Polícia Federal e das polícias civis onde estão sendo cumpridos os mandados.</p>",
-   "imagem": "dados/imagens/operacao-busca-15-suspeitos-de-planejar-ataques-em-brasilia.jpeg",
-   "autor": "Vitor Abdala - Repórter da Agência Brasil",
-   "data_iso": "2026-12-23T09:31:00-03:00",
-   "editoria": "Geral",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/operacao-busca-15-suspeitos-de-planejar-ataques-em-brasilia",
-   "tags": [
-    "Operação Anti Impetum",
-    "ataques",
-    "posse presidencial"
    ]
   },
   {
@@ -1961,25 +2013,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "anvisa-proibe-venda-de-produto-antimofo-sem-registro-sanitario",
-   "titulo": "Anvisa proíbe venda de produto antimofo, sem registro sanitário",
-   "resumo": "A Agência Nacional de Vigilância Sanitária (Anvisa) determinou a apreensão do produto Stop Mofo, comercializado em marketplaces na internet, como sites de revenda e também no Instagram. O produto, indicado para retirar mofo de superfícies...",
-   "corpo_html": "<p><strong>A Agência Nacional de Vigilância Sanitária (Anvisa) determinou a apreensão do produto Stop Mofo, comercializado em <em>marketplaces</em> na internet, como <em>sites</em> de revenda e também no Instagram. O produto, indicado para retirar mofo de superfícies como paredes, pisos e armários, não tem registro sanitário e a fabricante não tem autorização de funcionamento.</strong></p>\n\n<p>Assim, estão proibidas a comercialização, a distribuição, a fabricação e a propaganda do produto. O rótulo não descreve quais as substâncias exatas que compõem a fórmula, trazendo apenas descrições superficiais. <strong>A fabricante não tem <em>site</em> na internet ou contato conhecido</strong>.</p>\n\n<p><strong>Outro produto com proibição determinada hoje é o Vulcão Poderoso, indicado para desentupir pias, ralos e vasos sanitários.</strong></p>\n\n<blockquote>\n<p>“Também neste caso, ficam proibidos a comercialização, a distribuição, a fabricação, a propaganda e o uso”, afirmou a autarquia, em nota.</p>\n</blockquote>\n\n<p>A exemplo do Stop Mofo, a empresa também não tem registro e autorização para produção e venda. A reportagem tenta contato com a fabricante. Caso haja resposta, a matéria será atualizada.</p>",
-   "imagem": "dados/imagens/anvisa-proibe-venda-de-produto-antimofo-sem-registro-sanitario.jpg",
-   "autor": "Marcelo Brandão - Repórter da Agência Brasil",
-   "data_iso": "2026-12-21T17:35:00-03:00",
-   "editoria": "Saúde",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-proibe-venda-de-produto-antimofo-sem-registro-sanitario",
-   "tags": [
-    "Anvisa",
-    "produto antimofo",
-    "Stop Mofo",
-    "Vulcão Poderoso",
-    "registro sanitário"
-   ]
-  },
-  {
    "id": "inep-divulga-resultados-individuais-do-encceja-2026",
    "titulo": "Inep divulga resultados individuais do Encceja 2026",
    "resumo": "O Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (Inep) tornou públicos, nesta segunda-feira (21), os resultados individuais do Exame Nacional para Certificação de Competências de Jovens e Adultos (Encceja) 2026....",
@@ -1995,25 +2028,6 @@ window.GM_DADOS = {
     "Encceja 2026",
     "resultados individuais",
     "Página do Participante"
-   ]
-  },
-  {
-   "id": "mortes-violentas-intencionais-caem-94-nos-11-primeiros-meses-do-ano",
-   "titulo": "Mortes violentas intencionais caem 9,4% nos 11 primeiros meses do ano",
-   "resumo": "O número de mortes violentas intencionais no país caiu 9,4% no país, no período de janeiro a novembro de 2026, na comparação com o mesmo período do ano passado. Foram 34.185 casos nos 11 primeiros meses deste ano, ante 37.730 observados de...",
-   "corpo_html": "<p><strong>O número de mortes violentas intencionais no país caiu 9,4% no país, no período de janeiro a novembro de 2026, na comparação com o mesmo período do ano passado. </strong></p>\n\n<p><strong>Foram 34.185 casos nos 11 primeiros meses deste ano, ante 37.730 observados de janeiro a novembro de 2025, ou seja, 3.545 registros a menos.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/dois-homens-envolvidos-em-morte-de-torcedor-do-botafogo-sao-presos\" target=\"_blank\" rel=\"noopener nofollow\">Dois homens envolvidos em morte de torcedor do Botafogo são presos.</a></li></ul>Os dados são do Sistema Nacional de Informações de Segurança Pública (Sinesp), mantido pelo Ministério da Justiça e Segurança Pública.</p>\n\n<p>As mortes violentas intencionais incluem os homicídios dolosos, os latrocínios (roubos seguidos de morte), as lesões corporais seguidas de morte, os feminicídios e as mortes por intervenção policial. </p>\n\n<p><strong>Este é também o menor número de mortes violentas intencionais desde o início da série histórica do Sinesp, em 2015.</strong> Este indicador vem apresentando quedas desde 2021, quando passou de 47.270 para 45.217.</p>\n\n<p>O resultado de janeiro a novembro de 2026 é também 42,1% menor do que o ano com registro mais alto da série histórica para esse período: 2017, com 59.046 mortes violentas intencionais no mesmo período daquele ano.</p>\n\nOutros crimes\n\n<p>O Ministério da Justiça também destacou quedas nos indicadores de outros crimes, como roubo de veículos, que registrou o número de ocorrências mais baixo dos últimos 12 anos. Este tipo de crime recuou 22,1% neste ano, na comparação com 2025.</p>\n\n<p><strong>Segundo o Ministério da Justiça, o país também alcançou o maior número de cumprimento de mandados de prisão desde 2015.</strong></p>\n\n<p>Entre janeiro e novembro de 2026, o Brasil registrou 275.613 pessoas presas por cumprimento de mandados de prisão, um aumento de 1,1% em relação a 2025 (272.663 pessoas).</p>\n\n<p>De acordo com o Ministério da Justiça, os resultados ocorrem em um cenário de intensificação das ações de enfrentamento ao crime organizado pelo Governo Federal, em parceria com os estados. </p>",
-   "imagem": "dados/imagens/mortes-violentas-intencionais-caem-94-nos-11-primeiros-meses-do-ano.jpg",
-   "autor": "Vitor Abdala – Repórter da Agência Brasil",
-   "data_iso": "2026-12-21T13:09:00-03:00",
-   "editoria": "Direitos Humanos",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/direitoshumanos/noticia/2026-12/mortes-violentas-intencionais-caem-94-nos-11-primeiros-meses-do-ano",
-   "tags": [
-    "Segurança Pública",
-    "Ministério da Justiça",
-    "Mortes Violentas",
-    "Sistema Nacional de Informações de Segurança Pública",
-    "Sinesp"
    ]
   },
   {
@@ -2161,23 +2175,6 @@ window.GM_DADOS = {
     "EBC",
     "Rock",
     "Choro"
-   ]
-  },
-  {
-   "id": "espetaculo-natalino-no-recife-ressalta-elementos-da-cultura-nordestina",
-   "titulo": "Espetáculo natalino no Recife ressalta elementos da cultura nordestina",
-   "resumo": "Sem Papai Noel, renas, culto à neve ou outros elementos da cultura estrangeira, o espetáculo Baile do Menino Deus: Uma brincadeira de Natal será encenado de 23 a 25 de dezembro, recheado de nordestinidade. As apresentações ocorrem a céu...",
-   "corpo_html": "<p><strong>Sem Papai Noel, renas, culto à neve ou outros elementos da cultura estrangeira, o espetáculo  <em>Baile do Menino Deus: Uma brincadeira de Natal</em> será encenado de 23 a 25 de dezembro, recheado de nordestinidade. </strong></p>\n\n<p>As apresentações ocorrem a céu aberto, sempre a partir das 20h, no Marco Zero, no Centro do Recife. O acesso é gratuito. O público pode conferir a atração também pelo <a href=\"https://www.youtube.com/bailedomeninodeus\" target=\"_blank\" rel=\"noopener nofollow\">Youtube</a>.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/reveillon-da-paulista-tera-shows-de-joelma-alcione-pericles-e-jao\" target=\"_blank\" rel=\"noopener nofollow\">Réveillon da Paulista terá shows de Joelma, Alcione, Péricles e Jão.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/selecao-tv-brasil-2027-e-lancado-em-salvador-com-r-70-milhoes-do-fsa\" target=\"_blank\" rel=\"noopener nofollow\">Seleção TV Brasil 2027 é lançado em Salvador com R$ 70 milhões do FSA.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ocupacao-luiz-gonzaga-e-aberta-ao-publico-nesta-quinta-feira-em-sp\" target=\"_blank\" rel=\"noopener nofollow\">Ocupação Luiz Gonzaga é aberta ao público nesta quinta-feira em SP.</a></li></ul><strong>A encenação, que foi escrita e dirigida pelo dramaturgo Ronaldo Correia de Brito, leva ao palco as tradições populares. Maracatus, frevos, ciranda, reisado, caboclinhos e outras manifestações habituais da ópera popular, além de novos recortes dedicados ao forró. </strong></p>\n\n<p>O “Baile” é encenado desde 2004 e desde 2024 virou Patrimônio Imaterial do Recife</p><!-- scald=483430:cheio_8colunas -->\n            \n        \n    <!-- END scald=483430 -->\nEspetáculo natalino no Recife ressalta elementos da cultura nordestina.. <strong>Foto </strong>- <strong>Espetáculo natalino de Recife/Divulgação</strong><!--END copyright=483430--><p><strong>Brito destaca que o espetáculo tem perfil sincrético e não religioso. Foi criado como contraponto ao Natal importado com estrangeirismos característicos de países frios.</strong> O diretor considera que o espetáculo ganha novos significados em função do “debate fervilhante” sobre a urgência da soberania nacional. </p>\n\n<blockquote>\n<p>“O Baile é um grande guarda-chuva que incorpora tudo que o Recife, o Brasil e o mundo produzem. Temos esse olhar, um pé no popular e outro na tradição porque essa é a nossa cultura”, diz o dramaturgo.</p>\n</blockquote>\n\nMisturas\n\n<p>O produtor cultural explica que a cena de abertura, por exemplo, foi toda reinventada com uma mistura de músicas ibéricas arcaicas e de forró, com a coreografia do corpo de baile de bailarinos de quadrilhas juninas. O dramaturgo adiantou que o prólogo é encerrado com o <em>Forró pra tia Lila</em> (do sanfoneiro Felipe Costta) e um cortejo inédito do elenco pelo meio da plateia. </p>\n\n<p><strong>Entre os solistas deste ano, está confirmada a presença do músico cearense Santanna. Ele cantará <em>Boi</em> e <em>José e Maria</em>. A cantora de forró Nádia Maia participará no primeiro dia. Outra atração será a cantora recifense Joyce Alane. Ainda estarão no palco Maestro Spok e o saxofonista e ator mirim Raul Lopes, estreante no coro infantil.</strong></p>\n\nRaízes\n\n<p>A diretora de produção, Carla Valença, salienta que a longevidade do Baile está na capacidade de preservar as raízes culturais e, ao mesmo tempo, renovar-se em diálogos com diferentes gerações. </p>\n\n<p><strong>A trama narra a peregrinação de dois Mateus (brincantes populares) pela casa onde nasceu o menino para festejar em companhia de José e Maria (interpretados pelo sanfoneiro paraibano Lucas Dan e pela cantora pernambucana Laís Senna). </strong></p>\n\n<p>A busca ficcional por uma casa mágica e “nômade” entre portas fechadas é permeada por criaturas do imaginário popular, apresentações artísticas, reflexões existenciais, sociais e coletivas.</p>\n\n<p>Os protagonistas são vividos por duas duplas, com revezamento em dias alternados: Arilson Lopes com Sóstenes Vidal, nos dias 23 e 25, e Daniel de Barros com Djaelton Quirino, no dia 24. </p>",
-   "imagem": "dados/imagens/espetaculo-natalino-no-recife-ressalta-elementos-da-cultura-nordestina.jpg",
-   "autor": "Luiz Cláudio Ferreira - Repórter da Agência Brasil",
-   "data_iso": "2026-12-20T10:21:00-03:00",
-   "editoria": "Cultura",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/espetaculo-natalino-no-recife-ressalta-elementos-da-cultura-nordestina",
-   "tags": [
-    "Natal",
-    "Recife",
-    "Baile do Menino Deus"
    ]
   },
   {
