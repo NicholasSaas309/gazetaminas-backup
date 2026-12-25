@@ -8,7 +8,7 @@ window.GM_DADOS = {
   "Brasil de Fato"
  ],
  "credito_fonte": "Agência Brasil • ONU News • Agência Pública • Brasil de Fato",
- "atualizado_em": "2026-12-24T22:16:01.141919+00:00",
+ "atualizado_em": "2026-12-25T02:49:14.230487+00:00",
  "editorias": [
   "Política",
   "Economia",
@@ -23,6 +23,25 @@ window.GM_DADOS = {
   "Geral"
  ],
  "noticias": [
+  {
+   "id": "em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-fim-das-bets",
+   "titulo": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
+   "resumo": "Em pronunciamento em rede nacional de rádio e televisão nesta noite de Natal (24), o presidente Luiz Inácio Lula da Silva fez um balanço do seu mandato e apresentou os desafios e as prioridades para os próximos anos, após agradecer ao povo...",
+   "corpo_html": "<p>Em pronunciamento em rede nacional de rádio e televisão nesta noite de Natal (24), o presidente Luiz Inácio Lula da Silva fez um balanço do seu mandato e apresentou os desafios e as prioridades para os próximos anos, após agradecer ao povo brasileiro pela honra de presidir o país pela quarta vez.</p>\n\n<p>No discurso, o presidente destacou que o governo enfrentou crises internacionais, guerras e tarifaços, mas conseguiu manter o país de pé. <strong>Entre as conquistas históricas de 2026, Lula ressaltou o fim da jornada de 6 dias de trabalho e 1 de descanso e a proibição das apostas on-line (bets), afirmando que o Brasil foi o primeiro país do mundo a adotar a medida.</strong></p>\n\n<blockquote>\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-assina-indulto-de-natal-que-exclui-crimes-contra-a-democracia\" target=\"_blank\" rel=\"noopener nofollow\">Lula assina indulto de Natal que exclui crimes contra a democracia.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camilo-santana-assume-casa-civil-lula-anuncia-mais-nove-ministros\" target=\"_blank\" rel=\"noopener nofollow\">Camilo Santana assume Casa Civil; Lula anuncia mais nove ministros.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/planalto-afirma-que-seguranca-para-a-posse-de-lula-esta-garantida\" target=\"_blank\" rel=\"noopener nofollow\">Planalto afirma que segurança para a posse de Lula está garantida.</a></li></ul>\"Este ano que chega ao fim será lembrado por uma conquista histórica: o fim da desumana jornada seis por um. Impossível não se emocionar ao ver as imagens de trabalhadoras e trabalhadores nas ruas comemorando a aprovação da escala cinco por dois.\"</p>\n</blockquote>\n\n<p>No campo econômico e trabalhista, o presidente apontou a menor taxa de desemprego da história, a geração de mais de 10 milhões de vagas de trabalho e a saída de 4,3 milhões de beneficiários do Bolsa Família por conta da melhora de renda. Ele também mencionou o reajuste do salário mínimo acima da inflação.</p>\n\n<p>\"O salário mínimo voltou a ser reajustado acima da inflação, garantindo ganho real também para as aposentadorias, pensões e BPC. Enquanto eu for presidente, nenhum trabalhador na ativa ou aposentado perderá um único direito que seja. Eu sei o quanto custou cada direito conquistado e sei o que significa viver sem esse direito.\"</p>\n\nCusto de vida e saúde\n\n<p>Ao abordar os desafios para o próximo mandato, Lula reconheceu que o custo de vida ainda é alto, mas lembrou medidas adotadas para aliviar o orçamento das famílias, como o imposto de renda zero para quem ganha até R$ 5 mil, luz elétrica e gás de cozinha gratuitos para quem mais precisa e medicamentos de graça no programa Farmácia Popular. Para o próximo ano, ele anunciou que os alimentos ficarão mais baratos com o fim do imposto sobre a cesta básica.</p>\n\n<p>Na área da saúde, o presidente admitiu que o tempo de espera no Sistema Único de Saúde (SUS) ainda é maior do que deveria, mas destacou que o programa Agora Tem Especialistas bateu recordes em exames, consultas e cirurgias.</p>\n\n<p>\"Em breve, teremos a consolidação da Rede Brasil contra o Câncer, garantindo centros de tratamento oncológico em todas as cidades com mais de 150 mil habitantes\", afirmou o presidente.</p>\n\nSegurança, transporte e educação\n\n<p>Lula afirmou que a insegurança ainda é uma realidade que preocupa muitas famílias e que não há soluções imediatas.</p>\n\n<blockquote>\n<p>\"Mas com a criação do Ministério da Segurança Pública e o esforço contínuo de integração entre o governo do Brasil, estados e municípios, vamos dar passos concretos para enfrentar o tráfico, os roubos, a violência contra a mulher, as facções, as milícias e o crime organizado\", afirmou.</p>\n</blockquote>\n\n<p>O presidente anunciou a implantação, no próximo ano, da tarifa zero nos finais de semana em todo o transporte público do país, incluindo o metrô, com o objetivo de garantir o direito ao lazer e ao convívio familiar.</p>\n\n<p>Lula classificou como um \"feito extraordinário\" a geração de mais de 10 milhões de vagas de trabalho nos últimos quatro anos. O desafio agora, segundo ele, é melhorar a qualidade do emprego por meio da educação.</p>\n\n<p>\"Reduzimos a evasão escolar com o Pé-de-Meia, que nos próximos anos vamos estender para toda a rede pública de ensino médio, além de universalizar o ensino em tempo integral\", afirmou.</p>\n\n<p>\"E vem aí o Pé-de-Meia Universitário, para estudantes de baixa renda matriculados em universidades públicas. O futuro começa pela formação da nossa juventude e pela geração de oportunidades para que esses jovens permaneçam no Brasil, desenvolvendo tecnologia e conhecimento para o nosso país\", completou.</p>\n\nIndústria e meio ambiente\n\n<p>Lula afirmou ainda que o Brasil é referência mundial em transição energética e tem condições para liderar uma revolução industrial, digital e ambiental.</p>\n\n<blockquote>\n<p>\"Temos enormes jazidas de minerais estratégicos e terras raras. Em vez de vender pedra bruta a preço de banana, vamos transformar essa riqueza em produtos de alto valor agregado, a exemplo de celulares, computadores e baterias de automóveis elétricos, fortalecendo a indústria nacional.\"</p>\n</blockquote>\n\n<p>O presidente destacou que o país tem a maior biodiversidade do planeta e que conseguiu reduzir pela metade o desmatamento na Amazônia. \"Nosso desafio é trabalhar para chegar a zero até 2030. Cada árvore em pé se transforma em remédios, cosméticos, alimentos, oportunidades e renda. Isso faz toda a diferença\", disse.</p>",
+   "imagem": "dados/imagens/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-fim-das-bets.jpg",
+   "autor": "Agência Brasil",
+   "data_iso": "2026-12-24T21:25:00-03:00",
+   "editoria": "Política",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-fim-das-bets",
+   "tags": [
+    "Lula",
+    "Pronunciamento de Natal",
+    "segurança",
+    "emprego",
+    "renda"
+   ]
+  },
   {
    "id": "voos-cancelados-causam-impacto-no-aeroporto-internacional-de-guarulhos",
    "titulo": "Voos cancelados causam impacto no Aeroporto Internacional de Guarulhos",
@@ -638,45 +657,6 @@ window.GM_DADOS = {
     "Catolicismo",
     "Igreja Católica Ortodoxa"
    ]
-  },
-  {
-   "id": "1855246",
-   "titulo": "ONU marca Dia Internacional contra o Crime Cibernético",
-   "resumo": "Mais de dois terços da população mundial utilizaram a internet em 2023; criminosos utilizam vírus, links maliciosos, invadem contas para roubar dados, dinheiro e informações valiosas e depois, em muitos casos, pedir resgate.",
-   "corpo_html": "Mais de dois terços da população mundial utilizaram a internet em 2023; criminosos utilizam vírus, links maliciosos, invadem contas para roubar dados, dinheiro e informações valiosas e depois, em muitos casos, pedir resgate.",
-   "imagem": "dados/imagens/1855246.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-24T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855246",
-   "tags": []
-  },
-  {
-   "id": "1855243",
-   "titulo": "Quênia informa estar há mais de 40 dias sem qualquer caso de ebola",
-   "resumo": "Nação africana atuou para conter disseminação da doença, monitorando infectados e pessoas com quem entraram em contato direto; ao todo, foram nove notificações, com duas mortes e sete recuperações; OMS elogia ação conjunta entre governo,...",
-   "corpo_html": "Nação africana atuou para conter disseminação da doença, monitorando infectados e pessoas com quem entraram em contato direto; ao todo, foram nove notificações, com duas mortes e sete recuperações; OMS elogia ação conjunta entre governo, profissionais de saúde e população.&nbsp;",
-   "imagem": "dados/imagens/1855243.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-24T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855243",
-   "tags": []
-  },
-  {
-   "id": "1855237",
-   "titulo": "Missão de Apuração sobre Irã alerta para aumento da repressão",
-   "resumo": "Especialistas em direitos humanos divulgam comunicado um ano após protestos sobre crise econômica e a resposta brutal do governo; autoridades usam confrontos com Estados Unidos e Israel como “pretexto” para impor leis punitivas e pena de...",
-   "corpo_html": "Especialistas em direitos humanos divulgam comunicado um ano após protestos sobre crise econômica e a resposta brutal do governo; autoridades usam confrontos com Estados Unidos e Israel como “pretexto” para impor leis punitivas e pena de morte, diz texto.",
-   "imagem": "dados/imagens/1855237.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-24T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855237",
-   "tags": []
   },
   {
    "id": "recordar-tv-especial-de-natal-celebra-clara-nunes-na-tv-brasil",
@@ -1347,71 +1327,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "1855245",
-   "titulo": "Assembleia Geral da ONU aprova Catherine Pollard como secretária-geral interina",
-   "resumo": "Endossada por aclamação na Assembleia Geral, Pollard se torna a primeira mulher a liderar as Nações Unidas, mandato inicial segue até 28 de fevereiro; em discurso, ela disse que assume cargo com “um profundo sentimento de humildade”.",
-   "corpo_html": "Endossada por aclamação na Assembleia Geral, Pollard se torna a primeira mulher a liderar as Nações Unidas, mandato inicial segue até 28 de fevereiro; em discurso, ela disse que assume cargo com “um profundo sentimento de humildade”.",
-   "imagem": "dados/imagens/1855245.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-23T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855245",
-   "tags": []
-  },
-  {
-   "id": "1855239",
-   "titulo": "Guterres lembra que milhares de pessoas passarão Natal em países em guerra",
-   "resumo": "Líder da ONU descreve situações deploráveis de frio, fome e medo que assola populações acuadas por conflitos ao redor do globo; ele pediu ações concretas pela paz nesta época do ano e após; ao ser perguntado, disse ter \"ótima impressão\" de...",
-   "corpo_html": "Líder da ONU descreve situações deploráveis de frio, fome e medo que assola populações acuadas por conflitos ao redor do globo; ele pediu ações concretas pela paz nesta época do ano e após; ao ser perguntado, disse ter \"ótima impressão\" de Catherine Pollard, indicada a secretária-geral interina.",
-   "imagem": "dados/imagens/1855239.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-23T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855239",
-   "tags": []
-  },
-  {
-   "id": "1855233",
-   "titulo": "Português também é língua de ópera, diz tenor angolano Nelson Ebo",
-   "resumo": "Artista que brilhou em locais de concerto de renome mundial, como Carnegie Hall, quer transformar poesia lusófona em música lírica; ele diz que do semba de Angola à ópera, tudo cabe no português; Ebo foi descoberto ainda adolescente pelo...",
-   "corpo_html": "Artista que brilhou em locais de concerto de renome mundial, como Carnegie Hall, quer transformar poesia lusófona em música lírica; ele diz que do semba de Angola à ópera, tudo cabe no português; Ebo foi descoberto ainda adolescente pelo ex-secretário-geral da ONU, Kofi Annan.&nbsp;",
-   "imagem": "dados/imagens/1855233.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-23T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855233",
-   "tags": []
-  },
-  {
-   "id": "1855236",
-   "titulo": "ONU supera meta de ajuda humanitária e alcança 95 milhões de pessoas este ano",
-   "resumo": "Planejamento inicial era atender 87 milhões; apesar de apenas 46% das necessidades de financiamento terem sido entregues, foco em coordenação e parcerias gerou resultados acima do esperado; em 2027 a organização pretende auxiliar 148...",
-   "corpo_html": "Planejamento inicial era atender 87 milhões; apesar de apenas 46% das necessidades de financiamento terem sido entregues, foco em coordenação e parcerias gerou resultados acima do esperado; em 2027 a organização pretende auxiliar 148 milhões de pessoas afetadas por crises.&nbsp;",
-   "imagem": "dados/imagens/1855236.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-23T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855236",
-   "tags": []
-  },
-  {
-   "id": "1855232",
-   "titulo": "Agência propõe seguro climático contra efeitos do El Niño na América Latina e Caribe",
-   "resumo": "Fenômeno climático ameaça colheitas e segurança alimentar; proposta que ajudar mais 116 mil pessoas na Guatemala, no Haiti e em Honduras; meta é apoiar governos a se prepararem com serviços financeiros e sistemas de alerta precoce; até 16...",
-   "corpo_html": "Fenômeno climático ameaça colheitas e segurança alimentar; proposta que ajudar mais 116 mil pessoas na Guatemala, no Haiti e em Honduras; meta é apoiar governos a se prepararem com serviços financeiros e sistemas de alerta precoce; até 16 milhões a mais podem enfrentar fome aguda até final deste ano.",
-   "imagem": "dados/imagens/1855232.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-23T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855232",
-   "tags": []
-  },
-  {
    "id": "rui-tavares-as-guerras-culturais-nao-sao-opcionais",
    "titulo": "Rui Tavares: “As guerras culturais não são opcionais”",
    "resumo": "Historiador, escritor, ensaísta e ex-deputado da Assembleia Legislativa de Portugal, Rui Tavares tem uma produção variada, tendo publicado dez livros sobre história e política, como A Ironia do Projeto Europeu, Esquerda e Direita: Guia...",
@@ -1640,22 +1555,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "recesso-parlamentar-comeca-nesta-quarta-feira",
-   "titulo": "Recesso parlamentar começa nesta quarta-feira",
-   "resumo": "Com o começo do recesso parlamentar, a Comissão Representativa do Congresso Nacional começa a atuar oficialmente a partir de amanhã (23) até 1º fevereiro de 2027. Composta por 16 deputados e 7 senadores titulares e mesmo número de...",
-   "corpo_html": "<p>Com o começo do recesso parlamentar, a <strong>Comissão Representativa do Congresso Nacional começa a atuar oficialmente a partir de amanhã (23) até 1º fevereiro de 2027.</strong> Composta por 16 deputados e 7 senadores titulares e mesmo número de suplentes, o <strong>colegiado exercerá as atribuições de caráter urgente que não possam aguardar o início do período legislativo</strong>.</p>\n\n<p>Nessa segunda-feira (21), a Câmara dos Deputados aprovou a lista de deputados que irão compor a comissão. <strong>Os nomes são indicados pelos partidos, com base no número das bancadas.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/cresce-numero-de-mulheres-eleitas-para-o-congresso-nacional\" target=\"_blank\" rel=\"noopener nofollow\">Cresce número de mulheres eleitas para o Congresso Nacional.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/cresce-numero-de-mulheres-eleitas-para-o-congresso-nacional\" target=\"_blank\" rel=\"noopener nofollow\">Cresce número de mulheres eleitas para o Congresso Nacional.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-orcamento-para-2027-com-despesas-de-r-75-trilhoes\" target=\"_blank\" rel=\"noopener nofollow\">Congresso aprova orçamento para 2027 com despesas de R$ 7,5 trilhões.</a></li></ul><strong>Na semana passada, o Senado já havia definido os senadores que farão parte do colegiado.</strong></p>\n\nConfira a composição da comissão representativa da Câmara:\n\n<p>Alencar Santana (PT-SP)</p>\n\n<p>André Figueiredo (PDT-CE)</p>\n\n<p>Cabo Gilberto Silva (PL-PB)</p>\n\n<p>Carlos Veras (PT-PE)</p>\n\n<p>Coronel Assis (PL-MT)</p>\n\n<p>Damião Feliciano (União-PB)</p>\n\n<p>Fernando Coelho Filho (União-PE)</p>\n\n<p>Dr. Ismael Alexandrino (PSD-GO)</p>\n\n<p>Greyce Elias (PL-MG)</p>\n\n<p>Julio Cesar Ribeiro (Republicanos-DF)</p>\n\n<p>Luciano Vieira (PSDB-RJ)</p>\n\n<p>Lula da Fonte (PP-PE)</p>\n\n<p>Pedro Uczai (PT-SC)</p>\n\n<p>Rafael Prudente (MDB-DF)</p>\n\n<p>Rodrigo Gambale (Pode-SP)</p>\n\n<p>Tabata Amaral (PSB-SP)</p>\n\n<p>Tarcísio Motta (Psol-RJ)</p>\n\nVeja abaixo os senadores integrantes da comissão:\n\n<p>    • Professora Dorinha Seabra (União-TO) </p>\n\n<p>    • Alessandro Vieira (MDB-SE) </p>\n\n<p>    • Vanderlan Cardoso (PSD-GO) </p>\n\n<p>    • Lucas Barreto (PSD-AP) </p>\n\n<p>    • Weverton (PDT-MA) </p>\n\n<p>    • Izalci Lucas (PL-DF) </p>\n\n<p>    • Damares Alves (Republicanos-DF)</p>",
-   "imagem": "dados/imagens/recesso-parlamentar-comeca-nesta-quarta-feira.jpg",
-   "autor": "Luciano Nascimento - Repórter da Agência Brasil",
-   "data_iso": "2026-12-22T11:39:00-03:00",
-   "editoria": "Política",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/recesso-parlamentar-comeca-nesta-quarta-feira",
-   "tags": [
-    "Comissão Representativa do Congresso Nacional",
-    "Recesso Parlamentar"
-   ]
-  },
-  {
    "id": "andre-mendonca-suspende-julgamento-de-decisoes-monocraticas",
    "titulo": "André Mendonça suspende julgamento de decisões monocráticas",
    "resumo": "O ministro do Supremo Tribunal Federal (STF), André Mendonça, solicitou prazo maior, por meio de pedido de vista, para votar sobre os limites das decisões monocráticas, que permitem aos juízes tomar decisões individuais contrárias às...",
@@ -1671,58 +1570,6 @@ window.GM_DADOS = {
     "stf",
     "decisões monocráticas"
    ]
-  },
-  {
-   "id": "1855230",
-   "titulo": "Crianças ucranianas passam seu quinto Natal fugindo da guerra",
-   "resumo": "Unicef alerta para aumento de 79% nas vítimas infantis; menores estão passando boa parte da infância em abrigos e escolas subterrâneas; alertas de ataque aéreo afetaram em média dezenas horas de aprendizado em toda a Ucrânia em apenas um...",
-   "corpo_html": "Unicef alerta para aumento de 79% nas vítimas infantis; menores estão passando boa parte da infância em abrigos e escolas subterrâneas; alertas de ataque aéreo afetaram em média dezenas horas de aprendizado em toda a Ucrânia em apenas um trimestre.",
-   "imagem": "dados/imagens/1855230.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-22T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855230",
-   "tags": []
-  },
-  {
-   "id": "1855221",
-   "titulo": "ONU pede ação urgente contra risco de fome no Sudão do Sul",
-   "resumo": "Agências precisam de apoio com envio de alimentação, nutrição e meios de subsistência para prevenir a fome e salvar vidas antes do período de escassez, momento em que a crise pode se agravar.",
-   "corpo_html": "Agências precisam de apoio com envio de alimentação, nutrição e meios de subsistência para prevenir a fome e salvar vidas antes do período de escassez, momento em que a crise pode se agravar.",
-   "imagem": "dados/imagens/1855221.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-22T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855221",
-   "tags": []
-  },
-  {
-   "id": "1855217",
-   "titulo": "Agência da ONU afirma que comida no Haiti é questão de estabilidade política",
-   "resumo": "Diretor executivo do Programa Mundial de Alimentos diz que paz e segurança alimentar caminham juntas; WFP informou que 650 mil crianças receberam merenda escolar; em nota separada, chefe de agência humanitária da ONU pediu proteção para...",
-   "corpo_html": "Diretor executivo do Programa Mundial de Alimentos diz que paz e segurança alimentar caminham juntas; WFP informou que 650 mil crianças receberam merenda escolar; em nota separada, chefe de agência humanitária da ONU pediu proteção para famílias afetadas por aumento da violência.",
-   "imagem": "dados/imagens/1855217.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-22T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855217",
-   "tags": []
-  },
-  {
-   "id": "1855225",
-   "titulo": "Agência da ONU debate navegação em meio a conflitos e avanços tecnológicos",
-   "resumo": "Comitê de Segurança Marítima da OMI abordou ataques contra embarcações comerciais em áreas de tensão; chefe da organização defendeu mecanismo para aumentar proteção de marinheiros; especialistas avançam em regulação de navios autônomos.",
-   "corpo_html": "Comitê de Segurança Marítima da OMI abordou ataques contra embarcações comerciais em áreas de tensão; chefe da organização defendeu mecanismo para aumentar proteção de marinheiros; especialistas avançam em regulação de navios autônomos.",
-   "imagem": "dados/imagens/1855225.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-22T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855225",
-   "tags": []
   },
   {
    "id": "sao-paulo-distribui-2800-frascos-de-vacina-contra-virus-mpox",
