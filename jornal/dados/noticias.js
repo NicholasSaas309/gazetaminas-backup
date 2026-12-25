@@ -8,7 +8,7 @@ window.GM_DADOS = {
   "Brasil de Fato"
  ],
  "credito_fonte": "Agência Brasil • ONU News • Agência Pública • Brasil de Fato",
- "atualizado_em": "2026-12-25T09:37:20.844484+00:00",
+ "atualizado_em": "2026-12-25T16:54:43.864646+00:00",
  "editorias": [
   "Política",
   "Economia",
@@ -23,6 +23,233 @@ window.GM_DADOS = {
   "Geral"
  ],
  "noticias": [
+  {
+   "id": "nigeria-tumulto-mata-19-apos-boato-sobre-distribuicao-de-comida",
+   "titulo": "Nigéria: tumulto mata 19 após boato sobre distribuição de comida",
+   "resumo": "Pelo menos 19 pessoas morreram e 12 ficaram feridas durante um tumulto na cidade de Calabar, no sul da Nigéria, nesta sexta-feira (25), quando uma multidão se reuniu após a divulgação de informações falsas sobre uma distribuição de arroz...",
+   "corpo_html": "<p><strong>Pelo menos 19 pessoas morreram e 12 ficaram feridas durante um tumulto na cidade de Calabar, no sul da Nigéria, nesta sexta-feira (25), quando uma multidão se reuniu após a divulgação de informações falsas sobre uma distribuição de arroz no Natal.</strong></p>\n\n<p>O porta-voz da polícia do estado de Cross River, Sunday Akata, disse que os policiais visitaram hospitais para verificar o número de mortos, que incluiu 15 mulheres e quatro homens, sendo um deles menor de idade.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/eua-e-china-estendem-tregua-comercial-por-seis-meses\" target=\"_blank\" rel=\"noopener nofollow\">EUA e China estendem trégua comercial por seis meses.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/cuba-fica-em-alerta-em-meio-rumores-de-acao-militar-dos-eua\" target=\"_blank\" rel=\"noopener nofollow\">Cuba fica em alerta em meio a rumores de ação militar dos EUA.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/governo-brasileiro-repudia-declaracoes-dos-eua-contra-cuba\" target=\"_blank\" rel=\"noopener nofollow\">Governo brasileiro repudia declarações dos EUA contra Cuba.</a></li></ul><strong>A polícia informou que moradores relataram que havia circulado a informação sobre distribuição de arroz, o que levou um grande número de pessoas a se reunir na expectativa de receber alimentos.</strong></p>\n\n<p><strong>Mas Sunday Akata afirmou que não havia nenhuma distribuição de arroz ocorrendo, e que a polícia ainda não havia determinado o que provocou a confusão.</strong></p>\n\n<p>O porta-voz informou que um senador que havia organizado distribuições semelhantes no dia de Natal em anos anteriores estava sendo interrogado. A polícia ainda não determinou se ele havia planejado um evento este ano ou se os moradores simplesmente presumiram que haveria.</p>\n\n<p>A polícia mobilizou agentes para controlar a multidão, que acabou sendo dispersada. O porta-voz afirmou que a situação estava calma, enquanto as investigações continuam para apurar as circunstâncias das mortes.</p>",
+   "imagem": "dados/imagens/nigeria-tumulto-mata-19-apos-boato-sobre-distribuicao-de-comida.jpg",
+   "autor": "Tife Owolabi - Repórter da Reuters",
+   "data_iso": "2026-12-25T12:26:00-03:00",
+   "editoria": "Internacional",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/nigeria-tumulto-mata-19-apos-boato-sobre-distribuicao-de-comida",
+   "tags": [
+    "Nigéria",
+    "Fome",
+    "Natal"
+   ]
+  },
+  {
+   "id": "covid-19-nova-variante-ja-se-espalhou-para-todas-regioes-do-brasil",
+   "titulo": "Covid-19: nova variante já se espalhou para todas as regiões do Brasil",
+   "resumo": "Levantamento da Fiocruz, feito com base em dados da plataforma Gisaid até 20 de dezembro, mostrou que a linhagem PJ.2.1 do vírus Sars-CoV-2 (transmissor da covid-19) já se espalhou para todas as regiões do país. A variante, que chegou ao...",
+   "corpo_html": "<p><strong>Levantamento da Fiocruz, feito com base em dados da plataforma Gisaid até 20 de dezembro, mostrou que a linhagem PJ.2.1 do vírus Sars-CoV-2 (transmissor da covid-19) já se espalhou para todas as regiões do país. </strong></p>\n\n<p>A variante, que chegou ao Brasil no final de agosto, está presente em 17 unidades da federação, incluindo todos os estados das regiões Sul, Sudeste e Centro-Oeste, Distrito Federal, Bahia, Sergipe, Paraíba, Pernambuco, Ceará e Rondônia.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-manda-recolher-alvejante-esmaltes-e-finalizador-de-cabelo\" target=\"_blank\" rel=\"noopener nofollow\">Anvisa manda recolher alvejante, esmaltes e finalizador de cabelo.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/cerca-de-95-dos-idosos-e-gestantes-estao-com-vacina-da-covid-atrasada\" target=\"_blank\" rel=\"noopener nofollow\">Cerca de 95% dos idosos e gestantes estão com vacina da covid atrasada.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/remedio-de-alto-custo-contra-5-tipos-de-cancer-pode-chegar-ao-sus\" target=\"_blank\" rel=\"noopener nofollow\">Remédio de alto custo contra 5 tipos de câncer pode chegar ao SUS.</a></li></ul>A PJ.2.1 foi identificada pela primeira vez no Canadá em maio de 2026, chamando a atenção de especialistas por conta da presença de mutações no genoma do vírus e pela disseminação ampliada nas Américas, inicialmente no Canadá e nos Estados Unidos.</p>\n\n<p><strong>Além disso, análise do Instituto Oswaldo Cruz (IOC/Fiocruz) indica que essa se tornou a linhagem mais frequente entre as amostras do vírus da covid-19 sequenciadas no Brasil.</strong></p>\n\n<p><strong>Conforme divulgou a Agência Fiocruz, de 15 de novembro a 12 de dezembro, entre 411 amostras analisadas no país, 273 apresentaram essa variante, ou seja, 66% do total. No mesmo período, linhagens da família XFG, que eram predominantes no país desde meados de 2025, responderam por 71 sequenciamentos, representando 17% do total.  </strong></p>\n\n<p>“Vemos claramente a transição de linhagens do Sars-CoV-2 em circulação no país, com a variante PJ.2.1 superando as linhagens da família XFG a partir da última semana de outubro”, afirmou a virologista Paola Cristina Resende, pesquisadora do IOC/Fiocruz e integrante do Grupo Consultivo Técnico sobre Evolução de Vírus da OMS, em entrevista ao Portal Fiocruz.</p>\n\n<p>Segundo a pesquisadora, o avanço da PJ.2.1 coincide com o período de aumento dos casos de covid-19 no Brasil. O mais recente Boletim InfoGripe da Fiocruz, desta quarta-feira (24) mostrou aumento de casos de Síndrome Respiratória Aguda Grave (SRAG) por covid-19 no Sudeste, Sul, Centro-Oeste e em parte do Nordeste.</p>\n\n<p>“A tendência de alta de casos de síndrome respiratória aguda grave por covid-19 vem sendo observada nos mesmos estados onde a PJ.2.1 foi detectada. No Norte, onde a variante foi identificada pontualmente em Rondônia, esse movimento não foi observado. Essa correlação não é suficiente para apontar a variante como a causadora do aumento da covid-19, mas sugere que ela pode estar contribuindo para esse cenário”, avaliou Paola.</p>\n\n<p><strong>Segundo a virologista, não há evidências de associação da variante PJ.2.1 com aumento da gravidade da doença e que as análises realizadas indicam que os testes de diagnóstico e vacinas atuais seguem eficazes.</strong></p>\n\n<p>“Ensaios em laboratório mostram maior facilidade de adesão e replicação dessa linhagem nas células e a coincidência do aumento de casos em diferentes países reforça a hipótese de maior transmissibilidade. Porém, ainda precisamos de estudos mais robustos para confirmar isso”, explicou.</p>\n\n<p>Ela acrescenta que a disseminação da variante não é motivo para pânico e que não há expectativa de um cenário semelhante ao da pandemia. No entanto, ela reforçou a importância das medidas de prevenção, como lavar as mãos, usar máscaras e se vacinar.</p>\n\n<p>*Com informações do Portal Fiocruz</p>",
+   "imagem": "dados/imagens/covid-19-nova-variante-ja-se-espalhou-para-todas-regioes-do-brasil.jpg",
+   "autor": "Camila Boehm - Repórter da Agência Brasil",
+   "data_iso": "2026-12-25T12:18:00-03:00",
+   "editoria": "Saúde",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/covid-19-nova-variante-ja-se-espalhou-para-todas-regioes-do-brasil",
+   "tags": [
+    "InfoGripe",
+    "Fiocruz",
+    "covid-19"
+   ]
+  },
+  {
+   "id": "alerta-onda-de-calor-deve-impactar-106-milhoes-de-brasileiros-neste-final-de-semana",
+   "titulo": "Alerta: onda de calor deve impactar 106 milhões de brasileiros neste final de semana",
+   "resumo": "A onda de calor que atinge o Brasil nesta semana de Natal deve permanecer intensa nesta sexta-feira (25), sábado (26) e domingo (27), atingindo cerca de 106 milhões de pessoas em mais de 2 mil municípios. Nove capitais brasileiras estão em...",
+   "corpo_html": "A onda de calor que atinge o Brasil nesta semana de Natal deve permanecer intensa nesta sexta-feira (25), sábado (26) e domingo (27), atingindo cerca de 106 milhões de pessoas em mais de 2 mil municípios. Nove capitais brasileiras estão em alerta vermelho por calor extremo. De acordo com o Instituto Nacional de Meteorologia (Inmet), […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/25/alerta-onda-de-calor-deve-impactar-106-milhoes-de-brasileiros-neste-final-de-semana/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-25T15:16:33+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/25/alerta-onda-de-calor-deve-impactar-106-milhoes-de-brasileiros-neste-final-de-semana/",
+   "tags": [
+    "Crise Climática",
+    "34°C",
+    "35°C",
+    "36°C",
+    "37°C",
+    "38°C"
+   ]
+  },
+  {
+   "id": "gdf-cria-estatal-para-administrar-reestruturacao-do-brb",
+   "titulo": "GDF cria estatal para administrar reestruturação do BRB",
+   "resumo": "A governadora do Distrito Federal, Celina Leão, sancionou lei que cria empresa responsável por reestruturar o Banco de Brasília (BRB). O banco estatal vive uma grave crise causada por operações fraudulentas do Banco Master, descobertas...",
+   "corpo_html": "<p><strong>A governadora do Distrito Federal, Celina Leão, <a href=\"https://www.agenciabrasilia.df.gov.br/documents/d/guest/dodf-150-24-12-2026-edicao-extra-a-pdf\" target=\"_blank\" rel=\"noopener nofollow\">sancionou lei</a> que cria empresa responsável por reestruturar o Banco de Brasília (BRB).</strong> O banco estatal vive uma grave crise causada por operações fraudulentas do Banco Master, descobertas durante a <a href=\"https://www.reutersconnect.com/all?id=tag%3Areuters.com%2C2026%3Anewsml_KBN3XU0JQ%3A1&amp;amp;search=all%3Apapa\" target=\"_blank\" rel=\"noopener nofollow\">Operação Compliance Zero</a>, da Polícia Federal.</p>\n\n<p>Sancionada nesta quarta-feira (24), a lei prevê que a empresa será responsável por administrar e liquidar obrigações relacionadas aos depósitos judiciais, administrativos e precatórios mantidos no BRB.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-fim-das-bets\" target=\"_blank\" rel=\"noopener nofollow\">Em pronunciamento, Lula celebra fim da escala 6x1 e das bets.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-suspende-resolucao-que-orienta-abortos-vitimas-de-estupro\" target=\"_blank\" rel=\"noopener nofollow\">Congresso suspende resolução que orienta abortos a vítimas de estupro.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-do-df-aprova-em-1o-turno-estatal-para-socorrer-brb\" target=\"_blank\" rel=\"noopener nofollow\">Câmara do DF aprova em 1º turno estatal para socorrer BRB.</a></li></ul>“Entre as atribuições previstas na legislação estão a administração, recuperação, renegociação e liquidação dos ativos transferidos, a cobrança de direitos, a execução de garantias e a adoção de medidas judiciais e extrajudiciais para recuperação de recursos”, explicou o governo do Distrito Federal, através de sua agência de notícias oficial.</p>\n\n<p><strong>Será uma empresa de caráter não financeiro, patrimônio próprio, autonomia administrativa e financeira, e atuação temporária. Após a liquidação de suas obrigações com o banco, será dissolvida e liquidada.</strong></p>\n\n<p>“Esse é o primeiro passo concreto de uma engenharia contábil inédita que traçamos para o banco. O nosso compromisso, desde o primeiro momento, foi salvar o BRB. Trabalhamos para construir uma solução que mantivesse o banco público, sob o controle do Governo do Distrito Federal, preservando os empregos e garantindo a segurança dos correntistas”, disse a governadora.</p>\n\nAmeaça de privatização\n\n<p>A possibilidade de privatizar o BRB (vendê-lo à iniciativa privada) ou federalizá-lo (entregá-lo à administração da União) chegou a ser cogitada pela governadora em <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-do-df-propoe-federalizacao-ou-privatizacao-do-brb\" target=\"_blank\" rel=\"noopener nofollow\">projetos encaminhados à Câmara Legislativa do DF</a>. Os servidores do BRB se mobilizaram contra os dois cenários.</p>\n\n<p>Celina preferia a federalização, com a Caixa Econômica assumindo o controle do banco, mas a possibilidade foi descartada pelo ministro da Fazenda, Dario Durigan. “Quem causou o problema é que tem que lidar com a solução. O ônus do problema não pode ser nacionalizado pelo governo federal”, disse Durigan em 17 de dezembro.</p>\n\n<p><strong>O governo federal fechou as portas para a aquisição do BRB, mas ajudou na construção de um plano para salvá-lo. </strong>A proposta busca <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plano-para-brb-preve-repasse-de-divida-de-r-24-bi-ao-distrito-federal\" target=\"_blank\" rel=\"noopener nofollow\">retirar do BRB as obrigações</a> que comprometem sua situação financeira e preservar a instituição como banco público sob controle do governo distrital.</p>\n\n<p>A principal medida consiste em separar do patrimônio do banco um conjunto de obrigações estimado em R$ 24 bilhões, relacionado principalmente aos depósitos judiciais de tribunais e aos passivos decorrentes das operações com o Banco Master.</p>\n\n<p>O montante será transferido para a empresa recém-criada, estruturado e administrada pelo GDF. Com isso, a responsabilidade pelo pagamento deixará de estar diretamente vinculada ao balanço operacional do BRB.</p>\n\nEntenda a crise\n\n<p>A crise financeira do BRB teve início com o envolvimento da estatal com o Banco Master, investigado pela Polícia Federal por suspeitas de fraudes financeiras.</p>\n\n<p>Em março de 2025, o banco do Distrito Federal anunciou a <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2025-09/bc-rejeita-compra-do-master-pelo-banco-de-brasilia-brb\" target=\"_blank\" rel=\"noopener nofollow\">intenção de comprar parte do Master</a>. A operação previa a aquisição de 49% das ações ordinárias e de 100% das ações preferenciais da instituição privada.</p>\n\n<p>Segundo a investigação da Polícia Federal, o BRB adquiriu ativos ligados ao Master que apresentam indícios de irregularidades. O banco distrital teria movimentado R$ 16,7 bilhões em operações com a instituição privada, dos quais pelo menos R$ 12,2 bilhões apresentam suspeitas.</p>\n\n<p>A crise também alcançou a cúpula política do Distrito Federal. No dia 15 de dezembro, o ex-governador<a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/ibaneis-rocha-e-alvo-de-nova-fase-da-operacao-compliance-zero\" target=\"_blank\" rel=\"noopener nofollow\"> Ibaneis Rocha (MDB) foi alvo de mandados de busca e apreensão</a>, por determinação do STF.</p>\n\n<p>Ibaneis atuou ativamente pela compra do Master pelo BRB. Em outubro de 2025, o então governador sancionou uma lei, aprovada pela Câmara Distrital, para autorizar a aquisição das ações ordinárias e das ações preferenciais do Master. Hoje governadora, Celina Leão era vice de Ibaneis na época.</p>\n\n<p>O Banco Central, no entanto, rejeitou a compra do Master pelo BRB. Na ocasião, o Banco de Brasília divulgou nota oficial reiterando posicionamento favorável à compra. Na nota, citava “uma oportunidade estratégica com potencial de geração de valor para o BRB, seus clientes, o Distrito Federal e o Sistema Financeiro Nacional”.</p>",
+   "imagem": "dados/imagens/gdf-cria-estatal-para-administrar-reestruturacao-do-brb.jpg",
+   "autor": "Marcelo Brandão – Repórter da Agência Brasil",
+   "data_iso": "2026-12-25T12:01:00-03:00",
+   "editoria": "Política",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/gdf-cria-estatal-para-administrar-reestruturacao-do-brb",
+   "tags": [
+    "BRB",
+    "Banco Master",
+    "Celina Leão",
+    "Operação Compliance Zero"
+   ]
+  },
+  {
+   "id": "natal-maduro-exalta-venezuelanos-a-celebrar-aquele-que-trouxe-a-luz-para-vencer-as-trevas",
+   "titulo": "Natal: Maduro exalta venezuelanos a celebrar aquele que ‘trouxe a luz para vencer as trevas’",
+   "resumo": "O presidente da Venezuela, Nicolás Maduro, sequestrado em 3 de janeiro deste ano por militares dos Estados Unidos, enviou uma mensagem de Natal na qual convidou a população a abraçar esta data como um tempo de renascimento espiritual, em...",
+   "corpo_html": "O presidente da Venezuela, Nicolás Maduro, sequestrado em 3 de janeiro deste ano por militares dos Estados Unidos, enviou uma mensagem de Natal na qual convidou a população a abraçar esta data como um tempo de renascimento espiritual, em homenagem àquele que, segundo ele, “trouxe a luz para vencer as trevas”. Maduro convocou o povo […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/25/natal-maduro-exalta-venezuelanos-a-celebrar-aquele-que-trouxe-a-luz-para-vencer-as-trevas/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-25T14:41:04+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/25/natal-maduro-exalta-venezuelanos-a-celebrar-aquele-que-trouxe-a-luz-para-vencer-as-trevas/",
+   "tags": [
+    "Internacional",
+    "celebração da dignidade",
+    "celebração da esperança",
+    "celebração da fé",
+    "celebração da felicidade",
+    "celebração da liberdade"
+   ]
+  },
+  {
+   "id": "brincar-com-criancas-pode-ser-o-melhor-presente-diz-pesquisadora",
+   "titulo": "Brincar com as crianças pode ser o melhor presente, diz pesquisadora",
+   "resumo": "Crianças de férias, mas sozinhas. Em tédio ou ansiosas diante de telas. Essas imagens não combinam com o período que deveria ser tão esperado por quem vive a pureza da infância em plena liberdade do tempo. O alerta é feito pela...",
+   "corpo_html": "<p>Crianças de férias, mas sozinhas. Em tédio ou ansiosas diante de telas. Essas imagens não combinam com o período que deveria ser tão esperado por quem vive a pureza da infância em plena liberdade do tempo. O alerta é feito pela pesquisadora Águeda Barreto, especialista em proteção digital de crianças e adolescentes da organização não-governamental ChildFund Brasil. </p>\n\n<p>Os pequenos podem estar no aguardo do presente de Natal, mas querem mesmo que alguém brinque junto.</p>\n\n<blockquote>\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/governo-publica-decreto-que-regulamenta-salario-paternidade\" target=\"_blank\" rel=\"noopener nofollow\">Governo publica decreto que regulamenta salário-paternidade .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/crimes-contra-mulheres-tem-aumento-no-estado-de-sao-paulo\" target=\"_blank\" rel=\"noopener nofollow\">Crimes contra mulheres tem aumento no estado de São Paulo.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/governo-e-justica-reconhecem-erro-na-prisao-de-chineses-na-ditadura\" target=\"_blank\" rel=\"noopener nofollow\">Governo e Justiça reconhecem erro na prisão de chineses na ditadura.</a></li></ul>“Brincar é coisa muito séria. O melhor presente de Natal é o tempo que a família consegue disponibilizar para estar com a criança”, diz Águeda Barreto.</p>\n</blockquote>\n\n<p>É “sério”, segundo ela, porque requer conscientização dos adultos e políticas públicas que garantam o que está previsto na <a href=\"https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14826.htm\" target=\"_blank\" rel=\"noopener nofollow\">Lei 14.826, de 2024</a>. A legislação instituiu a parentalidade positiva e o “direito ao brincar” como estratégias de prevenção à violência contra crianças.</p>\n\n<p>Águeda Barreto explica que a ONG ChildFund iniciou mais uma temporada de campanha para que os adultos encontrem um caminho para se divertir na companhia dos pequenos e assim fortalecer os vínculos familiares.  </p>\n\nResponsabilidades\n\n<p><strong>A pesquisadora acrescenta que, diante das desigualdades históricas brasileiras, é preciso compreender que a valorização do brincar não deve se transformar em mais uma cobrança para as famílias.</strong></p>\n\n<blockquote>\n<p>“No Brasil, as mães solo, por exemplo, têm muitas responsabilidades nos ombros. Às vezes contar uma história antes de dormir pode ser oportunidade muito valiosa”. </p>\n</blockquote>\n\n<p><strong>Águeda Barreto pondera que a conscientização dos adultos deve passar por políticas públicas que garantam espaços públicos seguros para brincadeira de crianças, creches de qualidade e equipamentos que garantam a diversão. </strong></p>\n\n<p>A novidade do início da escala 5x2 é um exemplo de legislação que garante mais condições das famílias brincarem. “O direito ao brincar nos planos e políticas municipais de infância deve estar no orçamento público”, diz. </p>\n\nCasinhas\n\n<p>A ChildFund criou o projeto Casinha de Cultura há 30 anos. São 40 espaços culturais para apoiar mais de 200 comunidades e que é frequentada por mais de nove mil pessoas. São espaços onde as famílias podem deixar as crianças  e que funcionam em contraturno escolar.</p>\n\n<p>Nesses espaços, nada de celular ou outras telas, mas sim boneca de pano, objetos de pintura, brincadeira de amarelinha, queimada, peão e brinquedos com materiais recicláveis. “As que já sabem ler têm um adulto fazendo contação de histórias juntos”.​</p>",
+   "imagem": "dados/imagens/brincar-com-criancas-pode-ser-o-melhor-presente-diz-pesquisadora.jpeg",
+   "autor": "Luiz Cláudio Ferreira - Repórter da Agência Brasil",
+   "data_iso": "2026-12-25T11:01:00-03:00",
+   "editoria": "Direitos Humanos",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/brincar-com-criancas-pode-ser-o-melhor-presente-diz-pesquisadora",
+   "tags": [
+    "infância",
+    "ChildFund",
+    "ChildFund Brasil"
+   ]
+  },
+  {
+   "id": "projeto-ajuda-familias-a-recuperar-bens-e-retomar-o-trabalho-apos-enchentes-no-rs",
+   "titulo": "Projeto ajuda famílias a recuperar bens e retomar o trabalho após enchentes no RS",
+   "resumo": "Projeto executado pela Fundação Luterana de Diaconia e financiado pelo Fundo Socioambiental da Caixa entregou móveis e utensílios a 127 famílias indígenas e equipamentos para empreendimentos de economia solidária e pesca artesanal Fonte",
+   "corpo_html": "Projeto executado pela Fundação Luterana de Diaconia e financiado pelo Fundo Socioambiental da Caixa entregou móveis e utensílios a 127 famílias indígenas e equipamentos para empreendimentos de economia solidária e pesca artesanal\n\n<p><a href=\"https://www.brasildefato.com.br/2026/12/25/projeto-ajuda-familias-a-recuperar-bens-e-retomar-o-trabalho-apos-enchentes-no-rs/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-25T14:00:00+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/25/projeto-ajuda-familias-a-recuperar-bens-e-retomar-o-trabalho-apos-enchentes-no-rs/",
+   "tags": [
+    "Crise Climática",
+    "apoio a famílias afetadas",
+    "apoio a grupos vulneráveis",
+    "apoio a mulheres empreendedoras",
+    "comunidades indígenas",
+    "economia solidária"
+   ]
+  },
+  {
+   "id": "apesar-de-acusacoes-mutuas-de-violacoes-russia-diz-que-cessar-fogo-de-natal-esta-funcionan",
+   "titulo": "Apesar de acusações mútuas de violações, Rússia diz que cessar-fogo de Natal ‘está funcionando’",
+   "resumo": "A Rússia e a Ucrânia trocaram acusações de violações do cessar-fogo de Natal nesta sexta-feira (25). Enquanto Moscou afirma que suas forças estão respeitando a trégua e acusa Kiev de realizar mais de 3.200 ações militares nas últimas 24...",
+   "corpo_html": "A Rússia e a Ucrânia trocaram acusações de violações do cessar-fogo de Natal nesta sexta-feira (25). Enquanto Moscou afirma que suas forças estão respeitando a trégua e acusa Kiev de realizar mais de 3.200 ações militares nas últimas 24 horas, o Estado-Maior ucraniano aponta que as tropas russas mantiveram operações de combate, usando mais de […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/25/apesar-de-acusacoes-mutuas-de-violacoes-russia-diz-que-cessar-fogo-de-natal-esta-funcionando/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Serguei Monin",
+   "data_iso": "2026-12-25T13:24:13+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/25/apesar-de-acusacoes-mutuas-de-violacoes-russia-diz-que-cessar-fogo-de-natal-esta-funcionando/",
+   "tags": [
+    "Internacional",
+    "acordos de cessar-fogo",
+    "acusações mútuas",
+    "ataques com drones",
+    "ataques com munições",
+    "ataques contra posições ucranianas."
+   ]
+  },
+  {
+   "id": "saiba-regras-para-trocar-e-devolver-compras-de-natal-em-lojas",
+   "titulo": "Saiba regras para trocar e devolver compras de Natal em lojas",
+   "resumo": "O dia 26 de dezembro é marcado pelo retorno de muitos consumidores às lojas para a troca dos presentes de Natal. Para evitar transtornos e surpresas, é necessário estar atento às regras do Código de Defesa do Consumidor (CDC), que variam...",
+   "corpo_html": "<p>O dia 26 de dezembro é marcado pelo retorno de muitos consumidores às lojas para a troca dos presentes de Natal. Para evitar transtornos e surpresas, é necessário estar atento às regras do Código de Defesa do Consumidor (CDC), que variam conforme o motivo da devolução e o local da compra.</p>\n\n<p>O consumidor também deve guardar a nota fiscal, recibos, termos de garantia e manter a etiqueta do produto intacta.</p>\n\nProdutos com defeito\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/maioria-dos-consumidor-deixa-compras-de-natal-para-ultima-semana\" target=\"_blank\" rel=\"noopener nofollow\">Maioria dos consumidores deixa compras de Natal para a última semana.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/compras-de-natal-de-ultima-hora-exigem-atencao-contra-golpes-online\" target=\"_blank\" rel=\"noopener nofollow\">Compras de Natal de última hora exigem atenção contra golpes online.</a></li></ul>Em casos de defeitos aparentes, as regras são as mesmas para vendas online e em lojas físicas. </p>\n\n<p><strong>Nas compras de bens duráveis, como eletrodomésticos, o consumidor tem o prazo de 90 dias para comunicar a falha ao vendedor.</strong></p>\n\n<p>Para bens não duráveis, como cosméticos, o prazo é de 30 dias.</p>\n\n<p>Caso o problema não seja solucionado dentro de 30 dias após a reclamação, o consumidor tem direito à troca, à devolução do valor ou ao abatimento do preço. </p>\n\n<p><strong>Para produtos considerados essenciais, é possível exigir troca, devolução ou abatimento do preço em outra compra imediatamente, sem aguardar o período de conserto do fornecedor. </strong></p>\n\n<p>Esse direito também é válido se o ajuste na mercadoria mudar as suas características originais.</p>\n\nA loja é obrigada a trocar?\n\n<p>Para as compras feitas em lojas físicas, o CDC indica que os estabelecimentos não são obrigados a realizar trocas baseadas no arrependimento ou no gosto dos clientes. </p>\n\n<p>Nesses casos, que envolvem tamanhos ou cores de roupas, por exemplo, cada empresa determina sua política de trocas. </p>\n\n<p>É obrigação da loja, no entanto, informar com clareza suas próprias regras e condições, como prazo ou necessidade de nota fiscal.</p>\n\nCompra online pode ser devolvida?\n\n<p><strong>Em compras online ou fora do estabelecimento comercial, como por telefone, o consumidor tem direito à devolução com reembolso dentro de uma semana após a entrega. E o vendedor deve arcar com os custos de frete e postagem</strong>. </p>\n\n<p>O secretário de Estado de Defesa do Consumidor do Rio de Janeiro, Rogério Pimenta, explica por que existe diferença entre trocas nas lojas físicas e online.</p>\n\n<blockquote>\n<p>“Se não houver vício ou defeito, é uma política de troca do estabelecimento, porque o consumidor teve contato direto com o produto [antes da compra em loja física]. No ambiente virtual, como ele não tem contato direto, ele não precisa justificar [o desejo de devolver]. Não era o que ele imaginava, pode devolver.”</p>\n</blockquote>\n\n<p>Caso o fornecedor não faça o reembolso do valor total da compra, incluindo o frete, o secretário recomenda “acionar os canais de defesa do consumidor para formalizar a denúncia”.</p>\n\n<p><em>*Estagiária sob supervisão da jornalista Mariana Tokarnia. </em></p>",
+   "imagem": "dados/imagens/saiba-regras-para-trocar-e-devolver-compras-de-natal-em-lojas.jpg",
+   "autor": "Ana Beatriz Oliveira*",
+   "data_iso": "2026-12-25T10:19:00-03:00",
+   "editoria": "Economia",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-regras-para-trocar-e-devolver-compras-de-natal-em-lojas",
+   "tags": [
+    "Natal",
+    "Compras de Natal",
+    "Direito do Consumidor",
+    "Código de Defesa do Consumidor"
+   ]
+  },
+  {
+   "id": "lula-afirma-que-enquanto-for-presidente-nenhum-trabalhador-perdera-um-unico-direito",
+   "titulo": "Lula afirma que, enquanto for presidente, ‘nenhum trabalhador perderá um único direito’",
+   "resumo": "“Enquanto eu for presidente, nenhum trabalhador, na ativa ou aposentado, perderá um único direito que seja. Eu sei o quanto custou cada direito conquistado, e eu sei o que significa viver sem esses direitos”, assim o presidente da...",
+   "corpo_html": "“Enquanto eu for presidente, nenhum trabalhador, na ativa ou aposentado, perderá um único direito que seja. Eu sei o quanto custou cada direito conquistado, e eu sei o que significa viver sem esses direitos”, assim o presidente da República, Luiz Inácio Lula da Silva (PT) reafirmou seus compromissos com a população trabalhadora, em pronunciamento transmitido […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/25/lula-afirma-que-enquanto-for-presidente-nenhum-trabalhador-perdera-um-unico-direito/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-25T13:04:24+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/25/lula-afirma-que-enquanto-for-presidente-nenhum-trabalhador-perdera-um-unico-direito/",
+   "tags": [
+    "aposentados",
+    "bet",
+    "brasil",
+    "Brasil 2026",
+    "Brasil futuro.",
+    "crime organizado"
+   ]
+  },
+  {
+   "id": "natal-uma-revelacao-na-contramao-do-sistema-colonial",
+   "titulo": "Natal: uma revelação na contramão do sistema colonial",
+   "resumo": "'A vitória contra todo imperialismo e colonialismo é possível e vem na mão, nos pés, nas lutas do povo pobre' Fonte",
+   "corpo_html": "'A vitória contra todo imperialismo e colonialismo é possível e vem na mão, nos pés, nas lutas do povo pobre'\n<p><a href=\"https://www.brasildefato.com.br/2026/12/25/natal-uma-revelacao-na-contramao-do-sistema-colonial/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Bispo Humberto Maiztegui Gonçalves",
+   "data_iso": "2026-12-25T13:00:00+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/25/natal-uma-revelacao-na-contramao-do-sistema-colonial/",
+   "tags": [
+    "Opinião",
+    "Colonialismo",
+    "coragem",
+    "coragem diante da opressão",
+    "corpos vulneráveis",
+    "dignidade"
+   ]
+  },
+  {
+   "id": "no-natal-frei-betto-associa-jesus-a-sem-teto-e-critica-cristaos-opressores-e-exploradores",
+   "titulo": "No Natal, Frei Betto associa Jesus a sem-teto e critica cristãos ‘opressores e exploradores’",
+   "resumo": "Em um país marcado pela desigualdade social e pelo avanço do consumo como centro das festas de fim de ano, o nascimento de Jesus diz “quase nada” ao Brasil contemporâneo quando dissociado da condição dos mais pobres. A avaliação é do frade...",
+   "corpo_html": "Em um país marcado pela desigualdade social e pelo avanço do consumo como centro das festas de fim de ano, o nascimento de Jesus diz “quase nada” ao Brasil contemporâneo quando dissociado da condição dos mais pobres. A avaliação é do frade dominicano, escritor e educador popular Frei Betto, de 82 anos, em entrevista ao […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/25/no-natal-frei-betto-associa-jesus-a-sem-teto-e-critica-cristaos-opressores-e-exploradores/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-25T10:00:00+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/25/no-natal-frei-betto-associa-jesus-a-sem-teto-e-critica-cristaos-opressores-e-exploradores/",
+   "tags": [
+    "Cultura",
+    "Caravana da Esperança",
+    "celebração nas periferias",
+    "celebração religiosa",
+    "consumo no Natal",
+    "cristãos opressores"
+   ]
+  },
   {
    "id": "em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-fim-das-bets",
    "titulo": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
@@ -71,9 +298,8 @@ window.GM_DADOS = {
    "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/cidade-de-sao-paulo-registra-maior-temperatura-do-ano-369c",
    "tags": [
     "São Paulo",
-    "maior temperatura do ano",
-    "Defesa Civil estadual",
-    "regiões paulistas"
+    "Emergência Ambiental",
+    "Defesa Civil"
    ]
   },
   {
@@ -161,15 +387,16 @@ window.GM_DADOS = {
    "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/santarem-volta-registrar-muita-fumaca-e-baixa-qualidade-do-ar",
    "tags": [
     "Santarém",
-    "fumaça",
-    "incêndios florestais"
+    "Fumaça",
+    "Incêndios Florestais",
+    "Emergência Ambiental"
    ]
   },
   {
    "id": "ondas-de-calor-sao-desastres-silenciosos-alerta-pesquisadora",
    "titulo": "Ondas de calor são desastres silenciosos, alerta pesquisadora",
    "resumo": "Longe da praia, o vendedor ambulante Selmir Cerqueira sente no corpo os efeitos da onda de calor extremo que atinge o Rio de Janeiro e parte do país nesta véspera de Natal (24). Em uma das esquinas do centro da cidade, ele improvisa uma...",
-   "corpo_html": "<p>Longe da praia, o vendedor ambulante Selmir Cerqueira sente no corpo os efeitos da <a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/calor-deve-predominar-na-maior-parte-do-pais\" target=\"_blank\" rel=\"noopener nofollow\">onda de calor</a> extremo que atinge o Rio de Janeiro e parte do país nesta véspera de Natal (24). </p>\n\n<p><strong>Em uma das esquinas do centro da cidade, ele improvisa uma lona para ter sombra ao lado da barraquinha na qual vende alguns alimentos e bebidas.</strong></p>\n\n<blockquote>\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-registra-41degc-nesta-quarta-e-aciona-nivel-calor-5-pela-1a-vez\" target=\"_blank\" rel=\"noopener nofollow\">Rio registra 41°C e aciona nível Calor 5 pela 1ª vez.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/calor-deve-predominar-na-maior-parte-do-pais\" target=\"_blank\" rel=\"noopener nofollow\">Onda de calor predomina em grande parte do país neste Natal .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/alerta-sonoro-sobre-calor-extremo-foi-o-primeiro-ja-emitido-no-rio\" target=\"_blank\" rel=\"noopener nofollow\">Alerta sonoro sobre calor extremo foi o primeiro já emitido no Rio.</a></li></ul>“Debaixo dessa lona, o calor dobra. Evita o sol, mas fica muito abafado. Vem um calor do asfalto, e o ar não circula muito”, descreve ele à <strong>Agência Brasil</strong>.</p>\n</blockquote>\n\n<p>Outro sofrimento, conta, é ter que percorrer a pé mais de meia hora para buscar e levar a mercadoria até o depósito.<br>\n </p>\n\n<!-- scald=483780:cheio_8colunas -->\n            \n        \n    <!-- END scald=483780 -->\nVendedor ambulante, Selmir Siqueira diz que sente no corpo a onda de calor extremo que atinge a cidade - Foto Fernando Frazão/Agência Brasil<!--END copyright=483780-->\n\n<p>Para ele, o calor extremo não é licença para ter um dia de folga. “Mesmo com o calor, tenho que levar o pão de cada dia para casa”, diz.</p>\n\n<p><strong>Se Selmir conseguiu improvisar uma sombra, essa não foi a solução para Evelyn Raquel da Silva.</strong> Depois do trabalho e na tentativa de comprar um presente de última hora, teve que enfrentar uma caminhada sob sol forte na Avenida Presidente Vargas, uma das principais da região.<br>\n </p>\n\n<!-- scald=483774:cheio_8colunas -->\n            \n        \n    <!-- END scald=483774 -->\n Evelyn Raquel Santos da Silva usa um leque para diminuir o calor extremo que atinge a cidade - Foto <strong>Fernando Frazão/Agência Brasil</strong><!--END copyright=483774-->\n\n<p>“Está insuportável”, diz, repetidamente, enquanto usa um leque para tentar atenuar a sensação de abafamento.</p>\n\n<p><strong>Na mesma avenida, Luís Augusto de Oliveira Maciel, que vive há cerca de dez anos em situação de rua, procura um espaço sombreado sob algumas árvores</strong>. Ao lado dele, a garrafa de plástico reserva a água potável que conseguiu em um posto de combustíveis.</p>\n\n<blockquote>\n<p>“Tem que estar sempre procurando uma sombra e procurando tomar líquido”, resume.<br>\n </p>\n</blockquote>\n\n<!-- scald=483779:cheio_8colunas -->\n            \n        \n    <!-- END scald=483779 -->\nLuís Augusto de Oliveira Maciel, que vive em situação de rua, busca uma sombra para se abrigar - Foto <strong>Fernando Frazão/Agência Brasil</strong><!--END copyright=483779-->\n\nNível máximo\n\n<p><strong>Desde as 17h35 de quarta-feira (23), a cidade do Rio de Janeiro está no<a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-registra-41degc-nesta-quarta-e-aciona-nivel-calor-5-pela-1a-vez\" target=\"_blank\" rel=\"noopener nofollow\"> nível 5 de calor</a>, o maior da escala. É a primeira vez que o município chegou a essa condição desde que o protocolo foi criado, em 2024. </strong></p>\n\n<p>A Defesa Civil municipal chegou a enviar um alerta para aparelhos de celular dos moradores do Rio.</p>\n\n<p><strong>O nível 5 é acionado quando há possibilidade de o índice de calor (combina temperatura e umidade) superar os 44 graus Celsius (°C) ao menos duas horas por dia,</strong> além de previsão ou registro de pelo menos dois dias com índice de calor maior que 40°C por quatro horas por dia.</p>\n\n<!-- scald=483759:medio_4colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483759 -->\n Termômetros registram altas temperaturas na região da Tijuca, zona norte do Rio de Janeiro, durante onda de calor. Foto: <strong>Fernando Frazão/Agência Brasil</strong><!--END copyright=483759-->\n\n<p>Perto do meio-dia desta quinta-feira, a <strong>Agência Brasil</strong> encontrou termômetro que indicava sensação térmica de 46°C. </p>\n\n<p><strong>No nível de calor 5, a prefeitura recomenda que a população reforce a hidratação e se mantenha em local fresco.</strong> Canais oficiais divulgam a relação de pontos de hidratação e de resfriamento.</p>\n\n<p>Os locais de resfriamento ficam em diferentes regiões da cidade, como parques, vilas olímpicas, bibliotecas e equipamentos culturais, nos quais as pessoas encontram água potável, banheiros e áreas de sombra ou climatizadas.</p>\n\n<p><strong>De acordo com a orientação da prefeitura, pessoas em situação de rua devem procurar os abrigos públicos e unidades de acolhimento, para que não fiquem expostas às altas temperaturas e tenham acesso regular à alimentação e água.</strong></p>\n\n<p>&gt;&gt; <a href=\"https://cor.rio/municipio-do-rio-entrou-em-calor-5-as-17h35-desta-quarta-feira-dia-23-de-dezembro-de-2026/\" target=\"_blank\" rel=\"noopener nofollow\">Veja aqui a lista de pontos de hidratação</a> </p>\n\nDesastre silencioso\n\n<p><strong>A pesquisadora Renata Libonati, professora do Departamento de Meteorologia da Universidade Federal do Rio de Janeiro (UFRJ), classifica as ondas de calor, cada vez mais frequentes, como “desastres silenciosos”.</strong></p>\n\n<p>“Não é desastre que tem uma evidência visual e catastrófica iminente, como estamos acostumados com as chuvas torrenciais, inundações e deslizamentos. É um ‘desastre silencioso’, mas que mata tanto quanto os outros tipos de desastres”, diz à <strong>Agência Brasil</strong>.</p>\n\n<p><strong>Ela cita um estudo que identificou 50 mil <a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-08/ondas-de-calor-ainda-sao-negligenciadas-no-brasil-diz-pesquisadora\" target=\"_blank\" rel=\"noopener nofollow\">mortes associadas</a> a ondas de calor em 20 anos, nas 14 regiões metropolitanas mais populosas do país.</strong></p>\n\n<p>Segundo Renata, <strong>o número é 20 vezes maior que o total de mortes por deslizamentos de terra em todo o Brasil no mesmo intervalo de tempo</strong>.</p><!-- scald=320508:cheio_8colunas -->\n            \n        \n    <!-- END scald=320508 -->\nProfessora Renata Libonati diz que ondas de calor são desastres silenciosos - Foto Renata Libonati/Arquivo Pessoal <!--END copyright=320508-->\n\n<p>“Até pouco tempo atrás, tínhamos aquele senso comum de que o calor faz bem, é bom para ir à praia, que estamos acostumados com o calor... Mas, na verdade, não é isso que os estudos mostram”, contextualiza.</p>\n\n<p>“Calor é prejudicial para a nossa saúde”, define a pesquisadora, que faz parte do Comitê de Especialistas em Monitoramento Climático da Organização Meteorológica Mundial (OMM), uma agência especializada das Nações Unidas.</p>\n\nImpactos à saúde\n\n<p><strong>A professora explica que o calor causa impactos diretos e indiretos. Entre os efeitos diretos, estão estresse térmico e hipertermia, a dificuldade de dissipar o calor por meio do suor.</strong></p>\n\n<p>Além disso, a forte radiação solar provoca insolação, desidratação e desequilíbrio eletrolítico.</p>\n\n<p><strong>A perda excessiva de água e sais minerais pode resultar em tontura, cãibras, confusão mental, desmaios e problemas renais.</strong></p>\n\n<p>O esforço do organismo para resfriar o sangue sobrecarrega os pulmões e o coração. “Então, temos um aumento de infartos, acidentes vasculares cerebrais e de problemas respiratórios”, diz.</p>\n\nMais prematuros\n\n<p>A especialista da UFRJ lembra ainda de estudo coordenado por ela, que analisou dados de 2 milhões de nascimentos em duas décadas, só no município do Rio de Janeiro. O levantamento concluiu que 69,4% dos nascimentos estudados foram expostos a pelo menos uma onda de calor durante a gestação.</p>\n\n<p>No período, a prematuridade aumentou de quase 9% para cerca de 12% dos nascimentos. <strong>A análise estatística confirmou que bebês expostos a mais dias de ondas de calor durante a gestação têm chance quatro vezes maior de nascer prematuros.</strong></p>\n\nDanos indiretos\n\n<p><strong>Renata Libonati aponta ainda impactos indiretos, como sobrecarga de energia e abastecimento, o que pode resultar em apagões e dificuldades para resfriar ambientes.</strong></p>\n\n<p>Há saturação dos serviços de saúde, com aumento significativo no número de atendimentos e internações.</p>\n\n<p>Ondas de calor também pioram a qualidade do ar, com mais propensão a queimadas e a incêndios.</p>\n\n<p><strong>Adicionalmente, acrescenta, a maior radiação solar interage com poluentes na superfície, gerando ozônio no nível do solo.</strong></p>\n\n<p>“O ozônio é um gás que protege a nossa saúde, quando está nos altos níveis da atmosfera, porque filtra a radiação ultravioleta, mas quando está na superfície, é altamente prejudicial”, afirma.</p>\n\nRacismo ambiental\n\n<p><strong>A pesquisadora aponta que os efeitos negativos do calor expõem o racismo ambiental, ou seja, pessoas em regiões de menor índice de desenvolvimento humano (IDH), como nas periferias, sofrem mais com as condições climáticas extremas.</strong></p>\n\n<p>Ela cita que pesquisas indicam que pessoas pretas e pardas morrem mais durante episódios de ondas de calor do que as brancas.<br>\n </p>\n\n<!-- scald=483769:cheio_8colunas -->\n            \n        \n    <!-- END scald=483769 -->\nPesquisadora diz que pessoas pretas e pardas morrem mais durante episódios de calor extremo - Foto Fernando Frazão/Agência Brasil<!--END copyright=483769-->\n\n<p>“Isso não tem nada ligado à fisiologia humana, tem a ver com as desigualdades sociais que as pessoas pretas e pardas têm em relação às brancas no nosso país”, diz.</p>\n\n<p>“Pessoas com menos de quatro anos de estudo morrem mais durante episódios de calor extremo e ondas de calor do que pessoas com alta escolaridade, mais de 12 anos de ensino”, completa.</p>\n\n<p><strong>Renata Libonati diz que pretos, pardos e pessoas com baixa escolaridade têm menos acesso à saúde, à boa alimentação e a aparelhos de ar-condicionado.</strong></p>\n\n<p>“Em geral, essas pessoas também têm que se deslocar por mais tempo durante o calor, em transportes públicos, e muitas delas trabalham a céu aberto. Então, isso tudo colabora para essa injustiça climática”, avalia.</p>\n\n<p>“As políticas públicas precisam olhar justamente para esses grupos mais vulneráveis em relação aos protocolos de enfrentamento ao calor extremo”, sustenta.</p>\n\nAlerta no celular\n\n<p><strong>A pesquisadora considera que o protocolo da prefeitura do Rio de enviar alertas de calor para aparelhos de celular é um avanço que equipara a temperatura extrema aos desastres como chuvas, inundações e deslizamentos</strong>.</p>\n\n<p>“Isso colabora bastante para a população compreender que o calor é um desastre, ou seja, é uma mudança de cultura em relação ao calor extremo”.</p>\n\nRecomendações\n\n<p><strong>A prefeitura do Rio lista as seguintes orientações para enfrentamento à onda de calor.</strong></p>\n\n<ul>\n\t<li>mesmo sem sede, aumentar a ingestão de água ou de sucos de frutas naturais, sem adição de açúcar;</li>\n\t<li>consumir alimentos leves, como frutas e saladas;</li>\n\t<li>usar roupas leves e frescas;</li>\n\t<li>evitar bebidas alcoólicas e com elevado teor de açúcar;</li>\n\t<li>usar filtro solar e evitar exposição direta ao sol, em especial, das 10h às 16h;</li>\n\t<li>não deixar de tomar medicamentos de rotina (pessoas com hipertensão, diabetes ou insuficiência cardíaca podem ser as mais prejudicadas com o calor).</li>\n</ul>\n\nVeja galeria de fotos\n\n<!-- scald=483795:cheio_8colunas {\"additionalClasses\":\"\"} -->\n      <a href=\"https://imagens.ebc.com.br/NBYvl9ilK_CiMYzIuoiqnnfROzU=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/1000017611_0.jpg?itok=yIOswGNy\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/UI_9X-lBpz9Mt7GwfCBs84gbhKo=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/1000017581_0.jpg?itok=qT9uliHh\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/VfyVUolHwAaPM1uOOgkHTgltHgk=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/1000017609_0.jpg?itok=Av4Nw3FF\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/CZBYtXpMsZR4WSEpp7Ekg81joDk=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/1000017599_0.jpg?itok=J6Q9P6Ly\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/RhI0nLYFADLrEqOG0jsmiomyajk=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/1000017593_0.jpg?itok=MxeunIug\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/fEpUcLTj3DBvZV45x5IaBGz-C7s=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/1000017589_0.jpg?itok=mP6AmgRf\" target=\"_blank\" rel=\"noopener nofollow\"></a>  \n<!-- END scald=483795 -->",
+   "corpo_html": "<p>Longe da praia, o vendedor ambulante Selmir Cerqueira sente no corpo os efeitos da <a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/calor-deve-predominar-na-maior-parte-do-pais\" target=\"_blank\" rel=\"noopener nofollow\">onda de calor</a> extremo que atinge o Rio de Janeiro e parte do país nesta véspera de Natal (24). </p>\n\n<p><strong>Em uma das esquinas do centro da cidade, ele improvisa uma lona para ter sombra ao lado da barraquinha na qual vende alguns alimentos e bebidas.</strong></p>\n\n<blockquote>\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-registra-41degc-nesta-quarta-e-aciona-nivel-calor-5-pela-1a-vez\" target=\"_blank\" rel=\"noopener nofollow\">Rio registra 41°C e aciona nível Calor 5 pela 1ª vez.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/calor-deve-predominar-na-maior-parte-do-pais\" target=\"_blank\" rel=\"noopener nofollow\">Onda de calor predomina em grande parte do país neste Natal .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/alerta-sonoro-sobre-calor-extremo-foi-o-primeiro-ja-emitido-no-rio\" target=\"_blank\" rel=\"noopener nofollow\">Alerta sonoro sobre calor extremo foi o primeiro já emitido no Rio.</a></li></ul>“Debaixo dessa lona, o calor dobra. Evita o sol, mas fica muito abafado. Vem um calor do asfalto, e o ar não circula muito”, descreve ele à <strong>Agência Brasil</strong>.</p>\n</blockquote>\n\n<p>Outro sofrimento, conta, é ter que percorrer a pé mais de meia hora para buscar e levar a mercadoria até o depósito.<br>\n </p>\n\n<!-- scald=483780:cheio_8colunas -->\n            \n        \n    <!-- END scald=483780 -->\nVendedor ambulante, Selmir Cerqueira diz que sente no corpo a onda de calor extremo que atinge a cidade - Foto Fernando Frazão/Agência Brasil<!--END copyright=483780-->\n\n<p>Para ele, o calor extremo não é licença para ter um dia de folga. “Mesmo com o calor, tenho que levar o pão de cada dia para casa”, diz.</p>\n\n<p><strong>Se Selmir conseguiu improvisar uma sombra, essa não foi a solução para Evelyn Raquel da Silva.</strong> Depois do trabalho e na tentativa de comprar um presente de última hora, teve que enfrentar uma caminhada sob sol forte na Avenida Presidente Vargas, uma das principais da região.<br>\n </p>\n\n<!-- scald=483774:cheio_8colunas -->\n            \n        \n    <!-- END scald=483774 -->\n Evelyn Raquel Santos da Silva usa um leque para diminuir o calor extremo que atinge a cidade - Foto <strong>Fernando Frazão/Agência Brasil</strong><!--END copyright=483774-->\n\n<p>“Está insuportável”, diz, repetidamente, enquanto usa um leque para tentar atenuar a sensação de abafamento.</p>\n\n<p><strong>Na mesma avenida, Luís Augusto de Oliveira Maciel, que vive há cerca de dez anos em situação de rua, procura um espaço sombreado sob algumas árvores</strong>. Ao lado dele, a garrafa de plástico reserva a água potável que conseguiu em um posto de combustíveis.</p>\n\n<blockquote>\n<p>“Tem que estar sempre procurando uma sombra e procurando tomar líquido”, resume.<br>\n </p>\n</blockquote>\n\n<!-- scald=483779:cheio_8colunas -->\n            \n        \n    <!-- END scald=483779 -->\nLuís Augusto de Oliveira Maciel, que vive em situação de rua, busca uma sombra para se abrigar - Foto <strong>Fernando Frazão/Agência Brasil</strong><!--END copyright=483779-->\n\nNível máximo\n\n<p><strong>Desde as 17h35 de quarta-feira (23), a cidade do Rio de Janeiro está no<a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-registra-41degc-nesta-quarta-e-aciona-nivel-calor-5-pela-1a-vez\" target=\"_blank\" rel=\"noopener nofollow\"> nível 5 de calor</a>, o maior da escala. É a primeira vez que o município chegou a essa condição desde que o protocolo foi criado, em 2024. </strong></p>\n\n<p>A Defesa Civil municipal chegou a enviar um alerta para aparelhos de celular dos moradores do Rio.</p>\n\n<p><strong>O nível 5 é acionado quando há possibilidade de o índice de calor (combina temperatura e umidade) superar os 44 graus Celsius (°C) ao menos duas horas por dia,</strong> além de previsão ou registro de pelo menos dois dias com índice de calor maior que 40°C por quatro horas por dia.</p>\n\n<!-- scald=483759:medio_4colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483759 -->\n Termômetros registram altas temperaturas na região da Tijuca, zona norte do Rio de Janeiro, durante onda de calor. Foto: <strong>Fernando Frazão/Agência Brasil</strong><!--END copyright=483759-->\n\n<p>Perto do meio-dia desta quinta-feira, a <strong>Agência Brasil</strong> encontrou termômetro que indicava sensação térmica de 46°C. </p>\n\n<p><strong>No nível de calor 5, a prefeitura recomenda que a população reforce a hidratação e se mantenha em local fresco.</strong> Canais oficiais divulgam a relação de pontos de hidratação e de resfriamento.</p>\n\n<p>Os locais de resfriamento ficam em diferentes regiões da cidade, como parques, vilas olímpicas, bibliotecas e equipamentos culturais, nos quais as pessoas encontram água potável, banheiros e áreas de sombra ou climatizadas.</p>\n\n<p><strong>De acordo com a orientação da prefeitura, pessoas em situação de rua devem procurar os abrigos públicos e unidades de acolhimento, para que não fiquem expostas às altas temperaturas e tenham acesso regular à alimentação e água.</strong></p>\n\n<p>&gt;&gt; <a href=\"https://cor.rio/municipio-do-rio-entrou-em-calor-5-as-17h35-desta-quarta-feira-dia-23-de-dezembro-de-2026/\" target=\"_blank\" rel=\"noopener nofollow\">Veja aqui a lista de pontos de hidratação</a> </p>\n\nDesastre silencioso\n\n<p><strong>A pesquisadora Renata Libonati, professora do Departamento de Meteorologia da Universidade Federal do Rio de Janeiro (UFRJ), classifica as ondas de calor, cada vez mais frequentes, como “desastres silenciosos”.</strong></p>\n\n<p>“Não é desastre que tem uma evidência visual e catastrófica iminente, como estamos acostumados com as chuvas torrenciais, inundações e deslizamentos. É um ‘desastre silencioso’, mas que mata tanto quanto os outros tipos de desastres”, diz à <strong>Agência Brasil</strong>.</p>\n\n<p><strong>Ela cita um estudo que identificou 50 mil <a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-08/ondas-de-calor-ainda-sao-negligenciadas-no-brasil-diz-pesquisadora\" target=\"_blank\" rel=\"noopener nofollow\">mortes associadas</a> a ondas de calor em 20 anos, nas 14 regiões metropolitanas mais populosas do país.</strong></p>\n\n<p>Segundo Renata, <strong>o número é 20 vezes maior que o total de mortes por deslizamentos de terra em todo o Brasil no mesmo intervalo de tempo</strong>.</p><!-- scald=320508:cheio_8colunas -->\n            \n        \n    <!-- END scald=320508 -->\nProfessora Renata Libonati diz que ondas de calor são desastres silenciosos - Foto Renata Libonati/Arquivo Pessoal <!--END copyright=320508-->\n\n<p>“Até pouco tempo atrás, tínhamos aquele senso comum de que o calor faz bem, é bom para ir à praia, que estamos acostumados com o calor... Mas, na verdade, não é isso que os estudos mostram”, contextualiza.</p>\n\n<p>“Calor é prejudicial para a nossa saúde”, define a pesquisadora, que faz parte do Comitê de Especialistas em Monitoramento Climático da Organização Meteorológica Mundial (OMM), uma agência especializada das Nações Unidas.</p>\n\nImpactos à saúde\n\n<p><strong>A professora explica que o calor causa impactos diretos e indiretos. Entre os efeitos diretos, estão estresse térmico e hipertermia, a dificuldade de dissipar o calor por meio do suor.</strong></p>\n\n<p>Além disso, a forte radiação solar provoca insolação, desidratação e desequilíbrio eletrolítico.</p>\n\n<p><strong>A perda excessiva de água e sais minerais pode resultar em tontura, cãibras, confusão mental, desmaios e problemas renais.</strong></p>\n\n<p>O esforço do organismo para resfriar o sangue sobrecarrega os pulmões e o coração. “Então, temos um aumento de infartos, acidentes vasculares cerebrais e de problemas respiratórios”, diz.</p>\n\nMais prematuros\n\n<p>A especialista da UFRJ lembra ainda de estudo coordenado por ela, que analisou dados de 2 milhões de nascimentos em duas décadas, só no município do Rio de Janeiro. O levantamento concluiu que 69,4% dos nascimentos estudados foram expostos a pelo menos uma onda de calor durante a gestação.</p>\n\n<p>No período, a prematuridade aumentou de quase 9% para cerca de 12% dos nascimentos. <strong>A análise estatística confirmou que bebês expostos a mais dias de ondas de calor durante a gestação têm chance quatro vezes maior de nascer prematuros.</strong></p>\n\nDanos indiretos\n\n<p><strong>Renata Libonati aponta ainda impactos indiretos, como sobrecarga de energia e abastecimento, o que pode resultar em apagões e dificuldades para resfriar ambientes.</strong></p>\n\n<p>Há saturação dos serviços de saúde, com aumento significativo no número de atendimentos e internações.</p>\n\n<p>Ondas de calor também pioram a qualidade do ar, com mais propensão a queimadas e a incêndios.</p>\n\n<p><strong>Adicionalmente, acrescenta, a maior radiação solar interage com poluentes na superfície, gerando ozônio no nível do solo.</strong></p>\n\n<p>“O ozônio é um gás que protege a nossa saúde, quando está nos altos níveis da atmosfera, porque filtra a radiação ultravioleta, mas quando está na superfície, é altamente prejudicial”, afirma.</p>\n\nRacismo ambiental\n\n<p><strong>A pesquisadora aponta que os efeitos negativos do calor expõem o racismo ambiental, ou seja, pessoas em regiões de menor índice de desenvolvimento humano (IDH), como nas periferias, sofrem mais com as condições climáticas extremas.</strong></p>\n\n<p>Ela cita que pesquisas indicam que pessoas pretas e pardas morrem mais durante episódios de ondas de calor do que as brancas.<br>\n </p>\n\n<!-- scald=483769:cheio_8colunas -->\n            \n        \n    <!-- END scald=483769 -->\nPesquisadora diz que pessoas pretas e pardas morrem mais durante episódios de calor extremo - Foto Fernando Frazão/Agência Brasil<!--END copyright=483769-->\n\n<p>“Isso não tem nada ligado à fisiologia humana, tem a ver com as desigualdades sociais que as pessoas pretas e pardas têm em relação às brancas no nosso país”, diz.</p>\n\n<p>“Pessoas com menos de quatro anos de estudo morrem mais durante episódios de calor extremo e ondas de calor do que pessoas com alta escolaridade, mais de 12 anos de ensino”, completa.</p>\n\n<p><strong>Renata Libonati diz que pretos, pardos e pessoas com baixa escolaridade têm menos acesso à saúde, à boa alimentação e a aparelhos de ar-condicionado.</strong></p>\n\n<p>“Em geral, essas pessoas também têm que se deslocar por mais tempo durante o calor, em transportes públicos, e muitas delas trabalham a céu aberto. Então, isso tudo colabora para essa injustiça climática”, avalia.</p>\n\n<p>“As políticas públicas precisam olhar justamente para esses grupos mais vulneráveis em relação aos protocolos de enfrentamento ao calor extremo”, sustenta.</p>\n\nAlerta no celular\n\n<p><strong>A pesquisadora considera que o protocolo da prefeitura do Rio de enviar alertas de calor para aparelhos de celular é um avanço que equipara a temperatura extrema aos desastres como chuvas, inundações e deslizamentos</strong>.</p>\n\n<p>“Isso colabora bastante para a população compreender que o calor é um desastre, ou seja, é uma mudança de cultura em relação ao calor extremo”.</p>\n\nRecomendações\n\n<p><strong>A prefeitura do Rio lista as seguintes orientações para enfrentamento à onda de calor.</strong></p>\n\n<ul>\n\t<li>mesmo sem sede, aumentar a ingestão de água ou de sucos de frutas naturais, sem adição de açúcar;</li>\n\t<li>consumir alimentos leves, como frutas e saladas;</li>\n\t<li>usar roupas leves e frescas;</li>\n\t<li>evitar bebidas alcoólicas e com elevado teor de açúcar;</li>\n\t<li>usar filtro solar e evitar exposição direta ao sol, em especial, das 10h às 16h;</li>\n\t<li>não deixar de tomar medicamentos de rotina (pessoas com hipertensão, diabetes ou insuficiência cardíaca podem ser as mais prejudicadas com o calor).</li>\n</ul>\n\nVeja galeria de fotos\n\n<!-- scald=483795:cheio_8colunas {\"additionalClasses\":\"\"} -->\n      <a href=\"https://imagens.ebc.com.br/NBYvl9ilK_CiMYzIuoiqnnfROzU=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/1000017611_0.jpg?itok=yIOswGNy\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/UI_9X-lBpz9Mt7GwfCBs84gbhKo=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/1000017581_0.jpg?itok=qT9uliHh\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/VfyVUolHwAaPM1uOOgkHTgltHgk=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/1000017609_0.jpg?itok=Av4Nw3FF\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/CZBYtXpMsZR4WSEpp7Ekg81joDk=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/1000017599_0.jpg?itok=J6Q9P6Ly\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/RhI0nLYFADLrEqOG0jsmiomyajk=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/1000017593_0.jpg?itok=MxeunIug\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/fEpUcLTj3DBvZV45x5IaBGz-C7s=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/1000017589_0.jpg?itok=mP6AmgRf\" target=\"_blank\" rel=\"noopener nofollow\"></a>  \n<!-- END scald=483795 -->",
    "imagem": "dados/imagens/ondas-de-calor-sao-desastres-silenciosos-alerta-pesquisadora.jpg",
    "autor": "Bruno de Freitas Moura - Repórter da Agência Brasil",
    "data_iso": "2026-12-24T16:16:00-03:00",
@@ -178,11 +405,8 @@ window.GM_DADOS = {
    "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/ondas-de-calor-sao-desastres-silenciosos-alerta-pesquisadora",
    "tags": [
     "onda de calor",
-    "alerta",
-    "pesquisadora",
-    "moradores",
-    "Rio de Janeiro",
-    "emergência ambiental"
+    "emergência ambiental",
+    "Rio de Janeiro"
    ]
   },
   {
@@ -321,7 +545,7 @@ window.GM_DADOS = {
    "id": "governo-publica-decreto-que-regulamenta-salario-paternidade",
    "titulo": "Governo publica decreto que regulamenta salário-paternidade",
    "resumo": "A Presidência da República publicou o decreto 13.213/2026, que regulamenta a Lei 15.371/2026, a qual amplia o período de licença-paternidade e institui o salário-paternidade, pela Previdência Social. A partir de 1º de janeiro, o...",
-   "corpo_html": "<p>A Presidência da República publicou o decreto 13.213/2026, que regulamenta a Lei 15.371/2026, a qual amplia o período de licença-paternidade e institui o salário-paternidade, pela Previdência Social. <strong>A partir de 1º de janeiro, o trabalhador que se tornar pai poderá se ausentar do trabalho por dez dias. Atualmente, a <a href=\"https://portaldalegislacao.presidencia.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13213.htm\" target=\"_blank\" rel=\"noopener nofollow\">licença</a> tem duração de apenas cinco dias.</strong> </p>\n\n<p><strong>Em 2028, a duração da licença passará a ser de 15 dias. Em 2019, chegará a 20 dias, de acordo com o decreto publicado nesta quarta-feira (23), no<em> Diário Oficial da União</em>.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-04/novos-prazos-para-licenca-paternidade-valem-partir-de-2027-entenda\" target=\"_blank\" rel=\"noopener nofollow\">Novos prazos para licença-paternidade valem a partir de 2027; entenda.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-03/saiba-o-que-muda-com-nova-licenca-paternidade-no-brasil\" target=\"_blank\" rel=\"noopener nofollow\">Saiba o que muda com a nova licença-paternidade no Brasil.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-03/lula-sanciona-lei-que-amplia-licenca-paternidade\" target=\"_blank\" rel=\"noopener nofollow\">Lula sanciona lei que amplia licença-paternidade.</a></li></ul>O decreto também regulamenta o pagamento do salário-paternidade, durante a licença. Para receber o benefício, não é necessário ter um número mínimo de contribuições, mas é preciso ter a <strong>qualidade de segurado do INSS.</strong></p>\n\n<p><strong>O pai pode receber o auxílio mesmo se a mãe receber o salário-maternidade.</strong> Para receber o salário-paternidade, no entanto, é preciso estar em uma das seguintes categorias: trabalhadores com carteira assinada, empregados domésticos, trabalhadores avulsos, contribuintes individuais (aqui se incluem os autônomos e microempreendedores individuais - MEI), segurados especiais (trabalhadores rurais), segurados facultativos (que contribuem para o INSS mesmo sem obrigação) e desempregados que ainda mantêm a qualidade de segurado.</p>\n\n<p><strong>O pagamento será feito pela empresa, no caso dos trabalhadores com carteira assinada, ou diretamente pela Previdência Social, conforme a categoria do segurado.</strong> Para receber o benefício, é necessário apresentar a certidão de nascimento, o termo de adoção ou o termo de guarda judicial para fins de adoção. O afastamento do trabalho ou de outras atividades remuneradas durante o período do benefício é obrigatório.</p>\n\n<p><strong>O pedido pode ser feito pelo <a href=\"http://meu.inss.gov.br\" target=\"_blank\" rel=\"noopener nofollow\"><em>site </em>do INSS</a>, pelo aplicativo Meu INSS ou pelo telefone 135. A central telefônica funciona de segunda a sábado, das 7h às 22h (horário de Brasília).</strong></p>",
+   "corpo_html": "<p>A Presidência da República publicou o decreto 13.213/2026, que regulamenta a Lei 15.371/2026, a qual amplia o período de licença-paternidade e institui o salário-paternidade, pela Previdência Social. <strong>A partir de 1º de janeiro, o trabalhador que se tornar pai poderá se ausentar do trabalho por dez dias. Atualmente, a <a href=\"https://portaldalegislacao.presidencia.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13213.htm\" target=\"_blank\" rel=\"noopener nofollow\">licença</a> tem duração de apenas cinco dias.</strong> </p>\n\n<p><strong>Em 2028, a duração da licença passará a ser de 15 dias. Em 2029, chegará a 20 dias, de acordo com o decreto publicado nesta quarta-feira (23), no<em> Diário Oficial da União</em>.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-04/novos-prazos-para-licenca-paternidade-valem-partir-de-2027-entenda\" target=\"_blank\" rel=\"noopener nofollow\">Novos prazos para licença-paternidade valem a partir de 2027; entenda.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-03/saiba-o-que-muda-com-nova-licenca-paternidade-no-brasil\" target=\"_blank\" rel=\"noopener nofollow\">Saiba o que muda com a nova licença-paternidade no Brasil.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-03/lula-sanciona-lei-que-amplia-licenca-paternidade\" target=\"_blank\" rel=\"noopener nofollow\">Lula sanciona lei que amplia licença-paternidade.</a></li></ul>O decreto também regulamenta o pagamento do salário-paternidade, durante a licença. Para receber o benefício, não é necessário ter um número mínimo de contribuições, mas é preciso ter a <strong>qualidade de segurado do INSS.</strong></p>\n\n<p><strong>O pai pode receber o auxílio mesmo se a mãe receber o salário-maternidade.</strong> Para receber o salário-paternidade, no entanto, é preciso estar em uma das seguintes categorias: trabalhadores com carteira assinada, empregados domésticos, trabalhadores avulsos, contribuintes individuais (aqui se incluem os autônomos e microempreendedores individuais - MEI), segurados especiais (trabalhadores rurais), segurados facultativos (que contribuem para o INSS mesmo sem obrigação) e desempregados que ainda mantêm a qualidade de segurado.</p>\n\n<p><strong>O pagamento será feito pela empresa, no caso dos trabalhadores com carteira assinada, ou diretamente pela Previdência Social, conforme a categoria do segurado.</strong> Para receber o benefício, é necessário apresentar a certidão de nascimento, o termo de adoção ou o termo de guarda judicial para fins de adoção. O afastamento do trabalho ou de outras atividades remuneradas durante o período do benefício é obrigatório.</p>\n\n<p><strong>O pedido pode ser feito pelo <a href=\"http://meu.inss.gov.br\" target=\"_blank\" rel=\"noopener nofollow\"><em>site </em>do INSS</a>, pelo aplicativo Meu INSS ou pelo telefone 135. A central telefônica funciona de segunda a sábado, das 7h às 22h (horário de Brasília).</strong></p>",
    "imagem": "dados/imagens/governo-publica-decreto-que-regulamenta-salario-paternidade.jpg",
    "autor": "Agência Brasil",
    "data_iso": "2026-12-24T12:43:00-03:00",
@@ -330,10 +554,10 @@ window.GM_DADOS = {
    "fonte_url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/governo-publica-decreto-que-regulamenta-salario-paternidade",
    "tags": [
     "salário-paternidade",
-    "Licença-Paternidade",
+    "licença-paternidade",
     "governo",
-    "Decreto",
-    "Pagamento",
+    "decreto",
+    "pagamento",
     "trabalhador"
    ]
   },
@@ -449,82 +673,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "stj-julga-2056-casos-de-feminicidio-e-violencia-contra-a-mulher-em-2026",
-   "titulo": "STJ julga 2.056 casos de feminicídio e violência contra a mulher em 2026",
-   "resumo": "O Superior Tribunal de Justiça (STJ) julgou 2.056 casos relacionados a feminicídios e violência doméstica e familiar contra a mulher ao longo de 2026, ano em que a Lei Maria da Penha completou duas décadas. A informação foi publicada nesta...",
-   "corpo_html": "O Superior Tribunal de Justiça (STJ) julgou 2.056 casos relacionados a feminicídios e violência doméstica e familiar contra a mulher ao longo de 2026, ano em que a Lei Maria da Penha completou duas décadas. A informação foi publicada nesta quinta-feira (24) pela coluna Painel, do jornal Folha de S.Paulo. De acordo com os dados […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/24/stj-julga-2056-casos-de-feminicidio-e-violencia-contra-a-mulher-em-2026/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-24T14:41:51+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/24/stj-julga-2056-casos-de-feminicidio-e-violencia-contra-a-mulher-em-2026/",
-   "tags": [
-    "Geral",
-    "aumento de demanda judicial",
-    "aumento de processos",
-    "casos de violência contra a mulher",
-    "casos judiciais",
-    "dados de 2026"
-   ]
-  },
-  {
-   "id": "amigos-mobilizam-campanha-de-apoio-a-jornalista-rosina-duarte-e-ao-fotografo-luiz-abreu",
-   "titulo": "Amigos mobilizam campanha de apoio à jornalista Rosina Duarte e ao fotógrafo Luiz Abreu",
-   "resumo": "A jornalista Rosina Duarte e o fotógrafo Luiz Abreu, referências na comunicação popular gaúcha, são alvo de uma campanha de solidariedade após terem bens levados da residência onde vivem, no bairro Belém Novo, na zona sul de Porto Alegre....",
-   "corpo_html": "A jornalista Rosina Duarte e o fotógrafo Luiz Abreu, referências na comunicação popular gaúcha, são alvo de uma campanha de solidariedade após terem bens levados da residência onde vivem, no bairro Belém Novo, na zona sul de Porto Alegre. Segundo relato divulgado pelo médico César Graeff Santos, amigo da família, foram levados telefones, dinheiro, cartões, […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/24/amigos-mobilizam-campanha-de-apoio-a-jornalista-rosina-duarte-e-ao-fotografo-luiz-abreu/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-24T14:37:12+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/24/amigos-mobilizam-campanha-de-apoio-a-jornalista-rosina-duarte-e-ao-fotografo-luiz-abreu/",
-   "tags": [
-    "Geral",
-    "25 anos de Boca de Rua",
-    "Agência Livre Alice",
-    "Amaro de Duarte Abreu",
-    "Apoio a Artistas",
-    "apoio à comunidade"
-   ]
-  },
-  {
-   "id": "camara-legislativa-do-df-aprova-criacao-de-empresa-para-assumir-obrigacoes-do-brb",
-   "titulo": "Câmara Legislativa do DF aprova criação de empresa para assumir obrigações do BRB",
-   "resumo": "A Câmara Legislativa do Distrito Federal (CLDF) aprovou, nesta quarta-feira (23), em primeiro e segundo turnos, o Projeto de Lei nº 2.567/2026, que autoriza o Governo do Distrito Federal (GDF) a criar uma empresa pública não financeira...",
-   "corpo_html": "A Câmara Legislativa do Distrito Federal (CLDF) aprovou, nesta quarta-feira (23), em primeiro e segundo turnos, o Projeto de Lei nº 2.567/2026, que autoriza o Governo do Distrito Federal (GDF) a criar uma empresa pública não financeira para assumir obrigações atualmente vinculadas ao Banco de Brasília (BRB). A proposta, encaminhada pela governadora Celina Leão (PP) […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/24/camara-legislativa-do-df-aprova-criacao-de-empresa-para-assumir-obrigacoes-do-brb/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Kennedy Cruz",
-   "data_iso": "2026-12-24T14:35:47+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/24/camara-legislativa-do-df-aprova-criacao-de-empresa-para-assumir-obrigacoes-do-brb/",
-   "tags": [
-    "Economia",
-    "Câmara Legislativa Distrito Federal"
-   ]
-  },
-  {
-   "id": "onda-de-calor-coloca-15-estados-e-df-sob-aviso-de-grande-perigo-rio-pode-ter-40c",
-   "titulo": "Onda de calor coloca 15 estados e DF sob aviso de grande perigo; Rio pode ter 40°C",
-   "resumo": "Uma massa de ar quente mantém grande parte do país sob onda de calor no feriado de Natal e deve prolongar as temperaturas elevadas até o dia 1º de janeiro, com registros entre 5°C e 7°C acima da média climatológica em áreas das cinco...",
-   "corpo_html": "Uma massa de ar quente mantém grande parte do país sob onda de calor no feriado de Natal e deve prolongar as temperaturas elevadas até o dia 1º de janeiro, com registros entre 5°C e 7°C acima da média climatológica em áreas das cinco regiões. O Instituto Nacional de Meteorologia (Inmet) emitiu aviso de grande […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/24/onda-de-calor-coloca-15-estados-e-df-sob-aviso-de-grande-perigo-rio-pode-ter-40c/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-24T14:27:16+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/24/onda-de-calor-coloca-15-estados-e-df-sob-aviso-de-grande-perigo-rio-pode-ter-40c/",
-   "tags": [
-    "Crise Climática",
-    "alagoas",
-    "alerta de calor",
-    "alerta de saúde",
-    "aviso de grande perigo",
-    "bahia"
-   ]
-  },
-  {
    "id": "calor-deve-predominar-na-maior-parte-do-pais",
    "titulo": "Onda de calor predomina em grande parte do país neste Natal",
    "resumo": "Altas temperaturas devem predominar em grande parte do país, especialmente nas regiões Centro-Oeste, Sudeste, Sul e interior do Nordeste. Nesses locais, o Instituto Nacional de Meteorologia (Inmet) anunciou aviso de grande perigo por conta...",
@@ -536,71 +684,12 @@ window.GM_DADOS = {
    "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/calor-deve-predominar-na-maior-parte-do-pais",
    "tags": [
-    "regiões Centro-Oeste",
+    "meteorologia",
+    "Centro-Oeste",
     "Sudeste",
     "Sul",
-    "Calor",
-    "Temperaturas"
-   ]
-  },
-  {
-   "id": "o-que-o-urbanismo-de-juiz-de-fora-deveria-aprender-com-2026",
-   "titulo": "O que o urbanismo de Juiz de Fora deveria aprender com 2026?",
-   "resumo": "Este artigo começa com uma pergunta que insiste. Depois de um ano que abriu com a maior catástrofe climática da história de Juiz de Fora e de duas cidades vizinhas, Matias Barbosa e Ubá, e que fecha com novos desabamentos, novos...",
-   "corpo_html": "Este artigo começa com uma pergunta que insiste. Depois de um ano que abriu com a maior catástrofe climática da história de Juiz de Fora e de duas cidades vizinhas, Matias Barbosa e Ubá, e que fecha com novos desabamentos, novos desaparecidos, novas interdições, o que deveríamos ter aprendido? Em fevereiro de 2026, 73 pessoas […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/24/o-que-o-urbanismo-de-juiz-de-fora-deveria-aprender-com-2026/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Raquel von Randow",
-   "data_iso": "2026-12-24T13:54:11+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/24/o-que-o-urbanismo-de-juiz-de-fora-deveria-aprender-com-2026/",
-   "tags": [
-    "Opinião",
-    "áreas de risco em Juiz de Fora",
-    "Compra Assistida em Juiz de Fora",
-    "desabamentos em Juiz de Fora",
-    "desabrigados em Juiz de Fora",
-    "desaparecidos em Juiz de Fora"
-   ]
-  },
-  {
-   "id": "bombas-de-israel-frio-e-fome-mais-de-380-criancas-morreram-em-gaza-apos-cessar-fogo-apoiad",
-   "titulo": "Bombas de Israel, frio e fome: mais de 380 crianças morreram em Gaza após cessar-fogo apoiado pelos EUA",
-   "resumo": "O Fundo das Nações Unidas para a Infância da ONU (UNICEF) informou que 387 crianças palestinas foram mortas em ataques israelenses na Faixa de Gaza desde que o cessar-fogo apoiado pelos EUA entrou em vigor, em outubro de 2025. A agência...",
-   "corpo_html": "O Fundo das Nações Unidas para a Infância da ONU (UNICEF) informou que 387 crianças palestinas foram mortas em ataques israelenses na Faixa de Gaza desde que o cessar-fogo apoiado pelos EUA entrou em vigor, em outubro de 2025. A agência também confirmou que mais cinco bebês morreram de hipotermia após a chegada do inverno. […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/24/bombas-de-israel-frio-e-fome-mais-de-380-criancas-morreram-em-gaza-apos-cessar-fogo-apoiado-pelos-eua/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-24T13:53:18+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/24/bombas-de-israel-frio-e-fome-mais-de-380-criancas-morreram-em-gaza-apos-cessar-fogo-apoiado-pelos-eua/",
-   "tags": [
-    "Internacional",
-    "acampamentos Gaza",
-    "ajuda humanitária Gaza",
-    "assassinatos seletivos",
-    "ataques a civis",
-    "ataques israelenses"
-   ]
-  },
-  {
-   "id": "2026-o-ano-em-que-vivemos-em-perigo-analise-dos-jornalistas-do-sul21-matinal-e-bdf-rs",
-   "titulo": "2026, o ano em que vivemos em perigo: análise dos jornalistas do Sul21, Matinal e BdF RS",
-   "resumo": "O ano que está terminando deixou fortes e impactantes recordações no eleitorado brasileiro. A começar pela derrota do chamado campo democrático na primeira rodada das eleições presidenciais, evento que seria superado pela inédita e...",
-   "corpo_html": "O ano que está terminando deixou fortes e impactantes recordações no eleitorado brasileiro. A começar pela derrota do chamado campo democrático na primeira rodada das eleições presidenciais, evento que seria superado pela inédita e sensacional reviravolta no segundo turno e que colocou o Brasil nas manchetes dos principais jornais do mundo. Lula termina o ano […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/24/2026-o-ano-em-que-vivemos-em-perigo-analise-dos-jornalistas-do-sul21-matinal-e-bdf-rs/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-24T13:53:00+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/24/2026-o-ano-em-que-vivemos-em-perigo-analise-dos-jornalistas-do-sul21-matinal-e-bdf-rs/",
-   "tags": [
-    "Entrevistas",
-    "ajuste fiscal",
-    "alexandre garcia",
-    "ana estrázulas",
-    "análise política",
-    "aposentadorias no Brasil"
+    "calor",
+    "Emergência Ambiental"
    ]
   },
   {
@@ -1277,23 +1366,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "prefeito-do-rio-sanciona-taxa-do-turismo-na-cidade-0",
-   "titulo": "Prefeito do Rio sanciona taxa do turismo na cidade",
-   "resumo": "Os visitantes que forem ao Rio de Janeiro na Semana Santa deverão pagar a cobrança diária de turismo da cidade, de até R$ 20. O prefeito do Rio, Eduardo Cavaliere, sancionou, sem vetos, a lei que institui a Taxa de Promoção e Fomento ao...",
-   "corpo_html": "<p>Os visitantes que forem ao Rio de Janeiro na Semana Santa deverão pagar a cobrança diária de turismo da cidade, de até R$ 20. O prefeito do Rio, Eduardo Cavaliere, sancionou, sem vetos, a lei que institui a Taxa de Promoção e Fomento ao Turismo (TPFT).</p>\n\n<p><strong>Publicada no <em>Diário Oficial do Município</em> nesta quarta-feira (23), a lei tem prazo mínimo de 90 dias para entrar em vigor.</strong></p>\n\n<blockquote>\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/oscar-do-turismo-rio-e-eleito-melhor-destino-de-praia-sul-americano\" target=\"_blank\" rel=\"noopener nofollow\">Oscar do Turismo: Rio é eleito melhor destino de praia sul-americano.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/camara-do-rio-aprova-taxa-para-turistas-que-se-hospedarem-na-cidade\" target=\"_blank\" rel=\"noopener nofollow\">Câmara do Rio aprova taxa para turistas que se hospedarem na cidade.</a></li></ul>“Esta lei entra em vigor na data de sua publicação, produzindo efeitos quanto à incidência da Taxa de Promoção e Fomento ao Turismo - TPFT a partir do primeiro dia do exercício financeiro subsequente ao de sua publicação, observado o prazo mínimo de noventa dias, contados da data de sua publicação”, diz o texto da sanção do prefeito.</p>\n</blockquote>\n\n<p><strong>Os turistas que moram no exterior terão que pagar R$ 20,00 por dia de hospedagem ou estadia de curta duração</strong>, com o limite de até sete dias por permanência em um mesmo período contínuo na capital fluminense.</p>\n\n<p><strong>Esse valor será reduzido em 50% para visitantes residentes em outros estados do Brasil, independentemente de sua nacionalidade</strong>. Haverá redução ainda de 10% após o quinto dia de um mesmo período contínuo de hospedagem ou estadia de curta duração e passa para menos 25% no sexto e no sétimo dias para os dois tipos de visitantes.</p>\n\n<p><strong>O valor será atualizado anualmente na</strong> forma da legislação municipal aplicável à atualização monetária dos tributos municipais.</p>\n\n<p>A lei, de autoria do vereador Márcio Ribeiro (PSD) e da Comissão de Constituição, Justiça e Redação da Câmara dos Vereadores do Rio de Janeiro, define que estão isentos do pagamento da TPFT os contribuintes com residência habitual no estado do Rio de Janeiro; menores de 12 anos; e os trabalhadores envolvidos em eventos que ocorrerem no município, com realização comprovada por declaração do organizador.</p>\n\n<p><strong>A cobrança será feita a turistas que se hospedarem em hotéis e pousadas</strong> e ainda, conforme o texto da sanção, nas modalidades de alojamento temporário “oferecidas mediante remuneração, ainda que disponibilizadas por pessoas físicas ou por intermédio de plataformas digitais”.</p>\n\n<p>A TPFT terá que ser paga também pelos passageiros de cruzeiros marítimos que desembarquem no município para realizar atividades de visitação turística. “Os dias de efetiva visitação turística dos passageiros de cruzeiros marítimos equiparam-se aos dias de hospedagem”.</p>\n\n<p>O recolhimento da cobrança poderá ser feito de forma única ou por dia, conforme o período de incidência da taxa. É proibida a exigência de recolhimento da taxa equivalente ao período cujo pagamento tenha sido devidamente comprovado.</p>\n\n<p>Os responsáveis tributários pela cobrança e pelo recolhimento da TPFT serão os prestadores de serviços de hospedagem, independentemente de sua forma de constituição; os locadores de imóveis destinados à locação por temporada ou estadia de curta duração; as pessoas físicas ou jurídicas que intermedeiam operações de hospedagem ou de locação por temporada ou estadia de curta duração, inclusive por meio de plataformas digitais, quando responsáveis pelo recebimento dos respectivos pagamentos; e as operadoras de cruzeiros marítimos.</p>\n\n<p>O texto informa ainda que a cobrança da taxa não será condição para o ingresso ou a circulação dos visitantes no território municipal, “nem para o livre acesso às praias e ao mar, observada a legislação federal”.</p>\n\nDebates\n\n<p>A criação da taxa gerou muito debate na Câmara dos Vereadores do Rio, com a resistência de parlamentares contrários à cobrança, mas acabou sendo aprovada, em segunda discussão, no dia 10 de dezembro. Os recursos serão destinados ao Fundo Municipal de Turismo. A justificativa do vereador Márcio Ribeiro, ao propor a nova taxa, foi de que o município tem gastos relevantes com conservação e os visitantes precisavam contribuir para reduzir esse impacto.</p>",
-   "imagem": "dados/imagens/prefeito-do-rio-sanciona-taxa-do-turismo-na-cidade-0.jpg",
-   "autor": "Cristina Índio do Brasil - Repórter da Agência Brasil",
-   "data_iso": "2026-12-23T11:34:00-03:00",
-   "editoria": "Economia",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prefeito-do-rio-sanciona-taxa-do-turismo-na-cidade-0",
-   "tags": [
-    "Rio de Janeiro",
-    "taxa do turismo",
-    "Sanção"
-   ]
-  },
-  {
    "id": "bombeiros-confirmam-morte-em-imovel-que-desabou-na-grande-sp",
    "titulo": "Bombeiros confirmam morte em imóvel que desabou na Grande SP",
    "resumo": "O Corpo de Bombeiros localizou o corpo de uma mulher no imóvel de três andares que desabou em Franco da Rocha, na Grande São Paulo, na madrugada desta quarta-feira (23). Os bombeiros continuam buscando mais duas pessoas que estão...",
@@ -1640,25 +1712,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "moraes-reduz-pena-de-mais-50-condenados-por-tentativa-de-golpe",
-   "titulo": "Moraes reduz pena de mais 50 condenados por tentativa de golpe",
-   "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), despachou a revisão das penas de mais 50 condenados pelos atos golpistas de 8 de janeiro de 2023, quando apoiadores do ex-presidente Jair Bolsonaro invadiram e depredaram...",
-   "corpo_html": "<p><strong>O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), despachou a revisão das penas de mais 50 condenados pelos atos golpistas de 8 de janeiro de 2023, quando apoiadores do ex-presidente Jair Bolsonaro invadiram e depredaram as sedes dos Três Poderes, em Brasília. </strong>A decisão foi publicada nesta terça-feira (22). </p>\n\n<p>Com isso, já são 220 os condenados que tiveram as <a href=\"https://noticias.stf.jus.br/postsnoticias/8-de-janeiro-confira-o-recalculo-das-penas-dos-condenados/\" target=\"_blank\" rel=\"noopener nofollow\">penas revisadas para baixo</a> por Moraes, com base na aplicação da <a href=\"https://agenciabrasil.ebc.com.br/tags/lei-da-dosimetria\" target=\"_blank\" rel=\"noopener nofollow\">Lei da Dosimetria</a> (<a href=\"https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15402.htm\" target=\"_blank\" rel=\"noopener nofollow\">Lei 15.402/2026</a>). Na quinta-feira (18), foram 37 processos despachados, seguidos de 30, na sexta-feira (19), 40 no sábado (19) e, 64, ontem (21).</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dosimetria-ja-reduziu-penas-de-107-condenados-por-atos-golpistas\" target=\"_blank\" rel=\"noopener nofollow\">Dosimetria já reduziu penas de 107 condenados por atos golpistas.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/ao-validar-lei-da-dosimetria-stf-abre-caminho-para-reducoes-de-pena\" target=\"_blank\" rel=\"noopener nofollow\">Ao validar Lei da Dosimetria, STF abre caminho para reduções de pena .</a></li></ul><strong>A análise é feita com prioridade para condenados presos e aqueles com as menores penas</strong>, informou o gabinete do ministro. Todas as decisões podem ser encontradas no portal do STF.</p>\n\n<p><strong>O novo cálculo tem por base os critérios definidos no julgamento que validou a Lei da Dosimetria. </strong>A análise foi encerrada na terça-feira (15) pelo plenário do STF. Prevaleceu o voto do relator, o próprio Moraes, que <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/ao-validar-lei-da-dosimetria-stf-abre-caminho-para-reducoes-de-pena\" target=\"_blank\" rel=\"noopener nofollow\">validou parcialmente os novos critérios</a> relativos aos crimes contra o Estado Democrático de Direito. </p>\n\n<p>Pelas novas regras, <strong>quando mais de um crime tiver sido cometido a partir de um mesmo ato, prevalece apenas a pena do crime mais grave, sem a necessidade de se somar as penas de cada crime</strong>, entre outras mudanças. </p>\n\n<p>Isso permite aglutinar os crimes de tentativa de abolir o Estado Democrático de Direito e o de golpe de Estado, se tiverem sido praticados em um mesmo contexto. </p>\n\n<p>Outra mudança diz respeito aos crimes cometidos no contexto de multidão: <strong>pela decisão do plenário, fica aberta a possibilidade de que, nesses casos, haja atenuante e uma consequente redução de pena</strong>. A hipótese, contudo, deve ser analisada caso a caso. </p>\n\n<p>A legislação também alterou os critérios para a progressão de regime de todos os presos. Uma das principais mudanças foi a retirada dos crimes contra o Estado Democrático de Direito do rol de delitos praticados mediante violência e grave ameaça, o que reduziu de um quarto para um sexto o tempo mínimo de cumprimento de pena para a concessão do benefício. </p>\n\n<p>A decisão do plenário do STF tem o potencial de beneficiar diretamente 454 condenados pelos atos golpistas de 8 de janeiro, além dos condenados pela trama golpista que tentou manter Bolsonaro no poder. </p>\n\n<p>Para que a nova legislação tenha efeito, porém, é preciso que cada condenado apresente recurso ao juiz responsável por supervisionar sua execução penal. No caso do 8 de janeiro e da trama golpista, esse magistrado é o próprio Alexandre de Moraes. </p>",
-   "imagem": "dados/imagens/moraes-reduz-pena-de-mais-50-condenados-por-tentativa-de-golpe.jpg",
-   "autor": "Luciano Nascimento – Repórter da Agência Brasil",
-   "data_iso": "2026-12-22T11:59:00-03:00",
-   "editoria": "Política",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/moraes-reduz-pena-de-mais-50-condenados-por-tentativa-de-golpe",
-   "tags": [
-    "Lei da Dosimetria",
-    "Golpe de Estado",
-    "8 de janeiro",
-    "Alexandre de Morais",
-    "revisão de pena"
-   ]
-  },
-  {
    "id": "andre-mendonca-suspende-julgamento-de-decisoes-monocraticas",
    "titulo": "André Mendonça suspende julgamento de decisões monocráticas",
    "resumo": "O ministro do Supremo Tribunal Federal (STF), André Mendonça, solicitou prazo maior, por meio de pedido de vista, para votar sobre os limites das decisões monocráticas, que permitem aos juízes tomar decisões individuais contrárias às...",
@@ -1924,26 +1977,6 @@ window.GM_DADOS = {
     "Stop Mofo",
     "Vulcão Poderoso",
     "registro sanitário"
-   ]
-  },
-  {
-   "id": "camara-aprova-exigencia-de-educador-fisico-em-academias-veja-regras",
-   "titulo": "Câmara aprova exigência de educador físico em academias; veja regras",
-   "resumo": "A Câmara dos Deputados aprovou nesta segunda-feira (21) um projeto de lei que traz uma série de regras de segurança para o funcionamento das academias em território nacional. O texto segue para análise do Senado, onde também precisa...",
-   "corpo_html": "<p>A Câmara dos Deputados aprovou nesta segunda-feira (21) um projeto de lei que traz uma série de regras de segurança para o funcionamento das academias em território nacional. O texto segue para análise do Senado, onde também precisa tramitar e ser votado para poder entrar em vigor.</p>\n\n<p><strong>Entre as obrigações está manter, no mínimo, um profissional de educação física devidamente habilitado em cada unidade durante o período de funcionamento. </strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-pl-que-proibe-recusa-de-abertura-de-conta-politicos\" target=\"_blank\" rel=\"noopener nofollow\">Câmara aprova PL que proíbe recusa de abertura de conta a políticos.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/pl-dos-mercados-digitais-e-aprovado-no-senado-e-segue-para-sancao\" target=\"_blank\" rel=\"noopener nofollow\">PL dos Mercados Digitais é aprovado no Senado e segue para sanção.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-orcamento-para-2027-com-despesas-de-r-75-trilhoes\" target=\"_blank\" rel=\"noopener nofollow\">Congresso aprova orçamento para 2027 com despesas de R$ 7,5 trilhões.</a></li></ul>O <a href=\"https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661296\" target=\"_blank\" rel=\"noopener nofollow\">Projeto de Lei 6.059/2026</a> determina ainda que os estabelecimentos exijam que os alunos preencham um formulário sobre condições que possam afetar sua segurança durante a prática regular de atividades físicas.</p>\n\n<p>Preencher esse formulário será considerado requisito para a efetivação e a renovação da matrícula, e o documento deverá ser atualizado anualmente. A ficha poderá estar em meio físico ou eletrônico, observadas as regras da Lei Geral de Proteção de Dados (LGPD).</p>\n\n<p>Caso o interessado em se matricular relate alguma condição que pode afetar sua segurança durante os exercícios, ele terá que apresentar atestado médico de aptidão física, em meio físico ou eletrônico.</p>\n\n<p>Serão ressalvadas as hipóteses de dispensa ou triagem complementar definidas em regulamento do Executivo federal com base em critérios técnicos de risco.</p>\n\nDesfibrilador\n\n<p>O projeto determina também que as academias tenham ao menos um desfibrilador externo automático (DEA) em condições adequadas de funcionamento e pronto para utilização em emergências. <strong>Essa exigência vale para as unidades com mais de 1 mil alunos com matrícula ativa</strong>.</p>\n\n<p>O equipamento deverá permanecer em local de fácil acesso, devidamente sinalizado e identificado, e estar disponível durante todo o período de funcionamento da unidade. O desfibrilador precisará passar por manutenção preventiva e pelas verificações periódicas recomendadas pelo fabricante.</p>\n\n<p>Os funcionários e colaboradores designados para o atendimento de emergências deverão receber capacitação periódica para identificar situações de parada cardiorrespiratória, acionar os serviços de emergência e utilizar o DEA.</p>\n\nProteção e sustentabilidade\n\n<p>Os deputados aprovaram um texto substitutivo ao projeto, de autoria do deputado Átila Lira (PP-PI). O relator da matéria, Doutor Luizinho (PP-RJ), destacou que a medida busca o equilíbrio entre a proteção dos frequentadores e a sustentabilidade dos empreendimentos.</p>\n\n<p>“Contribui para fortalecer a segurança dos usuários, além de evitar assimetrias regionais e harmonizar boas práticas já adotadas em leis estaduais e distrital, como as de São Paulo, Pernambuco e do Distrito Federal”, afirmou.</p>",
-   "imagem": "dados/imagens/camara-aprova-exigencia-de-educador-fisico-em-academias-veja-regras.jpg",
-   "autor": "Luciano Nascimento - repórter da Agência Brasil",
-   "data_iso": "2026-12-21T16:20:00-03:00",
-   "editoria": "Saúde",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/camara-aprova-exigencia-de-educador-fisico-em-academias-veja-regras",
-   "tags": [
-    "academia",
-    "Câmara dos Deputados",
-    "educação física",
-    "exercício físico",
-    "Senado",
-    "projeto de lei"
    ]
   },
   {
@@ -2300,25 +2333,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "mulheres-de-15-49-anos-avaliam-saude-fisica-e-mental-como-muito-boa",
-   "titulo": "Mulheres de 15 a 49 anos avaliam saúde física e mental como muito boa",
-   "resumo": "Em 2023, entre as 56,1 milhões de mulheres de 15 a 49 anos, 68,7% avaliaram seu estado de saúde física como muito bom ou bom; em relação à saúde mental, 64,8% classificaram seu estado de saúde da mesma forma. Do contingente de 66,8 milhões...",
-   "corpo_html": "<p><strong>Em 2023, entre as 56,1 milhões de mulheres de 15 a 49 anos, 68,7% avaliaram seu estado de saúde física como muito bom ou bom; em relação à saúde mental, 64,8% classificaram seu estado de saúde da mesma forma.  </strong></p>\n\n<p>Do contingente de 66,8 milhões de homens de 15 a 59 anos, 75,3% avaliaram seu estado de saúde física como muito bom ou bom; enquanto 83,1% consideravam seu estado de saúde mental positivo.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/premio-jovem-cientista-mulheres-vencem-nas-tres-categorias\" target=\"_blank\" rel=\"noopener nofollow\">Prêmio Jovem Cientista: mulheres vencem nas três categorias.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/censo-54-dos-alunos-na-pos-graduacao-sao-mulheres\" target=\"_blank\" rel=\"noopener nofollow\">Censo: 54% dos alunos na pós-graduação são mulheres.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/maioria-das-mulheres-ja-sofreu-assedio-ou-violencia-no-trabalho\" target=\"_blank\" rel=\"noopener nofollow\">Maioria das mulheres já sofreu assédio ou violência no trabalho.</a></li></ul>Os dados constam da Pesquisa Nacional em Demografia e Saúde: Características gerais, acesso e utilização ao serviço de saúde e violência contra a mulher (2023) divulgada nesta sexta-feira (18) pelo Instituto Brasileiro de Geografia e Estatística (IBGE).</p>\n\n<p>A percepção positiva da saúde física diminuiu com o avanço da idade tanto para mulheres quanto para homens.</p>\n\n<p>No recorte por cor ou raça, mulheres brancas de 15 a 49 anos e homens brancos de 15 a 59 anos apresentaram percentuais mais elevados de avaliação positiva das saúdes física e mental do que pessoas pretas e pardas.</p>\n\n<p><strong>Entre as 56,1 milhões de mulheres de 15 a 49 anos, 66,8% realizaram algum atendimento em posto de saúde no período dos 12 meses anteriores à entrevista.</strong> Já 52% dos 66,8 milhões de homens de 15 a 59 anos tiveram algum atendimento.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da Agência Brasil no WhatsApp</a></p>\n\nConjugalidade\n\n<p><strong>Em 2023, 53,7% das mulheres de 15 a 49 anos viviam em união conjugal. Outras 29,9% nunca haviam vivido uma união, enquanto 16,4% declararam já ter passado por essa experiência, mas não estavam unidas no momento da entrevista, por estarem separadas ou viúvas.</strong></p>\n\n<p>Entre os homens de 15 a 59 anos, 56,2% viviam em união conjugal em 2023. Outros 31,8% nunca haviam experimentado essa condição e 11,9% já tinham vivido uma união anteriormente.</p>\n\n<p><strong>A análise por cor ou raça indica que as mulheres pardas de 15 a 49 anos apresentam a maior proporção de união conjugal (54,2%).</strong></p>\n\n<p>Entre as mulheres, as uniões sem convivência domiciliar eram mais frequentes no Nordeste (6,6%) e no Norte (4,9%), regiões historicamente marcadas pela migração de trabalhadores para outras partes do país.</p>\n\n<p>Regionalmente, o Sul apresentou a maior proporção de mulheres de 15 a 49 anos em união conjugal (59,9%).</p>\n\nReligião\n\n<p><strong>Entre as mulheres de 15 a 49 anos, 44,5% se declararam católicas, 33% evangélicas, 16,5% sem religião, 2,4% da umbanda ou candomblé, 2,1% espíritas kardecista e 1,6% afirmaram pertencer a outra religião.  </strong></p>\n\n<p>Entre os homens de 15 a 59 anos, a distribuição foi semelhante: 47,4% eram católicos, 28% evangélicos, 20% não tinham religião, 1,5% da umbanda ou candomblé, 1,4% espíritas kardecista e 1,7% pertenciam a outros segmentos religiosos.</p>\n\n<p><strong>O Piauí liderou a proporção de mulheres e homens católicos, com 68,1% e 64%, respectivamente.</strong></p>\n\n<p>O percentual de evangélicos é o mais prevalente no estado do Acre, para mulheres (52,3%) e para homens (44,7%).</p>\n\n<p><strong>Rio de Janeiro é a unidade da federação com maior percentual de homens sem religião e Roraima de mulheres sem religião.</strong></p>\n\n<p>Segundo o IBGE, 65,7% das mulheres e 65,2% dos homens afirmaram nunca ter mudado de religião.</p>\n\nMulheres de 15 a 49 anos\n\n<p>No Brasil, em 2023, foram estimadas 56,1 milhões de mulheres de 15 a 49 anos de idade, ou seja, consideradas pela pesquisa como em idade reprodutiva.</p>\n\n<p><strong>O Sudeste reunia 23,1 milhões de mulheres em idade reprodutiva (41,1% do total nacional), seguido pelo Nordeste, com 15,5 milhões (27,6%), e pelo Sul, com 7,9 milhões (14,1%). Já o Norte e o Centro-Oeste apresentavam os menores contingentes, com 5 milhões (9%) e 4,6 milhões (8,2%), respectivamente.</strong> Esses resultados evidenciam a maior concentração destas mulheres nas regiões Sudeste e Nordeste.</p>\n\n<p>Segundo o IBGE, apesar dos avanços educacionais alcançados no Brasil, persistem importantes desigualdades regionais. <strong>As regiões Nordeste e Norte concentravam as maiores proporções de mulheres com menor nível de instrução: 19,7% e 18,7%, respectivamente, tinham no máximo o ensino fundamental incompleto. Em contraste, essa proporção era de 14,2% no Centro-Oeste, 13% no Sul e 9,6% no Sudeste.</strong></p>\n\n<p><strong>Por outro lado, Centro- Oeste, Sudeste e Sul apresentavam os maiores percentuais de mulheres com ensino superior completo, correspondendo a 26,4% 26,2%, 24,1%, respectivamente. “Esses resultados evidenciam desigualdades regionais no acesso à educação e na conclusão dos níveis mais elevados de ensino”, aponta a pesquisa.</strong></p>\n\nHomens de 15 a 59 anos\n\n<p>Segundo a pesquisa, os homens de 15 a 59 anos totalizaram 66,8 milhões de pessoas. A estrutura etária desses homens caracterizava-se por uma concentração de 59,9% nas idades de até 39 anos. A Região Norte apresentou a maior proporção de homens nesta faixa etária (64,1%), enquanto as demais regiões os percentuais variaram de 59,4%, no Sudeste, a 60,1% no Centro-Oeste. No Brasil, 82,4% dos homens tinham de 15 a 49 anos de idade, mesmo corte de idade das mulheres selecionadas.</p>\n\n<p>As regiões Sudeste e Nordeste concentravam 68,4% do total de homens de 15 a 59 anos. O Sudeste reunia 27,8 milhões de homens, enquanto o Nordeste somava 17,9 milhões, evidenciando a concentração da população masculina dessa faixa etária nessas duas regiões. A Região Sul registrava 9,7 milhões de homens (14,5% do total), seguida pelas regiões Norte, com 5,9 milhões (8,9%), e Centro-Oeste, com 5,5 milhões (8,2%), o menor contingente entre as grandes regiões.</p>\n\n<p><strong>No conjunto do país, os homens de 15 a 59 anos distribuem-se por cor ou raça da seguinte forma: pardos (45,6%), brancos (40,9%) e pretos (12,4%).</strong></p>\n\n<p>Quanto ao nível de instrução, no Brasil, 23,5% dos homens eram sem instrução ou tinham o ensino fundamental incompleto, 19,4% tinham ensino fundamental completo ou ensino médio incompleto e 34,5% haviam concluído o ensino médio. Entre os níveis mais elevados de escolaridade, 6,4% tinham ensino superior incompleto e 16,2%,  ensino superior completo.</p>",
-   "imagem": "dados/imagens/mulheres-de-15-49-anos-avaliam-saude-fisica-e-mental-como-muito-boa.jpg",
-   "autor": "Ana Cristina Campos – Repórter da Agência Brasil",
-   "data_iso": "2026-12-18T10:03:00-03:00",
-   "editoria": "Direitos Humanos",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/mulheres-de-15-49-anos-avaliam-saude-fisica-e-mental-como-muito-boa",
-   "tags": [
-    "pesquisa",
-    "IBGE",
-    "mulheres",
-    "saúde física e mental",
-    "religião"
-   ]
-  },
-  {
    "id": "dialogos-que-marcaram-o-ano",
    "titulo": "Diálogos que marcaram o ano",
    "resumo": "“Diálogos para entender o que é real” foi o tema do Pauta Pública em 2026. Para fechar o ano, preparamos uma retrospectiva com os destaques da temporada: conversas que buscaram entender como as disputas de narrativas ganharam uma nova...",
@@ -2601,24 +2615,6 @@ window.GM_DADOS = {
     "EUA",
     "IA",
     "tarifaço"
-   ]
-  },
-  {
-   "id": "terremoto-na-china-mata-pelo-menos-61-pessoas-e-danifica-casas",
-   "titulo": "Terremoto na China mata pelo menos 61 pessoas e danifica casas",
-   "resumo": "Um terremoto de magnitude 5,8 matou pelo menos 61 pessoas, feriu mais de 100 e danificou milhares de casas no noroeste da China nesta segunda-feira (14), informou a mídia estatal. O terremoto atingiu uma área rural e montanhosa na...",
-   "corpo_html": "<p>Um terremoto de magnitude 5,8 matou pelo menos 61 pessoas, feriu mais de 100 e danificou milhares de casas no noroeste da China nesta segunda-feira (14), informou a mídia estatal.</p>\n\n<p><strong>O terremoto atingiu uma área rural e montanhosa na província de Gansu às 5h13 de hoje, perto da fronteira com a região de Ningxia, a uma profundidade de 10 km, informou o Centro de Redes Sísmicas da China (Cenc).</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/forte-terremoto-atinge-o-mexico-nao-ha-relatos-imediatos-de-danos\" target=\"_blank\" rel=\"noopener nofollow\">Forte terremoto atinge o México; não há relatos imediatos de danos.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/alerta-de-tsunami-no-alasca-e-suspenso-apos-forte-terremoto\" target=\"_blank\" rel=\"noopener nofollow\">Alerta de tsunami no Alasca é suspenso após forte terremoto.</a></li></ul>Pelo menos 59 pessoas morreram em Gansu e 116 ficaram feridas até o meio-dia de hoje (horário local), segundo as autoridades locais. Duas pessoas morreram em Ningxia, e cinco ficaram feridas.</p>\n\n<p>&gt;&gt; Siga o canal da Agência Brasil no <a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">WhatsApp</a></p>\n\n<p><strong>As operações de busca e resgate estão praticamente concluídas em Gansu, informou a agência de notícias estatal Xinhua, citando autoridades locais. Um levantamento preliminar confirmou que mais de 6.300 casas foram danificadas ou destruídas na província.</strong></p>\n\n<p>As avaliações continuam para determinar a extensão total dos danos, e mais de mil profissionais de resgate e atendimento médico de emergência foram mobilizados, acrescentou a mídia estatal.</p>\n\n<p><strong>O presidente chinês, Xi Jinping, que está em Miami para a cúpula do G20, determinou que sejam feitos \"todos os esforços de resgate\" após o terremoto.</strong></p>\n\n<p><strong>As operações de socorro, no entanto, são dificultadas pela nevasca na região, bem como pelas estradas rurais bloqueadas por desabamentos e deslizamentos de terra após o terremoto.</strong> A previsão é de que as temperaturas permaneçam abaixo de zero na região, com mínimas variando de menos 15 a menos 7 graus Celsius.</p>\n\n<p>Vídeos divulgados pelas autoridades locais mostravam equipes de resgate carregando pessoas em macas para fora de prédios danificados, enquanto uma nova camada de neve cobria as pilhas de escombros.</p>\n\n<p><strong>O epicentro do terremoto, no condado de Huining, na província de Gansu, situa-se em uma região semiárida com colinas acidentadas, erosões profundas e comunidades rurais dispersas</strong>. Fica a 143 km da capital provincial, Lanzhou, informou o Cenc.</p>",
-   "imagem": "dados/imagens/terremoto-na-china-mata-pelo-menos-61-pessoas-e-danifica-casas.jpg",
-   "autor": "Xiuhao Chen e Ryan Woo - Repórteres da Reuters*",
-   "data_iso": "2026-12-14T09:39:00-03:00",
-   "editoria": "Internacional",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/terremoto-na-china-mata-pelo-menos-61-pessoas-e-danifica-casas",
-   "tags": [
-    "China",
-    "Terremoto",
-    "Mortes",
-    "casas destruídas"
    ]
   }
  ]
