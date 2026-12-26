@@ -8,7 +8,7 @@ window.GM_DADOS = {
   "Brasil de Fato"
  ],
  "credito_fonte": "Agência Brasil • ONU News • Agência Pública • Brasil de Fato",
- "atualizado_em": "2026-12-26T19:10:17.367193+00:00",
+ "atualizado_em": "2026-12-26T23:10:32.981369+00:00",
  "editorias": [
   "Política",
   "Economia",
@@ -23,6 +23,84 @@ window.GM_DADOS = {
   "Geral"
  ],
  "noticias": [
+  {
+   "id": "cidade-de-sao-paulo-tem-dia-mais-quente-do-ano-com-372degc",
+   "titulo": "Cidade de São Paulo tem dia mais quente do ano, com 37,2°C",
+   "resumo": "Os termômetros na capital São Paulo registraram neste sábado (26) a maior temperatura do ano: 37,2 graus Celsius (°C). O dado é do Instituto Nacional de Meteorologia (Inmet) e a marca foi aferida no bairro de Interlagos, Zona Sul da...",
+   "corpo_html": "<p><strong>Os termômetros na capital São Paulo registraram neste sábado (26) a maior temperatura do ano: 37,2 graus Celsius (°C). O dado é do Instituto Nacional de Meteorologia (Inmet) e a marca foi aferida no bairro de Interlagos, Zona Sul da capital paulista, às 15h.</strong></p>\n\n<p>Apesar da temperatura elevada, a máxima histórica ainda são os 37,8°C registrados em 2014.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/com-temperatura-elevada-rio-entra-no-quarto-dia-com-nivel-de-calor-5\" target=\"_blank\" rel=\"noopener nofollow\">Com temperatura elevada, Rio entra no quarto dia com nível de Calor 5.</a></li></ul>A cidade de São Paulo vem quebrando recordes de calor nesta semana. <strong>Na última quinta (25), os termômetros marcaram 36,6°C, que foi a maior temperatura para um dia de Natal em 83 anos, desde 1943.</strong></p>\n\n<p>Segundo a Defesa Civil de São Paulo, a onda de calor vai persistir em todo o estado até a próxima quinta-feira (31), mantendo temperaturas elevadas em praticamente todas as regiões.</p>\n\n<p>As máximas devem chegar a pelo menos 35°C, com possibilidade de atingir 42°C em pontos isolados das regiões oeste e noroeste.</p>\n\n<p>Ainda de acordo com a Defesa Civil, a passagem de uma frente fria no domingo (27) e segunda-feira (28) cria condições para tempestades com raios, granizo e rajadas de vento que podem chegar a 75 quilômetros por hora (km/h).</p>",
+   "imagem": "dados/imagens/cidade-de-sao-paulo-tem-dia-mais-quente-do-ano-com-372degc.jpg",
+   "autor": "Agência Brasil",
+   "data_iso": "2026-12-26T17:08:00-03:00",
+   "editoria": "Meio Ambiente",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/cidade-de-sao-paulo-tem-dia-mais-quente-do-ano-com-372degc",
+   "tags": [
+    "Calor",
+    "Emergência Ambiental",
+    "São Paulo",
+    "Inmet",
+    "meteorologia"
+   ]
+  },
+  {
+   "id": "policia-do-rio-apura-morte-de-jovem-na-cidade-de-deus",
+   "titulo": "Polícia do Rio apura morte de jovem na Cidade de Deus",
+   "resumo": "A Polícia Civil do Rio de Janeiro investiga a morte do adolescente de 16 anos, Daniel dos Santos, após ser atingido no peito por um disparo na Cidade de Deus, zona sudoeste do Rio. De acordo com a Secretaria de Estado da Polícia Civil...",
+   "corpo_html": "<p><strong>A Polícia Civil do Rio de Janeiro investiga a morte do adolescente de 16 anos, Daniel dos Santos, após ser atingido no peito por um disparo na Cidade de Deus, zona sudoeste do Rio.</strong></p>\n\n<p>De acordo com a Secretaria de Estado da Polícia Civil (Sepol), as investigações estão sob responsabilidade da Delegacia de Homicídios da Capital (DHC). Segundo o órgão, a denúncia da família de que a bala que feriu o jovem teria saído da arma de um policial militar está sendo investigada.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-lar-de-idosos-deixa-14-mortos-em-porto-belo-sc\" target=\"_blank\" rel=\"noopener nofollow\">Incêndio em lar de idosos deixa 14 mortos em Porto Belo (SC) .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/acao-manda-restabelecer-fornecimento-de-energia-consumidores-no-rio\" target=\"_blank\" rel=\"noopener nofollow\">Justiça manda restabelecer energia a consumidores no Rio.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/casa-de-idosos-em-porto-belo-estava-com-alvara-regular-diz-prefeitura\" target=\"_blank\" rel=\"noopener nofollow\">Casa de idosos em Porto Belo estava com alvará regular, diz prefeitura.</a></li></ul>“A arma de um policial militar envolvido foi recolhida e será submetida à perícia. Testemunhas são ouvidas e outras diligências estão em andamento para esclarecer os fatos.”</p>\n\n<p><strong>Em vídeos postados nas redes sociais, moradores e parentes mostram a revolta com a morte do jovem. Em áudio, uma mulher afirma que Daniel estava com amigos soltando bombinhas quando foi atingido.</strong></p>\n\n<p>“Ele estava soltando bombinha do lado do DPO [Destacamento de Policiamento Ostensivo da Polícia Militar]. Ele e mais umas crianças. Aí o policial atirou e o tiro pegou no tórax. O menino já caiu morto.”</p>\n\n<p><strong>A família quer que as imagens das câmeras ao redor do DPO sejam analisadas nas investigações. </strong>“Tem três câmeras aqui, todas funcionando. Dá para ver pelo infravermelho. Lá de cima soltaram um tiro e mataram o moleque. Aí eu pergunto para vocês. Como é que a favela não se revolta desse jeito?”, afirmou o parente indignado com a morte de Daniel.</p>\n\nProtesto\n\n<p><strong>Moradores da Cidade de Deus e familiares do adolescente protestaram pela morte do adolescente na madrugada deste sábado (26), em frente à Unidade de Polícia Pacificadora (UPP), da Cidade de Deus.</strong> Os manifestantes atravessaram um ônibus na Estrada Miguel Salazar Mendes de Moraes, uma das principais vias da localidade, e atearam fogo em lixeiras.</p>\n\n<p><strong>Daniel foi levado para uma Unidade de Pronto Atendimento (UPA) da região, mas chegou sem vida.</strong></p>\n\n<p>“A coordenação da UPA Cidade de Deus informa que a vítima chegou à unidade na madrugada deste sábado (26) já sem vida. A equipe médica realizou manobras de reanimação, mas, infelizmente, não foi possível reverter o quadro”, informou em nota, acrescentando que o corpo foi encaminhado ao Instituto Médico Legal (IML).</p>\n\n<p>Também em nota, a assessoria de imprensa da Secretaria de Estado de Polícia Militar (SEPM) informou que, conforme o comando do 18º BPM (Jacarepaguá), um adolescente foi atingido por disparo de arma de fogo na Cidade de Deus, na madrugada deste sábado (26). “Ele foi socorrido e encaminhado a uma Unidade de Pronto Atendimento da região, mas não resistiu aos ferimentos”.</p>\n\n<p><strong>A nota destaca que a Corregedoria-Geral da Corporação também apura as circunstâncias do ocorrido. “Foi acionada e atua para esclarecer os fatos. A secretaria colabora integralmente com as investigações conduzidas pela Polícia Civil”, completou.</strong></p>\n\n<p>A SEPM acrescentou que durante a manifestação de parentes e moradores após o jovem ser atingido, equipes de Rondas Especiais e Controle de Multidão (Recom) e do 18º BPM atuaram no local, e a situação foi controlada. “O policiamento permanece reforçado na região.”</p>",
+   "imagem": "dados/imagens/policia-do-rio-apura-morte-de-jovem-na-cidade-de-deus.jpg",
+   "autor": "Cristina Indio do Brasil - Repórter da Agência Brasil",
+   "data_iso": "2026-12-26T17:00:00-03:00",
+   "editoria": "Geral",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-do-rio-apura-morte-de-jovem-na-cidade-de-deus",
+   "tags": [
+    "Polícia do Rio",
+    "morte de jovem",
+    "Daniel dos Santos",
+    "adolescente",
+    "Cidade de Deus"
+   ]
+  },
+  {
+   "id": "santarem-soma-1189-casos-por-fumaca-apos-disparada-de-queimadas-no-oeste-do-pa",
+   "titulo": "Santarém soma 1.189 casos por fumaça após disparada de queimadas no oeste do PA",
+   "resumo": "O avanço das queimadas no oeste do Pará elevou para 1.189 o número de pessoas atendidas por intoxicação por fumaça na rede pública de Santarém (PA), onde a qualidade do ar atingiu nível péssimo neste fim de semana. De acordo com...",
+   "corpo_html": "O avanço das queimadas no oeste do Pará elevou para 1.189 o número de pessoas atendidas por intoxicação por fumaça na rede pública de Santarém (PA), onde a qualidade do ar atingiu nível péssimo neste fim de semana. De acordo com levantamento do Laboratório de Manejo de Bacias Hidrográficas e Desastres Ambientais (Lambda), da Universidade […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/26/santarem-soma-1189-casos-por-fumaca-apos-disparada-de-queimadas-no-oeste-do-pa/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-26T19:55:25+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/26/santarem-soma-1189-casos-por-fumaca-apos-disparada-de-queimadas-no-oeste-do-pa/",
+   "tags": [
+    "Socioambiental",
+    "alertas de saúde",
+    "alertas via whatsapp",
+    "casos confirmados",
+    "casos de intoxicação",
+    "cota de alerta"
+   ]
+  },
+  {
+   "id": "palmeirenses-gomez-e-flaco-disputam-rei-da-america-com-messi-e-paredes",
+   "titulo": "Palmeirenses Gómez e Flaco disputam Rei da America com Messi e Paredes",
+   "resumo": "Campeões da Libertadores e da Copa do Brasil em 2026, o zagueiro Gustavo Gómez e o atacante Flaco López, do Palmeiras, estão na final do prêmio Rei da América de 2026. A premiação é uma realização do jornal El País, do Uruguai. Os atletas...",
+   "corpo_html": "<p><strong>Campeões da Libertadores e da Copa do Brasil em 2026, o zagueiro Gustavo Gómez e o atacante Flaco López, do Palmeiras, estão na final do prêmio Rei da América de 2026</strong>. A premiação é uma realização do jornal <em>El País</em>, do Uruguai. </p>\n\n<p>Os atletas do time paulista disputam a honraria com os argentinos Lionel Messi, do Inter Miami, e Leandro Paredes, do Boca Juniors. <strong>O vencedor será conhecido no dia 31 de dezembro. </strong></p>\n\n<p>O último ganhador brasileiro foi Luiz Henrique, destaque do Botafogo em 2024. O uruguaio Arrascaeta, pelo Flamengo, ficou em segundo em 2022 e em terceiro em 2019, além de levar o título em 2025.</p>\n\nMelhor técnico \n\n<p>Abel Ferreira, do Palmeiras, campeão da Copa do Brasil e da Libertadores com o Palmeiras, é um dos finalistas ao prêmio de melhor técnico da América em 2026.</p>\n\n<p>Joaquín Papa, treinador do Flamengo para o começo da temporada de 2027, é um dos concorrentes ao título pelo trabalho no Independiente Del Valle, do Equador. Foram três títulos em 2026: Liga Equatoriana, Taça do Equador e Supertaça Equatoriana.</p>\n\n<p>Além deles, o treinador Lionel Scaloni, vice-campeão mundial com a Argentina, também está na final do prêmio de melhor técnico.</p>",
+   "imagem": "dados/imagens/palmeirenses-gomez-e-flaco-disputam-rei-da-america-com-messi-e-paredes.jpg",
+   "autor": "Juliano Justo – repórter da EBC",
+   "data_iso": "2026-12-26T16:04:00-03:00",
+   "editoria": "Esporte",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/palmeirenses-gomez-e-flaco-disputam-rei-da-america-com-messi-e-paredes",
+   "tags": [
+    "Esportes",
+    "Rei da América 2026",
+    "Futebol",
+    "Palmeiras",
+    "Flaco López",
+    "Gustavo Gómez"
+   ]
+  },
   {
    "id": "fachin-da-5-dias-para-mendonca-responder-a-pedido-da-pgr-sobre-relatoria-do-master",
    "titulo": "Fachin dá 5 dias para Mendonça responder a pedido da PGR sobre relatoria do Master",
@@ -84,7 +162,7 @@ window.GM_DADOS = {
    "id": "programacao-diversa-leva-publico-ao-museu-da-imagem-e-do-som-no-rio",
    "titulo": "Programação leva público ao Museu da Imagem e do Som no Rio",
    "resumo": "O Museu da Imagem e do Som do Rio (MIS) continua até 31 de janeiro com a Temporada de Encontros e Memórias. Neste sábado (26), às 16h, o historiador, escritor e compositor Luiz Antônio Simas apresenta a aula aberta Brasilidades, a cultura...",
-   "corpo_html": "<p><strong>O Museu da Imagem e do Som do Rio (MIS) continua até 31 de janeiro com a Temporada de Encontros e Memórias. Neste sábado (26), às 16h, o historiador, escritor e compositor Luiz Antônio Simas apresenta a aula aberta <em>Brasilidades, a cultura como caminho da transformação social. </em>A entrada é gratuita.</strong></p>\n\n<p>O escritor vai abordar os \"saberes que nascem nas ruas, nos terreiros, nas quadras e nos botequins como formas de inteligência e conhecimento\". <strong>A proposta é reconhecer a sabedoria popular como conhecimento legítimo, para além de uma perspectiva folclórica.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/exposicao-no-rio-traz-historia-de-quilombos-do-para-e-do-maranhao\" target=\"_blank\" rel=\"noopener nofollow\">Exposição no Rio traz a história de quilombos do Pará e do Maranhão.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/natal-saiba-como-diferentes-religioes-celebram-o-nascimento-de-cristo\" target=\"_blank\" rel=\"noopener nofollow\">Natal: saiba como diferentes religiões celebram o nascimento de Cristo.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/mostra-com-80-obras-de-picasso-circula-pelo-pais-e-chega-ao-rio\" target=\"_blank\" rel=\"noopener nofollow\">Mostra com 80 obras de Picasso circula pelo país e chega ao Rio.</a></li></ul>Com vista privilegiada para a Praia de Copacabana, Zona Sul do Rio, o projeto ocorre no terraço do MIS, na primeira programação cultural aberta ao público no espaço.</p>\n\n<p>Amanhã (27), haverá roda com o grupo Samba du Black que apresenta grandes sucessos de samba raiz, suingue, MPB e pagodes dos anos 1990.</p>\n\n<p>Com vista privilegiada para a Praia de Copacabana, Zona Sul do Rio, o projeto, no terraço do museu, . </p>\n\nApresentações\n\n<p><strong>Até 31 de janeiro, a programação prevê shows de artistas, teatro infantil, oficinas de fotografia e percussão, encontros com roteiristas de cinema e de DJs, atividades de pré-carnaval, incluindo o ensaio geral do Bloco Quizomba. O encerramento será com o espetáculo Nara Canta Chico, de Nara Takimoto e Pedro Milman.</strong></p>\n\n<p>O cantor, compositor, saxofonista e um dos fundadores do Kid Abelha, George Israel se apresenta em janeiro, no sábado (2), às 19h. O músico participou da criação de alguns dos sucessos da banda ao longo de mais de duas décadas. No mesmo horário, no domingo (3), tem o encontro de DJs que reúne DJ Tetty, DJ Poly e DJ Fran em uma apresentação dedicada à música e à cultura das pistas.</p>\n\n<p>O cantor e compositor Altay Veloso subirá ao palco no sábado seguinte (9), às 19h. Na carreira que começou nos anos 1980, teve composições gravadas por intérpretes como Alcione, Elba Ramalho, Emílio Santiago e Jorge Aragão. Também é autor da ópera Alabê de Jerusalém, obra que reúne referências musicais e culturais afro-brasileiras.</p>\n\n<p>O espetáculo Enrolados: a história da Rapunzel, da Cia. Faz Assim, vai receber o público infantil A programação infantil, no domingo (10), às 17h,.</p>\n\n<p><strong>Um encontro com roteiristas de cinema para uma conversa sobre criação e escrita audiovisual está marcado para o dia 16 de janeiro, às 19h. “A atividade oferece ao público a oportunidade de conhecer os processos criativos e os caminhos que dão origem às narrativas da sétima arte”.</strong></p>\n\n<p>A música vai esquentar o dia seguinte, às 18h, com a apresentação do grupo Samba pra Roda com “um repertório dedicado ao gênero, celebrando o samba como manifestação cultural e espaço de convivência”.</p>\n\n<p>Entre as atividades formativas, o jornalista e fotógrafo Diego Insfran conduz no dia 23 de janeiro, às 11h, uma nova oficina de fotografia. No dia seguinte, a atividade é dedicada ao Movimento das Mulheres Sambistas em uma oficina de percussão, às 18h, e a apresentação do Bloco da YAYA, às 19h. “Feminista e ativista, o bloco é idealizado e conduzido por mulheres, com bateria, cantoras e produção lideradas por integrantes ou mulheres formadas pelo Movimento das Mulheres Sambistas”.</p>\n\n<blockquote>\n<p>“A iniciativa fortalece a presença feminina na cadeia produtiva do samba carioca e leva às ruas a potência de suas vozes e criações”.</p>\n</blockquote>\n\nCarnaval\n\n<p><strong>Em agenda antecipada, o clima de carnaval chega no dia 30 de janeiro, às 17h, com o ensaio geral do Bloco Quizomba, que foi criado no Rio de Janeiro, em 2001, a partir de uma oficina de percussão. Depois disso, foi para as ruas com a intenção de celebrar a diversidade da música brasileira.</strong></p>\n\n<p>No repertório, marchinhas, samba, MPB e sucessos de nomes como Tim Maia, Jorge Ben Jor, Paralamas do Sucesso, Titãs, O Rappa e Alceu Valença prometem colocar o público no ritmo da folia.</p>\n\n<p><strong>O espetáculo Nara Canta Chico, que vai fazer o encerramento da temporada no dia 31 de janeiro, às 19h, passeia pelo repertório do compositor Chico Buarque e de seus parceiros musicais em apresentação intimista de voz e piano.</strong> A cantora e atriz Nara Takimoto vai levar ao público canções marcantes, como Futuros Amantes, Folhetim, Olhos nos Olhos e O Que Será e contará histórias e curiosidades sobre as composições. Nara divide a apresentação com o pianista Pedro Milman.</p>\n\n<p><strong>A Temporada de Encontros e Memórias (TEM) é realizada pela Abellie Produções, com patrocínio da Claro e da Secretaria de Estado de Cultura e Economia Criativa (SececRJ), por meio da Lei Estadual de Incentivo à Cultura.</strong></p>\n\n<p>Para a sócia-diretora da Abellie Produções, Dani Magalhães, a escola pela diversidade na programação é importante porque vai permitir que públicos diferentes encontrem motivos para visitar o museu, descobrindo novas possibilidades a cada fim de semana.</p>\n\n<p>“Nossa expectativa é que a Temporada de Encontros e Memórias seja o começo de uma relação duradoura entre o MIS e a cidade, contribuindo para que o museu seja cada vez mais reconhecido também como um lugar de encontro, circulação de ideias e experiências culturais”, afirmou, em texto divulgado pela assessoria de imprensa.</p>",
+   "corpo_html": "<p><strong>O Museu da Imagem e do Som do Rio (MIS) continua até 31 de janeiro com a Temporada de Encontros e Memórias. Neste sábado (26), às 16h, o historiador, escritor e compositor Luiz Antônio Simas apresenta a aula aberta <em>Brasilidades, a cultura como caminho da transformação social. </em>A entrada é gratuita.</strong></p>\n\n<p>O escritor vai abordar os \"saberes que nascem nas ruas, nos terreiros, nas quadras e nos botequins como formas de inteligência e conhecimento\". <strong>A proposta é reconhecer a sabedoria popular como conhecimento legítimo, para além de uma perspectiva folclórica.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/exposicao-no-rio-traz-historia-de-quilombos-do-para-e-do-maranhao\" target=\"_blank\" rel=\"noopener nofollow\">Exposição no Rio traz a história de quilombos do Pará e do Maranhão.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/natal-saiba-como-diferentes-religioes-celebram-o-nascimento-de-cristo\" target=\"_blank\" rel=\"noopener nofollow\">Natal: saiba como diferentes religiões celebram o nascimento de Cristo.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/mostra-com-80-obras-de-picasso-circula-pelo-pais-e-chega-ao-rio\" target=\"_blank\" rel=\"noopener nofollow\">Mostra com 80 obras de Picasso circula pelo país e chega ao Rio.</a></li></ul>Com vista privilegiada para a Praia de Copacabana, Zona Sul do Rio, o projeto ocorre no terraço do MIS, na primeira programação cultural aberta ao público no espaço.</p>\n\n<p>Amanhã (27), haverá roda com o grupo Samba du Black que apresenta grandes sucessos de samba raiz, suingue, MPB e pagodes dos anos 1990.</p>\n\nApresentações\n\n<p><strong>Até 31 de janeiro, a programação prevê shows de artistas, teatro infantil, oficinas de fotografia e percussão, encontros com roteiristas de cinema e de DJs, atividades de pré-carnaval, incluindo o ensaio geral do Bloco Quizomba. O encerramento será com o espetáculo Nara Canta Chico, de Nara Takimoto e Pedro Milman.</strong></p>\n\n<p>O cantor, compositor, saxofonista e um dos fundadores do Kid Abelha, George Israel se apresenta em janeiro, no sábado (2), às 19h. O músico participou da criação de alguns dos sucessos da banda ao longo de mais de duas décadas. No mesmo horário, no domingo (3), tem o encontro de DJs que reúne DJ Tetty, DJ Poly e DJ Fran em uma apresentação dedicada à música e à cultura das pistas.</p>\n\n<p>O cantor e compositor Altay Veloso subirá ao palco no sábado seguinte (9), às 19h. Na carreira que começou nos anos 1980, teve composições gravadas por intérpretes como Alcione, Elba Ramalho, Emílio Santiago e Jorge Aragão. Também é autor da ópera Alabê de Jerusalém, obra que reúne referências musicais e culturais afro-brasileiras.</p>\n\n<p>O espetáculo Enrolados: a história da Rapunzel, da Cia. Faz Assim, vai receber o público infantil A programação infantil, no domingo (10), às 17h,.</p>\n\n<p><strong>Um encontro com roteiristas de cinema para uma conversa sobre criação e escrita audiovisual está marcado para o dia 16 de janeiro, às 19h. “A atividade oferece ao público a oportunidade de conhecer os processos criativos e os caminhos que dão origem às narrativas da sétima arte”.</strong></p>\n\n<p>A música vai esquentar o dia seguinte, às 18h, com a apresentação do grupo Samba pra Roda com “um repertório dedicado ao gênero, celebrando o samba como manifestação cultural e espaço de convivência”.</p>\n\n<p>Entre as atividades formativas, o jornalista e fotógrafo Diego Insfran conduz no dia 23 de janeiro, às 11h, uma nova oficina de fotografia. No dia seguinte, a atividade é dedicada ao Movimento das Mulheres Sambistas em uma oficina de percussão, às 18h, e a apresentação do Bloco da YAYA, às 19h. “Feminista e ativista, o bloco é idealizado e conduzido por mulheres, com bateria, cantoras e produção lideradas por integrantes ou mulheres formadas pelo Movimento das Mulheres Sambistas”.</p>\n\n<blockquote>\n<p>“A iniciativa fortalece a presença feminina na cadeia produtiva do samba carioca e leva às ruas a potência de suas vozes e criações”.</p>\n</blockquote>\n\nCarnaval\n\n<p><strong>Em agenda antecipada, o clima de carnaval chega no dia 30 de janeiro, às 17h, com o ensaio geral do Bloco Quizomba, que foi criado no Rio de Janeiro, em 2001, a partir de uma oficina de percussão. Depois disso, foi para as ruas com a intenção de celebrar a diversidade da música brasileira.</strong></p>\n\n<p>No repertório, marchinhas, samba, MPB e sucessos de nomes como Tim Maia, Jorge Ben Jor, Paralamas do Sucesso, Titãs, O Rappa e Alceu Valença prometem colocar o público no ritmo da folia.</p>\n\n<p><strong>O espetáculo Nara Canta Chico, que vai fazer o encerramento da temporada no dia 31 de janeiro, às 19h, passeia pelo repertório do compositor Chico Buarque e de seus parceiros musicais em apresentação intimista de voz e piano.</strong> A cantora e atriz Nara Takimoto vai levar ao público canções marcantes, como Futuros Amantes, Folhetim, Olhos nos Olhos e O Que Será e contará histórias e curiosidades sobre as composições. Nara divide a apresentação com o pianista Pedro Milman.</p>\n\n<p><strong>A Temporada de Encontros e Memórias (TEM) é realizada pela Abellie Produções, com patrocínio da Claro e da Secretaria de Estado de Cultura e Economia Criativa (SececRJ), por meio da Lei Estadual de Incentivo à Cultura.</strong></p>\n\n<p>Para a sócia-diretora da Abellie Produções, Dani Magalhães, a escola pela diversidade na programação é importante porque vai permitir que públicos diferentes encontrem motivos para visitar o museu, descobrindo novas possibilidades a cada fim de semana.</p>\n\n<p>“Nossa expectativa é que a Temporada de Encontros e Memórias seja o começo de uma relação duradoura entre o MIS e a cidade, contribuindo para que o museu seja cada vez mais reconhecido também como um lugar de encontro, circulação de ideias e experiências culturais”, afirmou, em texto divulgado pela assessoria de imprensa.</p>",
    "imagem": "dados/imagens/programacao-diversa-leva-publico-ao-museu-da-imagem-e-do-som-no-rio.jpg",
    "autor": "Cristina Indio do Brasil - Repórter da Agência Brasil",
    "data_iso": "2026-12-26T14:37:00-03:00",
@@ -93,7 +171,7 @@ window.GM_DADOS = {
    "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/programacao-diversa-leva-publico-ao-museu-da-imagem-e-do-som-no-rio",
    "tags": [
     "Museu da Imagem e do Som",
-    "rio",
+    "Rio de Janeiro",
     "programação gratuita"
    ]
   },
@@ -390,26 +468,6 @@ window.GM_DADOS = {
     "Lar de Idosos",
     "Porto Belo",
     "Santa Catarina"
-   ]
-  },
-  {
-   "id": "governo-divulga-datas-de-pagamento-do-bolsa-familia-2027-confira",
-   "titulo": "Governo divulga datas de pagamento do Bolsa Família 2027; confira",
-   "resumo": "Em 2027, o governo vai precisar de menos dias para fazer os pagamentos a todos os beneficiários do programa Bolsa Família. Em 2026, os repasses foram feitos ao longo de dez dias úteis. No ano que vem, estarão concentrados em apenas quatro...",
-   "corpo_html": "Em 2027, o governo vai precisar de menos dias para fazer os pagamentos a todos os beneficiários do programa Bolsa Família. Em 2026, os repasses foram feitos ao longo de dez dias úteis. No ano que vem, estarão concentrados em apenas quatro dias úteis. A mudança foi anunciada na última quarta-feira (23), por meio de […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/26/governo-divulga-datas-de-pagamento-do-bolsa-familia-2027-confira/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Bruno de Freitas Moura",
-   "data_iso": "2026-12-26T13:16:10+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/26/governo-divulga-datas-de-pagamento-do-bolsa-familia-2027-confira/",
-   "tags": [
-    "Brasil",
-    "abril 2027",
-    "acesso recursos",
-    "agilização pagamentos",
-    "agosto 2027",
-    "assistência social"
    ]
   },
   {
@@ -875,24 +933,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "justica-decreta-prisao-de-responsavel-por-obra-ao-lado-de-desabamento",
-   "titulo": "Justiça decreta prisão de responsável por obra ao lado de desabamento",
-   "resumo": "A Justiça de São Paulo decretou a prisão preventiva de um homem apontado como responsável por uma obra no terreno vizinho ao desmoronamento que deixou três mortos em Franco da Rocha, na Grande São Paulo. A prisão foi pedida pela Polícia...",
-   "corpo_html": "<p>A Justiça de São Paulo decretou a prisão preventiva de um homem apontado como responsável por uma obra no terreno vizinho ao desmoronamento que deixou três mortos em Franco da Rocha, na Grande São Paulo. A prisão foi pedida pela Polícia Civil, que investiga as circunstâncias do desabamento.</p>\n\n<p><strong>Equipes da Delegacia de Franco da Rocha tentam localizar o homem, de 66 anos. A suspeita é que a obra possa ter contribuído para o desabamento do imóvel vizinho, de três andares, ocorrido na madrugada dessa quarta-feira (23).</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/bombeiros-encontram-terceiro-corpo-em-desabamento-na-grande-sp\" target=\"_blank\" rel=\"noopener nofollow\">Bombeiros encontram terceiro corpo em desabamento na Grande SP.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/sobe-para-dois-numero-de-mortos-em-desabamento-na-grande-sp\" target=\"_blank\" rel=\"noopener nofollow\">Sobe para dois número de mortos em desabamento na Grande SP.</a></li></ul><strong>Três pessoas de uma mesma família estavam na casa no momento do desabamento. As vítimas são o pai, a mãe e a avó de uma adolescente, de 17 anos, que foi resgatada com vida.</strong></p>\n\n<p>Mais quatro imóveis vizinhos foram preventivamente interditados pela Defesa Civil. O caso foi registrado da Delegacia de Franco da Rocha como desabamento ou desmoronamento.</p>",
-   "imagem": "dados/imagens/justica-decreta-prisao-de-responsavel-por-obra-ao-lado-de-desabamento.jpg",
-   "autor": "Vitor Abdala - Repórter da Agência Brasil",
-   "data_iso": "2026-12-24T13:31:00-03:00",
-   "editoria": "Geral",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/justica-decreta-prisao-de-responsavel-por-obra-ao-lado-de-desabamento",
-   "tags": [
-    "Desabamento",
-    "São Paulo",
-    "Mortes",
-    "prisão"
-   ]
-  },
-  {
    "id": "governo-publica-decreto-que-regulamenta-salario-paternidade",
    "titulo": "Governo publica decreto que regulamenta salário-paternidade",
    "resumo": "A Presidência da República publicou o decreto 13.213/2026, que regulamenta a Lei 15.371/2026, a qual amplia o período de licença-paternidade e institui o salário-paternidade, pela Previdência Social. A partir de 1º de janeiro, o...",
@@ -1202,23 +1242,6 @@ window.GM_DADOS = {
     "prefeitura do Rio",
     "Rio de Janeiro",
     "emergência ambiental"
-   ]
-  },
-  {
-   "id": "queimadas-no-para-impulsionam-degradacao-florestal-na-amazonia",
-   "titulo": "Queimadas no Pará impulsionam degradação florestal na Amazônia",
-   "resumo": "A Amazônia sofreu uma degradação florestal de 1.873 quilômetros quadrados (km²) em novembro, uma área 24 vezes maior do que a registrada no mesmo mês do ano passado, quando 78 km² foram afetados. O aumento ocorreu, de acordo com o Imazon,...",
-   "corpo_html": "<p><strong>A Amazônia sofreu uma degradação florestal de 1.873 quilômetros quadrados (km²) em novembro, uma área 24 vezes maior do que a registrada no mesmo mês do ano passado, quando 78 km² foram afetados</strong>.</p>\n\n<p>O aumento ocorreu, de acordo com o Imazon, devido às queimadas no Pará, estado onde ficam. nove dos 10 municípios mais degradados em novembro, como Mojuí dos Campos, Uruará e Monte Alegre na liderança.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/bndes-seleciona-instituicoes-para-o-restaura-rio-doce\" target=\"_blank\" rel=\"noopener nofollow\">BNDES seleciona instituições para o Restaura Rio Doce.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/alerta-sonoro-sobre-calor-extremo-foi-o-primeiro-ja-emitido-no-rio\" target=\"_blank\" rel=\"noopener nofollow\">Alerta sonoro sobre calor extremo foi o primeiro já emitido no Rio.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-do-rio-alerta-municipios-para-cuidados-com-calor-extremo\" target=\"_blank\" rel=\"noopener nofollow\">Governo do Rio alerta municípios para cuidados com calor extremo.</a></li></ul><strong>O fenômeno da degradação ambiental, explica o instituto, é causado por queimadas e exploração de madeira, diferente do desmatamento, que é a remoção completa da vegetação.</strong></p>\n\n<p>Segundo os dados do Sistema de Alerta de Desmatamento (SAD) do Imazon, que monitora a região por imagens de satélite desde 2008, essa foi a segunda maior área degradada dos últimos 18 anos para um mês de novembro em toda a Amazônia e a maior no Pará de toda a série histórica para o período.</p>\n\n<p><strong>Só no estado do Pará, foram registrados 1.567 km² de degradação florestal em novembro, área maior do que a da cidade de São Paulo e equivalente a 84% de toda a área degradada na Amazônia.</strong></p>\n\n<p>Pesquisadora do Imazon, Larissa Amorim explica que, embora os maiores registros de queimadas, em geral, aconteçam entre setembro e outubro, o mês de novembro foi marcado por intensa ocorrência de incêndios florestais na Amazônia.</p>\n\n<blockquote>\n<p>“No Pará, a situação merece atenção especial. Cidades do Arquipélago do Marajó e o município de Santarém, por exemplo, sofrem com uma péssima qualidade do ar e com incêndios diários de grandes proporções”, explica Larissa, em nota.</p>\n</blockquote>\n\n<p>Segundo conta a pesquisadora, esse cenário contribui para o avanço da degradação florestal e reforça a necessidade de se intensificar as ações de prevenção, monitoramento e combate aos incêndios, especialmente nas regiões mais vulneráveis.</p>\n\n<p><strong>No acumulado de janeiro a novembro de 2026, a degradação florestal atingiu 6.823 km² de vegetação, aumento de 56% em relação ao mesmo período do ano passado, quando 4.360 km² foram degradados. </strong>O maior registro da série histórica para esse acumulado ocorreu em 2024, com 35.751 km².</p>\n\nAumento do desmatamento\n\n<p><strong>O desmatamento, que remove toda a vegetação, chamado de “corte raso”, chegou a 194 km² em novembro deste ano. O número representa aumento de 62% em comparação com o mesmo período do ano passado, quando 120 km² foram derrubados.</strong></p>\n\n<p>Já na comparação com novembro de 2022, quando a Amazônia teve a maior área desmatada para o mês desde 2008 - de 590 km² - o registrado em 2026 é 67% menor.</p>\n\n<p>Segundo levantamento do Imazon, os estados amazônicos com maior participação no desmatamento foram Pará, com 42%; Mato Grosso, com 17%; e Roraima, com 16%. Esses três estados concentram 75% de toda a derrubada detectada na região durante o mês de novembro.</p>\n\n<p>“O Pará está há sete meses consecutivos sendo o estado que mais desmatou a Amazônia em 2026. De maio a novembro, ele ocupou o topo da lista entre os nove estados amazônicos”, destaca Raíssa Ferreira, pesquisadora do Imazon.</p>\n\n<p><strong>Além disso, entre os dez municípios que mais desmataram a Amazônia em novembro, cinco são do Pará, três de Roraima, um de Mato Grosso e um do Amazonas.</strong></p>\n\n<p>“É necessário que órgãos responsáveis em nível estadual e federal reforcem as medidas de combate a essa prática no território paraense, que vem perdendo grandes áreas de floresta e tendo sua biodiversidade fortemente afetada”, acrescenta a pesquisadora.</p>\n\n<p>No acumulado de janeiro a novembro, a Amazônia teve uma derrubada de 2.911 km², o que representa aumento de 10% em relação ao mesmo período de 2025, quando a área desmatada foi de 2.647 km². Já na comparação com 2022, ano em que foi registrado o maior desmatamento desde 2008 no período, a área desmatada em 2026 é 72% menor.</p>",
-   "imagem": "dados/imagens/queimadas-no-para-impulsionam-degradacao-florestal-na-amazonia.jpg",
-   "autor": "Camila Boehm - Repórter da Agência Brasil",
-   "data_iso": "2026-12-23T19:26:00-03:00",
-   "editoria": "Meio Ambiente",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/queimadas-no-para-impulsionam-degradacao-florestal-na-amazonia",
-   "tags": [
-    "Amazônia",
-    "Desmatamento",
-    "Imazon"
    ]
   },
   {
@@ -2505,26 +2528,6 @@ window.GM_DADOS = {
     "G20",
     "cúpula",
     "Declaração de Doral"
-   ]
-  },
-  {
-   "id": "inter-contrata-tecnico-jair-ventura-para-campanha-na-serie-b-de-2027",
-   "titulo": "Inter contrata técnico Jair Ventura para campanha na Série B de 2027",
-   "resumo": "O Internacional anunciou nesta terça-feira (15) a contratação do técnico carioca Jair Ventura para comandar o time masculino ano que vem na Série B, com o objetivo de reconduzir o clube à elite do futebol brasileiro. As negociações foram...",
-   "corpo_html": "<p>O Internacional anunciou nesta terça-feira (15) a contratação do técnico carioca Jair Ventura para comandar o time masculino ano que vem na Série B, com o objetivo de reconduzir o clube à elite do futebol brasileiro. As negociações foram abertas pelo presidente recém-eleito Roberto Melo e concluídas pelo vice Alexandre Chaves Barcellos, em viagem ao Rio de Janeiro. O vínculo de Ventura com o Colorado vai até o final de 2027.</p>\n\n<p>Em 2023, o treinador foi o responsável por devolver o Atlético Goianiense à Série A do Brasileirão. Em quase cinco meses de trabalho, o Dragão ascendeu da 17ª para a quarta posição na classificação geral. Já em 2025, Ventura também liderou o Avaí na busca pelo acesso à Série A, mas deixou a equipe no meio do ano para comandar o Vitória.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/mamelodi-sundowns-encara-psg-na-quarta-em-busca-de-titulo-inedito\" target=\"_blank\" rel=\"noopener nofollow\">Mamelodi Sundowns encara PSG na quarta em busca de título inédito .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/calderano-encerra-2026-com-titulo-inedito-para-o-pais-no-wtt-finals\" target=\"_blank\" rel=\"noopener nofollow\">Calderano encerra 2026 com título inédito para o país no WTT Finals.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/lucas-pinheiro-fatura-dobradinha-nos-alpes-franceses-no-fim-de-semana\" target=\"_blank\" rel=\"noopener nofollow\">Lucas Pinheiro fatura dobradinha nos Alpes Franceses no fim de semana.</a></li></ul><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no WhatsApp</a></p>\n\n<blockquote>\n\n \n\n \n\n \n\n<a href=\"https://www.instagram.com/p/Dg-rUuZxbBq/?utm_source=ig_embed&amp;amp;utm_campaign=loading\" target=\"_blank\" rel=\"noopener nofollow\"></a>\n\n<a href=\"https://www.instagram.com/p/Dg-rUuZxbBq/?utm_source=ig_embed&amp;amp;utm_campaign=loading\" target=\"_blank\" rel=\"noopener nofollow\">Ver esse post no Instagram</a>\n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n<p><a href=\"https://www.instagram.com/p/Dg-rUuZxbBq/?utm_source=ig_embed&amp;amp;utm_campaign=loading\" target=\"_blank\" rel=\"noopener nofollow\">Um post compartilhado por Sport Club Internacional (@scinternacional)</a></p>\n\n</blockquote>\n\n<p>O treinador de 47 anos chega ao Inter após ter comandado o Vitória de setembro de 2025 a novembro passado. No ano passado ele evitou o rebaixamento do time baiano para a Série B. Nesta temporada faturou a Copa do Nordeste e levou a equipe até às quartas da Copa do Brasil, tendo eliminado Flamengo e Athletico-PR pelo caminho. Ventura foi demitido no início de novembro, após queda no rendimento do time no segundo semestre. Na ocasião, o Vitória ocupava o 14º lugar na tabela, com 38 pontos, e estava a apenas dois pontos de entrar na zona de rebaixamento (ZR).</p>\n\n<p>Além de Jair Ventura, também farão parte da comissão técnica do Colorado o auxiliar Emílio Faro e o analista de desempenho Antônio Macedo.</p>\n\n<p>Graduado em Educação Física, Ventura iniciou a carreira de técnico em 2026 no Botafogo e, de cara, classificou o clube carioca para a Libertadores do ano seguinte.  O treinador também teve passagens pelo Santos e Corinthians (ambos em 2018). Sport (2020), Chapecoense (2021), Juventude (2021 e 2024), Goiás (2022 e 2025) e Avaí (2025).</p>",
-   "imagem": "dados/imagens/inter-contrata-tecnico-jair-ventura-para-campanha-na-serie-b-de-2027.jpg",
-   "autor": "Agência Brasil",
-   "data_iso": "2026-12-15T19:12:00-03:00",
-   "editoria": "Esporte",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/inter-contrata-tecnico-jair-ventura-para-campanha-na-serie-b-de-2027",
-   "tags": [
-    "Esportes",
-    "jair ventura",
-    "técnico",
-    "internacional",
-    "Série B",
-    "acesso"
    ]
   },
   {
