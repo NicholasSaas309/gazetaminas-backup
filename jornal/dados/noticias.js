@@ -8,7 +8,7 @@ window.GM_DADOS = {
   "Brasil de Fato"
  ],
  "credito_fonte": "Agência Brasil • ONU News • Agência Pública • Brasil de Fato",
- "atualizado_em": "2026-12-26T14:30:19.823251+00:00",
+ "atualizado_em": "2026-12-26T19:10:17.367193+00:00",
  "editorias": [
   "Política",
   "Economia",
@@ -24,10 +24,303 @@ window.GM_DADOS = {
  ],
  "noticias": [
   {
+   "id": "fachin-da-5-dias-para-mendonca-responder-a-pedido-da-pgr-sobre-relatoria-do-master",
+   "titulo": "Fachin dá 5 dias para Mendonça responder a pedido da PGR sobre relatoria do Master",
+   "resumo": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, abriu neste sábado (26) o prazo de cinco dias corridos para que o ministro André Mendonça se manifeste sobre o requerimento da Procuradoria-Geral da República (PGR) que...",
+   "corpo_html": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, abriu neste sábado (26) o prazo de cinco dias corridos para que o ministro André Mendonça se manifeste sobre o requerimento da Procuradoria-Geral da República (PGR) que pede seu afastamento da relatoria das investigações do Banco Master. A contagem terá início em 7 de janeiro […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/26/fachin-da-5-dias-para-mendonca-responder-a-pedido-da-pgr-sobre-relatoria-do-master/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Kaique Dalapola",
+   "data_iso": "2026-12-26T18:33:31+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/26/fachin-da-5-dias-para-mendonca-responder-a-pedido-da-pgr-sobre-relatoria-do-master/",
+   "tags": [
+    "Adriane Lopes",
+    "afastamento",
+    "AFC Wimbledon",
+    "andré mendonça",
+    "Andrei Rodrigues",
+    "antonio rueda"
+   ]
+  },
+  {
+   "id": "caso-master-fachin-da-prazo-de-5-dias-para-mendonca-rebater-pgr",
+   "titulo": "Caso Master: Fachin dá prazo de 5 dias para Mendonça rebater PGR",
+   "resumo": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, estabeleceu, neste sábado (26), o prazo de cinco dias corridos, a contar de 7 de janeiro, para que o ministro André Mendonça se manifeste, caso queira, sobre o pedido...",
+   "corpo_html": "<p><strong>O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, estabeleceu, neste sábado (26), o prazo de cinco dias corridos, a contar de 7 de janeiro, para que o ministro André Mendonça se manifeste, caso queira, sobre o pedido da Procuradoria-Geral da República (PGR) para afastá-lo da relatoria do caso Master. </strong></p>\n\n<p><a href=\"https://noticias.stf.jus.br/postsnoticias/presidente-do-stf-abre-prazo-para-ministro-andre-mendonca-se-manifestar-sobre-pedido-de-mudanca-de-relatoria-do-caso-master/\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt;Confira decisão do STF</a> </p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pgr-pede-que-fachin-reassuma-relatoria-do-caso-master\" target=\"_blank\" rel=\"noopener nofollow\">PGR pede que Fachin reassuma relatoria do caso Master.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mais-57-condenados-pelos-atos-golpistas-tem-pena-reduzida\" target=\"_blank\" rel=\"noopener nofollow\">Mais 57 condenados pelos atos golpistas têm pena reduzida.</a></li></ul>Na decisão, Fachin determinou que seja dada ciência oficial ao colega sobre a solicitação, \"facultando-lhe, querendo, manifestar-se\" dentro do período fixado </p>\n\n<p><strong>A solicitação foi protocolada pela PGR na véspera de Natal (24). No documento, a procuradoria pede o \"afastamento imediato\" de Mendonça e a troca definitiva do responsável pelo processo. </strong></p>\n\n<p>A sugestão é que a relatoria passe diretamente para a Presidência do STF ou, como segunda opção, seja feita \"a redistribuição dos feitos mediante sorteio, com a exclusão de outros ministros\".</p>\n\nRelatoria\n\n<p>Mesmo com o pedido da PGR, Fachin avaliou que é necessário ouvir André Mendonça antes de tomar qualquer decisão sobre o caso. No despacho, o presidente justificou que a etapa é indispensável \"em atenção à garantia do juiz natural e às atribuições regimentais do Ministro Relator\".</p>\n\n<p><strong>Apesar de o Judiciário estar em período de recesso e férias, Fachin destacou que o regimento do STF \"contempla a prática de atos durante o recesso e as férias forenses\", o que permite a tomada de decisões como essa fora do calendário regular.</strong></p>\n\n<p>Em nota à imprensa, o STF reforçou que, embora haja solicitação do afastamento de Mendonça, a PGR não pediu expressamente que a medida fosse adotada sem ouvir o atual relator. “Nem apresentou razões específicas para dispensar essa etapa\". </p>\n\nMérito\n\n<p>O presidente do STF deixou claro que a notificação enviada neste sábado é uma etapa inicial.</p>\n\n<blockquote>\n<p>\"Não implica recebimento do requerimento, definição de sua natureza jurídica ou instauração de incidente processual\". </p>\n</blockquote>\n\n<p><strong>Segundo Fachin, ficam \"integralmente reservados para momento ulterior os exames de admissibilidade, cabimento, urgência e eventual procedência\". Com isso, a análise a respeito da solicitação da PGR ficará para depois do prazo dado ao ministro André Mendonça.</strong></p>",
+   "imagem": "dados/imagens/caso-master-fachin-da-prazo-de-5-dias-para-mendonca-rebater-pgr.jpg",
+   "autor": "Luiz Claudio Ferreira - Repórter da Agência Brasil",
+   "data_iso": "2026-12-26T15:24:00-03:00",
+   "editoria": "Justiça",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/caso-master-fachin-da-prazo-de-5-dias-para-mendonca-rebater-pgr",
+   "tags": [
+    "stf",
+    "Caso Master",
+    "Edson Fachin",
+    "André Mendonça",
+    "PGR"
+   ]
+  },
+  {
+   "id": "lula-anuncia-kassab-em-cidades-e-fatima-bezerra-na-pasta-de-mulheres",
+   "titulo": "Lula anuncia Kassab em Cidades, e Fátima Bezerra na pasta de Mulheres",
+   "resumo": "O presidente Luiz Inácio Lula da Silva anunciou neste sábado (26), durante live nas redes sociais, mais dois nomes que vão compor sua equipe de ministros a partir de 2027. Um deles é o presidente nacional do PSD, Gilberto Kassab,...",
+   "corpo_html": "<p><strong>O presidente Luiz Inácio Lula da Silva anunciou neste sábado (26), durante <em>live</em> nas redes sociais, mais dois nomes que vão compor sua equipe de ministros a partir de 2027. </strong></p>\n\n<p>Um deles é o presidente nacional do PSD, Gilberto Kassab, ex-prefeito de São Paulo, que ocupará o Ministério das Cidades. O outro é Fátima Bezerra (PT), governadora do Rio Grande Norte em fim de mandato, indicada para o Ministério das Mulheres.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camilo-santana-assume-casa-civil-lula-anuncia-mais-nove-ministros\" target=\"_blank\" rel=\"noopener nofollow\">Camilo Santana assume Casa Civil; Lula anuncia mais nove ministros.</a></li></ul><strong>Com mais esses dois nomes, até o momento, já <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camilo-santana-assume-casa-civil-lula-anuncia-mais-nove-ministros\" target=\"_blank\" rel=\"noopener nofollow\">estão confirmadas 20 indicações</a> para o primeiro escalão do quarto mandato de Lula, que começa no dia 5 de janeiro. </strong></p>\n\n<p>Durante a <em>live</em> apresentada ao lado do deputado federal André Janones (Rede-MG), o presidente destacou que está com quase todos os nomes definidos para assumir os ministérios, mas que deixará os próximos anúncios para o dia 30 de dezembro, às vésperas o Ano Novo, em uma provável nova <em>live</em>.</p>\n\n<blockquote>\n<p>\"Eu não posso começar o ano novo com notícia velha\", brincou.</p>\n</blockquote>\n\n<p>Embora o número final de pastas não esteja oficialmente definido, elas podem chegar a 41 no total. Sem citar casos específicos, <strong>Lula criticou a pressão por indicação de nomes para sua equipe e afirmou que é preciso levar em conta a necessidade de governabilidade com o Poder Legislativo.</strong></p>\n\n<p>\"Eu estou montando o meu governo pensando em uma governança de quatro anos, eu preciso de ter uma coisa construtiva para não ter problemas de votação de coisas importantes na Câmara e no Senado, numa situação mais difícil do que antes. E eu estou querendo fazer o país dar um salto de qualidade, sair de um país em vias de desenvolvimento para um país desenvolvido\", disse.</p>\n\n<p>\"Quando a gente vai montar um governo, a gente não escolhe quem quer ser governo. 'Ah, tem um abaixo assinado para fulano de tal ser ministro'. Não é assim que funciona. Você tem que fazer uma investigação da correlação de forças políticas dentro do Congresso Nacional, o que você vai precisar\", acrescentou.</p>\n\n<p>Lula também afirmou que quem fizer parte da gestão tem que estar com \"100% de disposição de cumprir o programa de governo\".</p>\n\n<blockquote>\n<p>\"Não tem projeto de ministro, de secretário-executivo. Tem projeto de governo\", disse.<br>\n </p>\n</blockquote>\n\n<!-- scald=483859:cheio_8colunas -->\n            \n        \n    <!-- END scald=483859 -->\nPresidente Lula disse que anunciará mais nomes de sua equipe no próximo dia 30, durante live com o deputado André Janones - Foto: <strong>Ricardo Stuckert/PR</strong><!--END copyright=483859--><br>\n\nFicha limpa e lealdade\n\n<p>Lula também explicou que todos os convidados para o seu governo, até agora, passaram pelo crivo da Agência Brasileira de Inteligência (Abin) e da Polícia Federal (PF), para verificar possíveis implicações legais que pudessem impedir a nomeação.</p>\n\n<blockquote>\n<p>\"Todos que estão convidados conversaram comigo, foram estudados, levantou-se a ficha de todo mundo, porque se alguém tiver denúncia de corrupção não vai entrar no governo. E todo mundo está avisado que qualquer denúncia sairá imediatamente do governo, eu não quero ser vítima de nenhum erro de corrupção\", afirmou.</p>\n</blockquote>\n\n<p>Ainda sobre a necessidade de garantir governabilidade, Lula ponderou o fato de estar escolhendo pessoas indicadas pelos próprios partidos, com o compromisso de estarem diretamente alinhados à base do governo no Congresso. O presidente alertou que exigirá lealdade total das legendas que tiverem presença no governo.  </p>\n\n<p>\"Se um partido que está no governo não votar no governo, os ministros estão convidados a sair do governo e voltar a ser oposição. É simples assim. Eu não posso escolher o ministério só a partir da minha vontade. Para mim seria ótimo. O ideal seria que eu tivesse tanta gente no Congresso Nacional que eu pudesse montar um governo só do PT. A segunda coisa boa era se eu pudesse governar só com os partidos de esquerda. E isso não é possível\", disse.</p>\n\n<p>Ao anunciar Kassab, o presidente elogiou a trajetória do ex-prefeito paulistano, como alguém com competência para ocupar qualquer cargo público.</p>\n\n<p>Embora só tenha citado o nome de Kassab pelo PSD, Lula informou que o partido também ocupará outro ministério, sinalizando um nome do Ceará. Ele provavelmente se referia ao deputado federal Domingos Neto (PSD-CE), cotado para assumir o Ministério da Agricultura, de acordo com matérias na imprensa.  </p>",
+   "imagem": "dados/imagens/lula-anuncia-kassab-em-cidades-e-fatima-bezerra-na-pasta-de-mulheres.jpg",
+   "autor": "Pedro Rafael Vilela – Repórter da Agência Brasil",
+   "data_iso": "2026-12-26T14:51:00-03:00",
+   "editoria": "Política",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-kassab-em-cidades-e-fatima-bezerra-na-pasta-de-mulheres",
+   "tags": [
+    "Gilberto Kassab",
+    "Fátima Bezerra",
+    "Ministério das Cidades",
+    "Ministério das Mulheres"
+   ]
+  },
+  {
+   "id": "programacao-diversa-leva-publico-ao-museu-da-imagem-e-do-som-no-rio",
+   "titulo": "Programação leva público ao Museu da Imagem e do Som no Rio",
+   "resumo": "O Museu da Imagem e do Som do Rio (MIS) continua até 31 de janeiro com a Temporada de Encontros e Memórias. Neste sábado (26), às 16h, o historiador, escritor e compositor Luiz Antônio Simas apresenta a aula aberta Brasilidades, a cultura...",
+   "corpo_html": "<p><strong>O Museu da Imagem e do Som do Rio (MIS) continua até 31 de janeiro com a Temporada de Encontros e Memórias. Neste sábado (26), às 16h, o historiador, escritor e compositor Luiz Antônio Simas apresenta a aula aberta <em>Brasilidades, a cultura como caminho da transformação social. </em>A entrada é gratuita.</strong></p>\n\n<p>O escritor vai abordar os \"saberes que nascem nas ruas, nos terreiros, nas quadras e nos botequins como formas de inteligência e conhecimento\". <strong>A proposta é reconhecer a sabedoria popular como conhecimento legítimo, para além de uma perspectiva folclórica.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/exposicao-no-rio-traz-historia-de-quilombos-do-para-e-do-maranhao\" target=\"_blank\" rel=\"noopener nofollow\">Exposição no Rio traz a história de quilombos do Pará e do Maranhão.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/natal-saiba-como-diferentes-religioes-celebram-o-nascimento-de-cristo\" target=\"_blank\" rel=\"noopener nofollow\">Natal: saiba como diferentes religiões celebram o nascimento de Cristo.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/mostra-com-80-obras-de-picasso-circula-pelo-pais-e-chega-ao-rio\" target=\"_blank\" rel=\"noopener nofollow\">Mostra com 80 obras de Picasso circula pelo país e chega ao Rio.</a></li></ul>Com vista privilegiada para a Praia de Copacabana, Zona Sul do Rio, o projeto ocorre no terraço do MIS, na primeira programação cultural aberta ao público no espaço.</p>\n\n<p>Amanhã (27), haverá roda com o grupo Samba du Black que apresenta grandes sucessos de samba raiz, suingue, MPB e pagodes dos anos 1990.</p>\n\n<p>Com vista privilegiada para a Praia de Copacabana, Zona Sul do Rio, o projeto, no terraço do museu, . </p>\n\nApresentações\n\n<p><strong>Até 31 de janeiro, a programação prevê shows de artistas, teatro infantil, oficinas de fotografia e percussão, encontros com roteiristas de cinema e de DJs, atividades de pré-carnaval, incluindo o ensaio geral do Bloco Quizomba. O encerramento será com o espetáculo Nara Canta Chico, de Nara Takimoto e Pedro Milman.</strong></p>\n\n<p>O cantor, compositor, saxofonista e um dos fundadores do Kid Abelha, George Israel se apresenta em janeiro, no sábado (2), às 19h. O músico participou da criação de alguns dos sucessos da banda ao longo de mais de duas décadas. No mesmo horário, no domingo (3), tem o encontro de DJs que reúne DJ Tetty, DJ Poly e DJ Fran em uma apresentação dedicada à música e à cultura das pistas.</p>\n\n<p>O cantor e compositor Altay Veloso subirá ao palco no sábado seguinte (9), às 19h. Na carreira que começou nos anos 1980, teve composições gravadas por intérpretes como Alcione, Elba Ramalho, Emílio Santiago e Jorge Aragão. Também é autor da ópera Alabê de Jerusalém, obra que reúne referências musicais e culturais afro-brasileiras.</p>\n\n<p>O espetáculo Enrolados: a história da Rapunzel, da Cia. Faz Assim, vai receber o público infantil A programação infantil, no domingo (10), às 17h,.</p>\n\n<p><strong>Um encontro com roteiristas de cinema para uma conversa sobre criação e escrita audiovisual está marcado para o dia 16 de janeiro, às 19h. “A atividade oferece ao público a oportunidade de conhecer os processos criativos e os caminhos que dão origem às narrativas da sétima arte”.</strong></p>\n\n<p>A música vai esquentar o dia seguinte, às 18h, com a apresentação do grupo Samba pra Roda com “um repertório dedicado ao gênero, celebrando o samba como manifestação cultural e espaço de convivência”.</p>\n\n<p>Entre as atividades formativas, o jornalista e fotógrafo Diego Insfran conduz no dia 23 de janeiro, às 11h, uma nova oficina de fotografia. No dia seguinte, a atividade é dedicada ao Movimento das Mulheres Sambistas em uma oficina de percussão, às 18h, e a apresentação do Bloco da YAYA, às 19h. “Feminista e ativista, o bloco é idealizado e conduzido por mulheres, com bateria, cantoras e produção lideradas por integrantes ou mulheres formadas pelo Movimento das Mulheres Sambistas”.</p>\n\n<blockquote>\n<p>“A iniciativa fortalece a presença feminina na cadeia produtiva do samba carioca e leva às ruas a potência de suas vozes e criações”.</p>\n</blockquote>\n\nCarnaval\n\n<p><strong>Em agenda antecipada, o clima de carnaval chega no dia 30 de janeiro, às 17h, com o ensaio geral do Bloco Quizomba, que foi criado no Rio de Janeiro, em 2001, a partir de uma oficina de percussão. Depois disso, foi para as ruas com a intenção de celebrar a diversidade da música brasileira.</strong></p>\n\n<p>No repertório, marchinhas, samba, MPB e sucessos de nomes como Tim Maia, Jorge Ben Jor, Paralamas do Sucesso, Titãs, O Rappa e Alceu Valença prometem colocar o público no ritmo da folia.</p>\n\n<p><strong>O espetáculo Nara Canta Chico, que vai fazer o encerramento da temporada no dia 31 de janeiro, às 19h, passeia pelo repertório do compositor Chico Buarque e de seus parceiros musicais em apresentação intimista de voz e piano.</strong> A cantora e atriz Nara Takimoto vai levar ao público canções marcantes, como Futuros Amantes, Folhetim, Olhos nos Olhos e O Que Será e contará histórias e curiosidades sobre as composições. Nara divide a apresentação com o pianista Pedro Milman.</p>\n\n<p><strong>A Temporada de Encontros e Memórias (TEM) é realizada pela Abellie Produções, com patrocínio da Claro e da Secretaria de Estado de Cultura e Economia Criativa (SececRJ), por meio da Lei Estadual de Incentivo à Cultura.</strong></p>\n\n<p>Para a sócia-diretora da Abellie Produções, Dani Magalhães, a escola pela diversidade na programação é importante porque vai permitir que públicos diferentes encontrem motivos para visitar o museu, descobrindo novas possibilidades a cada fim de semana.</p>\n\n<p>“Nossa expectativa é que a Temporada de Encontros e Memórias seja o começo de uma relação duradoura entre o MIS e a cidade, contribuindo para que o museu seja cada vez mais reconhecido também como um lugar de encontro, circulação de ideias e experiências culturais”, afirmou, em texto divulgado pela assessoria de imprensa.</p>",
+   "imagem": "dados/imagens/programacao-diversa-leva-publico-ao-museu-da-imagem-e-do-som-no-rio.jpg",
+   "autor": "Cristina Indio do Brasil - Repórter da Agência Brasil",
+   "data_iso": "2026-12-26T14:37:00-03:00",
+   "editoria": "Cultura",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/programacao-diversa-leva-publico-ao-museu-da-imagem-e-do-som-no-rio",
+   "tags": [
+    "Museu da Imagem e do Som",
+    "rio",
+    "programação gratuita"
+   ]
+  },
+  {
+   "id": "carta-aberta-convoca-jornalistas-de-todo-o-mundo-a-denunciar-ameacas-militares-dos-eua-a-c",
+   "titulo": "Carta aberta convoca jornalistas de todo o mundo a denunciar ameaças militares dos EUA a Cuba",
+   "resumo": "Uma carta aberta dirigida a jornalistas, trabalhadores da comunicação e veículos de imprensa de todo o mundo convoca a categoria a denunciar as ameaças de agressão militar do governo de Donald Trump contra Cuba e a se posicionar em defesa...",
+   "corpo_html": "Uma carta aberta dirigida a jornalistas, trabalhadores da comunicação e veículos de imprensa de todo o mundo convoca a categoria a denunciar as ameaças de agressão militar do governo de Donald Trump contra Cuba e a se posicionar em defesa da soberania da ilha. Intitulado “Por um jornalismo que não seja cúmplice da agressão militar […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/26/carta-aberta-convoca-jornalistas-de-todo-o-mundo-a-denunciar-ameacas-militares-dos-eua-a-cuba/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-26T17:35:00+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/26/carta-aberta-convoca-jornalistas-de-todo-o-mundo-a-denunciar-ameacas-militares-dos-eua-a-cuba/",
+   "tags": [
+    "Internacional",
+    "ameaças militares",
+    "bloqueio econômico",
+    "brasil",
+    "carta aberta",
+    "censura"
+   ]
+  },
+  {
+   "id": "da-misoginia-a-cristofobia",
+   "titulo": "Da misoginia à cristofobia",
+   "resumo": "“Eu sou mulher e católica.” “Eu sou mulher e evangélica.” “E nós somos contra o PL da misoginia.” É assim que as deputadas federais Chris Tonietto (PL-RJ) e Priscila Costa (PL-CE) apresentam, em um vídeo publicado nas redes sociais, sua...",
+   "corpo_html": "“Eu sou mulher e católica.” “Eu sou mulher e evangélica.” “E nós somos contra o PL da misoginia.” É assim que as deputadas federais Chris Tonietto (PL-RJ) e Priscila Costa (PL-CE) apresentam, em um vídeo publicado nas redes sociais, sua oposição ao Projeto de Lei 896/2023, que propõe a criminalização da misoginia. A atuação religiosa […]\n<p><a href=\"https://www.brasildefato.com.br/colunista/ana-carolina-marsicano/2026/12/26/da-misoginia-a-cristofobia/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Ana Carolina Marsicano",
+   "data_iso": "2026-12-26T17:01:42+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/colunista/ana-carolina-marsicano/2026/12/26/da-misoginia-a-cristofobia/",
+   "tags": [
+    "agenda conservadora",
+    "aliança conservadora",
+    "bancada evangélica",
+    "fundamentalismo cristão",
+    "mulheres evangélicas conservadoras",
+    "pernambuco"
+   ]
+  },
+  {
+   "id": "mao-sem-altar-nem-caricatura",
+   "titulo": "Mao sem altar nem caricatura",
+   "resumo": "“É preciso amar o povo para servi-lo.” Barbara Easley-Cox, Partido dos Panteras Negras Em 26 de dezembro de 1893, nascia em Shaoshan, na província de Hunan, Mao Zedong (também grafado como Mao Tsé-Tung). Seu pensamento político segue como...",
+   "corpo_html": "“É preciso amar o povo para servi-lo.” Barbara Easley-Cox, Partido dos Panteras Negras Em 26 de dezembro de 1893, nascia em Shaoshan, na província de Hunan, Mao Zedong (também grafado como Mao Tsé-Tung). Seu pensamento político segue como referência para quem reivindica e estuda as revoluções sociais. Sua formação é inseparável do chamado século da […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/26/mao-sem-altar-nem-caricatura/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Leidiano Farias",
+   "data_iso": "2026-12-26T16:55:32+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/26/mao-sem-altar-nem-caricatura/",
+   "tags": [
+    "Internacional",
+    "análise das classes",
+    "Barbara Easley-Cox",
+    "camponeses",
+    "Classe Operária",
+    "contradição principal"
+   ]
+  },
+  {
+   "id": "lula-confirma-fatima-bezerra-nas-mulheres-e-kassab-nas-cidades-e-cobra-apoio-no-congresso",
+   "titulo": "Lula confirma Fátima Bezerra nas Mulheres e Kassab nas Cidades e cobra apoio no Congresso",
+   "resumo": "O presidente Luiz Inácio Lula da Silva (PT) anunciou neste sábado (26) que a governadora do Rio Grande do Norte, Fátima Bezerra (PT), será a ministra das Mulheres em seu quarto mandato. Lula também confirmou o presidente nacional do...",
+   "corpo_html": "O presidente Luiz Inácio Lula da Silva (PT) anunciou neste sábado (26) que a governadora do Rio Grande do Norte, Fátima Bezerra (PT), será a ministra das Mulheres em seu quarto mandato. Lula também confirmou o presidente nacional do Partido Social Democrático (PSD), Gilberto Kassab, no comando do Ministério das Cidades. Durante transmissão ao vivo […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/26/lula-confirma-fatima-bezerra-nas-mulheres-e-kassab-nas-cidades-e-cobra-apoio-no-congresso/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-26T16:12:01+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/26/lula-confirma-fatima-bezerra-nas-mulheres-e-kassab-nas-cidades-e-cobra-apoio-no-congresso/",
+   "tags": []
+  },
+  {
+   "id": "carmo-bernardes-o-escritor-que-o-brasil-ainda-precisa-conhecer",
+   "titulo": "Carmo Bernardes: o escritor que o Brasil ainda precisa conhecer",
+   "resumo": "“Sicupira. Sariema. Piraruco”. Em “Jângala – Complexo Araguaia”, o escritor Carmo Bernardes escolheu escrever determinadas palavras da maneira como ouvia as pessoas pronunciá-las. Mais do que uma escolha estética, essa forma de escrever...",
+   "corpo_html": "“Sicupira. Sariema. Piraruco”. Em “Jângala – Complexo Araguaia”, o escritor Carmo Bernardes escolheu escrever determinadas palavras da maneira como ouvia as pessoas pronunciá-las. Mais do que uma escolha estética, essa forma de escrever revela a importância que o autor atribuía aos saberes populares. Vencedor de um importante prêmio literário internacional, autor de uma vasta produção […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/26/carmo-bernardes-o-escritor-que-o-brasil-ainda-precisa-conhecer/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Luana Ibelli",
+   "data_iso": "2026-12-26T16:00:00+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/26/carmo-bernardes-o-escritor-que-o-brasil-ainda-precisa-conhecer/",
+   "tags": [
+    "Bem Viver",
+    "antropologia",
+    "bem viver",
+    "brasil de fato",
+    "Carmo Bernardes",
+    "Complexo Araguaia"
+   ]
+  },
+  {
+   "id": "lula-lamenta-incendio-em-lar-de-idosos-de-sc-e-promete-fiscalizacao",
+   "titulo": "Lula lamenta incêndio em lar de idosos de SC e promete fiscalização",
+   "resumo": "O presidente Luiz Inácio Lula da Silva se manifestou nesse sábado (26) sobre o trágico incêndio em um lar de idosos no município de Porto Belo (SC), que deixou 14 mortos e outros sete feridos. A tragédia ocorreu na noite de sexta-feira...",
+   "corpo_html": "<p><strong>O presidente Luiz Inácio Lula da Silva se manifestou nesse sábado (26) sobre o <a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-lar-de-idosos-deixa-14-mortos-em-porto-belo-sc\" target=\"_blank\" rel=\"noopener nofollow\">trágico incêndio em um lar de idosos</a> no município de Porto Belo (SC), que deixou 14 mortos e outros sete feridos. </strong></p>\n\n<p>A tragédia ocorreu na noite de sexta-feira (25) na casa de repouso Lírio do Campo.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/casa-de-idosos-em-porto-belo-estava-com-alvara-regular-diz-prefeitura\" target=\"_blank\" rel=\"noopener nofollow\">Casa de idosos em Porto Belo estava com alvará regular, diz prefeitura.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/vizinho-de-casa-de-repouso-conta-que-salvou-5-idosos-em-porto-belo\" target=\"_blank\" rel=\"noopener nofollow\">Vizinho de casa de repouso salvou cinco idosos em Porto Belo.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-lar-de-idosos-deixa-14-mortos-em-porto-belo-sc\" target=\"_blank\" rel=\"noopener nofollow\">Incêndio em lar de idosos deixa 14 mortos em Porto Belo (SC) .</a></li></ul>Ao prestar solidariedade às vítimas e familiares, <strong>o presidente informou ter pedido ao ministro da Saúde, Alexandre Padilha, que oferecesse o apoio necessário à secretaria municipal de Saúde de Porto Belo.</strong></p>\n\n<p>Uma equipe da Força Nacional do Sistema Único de Saúde deverá ser deslocada ao local, segundo Lula.</p>\n\n<blockquote>\n<p>\"Nós vamos fazer aquilo que a Secretaria Municipal [de Saúde] entender que a gente possa ajudar, mas parece que eles estão dando conta do trabalho lá\", disse o presidente no início da <em>live</em> com o deputado federal André Janones (Rede-MG), transmitido pelas redes sociais.</p>\n</blockquote>\n\n<p>Lula aproveitou para <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camilo-santana-assume-casa-civil-lula-anuncia-mais-nove-ministros\" target=\"_blank\" rel=\"noopener nofollow\">mencionar a criação do Ministério dos Direitos e Proteção à Pessoa </a><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camilo-santana-assume-casa-civil-lula-anuncia-mais-nove-ministros\" target=\"_blank\" rel=\"noopener nofollow\">Idosas</a> em seu próximo governo, cuja ministra indicada é a deputada federal Benedita da Silva (PT-RJ).</p>\n\n<p>De acordo com o presidente, <strong>uma das tarefas da futura pasta será justamente a de fiscalizar esse tipo de estabelecimento de longa permanência para pessoas idosas em todo o país, para prevenir tragédias como essa de Santa Catarina.</strong></p>\n\n<p>\"Uma coisa que temos que começar a fazer é vistoriar todas as casas de repouso que existem no Brasil para saber se elas estão atendendo aquilo que diz o Estatuto do Idoso e a Anvisa [Agência Nacional de Vigilância Sanitária]\", afirmou.</p>\n\n<p>O presidente considerou lamentável o fato dos idosos na casa de repouso de Porto Belo não terem tido tempo de serem resgatados e disse que aguardará as conclusões da Polícia Civil catarinense sobre as causas do incêndio. Mesmo assim, pretende iniciar um processo amplo de fiscalização.</p>\n\n<blockquote>\n<p>\"Espero que a Polícia Civil nos mostre os fatos, o que levou ao incêndio. [Mas] posso garantir a vocês que, a partir da criação do Ministério dos Idosos, a gente vai fiscalizar tudo que existe neste país que cuida do idoso\".</p>\n</blockquote>\n\nTragédia\n\n<p><strong>De acordo com fontes oficiais do Corpo de Bombeiros Militar de Santa Catarina, a maioria das vítimas é de idosos moradores do local. </strong></p>\n\n<p>Já entre os feridos estão uma funcionária, que recebeu atendimento sem gravidade e retornou ao local para auxiliar nos primeiros depoimentos, e um vizinho.</p>\n\n<p>O morador, que <a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/vizinho-de-casa-de-repouso-conta-que-salvou-5-idosos-em-porto-belo\" target=\"_blank\" rel=\"noopener nofollow\">entrou no imóvel antes da chegada das equipes</a> para ajudar no resgate, sofreu queimaduras e precisou ser transferido da Unidade de Pronto Atendimento (UPA) de Porto Belo para o Hospital Marieta, em Itajaí.</p>\n\n<p><strong>Ainda segundo os bombeiros, o fogo se alastrou de forma extremamente rápida e intensa devido à alta carga de incêndio do imóvel. </strong></p>\n\n<p>Embora a estrutura fosse de alvenaria, o telhado era de madeira e o forro de PVC, além de haver cilindros de oxigênio no local, utilizados para terapia hospitalar dos idosos.</p>\n\n<p>A primeira viatura teria chegado ao local cerca de 10 minutos após o acionamento, mas as autoridades dizem que é cedo para apontar a causa da tragédia.</p>\n\n<p><strong>Mais cedo, em coletiva de imprensa, a prefeitura de Porto Belo informou que a Casa de Repouso Lírio do Campo <a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/casa-de-idosos-em-porto-belo-estava-com-alvara-regular-diz-prefeitura\" target=\"_blank\" rel=\"noopener nofollow\">estava com todos os alvarás regulares</a>. </strong></p>",
+   "imagem": "dados/imagens/lula-lamenta-incendio-em-lar-de-idosos-de-sc-e-promete-fiscalizacao.jpg",
+   "autor": "Pedro Rafael Vilela – Repórter da Agência Brasil",
+   "data_iso": "2026-12-26T12:44:00-03:00",
+   "editoria": "Geral",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/lula-lamenta-incendio-em-lar-de-idosos-de-sc-e-promete-fiscalizacao",
+   "tags": [
+    "Incêndio",
+    "Lar de Idosos",
+    "Porto Belo",
+    "Santa Catarina",
+    "Lula"
+   ]
+  },
+  {
+   "id": "mobilidade-urbana-e-questao-de-desigualdade-social-diz-especialista",
+   "titulo": "Mobilidade urbana é questão de desigualdade social, diz especialista",
+   "resumo": "A mobilidade urbana é questão de desigualdade social. A conclusão é da diretora-executiva do Instituto de Políticas de Transporte e Desenvolvimento (ITDP Brasil), arquiteta Clarisse Cunha Linke. A distribuição de empregos, serviços e...",
+   "corpo_html": "<p><strong>A mobilidade urbana é questão de desigualdade social. A conclusão é da diretora-executiva do Instituto de Políticas de Transporte e Desenvolvimento (ITDP Brasil), arquiteta Clarisse Cunha Linke.</strong> A distribuição de empregos, serviços e infraestrutura de transporte pelo território tem impacto no acesso desigual da população à cidade, com prejuízo principalmente para quem vive nas periferias.</p>\n\n<p>São pessoas que enfrentam longos deslocamentos, altos custos pelo preço das tarifas e condições que contribuem para exposição à violência e a riscos no trânsito.</p>\n\n<blockquote>\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-lar-de-idosos-deixa-14-mortos-em-porto-belo-sc\" target=\"_blank\" rel=\"noopener nofollow\">Incêndio em lar de idosos deixa 14 mortos em Porto Belo (SC) .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/voos-cancelados-causam-impacto-no-aeroporto-internacional-de-guarulhos\" target=\"_blank\" rel=\"noopener nofollow\">Voos cancelados causam impacto no Aeroporto Internacional de Guarulhos.</a></li></ul>“A mobilidade urbana é uma política que decide quem chega e quem não chega às oportunidades das cidades”, diz Clarisse.</p>\n</blockquote>\n\n<p><strong>A diretora executiva do ITDP Brasil menciona que, em São Paulo, 76% da população vive a mais de 15 minutos de caminhada de uma estação de transporte de média e alta capacidade; na região metropolitana, o índice chega a 81%.</strong></p>\n\n<p>Para além da questão da desigualdade, a especialista destaca que investir em transporte público, mobilidade ativa e planejamento territorial é fundamental também no contexto da emergência climática.</p>\n\n<blockquote>\n<p>“Transporte é um dos principais emissores de gases de efeito estufa, de poluentes locais, que tem [relação com] os problemas de saúde pública e qualidade do ar”, afirma. </p>\n</blockquote>\n\n<p><strong>Um exemplo de iniciativa que pretende aproximar essas diferentes agendas é a Coalizão Territorial de Presidente Altino, idealizada e liderada pelo Instituto Motiva, que começará a ser implementada em 2027 na divisa entre as cidades de São Paulo e Osasco.</strong></p>\n\n<p>Em 2026, o projeto reuniu representantes de empresas, poder público dos dois municípios envolvidos, pesquisadores do Insper e associações de moradores. Foram mapeadas mais de 150 ações de regeneração urbana e desenvolvimento local, divididas em diferentes eixos, como adaptação climática, transformação urbana, mobilidade ativa e inclusão produtiva.</p>\n\n<p><strong>Para a presidente do Instituto Motiva, Renata Ruggiero, o desenvolvimento de um território depende da capacidade de coordenar diferentes atores envolvidos.</strong></p>\n\n<blockquote>\n<p>“A Coalizão Territorial busca justamente estabelecer uma nova centralidade urbana em Presidente Altino em um ambiente de cooperação, com prioridades compartilhadas e compromissos de longo prazo”, explicou.</p>\n</blockquote>\n\n<p>“Buscamos prototipar uma experiência de transformação urbana inspirada no conceito de ‘cidade de 15 minutos’, através do qual os moradores e frequentadores da região terão acesso aos serviços e equipamentos do qual necessitam e desejam em um raio de 15 minutos a pé ou através do transporte público”, acrescentou Renata. </p>\n\n<p><strong>Para isso, estão previstas melhorias nas rotas de acesso à Estação Presidente Altino, incluindo calçadas acessíveis, com iluminação e sinalização, infraestrutura cicloviária e requalificação da passarela. A proposta é que o entorno da estação centralize também oferta de serviços, atividades culturais e espaços de convivência, além de iniciativas de empregabilidade.</strong></p>\n\n<p>O planejamento inclui a implantação de rotas escolares seguras e a integração entre diferentes meios de transporte, como trens, ônibus, bicicletas, fretados e deslocamentos a pé. Um dos desafios históricos identificados na região são as barreiras físicas que dividem o território entre São Paulo e Osasco, com dificuldades de integração entre os meios de transporte.</p>\n\n<p>A região enfrenta ainda a vulnerabilidade a alagamentos. Diante disso, no eixo ambiental do projeto, estão a recuperação da bacia do Córrego Continental, a criação de corredores verdes e parques lineares e soluções de drenagem para reduzir os impactos dos alagamentos. A proposta inclui também a criação de hortas comunitárias e pomares urbanos, apoio a cooperativas de reciclagem e iniciativas para reduzir o descarte irregular de resíduos.</p>\n\n<p><strong>Embora a coalizão esteja essencialmente focada em gerar transformação e benefícios para o território de Presidente Altino e para as pessoas que nele vivem, Renata ressalta que essa experiência também pode servir de aprendizado, gerar dados e subsídios para formulação de políticas públicas.</strong></p>\n\n<blockquote>\n<p>“Essa é a grande ambição: transformar local, mas pensar que esse processo como um todo pode e deve inspirar transformações em escalas maiores”, concluiu Renata.</p>\n</blockquote>\n\n<p><strong>Como primeira etapa de implementação da Coalizão, foi estruturado um projeto-piloto para implantação de uma área de convivência na praça de acesso à Estação Presidente Altino pelo lado de Osasco. O local deve receber ao longo de 2027 ações de cultura, saúde e inclusão produtiva, além de uma estrutura para o público infantil, biblioteca e ambientes de convivência.</strong></p>\n\n<p>Segundo o Instituto Motiva, as demais frentes da Coalizão serão desenvolvidas de forma gradual, conforme a articulação entre os parceiros, a definição de prioridades e a viabilidade de execução dos projetos.</p>",
+   "imagem": "dados/imagens/mobilidade-urbana-e-questao-de-desigualdade-social-diz-especialista.jpg",
+   "autor": "Camila Boehm - Repórter da Agência Brasil",
+   "data_iso": "2026-12-26T12:38:00-03:00",
+   "editoria": "Geral",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mobilidade-urbana-e-questao-de-desigualdade-social-diz-especialista",
+   "tags": [
+    "mobilidade urbana"
+   ]
+  },
+  {
+   "id": "lula-diz-que-anunciara-ministros-restantes-na-virada-do-ano",
+   "titulo": "Lula diz que anunciará ministros restantes na virada do ano",
+   "resumo": "O presidente Luiz Inácio Lula da Silva (PT) afirmou neste sábado (26) que só vai anunciar os ministros restantes do seu quarto mandato na virada do ano, na noite de 31 de dezembro ou em 1º de janeiro. A declaração foi dada durante...",
+   "corpo_html": "O presidente Luiz Inácio Lula da Silva (PT) afirmou neste sábado (26) que só vai anunciar os ministros restantes do seu quarto mandato na virada do ano, na noite de 31 de dezembro ou em 1º de janeiro. A declaração foi dada durante transmissão ao vivo nas redes sociais ao lado do deputado federal André […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/26/lula-diz-que-anunciara-ministros-restantes-na-virada-do-ano/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-26T15:15:14+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/26/lula-diz-que-anunciara-ministros-restantes-na-virada-do-ano/",
+   "tags": [
+    "2026",
+    "2027",
+    "43 anos",
+    "84 anos",
+    "Advocacia-Geral da União",
+    "alexandre padilha"
+   ]
+  },
+  {
+   "id": "shows-do-reveillon-no-recife-comecam-neste-sabado-26-confira-a-programacao",
+   "titulo": "Shows do Réveillon no Recife começam neste sábado (26); confira a programação",
+   "resumo": "Ludmilla, Xand Avião, Nattan, Zé Vaqueiro, Priscila Senna, Neiff e Spok são alguns dos nomes que se apresentam no Pina Fonte",
+   "corpo_html": "Ludmilla, Xand Avião, Nattan, Zé Vaqueiro, Priscila Senna, Neiff e Spok são alguns dos nomes que se apresentam no Pina\n<p><a href=\"https://www.brasildefato.com.br/2026/12/26/shows-do-reveillon-no-recife-comecam-neste-sabado-26-confira-a-programacao/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-26T15:08:52+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/26/shows-do-reveillon-no-recife-comecam-neste-sabado-26-confira-a-programacao/",
+   "tags": [
+    "Cultura",
+    "agenda de shows",
+    "ano novo",
+    "Festival",
+    "pernambuco",
+    "recife"
+   ]
+  },
+  {
+   "id": "lula-lamenta-mortes-de-idosos-em-sc-e-promete-fiscalizar-casas-de-repouso-com-novo-ministe",
+   "titulo": "Lula lamenta mortes de idosos em SC e promete fiscalizar casas de repouso com novo ministério",
+   "resumo": "O presidente Luiz Inácio Lula da Silva (PT) manifestou solidariedade, neste sábado (26), às famílias dos 14 idosos mortos em um incêndio em uma casa de repouso em Porto Belo, no litoral norte de Santa Catarina. Durante transmissão ao vivo...",
+   "corpo_html": "O presidente Luiz Inácio Lula da Silva (PT) manifestou solidariedade, neste sábado (26), às famílias dos 14 idosos mortos em um incêndio em uma casa de repouso em Porto Belo, no litoral norte de Santa Catarina. Durante transmissão ao vivo com o deputado federal André Janones, Lula prometeu ampliar a fiscalização dessas instituições em todo […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/26/lula-lamenta-mortes-de-idosos-em-sc-e-promete-fiscalizar-casas-de-repouso-com-novo-ministerio/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-26T15:02:31+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/26/lula-lamenta-mortes-de-idosos-em-sc-e-promete-fiscalizar-casas-de-repouso-com-novo-ministerio/",
+   "tags": [
+    "Brasil"
+   ]
+  },
+  {
+   "id": "com-temperatura-elevada-rio-entra-no-quarto-dia-com-nivel-de-calor-5",
+   "titulo": "Com temperatura elevada, Rio entra no quarto dia com nível de Calor 5",
+   "resumo": "Desde quarta-feira (23) às 17h35, a cidade do Rio permanece com nível de Calor 5, conforme decisão do Centro de Operações e Resiliência da Prefeitura do Rio (COR.Rio). Este patamar se caracteriza por índices extremos de calor acima de 44...",
+   "corpo_html": "<p><strong>Desde quarta-feira (23) às 17h35, a cidade do Rio permanece com nível de Calor 5, conforme decisão do Centro de Operações e Resiliência da Prefeitura do Rio (COR.Rio). </strong></p>\n\n<p>Este patamar se caracteriza por índices extremos de calor acima de 44 graus Celsius (°C) por, pelo menos, duas horas por dia; além de previsão ou registro de mais de dois dias com índice de calor maior que 40°C, por quatro horas por dia.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-registra-41degc-nesta-quarta-e-aciona-nivel-calor-5-pela-1a-vez\" target=\"_blank\" rel=\"noopener nofollow\">Rio registra 41°C e aciona nível Calor 5 pela 1ª vez.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/acao-manda-restabelecer-fornecimento-de-energia-consumidores-no-rio\" target=\"_blank\" rel=\"noopener nofollow\">Justiça manda restabelecer energia a consumidores no Rio.</a></li></ul>As temperaturas elevadas continuam e provocam estresse térmico.<strong> Segundo o Sistema Alerta Rio, neste sábado (26), a máxima prevista é de 41°C. Os ventos estarão fracos a moderados.</strong></p>\n\n<p>Ontem (25), a cidade atingiu índice de calor máximo de 44,8°C às 13h. De acordo com o COR.Rio, no geral, foram 11 horas de estresse térmico até a medição das 17h, sendo dessas, três acima de 44°C.</p>\n\nOrientações\n\n<p><strong>Diante deste panorama, a Prefeitura do Rio recomenda redobrar a atenção com idosos, crianças e pets, aumentar a ingestão de água e sucos de frutas naturais, sem adição de açúcar, mesmo sem ter sede; consumir alimentos leves, como frutas e saladas; e usar roupas leves e frescas. </strong></p>\n\n<p>As bebidas alcoólicas com elevado teor de açúcar também devem ser evitadas porque podem provocar desidratação.</p>\n\n<p><strong>A população deve procurar locais mais frescos e evitar a exposição direta ao sol, em especial, das 10h às 16h. </strong></p>\n\n<p>Deve também ficar atenta aos canais oficiais da Prefeitura do Rio e do Centro de Operações, que trarão informações atualizadas da previsão do tempo, dos pontos de hidratação e locais de resfriamento.</p>\n\n<p>Os medicamentos de rotina devem ser mantidos. <strong>Quem tem hipertensão, diabetes ou insuficiência cardíaca pode ser mais prejudicado com o calor extremo.</strong></p>\n\n<blockquote>\n<p>“Em caso de mal-estar, tontura ou demais sintomas provocados em decorrência do estresse térmico, procure uma unidade municipal de saúde”, sugeriu a Prefeitura do Rio.</p>\n</blockquote>\n\nShow\n\n<p><strong>Neste sábado, os festejos da <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/rio-espera-receber-11-milhao-de-turistas-nas-proximas-duas-semanas\" target=\"_blank\" rel=\"noopener nofollow\">programação do Rio Réveillon 2027</a> começam com o Encontro de Natal. </strong></p>\n\n<p>A cantora Alcione e os cantores e compositores, Zeca Pagodinho e Jorge Aragão inauguram os shows do Palco Rio, que será o principal no Réveillon, na Praia de Copacabana.</p>\n\n<p>Os sambistas vão apresentar a turnê <em>O Maior Encontro do Samba</em>, que já esteve em outros locais do Brasil. Antes, a abertura será com Pretinho da Serrinha.</p>\n\n<p><strong>Com a perspectiva de grande público, a partir das 17h, horário de início do evento, três pontos de resfriamento estarão funcionando com distribuição gratuita de água potável. </strong></p>\n\n<p>A iniciativa tem o apoio da concessionária Águas do Rio e da Companhia Estadual de Águas e Esgotos do Rio de Janeiro (Cedae).<br>\n </p>\n\n<!-- scald=483853:cheio_8colunas -->\n            \n        \n    <!-- END scald=483853 -->\nBicicletas com água fazem ação de hidratação em Copacabana. <strong>Foto: Luis Alvarenga/Prefeitura do Rio</strong><!--END copyright=483853-->\n\n<p>Dois desses pontos ficarão ao lado de postos médicos montados para o evento, na altura da Praça do Lido e da Rua República do Peru. O terceiro será no canteiro central da Avenida Atlântica, na altura do hotel Copacabana Palace.</p>\n\n<p><strong>A Águas do Rio vai levar dois caminhões-pipa, com capacidade de 10 mil litros cada, e quem quiser abastecer suas garrafas poderá fazer em dois bebedouros, com quatro torneiras cada, instalados em cada um dos postos médicos.</strong></p>\n\n<p>Já a Cedae, vai disponibilizar no terceiro ponto de resfriamento seis bicicletas com capacidade de armazenamento de 400 litros de água cada.</p>\n\n<p>A operação contará com o apoio de um caminhão-pipa de 10 mil litros para o reabastecimento das bicicletas e de um caminhão de gelo.</p>\n\nFalta de energia\n\n<p>Não é só com o calor que moradores do Rio estão sofrendo. A falta de energia, que vem desde antes do Natal, em muitos bairros da capital e em lugares da Região Metropolitana, tem provocado muito desconforto.</p>\n\n<p>Além de não poder ligar ventiladores e aparelhos de ar condicionado, as comidas estragam por causa de geladeiras e <em>freezers</em> que não funcionam.</p>\n\n<p>O consumidor fica também sem o abastecimento de água por causa da falta de energia, que impede o funcionamento das bombas, não podendo realizar tarefas básicas como cozinhar e tomar banho.</p>\n\n<p>As reclamações dos consumidores com a Light, companhia que fornece energia para a maior parte dos bairros da capital, foram parar na Defensoria Pública do Estado do Rio de Janeiro (DPRJ).</p>\n\n<p><strong>Após uma ação civil pública (ACP) ajuizada pelo Núcleo de Defesa dos Direitos Humanos (Nudedh) da DPRJ, a <a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/acao-manda-restabelecer-fornecimento-de-energia-consumidores-no-rio\" target=\"_blank\" rel=\"noopener nofollow\">Justiça determinou que Light restabeleça energia</a> em até 24 horas. </strong></p>\n\n<p><strong>A liminar obtida no plantão judiciário deste Natal prevê multa diária de R$ 500 mil em caso de descumprimento.</strong></p>\n\n<blockquote>\n<p>“A concessionária também deverá informar à população atingida, no mesmo prazo, de forma clara, precisa e acessível, a previsão de restabelecimento do serviço”, informou a Defensoria.</p>\n</blockquote>\n\n<p><strong>Dados da concessionária apresentados pela Defensoria na ação indicam que mais de 44 mil unidades consumidoras chegaram a ficar sem energia elétrica na véspera de Natal. </strong></p>\n\n<p><strong>Na manhã de ontem (25), 22.074 ainda estavam sem o serviço na capital. </strong>“Há registros de interrupções que ultrapassaram quatro dias”, completou a DPRJ.</p>\n\n<p><strong>Para o subcoordenador do Nudedh Lucas Nunes é fundamental compreender que a energia elétrica não é uma mercadoria qualquer, mas um serviço público essencial e indispensável à garantia de direitos humanos fundamentais.</strong></p>\n\n<blockquote>\n<p>“Infelizmente, não é a primeira vez que a população carioca enfrenta esse tipo de situação, e nós não podemos naturalizar que, a cada verão, milhares de pessoas sejam privadas de um serviço público essencial”, concluiu em texto divulgado pela Defensoria.</p>\n</blockquote>",
+   "imagem": "dados/imagens/com-temperatura-elevada-rio-entra-no-quarto-dia-com-nivel-de-calor-5.jpg",
+   "autor": "Cristina Indio do Brasil – Repórter da Agência Brasil",
+   "data_iso": "2026-12-26T11:55:00-03:00",
+   "editoria": "Geral",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/com-temperatura-elevada-rio-entra-no-quarto-dia-com-nivel-de-calor-5",
+   "tags": [
+    "Calor Extremo",
+    "Rio de Janeiro",
+    "Emergência Ambiental",
+    "meteorologia",
+    "Previsão do Tempo"
+   ]
+  },
+  {
+   "id": "casa-de-idosos-em-porto-belo-estava-com-alvara-regular-diz-prefeitura",
+   "titulo": "Casa de idosos em Porto Belo estava com alvará regular, diz prefeitura",
+   "resumo": "A Prefeitura de Porto Belo (SC) e o Corpo de Bombeiros afirmaram, em coletiva de imprensa neste sábado (26), que a Casa de Repouso Lírio do Campo estava com todos os alvarás regulares. O local funcionava há 13 anos e tinha capacidade...",
+   "corpo_html": "<p><strong>A Prefeitura de Porto Belo (SC) e o Corpo de Bombeiros afirmaram, em coletiva de imprensa neste sábado (26), que a Casa de Repouso Lírio do Campo estava com todos os alvarás regulares. </strong></p>\n\n<p>O local funcionava há 13 anos e tinha capacidade autorizada para até 30 pessoas. Catorze idosos morreram no incêndio no local na sexta-feira (25).</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-lar-de-idosos-deixa-14-mortos-em-porto-belo-sc\" target=\"_blank\" rel=\"noopener nofollow\">Incêndio em lar de idosos deixa 14 mortos em Porto Belo (SC) .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/vizinho-de-casa-de-repouso-conta-que-salvou-5-idosos-em-porto-belo\" target=\"_blank\" rel=\"noopener nofollow\">Vizinho de casa de repouso salvou cinco idosos em Porto Belo.</a></li></ul>Segundo o prefeito da cidade, Joel Lucinda, não havia registro de denúncias contra o local, que passou por vistoria conjunta com o Ministério Público em fevereiro e por inspeção da Vigilância Sanitária em setembro deste ano.</p>\n\nInvestigação \n\n<p>De acordo com o comandante do 13º Batalhão de Bombeiros Militar, tenente-coronel Silva Martins, a investigação para apontar a causa e o ponto exato de origem do incêndio será conduzida em conjunto pelos bombeiros e pela Polícia Científica, que já recolheu o chip do circuito interno de câmeras e iniciou a coleta de materiais na madrugada. </p>\n\n<p>O prazo legal para a conclusão do laudo é de 30 dias, mas as equipes trabalham para antecipar o resultado.</p>\n\n<blockquote>\n<p>“Nós adiantamos o início, mas demanda um tempo para coleta de informações, material e análise para chegarmos às conclusões\", ressaltou Silva Martins.</p>\n</blockquote>\n\nVítimas\n\n<p>Devido à gravidade da situação, os corpos foram distribuídos entre unidades da Polícia Científica da região para agilizar os exames de identificação, incluindo análises por arcada dentária.</p>\n\n<blockquote>\n<p>\"A perícia pediu de dois a três dias para liberar os corpos. Nenhum corpo foi liberado ainda\", informou o prefeito Joel Lucinda.</p>\n</blockquote>",
+   "imagem": "dados/imagens/casa-de-idosos-em-porto-belo-estava-com-alvara-regular-diz-prefeitura.jpg",
+   "autor": "Luiz Claudio Ferreira – Repórter da Agência Brasil",
+   "data_iso": "2026-12-26T11:31:00-03:00",
+   "editoria": "Geral",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/casa-de-idosos-em-porto-belo-estava-com-alvara-regular-diz-prefeitura",
+   "tags": [
+    "incêndio",
+    "Lar de Idosos",
+    "Porto Belo",
+    "Santa Catarina"
+   ]
+  },
+  {
    "id": "vizinho-de-casa-de-repouso-conta-que-salvou-5-idosos-em-porto-belo",
-   "titulo": "Vizinho de casa de repouso conta que salvou 5 idosos em Porto Belo",
+   "titulo": "Vizinho de casa de repouso salvou cinco idosos em Porto Belo",
    "resumo": "Um vizinho da Casa de Repouso Lírio do Campo, em Porto Belo (SC), ajudou a salvar pelo menos cinco pessoas, segundo afirmou o comandante do 13º Batalhão de Bombeiros Militar, tenente-coronel Silva Martins, em coletiva de imprensa realizada...",
-   "corpo_html": "<p>Um vizinho da Casa de Repouso Lírio do Campo, em Porto Belo (SC), ajudou a salvar pelo menos cinco pessoas, segundo afirmou o comandante do 13º Batalhão de Bombeiros Militar, tenente-coronel Silva Martins, em coletiva de imprensa realizada na manhã deste sábado (26).</p>\n\n<p>No local, morreram 14 pessoas por causa do incêndio da última sexta-feira (25).</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-lar-de-idosos-deixa-14-mortos-em-porto-belo-sc\" target=\"_blank\" rel=\"noopener nofollow\">Incêndio em lar de idosos deixa 14 mortos em Porto Belo (SC) .</a></li></ul>De acordo com a imprensa local, o nome desse vizinho seria Paulo Tadeu Feldhaus. Segundo o coronel, ele entrou “algumas vezes” e acabou sendo um dos sete feridos que precisaram de hospitalização.</p>\n\n<blockquote>\n<p>\"Cerca de cinco vítimas foram resgatadas por esse vizinho e alguns outros populares que estavam no local\", diz. </p>\n</blockquote>\n\n<p>Segundo o corpo de bombeiros, o vizinho foi encaminhado ao Hospital Ruth Cardoso e passa bem.</p>\n\n<p>Na coletiva, o prefeito Joel Lucinda lamentou as mortes e destacou a mobilização imediata da rede municipal de apoio.</p>\n\n<blockquote>\n<p>\"É uma fatalidade triste para o município de Porto Belo. É uma tristeza para mim como cidadão e como prefeito da cidade. No primeiro momento que eu fiquei sabendo, já acionei toda a equipe do município\", afirmou.</p>\n</blockquote>\n\nResgate\n\n<p>De acordo com o tenente-coronel Martins, o chamado de emergência ocorreu às 19h22 de sexta-feira (25), e as primeiras viaturas chegaram ao local cerca de dez minutos depois. </p>\n\n<p>No entanto, o fogo já havia tomado toda a estrutura de 240 metros quadrados. Embora a casa fosse de alvenaria, o forro de PVC, a estrutura de madeira do telhado e a presença de cilindros de oxigenoterapia teriam acelerado a propagação das chamas.</p>\n\n<blockquote>\n<p>\"Por se tratar dessa estrutura de acolhimento, de cuidado com os idosos, havia também aqueles cilindros de oxigenoterapia. Então o oxigênio, como combustível, acaba acelerando também\", explicou o comandante.</p>\n</blockquote>\n\n<p>Ao todo, 24 pessoas estavam na casa de repouso no momento do incêndio, todas com algum grau de limitação de mobilidade. Das dez vítimas resgatadas com vida (além do vizinho), três foram encaminhadas diretamente aos familiares no local e sete precisaram de atendimento na Unidade de Pronto Atendimento da cidade. </p>\n\n<p>Até a manhã deste sábado, apenas uma paciente seguia na unidade aguardando transporte da Assistência Social para um município vizinho.</p>",
+   "corpo_html": "<p><strong>Um vizinho da Casa de Repouso Lírio do Campo, em Porto Belo (SC), ajudou a salvar pelo menos cinco pessoas, segundo afirmou o comandante do 13º Batalhão de Bombeiros Militar, tenente-coronel Silva Martins, em coletiva de imprensa realizada na manhã deste sábado (26).</strong></p>\n\n<p>No local, morreram 14 pessoas por causa do incêndio da última sexta-feira (25).</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-lar-de-idosos-deixa-14-mortos-em-porto-belo-sc\" target=\"_blank\" rel=\"noopener nofollow\">Incêndio em lar de idosos deixa 14 mortos em Porto Belo (SC) .</a></li></ul>De acordo com a imprensa local, o nome desse vizinho seria Paulo Tadeu Feldhaus. Segundo o coronel, ele entrou “algumas vezes” e acabou sendo um dos sete feridos que precisaram de hospitalização.</p>\n\n<blockquote>\n<p>\"Cerca de cinco vítimas foram resgatadas por esse vizinho e alguns outros populares que estavam no local\", diz. </p>\n</blockquote>\n\n<p>Segundo o corpo de bombeiros, o vizinho foi encaminhado ao Hospital Ruth Cardoso e passa bem.</p>\n\n<p>Na coletiva, o prefeito Joel Lucinda lamentou as mortes e destacou a mobilização imediata da rede municipal de apoio.</p>\n\n<blockquote>\n<p>\"É uma fatalidade triste para o município de Porto Belo. É uma tristeza para mim como cidadão e como prefeito da cidade. No primeiro momento que eu fiquei sabendo, já acionei toda a equipe do município\", afirmou.</p>\n</blockquote>\n\nResgate\n\n<p>De acordo com o tenente-coronel Martins, o chamado de emergência ocorreu às 19h22 de sexta-feira (25), e as primeiras viaturas chegaram ao local cerca de dez minutos depois. </p>\n\n<p>No entanto, o fogo já havia tomado toda a estrutura de 240 metros quadrados. Embora a casa fosse de alvenaria, o forro de PVC, a estrutura de madeira do telhado e a presença de cilindros de oxigenoterapia teriam acelerado a propagação das chamas.</p>\n\n<blockquote>\n<p>\"Por se tratar dessa estrutura de acolhimento, de cuidado com os idosos, havia também aqueles cilindros de oxigenoterapia. Então o oxigênio, como combustível, acaba acelerando também\", explicou o comandante.</p>\n</blockquote>\n\n<p>Ao todo, 24 pessoas estavam na casa de repouso no momento do incêndio, todas com algum grau de limitação de mobilidade. Das dez vítimas resgatadas com vida (além do vizinho), três foram encaminhadas diretamente aos familiares no local e sete precisaram de atendimento na Unidade de Pronto Atendimento da cidade. </p>\n\n<p>Até a manhã deste sábado, apenas uma paciente seguia na unidade aguardando transporte da Assistência Social para um município vizinho.</p>",
    "imagem": "dados/imagens/vizinho-de-casa-de-repouso-conta-que-salvou-5-idosos-em-porto-belo.jpg",
    "autor": "Luiz Claudio Ferreira – Repórter da Agência Brasil",
    "data_iso": "2026-12-26T11:24:00-03:00",
@@ -39,6 +332,26 @@ window.GM_DADOS = {
     "Lar de Idosos",
     "Porto Belo",
     "Santa Catarina"
+   ]
+  },
+  {
+   "id": "arborizacao-ajuda-a-reduzir-calor-extremo-nas-cidades-em-ate-8c",
+   "titulo": "Arborização ajuda a reduzir calor extremo nas cidades em até 8°C",
+   "resumo": "Nesta quarta-feira (24), o Rio de Janeiro entrou, pela primeira vez na história, no nível 5 de calor, o estágio mais elevado do protocolo da prefeitura da capital. Mas o impacto não é igual para todo mundo. Uma análise da organização de...",
+   "corpo_html": "Nesta quarta-feira (24), o Rio de Janeiro entrou, pela primeira vez na história, no nível 5 de calor, o estágio mais elevado do protocolo da prefeitura da capital. Mas o impacto não é igual para todo mundo. Uma análise da organização de pesquisa WRI Brasil, feita em mais de 60 cidades pelo mundo, mostra que […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/26/arborizacao-ajuda-a-reduzir-calor-extremo-nas-cidades-em-ate-8c/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Tatiana Alves",
+   "data_iso": "2026-12-26T14:20:41+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/26/arborizacao-ajuda-a-reduzir-calor-extremo-nas-cidades-em-ate-8c/",
+   "tags": [
+    "Crise Climática",
+    "adaptação climática",
+    "arborização e desigualdade",
+    "arborização urbana",
+    "clima e saúde pública",
+    "clima urbano"
    ]
   },
   {
@@ -132,86 +445,6 @@ window.GM_DADOS = {
     "São Paulo",
     "capital paulista",
     "dia mais quente"
-   ]
-  },
-  {
-   "id": "pequim-promete-apoio-firme-a-havana-e-exige-que-os-eua-ponham-fim-ao-bloqueio-e-as-ameacas",
-   "titulo": "Pequim promete apoio firme a Havana e exige que os EUA ponham fim ao bloqueio e às ameaças militares após sanções a empresa sino-cubana de energia solar",
-   "resumo": "Nesta edição, a China reafirma a autonomia tecnológica e a solidariedade Sul-Sul diante da pressão dos EUA, com contramedidas à lei dos chips, apoio firme a Cuba, o avanço da primeira lei nacional de IA e o primeiro ano do Porto de Livre...",
-   "corpo_html": "Nesta edição, a China reafirma a autonomia tecnológica e a solidariedade Sul-Sul diante da pressão dos EUA, com contramedidas à lei dos chips, apoio firme a Cuba, o avanço da primeira lei nacional de IA e o primeiro ano do Porto de Livre Comércio de Hainan. Geopolítica China adverte sobre contramedidas contra os controles de […]\n<p><a href=\"https://www.brasildefato.com.br/colunista/noticias-da-china/2026/12/26/pequim-promete-apoio-firme-a-havana-e-exige-que-os-eua-ponham-fim-ao-bloqueio-e-as-ameacas-militares-apos-sancoes-a-empresa-sino-cubana-de-energia-solar/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Notícias da China",
-   "data_iso": "2026-12-26T12:00:00+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/colunista/noticias-da-china/2026/12/26/pequim-promete-apoio-firme-a-havana-e-exige-que-os-eua-ponham-fim-ao-bloqueio-e-as-ameacas-militares-apos-sancoes-a-empresa-sino-cubana-de-energia-solar/",
-   "tags": [
-    "abertura comercial",
-    "aço verde",
-    "aeroportos",
-    "áfrica",
-    "américa latina",
-    "Ansteel"
-   ]
-  },
-  {
-   "id": "vice-presidente-da-duma-propoe-que-banco-central-russo-adote-meta-de-crescimento-como-na-c",
-   "titulo": "Vice-presidente da Duma propõe que Banco Central russo adote meta de crescimento, como na China | N.5",
-   "resumo": "Com a inflação puxada pelo combustível e as empresas sem encomendas, a Duma abriu o debate sobre o papel do Banco Central, que não promete cortar os juros em 2027. A Europa corre para comprar o gás russo que proíbe em janeiro, Putin manda...",
-   "corpo_html": "Com a inflação puxada pelo combustível e as empresas sem encomendas, a Duma abriu o debate sobre o papel do Banco Central, que não promete cortar os juros em 2027. A Europa corre para comprar o gás russo que proíbe em janeiro, Putin manda restaurar mil monumentos e a trégua de Natal começa depois de […]\n<p><a href=\"https://www.brasildefato.com.br/colunista/leituras-moscovitas/2026/12/26/vice-presidente-da-duma-propoe-que-banco-central-russo-adote-meta-de-crescimento-como-na-china-n5/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Leituras Moscovitas",
-   "data_iso": "2026-12-26T12:00:00+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/colunista/leituras-moscovitas/2026/12/26/vice-presidente-da-duma-propoe-que-banco-central-russo-adote-meta-de-crescimento-como-na-china-n5/",
-   "tags": [
-    "Aleksandr Babakov",
-    "Banco Central da Rússia",
-    "brasil e rússia",
-    "capacidade produtiva",
-    "Comunidade de Estados Independentes",
-    "concorrência internacional"
-   ]
-  },
-  {
-   "id": "a-resiliencia-precisa-deixar-de-ser-uma-operacao-emergencial-e-tornar-se-uma-cultura-de-oc",
-   "titulo": "‘A resiliência precisa deixar de ser uma operação emergencial e tornar-se uma cultura de ocupação territorial’, defende Rualdo Menegat",
-   "resumo": "Geólogo Rualdo Menegat alerta para os riscos de um Super El Niño e defende políticas permanentes de prevenção e gestão de riscos Fonte",
-   "corpo_html": "Geólogo Rualdo Menegat alerta para os riscos de um Super El Niño e defende políticas permanentes de prevenção e gestão de riscos\n<p><a href=\"https://www.brasildefato.com.br/2026/12/26/a-resiliencia-precisa-deixar-de-ser-uma-operacao-emergencial-e-tornar-se-uma-cultura-de-ocupacao-territorial-defende-rualdo-menegat/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Clara Aguiar",
-   "data_iso": "2026-12-26T11:40:00+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/26/a-resiliencia-precisa-deixar-de-ser-uma-operacao-emergencial-e-tornar-se-uma-cultura-de-ocupacao-territorial-defende-rualdo-menegat/",
-   "tags": [
-    "Crise Climática",
-    "aquecimento global",
-    "Bacias hidrográficas",
-    "chuvas extremas",
-    "clima",
-    "clima extremo"
-   ]
-  },
-  {
-   "id": "retrospectiva-da-venezuela-em-2026-um-pais-em-guerra-e-uma-estrategia-de-resistencia-arris",
-   "titulo": "Retrospectiva da Venezuela em 2026: um país em guerra e uma estratégia de resistência arriscada",
-   "resumo": "Ano foi marcado pela agressão imperialista, por um duplo terremoto e pelo avanço no diálogo nacional Fonte",
-   "corpo_html": "Ano foi marcado pela agressão imperialista, por um duplo terremoto e pelo avanço no diálogo nacional \n\n<p><a href=\"https://www.brasildefato.com.br/2026/12/26/retrospectiva-da-venezuela-em-2026-um-pais-em-guerra-e-uma-estrategia-de-resistencia-arriscada/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Leonardo Fernandes",
-   "data_iso": "2026-12-26T10:00:00+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/26/retrospectiva-da-venezuela-em-2026-um-pais-em-guerra-e-uma-estrategia-de-resistencia-arriscada/",
-   "tags": [
-    "Internacional",
-    "#Venezuela",
-    "2026",
-    "acordos petroleiros",
-    "alba movimentos",
-    "ataques militares"
    ]
   },
   {
@@ -337,26 +570,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "datafolha-32-dos-brasileiros-tem-avaliacao-negativa-do-congresso-46-esperam-que-proxima-le",
-   "titulo": "Datafolha: 32% dos brasileiros tem avaliação negativa do Congresso; 46% esperam que próxima legislatura seja melhor",
-   "resumo": "O desempenho do Congresso Nacional, composto por deputados federais e senadores, é considerado ruim ou péssimo por 32% dos brasileiros, segundo pesquisa Datafolha divulgada nesta sexta-feira (25). Para outros 20%, a avaliação é positiva e...",
-   "corpo_html": "O desempenho do Congresso Nacional, composto por deputados federais e senadores, é considerado ruim ou péssimo por 32% dos brasileiros, segundo pesquisa Datafolha divulgada nesta sexta-feira (25). Para outros 20%, a avaliação é positiva e 43% consideram a atuação regular. Dentre os entrevistados que declararam ter votado em Luiz Inácio Lula da Silva (PT) nas […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/25/datafolha-32-dos-brasileiros-tem-avaliacao-negativa-do-congresso-46-esperam-que-proxima-legislatura-seja-melhor/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-25T16:25:19+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/25/datafolha-32-dos-brasileiros-tem-avaliacao-negativa-do-congresso-46-esperam-que-proxima-legislatura-seja-melhor/",
-   "tags": [
-    "2018",
-    "2022",
-    "2027",
-    "amostra de pesquisa",
-    "Avaliação do Congresso",
-    "avaliação dos eleitores"
-   ]
-  },
-  {
    "id": "nigeria-tumulto-mata-19-apos-boato-sobre-distribuicao-de-comida",
    "titulo": "Nigéria: tumulto mata 19 após boato sobre distribuição de comida",
    "resumo": "Pelo menos 19 pessoas morreram e 12 ficaram feridas durante um tumulto na cidade de Calabar, no sul da Nigéria, nesta sexta-feira (25), quando uma multidão se reuniu após a divulgação de informações falsas sobre uma distribuição de arroz...",
@@ -391,26 +604,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "alerta-onda-de-calor-deve-impactar-106-milhoes-de-brasileiros-neste-final-de-semana",
-   "titulo": "Alerta: onda de calor deve impactar 106 milhões de brasileiros neste final de semana",
-   "resumo": "A onda de calor que atinge o Brasil nesta semana de Natal deve permanecer intensa nesta sexta-feira (25), sábado (26) e domingo (27), atingindo cerca de 106 milhões de pessoas em mais de 2 mil municípios. Nove capitais brasileiras estão em...",
-   "corpo_html": "A onda de calor que atinge o Brasil nesta semana de Natal deve permanecer intensa nesta sexta-feira (25), sábado (26) e domingo (27), atingindo cerca de 106 milhões de pessoas em mais de 2 mil municípios. Nove capitais brasileiras estão em alerta vermelho por calor extremo. De acordo com o Instituto Nacional de Meteorologia (Inmet), […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/25/alerta-onda-de-calor-deve-impactar-106-milhoes-de-brasileiros-neste-final-de-semana/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-25T15:16:33+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/25/alerta-onda-de-calor-deve-impactar-106-milhoes-de-brasileiros-neste-final-de-semana/",
-   "tags": [
-    "Crise Climática",
-    "34°C",
-    "35°C",
-    "36°C",
-    "37°C",
-    "38°C"
-   ]
-  },
-  {
    "id": "gdf-cria-estatal-para-administrar-reestruturacao-do-brb",
    "titulo": "GDF cria estatal para administrar reestruturação do BRB",
    "resumo": "A governadora do Distrito Federal, Celina Leão, sancionou lei que cria empresa responsável por reestruturar o Banco de Brasília (BRB). O banco estatal vive uma grave crise causada por operações fraudulentas do Banco Master, descobertas...",
@@ -426,26 +619,6 @@ window.GM_DADOS = {
     "Banco Master",
     "Celina Leão",
     "Operação Compliance Zero"
-   ]
-  },
-  {
-   "id": "natal-maduro-exalta-venezuelanos-a-celebrar-aquele-que-trouxe-a-luz-para-vencer-as-trevas",
-   "titulo": "Natal: Maduro exalta venezuelanos a celebrar aquele que ‘trouxe a luz para vencer as trevas’",
-   "resumo": "O presidente da Venezuela, Nicolás Maduro, sequestrado em 3 de janeiro deste ano por militares dos Estados Unidos, enviou uma mensagem de Natal na qual convidou a população a abraçar esta data como um tempo de renascimento espiritual, em...",
-   "corpo_html": "O presidente da Venezuela, Nicolás Maduro, sequestrado em 3 de janeiro deste ano por militares dos Estados Unidos, enviou uma mensagem de Natal na qual convidou a população a abraçar esta data como um tempo de renascimento espiritual, em homenagem àquele que, segundo ele, “trouxe a luz para vencer as trevas”. Maduro convocou o povo […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/25/natal-maduro-exalta-venezuelanos-a-celebrar-aquele-que-trouxe-a-luz-para-vencer-as-trevas/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-25T14:41:04+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/25/natal-maduro-exalta-venezuelanos-a-celebrar-aquele-que-trouxe-a-luz-para-vencer-as-trevas/",
-   "tags": [
-    "Internacional",
-    "celebração da dignidade",
-    "celebração da esperança",
-    "celebração da fé",
-    "celebração da felicidade",
-    "celebração da liberdade"
    ]
   },
   {
@@ -466,46 +639,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "projeto-ajuda-familias-a-recuperar-bens-e-retomar-o-trabalho-apos-enchentes-no-rs",
-   "titulo": "Projeto ajuda famílias a recuperar bens e retomar o trabalho após enchentes no RS",
-   "resumo": "Projeto executado pela Fundação Luterana de Diaconia e financiado pelo Fundo Socioambiental da Caixa entregou móveis e utensílios a 127 famílias indígenas e equipamentos para empreendimentos de economia solidária e pesca artesanal Fonte",
-   "corpo_html": "Projeto executado pela Fundação Luterana de Diaconia e financiado pelo Fundo Socioambiental da Caixa entregou móveis e utensílios a 127 famílias indígenas e equipamentos para empreendimentos de economia solidária e pesca artesanal\n\n<p><a href=\"https://www.brasildefato.com.br/2026/12/25/projeto-ajuda-familias-a-recuperar-bens-e-retomar-o-trabalho-apos-enchentes-no-rs/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-25T14:00:00+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/25/projeto-ajuda-familias-a-recuperar-bens-e-retomar-o-trabalho-apos-enchentes-no-rs/",
-   "tags": [
-    "Crise Climática",
-    "apoio a famílias afetadas",
-    "apoio a grupos vulneráveis",
-    "apoio a mulheres empreendedoras",
-    "comunidades indígenas",
-    "economia solidária"
-   ]
-  },
-  {
-   "id": "apesar-de-acusacoes-mutuas-de-violacoes-russia-diz-que-cessar-fogo-de-natal-esta-funcionan",
-   "titulo": "Apesar de acusações mútuas de violações, Rússia diz que cessar-fogo de Natal ‘está funcionando’",
-   "resumo": "A Rússia e a Ucrânia trocaram acusações de violações do cessar-fogo de Natal nesta sexta-feira (25). Enquanto Moscou afirma que suas forças estão respeitando a trégua e acusa Kiev de realizar mais de 3.200 ações militares nas últimas 24...",
-   "corpo_html": "A Rússia e a Ucrânia trocaram acusações de violações do cessar-fogo de Natal nesta sexta-feira (25). Enquanto Moscou afirma que suas forças estão respeitando a trégua e acusa Kiev de realizar mais de 3.200 ações militares nas últimas 24 horas, o Estado-Maior ucraniano aponta que as tropas russas mantiveram operações de combate, usando mais de […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/25/apesar-de-acusacoes-mutuas-de-violacoes-russia-diz-que-cessar-fogo-de-natal-esta-funcionando/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Serguei Monin",
-   "data_iso": "2026-12-25T13:24:13+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/25/apesar-de-acusacoes-mutuas-de-violacoes-russia-diz-que-cessar-fogo-de-natal-esta-funcionando/",
-   "tags": [
-    "Internacional",
-    "acordos de cessar-fogo",
-    "acusações mútuas",
-    "ataques com drones",
-    "ataques com munições",
-    "ataques contra posições ucranianas."
-   ]
-  },
-  {
    "id": "saiba-regras-para-trocar-e-devolver-compras-de-natal-em-lojas",
    "titulo": "Saiba regras para trocar e devolver compras de Natal em lojas",
    "resumo": "O dia 26 de dezembro é marcado pelo retorno de muitos consumidores às lojas para a troca dos presentes de Natal. Para evitar transtornos e surpresas, é necessário estar atento às regras do Código de Defesa do Consumidor (CDC), que variam...",
@@ -521,26 +654,6 @@ window.GM_DADOS = {
     "Compras de Natal",
     "Direito do Consumidor",
     "Código de Defesa do Consumidor"
-   ]
-  },
-  {
-   "id": "lula-afirma-que-enquanto-for-presidente-nenhum-trabalhador-perdera-um-unico-direito",
-   "titulo": "Lula afirma que, enquanto for presidente, ‘nenhum trabalhador perderá um único direito’",
-   "resumo": "“Enquanto eu for presidente, nenhum trabalhador, na ativa ou aposentado, perderá um único direito que seja. Eu sei o quanto custou cada direito conquistado, e eu sei o que significa viver sem esses direitos”, assim o presidente da...",
-   "corpo_html": "“Enquanto eu for presidente, nenhum trabalhador, na ativa ou aposentado, perderá um único direito que seja. Eu sei o quanto custou cada direito conquistado, e eu sei o que significa viver sem esses direitos”, assim o presidente da República, Luiz Inácio Lula da Silva (PT) reafirmou seus compromissos com a população trabalhadora, em pronunciamento transmitido […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/25/lula-afirma-que-enquanto-for-presidente-nenhum-trabalhador-perdera-um-unico-direito/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-25T13:04:24+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/25/lula-afirma-que-enquanto-for-presidente-nenhum-trabalhador-perdera-um-unico-direito/",
-   "tags": [
-    "aposentados",
-    "bet",
-    "brasil",
-    "Brasil 2026",
-    "Brasil futuro.",
-    "crime organizado"
    ]
   },
   {
@@ -853,24 +966,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "prf-intensifica-fiscalizacao-nas-rodovias-que-cortam-o-rio",
-   "titulo": "PRF intensifica fiscalização nas rodovias que cortam o Rio",
-   "resumo": "A fiscalização nas rodovias federais que cortam o estado do Rio de Janeiro durante o feriado de Natal é intensificada pela Polícia Rodoviária Federal (PRF). A Operação Natal, que começou nesta quinta-feira (24), vai atér domingo (27),...",
-   "corpo_html": "<p>A fiscalização nas rodovias federais que cortam o estado do Rio de Janeiro durante o feriado de Natal é intensificada pela Polícia Rodoviária Federal (PRF). A Operação Natal, que começou nesta quinta-feira (24), vai atér domingo (27), período em que a expectativa é de aumento no fluxo de veículos em razão das viagens e confraternizações de fim de ano.</p>\n\n<p><strong>Entre as as prioridades da fiscalização está o uso obrigatório do cinto de segurança por todos os ocupantes dos veículos, inclusive no banco traseiro</strong>. Também haverá atenção especial ao transporte de crianças, verificando a utilização correta dos dispositivos de retenção, como bebê-conforto, cadeirinha e assento de elevação, conforme a idade, o peso e a altura.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/operacao-rodovida-da-prf-comeca-nesta-sexta-e-vai-ate-14-de-fevereiro\" target=\"_blank\" rel=\"noopener nofollow\">Operação Rodovida da PRF começa nesta sexta e vai até 14 de fevereiro.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ministerio-da-seguranca-publica-fica-com-pf-e-prf-abin-vai-para-o-mj\" target=\"_blank\" rel=\"noopener nofollow\">Ministério da Segurança Pública fica com PF e PRF; Abin vai para o MJ.</a></li></ul><strong>Além dessas infrações, os policiais rodoviários federais vão fiscalizar comportamentos que representam riscos à segurança viária, como excesso de velocidade, ultrapassagens proibidas, embriaguez ao volante e uso do celular durante a condução.</strong></p>\n\n<p>A operação integra as ações da Operação Rodovida, iniciativa nacional da PRF voltada à prevenção de acidentes e à redução de mortes no trânsito durante os períodos de maior movimentação nas rodovias.</p>\n\n<p><strong>Em caso de emergência nas rodovias federais, a PRF pode ser acionada pelo telefone 191.</strong></p>",
-   "imagem": "dados/imagens/prf-intensifica-fiscalizacao-nas-rodovias-que-cortam-o-rio.jpg",
-   "autor": "Douglas Corrêa - Repórter da Agência Brasil",
-   "data_iso": "2026-12-24T11:43:00-03:00",
-   "editoria": "Geral",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/prf-intensifica-fiscalizacao-nas-rodovias-que-cortam-o-rio",
-   "tags": [
-    "PRF",
-    "Operação Natal",
-    "Rio de Janeiro",
-    "Fiscalização"
-   ]
-  },
-  {
    "id": "calor-deve-predominar-na-maior-parte-do-pais",
    "titulo": "Onda de calor predomina em grande parte do país neste Natal",
    "resumo": "Altas temperaturas devem predominar em grande parte do país, especialmente nas regiões Centro-Oeste, Sudeste, Sul e interior do Nordeste. Nesses locais, o Instituto Nacional de Meteorologia (Inmet) anunciou aviso de grande perigo por conta...",
@@ -888,24 +983,6 @@ window.GM_DADOS = {
     "Sul",
     "calor",
     "Emergência Ambiental"
-   ]
-  },
-  {
-   "id": "bombeiros-encontram-terceiro-corpo-em-desabamento-na-grande-sp",
-   "titulo": "Bombeiros encontram terceiro corpo em desabamento na Grande SP",
-   "resumo": "O Corpo de Bombeiros encontrou, na madrugada desta quinta-feira (24), o corpo da terceira pessoa que perdeu a vida do desabamento ocorrido em Franco da Rocha, na Grande São Paulo. A vítima é um homem adulto. Os corpos de duas mulheres já...",
-   "corpo_html": "<p>O Corpo de Bombeiros encontrou, na madrugada desta quinta-feira (24), o corpo da terceira pessoa que perdeu a vida do desabamento ocorrido em Franco da Rocha, na Grande São Paulo. <strong>A vítima é um homem adulto.</strong> Os corpos de duas mulheres já tinham sido resgatados na própria quarta-feira (23), dia do incidente. </p>\n\n<p>As <strong>vítimas são parte de uma mesma família, que morava em uma casa de três andares. Uma adolescente de 17 anos foi resgatada com vida. Os mortos seriam o pai, a mãe e a avó da jovem.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/sobe-para-dois-numero-de-mortos-em-desabamento-na-grande-sp\" target=\"_blank\" rel=\"noopener nofollow\">Sobe para dois número de mortos em desabamento na Grande SP.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/pai-e-dois-filhos-morrem-em-desabamento-de-casa-em-sao-paulo\" target=\"_blank\" rel=\"noopener nofollow\">Pai e dois filhos morrem em desabamento de casa em São Paulo.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/predio-em-chamas-esta-sob-risco-de-desabamento-proximo-25-de-marco\" target=\"_blank\" rel=\"noopener nofollow\">Prédio em chamas está sob risco de desabamento próximo à 25 de Março.</a></li></ul>Pelo menos quatro imóveis que ficam na parte de cima do talude que deslizou e derrubou o imóvel foram preventivamente interditados pela Defesa Civil.</p>",
-   "imagem": "dados/imagens/bombeiros-encontram-terceiro-corpo-em-desabamento-na-grande-sp.jpg",
-   "autor": "Vitor Abdala - Repórter da Agência Brasil",
-   "data_iso": "2026-12-24T10:41:00-03:00",
-   "editoria": "Geral",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/bombeiros-encontram-terceiro-corpo-em-desabamento-na-grande-sp",
-   "tags": [
-    "Grande São Paulo",
-    "Desabamento",
-    "Franco da Rocha",
-    "Corpo de Bombeiros"
    ]
   },
   {
@@ -1382,24 +1459,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "suspeito-de-planejar-ataques-em-brasilia-e-preso-com-fuzil-e-explosivo",
-   "titulo": "Suspeito de planejar ataques em Brasília é preso com fuzil e explosivo",
-   "resumo": "Um integrante do grupo investigado por planejar ataques violentos contra autoridades e prédios públicos em Brasília (DF) foi detido em flagrante, em Diadema, na Grande São Paulo, nesta quarta-feira (23). Segundo a Polícia Civil do Distrito...",
-   "corpo_html": "<p><strong>Um integrante do grupo investigado por planejar ataques violentos contra autoridades e prédios públicos em Brasília (DF) foi detido em flagrante, em Diadema, na Grande São Paulo, nesta quarta-feira (23).</strong></p>\n\n<p>Segundo a Polícia Civil do Distrito Federal (PCDF), com o homem - cujo nome não foi divulgado - foram encontrados um fuzil e artefatos explosivos que poderiam ser empregados em eventual atentado político no dia da posse presidencial.</p>\n\n<blockquote>\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/operacao-busca-15-suspeitos-de-planejar-ataques-em-brasilia\" target=\"_blank\" rel=\"noopener nofollow\">Operação busca 15 suspeitos de planejar ataques em Brasília.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/planalto-afirma-que-seguranca-para-a-posse-de-lula-esta-garantida\" target=\"_blank\" rel=\"noopener nofollow\">Planalto afirma que segurança para a posse de Lula está garantida.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-rodoviaria-federal-inicia-operacao-natal-nesta-quinta-feira\" target=\"_blank\" rel=\"noopener nofollow\">Polícia Rodoviária Federal inicia Operação Natal nesta quinta-feira.</a></li></ul>“Eram explosivos com potencial danoso gigantesco”, afirmou o coordenador de Inteligência da Polícia Civil, Maurílio Coelho.</p>\n</blockquote>\n\n<p>De acordo com o delegado, o material recolhido ainda vai ser periciado, mas análise preliminar já indicou que um dos artefatos apreendidos, montado com pregos e parafusos, podia causar estragos e ferir pessoas em um raio de ao menos 5 metros.</p>\n\n<p><strong>Os grupos de troca de mensagens se organizavam de forma sofisticada, com intenção de cometer atos extremistas no Distrito Federal. O homem detido se apresentava como instrutor de tiro, embora não seja cadastrado na Polícia Federal (PF), informou o delegado.</strong></p>\n\n<p>A Justiça Federal autorizou buscas e apreensões em endereços ligados a mais14 indivíduos, apontados como lideranças de grupos investigados na <strong>Operação Ante Impetum</strong>. Um dos alvos da primeira fase da operação foi expulso da corporação policial ainda no curso de formação.</p>\n\n<p>“Neste momento, não queremos falar muito sobre o ex-policial, por conta de um aspecto que vai ser muito importante para o futuro das investigações”, disse o delegado. Com as provas recolhidas hoje, a polícia vai aprofundar a apuração sobre os grupos que reuniam “centenas de pessoas\", incluindo um <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-10/homem-e-preso-ao-tentar-inavadir-sede-do-stf-em-brasilia\" target=\"_blank\" rel=\"noopener nofollow\">homem detido em outubro deste ano</a> ao tentar pular a grade do Supremo Tribunal Federal (STF).</p>\n\n<p>“Não dá para todos serem alvo da investigação inicial, porque alguns são espectadores. Há organizadores nos grupos de mensagem, administradores e os que compartilham dados concretos ali”, explicou Coelho.</p>\n\n<p><strong>As diligências foram cumpridas em oito estados: SP, GO, MG, PR, PE, MT, RJ e SC. Embora nenhum dos investigados seja morador do Distrito Federal - onde não foram cumpridos mandados judiciais - a coordenação coube à PCDF, porque eles planejavam atentados na capital federal.</strong></p>\n\n<p>A operação contou com o apoio das policias civis dos estados, além da Polícia Federal, da Agência Brasileira de Inteligência (Abin) e do Ministério da Justiça e Segurança Pública.</p>\n\n<p><strong>Os agentes apreenderam, em Abreu e Lima (PE), uma arma de fogo de fabricação caseira, calibre 22. Com o investigado também foi encontrado material que serviria para a fabricação de armas artesanais</strong>.</p>\n\n<p><strong>Até a publicação desta reportagem, as autoridades avaliavam se decretavam a prisão em flagrante do homem, o que depende da perícia sobre o potencial lesivo da arma.</strong></p>\n\n<p>Em outro estado, por determinação judicial, a polícia apreende armas com registro regular de colecionador, atirador desportivo e caçador (CAC). Celulares e outros dispositivos eletrônicos  recolhidos vão passar por extração de dados para o aprofundamento do inquérito.</p>\n\nPosse presidencial\n\n<p><strong>Embora a operação ocorra a poucos dias da posse presidencial, marcada para 5 de janeiro de 2027, a polícia informa que até o momento não há elementos concretos que confirmem o planejamento de ataque específico na data da cerimônia de posse do presidente eleito.</strong></p>\n\n<p>“Nos elementos que subsidiaram a operação não há indicação clara de que os atos estavam sendo preparados para a data da posse presidencial”, afirmou o diretor do Departamento de Inteligência, Tecnologia e Gestão da Informação da PCDF, Kleber Júnior.</p>\n\n<p><strong>Inicialmente, os investigados vão responder por associação criminosa, porte de explosivo (no caso do preso em São Paulo) e, em alguns casos, por racismo. O processo tramita na Justiça Federal, após o Tribunal de Justiça do Distrito Federal declinar da competência.</strong></p>",
-   "imagem": "dados/imagens/suspeito-de-planejar-ataques-em-brasilia-e-preso-com-fuzil-e-explosivo.jpg",
-   "autor": "Alex Rodrigues - Repórter da Agência Brasil",
-   "data_iso": "2026-12-23T15:10:00-03:00",
-   "editoria": "Geral",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/suspeito-de-planejar-ataques-em-brasilia-e-preso-com-fuzil-e-explosivo",
-   "tags": [
-    "Operação Ante Impetum",
-    "PCDF",
-    "Distrito Federal",
-    "ataques em Brasília"
-   ]
-  },
-  {
    "id": "funai-vai-usar-tecnologia-para-comprovar-presenca-ancestral-indigena",
    "titulo": "Funai vai usar tecnologia para comprovar presença ancestral indígena",
    "resumo": "Um acordo de cooperação técnica entre a Fundação Nacional dos Povos Indígenas (Funai) e o Museu da Amazônia (Musa), firmado nesta quarta-feira (23), vai reforçar o processo de demarcação e proteção de terras indígenas com o uso de uma...",
@@ -1434,25 +1493,6 @@ window.GM_DADOS = {
     "posse do Presidente Lula",
     "Suspeitos",
     "Ataques"
-   ]
-  },
-  {
-   "id": "sobe-para-dois-numero-de-mortos-em-desabamento-na-grande-sp",
-   "titulo": "Sobe para dois número de mortos em desabamento na Grande SP",
-   "resumo": "O Corpo de Bombeiros encontrou o corpo de uma segunda vítima do desabamento de uma casa de três andares, ocorrido na madrugada desta quarta-feira (23) em Franco da Rocha, na Grande São Paulo. De acordo com os bombeiros, as vítimas são duas...",
-   "corpo_html": "<p>O Corpo de Bombeiros encontrou o corpo de uma segunda vítima do desabamento de uma casa de três andares, ocorrido na madrugada desta quarta-feira (23) em Franco da Rocha, na Grande São Paulo. De acordo com os bombeiros, as vítimas são duas mulheres.</p>\n\n<p><strong>Elas seriam a mãe e a avó da adolescente de 17 anos que foi resgatada, com vida, mais cedo.</strong> Com a ajuda de cães farejadores, os bombeiros prosseguem com as buscas pelo pai da jovem, que ainda estaria sob os escombros.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/casa-de-tres-andares-desaba-na-grande-sao-paulo\" target=\"_blank\" rel=\"noopener nofollow\">Casa de três andares desaba na Grande São Paulo.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/bombeiros-confirmam-morte-em-imovel-que-desabou-na-grande-sp\" target=\"_blank\" rel=\"noopener nofollow\">Bombeiros confirmam morte em imóvel que desabou na Grande SP.</a></li></ul><strong>A Defesa Civil interditou preventivamente quatro imóveis que ficam na parte superior do talude que deslizou e provocou o desabamento.</strong> As famílias foram encaminhadas para as casas de parentes.</p>\n\n<p>Segundo a Defesa Civil, as chuvas podem ter sido o motivo do desabamento.</p>",
-   "imagem": "dados/imagens/sobe-para-dois-numero-de-mortos-em-desabamento-na-grande-sp.jpg",
-   "autor": "Vitor Abdala - Repórter da Agência Brasil",
-   "data_iso": "2026-12-23T12:49:00-03:00",
-   "editoria": "Geral",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/sobe-para-dois-numero-de-mortos-em-desabamento-na-grande-sp",
-   "tags": [
-    "casa",
-    "desabamento",
-    "São Paulo",
-    "mortos",
-    "resgate"
    ]
   },
   {
@@ -1751,25 +1791,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "ministro-defende-frente-ampla-com-lealdade-lula-no-congresso",
-   "titulo": "Ministro defende frente ampla com lealdade a Lula no Congresso",
-   "resumo": "O ministro das Relações Institucionais, José Guimarães, defendeu nesta terça-feira (22) a manutenção de um governo de frente ampla no próximo mandato do presidente Luiz Inácio Lula da Silva. Ele afirmou que os partidos que irão integrar a...",
-   "corpo_html": "<p><strong>O ministro das Relações Institucionais, José Guimarães, defendeu nesta terça-feira (22) a manutenção de um governo de frente ampla no próximo mandato do presidente Luiz Inácio Lula da Silva.</strong> Ele afirmou que os partidos que irão integrar a nova gestão precisam demonstrar lealdade e fidelidade ao governo nas votações do Congresso Nacional, e que a falta desse compromisso foi \"falha do terceiro mandato\".</p>\n\n<blockquote>\n<p>\"Defendo o governo de frente ampla desde que se exercite lealdade e fidelidade. Quem está no governo é para votar com o governo. Foi falho o terceiro governo, eu espero que agora, no quarto governo, a gente corrija isso\", afirmou, durante coletiva de despedida do ministério.</p>\n</blockquote>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/recesso-parlamentar-comeca-nesta-quarta-feira\" target=\"_blank\" rel=\"noopener nofollow\">Recesso parlamentar começa nesta quarta-feira.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/movimentacoes-no-senado-antecipam-disputa-pelo-comando-da-casa-em-2027\" target=\"_blank\" rel=\"noopener nofollow\">Movimentações no Senado antecipam disputa pelo comando da Casa em 2027.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/moraes-reduz-pena-de-mais-50-condenados-por-tentativa-de-golpe\" target=\"_blank\" rel=\"noopener nofollow\">Moraes reduz pena de mais 50 condenados por tentativa de golpe .</a></li></ul>\"Quem for para o governo é para ser 100% governo. Não é ser governo à noite e no outro dia estar votando contra o governo no Congresso Nacional\", enfatizou.</p>\n\n<p><strong>De acordo com Guimarães, o resultado eleitoral e a mobilização observada durante a campanha produziram novas lideranças e atores políticos que deverão ser considerados por Lula na formação e na condução do próximo governo.</strong></p>\n\nComposição\n\n<p><strong>Embora já tenha anunciado alguns <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros\" target=\"_blank\" rel=\"noopener nofollow\">nomes para o próximo mandato</a>, o presidente Lula ainda negocia a composição de seu próximo governo.</strong> Segundo reportagens publicadas pela imprensa, a montagem da nova Esplanada prevê a ampliação do espaço de partidos de centro e centro-direita, incluindo legendas que apoiaram candidaturas adversárias na última eleição, em uma tentativa de fortalecer a base governista no Congresso Nacional.</p>\n\n<p>A estratégia busca garantir maior sustentação parlamentar em um cenário considerado mais desafiador a partir de 2027, especialmente no Senado, que terá uma composição mais inclinada à direita e <a href=\"http://[https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/movimentacoes-no-senado-antecipam-disputa-pelo-comando-da-casa-em-2027\" target=\"_blank\" rel=\"noopener nofollow\">maior presença da oposição</a> bolsonarista.</p>\n\nDespedida\n\n<p>De saída do governo após cerca de sete meses à frente da Secretaria de Relações Institucionais (SRI), o ministro informou que, nos próximos meses, vai se dedicar ao tratamento de uma anemia \"forte\" e, a partir do ano que vem, deve assumir o cargo de secretário de Proteção Social do Ceará, a convite do governador reeleito Elmano de Freitas (PT). Ele também pretende retomar o cargo de vice-presidente nacional do PT e atuar no fortalecimento da legenda pelos próximos anos.</p>\n\n<p><strong>Guimarães explicou sua decisão de não disputar as eleições este ano no Ceará, abrindo mão de provável novo mandato para ajudar na reeleição de Lula.</strong> \"Todos vocês sabem que eu podia ser senador do Ceará, deputado federal dos mais votados, como sempre fui nas últimas quatro eleições, mas resolvi assumir uma causa, a causa da reeleição do presidente Lula e ajudar o seu governo nessa reta final\", disse.</p>\n\n<p>Questionado sobre ter se sentido preterido para o governo Lula 4, Guimarães negou qualquer ressentimento. \"Não me sinto abandonado, porque quem realizou o trabalho que eu realizei não pode se sentir abandonado.\"</p>\n\nBalanço da governabilidade\n\n<p><strong>Durante o maior tempo de atuação no governo Lula 3, José Guimarães exerceu a função de líder do governo na Câmara dos Deputados, onde enfrentou embates com a oposição, tensões na própria base do governo e votações de projetos emblemáticos, como o novo arcabouço fiscal, a reforma tributária e a isenção imposto de renda (IR) para quem ganha até R$ 5 mil por mês.  </strong></p>\n\n<p>Sobre isso, o ex-líder reivindica ter conseguido construir maioria em votações importantes mesmo sem uma base parlamentar numericamente confortável. Guimarães fez questão de agradecer os presidentes da Câmara e do Senado com quem conviveu nos últimos anos, citando nominalmente os deputados Hugo Motta (Republicanos-PB), Arthur Lira (PP-AL) e o senador Davi Alcolumbre (União-AP). \"Somos amigos, temos divergências, mas fica, acima de tudo, o meu respeito\", disse.</p>\n\n<p>Guimarães ainda citou os líderes das bancadas partidárias, incluindo os de oposição. Ele ressaltou o fato de manter boa relação com todos eles. \"Dos voos altos das crises entre o Executivo e o Legislativo, eu sempre estava lá como bombeiro procurando, chamando, dialogando\", descreveu.</p>",
-   "imagem": "dados/imagens/ministro-defende-frente-ampla-com-lealdade-lula-no-congresso.jpg",
-   "autor": "Pedro Rafael Vilela - Repórter da Agência Brasil",
-   "data_iso": "2026-12-22T12:43:00-03:00",
-   "editoria": "Política",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ministro-defende-frente-ampla-com-lealdade-lula-no-congresso",
-   "tags": [
-    "Relações Institucionais",
-    "José Guimarães",
-    "Frente Ampla",
-    "Novo Governo",
-    "Lula"
-   ]
-  },
-  {
    "id": "andre-mendonca-suspende-julgamento-de-decisoes-monocraticas",
    "titulo": "André Mendonça suspende julgamento de decisões monocráticas",
    "resumo": "O ministro do Supremo Tribunal Federal (STF), André Mendonça, solicitou prazo maior, por meio de pedido de vista, para votar sobre os limites das decisões monocráticas, que permitem aos juízes tomar decisões individuais contrárias às...",
@@ -1944,24 +1965,6 @@ window.GM_DADOS = {
    "tags": [
     "Réveillon",
     "Rio de Janeiro"
-   ]
-  },
-  {
-   "id": "tse-vai-apurar-reducao-na-frota-de-onibus-em-salvador-durante-eleicao",
-   "titulo": "TSE vai apurar redução na frota de ônibus em Salvador durante eleição",
-   "resumo": "O Tribunal Superior Eleitoral (TSE) vai apurar a redução na frota de ônibus em circulação na cidade de Salvador durante o dia 25 de outubro, quando foi realizado o segundo turno das eleições de 2026. A Ação de Investigação Judicial...",
-   "corpo_html": "<p><strong>O Tribunal Superior Eleitoral (TSE) vai apurar a redução na frota de ônibus em circulação na cidade de Salvador durante o dia 25 de outubro, quando foi realizado o segundo turno das eleições de 2026. </strong></p>\n\n<p>A Ação de Investigação Judicial Eleitoral (Aije) foi recebida pelo corregedor-geral da Justiça Eleitoral, ministro Ricardo Villas Bôas Cueva, segundo informou o TSE nesta segunda-feira (21).</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-acompanha-toffoli-e-stf-tem-2-votos-para-adiar-reforma-tributaria\" target=\"_blank\" rel=\"noopener nofollow\">Fux acompanha Toffoli, e STF tem 2 votos para adiar reforma tributária.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/policiais-sao-denunciados-por-tortura-na-operacao-contencao-no-rj\" target=\"_blank\" rel=\"noopener nofollow\">Policiais são denunciados por tortura na Operação Contenção, no RJ.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-reduz-penas-de-mais-27-condenados-por-atos-golpistas\" target=\"_blank\" rel=\"noopener nofollow\">Moraes reduz penas de mais 27 condenados por atos golpistas .</a></li></ul>Os alvos da ação são os candidatos a presidente e vice-presidente da República do Partido Liberal (PL), Flávio Bolsonaro e Alfredo Gaspar; o prefeito de Salvador, Bruno Reis, e o secretário municipal de Mobilidade, Pablo Souza.</p>\n\n<p><strong>Para os autores da ação, a Coligação Brasil Pronto pra Mais e pela Federação Brasil da Esperança (PT, PCdoB e PV), houve prática de conduta vedada pela legislação eleitoral e abuso de poder político.</strong></p>\n\n<p>Na manhã do dia 25 de outubro, <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/procon-identifica-370-onibus-parados-em-garagens-de-salvador\" target=\"_blank\" rel=\"noopener nofollow\">eleitores relataram dificuldades para chegar aos locais de votação em Salvador</a> em meio a queixas sobre demora e problemas na circulação de ônibus durante o segundo turno das eleições.</p>\n\n<p>De acordo com o governo do estado da Bahia, fiscais encontraram ônibus aptos para operação que permaneciam nas garagens durante a vistoria realizada no dia da votação.</p>\n\n<p>Ao longo do dia, o prefeito Bruno Reis (União Brasil), afirmou que a frota estava disponível para atender à população e atribuiu os problemas registrados a questões operacionais nas garagens e a mobilizações que teriam atrasado a saída dos veículos.</p>\n\nNotificação\n\n<p><strong>O ministro do TSE determinou a notificação dos investigados. Eles devem apresentar defesa em cinco dias.</strong></p>\n\n<p><strong>Além disso, a Secretaria de Segurança Pública do Estado da Bahia (SSP-BA) e as duas concessionárias que atendem o transporte da região devem manter preservadas as imagens de câmeras e registros do transporte público referentes aos domingos do primeiro e segundo turno das eleições.</strong></p>\n\n<p>Entre os registros mencionados estão planos de operações, ordens de serviço, escalas de motoristas, registros de GPS com a frota em operação hora a hora e comunicações internas e com a prefeitura.</p>\n\n<p>Há previsão de multa de R$ 100 mil em caso de descumprimento da determinação.</p>\n\n<p>Para o corregedor-geral da Justiça Eleitoral, o fim das eleições, com resultado definido de vitória da chapa Lula e Alckmin, e consequente derrota de Bolsonaro e Gaspar, não invalida o andamento da ação. Segundo o TSE, os pedidos de inelegibilidade previstos na legislação não dependem da vitória dos candidatos apontados como beneficiários.</p>\n\n<p>Flávio Bolsonaro mora, atualmente, nos Estados Unidos. <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/flavio-bolsonaro-chega-aos-estados-unidos-depois-de-fugir-do-brasil\" target=\"_blank\" rel=\"noopener nofollow\">Ele fugiu do Brasil</a> após a Justiça determinar a entrega de seu passaporte. Ele chegou a Miami três dias após ser derrotado no segundo turno das eleições presidenciais.</p>\n\n<p>O ex-candidato à presidência da República é investigado por lavagem de dinheiro, juntamente com o advogado Willer Tomaz, seu amigo. Ambos negam qualquer irregularidade.</p>",
-   "imagem": "dados/imagens/tse-vai-apurar-reducao-na-frota-de-onibus-em-salvador-durante-eleicao.jpg",
-   "autor": "Marcelo Brandão – Repórter da Agência Brasil",
-   "data_iso": "2026-12-21T20:32:00-03:00",
-   "editoria": "Justiça",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tse-vai-apurar-reducao-na-frota-de-onibus-em-salvador-durante-eleicao",
-   "tags": [
-    "eleições 2026",
-    "TSE",
-    "Salvador",
-    "Crime Eleitoral"
    ]
   },
   {
@@ -2161,26 +2164,6 @@ window.GM_DADOS = {
     "Educação Infantil",
     "Professores",
     "Frente Parlamentar Mista da Educação"
-   ]
-  },
-  {
-   "id": "sonoridades-de-brasilia-embalam-programa-meu-pedaco-do-brasil",
-   "titulo": "Sonoridades de Brasília embalam programa Meu Pedaço do Brasil",
-   "resumo": "O sétimo programa inédito da nova temporada de Meu Pedaço do Brasil, que vai ao ar neste domingo (20), às 18h30, na TV Brasil, mostra que Brasília ainda vibra ao som do rock dos anos 1980, mas aprendeu a cultuar outros ritmos. Choro,...",
-   "corpo_html": "<p>O sétimo programa inédito da nova temporada de <em>Meu Pedaço do Brasil</em>, que vai ao ar neste domingo (20), às 18h30, na <strong>TV Brasil</strong>, mostra que Brasília ainda vibra ao som do rock dos anos 1980, mas aprendeu a cultuar outros ritmos.</p>\n\n<p>Choro, forró, funk, piseiro e música eletrônica completam a<em> playlist </em>no episódio <em>Brasília Musical</em>.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-passa-exibir-caminhos-da-reportagem-aos-sabados\" target=\"_blank\" rel=\"noopener nofollow\">TV Brasil passa a exibir Caminhos da Reportagem aos sábados.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/selecao-tv-brasil-2027-e-lancado-em-salvador-com-r-70-milhoes-do-fsa\" target=\"_blank\" rel=\"noopener nofollow\">Seleção TV Brasil 2027 é lançado em Salvador com R$ 70 milhões do FSA.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/caminhos-da-reportagem-da-tv-brasil-vence-premio-feac-de-jornalismo\" target=\"_blank\" rel=\"noopener nofollow\">Caminhos da Reportagem, da TV Brasil, vence prêmio FEAC de Jornalismo.</a></li></ul>A produção documental apresentada por Bruno Barros na emissora pública revela por que Brasília é a capital do rock. De lá, vieram nomes que mudaram para sempre a trilha sonora do país.</p>\n\n<p>O episódio deste domingo de <em>Meu Pedaço do Brasil</em> vai rodar por lugares históricos para o rock nacional, mas também visita a meca do choro brasiliense, o maior polo dedicado ao ritmo no Brasil.</p>\n\n<p>O programa vai atrás ainda de outras sonoridades da capital, do eletrônico ao piseiro, do forró ao funk, e mostra que todos os ritmos cabem na <em>playlist</em> do Planalto Central.</p>\n\n<p>Durante a atração, Bruno Barros entrevista Philippe Seabra, integrante da Plebe Rude e um dos fundadores da cena roqueira de Brasília; Ian Coury, músico bandolinista que dedica a carreira ao choro; e Bya Alves, cantora da noite, conhecida como a Diva do Piseiro.</p>\n\nSobre a série\n\n<p>A quarta temporada da produção documental <em>Meu Pedaço do Brasil</em> traz sete episódios em Brasília. Com apresentação de Bruno Barros, a atração do canal público embarca para o Distrito Federal e destaca as principais características e curiosidades da unidade federativa que abriga a capital brasileira.</p>\n\n<p>A série original da <strong>TV Brasil</strong> acompanha o desenho arrojado das superquadras do Plano Piloto e desliza pelas curvas características do trabalho de Oscar Niemeyer e Lúcio Costa. </p>\n\n<p>O programa destaca a arquitetura e o urbanismo da capital e também mostra as atividades ao ar livre realizadas nos espaços públicos.</p>\n\n<p>Os pontos turísticos cívicos de Brasília, as artes e a música também marcam o Distrito Federal, e outro foco são as regiões administrativas.</p>\n\n<p>Com direção de João Borsani, os episódios da nova temporada do seriado <em>Meu Pedaço do Brasil</em> ficam disponíveis no <em>app</em> <strong>TV Brasil Play</strong>. A produção ainda conta com horário alternativo na telinha da emissora às quintas, no horário nobre, às 22h.</p>\n\nAo vivo e on demand\n\n<p>Acompanhe a programação da <strong>TV Brasil </strong>pelo canal aberto, TV por assinatura e parabólica. Sintonize: <a href=\"https://tvbrasil.ebc.com.br/comosintonizar\" target=\"_blank\" rel=\"noopener nofollow\">https://tvbrasil.ebc.com.br/comosintonizar</a>.</p>",
-   "imagem": "dados/imagens/sonoridades-de-brasilia-embalam-programa-meu-pedaco-do-brasil.jpg",
-   "autor": "EBC",
-   "data_iso": "2026-12-20T11:16:00-03:00",
-   "editoria": "Cultura",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/sonoridades-de-brasilia-embalam-programa-meu-pedaco-do-brasil",
-   "tags": [
-    "TV Brasil",
-    "Meu Pedaço de Brasil",
-    "Brasília",
-    "EBC",
-    "Rock",
-    "Choro"
    ]
   },
   {
