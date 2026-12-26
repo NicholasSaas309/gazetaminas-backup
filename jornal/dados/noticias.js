@@ -8,7 +8,7 @@ window.GM_DADOS = {
   "Brasil de Fato"
  ],
  "credito_fonte": "Agência Brasil • ONU News • Agência Pública • Brasil de Fato",
- "atualizado_em": "2026-12-26T07:53:37.400699+00:00",
+ "atualizado_em": "2026-12-26T14:30:19.823251+00:00",
  "editorias": [
   "Política",
   "Economia",
@@ -23,6 +23,197 @@ window.GM_DADOS = {
   "Geral"
  ],
  "noticias": [
+  {
+   "id": "vizinho-de-casa-de-repouso-conta-que-salvou-5-idosos-em-porto-belo",
+   "titulo": "Vizinho de casa de repouso conta que salvou 5 idosos em Porto Belo",
+   "resumo": "Um vizinho da Casa de Repouso Lírio do Campo, em Porto Belo (SC), ajudou a salvar pelo menos cinco pessoas, segundo afirmou o comandante do 13º Batalhão de Bombeiros Militar, tenente-coronel Silva Martins, em coletiva de imprensa realizada...",
+   "corpo_html": "<p>Um vizinho da Casa de Repouso Lírio do Campo, em Porto Belo (SC), ajudou a salvar pelo menos cinco pessoas, segundo afirmou o comandante do 13º Batalhão de Bombeiros Militar, tenente-coronel Silva Martins, em coletiva de imprensa realizada na manhã deste sábado (26).</p>\n\n<p>No local, morreram 14 pessoas por causa do incêndio da última sexta-feira (25).</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-lar-de-idosos-deixa-14-mortos-em-porto-belo-sc\" target=\"_blank\" rel=\"noopener nofollow\">Incêndio em lar de idosos deixa 14 mortos em Porto Belo (SC) .</a></li></ul>De acordo com a imprensa local, o nome desse vizinho seria Paulo Tadeu Feldhaus. Segundo o coronel, ele entrou “algumas vezes” e acabou sendo um dos sete feridos que precisaram de hospitalização.</p>\n\n<blockquote>\n<p>\"Cerca de cinco vítimas foram resgatadas por esse vizinho e alguns outros populares que estavam no local\", diz. </p>\n</blockquote>\n\n<p>Segundo o corpo de bombeiros, o vizinho foi encaminhado ao Hospital Ruth Cardoso e passa bem.</p>\n\n<p>Na coletiva, o prefeito Joel Lucinda lamentou as mortes e destacou a mobilização imediata da rede municipal de apoio.</p>\n\n<blockquote>\n<p>\"É uma fatalidade triste para o município de Porto Belo. É uma tristeza para mim como cidadão e como prefeito da cidade. No primeiro momento que eu fiquei sabendo, já acionei toda a equipe do município\", afirmou.</p>\n</blockquote>\n\nResgate\n\n<p>De acordo com o tenente-coronel Martins, o chamado de emergência ocorreu às 19h22 de sexta-feira (25), e as primeiras viaturas chegaram ao local cerca de dez minutos depois. </p>\n\n<p>No entanto, o fogo já havia tomado toda a estrutura de 240 metros quadrados. Embora a casa fosse de alvenaria, o forro de PVC, a estrutura de madeira do telhado e a presença de cilindros de oxigenoterapia teriam acelerado a propagação das chamas.</p>\n\n<blockquote>\n<p>\"Por se tratar dessa estrutura de acolhimento, de cuidado com os idosos, havia também aqueles cilindros de oxigenoterapia. Então o oxigênio, como combustível, acaba acelerando também\", explicou o comandante.</p>\n</blockquote>\n\n<p>Ao todo, 24 pessoas estavam na casa de repouso no momento do incêndio, todas com algum grau de limitação de mobilidade. Das dez vítimas resgatadas com vida (além do vizinho), três foram encaminhadas diretamente aos familiares no local e sete precisaram de atendimento na Unidade de Pronto Atendimento da cidade. </p>\n\n<p>Até a manhã deste sábado, apenas uma paciente seguia na unidade aguardando transporte da Assistência Social para um município vizinho.</p>",
+   "imagem": "dados/imagens/vizinho-de-casa-de-repouso-conta-que-salvou-5-idosos-em-porto-belo.jpg",
+   "autor": "Luiz Claudio Ferreira – Repórter da Agência Brasil",
+   "data_iso": "2026-12-26T11:24:00-03:00",
+   "editoria": "Geral",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/vizinho-de-casa-de-repouso-conta-que-salvou-5-idosos-em-porto-belo",
+   "tags": [
+    "Incêndio",
+    "Lar de Idosos",
+    "Porto Belo",
+    "Santa Catarina"
+   ]
+  },
+  {
+   "id": "incendio-em-lar-de-idosos-deixa-14-mortos-em-porto-belo-sc-pericia-apura-causas",
+   "titulo": "Incêndio em lar de idosos deixa 14 mortos em Porto Belo (SC); perícia apura causas",
+   "resumo": "Um incêndio atingiu a Casa de Repouso Lírios do Campo, em Porto Belo, no litoral norte de Santa Catarina, na noite de sexta-feira de Natal, e deixou 14 idosos mortos. Outras sete pessoas foram resgatadas com vida e encaminhadas a unidades...",
+   "corpo_html": "Um incêndio atingiu a Casa de Repouso Lírios do Campo, em Porto Belo, no litoral norte de Santa Catarina, na noite de sexta-feira de Natal, e deixou 14 idosos mortos. Outras sete pessoas foram resgatadas com vida e encaminhadas a unidades hospitalares da região, sem estado grave, segundo o Corpo de Bombeiros Militar de Santa […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/26/incendio-em-lar-de-idosos-deixa-14-mortos-em-porto-belo-sc-pericia-apura-causas/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-26T13:26:12+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/26/incendio-em-lar-de-idosos-deixa-14-mortos-em-porto-belo-sc-pericia-apura-causas/",
+   "tags": [
+    "Geral",
+    "acolhimento familiares",
+    "alvará funcionamento regular",
+    "análise circuito câmeras",
+    "assistência social",
+    "balanço vítimas"
+   ]
+  },
+  {
+   "id": "incendio-em-lar-de-idosos-deixa-14-mortos-em-porto-belo-sc",
+   "titulo": "Incêndio em lar de idosos deixa 14 mortos em Porto Belo (SC)",
+   "resumo": "Catorze pessoas morreram após incêndio na casa de repouso Lírio do Campo, na noite de sexta (25), em Porto Belo (SC), no litoral norte de Santa Catarina. Outras sete foram conduzidas para hospitais da região. A remoção do último corpo...",
+   "corpo_html": "<p><strong>Catorze pessoas morreram após incêndio na casa de repouso Lírio do Campo, na noite de sexta (25), em Porto Belo (SC), no litoral norte de Santa Catarina. Outras sete foram conduzidas para hospitais da região. </strong></p>\n\n<p><strong>A remoção do último corpo ocorreu por volta das 2h30 da manhã deste sábado (26), com o auxílio do Corpo de Bombeiros e da Polícia Científica. </strong>Segundo o comandante do 13º Batalhão de Bombeiros Militar de Santa Catarina, tenente-coronel Silva Martins, em entrevista à imprensa nesta manhã, a maioria das vítimas é de idosos moradores do local. </p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/capital-paulista-registra-natal-mais-quente-desde-1943\" target=\"_blank\" rel=\"noopener nofollow\">Capital paulista tem Natal mais quente desde 1943.</a></li></ul><strong>Entre os feridos estão uma funcionária, que recebeu atendimento sem gravidade e retornou ao local para auxiliar nos primeiros depoimentos, e um vizinho. O morador, que entrou no imóvel antes da chegada das equipes para ajudar no resgate, sofreu queimaduras e precisou ser transferido da UPA de Porto Belo para o Hospital Marieta, em Itajaí.</strong></p>\n\n<strong>Propagação</strong>\n\n<p><strong>De acordo com o comandante, o fogo se alastrou de forma extremamente rápida e intensa devido à alta carga de incêndio do imóvel. Embora a estrutura fosse de alvenaria, o telhado era de madeira e o forro de PVC, além de haver cilindros de oxigênio no local, utilizados para terapia hospitalar dos idosos. </strong></p>\n\n<p>Segundo o oficial, a primeira viatura chegou ao local cerca de 10 minutos após o acionamento, na noite de sexta (25). Ele disse que é cedo para apontar a causa da tragédia.</p>\n\n<p>O prazo legal para a conclusão da perícia é de 30 dias. O comandante informou que o trabalho de regaste foi iniciado durante a madrugada e retomado às 5h da manhã em uma força-tarefa conjunta entre o Corpo de Bombeiros, responsável pela perícia de incêndio, e a Polícia Científica, responsável pela perícia de local e identificação dos corpos. </p>",
+   "imagem": "dados/imagens/incendio-em-lar-de-idosos-deixa-14-mortos-em-porto-belo-sc.jpg",
+   "autor": "Luiz Claudio Ferreira - Repórter da Agência Brasil",
+   "data_iso": "2026-12-26T10:25:00-03:00",
+   "editoria": "Geral",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-lar-de-idosos-deixa-14-mortos-em-porto-belo-sc",
+   "tags": [
+    "incêndio",
+    "Lar de Idosos",
+    "Porto Belo",
+    "Santa Catarina"
+   ]
+  },
+  {
+   "id": "governo-divulga-datas-de-pagamento-do-bolsa-familia-2027-confira",
+   "titulo": "Governo divulga datas de pagamento do Bolsa Família 2027; confira",
+   "resumo": "Em 2027, o governo vai precisar de menos dias para fazer os pagamentos a todos os beneficiários do programa Bolsa Família. Em 2026, os repasses foram feitos ao longo de dez dias úteis. No ano que vem, estarão concentrados em apenas quatro...",
+   "corpo_html": "Em 2027, o governo vai precisar de menos dias para fazer os pagamentos a todos os beneficiários do programa Bolsa Família. Em 2026, os repasses foram feitos ao longo de dez dias úteis. No ano que vem, estarão concentrados em apenas quatro dias úteis. A mudança foi anunciada na última quarta-feira (23), por meio de […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/26/governo-divulga-datas-de-pagamento-do-bolsa-familia-2027-confira/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Bruno de Freitas Moura",
+   "data_iso": "2026-12-26T13:16:10+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/26/governo-divulga-datas-de-pagamento-do-bolsa-familia-2027-confira/",
+   "tags": [
+    "Brasil",
+    "abril 2027",
+    "acesso recursos",
+    "agilização pagamentos",
+    "agosto 2027",
+    "assistência social"
+   ]
+  },
+  {
+   "id": "acao-manda-restabelecer-fornecimento-de-energia-consumidores-no-rio",
+   "titulo": "Justiça manda restabelecer energia a consumidores no Rio",
+   "resumo": "A Defensoria Pública do Rio de Janeiro (DPRJ) obteve, na sexta-feira (25), devido ao calor extremo em nível de calor 5, no município do Rio, liminar que determina à concessionária Light o restabelecimento do fornecimento de energia...",
+   "corpo_html": "<p><strong>A Defensoria Pública do Rio de Janeiro (DPRJ) obteve, na sexta-feira (25), devido ao calor extremo em nível de calor 5, no município do Rio, liminar que determina à concessionária Light o restabelecimento do fornecimento de energia elétrica em até 24 horas.</strong></p>\n\n<p>A decisão é resultado de uma ação civil pública ajuizada pelo Núcleo de Defesa dos Direitos Humanos (Nudedh) da DPRJ, no Plantão Judiciário do Tribunal de Justiça.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/ondas-de-calor-sao-desastres-silenciosos-alerta-pesquisadora\" target=\"_blank\" rel=\"noopener nofollow\">Ondas de calor são desastres silenciosos, alerta pesquisadora.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/cidade-de-sao-paulo-registra-maior-temperatura-do-ano-369c\" target=\"_blank\" rel=\"noopener nofollow\">Cidade de São Paulo registra a maior temperatura do ano: 36,9ᵒC.</a></li></ul><strong>A concessionária também deverá informar à população atingida, no mesmo prazo, de forma clara, precisa e acessível, a previsão de restabelecimento do serviço. Em caso de descumprimento, foi fixada multa diária de R$ 500 mil.</strong></p>\n\n<p>De acordo com dados da própria concessionária, apresentados pela Defensoria na ação, mais de 44 mil unidades consumidoras chegaram a ficar sem energia elétrica na véspera de Natal. Na manhã de sexta-feira, 22.074 consumidores ainda estavam sem o serviço na capital. Há registros de interrupções que ultrapassaram quatro dias.</p>\n\n<p><strong>A situação se agrava diante das altas temperaturas registradas na cidade.</strong> Na última quarta-feira (23), o Rio de Janeiro atingiu, pela primeira vez, o nível de calor 5 (NC5), o mais alto da escala de monitoramento adotada pela Prefeitura, com previsão de persistência do calor extremo até, pelo menos este sábado (26).</p>\n\n<p><strong>Na ação, a Defensoria destaca que, \"nessas condições, a falta de energia elétrica compromete a refrigeração dos ambientes, a conservação de alimentos e medicamentos, o abastecimento de água e o funcionamento de equipamentos médicos essenciais à manutenção da vida\".</strong></p>\n\n<p>Os impactos da falta de energia são sentidos de forma desigual pela população, atingindo especialmente moradores de favelas e periferias, crianças, pessoas idosas, gestantes, pessoas com deficiência e pessoas com doenças crônicas.</p>\n\n<p>\"É fundamental compreender que a energia elétrica não é uma mercadoria qualquer, mas um serviço público essencial e indispensável à garantia de direitos humanos fundamentais. Infelizmente, não é a primeira vez que a população carioca enfrenta esse tipo de situação, e nós não podemos naturalizar que, a cada verão, milhares de pessoas sejam privadas de um serviço público essencial. É obrigação do Poder Público fiscalizar com mais rigor essas concessões de serviços públicos essenciais\", avalia o subcoordenador do Nudedh, Lucas Nunes</p>\n\n<p><strong>Além do restabelecimento do serviço, a Defensoria requer a condenação da concessionária à reparação dos danos materiais e morais individuais sofridos pela população atingida, bem como ao pagamento de R$ 10 milhões por danos morais coletivos.</strong></p>",
+   "imagem": "dados/imagens/acao-manda-restabelecer-fornecimento-de-energia-consumidores-no-rio.jpg",
+   "autor": "Douglas Corrêa - Repórter da Agência Brasil",
+   "data_iso": "2026-12-26T10:02:00-03:00",
+   "editoria": "Geral",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/acao-manda-restabelecer-fornecimento-de-energia-consumidores-no-rio",
+   "tags": [
+    "falta de energia",
+    "Light",
+    "Rio de Janeiro",
+    "Ação Civil Pública"
+   ]
+  },
+  {
+   "id": "capital-paulista-registra-natal-mais-quente-desde-1943",
+   "titulo": "Capital paulista tem Natal mais quente desde 1943",
+   "resumo": "A capital paulista registrou, nesta sexta-feira (25), a maior temperatura em um dia de Natal desde o início das medições meteorológicas na estação do Mirante de Santana, zona norte da cidade, em 1943. Até às 15h, os termômetros chegaram a...",
+   "corpo_html": "<p>A capital paulista registrou, nesta sexta-feira (25), a maior temperatura em um dia de Natal desde o início das medições meteorológicas na estação do Mirante de Santana, zona norte da cidade, em 1943. Até às 15h, os termômetros chegaram a 36,6 °C, superando o recorde anterior para a data, de 35,9 °C, registrado na estação em 2025.</p>\n\n<p>Os dados são do Centro de Gerenciamento de Emergências (CGE) da Defesa Civil do Estado de São Paulo.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/ondas-de-calor-sao-desastres-silenciosos-alerta-pesquisadora\" target=\"_blank\" rel=\"noopener nofollow\">Ondas de calor são desastres silenciosos, alerta pesquisadora.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/arborizacao-ajuda-reduzir-calor-extremo-nas-cidades-em-ate-8degc\" target=\"_blank\" rel=\"noopener nofollow\">Arborização ajuda a reduzir calor extremo nas cidades em até 8°C.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/calor-deve-predominar-na-maior-parte-do-pais\" target=\"_blank\" rel=\"noopener nofollow\">Onda de calor predomina em grande parte do país neste Natal .</a></li></ul>Na quinta-feira (24), a cidade registrou a temperatura mais alta do ano: 36,9ᵒC. Neste caso, o registro foi feito pela estação meteorológica de Interlagos. No Mirante do Santana, o termômetro havia registrado 36ᵒC.</p>\n\n<p>Segundo a Defesa Civil, o calor intenso continua em todo o estado até amanhã (26), mantendo a sensação de abafamento e a possibilidade de pancadas isoladas de chuva. No Vale do Ribeira e em algumas localidades do interior, as temperaturas podem ultrapassar os 40 °C. A previsão é que novos recordes ainda podem ser registrados.</p>\n\nOrientações da Defesa Civil \n\n<p><strong>No calor:</strong></p>\n\n<p>* Beba água regularmente;</p>\n\n<p>* Evite exposição prolongada ao sol e reduza atividades físicas nos horários mais quentes;</p>\n\n<p>* Mantenha os ambientes arejados;</p>\n\n<p>* Redobre a atenção com crianças, idosos e pessoas com doenças crônicas;</p>\n\n<p>* Garanta água fresca e sombra aos animais de estimação;</p>\n\n<p>* Nunca deixe crianças ou animais dentro de veículos estacionados.</p>\n\n<p><strong>Em caso de chuva forte e raios:</strong></p>\n\n<p>* Busque abrigo em locais fechados;</p>\n\n<p>* Evite áreas abertas e não se abrigue sob árvores;</p>\n\n<p>* Não enfrente áreas alagadas nem tente atravessar enxurradas, a pé ou de carro.</p>\n\n<p><strong>Em áreas de risco:</strong></p>\n\n<p>* Observe sinais de deslizamento, como rachaduras no solo e nas paredes, inclinação de árvores e postes, água barrenta e estalos no terreno;</p>\n\n<p>* Ao ouvir qualquer ruído, deixe o local imediatamente.</p>\n\n<p>A população pode receber alertas da Defesa Civil por SMS, enviando o CEP para o número 40199. Em situações de emergência, os telefones são 199, da Defesa Civil, e 193, do Corpo de Bombeiros.</p>",
+   "imagem": "dados/imagens/capital-paulista-registra-natal-mais-quente-desde-1943.jpg",
+   "autor": "Camila Boehm - Repórter da Agência Brasil",
+   "data_iso": "2026-12-26T09:24:00-03:00",
+   "editoria": "Meio Ambiente",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/capital-paulista-registra-natal-mais-quente-desde-1943",
+   "tags": [
+    "São Paulo",
+    "capital paulista",
+    "dia mais quente"
+   ]
+  },
+  {
+   "id": "pequim-promete-apoio-firme-a-havana-e-exige-que-os-eua-ponham-fim-ao-bloqueio-e-as-ameacas",
+   "titulo": "Pequim promete apoio firme a Havana e exige que os EUA ponham fim ao bloqueio e às ameaças militares após sanções a empresa sino-cubana de energia solar",
+   "resumo": "Nesta edição, a China reafirma a autonomia tecnológica e a solidariedade Sul-Sul diante da pressão dos EUA, com contramedidas à lei dos chips, apoio firme a Cuba, o avanço da primeira lei nacional de IA e o primeiro ano do Porto de Livre...",
+   "corpo_html": "Nesta edição, a China reafirma a autonomia tecnológica e a solidariedade Sul-Sul diante da pressão dos EUA, com contramedidas à lei dos chips, apoio firme a Cuba, o avanço da primeira lei nacional de IA e o primeiro ano do Porto de Livre Comércio de Hainan. Geopolítica China adverte sobre contramedidas contra os controles de […]\n<p><a href=\"https://www.brasildefato.com.br/colunista/noticias-da-china/2026/12/26/pequim-promete-apoio-firme-a-havana-e-exige-que-os-eua-ponham-fim-ao-bloqueio-e-as-ameacas-militares-apos-sancoes-a-empresa-sino-cubana-de-energia-solar/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Notícias da China",
+   "data_iso": "2026-12-26T12:00:00+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/colunista/noticias-da-china/2026/12/26/pequim-promete-apoio-firme-a-havana-e-exige-que-os-eua-ponham-fim-ao-bloqueio-e-as-ameacas-militares-apos-sancoes-a-empresa-sino-cubana-de-energia-solar/",
+   "tags": [
+    "abertura comercial",
+    "aço verde",
+    "aeroportos",
+    "áfrica",
+    "américa latina",
+    "Ansteel"
+   ]
+  },
+  {
+   "id": "vice-presidente-da-duma-propoe-que-banco-central-russo-adote-meta-de-crescimento-como-na-c",
+   "titulo": "Vice-presidente da Duma propõe que Banco Central russo adote meta de crescimento, como na China | N.5",
+   "resumo": "Com a inflação puxada pelo combustível e as empresas sem encomendas, a Duma abriu o debate sobre o papel do Banco Central, que não promete cortar os juros em 2027. A Europa corre para comprar o gás russo que proíbe em janeiro, Putin manda...",
+   "corpo_html": "Com a inflação puxada pelo combustível e as empresas sem encomendas, a Duma abriu o debate sobre o papel do Banco Central, que não promete cortar os juros em 2027. A Europa corre para comprar o gás russo que proíbe em janeiro, Putin manda restaurar mil monumentos e a trégua de Natal começa depois de […]\n<p><a href=\"https://www.brasildefato.com.br/colunista/leituras-moscovitas/2026/12/26/vice-presidente-da-duma-propoe-que-banco-central-russo-adote-meta-de-crescimento-como-na-china-n5/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Leituras Moscovitas",
+   "data_iso": "2026-12-26T12:00:00+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/colunista/leituras-moscovitas/2026/12/26/vice-presidente-da-duma-propoe-que-banco-central-russo-adote-meta-de-crescimento-como-na-china-n5/",
+   "tags": [
+    "Aleksandr Babakov",
+    "Banco Central da Rússia",
+    "brasil e rússia",
+    "capacidade produtiva",
+    "Comunidade de Estados Independentes",
+    "concorrência internacional"
+   ]
+  },
+  {
+   "id": "a-resiliencia-precisa-deixar-de-ser-uma-operacao-emergencial-e-tornar-se-uma-cultura-de-oc",
+   "titulo": "‘A resiliência precisa deixar de ser uma operação emergencial e tornar-se uma cultura de ocupação territorial’, defende Rualdo Menegat",
+   "resumo": "Geólogo Rualdo Menegat alerta para os riscos de um Super El Niño e defende políticas permanentes de prevenção e gestão de riscos Fonte",
+   "corpo_html": "Geólogo Rualdo Menegat alerta para os riscos de um Super El Niño e defende políticas permanentes de prevenção e gestão de riscos\n<p><a href=\"https://www.brasildefato.com.br/2026/12/26/a-resiliencia-precisa-deixar-de-ser-uma-operacao-emergencial-e-tornar-se-uma-cultura-de-ocupacao-territorial-defende-rualdo-menegat/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Clara Aguiar",
+   "data_iso": "2026-12-26T11:40:00+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/26/a-resiliencia-precisa-deixar-de-ser-uma-operacao-emergencial-e-tornar-se-uma-cultura-de-ocupacao-territorial-defende-rualdo-menegat/",
+   "tags": [
+    "Crise Climática",
+    "aquecimento global",
+    "Bacias hidrográficas",
+    "chuvas extremas",
+    "clima",
+    "clima extremo"
+   ]
+  },
+  {
+   "id": "retrospectiva-da-venezuela-em-2026-um-pais-em-guerra-e-uma-estrategia-de-resistencia-arris",
+   "titulo": "Retrospectiva da Venezuela em 2026: um país em guerra e uma estratégia de resistência arriscada",
+   "resumo": "Ano foi marcado pela agressão imperialista, por um duplo terremoto e pelo avanço no diálogo nacional Fonte",
+   "corpo_html": "Ano foi marcado pela agressão imperialista, por um duplo terremoto e pelo avanço no diálogo nacional \n\n<p><a href=\"https://www.brasildefato.com.br/2026/12/26/retrospectiva-da-venezuela-em-2026-um-pais-em-guerra-e-uma-estrategia-de-resistencia-arriscada/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Leonardo Fernandes",
+   "data_iso": "2026-12-26T10:00:00+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/26/retrospectiva-da-venezuela-em-2026-um-pais-em-guerra-e-uma-estrategia-de-resistencia-arriscada/",
+   "tags": [
+    "Internacional",
+    "#Venezuela",
+    "2026",
+    "acordos petroleiros",
+    "alba movimentos",
+    "ataques militares"
+   ]
+  },
   {
    "id": "exposicao-no-rio-traz-historia-de-quilombos-do-para-e-do-maranhao",
    "titulo": "Exposição no Rio traz a história de quilombos do Pará e do Maranhão",
@@ -108,7 +299,7 @@ window.GM_DADOS = {
    "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/mato-grosso-do-sul-sofre-com-chuvas-duas-mortes-foram-confirmadas",
    "tags": [
-    "Emergência Ambiental",
+    "emergência ambiental",
     "El Niño",
     "Mato Grosso do Sul"
    ]
@@ -353,46 +544,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "natal-uma-revelacao-na-contramao-do-sistema-colonial",
-   "titulo": "Natal: uma revelação na contramão do sistema colonial",
-   "resumo": "'A vitória contra todo imperialismo e colonialismo é possível e vem na mão, nos pés, nas lutas do povo pobre' Fonte",
-   "corpo_html": "'A vitória contra todo imperialismo e colonialismo é possível e vem na mão, nos pés, nas lutas do povo pobre'\n<p><a href=\"https://www.brasildefato.com.br/2026/12/25/natal-uma-revelacao-na-contramao-do-sistema-colonial/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Bispo Humberto Maiztegui Gonçalves",
-   "data_iso": "2026-12-25T13:00:00+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/25/natal-uma-revelacao-na-contramao-do-sistema-colonial/",
-   "tags": [
-    "Opinião",
-    "Colonialismo",
-    "coragem",
-    "coragem diante da opressão",
-    "corpos vulneráveis",
-    "dignidade"
-   ]
-  },
-  {
-   "id": "no-natal-frei-betto-associa-jesus-a-sem-teto-e-critica-cristaos-opressores-e-exploradores",
-   "titulo": "No Natal, Frei Betto associa Jesus a sem-teto e critica cristãos ‘opressores e exploradores’",
-   "resumo": "Em um país marcado pela desigualdade social e pelo avanço do consumo como centro das festas de fim de ano, o nascimento de Jesus diz “quase nada” ao Brasil contemporâneo quando dissociado da condição dos mais pobres. A avaliação é do frade...",
-   "corpo_html": "Em um país marcado pela desigualdade social e pelo avanço do consumo como centro das festas de fim de ano, o nascimento de Jesus diz “quase nada” ao Brasil contemporâneo quando dissociado da condição dos mais pobres. A avaliação é do frade dominicano, escritor e educador popular Frei Betto, de 82 anos, em entrevista ao […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/25/no-natal-frei-betto-associa-jesus-a-sem-teto-e-critica-cristaos-opressores-e-exploradores/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-25T10:00:00+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/25/no-natal-frei-betto-associa-jesus-a-sem-teto-e-critica-cristaos-opressores-e-exploradores/",
-   "tags": [
-    "Cultura",
-    "Caravana da Esperança",
-    "celebração nas periferias",
-    "celebração religiosa",
-    "consumo no Natal",
-    "cristãos opressores"
-   ]
-  },
-  {
    "id": "em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-fim-das-bets",
    "titulo": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
    "resumo": "Em pronunciamento em rede nacional de rádio e televisão nesta noite de Natal (24), o presidente Luiz Inácio Lula da Silva fez um balanço do seu mandato e apresentou os desafios e as prioridades para os próximos anos, após agradecer ao povo...",
@@ -611,41 +762,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "mais-um-natal-sem-despejo-mas-a-ameaca-continua",
-   "titulo": "Mais um natal sem despejo, mas a ameaça continua!",
-   "resumo": "Há dois anos, as famílias da Ocupação Paulo Freire, localizada no Residencial Solar Ville, bairro em Goiânia, comemoravam um mesmo feito: a conquista da suspensão de um despejo às vésperas do Natal. O contexto, porém, era bastante...",
-   "corpo_html": "Há dois anos, as famílias da Ocupação Paulo Freire, localizada no Residencial Solar Ville, bairro em Goiânia, comemoravam um mesmo feito: a conquista da suspensão de um despejo às vésperas do Natal. O contexto, porém, era bastante diferente e muita coisa aconteceu desde então. Conquista da luta das organizações e dos movimentos sociais reunidos na […]\n<p><a href=\"https://www.brasildefato.com.br/colunista/movimento-de-trabalhadoras-e-trabalhadores-por-direitos/2026/12/24/mais-um-natal-sem-despejo-mas-a-ameaca-continua/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "A Cidade é Nossa",
-   "data_iso": "2026-12-24T16:43:10+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/colunista/movimento-de-trabalhadoras-e-trabalhadores-por-direitos/2026/12/24/mais-um-natal-sem-despejo-mas-a-ameaca-continua/",
-   "tags": [
-    "comunidades de goiânia",
-    "csf tjgo",
-    "despejo",
-    "despejo 2024",
-    "despejo 2027",
-    "despejo e desigualdade racial"
-   ]
-  },
-  {
-   "id": "cuba-denuncia-guerra-psicologica-dos-eua-para-criar-clima-de-agressao-militar-iminente",
-   "titulo": "Cuba denuncia ‘guerra psicológica’ dos EUA para criar clima de agressão militar iminente",
-   "resumo": "O ministro das Relações Exteriores de Cuba, Bruno Rodríguez Parrilla, denunciou nesta quinta-feira (24) que o governo dos Estados Unidos promove uma intensa guerra psicológica contra a ilha, com a cumplicidade dos grandes meios de...",
-   "corpo_html": "O ministro das Relações Exteriores de Cuba, Bruno Rodríguez Parrilla, denunciou nesta quinta-feira (24) que o governo dos Estados Unidos promove uma intensa guerra psicológica contra a ilha, com a cumplicidade dos grandes meios de comunicação corporativos estadunidenses, para construir uma sensação de agressão militar iminente. “Não há dúvidas sobre a agressão multidimensional que o […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/24/cuba-denuncia-guerra-psicologica-dos-eua-para-criar-clima-de-agressao-militar-iminente/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-24T16:33:50+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/24/cuba-denuncia-guerra-psicologica-dos-eua-para-criar-clima-de-agressao-militar-iminente/",
-   "tags": [
-    "Internacional"
-   ]
-  },
-  {
    "id": "justica-decreta-prisao-de-responsavel-por-obra-ao-lado-de-desabamento",
    "titulo": "Justiça decreta prisão de responsável por obra ao lado de desabamento",
    "resumo": "A Justiça de São Paulo decretou a prisão preventiva de um homem apontado como responsável por uma obra no terreno vizinho ao desmoronamento que deixou três mortos em Franco da Rocha, na Grande São Paulo. A prisão foi pedida pela Polícia...",
@@ -661,26 +777,6 @@ window.GM_DADOS = {
     "São Paulo",
     "Mortes",
     "prisão"
-   ]
-  },
-  {
-   "id": "de-patrimonio-historico-a-fonte-de-renda-como-a-grande-muralha-da-china-impulsiona-o-desen",
-   "titulo": "De patrimônio histórico a fonte de renda: como a Grande Muralha da China impulsiona o desenvolvimento em Hebei",
-   "resumo": "Em Zhangjiakou, onde 602,1 mil pessoas superaram a pobreza até 2019, a valorização do patrimônio histórico e o turismo abrem novas oportunidades de trabalho e renda; em Dajingmen, artesãos encontram no movimento de visitantes condições...",
-   "corpo_html": "Em Zhangjiakou, onde 602,1 mil pessoas superaram a pobreza até 2019, a valorização do patrimônio histórico e o turismo abrem novas oportunidades de trabalho e renda; em Dajingmen, artesãos encontram no movimento de visitantes condições para desenvolver seus negócios e transmitir tradições culturais. Quando chegou à área cênica de Dajingmen, em Zhangjiakou, na província chinesa […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/24/de-patrimonio-historico-a-fonte-de-renda-como-a-grande-muralha-da-china-impulsiona-o-desenvolvimento-em-hebei/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Bruno Falci",
-   "data_iso": "2026-12-24T16:26:58+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/24/de-patrimonio-historico-a-fonte-de-renda-como-a-grande-muralha-da-china-impulsiona-o-desenvolvimento-em-hebei/",
-   "tags": [
-    "Internacional",
-    "artesanato chinês",
-    "artesãos locais",
-    "conservação do patrimônio",
-    "crescimento econômico",
-    "cultura imaterial"
    ]
   },
   {
@@ -719,26 +815,6 @@ window.GM_DADOS = {
     "Defeso",
     "Captura",
     "Proibição"
-   ]
-  },
-  {
-   "id": "ainda-mais-violento-rs-chega-a-81-feminicidios-em-2026-e-supera-marca-do-ano-passado",
-   "titulo": "Ainda mais violento: RS chega a 81 feminicídios em 2026 e supera marca do ano passado",
-   "resumo": "Investimento de R$ 71 milhões e recriação da Secretaria da Mulher não foram suficientes para estancar violência Fonte",
-   "corpo_html": "Investimento de R$ 71 milhões e recriação da Secretaria da Mulher não foram suficientes para estancar violência\n<p><a href=\"https://www.brasildefato.com.br/2026/12/24/ainda-mais-violento-rs-chega-a-81-feminicidios-em-2026-e-supera-marca-do-ano-passado/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redacao Sul 21",
-   "data_iso": "2026-12-24T15:18:09+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/24/ainda-mais-violento-rs-chega-a-81-feminicidios-em-2026-e-supera-marca-do-ano-passado/",
-   "tags": [
-    "Direitos Humanos",
-    "2026",
-    "81 feminicídios",
-    "aumento de feminicídios",
-    "campanhas contra violência",
-    "dados de feminicídio"
    ]
   },
   {
@@ -1069,25 +1145,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "bndes-seleciona-instituicoes-para-o-restaura-rio-doce",
-   "titulo": "BNDES seleciona instituições para o Restaura Rio Doce",
-   "resumo": "O Banco Nacional de Desenvolvimento Econômico e Social (BNDES) divulgou nesta quarta-feira (23) o resultado final do Restaura Rio Doce. O processo seletivo de restauração ambiental prevê investimentos de até R$ 618,75 milhões na Bacia do...",
-   "corpo_html": "<p><strong>O Banco Nacional de Desenvolvimento Econômico e Social (BNDES) divulgou nesta quarta-feira (23) o resultado final do Restaura Rio Doce. </strong></p>\n\n<p><strong>O processo seletivo de restauração ambiental prevê investimentos de até R$ 618,75 milhões na Bacia do Rio Doce.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bndes-e-ipea-firmam-convenio-para-monitorar-acoes-do-fundo-rio-doce\" target=\"_blank\" rel=\"noopener nofollow\">BNDES e Ipea firmam convênio para monitorar ações do Fundo Rio Doce.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-10/pesca-na-foz-do-rio-doce-volta-ser-liberada-depois-de-dez-anos\" target=\"_blank\" rel=\"noopener nofollow\">Pesca na foz do Rio Doce volta a ser liberada depois de dez anos.</a></li></ul>O Restaura Rio Doce é uma iniciativa de restauração ecológica e produtiva em 12,5 mil hectares, distribuídos por cinco regiões de Minas Gerais e do Espírito Santo.</p>\n\n<p><strong>Cinco instituições foram classificadas e cada uma delas vai atuar em uma das regiões abrangidas pelo edital.</strong></p>\n\n<p>As instituições classificadas são: Núcleo de Assessoria às Comunidades Atingidas por Barragens (Nacab), o Centro de Informação e Assessoria Técnica (Ciaat), o Instituto Terra, o Instituto de Pesquisas Ecológicas (IPÊ) e o Centro de Formação Francisca Veras (CFFV).</p>\n\n<p>Os recursos são provenientes do Fundo Rio Doce, administrado pelo BNDES e criado no âmbito do Novo Acordo do Rio Doce, homologado em 2024, para financiar ações de reparação e compensação dos danos decorrentes do rompimento da barragem de Fundão, ocorrido em Mariana (MG), em novembro de 2015.</p>\n\nRegiões abrangidas\n\n<p>Foram definidas em edital cinco regiões da Bacia do Rio Doce. Quatro delas abrangem conjuntos de sub-bacias hidrográficas. Já a quinta contempla assentamentos da reforma agrária em Minas Gerais e no Espírito Santo.</p>\n\n<p>São elas:</p>\n\n<ul>\n\t<li>Região 1 – Bacia do Rio Piranga e Bacia do Rio Piracicaba (Minas Gerais);</li>\n\t<li>Região 2 – Bacia do Rio Santo Antônio e Bacia do Rio Suaçuí (Minas Gerais);</li>\n\t<li>Região 3 – Bacia do Rio Caratinga e Bacia do Rio Manhuaçu (Minas Gerais);</li>\n\t<li>Região 4 – Bacia do Rio Guandu, Bacia do Rio Santa Maria do Doce e Bacia do Pontões e Lagoas do Rio Doce (Espírito Santo); e</li>\n\t<li>Região 5 – Assentamentos da reforma agrária nos Estados de Minas Gerais e do Espírito Santo localizadas nas regiões descritas acima.</li>\n</ul>\n\n<p>Cada região poderá receber até R$ 123,75 milhões para ações que incluem a restauração de aproximadamente 2,5 mil hectares, além de iniciativas complementares de conservação do solo e da água, fortalecimento das cadeias produtivas e desenvolvimento da bioeconomia.</p>\n\n<p><strong>De acordo com o BNDES, as propostas classificadas ainda vão passar por análise técnica e jurídica do banco</strong>. A contratação dependerá da aprovação pelas instâncias competentes.</p>\n\n<p>Mais informações podem ser encontradas no <a href=\"https://www.bndes.gov.br/wps/portal/site/home/transparencia/fundos-governamentais/fundo-rio-doce/edital-restaura-rio-doce\" target=\"_blank\" rel=\"noopener nofollow\">edital</a>, disponível no site do BNDES.</p>",
-   "imagem": "dados/imagens/bndes-seleciona-instituicoes-para-o-restaura-rio-doce.jpg",
-   "autor": "Agência Brasil",
-   "data_iso": "2026-12-23T18:56:00-03:00",
-   "editoria": "Meio Ambiente",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/bndes-seleciona-instituicoes-para-o-restaura-rio-doce",
-   "tags": [
-    "Rio Doce",
-    "Restaura Rio Doce",
-    "BNDES",
-    "Minas Gerais",
-    "Espírito Santo"
-   ]
-  },
-  {
    "id": "receita-apreende-produtos-com-indicios-de-irregularidades-no-rio",
    "titulo": "Receita apreende produtos com indícios de irregularidades no Rio",
    "resumo": "A Receita Federal apreendeu nesta semana cinco contêineres com 111 toneladas de mercadorias durante ações de fiscalização no Porto do Rio de Janeiro. As cargas, avaliadas em R$ 50 milhões e provenientes da China, apresentavam indícios de...",
@@ -1399,22 +1456,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "inmetro-um-em-cada-5-produtos-de-natal-fiscalizados-estao-irregulares",
-   "titulo": "Inmetro: um em cada 5 produtos de Natal fiscalizados estão irregulares",
-   "resumo": "O Instituto Nacional de Metrologia, Qualidade e Tecnologia (Inmetro) fiscalizou 1.153.049 produtos durante a Operação Natal Seguro 2026. Ao todo, toram identificados 205.211 itens com irregularidade, o equivalente a 17,8% do que foi...",
-   "corpo_html": "<p><strong>O Instituto Nacional de Metrologia, Qualidade e Tecnologia (Inmetro) fiscalizou 1.153.049 produtos durante a Operação Natal Seguro 2026. </strong></p>\n\n<p><strong>Ao todo, toram identificados 205.211 itens com irregularidade, o equivalente a 17,8% do que foi vistoriado em todo o país.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-rodoviaria-federal-inicia-operacao-natal-nesta-quinta-feira\" target=\"_blank\" rel=\"noopener nofollow\">Polícia Rodoviária Federal inicia Operação Natal nesta quinta-feira.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/superlua-na-antevespera-de-natal-sera-maior-desde-fevereiro-de-2019\" target=\"_blank\" rel=\"noopener nofollow\">Superlua na antevéspera de Natal será a maior desde fevereiro de 2019.</a></li></ul>A ação foi realizada durante o mês de novembro, em parceria com órgãos que integram a Rede Brasileira de Metrologia Legal e Qualidade do Inmetro.</p>\n\n<p>O objetivo é garantir que o consumidor não seja lesado durante as compras de Natal, e que haja concorrência justa e leal entre os comerciantes nas relações de consumo.</p>\n\n<p>Segundo o presidente do Inmetro, Márcio André Brito, a fiscalização do órgão é complementar ao olhar atento do consumidor em relação às informações disponíveis nos produtos e em suas embalagens.</p>\n\n<blockquote>\n<p>“A escolha consciente, somada ao trabalho realizado pelo Inmetro e pelos órgãos delegados, contribui para prevenir riscos e garantir mais segurança nas relações de consumo.”</p>\n</blockquote>\n\nItens\n\n<p>Na operação, foram vistoriados itens como brinquedos, bicicletas de uso infantil, artigos de iluminação natalina e alimentos típicos das festas de fim de ano.</p>\n\n<p>De acordo com o órgão, <strong>os principais problemas identificados foram ausência do Selo do Inmetro, falta de informações obrigatórias e a quantidade inferior ao declarado nas embalagens.</strong></p>\n\n<p>Os brinquedos foram a categoria com maior número de unidades irregulares. Foram 196.414, entre os 1.027.260 fiscalizados, o equivalente a 19,12%.</p>\n\n<p>Já a bicicleta de uso infantil foi, em termos percentuais, a categoria mais irregular. Com 46,23% das unidades irregulares, o equivalente a 3.669 unidades das 7.936 fiscalizadas.</p>\n\n<p>Na categoria iluminação de natal, apenas 117 unidades de mangueiras luminosas estavam irregulares, do total de 15.327 unidades fiscalizadas.</p>\n\nAlimentos\n\n<p>Os alimentos embalados na ausência do consumidor, como panetones, <em>chester</em>, peru, tender, pernil, azeites e frutas cristalizadas, também foram fiscalizados na operação, para constatar se os produtos pré-medidos correspondiam à quantidade informada no rótulo.</p>\n\n<p>Nesse tipo de vistoria, foram identificadas 1.871 unidades com irregularidades. Entre eles 505 azeites e 386 panetones, que apresentaram principalmente ausência da indicação quantitativa na embalagem e diferenças entre a quantidade declarada e o conteúdo verificado.</p>",
-   "imagem": "dados/imagens/inmetro-um-em-cada-5-produtos-de-natal-fiscalizados-estao-irregulares.jpg",
-   "autor": "Fabíola Sinimbú – Repórter da Agência Brasil",
-   "data_iso": "2026-12-23T12:09:00-03:00",
-   "editoria": "Geral",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/inmetro-um-em-cada-5-produtos-de-natal-fiscalizados-estao-irregulares",
-   "tags": [
-    "Inmetro",
-    "Operação Natal Seguro"
-   ]
-  },
-  {
    "id": "paraguai-declara-catastrofe-climatica-em-todo-o-pais",
    "titulo": "Paraguai declara catástrofe climática em todo o país",
    "resumo": "O presidente do Paraguai, Pedro Alliana, declarou nesta quarta-feira (23) uma catástrofe climática em todo o país. A medida, segundo ele, permitirá ao governo mobilizar as Forças Armadas para auxiliar nos trabalhos de retirada e resgate em...",
@@ -1432,41 +1473,6 @@ window.GM_DADOS = {
     "El Niño",
     "Catástrofe Climática",
     "eventos climátios extremos"
-   ]
-  },
-  {
-   "id": "bombeiros-confirmam-morte-em-imovel-que-desabou-na-grande-sp",
-   "titulo": "Bombeiros confirmam morte em imóvel que desabou na Grande SP",
-   "resumo": "O Corpo de Bombeiros localizou o corpo de uma mulher no imóvel de três andares que desabou em Franco da Rocha, na Grande São Paulo, na madrugada desta quarta-feira (23). Os bombeiros continuam buscando mais duas pessoas que estão...",
-   "corpo_html": "<p>O Corpo de Bombeiros localizou o corpo de uma mulher no imóvel de três andares que desabou em Franco da Rocha, na Grande São Paulo, na madrugada desta quarta-feira (23).<strong> Os bombeiros continuam buscando mais duas pessoas que estão desaparecidas.</strong></p>\n\n<p><strong>Mais cedo, uma adolescente foi resgatada com vida dos escombros</strong>. Mais três pessoas estariam no imóvel no momento do desabamento: o pai, a mãe e a avó da jovem.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/casa-de-tres-andares-desaba-na-grande-sao-paulo\" target=\"_blank\" rel=\"noopener nofollow\">Casa de três andares desaba na Grande São Paulo.</a></li></ul><strong>Por enquanto, os bombeiros não sabem dizer se o corpo encontrado é da mãe ou da avó. Neste momento, eles tentam retirar os últimos escombros sobre a vítima para conseguir retirar o corpo.</strong></p>\n\n<p>As buscas seguem pelos outros dois desaparecidos, de acordo com o Corpo de Bombeiros.</p>",
-   "imagem": "dados/imagens/bombeiros-confirmam-morte-em-imovel-que-desabou-na-grande-sp.jpg",
-   "autor": "Vitor Abdala - Repórter da Agência Brasil",
-   "data_iso": "2026-12-23T10:49:00-03:00",
-   "editoria": "Geral",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/bombeiros-confirmam-morte-em-imovel-que-desabou-na-grande-sp",
-   "tags": [
-    "casa",
-    "desabamento",
-    "São Paulo",
-    "morte"
-   ]
-  },
-  {
-   "id": "policia-rodoviaria-federal-inicia-operacao-natal-nesta-quinta-feira",
-   "titulo": "Polícia Rodoviária Federal inicia Operação Natal nesta quinta-feira",
-   "resumo": "A Polícia Rodoviária Federal (PRF) inicia à zero hora desta quinta-feira (24) a Operação Natal, nas rodovias federais do país. Com reforço do efetivo de policiais e maior fiscalização, a ação vai até o dia 27 de dezembro. Durante o...",
-   "corpo_html": "<p>A Polícia Rodoviária Federal (PRF) inicia à zero hora desta quinta-feira (24) a Operação Natal, nas rodovias federais do país. Com reforço do efetivo de policiais e maior fiscalização, a ação vai até o dia 27 de dezembro.</p>\n\n<p><strong>Durante o período, os policiais atuarão em pontos estratégicos das rodovias, equipados com viaturas, etilômetros para identificar o consumo de álcool pelos motoristas, além de radares portáteis.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ministerio-da-seguranca-publica-fica-com-pf-e-prf-abin-vai-para-o-mj\" target=\"_blank\" rel=\"noopener nofollow\">Ministério da Segurança Pública fica com PF e PRF; Abin vai para o MJ.</a></li></ul>Este ano, a operação tem como foco a segurança da viagem em família. Além de identificar condutas de risco, o trabalho também tem como objetivo garantir o transporte adequado de passageiros, animais de estimação e acomodação adequada de bagagens.</p>\n\n<p><strong>De acordo com nota divulgada pela corporação, o excesso de passageiros compromete a visibilidade do motorista, dificulta manobras evasivas, sobrecarrega o sistema de suspensão e aumenta o risco de lesões graves ou fatais em colisões e freadas bruscas</strong>.</p>\n\n<blockquote>\n<p>“Não dá para transportar as crianças de qualquer forma só porque são pequenas e facilmente cabem no banco traseiro. Também não dá para convidar mais um parente e extrapolar a lotação do veículo” destaca o comunicado.</p>\n</blockquote>\n\n<p><strong>Dados divulgados pela PRF somam 8.683 motoristas flagrados transportando passageiros em número superior à capacidade do veículo, somente entre janeiro e novembro de 2026</strong>. Nos doze meses de 2025, foram mais 9.876 flagrantes.</p>\n\n<p>A infração é considerada média pelo Código de Trânsito Brasileiro, mas conduz a outra infração grave, que é a falta de uso de cinto de segurança. Nos 11 primeiros meses de 2026, 113.481 motoristas foram flagrados sem usar o equipamento e 66.887 por conduzirem passageiros sem o cinto de segurança.</p>\n\n<p><strong>O número de flagrantes de motoristas sem o dispositivo já ultrapassou os 111.885 flagrados durante todo o ano de 2025 e o de condutores levando passageiros sem cinto já se aproxima dos 69.204, identificados no ano anterior.</strong></p>\n\n<p>Outra infração gravíssima causada pelo transporte de passageiros acima da capacidade é a falta do uso de dispositivos de retenção de crianças adequados à idade, peso e altura, como por exemplo o bebê-conforto, a cadeirinha e o assento de elevação.</p>\n\n<p><strong>Nos primeiros 11 meses de 2026, o transporte irregular de crianças levou à autuação de 20.595 motoristas, enquanto em 2025, ao longo de todo o ano, foram registradas 22.692 infrações dessa natureza.</strong></p>\n\nAnimais de estimação\n\n<p><strong>Os animais de estimação, também chamados de pets, também devem ser transportados adequadamente, sem que fiquem soltos no veículo</strong>. Para isso, é necessário o uso de caixas apropriadas, com cinto de segurança peitoral específico ou assentos adaptados.</p>\n\n<p>De acordo com a PRF, levar o animal na parte externa do veículo configura infração grave e dirigir com o animal à esquerda do condutor, entre os braços ou pernas também é considerado infração média.</p>\n\n<p><strong>As malas devem ser acomodadas no porta-malas, respeitando o limite de peso e de volume do veículo</strong>. Nunca devem ultrapassar a altura do encosto do banco traseiro, nem bloquear a visão do motorista.</p>\n\n<p>Itens soltos no interior do veículo também podem causar acidentes ao rolarem para baixo de um dos pedais, ou ao serem arremessados em situações de emergência, o que também pode ocorrer com bagagens externas não afixadas nos equipamentos adequados. A falta de cuidado com as bagagens também pode gerar infração grave de trânsito. </p>\n\n<blockquote>\n<p>“Os animais de estimação, ainda que fiquem mais calmos, não podem viajar no colo do seu tutor. E bagagens, que normalmente não são poucas, devem ser colocadas no compartimento adequado”, destaca a nota da PRF.</p>\n</blockquote>",
-   "imagem": "dados/imagens/policia-rodoviaria-federal-inicia-operacao-natal-nesta-quinta-feira.jpeg",
-   "autor": "Fabíola Sinimbú - Repórter da Agência Brasil",
-   "data_iso": "2026-12-23T10:42:00-03:00",
-   "editoria": "Geral",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-rodoviaria-federal-inicia-operacao-natal-nesta-quinta-feira",
-   "tags": [
-    "Polícia Rodoviária Federal",
-    "Estradas",
-    "Operação Natal"
    ]
   },
   {
