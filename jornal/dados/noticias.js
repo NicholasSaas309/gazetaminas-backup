@@ -8,7 +8,7 @@ window.GM_DADOS = {
   "Brasil de Fato"
  ],
  "credito_fonte": "Agência Brasil • ONU News • Agência Pública • Brasil de Fato",
- "atualizado_em": "2026-12-25T21:42:54.505216+00:00",
+ "atualizado_em": "2026-12-26T01:52:46.021331+00:00",
  "editorias": [
   "Política",
   "Economia",
