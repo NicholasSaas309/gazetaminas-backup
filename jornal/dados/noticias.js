@@ -8,7 +8,7 @@ window.GM_DADOS = {
   "Brasil de Fato"
  ],
  "credito_fonte": "Agência Brasil • ONU News • Agência Pública • Brasil de Fato",
- "atualizado_em": "2026-12-27T16:42:39.821553+00:00",
+ "atualizado_em": "2026-12-27T21:09:16.375972+00:00",
  "editorias": [
   "Política",
   "Economia",
@@ -23,6 +23,230 @@ window.GM_DADOS = {
   "Geral"
  ],
  "noticias": [
+  {
+   "id": "pesquisadores-brasileiros-propoem-reconhecimento-da-ciencia-indigena",
+   "titulo": "Pesquisadores brasileiros propõem reconhecimento da ciência indígena",
+   "resumo": "Um artigo publicado por um grupo de pesquisadores brasileiros defende que a ciência indígena seja reconhecida como um campo de conhecimento autônomo em relação à ciência ocidental. Os autores do texto propõem um diálogo entre os dois...",
+   "corpo_html": "<p>Um artigo publicado por um grupo de pesquisadores brasileiros defende que a ciência indígena seja reconhecida como um campo de conhecimento autônomo em relação à ciência ocidental.</p>\n\n<p>Os autores do texto propõem um diálogo entre os dois campos, sem que os saberes desses povos sejam subordinados às metodologias acadêmicas, como uma forma de fortalecer a capacidade de adaptação do planeta ante as crises climática e de biodiversidade.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/funai-vai-usar-tecnologia-para-comprovar-presenca-ancestral-indigena\" target=\"_blank\" rel=\"noopener nofollow\">Funai vai usar tecnologia para comprovar presença ancestral indígena.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/apenas-4-em-cada-10-brasileiros-conhecem-alguma-etnia-indigena\" target=\"_blank\" rel=\"noopener nofollow\">Apenas 4 em cada 10 brasileiros conhecem alguma etnia indígena.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/raoni-ensinou-que-alegria-tambem-e-forma-de-resistencia-diz-professor\" target=\"_blank\" rel=\"noopener nofollow\">Raoni ensinou que alegria também é forma de resistência, diz professor.</a></li></ul><a href=\"https://www.pnas.org/doi/epdf/10.1073/pnas.2620391123\" target=\"_blank\" rel=\"noopener nofollow\">O artigo foi publicado este mês na revista <em>Proceedings of the National Academy of Sciences</em></a>, da Academia Nacional de Ciências dos Estados Unidos.</p>\n\n<p>Os pesquisadores propõem que os conhecimentos indígenas sejam considerados sistemas científicos autônomos, dotados de ontologias, epistemologias, métodos, tecnologias e estruturas de governança próprios, bem como de processos específicos de validação e disseminação.</p>\n\n<blockquote>\n<p>\"O reconhecimento de outras formas de autoridade científica é o ponto central para que a gente possa realmente usufruir da potência dessa diversidade de conhecimentos na construção de soluções que nós estamos precisando urgentemente\", explica Rafael Raimundo, um dos autores do estudo e professor de Ecologia da Universidade Federal da Paraíba (UFPB).</p>\n</blockquote>\n\nUniversalidade x contexto\n\n<p>Segundo o pesquisador, que é apoiado pelo Instituto Serrapilheira, em todas as sociedades humanas a construção do conhecimento ocorre pelo estabelecimento de relações entre observações empíricas e explicações, as quais estão fundamentadas na forma de existir de cada povo. Ele descreve as ciências indígenas como territorializadas.</p>\n\n<p>\"Não é uma ciência universalista como a nossa, que busca leis gerais, explicações gerais. Essa ciência faz sentido naquele contexto e, para entender esse contexto, você tem que adentrar esse mundo. As formas de fazer ciência, os conceitos, refletem uma forma de existir. E a nossa tendência acadêmica é sempre traduzir aquilo para os nossos próprios termos. Esse processo gera uma forma de apagamento das culturas pela desconsideração de como eles produzem o conhecimento\".</p>\n\n<p>O artigo cita, como exemplo, a sistematização dos tipos de solos para usos agroecológicos pelos potiguaras, indígenas que habitam o estado da Paraíba, em uma área de transição entre a Caatinga e a Mata Atlântica.</p>\n\n<p>De acordo com o artigo, avaliações indígenas de fertilidade, umidade e temperatura determinam a adequação de cada tipo de solo para o cultivo ou a caça. Um exemplo prático é que caçadores de tatu conduzem esses animais em direção a solos ricos em argila, onde a escavação pela presa é mais difícil, e a captura, facilitada.</p>\n\n<p>O professor explica que essa categorização própria dos solos está sendo associada a geotecnologias para uso amplo no planejamento ecológico-econômico do território, em associação com práticas tradicionais de manejo agroflorestal.</p>\n\n<p>Isso mostraria como as redes intercientíficas podem gerar inovações, com aplicação direta na regeneração do meio ambiente, e incluir, do ponto de vista socioprodutivo, as comunidades indígenas.</p>\n\n<p>\"A própria ciência ocidental tem diversas formas de investigar a realidade que vão além da experimentação com testes de hipóteses. A astrofísica, por exemplo, trata de fenômenos no espaço remoto com modelos e simulações a partir de observações limitadas, já que não pode manipular diretamente o que estuda.\"</p>\n\n<p>Raimundo acrescenta que a psicologia, as ciências sociais e a antropologia também seguem outros caminhos para fazer ciência, como a observação, a entrevista e a interpretação.</p>\n\n<blockquote>\n<p>\"Uma diversidade de formas de construir conhecimento também existe na academia ocidental.\"</p>\n</blockquote>\n\nSoluções conjuntas\n\n<p>Segundo ele, além de reconhecer a autonomia da ciência indígena, é importante haver uma conexão desta com a ciência ocidental.</p>\n\n<p>\"A adaptação [às mudanças climáticas] depende fundamentalmente de recombinar ideias, e se a gente abre mão de um sistema de conhecimento inteiro [como o indígena], a gente está perdendo muita coisa.\"</p>\n\n<p>O artigo também aborda a necessidade de se pensar na governança da ciência, ou seja, nas organizações que validam o conhecimento científico e autorizam seu uso em políticas públicas. O texto aponta que os indígenas estão sub-representados, por exemplo, na governança do clima global.<br>\n<br>\n\"Se as ciências naturais ocidentais se relacionarem com as ciências indígenas a partir dos próprios termos destas últimas, como os povos indígenas vêm reivindicando há muito tempo, elas poderão aprender outras formas de praticar a ciência e de orientar a governança, ao prestar atenção às relações que sustentam os mundos desses povos\", informa o artigo.</p>",
+   "imagem": "dados/imagens/pesquisadores-brasileiros-propoem-reconhecimento-da-ciencia-indigena.jpg",
+   "autor": "Vitor Abdala - repórter da Agência Brasil",
+   "data_iso": "2026-12-27T17:49:00-03:00",
+   "editoria": "Educação",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/pesquisadores-brasileiros-propoem-reconhecimento-da-ciencia-indigena",
+   "tags": [
+    "Ciência",
+    "divulfação científica",
+    "Povos Indígenas",
+    "Mudanças Climáticas"
+   ]
+  },
+  {
+   "id": "codigos-negros-busca-arte-que-use-ia-para-reverter-imaginario-racista",
+   "titulo": "Códigos Negros busca arte que use IA para reverter imaginário racista",
+   "resumo": "O amor entre mulheres negras e indígenas no Brasil colonial ganhou rosto na obra da artista visual e diretora criativa Mayara Ferrão. Com inteligência artificial, a artista baiana criou imagens fictícias de momentos românticos entre...",
+   "corpo_html": "<p>O amor entre mulheres negras e indígenas no Brasil colonial ganhou rosto na obra da artista visual e diretora criativa Mayara Ferrão. Com inteligência artificial, a artista baiana criou imagens fictícias de momentos românticos entre mulheres, contrapondo-se a registros históricos oficiais e misturando realidade e ficção.</p>\n\n<p>O trabalho de Mayara é uma das referências do projeto Códigos Negros, da organização não governamental Olabi, que entrou na terceira edição, que começou neste ano.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/estudantes-da-uerj-denunciam-racismo-em-grupo-de-whatsapp\" target=\"_blank\" rel=\"noopener nofollow\">Estudantes da Uerj denunciam racismo em grupo de WhatsApp .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/negros-sao-maioria-no-servico-publico-mas-ainda-ganham-menos\" target=\"_blank\" rel=\"noopener nofollow\">Negros são maioria no serviço público, mas ainda ganham menos.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/maracatu-nacao-que-enfrenta-racismo-vira-patrimonio-da-humanidade\" target=\"_blank\" rel=\"noopener nofollow\">Maracatu Nação, que enfrenta racismo, vira patrimônio da humanidade.</a></li></ul><strong>A intenção é continuar a ampliar, no ano que vem, o mapeamento de criadores que trabalham com inteligência artificial e outras ferramentas digitais para reinterpretar o passado, questionar representações históricas e propor novos futuros</strong>.</p>\n\n<p>O levantamento do Códigos Negros ficará aberto até março de 2027. <a href=\"http://forms.gle/9uiDMR6uuJApdsQo8\" target=\"_blank\" rel=\"noopener nofollow\">Artistas podem se inscrever por meio deste formulário</a>.</p>\n\n<p>Nas edições anteriores, o projeto tratou de temas como racismo algorítmico, criptoarte, acervos e impactos da tecnologia nas artes, por exemplo.</p>\n\n<em>Anastácia Livre</em>\n\n<p>O multiartista Yhuri Cruz também participou das primeiras edições do projeto. Em 2019, ele criou a obra <em>Monumento à Voz de Anastácia</em>, na qual propõe uma nova representação da mulher negra escravizada retratada com uma máscara de flandres sobre a boca.</p>\n\n<p>Ao revisitar arquivos da diáspora negra, <strong>o artista usou o Photoshop para criar uma imagem fictícia de Anastácia sem o instrumento de tortura e com um sorriso no rosto</strong>.</p>\n\n<p>\"Desde 2019, <em>Anastácia Livre</em> ultrapassou as fronteiras de uma imagem digital, assumindo diferentes formatos e suportes: santinhos, quadros, camisas, empenas, bandeiras, entre outros\", escreveu Cruz, em suas redes sociais, ao comentar uma nova obra derivada da primeira.</p>\n\n<p>Em formato de um busto tridimensional, a peça integra uma exposição do Museu Estadual da Justiça, no Rio de Janeiro. A escultura está posicionada diante do assento da presidência do júri.</p>\n\n<p>\"Desse lugar, Anastácia reclama novas imaginações sobre justiça e direito\", afirmou Cruz, ao apresentar uma representação positiva da personagem histórica.</p>\n\n \n\n<!-- scald=482747:cheio_8colunas -->\n            \n        \n    <!-- END scald=482747 -->\nA obra do artista Yhuri Cruz, intitulada Anastácia Livre, faz parte da exposição \"Um desastre, três (ou quatro) versões\", no Museu da Justiça do Estado do Rio de Janeiro, centro da capital. Foto: <strong>Rovena Rosa/Agência Brasil</strong><!--END copyright=482747-->\n\nSubverter relações\n\n<p>Com o novo mapeamento, a Olabi pretende colocar ao lado de Mayara e Yhuri outros artistas que exploram a relação entre memória e ancestralidade com suporte de IA e meios digitais.</p>\n\n<p>A proposta é apresentar ao público outras possibilidades de representação da população negra, sem estigmas e estereótipos, capazes de estimular imaginários positivos e ampliar formas de expressão.</p>\n\n<p><strong>A inteligência artificial generativa, aquela que cria novos conteúdos a partir de bancos de dados e comandos humanos, é capaz de produzir imagens, reconstruir cenas e simular acontecimentos, apesar de os próprios bancos serem alimentados com informações racistas e que perpetuam desigualdades e visões limitadas de mundo</strong>, ponderou a codiretora-executiva da Olabi, Silvana Bahia.</p>\n\n<p>Ao mesmo tempo em que filtros que clareiam a pele e afinam feições evidenciam o racismo algorítmico, Silvana ressaltou que a IA também pode ser usada para exaltar a negritude. Por meio digital, artistas negros podem subverter relações, pondera.</p>\n\n<blockquote>\n<p>\"Crescemos em um Brasil com imagens da pessoa negra sempre [retratada] como pessoa escravizada\", refletiu Silvana. \"A gente vê isso e cria uma memória, introjeta uma forma de ver essas pessoas.\"</p>\n</blockquote>\n\n<p>Por isso, ela argumentou que <strong>trabalhos como os de Mayara e Yhuri podem \"reverter imaginários, trazer outras perspectivas, outras possibilidades de amor, de negritudes, de mundo, e isso é muito poderoso\"</strong>.</p>",
+   "imagem": "dados/imagens/codigos-negros-busca-arte-que-use-ia-para-reverter-imaginario-racista.jpg",
+   "autor": "Isabela Vieira - repórter da Agência Brasil",
+   "data_iso": "2026-12-27T17:03:00-03:00",
+   "editoria": "Direitos Humanos",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/codigos-negros-busca-arte-que-use-ia-para-reverter-imaginario-racista",
+   "tags": [
+    "Racismo",
+    "antirracismo",
+    "inteligência artificial",
+    "códigos negros",
+    "tecnologia",
+    "arte"
+   ]
+  },
+  {
+   "id": "conheca-o-forum-economico-de-davos-em-que-lula-confirmou-presenca",
+   "titulo": "Conheça o Fórum Econômico de Davos, em que Lula confirmou presença",
+   "resumo": "O presidente Luiz Inácio Lula da Silva anunciou no último sábado (26) que vai participar do Fórum Econômico Mundial de Davos, que será realizado entre 18 e 22 de janeiro de 2027, na Suíça. A confirmação da agenda foi divulgada durante...",
+   "corpo_html": "<p>O presidente Luiz Inácio Lula da Silva anunciou no último sábado (26) que vai participar do Fórum Econômico Mundial de Davos, que será realizado entre 18 e 22 de janeiro de 2027, na Suíça.</p>\n\n<p>A confirmação da agenda foi divulgada durante transmissão ao vivo ao lado do deputado federal André Janones (Rede-MG), no canal do presidente no YouTube. <strong>A última vez que Lula participou do evento foi em 2007, em seu segundo mandato presidencial, há quase 20 anos</strong>.</p>\n\n<blockquote>\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-kassab-em-cidades-e-fatima-bezerra-na-pasta-de-mulheres\" target=\"_blank\" rel=\"noopener nofollow\">Lula anuncia Kassab em Cidades, e Fátima Bezerra na pasta de Mulheres.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-assina-indulto-de-natal-que-exclui-crimes-contra-a-democracia\" target=\"_blank\" rel=\"noopener nofollow\">Lula assina indulto de Natal que exclui crimes contra a democracia.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-564-apos-confirmacao-de-equipe-economica\" target=\"_blank\" rel=\"noopener nofollow\">Dólar cai para R$ 5,64 após confirmação de equipe econômica.</a></li></ul>\"Agora estou voltando a Davos, o Fórum Econômico Mundial, o fórum dos grã-finos. Eu estou indo porque quero falar a eles como está o mundo, quero falar dos efeitos das guerras no povo pobre, quero falar da falta de liderança para coordenar a paz no mundo e quero falar do que está acontecendo no Brasil\", afirmou o presidente.</p>\n</blockquote>\n\n<p>Lula afirma que teria participado da edição de 2010, mas um problema de pressão alta o impediu de fazer a viagem. O presidente também já havia ido ao evento em anos anteriores.</p>\n\n<p>Realizado anualmente na cidade de Davos, nos Alpes Suíços, em pleno inverno do Hemisfério Norte, <strong>o Fórum Econômico Mundial reúne chefes de Estado e de governo, ministros, empresários, investidores, pesquisadores e representantes de organizações da sociedade civil.</strong></p>\n\n<p>Na pauta, estão questões econômicas, políticas e sociais de alcance global.</p>\n\nReunião de poderosos\n\n<p>O encontro anual é o principal evento promovido pelo Fórum Econômico Mundial (WEF, na sigla em inglês), organização internacional que, segundo declara seu <a href=\"https://www.weforum.org/stories/forum-in-focus/world-economic-forum-davos-history-a-timeline-of-highlights?utm_\" target=\"_blank\" rel=\"noopener nofollow\">portal oficial na internet</a>, \"busca estimular a cooperação entre os setores público e privado diante dos desafios mundiais\".</p>\n\n<p><strong>Na prática, o encontro funciona como um espaço de debates e articulação entre lideranças políticas, econômicas e empresariais</strong>.</p>\n\n<p>A programação inclui painéis, conferências e reuniões bilaterais sobre temas que afetam a economia mundial e as relações internacionais.</p>\n\n<p>Entre os assuntos frequentemente discutidos estão crescimento econômico, comércio internacional, investimentos, mudanças climáticas, desenvolvimento sustentável, desigualdade social, inovação tecnológica e conflitos geopolíticos.</p>\n\n<p>A participação de autoridades permite que governos apresentem suas prioridades econômicas e políticas, busquem investimentos e estabeleçam interlocução com lideranças empresariais e representantes de outros países.</p>\n\n<p>Além dos debates públicos, o evento também é uma oportunidade para reuniões entre autoridades governamentais e representantes de empresas e instituições internacionais.</p>\n\n<p>O Fórum Econômico Mundial foi criado em 1971, por iniciativa do economista alemão Klaus Schwab. Inicialmente chamado de Fórum Europeu de Gestão, passou a adotar o nome atual em 1987, acompanhando a ampliação de seu alcance internacional.</p>\n\nQuestionamentos\n\n<p>Apesar da projeção global, o Fórum de Davos passou a ser questionado por reunir os chefes de governo dos países mais poderosos e os empresários mais ricos do planeta, refletindo a lógica de concentração de poder econômico e político predominante no capitalismo internacional. Por causa disso, recebeu a alcunha de \"fórum dos ricos\".</p>\n\n<p><strong>Segundo seus críticos, o espaço fomenta ainda mais o neoliberalismo e favorece um ambiente de lobby e influência de grandes corporações sobre governos e discussões globais</strong>.</p>\n\n<p>Além disso, o evento é marcado por um distanciamento entre os compromissos anunciados e sua efetiva implementação, especialmente em relação à redução das desigualdades sociais.</p>\n\n<p>O principal contraponto ao Fórum de Davos foi a criação, em 2001, do Fórum Social Mundial (FSM), que surgiu para articular movimentos sociais, sindicatos, organizações e ativistas em oposição à agenda neoliberal e contra a exclusão social de bilhões de habitantes que vivem à margem do processo econômico.</p>",
+   "imagem": "dados/imagens/conheca-o-forum-economico-de-davos-em-que-lula-confirmou-presenca.jpg",
+   "autor": "Pedro Rafael Vilela - repórter da Agência Brasil",
+   "data_iso": "2026-12-27T17:00:00-03:00",
+   "editoria": "Internacional",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/conheca-o-forum-economico-de-davos-em-que-lula-confirmou-presenca",
+   "tags": [
+    "Fórum Econômico Mundial",
+    "Fórum Social Mundial",
+    "Davos",
+    "Lula",
+    "Suíça"
+   ]
+  },
+  {
+   "id": "o-que-e-estresse-termico-causado-por-temperaturas-extremas",
+   "titulo": "O que é estresse térmico, causado por temperaturas extremas",
+   "resumo": "A onda de calor que atinge diversos estados do Brasil acende o alerta para os riscos do estresse térmico, uma condição ainda pouco conhecida que pode trazer consequências graves para a saúde. O estresse térmico ocorre quando o organismo é...",
+   "corpo_html": "A onda de calor que atinge diversos estados do Brasil acende o alerta para os riscos do estresse térmico, uma condição ainda pouco conhecida que pode trazer consequências graves para a saúde. O estresse térmico ocorre quando o organismo é submetido a condições de temperatura, seja ela baixa ou alta, que sobrecarregam seus mecanismos de […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/27/o-que-e-estresse-termico-causado-por-temperaturas-extremas/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Simone Machado",
+   "data_iso": "2026-12-27T19:37:00+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/27/o-que-e-estresse-termico-causado-por-temperaturas-extremas/",
+   "tags": [
+    "Cidades"
+   ]
+  },
+  {
+   "id": "idosa-morre-e-quatro-se-ferem-em-incendio-em-casa-de-repouso-em-sp",
+   "titulo": "Idosa morre e quatro se ferem em incêndio em casa de repouso em SP",
+   "resumo": "Uma idosa de 78 anos morreu neste domingo (27) devido a um incêndio na casa de repouso em que residia, na zona leste de São Paulo. Outras quatro idosas, com idades entre 60 e 96 anos, ficaram feridas. O imóvel em que funcionava o...",
+   "corpo_html": "<p>Uma idosa de 78 anos morreu neste domingo (27) devido a um incêndio na casa de repouso em que residia, na zona leste de São Paulo. Outras quatro idosas, com idades entre 60 e 96 anos, ficaram feridas.</p>\n\n<p><strong>O imóvel em que funcionava o estabelecimento não estava liberado pelo Corpo de Bombeiros para desempenhar suas atividades. </strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-loja-na-zona-norte-do-rio-deixa-dois-bombeiros-mortos\" target=\"_blank\" rel=\"noopener nofollow\">Incêndio em loja na zona norte do Rio deixa dois bombeiros mortos.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/lula-lamenta-incendio-em-lar-de-idosos-de-sc-e-promete-fiscalizacao\" target=\"_blank\" rel=\"noopener nofollow\">Lula lamenta incêndio em lar de idosos de SC e promete fiscalização.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/inmet-faz-novos-alertas-calor-intenso-tempestade-e-baixa-umidade\" target=\"_blank\" rel=\"noopener nofollow\">Inmet faz novos alertas: calor intenso, tempestade e baixa umidade.</a></li></ul>A falta do documento chamado Auto de Vistoria, emitido pela corporação para atestar que o local dispunha de condições adequadas para operar, foi confirmada pela Secretaria da Segurança Pública (SSP) à <strong>Agência Brasil</strong>. </p>\n\n<p>De acordo com a secretaria estadual, a pessoa responsável pelo estabelecimento emitiu \"licença de funcionamento e protocolo relativo ao projeto técnico perante o Corpo de Bombeiros\", mas deixou pendente a inspeção e o documento que a comprovaria.</p>\n\n<p><strong>Segundo a SSP, a Polícia Civil investiga as circunstâncias do incêndio, e os primeiros indícios são de que o fogo teria começado durante a madrugada, após um ventilador entrar em curto-circuito. </strong></p>\n\n<p>O caso foi registrado no 63º Distrito Policial (Vila Jacuí), e as investigações ficarão a cargo do 22º Distrito Policial (São Miguel Paulista).</p>\n\nSanta Catarina\n\n<p><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-lar-de-idosos-deixa-14-mortos-em-porto-belo-sc\" target=\"_blank\" rel=\"noopener nofollow\">Outro incêndio em uma casa de repouso na cidade de Porto Belo (SC) deixou 14 moradores mortos na última sexta-feira (25)</a>, quando foi celebrado o Natal. O material do imóvel, parcialmente feito de madeira e PVC, fez com que as chamas se alastrassem rapidamente. </p>\n\n<p>A Prefeitura de Porto Belo decretou luto oficial de sete dias, em homenagem às vítimas e em respeito aos familiares. </p>\n\n<p>A gestão municipal também disponibilizou o serviço de acolhimento e apoio psicológico à comunidade \"direta ou indiretamente afetada\" pelo incidente, conforme anunciado em <a href=\"https://www.instagram.com/p/DhayOLpmiHN/?img_index=1\" target=\"_blank\" rel=\"noopener nofollow\">perfil oficial nas redes sociais</a>. O efetivo de funcionários conta com reforço de uma equipe da Força Nacional do SUS (Sistema Único de Saúde).</p>\n\n<p>O atendimento ficará centralizado no Ambulatório de Saúde Mental, da Unidade de Pronto Atendimento (UPA) 24h, situada na Avenida Governador Celso Ramos, 1927, bairro Jardim Dourado.</p>",
+   "imagem": "dados/imagens/idosa-morre-e-quatro-se-ferem-em-incendio-em-casa-de-repouso-em-sp.jpg",
+   "autor": "Agência Brasil",
+   "data_iso": "2026-12-27T16:21:00-03:00",
+   "editoria": "Geral",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/idosa-morre-e-quatro-se-ferem-em-incendio-em-casa-de-repouso-em-sp",
+   "tags": [
+    "Incêndio",
+    "idosos",
+    "casa de repouso",
+    "São Paulo",
+    "Corpo de Bombeiros",
+    "polícia civil"
+   ]
+  },
+  {
+   "id": "comunidade-de-paises-do-caribe-propoe-mediar-dialogo-entre-cuba-e-estados-unidos",
+   "titulo": "Comunidade de países do Caribe propõe mediar diálogo entre Cuba e Estados Unidos",
+   "resumo": "A Comunidade do Caribe (Caricom) se ofereceu para mediar um diálogo entre os governos de Cuba e dos Estados Unidos diante do aumento das ameaças de uma ação militar estadunidense contra a ilha. Em declaração divulgada neste domingo (27),...",
+   "corpo_html": "A Comunidade do Caribe (Caricom) se ofereceu para mediar um diálogo entre os governos de Cuba e dos Estados Unidos diante do aumento das ameaças de uma ação militar estadunidense contra a ilha. Em declaração divulgada neste domingo (27), os chefes de governo do bloco manifestaram preocupação com os riscos de uma intervenção para a […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/27/comunidade-de-paises-do-caribe-propoe-mediar-dialogo-entre-cuba-e-estados-unidos/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-27T19:01:27+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/27/comunidade-de-paises-do-caribe-propoe-mediar-dialogo-entre-cuba-e-estados-unidos/",
+   "tags": [
+    "Internacional",
+    "Acadêmicos chineses",
+    "ameaça militar",
+    "autodeterminação cubana",
+    "bloqueio econômico",
+    "CARICOM"
+   ]
+  },
+  {
+   "id": "atleta-brasileira-retorna-ao-pais-apos-mais-de-um-ano-presa-na-russia",
+   "titulo": "Atleta brasileira retorna ao país após mais de um ano presa na Rússia",
+   "resumo": "A atleta Letícia “Lelê” Villar retornou ao Brasil neste domingo (27), após ter sido expulsa com outros cinco brasileiros que estavam detidos na Rússia. Em nota, o governo brasileiro informou que extraditou um russo que cumpria pena no...",
+   "corpo_html": "<p>A atleta Letícia “Lelê” Villar retornou ao Brasil neste domingo (27), após ter sido expulsa com outros cinco brasileiros que estavam detidos na Rússia. Em nota, o governo brasileiro informou que extraditou um russo que cumpria pena no Brasil desde 2023.</p>\n\n<p><strong>A nota diz que a decisão de expulsar os brasileiros foi tomada após análise dos casos pelas autoridades russas e tratativas entre as diplomacias dos dois países</strong>.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/vanessa-dolce-de-faria-sera-secretaria-geral-do-itamaraty\" target=\"_blank\" rel=\"noopener nofollow\">Vanessa Dolce de Faria será secretária-geral do Itamaraty.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/russia-bombardeia-kiev-com-misseis-logo-apos-tregua-de-natal\" target=\"_blank\" rel=\"noopener nofollow\">Rússia bombardeia Kiev com mísseis logo após trégua de Natal.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/governo-e-justica-reconhecem-erro-na-prisao-de-chineses-na-ditadura\" target=\"_blank\" rel=\"noopener nofollow\">Governo e Justiça reconhecem erro na prisão de chineses na ditadura.</a></li></ul>“Durante o período em que permaneceram na Rússia, a Embaixada do Brasil em Moscou prestou contínua assistência consular aos cidadãos brasileiros, em consonância com as normas internacionais aplicáveis”, diz a nota.</p>\n\n<p><strong>Letícia Villar foi presa na Rússia em julho de 2025 por posse de 6,13 gramas de haxixe</strong>. A brasileira foi condenada a cinco anos e dois meses de prisão por tráfico de drogas e estava detida na colônia penal IK-2, na região da Mordóvia. </p>\n\n<p>A jogadora, que era a camisa 10 da seleção brasileira de futebol de praia, conquistou, em 2019, uma medalha de bronze nos Jogos Mundiais de Praia, em Doha, no Catar.</p>\n\nRusso extraditado\n\n<p>O governo disse ainda que, em cumprimento à decisão do Supremo Tribunal Federal (STF), com base em tratado bilateral de 2002, também foi finalizada a entrega por extradição às autoridades do russo Sergey Cherkasov, preso no Brasil, “para que seja julgado na Rússia pelos delitos de tráfico de drogas e formação de quadrilha lá supostamente cometidos”.</p>\n\n<p>Em 2023, o STF validou o pedido de extradição voluntária de Cherkasov, apresentado pela Rússia, mas que deveria ocorrer após a conclusão dos processos criminais contra ele no Brasil. </p>\n\n<p>Cherkasov foi condenado pela Justiça Federal do Brasil por portar documentos falsos brasileiros. Ele foi alvo de investigação da Polícia Federal sobre espionagem e lavagem de dinheiro, caso que acabou arquivado. </p>",
+   "imagem": "dados/imagens/atleta-brasileira-retorna-ao-pais-apos-mais-de-um-ano-presa-na-russia.jpg",
+   "autor": "Luciano Nascimento - repórter da Agência Brasil",
+   "data_iso": "2026-12-27T15:56:00-03:00",
+   "editoria": "Internacional",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/atleta-brasileira-retorna-ao-pais-apos-mais-de-um-ano-presa-na-russia",
+   "tags": [
+    "Lelê Villar",
+    "Rússia",
+    "vôlei",
+    "Ministério das Relações Exteriores",
+    "Itamaraty"
+   ]
+  },
+  {
+   "id": "prazo-para-autonomos-de-alta-renda-emitirem-cnpj-tecnico-vai-ate-marco",
+   "titulo": "Prazo para autônomos de alta renda emitirem CNPJ técnico vai até março",
+   "resumo": "O adiamento em dois meses da Reforma Tributária postergou, para 1º de março de 2027, a obrigatoriedade de inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) técnico para pessoas físicas que exercem determinadas atividades econômicas....",
+   "corpo_html": "<p>O adiamento em dois meses da Reforma Tributária postergou, para 1º de março de 2027, a obrigatoriedade de inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) técnico para pessoas físicas que exercem determinadas atividades econômicas. <strong>A medida beneficia principalmente profissionais autônomos de alta renda, que antes precisavam fazer o cadastro até 31 de dezembro</strong>.</p>\n\n<p>O adiamento foi anunciado na última quarta-feira (23) pelo Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS), em razão da prorrogação do período de testes da reforma.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico\" target=\"_blank\" rel=\"noopener nofollow\">Dino pede destaque, e STF levará reforma tributária ao plenário físico.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses\" target=\"_blank\" rel=\"noopener nofollow\">Toffoli homologa acordo que adia reforma tributária em dois meses.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria\" target=\"_blank\" rel=\"noopener nofollow\">Governo aceita aumentar período de testes da reforma tributária.</a></li></ul>Mesmo com o adiamento, o CGIBS recomenda que os contribuintes não deixem o cadastro para a última hora. A Receita Federal manterá disponível o serviço <a href=\"https://www.gov.br/pt-br/servicos/inscrever-ou-atualizar-cnpj-de-pessoa-fisica-com-atividade-economica\" target=\"_blank\" rel=\"noopener nofollow\">Pessoa Física com Atividade Econômica (PFAE)</a> para o cadastro do CNPJ técnico.</p>\n\n<p>Lançado no fim de novembro, o PFAE está disponível no portal <a href=\"http://Gov.br\" target=\"_blank\" rel=\"noopener nofollow\">Gov.br</a>. O cadastro do CNPJ técnico exige conta de nível prata ou ouro e autodeclaração de regularidade profissional.</p>\n\nComo será a regra\n\n<p>O CNPJ técnico não transforma a pessoa física em empresa nem exige a abertura de uma sociedade. Trata-se de uma identificação cadastral para contribuintes do Imposto sobre Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS), tributos criados pela reforma.</p>\n\n<p>A exigência não vale para toda a população. A medida alcança pessoas físicas que exercem atividades econômicas e se enquadram nas condições previstas na legislação para recolhimento dos novos tributos e emissão de documentos fiscais.</p>\n\n<p><strong>Entre os grupos que devem observar as mudanças estão:</strong></p>\n\n<ul>\n\t<li>Autônomos e prestadores de serviços com faturamento superior a R$ 55 mil por ano, conforme o enquadramento legal;</li>\n\t<li>Pessoas físicas que fornecem bens ou serviços de forma habitual;</li>\n\t<li>Profissionais que precisam emitir documentos fiscais no novo sistema.</li>\n</ul>\n\n<p>Trabalhadores com carteira assinada, aposentados sem atividade econômica própria e investidores pessoas físicas, em regra, não estão sujeitos à obrigação.</p>\n\nNanoempreendedores\n\n<p>Categoria criada pela Reforma Tributária para trabalhadores com faturamento anual de até R$ 55 mil, metade do teto do microempreendedor individual (MEI), <a href=\"https://www.in.gov.br/web/dou/-/ato-conjunto-rfb/cgibs-n-6-de-28-de-agosto-de-2026-728792244\" target=\"_blank\" rel=\"noopener nofollow\">os nanoempreendedores tiveram a exigência de CNPJ e documentos fiscais prorrogada para 1º de janeiro de 2029</a>.</p>\n\n<p>Esse grupo não será contribuinte do IBS nem da CBS, desde que permaneça dentro dos limites e condições estabelecidos pela legislação.</p>\n\n<p>No entanto, a expectativa é que, no caso de fornecedores de bens ou de serviços, haja pressão das empresas contratantes para a inscrição no CNPJ, porque a Reforma Tributária estabelece o abatimento de créditos de impostos ao longo da cadeia produtiva.</p>\n\n<p>Dessa forma, <strong>fornecedores sem CNPJ e sem nota fiscal tenderão a perder contratos porque os compradores não poderão descontar os créditos no pagamento da CBS e do IBS</strong>.</p>\n\n<p>O adiamento, porém, não encerrou a discussão. Entidades do setor produtivo defendem a dispensa definitiva do CNPJ e da emissão de notas fiscais para esses trabalhadores.</p>\n\n<p>Segundo as organizações, as exigências podem aumentar a burocracia e dificultar a formalização de pessoas que dependem de atividades de pequena escala para complementar a renda.</p>\n\n<p>Quem está enquadrado como MEI continuará com o CNPJ normalmente, sem necessidade de nova inscrição.</p>\n\nProdutores rurais\n\n<p>Produtores rurais pessoas físicas e transportadores autônomos de cargas também receberam prazo maior. <a href=\"https://www.in.gov.br/web/dou/-/ato-conjunto-rfb/cgibs-n-8-de-13-de-novembro-de-2026-745254316\" target=\"_blank\" rel=\"noopener nofollow\">A exigência da inscrição obrigatória no CNPJ foi estendida também para 1º de janeiro de 2029</a> para quem não optou pelo regime regular do IBS e da CBS.</p>\n\n<p><strong>No caso dos produtores rurais, a regra prevê a exigência de inscrição para aqueles com receita anual superior a R$ 3,6 milhões, conforme o enquadramento tributário</strong>. Para os demais, a regulamentação ainda está sendo detalhada.</p>\n\n<p>A medida busca evitar entraves na comercialização e no transporte de produtos, especialmente no setor de hortifrúti, cuja cadeia depende de pequenos produtores e transportadores autônomos.</p>\n\nProfissionais liberais\n\n<p>A mudança também exige atenção dos profissionais liberais que trabalham em nome próprio, categoria que, na prática, abrange trabalhadores autônomos de alta renda.</p>\n\n<p><strong>Esses profissionais, como advogados, médicos, dentistas, psicólogos e terapeutas, deverão ter inscrição no CNPJ a partir de março de 2027</strong>.</p>\n\n<p>No caso dos advogados, a Ordem dos Advogados do Brasil (OAB) esclarece que a criação do CNPJ é obrigatória, mesmo para quem seja sócio de uma sociedade de advogados.</p>\n\n<p>O cadastro não transforma o profissional em pessoa jurídica. A inscrição é necessária para identificá-lo como contribuinte dos novos tributos.</p>\n\n<p><strong>A partir de março de 2027, os honorários advocatícios também estarão sujeitos à CBS.</strong> Os serviços advocatícios terão redução de 30% nas alíquotas do IBS e da CBS, conforme as regras da reforma.</p>\n\nPessoa Física com Atividade Econômica\n\nInspirado no cadastro dos microempreendedores individuais, o serviço PFAE simplifica a inscrição no CNPJ. A proposta prevê:\n\n<ul>\n\t<li>cadastro digital e automatizado;</li>\n\t<li>redução de exigências burocráticas;</li>\n\t<li>agilidade no processo de inscrição;</li>\n\t<li>integração com plataformas de emissão fiscal eletrônica.</li>\n</ul>\n\n<p>O sistema está disponível desde 30 de novembro. Durante o período de testes da Reforma Tributária, os órgãos devem oferecer ambiente de testes para adaptação dos emissores de documentos fiscais, além de manuais e orientações aos contribuintes.</p>\n\nConfira os prazos\n\n<ul>\n\t<li><strong>novembro de 2026:</strong> lançamento do sistema simplificado PFAE;</li>\n\t<li><strong>1º de março de 2027:</strong> início da obrigatoriedade do CNPJ técnico para os contribuintes enquadrados nas regras;</li>\n\t<li><strong>1º de janeiro de 2029:</strong> previsão de aplicação das regras a nanoempreendedores, transportadores autônomos e produtores rurais com renda bruta acima de R$ 3,6 milhões por ano, conforme a legislação.</li>\n</ul>\n\n<p>A Receita Federal orienta que os contribuintes realizem o cadastro antecipadamente. Apesar do adiamento, os sistemas permanecem abertos para regularização até 28 de fevereiro de 2027.</p>",
+   "imagem": "dados/imagens/prazo-para-autonomos-de-alta-renda-emitirem-cnpj-tecnico-vai-ate-marco.jpg",
+   "autor": "Wellton Máximo - repórter da Agência Brasil",
+   "data_iso": "2026-12-27T15:24:00-03:00",
+   "editoria": "Economia",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-autonomos-de-alta-renda-emitirem-cnpj-tecnico-vai-ate-marco",
+   "tags": [
+    "reforma tributária",
+    "CNPJ",
+    "Trabalhadores autônomos",
+    "IBS",
+    "CBS",
+    "nanoempreendedores"
+   ]
+  },
+  {
+   "id": "economia-circular-vai-integrar-curriculos-da-educacao-profissional",
+   "titulo": "Economia Circular vai integrar currículos da Educação Profissional",
+   "resumo": "A Economia Circular, modelo de produção e consumo que busca manter em circulação materiais e recursos pelo maior tempo possível, vai integrar a base curricular da Rede Federal de Educação Profissional e Tecnológica (EPT) do país. A...",
+   "corpo_html": "<p><strong>A Economia Circular, modelo de produção e consumo que busca manter em circulação materiais e recursos pelo maior tempo possível, vai integrar a base curricular da Rede Federal de Educação Profissional e Tecnológica (EPT) do país.</strong></p>\n\n<p>A <strong>iniciativa faz parte da segunda fase do programa Profissionais do Futuro</strong>, realizado por meio de uma parceria entre a Agência Alemã de Cooperação Internacional (GIZ), o Ministério da Educação e o Instituto Brasileiro de Economia Circular (Ibec).</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-07/quatro-em-cada-dez-brasileiros-nunca-ouviram-falar-em-economia-circular\" target=\"_blank\" rel=\"noopener nofollow\">Quatro em cada 10 brasileiros nunca ouviram falar em economia circular.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-aprova-politica-nacional-de-economia-circular\" target=\"_blank\" rel=\"noopener nofollow\">Senado aprova política nacional de economia circular.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/economia-circular-movimenta-ate-r-907-bilhoes-no-brasil-aponta-cni\" target=\"_blank\" rel=\"noopener nofollow\">Economia circular movimenta até R$ 90,7 bilhões no Brasil, aponta CNI.</a></li></ul>Segundo o coordenador de empregabilidade da GIZ, Marcelo Ramos, o <strong>programa Profissionais do Futuro vai além da atualização dos currículos, envolve principalmente o uso da educação como ferramenta da transformação econômica justa e ecológica.</strong></p>\n\n<p>E isso ocorre por meio da oferta e aprimoramento de cursos de educação profissional e tecnológica para os setores de sustentabilidade, além da adoção de medidas ativas para a empregabilidade.</p>\n\n<blockquote>\n<p>“Essa ação de trabalhar no aprimoramento de currículos existentes faz parte dessa componente principal de fortalecimento de educação para a sustentabilidade”, explica.</p>\n</blockquote>\n\n<p><strong>Por meio da parceria estão sendo construídas propostas de ajustes na base curricular de formação para quatro setores: plástico, têxtil, logística e da construção civil.</strong></p>\n\n<p>“É um consenso que a economia circular precisa estar na educação para que as pessoas já se formem e acessem o mercado com esse pensamento. Ela também precisa estar em casa. É um elemento central para a gente ter uma sociedade circular”, diz Ramos.</p>\n\nMovimento global\n\n<p>De acordo com a presidente do Ibec, Beatriz Luz, a mudança curricular na formação técnica acompanha um movimento global de reestruturação do modelo produtivo, com novas formas de produzir, consumir e de relações a partir de uma visão de futuro que estabelece novos fatores de competitividade.</p>\n\n<blockquote>\n<p>“A economia circular provoca uma produção que foge daquele modelo tradicional de obsolescência programada, de comprar, usar e jogar fora. É a busca pelo durável, o reparo, a reciclabilidade. Não existe fim de vida na economia circular, porque tudo é desenhado desde o início para ter um novo ciclo”, diz.</p>\n</blockquote>\n\n<p>Para Beatriz, essa mudança global já produz efeitos no mercado internacional em que o Brasil está inserido, com diretrizes claras tanto para a indústria nacional quanto para os governos que já se preparam para mudanças.</p>\n\nNo Brasil\n\n<p>Um exemplo é a recente aprovação da <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-aprova-politica-nacional-de-economia-circular\" target=\"_blank\" rel=\"noopener nofollow\">Política Nacional de Economia Circular</a> pelo Congresso Nacional com incentivos fiscais e apoio à inovação tecnológica para favorecer o modelo produtivo.</p>\n\n<blockquote>\n<p>“A economia circular, no âmbito da política, traz conceitos adicionais. Traz essa visão mais ampla da importância do design de produto, da importância da gente olhar os princípios da regeneração dos ecossistemas e a responsabilidade do produtor ao final do ciclo de vida daquele material”, explica Beatriz.</p>\n</blockquote>\n\n<p>De acordo com a presidente do Ibec, a política brasileira somada a pressão competitiva pode trazer oportunidades, caso a economia brasileira se prepare para as mudanças necessárias. O próprio acordo <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-04/acordo-mercosul-ue-entra-em-vigor-nesta-sexta-apos-26-anos\" target=\"_blank\" rel=\"noopener nofollow\">Mercosul-União Europeia</a> pode favorecer as mudanças.</p>\n\n<blockquote>\n<p>“A aprovação da nossa política vem no momento ideal que também acontece a movimentação lá na Europa, com a apresentação da Lei da Economia Circular. Então, por um lado, o mercado vai se ajustar, mas, ao mesmo tempo, o Brasil já traz essa informação à indústria brasileira e aos governos, alinhada com a proposta europeia”, diz.</p>\n</blockquote>\n\nFormação\n\n<p><strong>Desde o conceito até aplicação da economia circular em todo o ciclo de cada material são competências que serão incluídas nos currículos de formação técnica. De acordo com a presidente do Ibec, os novos currículos estão sendo construídos a partir de uma abordagem sistêmica que desenvolva uma análise crítica nos futuros profissionais.</strong></p>\n\n<blockquote>\n<p>“O técnico de plástico que vai desenvolver uma embalagem, antes só precisava olhar para a embalagem como elemento que protege o alimento. Agora, na economia circular, ele tem que pensar para onde vai essa embalagem? Como que ela vai ser reciclada. Ela pode ser reutilizada? Essa embalagem já tem que ter um destino antes de existir”, explica Beatriz.</p>\n</blockquote>\n\n<p>A segunda fase do programa Profissionais do Futuro será desenvolvida até 2028, e segundo Marcelo Ramos, os novos currículos serão construídos, avaliados e adotados ao longo desse período.</p>\n\n<blockquote>\n<p>“Cada instituição tem seu prazo de revisão de curso. Normalmente é a cada dois, ou três anos. Então, temos essa janela de apresentação de propostas e aí no momento adequado sempre são criados comitês, tem toda uma metodologia para isso e eles fazem as atualizações”, explica.</p>\n</blockquote>\n\n<p>Para o coordenador, as competências e habilidades que serão somadas aos novos currículos podem ser decisivas em todo o processo de transformação econômica justa e ecológica necessária ao Brasil e ao mundo.</p>\n\n<p>“A gente tem na economia circular um potencial muito grande para geração de empregos, para melhoria de produtos, para barateamento de custos e uma série de coisas que tendem a tornar as vidas das pessoas mais sustentável e também melhor”, conclui Marcelo Ramos.</p>",
+   "imagem": "dados/imagens/economia-circular-vai-integrar-curriculos-da-educacao-profissional.jpg",
+   "autor": "Fabíola Sinimbú - Repórter da Agência Brasil",
+   "data_iso": "2026-12-27T14:57:00-03:00",
+   "editoria": "Educação",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/economia-circular-vai-integrar-curriculos-da-educacao-profissional",
+   "tags": [
+    "economia circular",
+    "Currículos",
+    "Educação Profissional"
+   ]
+  },
+  {
+   "id": "incendio-em-loja-na-zona-norte-do-rio-deixa-dois-bombeiros-mortos",
+   "titulo": "Incêndio em loja na zona norte do Rio deixa dois bombeiros mortos",
+   "resumo": "Dois militares do Corpo de Bombeiros morreram neste domingo (27) no combate a um incêndio de grandes proporções no bairro do Méier, na zona norte do Rio de Janeiro. Um dos militares, um soldado, chegou a ser levado com vida para o Hospital...",
+   "corpo_html": "<p>Dois militares do Corpo de Bombeiros morreram neste domingo (27) no combate a um incêndio de grandes proporções no bairro do Méier, na zona norte do Rio de Janeiro.</p>\n\n<p>Um dos militares, um soldado, chegou a ser levado com vida para o Hospital Municipal Salgado Filho, no mesmo bairro, mas não resistiu aos ferimentos. O outro, um aspirante a oficial, combatia as chamas no subsolo da loja, onde o fogo teria começado, e seu corpo ainda não havia sido resgatado até o fechamento dessa reportagem.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-lar-de-idosos-deixa-14-mortos-em-porto-belo-sc\" target=\"_blank\" rel=\"noopener nofollow\">Incêndio em lar de idosos deixa 14 mortos em Porto Belo (SC) .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/milhares-de-cariocas-sofrem-quinto-dia-de-calor-extremo-sem-energia\" target=\"_blank\" rel=\"noopener nofollow\">Milhares de cariocas sofrem quinto dia de calor extremo sem energia.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-enfrenta-neste-domingo-o-quinto-dia-em-alerta-maximo-de-calor\" target=\"_blank\" rel=\"noopener nofollow\">Rio enfrenta neste domingo o quinto dia em alerta máximo de calor.</a></li></ul>Um terceiro bombeiro foi socorrido e está sob cuidados médicos no Hospital Central Aristarcho Pessoa (HCAP), da corporação, no bairro do Rio Comprido, na zona norte da cidade.</p>\n\n<p>Outro ferido pelo incêndio seria uma pessoa em situação de rua que passava pelo local. Ela também foi levada para o Hospital Salgado Filho.</p>\n\nProdutos de fácil combustão\n\n<p>O incêndio foi na loja Casa &amp; Lazer, que vende produtos de fácil combustão, como vasilhas de plástico, material eletrodoméstico e descartáveis. O comércio tem cerca de 1 mil metros quadrados e fica na esquina das ruas Dias da Cruz e Ana Barbosa, no centro comercial do bairro.</p>\n\n<p>De acordo com os bombeiros, “o acesso ao subsolo é feito por uma escada caracol, em espaço reduzido, com temperatura elevada, muita fumaça e visibilidade zero\".</p>\n\n<p>O incêndio começou por volta das 6h, e bombeiros de três quartéis trabalham para controlá-lo há mais de sete horas.</p>\n\n<p>O quartel do Méier foi acionado às 5h51 e chegou ao local às 6h02. Cerca de 30 viaturas, de 14 quartéis, foram mobilizadas, incluindo equipes especializadas, ambulâncias e plataforma mecânica.</p>\n\n<p>A Diretoria-Geral de Assistência Social do Corpo de Bombeiros afirma que está no local para dar suporte aos familiares. \"A corporação se solidariza com as famílias, os amigos e os companheiros de farda. As circunstâncias da ocorrência serão apuradas.\"</p>",
+   "imagem": "dados/imagens/incendio-em-loja-na-zona-norte-do-rio-deixa-dois-bombeiros-mortos.jpg",
+   "autor": "Douglas Corrêa - repórter da Agência Brasil",
+   "data_iso": "2026-12-27T14:56:00-03:00",
+   "editoria": "Geral",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-loja-na-zona-norte-do-rio-deixa-dois-bombeiros-mortos",
+   "tags": [
+    "Incêndio",
+    "Corpo de Bombeiros",
+    "Rio de Janeiro"
+   ]
+  },
+  {
+   "id": "inmet-estende-alerta-de-calor-extremo-em-10-estados-e-distrito-federal-ate-terca-29",
+   "titulo": "Inmet estende alerta de calor extremo em 10 estados e Distrito Federal até terça (29)",
+   "resumo": "O Instituto Nacional de Meteorologia (Inmet) prorrogou até as 23h59 de terça-feira (29) o alerta vermelho de grande perigo de calor extremo. O aviso abrange 1.939 municípios de dez estados, além do Distrito Federal, e indica temperaturas...",
+   "corpo_html": "O Instituto Nacional de Meteorologia (Inmet) prorrogou até as 23h59 de terça-feira (29) o alerta vermelho de grande perigo de calor extremo. O aviso abrange 1.939 municípios de dez estados, além do Distrito Federal, e indica temperaturas pelo menos 5°C acima da média por período superior a cinco dias. Minas Gerais concentra o maior número […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/27/inmet-estende-alerta-de-calor-extremo-em-10-estados-e-distrito-federal-ate-terca-29/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-27T17:22:55+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/27/inmet-estende-alerta-de-calor-extremo-em-10-estados-e-distrito-federal-ate-terca-29/",
+   "tags": [
+    "Cidades",
+    "alerta de calor",
+    "alerta meteorológico",
+    "Alerta vermelho Inmet",
+    "bahia",
+    "calor e saúde pública"
+   ]
+  },
+  {
+   "id": "ebc-esclarece-atuacao-na-cobertura-da-posse",
+   "titulo": "EBC esclarece atuação na cobertura da posse",
+   "resumo": "A Empresa Brasil de Comunicação (EBC) esclareceu, neste domingo (27), que sua responsabilidade pela geração e distribuição do sinal da posse do presidente Luiz Inácio Lula da Silva, marcada para 5 de janeiro de 2027, está restrita à...",
+   "corpo_html": "<p>A <strong>Empresa Brasil de Comunicação</strong> (<strong>EBC</strong>) esclareceu, neste domingo (27), que sua responsabilidade pela geração e distribuição do sinal da posse do presidente Luiz Inácio Lula da Silva, marcada para 5 de janeiro de 2027, está restrita à cerimônia oficial. A empresa não é responsável pela geração do sinal dos shows que integram a programação do festival cultural.</p>\n\n<p>A <strong>EBC</strong> informou que receberá o sinal do festival e avalia a possibilidade de sua exibição na <strong>TV Brasil</strong>, assim como faz regularmente com outros eventos de relevância artística e cultural em diferentes regiões do país.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ebc-adota-medidas-para-implantar-escala-5x2-para-todos-os-empregados\" target=\"_blank\" rel=\"noopener nofollow\">EBC adota medidas para implantar escala 5x2 para todos os empregados.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ebc-lanca-edital-de-r-70-milhoes-para-o-audiovisual-independente\" target=\"_blank\" rel=\"noopener nofollow\">EBC e Ancine lançam edital para produções audiovisuais independentes.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/ebc-aprova-politica-de-diversidade-e-inclusao\" target=\"_blank\" rel=\"noopener nofollow\">EBC aprova política de diversidade e inclusão .</a></li></ul>Em nota, a empresa reafirmou que “a valorização e a difusão da cultura integram a missão institucional da comunicação pública”.</p>\n\nCultura e comunicação pública\n\n<p>A promoção da diversidade cultural brasileira e a ampliação do acesso da população às manifestações artísticas estão entre os compromissos da comunicação pública.</p>\n\n<p>Ao longo do ano, a <strong>EBC </strong>realiza coberturas de diferentes manifestações e eventos culturais, a exemplo do Carnaval, dos festejos juninos, da Noite da Beleza Negra e do Festival de Música da Rádio Educadora.</p>\n\n<p>A cobertura desses eventos contribui para democratizar o acesso à cultura, dar visibilidade à produção artística e valorizar a diversidade das expressões culturais brasileiras.</p>\n\nAção judicial\n\n<p>A manifestação da <strong>EBC</strong> ocorre após decisão da Justiça Federal em São Paulo que determinou à empresa a apresentação, no prazo de 72 horas, de informações sobre a eventual transmissão do show do músico Roger Waters, que integra a programação cultural da posse.</p>\n\n<p>A <strong>EBC</strong> esclareceu que não é ré na ação civil pública, movida contra a União, e que apresentará as informações solicitadas pela Justiça dentro do prazo estabelecido.</p>\n\n<p>A decisão foi assinada pela juíza Ivana Pacheco, em ação ajuizada pela Aviva18, entidade que afirma atuar no enfrentamento ao antissemitismo e ao racismo e na defesa dos direitos humanos.</p>\n\n<p>A organização solicita esclarecimentos sobre a eventual utilização de estruturas e equipamentos públicos na apresentação, incluindo telões, equipamentos de sonorização, canais institucionais e sinal de transmissão.</p>\n\n<p>A participação de Roger Waters no festival tem sido questionada por setores da comunidade judaica, que acusam o músico de declarações antissemitas. O artista rejeita as acusações.</p>\n\n<p>A entidade afirma que o objetivo da ação é impedir a utilização de estruturas oficiais para a veiculação de conteúdos discriminatórios ou antissemitas e ressalta que não solicitou o cancelamento do show.</p>\n\nNota da <strong>EBC</strong>\n\n<p><strong>Confira a íntegra do comunicado:</strong></p>\n\n<p><em>A <strong>Empresa Brasil de Comunicação </strong>(<strong>EBC</strong>) esclarece que sua responsabilidade pela geração e distribuição do sinal está restrita ao pool de transmissão da cerimônia oficial de posse do presidente da República, não sendo responsável pela geração do sinal dos shows que integram a programação do festival cultural.</em></p>\n\n<p><em>A <strong>EBC</strong> receberá o sinal do festival e avalia a possibilidade de sua exibição na <strong>TV Brasil</strong>, assim como faz regularmente com outros eventos de relevância artística e cultural, a exemplo do Carnaval, dos festejos juninos, da Noite da Beleza Negra e do Festival de Música da Rádio Educadora.</em></p>\n\n<p><em>A valorização e a difusão da cultura integram a missão institucional da comunicação pública.</em></p>\n\n<p><em>A <strong>EBC</strong> foi intimada a prestar informações na ação civil pública movida contra a União, da qual não é ré, e apresentará os esclarecimentos à Justiça Federal dentro do prazo.</em></p>",
+   "imagem": "dados/imagens/ebc-esclarece-atuacao-na-cobertura-da-posse.jpg",
+   "autor": "Agência Brasil",
+   "data_iso": "2026-12-27T14:19:00-03:00",
+   "editoria": "Justiça",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ebc-esclarece-atuacao-na-cobertura-da-posse",
+   "tags": [
+    "EBC",
+    "Empresa Brasil de Comunicação",
+    "posse presidencial",
+    "TV Brasil",
+    "Roger Waters"
+   ]
+  },
   {
    "id": "inmet-faz-novos-alertas-calor-intenso-tempestade-e-baixa-umidade",
    "titulo": "Inmet faz novos alertas: calor intenso, tempestade e baixa umidade",
@@ -75,12 +299,12 @@ window.GM_DADOS = {
    "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/milhares-de-cariocas-sofrem-quinto-dia-de-calor-extremo-sem-energia",
    "tags": [
-    "onda de calor",
+    "Onda de Calor",
+    "Emergência Ambiental",
     "Calor Extremo",
     "Rio de Janeiro",
     "racismo ambiental",
-    "energia elétrica",
-    "Light"
+    "Energia Elétrica"
    ]
   },
   {
@@ -433,59 +657,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "da-misoginia-a-cristofobia",
-   "titulo": "Da misoginia à cristofobia",
-   "resumo": "“Eu sou mulher e católica.” “Eu sou mulher e evangélica.” “E nós somos contra o PL da misoginia.” É assim que as deputadas federais Chris Tonietto (PL-RJ) e Priscila Costa (PL-CE) apresentam, em um vídeo publicado nas redes sociais, sua...",
-   "corpo_html": "“Eu sou mulher e católica.” “Eu sou mulher e evangélica.” “E nós somos contra o PL da misoginia.” É assim que as deputadas federais Chris Tonietto (PL-RJ) e Priscila Costa (PL-CE) apresentam, em um vídeo publicado nas redes sociais, sua oposição ao Projeto de Lei 896/2023, que propõe a criminalização da misoginia. A atuação religiosa […]\n<p><a href=\"https://www.brasildefato.com.br/colunista/ana-carolina-marsicano/2026/12/26/da-misoginia-a-cristofobia/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Ana Carolina Marsicano",
-   "data_iso": "2026-12-26T17:01:42+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/colunista/ana-carolina-marsicano/2026/12/26/da-misoginia-a-cristofobia/",
-   "tags": [
-    "agenda conservadora",
-    "aliança conservadora",
-    "bancada evangélica",
-    "fundamentalismo cristão",
-    "mulheres evangélicas conservadoras",
-    "pernambuco"
-   ]
-  },
-  {
-   "id": "mao-sem-altar-nem-caricatura",
-   "titulo": "Mao sem altar nem caricatura",
-   "resumo": "“É preciso amar o povo para servi-lo.” Barbara Easley-Cox, Partido dos Panteras Negras Em 26 de dezembro de 1893, nascia em Shaoshan, na província de Hunan, Mao Zedong (também grafado como Mao Tsé-Tung). Seu pensamento político segue como...",
-   "corpo_html": "“É preciso amar o povo para servi-lo.” Barbara Easley-Cox, Partido dos Panteras Negras Em 26 de dezembro de 1893, nascia em Shaoshan, na província de Hunan, Mao Zedong (também grafado como Mao Tsé-Tung). Seu pensamento político segue como referência para quem reivindica e estuda as revoluções sociais. Sua formação é inseparável do chamado século da […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/26/mao-sem-altar-nem-caricatura/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Leidiano Farias",
-   "data_iso": "2026-12-26T16:55:32+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/26/mao-sem-altar-nem-caricatura/",
-   "tags": [
-    "Internacional",
-    "análise das classes",
-    "Barbara Easley-Cox",
-    "camponeses",
-    "Classe Operária",
-    "contradição principal"
-   ]
-  },
-  {
-   "id": "lula-confirma-fatima-bezerra-nas-mulheres-e-kassab-nas-cidades-e-cobra-apoio-no-congresso",
-   "titulo": "Lula confirma Fátima Bezerra nas Mulheres e Kassab nas Cidades e cobra apoio no Congresso",
-   "resumo": "O presidente Luiz Inácio Lula da Silva (PT) anunciou neste sábado (26) que a governadora do Rio Grande do Norte, Fátima Bezerra (PT), será a ministra das Mulheres em seu quarto mandato. Lula também confirmou o presidente nacional do...",
-   "corpo_html": "O presidente Luiz Inácio Lula da Silva (PT) anunciou neste sábado (26) que a governadora do Rio Grande do Norte, Fátima Bezerra (PT), será a ministra das Mulheres em seu quarto mandato. Lula também confirmou o presidente nacional do Partido Social Democrático (PSD), Gilberto Kassab, no comando do Ministério das Cidades. Durante transmissão ao vivo […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/26/lula-confirma-fatima-bezerra-nas-mulheres-e-kassab-nas-cidades-e-cobra-apoio-no-congresso/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-26T16:12:01+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/26/lula-confirma-fatima-bezerra-nas-mulheres-e-kassab-nas-cidades-e-cobra-apoio-no-congresso/",
-   "tags": []
-  },
-  {
    "id": "lula-lamenta-incendio-em-lar-de-idosos-de-sc-e-promete-fiscalizacao",
    "titulo": "Lula lamenta incêndio em lar de idosos de SC e promete fiscalização",
    "resumo": "O presidente Luiz Inácio Lula da Silva se manifestou nesse sábado (26) sobre o trágico incêndio em um lar de idosos no município de Porto Belo (SC), que deixou 14 mortos e outros sete feridos. A tragédia ocorreu na noite de sexta-feira...",
@@ -684,23 +855,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "banco-do-brasil-passa-vender-esim-dos-correios-por-aplicativo",
-   "titulo": "Banco do Brasil passa a vender eSIM dos Correios por aplicativo",
-   "resumo": "O Banco do Brasil (BB) passou a oferecer o eSIM Correios Celular no Shopping BB, marketplace integrado ao aplicativo da instituição. A novidade permite contratar linhas móveis pré-pagas diretamente pelo App BB, sem a necessidade de...",
-   "corpo_html": "<p><strong>O Banco do Brasil (BB) passou a oferecer o eSIM Correios Celular no Shopping BB, marketplace integrado ao aplicativo da instituição. A novidade permite contratar linhas móveis pré-pagas diretamente pelo App BB, sem a necessidade de adquirir um chip físico.</strong></p>\n\n<p>A funcionalidade utiliza a estrutura tecnológica já empregada na comercialização de gift cards (cartões de presente). Segundo o banco, o modelo facilita a inclusão de novos serviços e pode ser ampliado para outras ofertas e parceiros.</p>\n\nPlanos e contratação\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/calor-deve-predominar-na-maior-parte-do-pais\" target=\"_blank\" rel=\"noopener nofollow\">Onda de calor predomina em grande parte do país neste Natal .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/brincar-com-criancas-pode-ser-o-melhor-presente-diz-pesquisadora\" target=\"_blank\" rel=\"noopener nofollow\">Brincar com as crianças pode ser o melhor presente, diz pesquisadora .</a></li></ul><strong>Os planos disponíveis custam entre R$ 30 e R$ 75, com franquias de internet de 10 gigabytes (GB) a 35 GB. O eSIM tem custo inicial de R$ 5.</strong></p>\n\n<p><strong>Para contratar o serviço, o cliente deve consultar os planos no aplicativo, verificar se o smartphone é compatível com a tecnologia e concluir o pagamento. Após a confirmação, recebe um Código QR e um código para instalar o eSIM no aparelho.</strong></p>\n\n<p>A ativação da linha exige a realização de uma ligação, seguindo as orientações da Correios Celular.</p>\n\n<p>O pagamento pode ser feito por débito em conta-corrente ou poupança, cartão de crédito ou pontos Livelo.</p>\n\nServiços integrados\n\n<p>A chegada do eSIM amplia a oferta de soluções de telefonia disponíveis no Shopping BB. A plataforma já comercializa smartphones, oferece assinatura de aparelhos, seguros para celulares e recargas de linhas pré-pagas.</p>\n\n<p>Desde dezembro de 2024, os clientes também podem recarregar linhas da Correios Celular pelo aplicativo. Com a nova opção, passam a ter acesso à contratação de uma linha e às recargas posteriores em um único ambiente digital.</p>\n\n<p>A iniciativa também amplia os canais de distribuição da operadora, por meio de uma solução desenvolvida com parceiros responsáveis pela integração tecnológica e pela operação de telefonia.</p>\n\nMarketplace do banco\n\n<p>O Shopping BB é o marketplace do Banco do Brasil integrado ao aplicativo da instituição. A plataforma reúne lojas, marcas, produtos e serviços, além de oferecer benefícios como <em>cashback</em> (devolução parcial de compras), cartões de presentes, recargas e condições especiais de pagamento.</p>\n\n<p>A inclusão do eSIM faz parte da estratégia do banco de ampliar o ecossistema digital e diversificar os serviços disponíveis aos clientes.</p>",
-   "imagem": "dados/imagens/banco-do-brasil-passa-vender-esim-dos-correios-por-aplicativo.jpg",
-   "autor": "Wellton Máximo - Repórter da Agência Brasil",
-   "data_iso": "2026-12-25T16:02:00-03:00",
-   "editoria": "Geral",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/banco-do-brasil-passa-vender-esim-dos-correios-por-aplicativo",
-   "tags": [
-    "eSim",
-    "Correios",
-    "bb"
-   ]
-  },
-  {
    "id": "mato-grosso-do-sul-sofre-com-chuvas-duas-mortes-foram-confirmadas",
    "titulo": "Mato Grosso do Sul sofre com chuvas; duas mortes foram confirmadas",
    "resumo": "O El Niño tem mexido com o clima em todo o país. Se em alguns estados o sol forte e o calor intenso têm predominado, como no Rio de Janeiro, Minas Gerais e Bahia, no Mato Grosso do Sul o cenário é diferente. O estado passa o Natal debaixo...",
@@ -853,22 +1007,6 @@ window.GM_DADOS = {
     "segurança",
     "emprego",
     "renda"
-   ]
-  },
-  {
-   "id": "voos-cancelados-causam-impacto-no-aeroporto-internacional-de-guarulhos",
-   "titulo": "Voos cancelados causam impacto no Aeroporto Internacional de Guarulhos",
-   "resumo": "O cancelamento de voos na noite dessa quarta-feira (23) causou impactos no Aeroporto Internacional de Guarulhos, em São Paulo. Vídeos publicados nas redes sociais mostram filas e reclamações de passageiros no terminal aeroportuário. A Gol...",
-   "corpo_html": "<p>O cancelamento de voos na noite dessa quarta-feira (23) causou impactos no Aeroporto Internacional de Guarulhos, em São Paulo. Vídeos publicados nas redes sociais mostram filas e reclamações de passageiros no terminal aeroportuário.</p>\n\n<p><strong>A Gol e a Latam, as duas companhias aéreas com maior número de voos no aeroporto, informaram, em nota, que os cancelamentos foram provocados por condições meteorológicas adversas.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/anac-amplia-presenca-de-fiscais-em-19-aeroportos-do-pais\" target=\"_blank\" rel=\"noopener nofollow\">Anac amplia presença de fiscais em 19 aeroportos do país.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aeroportos-do-pais-devem-receber-85-milhoes-de-passageiros-ate-51\" target=\"_blank\" rel=\"noopener nofollow\">Aeroportos do país devem receber 8,5 milhões de passageiros até 5/1.</a></li></ul><strong>A Latam disse que razões técnicas e operacionais, incluindo meteorologia adversa, cancelaram voos entre quarta e quinta-feira (24).</strong> Considerou que foram fatos \"alheios ao controle da companhia\".</p>\n\n<blockquote>\n<p>\"A companhia informa que realocou os passageiros em outros voos e ofereceu as assistências previstas na Resolução nº 400 da Agência Nacional de Aviação Civil (Anac). A empresa reforça ainda que segue rigorosamente os mais elevados padrões técnicos e operacionais e que tem a segurança dos passageiros e tripulantes como valor inegociável\".</p>\n</blockquote>\n\n<p><strong>A Gol informou que as condições meteorológicas adversas, registradas na noite de quarta-feira, causaram impacto em suas operações, resultando em voos cancelados e alternados, o que fez com que alguns passageiros perdessem suas conexões</strong>.</p>\n\n<blockquote>\n<p>\"A companhia criou voos extras para atender parte dos clientes afetados e segue atuando para minimizar os impactos, com a reacomodação dos passageiros, conforme a disponibilidade de voos próprios e das congêneres. Todas as ações em relação aos voos impactados foram tomadas com foco na segurança, valor número um da GOL\", afirmou em nota.</p>\n</blockquote>\n\n<p><strong>Segundo a concessionária GRU Airport, a previsão é de que no período de Natal circulem pelo aeroporto 833 mil passageiros, sendo 528 mil em voos domésticos e 305 mil em internacionais.</strong></p>",
-   "imagem": "dados/imagens/voos-cancelados-causam-impacto-no-aeroporto-internacional-de-guarulhos.jpg",
-   "autor": "Vitor Abdala - Repórter da Agência Brasil",
-   "data_iso": "2026-12-24T18:05:00-03:00",
-   "editoria": "Geral",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/voos-cancelados-causam-impacto-no-aeroporto-internacional-de-guarulhos",
-   "tags": [
-    "Aeroporto de Guarulhos",
-    "Voos Cancelados"
    ]
   },
   {
@@ -1130,6 +1268,45 @@ window.GM_DADOS = {
    ]
   },
   {
+   "id": "1855246",
+   "titulo": "ONU marca Dia Internacional contra o Crime Cibernético",
+   "resumo": "Mais de dois terços da população mundial utilizaram a internet em 2023; criminosos utilizam vírus, links maliciosos, invadem contas para roubar dados, dinheiro e informações valiosas e depois, em muitos casos, pedir resgate.",
+   "corpo_html": "Mais de dois terços da população mundial utilizaram a internet em 2023; criminosos utilizam vírus, links maliciosos, invadem contas para roubar dados, dinheiro e informações valiosas e depois, em muitos casos, pedir resgate.",
+   "imagem": "dados/imagens/1855246.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-24T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855246",
+   "tags": []
+  },
+  {
+   "id": "1855243",
+   "titulo": "Quênia informa estar há mais de 40 dias sem qualquer caso de ebola",
+   "resumo": "Nação africana atuou para conter disseminação da doença, monitorando infectados e pessoas com quem entraram em contato direto; ao todo, foram nove notificações, com duas mortes e sete recuperações; OMS elogia ação conjunta entre governo,...",
+   "corpo_html": "Nação africana atuou para conter disseminação da doença, monitorando infectados e pessoas com quem entraram em contato direto; ao todo, foram nove notificações, com duas mortes e sete recuperações; OMS elogia ação conjunta entre governo, profissionais de saúde e população.&nbsp;",
+   "imagem": "dados/imagens/1855243.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-24T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855243",
+   "tags": []
+  },
+  {
+   "id": "1855237",
+   "titulo": "Missão de Apuração sobre Irã alerta para aumento da repressão",
+   "resumo": "Especialistas em direitos humanos divulgam comunicado um ano após protestos sobre crise econômica e a resposta brutal do governo; autoridades usam confrontos com Estados Unidos e Israel como “pretexto” para impor leis punitivas e pena de...",
+   "corpo_html": "Especialistas em direitos humanos divulgam comunicado um ano após protestos sobre crise econômica e a resposta brutal do governo; autoridades usam confrontos com Estados Unidos e Israel como “pretexto” para impor leis punitivas e pena de morte, diz texto.",
+   "imagem": "dados/imagens/1855237.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-24T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855237",
+   "tags": []
+  },
+  {
    "id": "recordar-tv-especial-de-natal-celebra-clara-nunes-na-tv-brasil",
    "titulo": "Recordar TV especial de Natal celebra Clara Nunes na TV Brasil",
    "resumo": "Na noite de Natal, o Recordar TV ganha a voz e a presença luminosa de Clara Nunes, em uma edição do clássico programa É preciso cantar, da extinta TVE do Rio de Janeiro. Gravado em 1979 e preservado no acervo da TV Brasil, o especial vai...",
@@ -1251,23 +1428,6 @@ window.GM_DADOS = {
     "Wellington Dias",
     "MDS",
     "Lula"
-   ]
-  },
-  {
-   "id": "receita-apreende-produtos-com-indicios-de-irregularidades-no-rio",
-   "titulo": "Receita apreende produtos com indícios de irregularidades no Rio",
-   "resumo": "A Receita Federal apreendeu nesta semana cinco contêineres com 111 toneladas de mercadorias durante ações de fiscalização no Porto do Rio de Janeiro. As cargas, avaliadas em R$ 50 milhões e provenientes da China, apresentavam indícios de...",
-   "corpo_html": "<p>A Receita Federal apreendeu nesta semana cinco contêineres com 111 toneladas de mercadorias durante ações de fiscalização no Porto do Rio de Janeiro.</p>\n\n<p><strong>As cargas, avaliadas em R$ 50 milhões e provenientes da China, apresentavam indícios de falsa declaração de conteúdo e violações de direitos de propriedade intelectual</strong>.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-abre-consulta-lote-da-malha-fina-do-imposto-de-renda\" target=\"_blank\" rel=\"noopener nofollow\">Receita abre consulta a lote da malha fina do Imposto de renda.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pf-indicia-paulo-guedes-por-suspeita-de-fraude-com-criptomoedas\" target=\"_blank\" rel=\"noopener nofollow\">PF indicia Paulo Guedes por suspeita de fraude com criptomoedas.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/pf-faz-operacao-em-enderecos-ligados-flavio-bolsonaro-e-willer-tomaz\" target=\"_blank\" rel=\"noopener nofollow\">PF faz operação em endereços ligados a Flávio Bolsonaro e Willer Tomaz.</a></li></ul>Entre os produtos apreendidos estavam grandes quantidades de camisas de times de futebol e óculos de sol com indícios de falsificação, confirmada pelos representantes das marcas envolvidas.</p>\n\n<p>A fiscalização identificou ainda aproximadamente 100 mil adesivos com logotipos de marcas conhecidas do setor de vestuário e moda, que poderiam ser utilizados para conferir aparência de autenticidade a produtos de outras origens.</p>\n\n<p>Também foram encontradas maquiagens e produtos dermocosméticos com suspeita de falsificação, além de cartões de memória, todos não declarados na documentação de importação.</p>\n\n<p>Materiais escolares não declarados, como cadernos e canetas com estampas de personagens de marcas e franquias conhecidas, foram igualmente apreendidos. A possível reprodução não autorizada desses elementos visuais está sob verificação.</p>\n\n<p>O órgão acrescenta que foram localizados 500 aparelhos celulares nos contêineres, mas esses produtos estavam identificados e serão considerados na apuração das irregularidades aduaneiras.</p>\n\nRiscos\n\n<p>A Receita Federal alerta que a comercialização de produtos falsificados pode representar riscos à saúde dos consumidores.</p>\n\n<p>Óculos de sol sem proteção adequada contra a radiação ultravioleta (UV) podem comprometer a saúde ocular, enquanto maquiagens e dermocosméticos sem comprovação de origem, autenticidade e regularidade sanitária podem prejudicar a saúde.</p>",
-   "imagem": "dados/imagens/receita-apreende-produtos-com-indicios-de-irregularidades-no-rio.jpg",
-   "autor": "Douglas Corrêa - repórter da Agência Brasil",
-   "data_iso": "2026-12-23T18:06:00-03:00",
-   "editoria": "Economia",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-apreende-produtos-com-indicios-de-irregularidades-no-rio",
-   "tags": [
-    "Receita Federal",
-    "Porto do Rio de Janeiro",
-    "Rio de Janeiro"
    ]
   },
   {
@@ -1549,6 +1709,71 @@ window.GM_DADOS = {
    ]
   },
   {
+   "id": "1855245",
+   "titulo": "Assembleia Geral da ONU aprova Catherine Pollard como secretária-geral interina",
+   "resumo": "Endossada por aclamação na Assembleia Geral, Pollard se torna a primeira mulher a liderar as Nações Unidas, mandato inicial segue até 28 de fevereiro; em discurso, ela disse que assume cargo com “um profundo sentimento de humildade”.",
+   "corpo_html": "Endossada por aclamação na Assembleia Geral, Pollard se torna a primeira mulher a liderar as Nações Unidas, mandato inicial segue até 28 de fevereiro; em discurso, ela disse que assume cargo com “um profundo sentimento de humildade”.",
+   "imagem": "dados/imagens/1855245.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-23T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855245",
+   "tags": []
+  },
+  {
+   "id": "1855239",
+   "titulo": "Guterres lembra que milhares de pessoas passarão Natal em países em guerra",
+   "resumo": "Líder da ONU descreve situações deploráveis de frio, fome e medo que assola populações acuadas por conflitos ao redor do globo; ele pediu ações concretas pela paz nesta época do ano e após; ao ser perguntado, disse ter \"ótima impressão\" de...",
+   "corpo_html": "Líder da ONU descreve situações deploráveis de frio, fome e medo que assola populações acuadas por conflitos ao redor do globo; ele pediu ações concretas pela paz nesta época do ano e após; ao ser perguntado, disse ter \"ótima impressão\" de Catherine Pollard, indicada a secretária-geral interina.",
+   "imagem": "dados/imagens/1855239.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-23T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855239",
+   "tags": []
+  },
+  {
+   "id": "1855233",
+   "titulo": "Português também é língua de ópera, diz tenor angolano Nelson Ebo",
+   "resumo": "Artista que brilhou em locais de concerto de renome mundial, como Carnegie Hall, quer transformar poesia lusófona em música lírica; ele diz que do semba de Angola à ópera, tudo cabe no português; Ebo foi descoberto ainda adolescente pelo...",
+   "corpo_html": "Artista que brilhou em locais de concerto de renome mundial, como Carnegie Hall, quer transformar poesia lusófona em música lírica; ele diz que do semba de Angola à ópera, tudo cabe no português; Ebo foi descoberto ainda adolescente pelo ex-secretário-geral da ONU, Kofi Annan.&nbsp;",
+   "imagem": "dados/imagens/1855233.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-23T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855233",
+   "tags": []
+  },
+  {
+   "id": "1855236",
+   "titulo": "ONU supera meta de ajuda humanitária e alcança 95 milhões de pessoas este ano",
+   "resumo": "Planejamento inicial era atender 87 milhões; apesar de apenas 46% das necessidades de financiamento terem sido entregues, foco em coordenação e parcerias gerou resultados acima do esperado; em 2027 a organização pretende auxiliar 148...",
+   "corpo_html": "Planejamento inicial era atender 87 milhões; apesar de apenas 46% das necessidades de financiamento terem sido entregues, foco em coordenação e parcerias gerou resultados acima do esperado; em 2027 a organização pretende auxiliar 148 milhões de pessoas afetadas por crises.&nbsp;",
+   "imagem": "dados/imagens/1855236.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-23T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855236",
+   "tags": []
+  },
+  {
+   "id": "1855232",
+   "titulo": "Agência propõe seguro climático contra efeitos do El Niño na América Latina e Caribe",
+   "resumo": "Fenômeno climático ameaça colheitas e segurança alimentar; proposta que ajudar mais 116 mil pessoas na Guatemala, no Haiti e em Honduras; meta é apoiar governos a se prepararem com serviços financeiros e sistemas de alerta precoce; até 16...",
+   "corpo_html": "Fenômeno climático ameaça colheitas e segurança alimentar; proposta que ajudar mais 116 mil pessoas na Guatemala, no Haiti e em Honduras; meta é apoiar governos a se prepararem com serviços financeiros e sistemas de alerta precoce; até 16 milhões a mais podem enfrentar fome aguda até final deste ano.",
+   "imagem": "dados/imagens/1855232.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-23T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855232",
+   "tags": []
+  },
+  {
    "id": "rui-tavares-as-guerras-culturais-nao-sao-opcionais",
    "titulo": "Rui Tavares: “As guerras culturais não são opcionais”",
    "resumo": "Historiador, escritor, ensaísta e ex-deputado da Assembleia Legislativa de Portugal, Rui Tavares tem uma produção variada, tendo publicado dez livros sobre história e política, como A Ironia do Projeto Europeu, Esquerda e Direita: Guia...",
@@ -1739,21 +1964,56 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "andre-mendonca-suspende-julgamento-de-decisoes-monocraticas",
-   "titulo": "André Mendonça suspende julgamento de decisões monocráticas",
-   "resumo": "O ministro do Supremo Tribunal Federal (STF), André Mendonça, solicitou prazo maior, por meio de pedido de vista, para votar sobre os limites das decisões monocráticas, que permitem aos juízes tomar decisões individuais contrárias às...",
-   "corpo_html": "<p><strong>O ministro do Supremo Tribunal Federal (STF), André Mendonça, solicitou prazo maior, por meio de pedido de vista, para votar sobre os limites das decisões monocráticas, que permitem aos juízes tomar decisões individuais contrárias às decisões anteriores, sem consultar a Corte.</strong></p>\n\n<p>Com o pedido de Mendonça, o julgamento iniciado nesta segunda-feira (21) foi suspenso por até 90 dias, com o início da contagem a partir do dia 1º de fevereiro, quando termina o recesso do Judiciário.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/gilmar-mendes-vota-contra-guerra-de-decisoes-monocraticas-no-stf\" target=\"_blank\" rel=\"noopener nofollow\">Gilmar Mendes vota contra guerra de decisões monocráticas no STF.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/comeca-hoje-julgamento-sobre-decisoes-monocraticas-no-stf\" target=\"_blank\" rel=\"noopener nofollow\">Começa hoje julgamento sobre decisões monocráticas no STF.</a></li></ul><strong>Antes da suspensão, o ministro Gilmar Mendes <a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/gilmar-mendes-vota-contra-guerra-de-decisoes-monocraticas-no-stf\" target=\"_blank\" rel=\"noopener nofollow\">já havia votado contra as decisões monocráticas</a>, com o objetivo de evitar que os magistrados suspendam ou modifiquem, individualmente, decisões de outros ministros.</strong></p>\n\n<p>O julgamento foi iniciado após a apresentação de questão de ordem, pelo próprio ministro Gilmar Mendes, após uma sequência de decisões sobre a diplomação do ex-procurador e senador eleito pelo Paraná Deltan Dallagnol (Novo).</p>\n\n<p><strong>O ministro Flávio Dino havia determinado a suspensão da diplomação de Dallagnol como senador e teve a decisão confirmada pela Primeira Turma do STF. Uma decisão individual do ministro Luiz Fux derrubou a ordem de Dino e autorizou a diplomação.</strong></p>\n\n<p>A sessão que julga a questão de ordem ocorre em plenário virtual após convocação do presidente do STF, ministro Edson Fachin, durante o recesso da Corte, justificado por uma instabilidade jurídica sobre a diplomação de Dallagnol.</p>\n\nConsenso\n\n<p>Após a manifestação de Mendonça, com o pedido de vista, o gabinete do ministro Edson Fachin divulgou nota à imprensa informando que iniciará conversa com os integrantes da Corte em busca de um consenso.</p>\n\n<p>“O fato processual não suspende as responsabilidades institucionais da Presidência, cujo exercício não pode ficar condicionado às vicissitudes da tramitação de um processo”, destaca o comunicado.</p>",
-   "imagem": "dados/imagens/andre-mendonca-suspende-julgamento-de-decisoes-monocraticas.jpg",
-   "autor": "Fabíola Sinimbú - Repórter da Agência Brasil",
-   "data_iso": "2026-12-22T10:17:00-03:00",
-   "editoria": "Justiça",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/andre-mendonca-suspende-julgamento-de-decisoes-monocraticas",
-   "tags": [
-    "André Mendonça",
-    "stf",
-    "decisões monocráticas"
-   ]
+   "id": "1855230",
+   "titulo": "Crianças ucranianas passam seu quinto Natal fugindo da guerra",
+   "resumo": "Unicef alerta para aumento de 79% nas vítimas infantis; menores estão passando boa parte da infância em abrigos e escolas subterrâneas; alertas de ataque aéreo afetaram em média dezenas horas de aprendizado em toda a Ucrânia em apenas um...",
+   "corpo_html": "Unicef alerta para aumento de 79% nas vítimas infantis; menores estão passando boa parte da infância em abrigos e escolas subterrâneas; alertas de ataque aéreo afetaram em média dezenas horas de aprendizado em toda a Ucrânia em apenas um trimestre.",
+   "imagem": "dados/imagens/1855230.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-22T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855230",
+   "tags": []
+  },
+  {
+   "id": "1855221",
+   "titulo": "ONU pede ação urgente contra risco de fome no Sudão do Sul",
+   "resumo": "Agências precisam de apoio com envio de alimentação, nutrição e meios de subsistência para prevenir a fome e salvar vidas antes do período de escassez, momento em que a crise pode se agravar.",
+   "corpo_html": "Agências precisam de apoio com envio de alimentação, nutrição e meios de subsistência para prevenir a fome e salvar vidas antes do período de escassez, momento em que a crise pode se agravar.",
+   "imagem": "dados/imagens/1855221.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-22T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855221",
+   "tags": []
+  },
+  {
+   "id": "1855217",
+   "titulo": "Agência da ONU afirma que comida no Haiti é questão de estabilidade política",
+   "resumo": "Diretor executivo do Programa Mundial de Alimentos diz que paz e segurança alimentar caminham juntas; WFP informou que 650 mil crianças receberam merenda escolar; em nota separada, chefe de agência humanitária da ONU pediu proteção para...",
+   "corpo_html": "Diretor executivo do Programa Mundial de Alimentos diz que paz e segurança alimentar caminham juntas; WFP informou que 650 mil crianças receberam merenda escolar; em nota separada, chefe de agência humanitária da ONU pediu proteção para famílias afetadas por aumento da violência.",
+   "imagem": "dados/imagens/1855217.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-22T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855217",
+   "tags": []
+  },
+  {
+   "id": "1855225",
+   "titulo": "Agência da ONU debate navegação em meio a conflitos e avanços tecnológicos",
+   "resumo": "Comitê de Segurança Marítima da OMI abordou ataques contra embarcações comerciais em áreas de tensão; chefe da organização defendeu mecanismo para aumentar proteção de marinheiros; especialistas avançam em regulação de navios autônomos.",
+   "corpo_html": "Comitê de Segurança Marítima da OMI abordou ataques contra embarcações comerciais em áreas de tensão; chefe da organização defendeu mecanismo para aumentar proteção de marinheiros; especialistas avançam em regulação de navios autônomos.",
+   "imagem": "dados/imagens/1855225.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-22T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855225",
+   "tags": []
   },
   {
    "id": "sao-paulo-distribui-2800-frascos-de-vacina-contra-virus-mpox",
@@ -1881,24 +2141,6 @@ window.GM_DADOS = {
     "Justiça",
     "LEI MARIA DA PENHA",
     "Feminicídio"
-   ]
-  },
-  {
-   "id": "ouvidor-da-policia-cobra-acionamento-automatico-de-cameras-da-pm-de-sp",
-   "titulo": "Ouvidor da Polícia cobra acionamento automático de câmeras da PM de SP",
-   "resumo": "A Ouvidoria da Polícia do Estado de São Paulo criticou o modelo de utilização das câmeras operacionais portáteis (COP) pelos policiais militares durante ocorrências, já que elas dependem de um acionamento do Centro de Operações da Polícia...",
-   "corpo_html": "<p><strong> A Ouvidoria da Polícia do Estado de São Paulo criticou o modelo de utilização das câmeras operacionais portáteis (COP) pelos policiais militares durante ocorrências, já que elas dependem de um acionamento do Centro de Operações da Polícia Militar (Copom) ou do próprio policial. </strong>Com isso, em diversos casos de denúncias contra policiais, as imagens não existem.</p>\n\n<p><strong>O ouvidor do órgão, Mauro Caseri, destacou a necessidade de que haja o acionamento remoto ou automático das câmeras em todos os atendimentos, o que ainda não é realidade.</strong> Ele disse também que continuará defendendo que o estado adquira mais câmeras corporais para que todos os policiais portem o equipamento.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/direitoshumanos/noticia/2026-12/mortes-violentas-intencionais-caem-94-nos-11-primeiros-meses-do-ano\" target=\"_blank\" rel=\"noopener nofollow\">Mortes violentas intencionais caem 9,4% nos 11 primeiros meses do ano.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/mulheres-de-15-49-anos-avaliam-saude-fisica-e-mental-como-muito-boa\" target=\"_blank\" rel=\"noopener nofollow\">Mulheres de 15 a 49 anos avaliam saúde física e mental como muito boa .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/ibge-4-milhoes-de-brasileiras-sofreram-violencia-sexual-ate-os-9-anos\" target=\"_blank\" rel=\"noopener nofollow\">IBGE: 4 milhões de brasileiras sofreram violência sexual até os 9 anos.</a></li></ul>Caseri relatou que o acionamento das câmeras ocorre remotamente pelo Copom a partir de ocorrências registradas ou quando a equipe é despachada para ações, sem a necessidade de que o próprio policial acione o equipamento.</p>\n\n<blockquote>\n<p>“Essas câmeras novas trazem uma inovação, elas são disparadas pelo Copom. Quando o Copom recebe o pedido de policiamento, ele aciona [os policiais] e aciona as câmeras dos policiais”, explicou Caseri.</p>\n</blockquote>\n\n<p>Ele acrescenta que, “quando esse policial chega na ocorrência, se ele pedir apoio de outras viaturas, aquelas que chegarem num raio de 10 metros serão acionadas por Bluetooth. Então todo mundo que chegar naquele momento, naquela ocorrência, vai ter suas câmeras ligadas.”</p>\n\n<p>No entanto, ressalta o ouvidor, há situações em que não há o acionamento pelo Copom, e isso fica a critério do policial.</p>\n\n<blockquote>\n<p>“De 15 a 20% das ocorrências não são acionadas pelo Copom. São ocorrências em que o policial ou a viatura está passando, e alguém chama ou ele percebe [alguma situação]. Essas dependem exclusivamente de o policial acionar [as câmeras]”, disse o ouvidor.</p>\n</blockquote>\n\n<p>Ele defende que o estado busque soluções para que as câmeras sejam acionadas independentemente da decisão do policial, a fim de que haja uma cobertura integral dos atendimentos. “Vinte por cento é um número muito grande de ocorrências que não estão cobertas pelas câmeras.”</p>\n\n<p><strong>Além disso, Caseri destacou a importância do uso de armas menos letais, como os dispositivos de eletrochoque de disparo à distância que imobiliza a pessoa atingida, e a necessidade de formação dos policiais para utilização das ferramentas. </strong></p>\n\n<p><strong>Ele afirma que atualmente o número desses equipamentos também é insuficiente. </strong></p>\n\n<p>Caseri acrescenta que não basta ter a ferramenta, é preciso que haja treinamento, protocolos específicos e até mudanças na formação dos policiais. “A tecnologia tem que ser incorporada na atividade policial e tem que ter protocolo para isso. Tem que ter formação.”</p>\n\n<blockquote>\n<p>“O policial precisa treinar, precisa ser colocado em situação para saber como é que ele responde. E, se ele não responder de maneira adequada numa simulação, você trabalha até que ele possa responder de maneira adequada”, finalizou o ouvidor.</p>\n</blockquote>",
-   "imagem": "dados/imagens/ouvidor-da-policia-cobra-acionamento-automatico-de-cameras-da-pm-de-sp.jpg",
-   "autor": "Camila Boehm - Repórter da Agência Brasil",
-   "data_iso": "2026-12-21T19:04:00-03:00",
-   "editoria": "Direitos Humanos",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/ouvidor-da-policia-cobra-acionamento-automatico-de-cameras-da-pm-de-sp",
-   "tags": [
-    "câmeras corporais",
-    "PMSP",
-    "Polícia de São Paulo",
-    "Violência Policial"
    ]
   },
   {
@@ -2335,25 +2577,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "enamed-49-cursos-de-medicina-ficam-com-nota-maxima-no-exame",
-   "titulo": "Enamed: 49 cursos de medicina ficam com nota máxima no exame",
-   "resumo": "O Ministério da Educação (MEC) informou, nesta quarta-feira (16), que 49 cursos de medicina no país tiveram nota máxima (5) no Exame Nacional de Avaliação da Formação Médica (Enamed). Ao todo, estudantes de 352 cursos fizeram a prova. O...",
-   "corpo_html": "<p>O Ministério da Educação (MEC) informou, nesta quarta-feira (16), que 49 cursos de medicina no país tiveram nota máxima (5) no Exame Nacional de Avaliação da Formação Médica (Enamed). Ao todo, estudantes de 352 cursos fizeram a prova. O exame é obrigatório para o exercício da profissão no Brasil. </p>\n\n<p><strong>Entre os cursos com nota máxima, 36 são de faculdades públicas (19 federais e 17 estaduais), o equivalente a 73,5% do total dos mais bem avaliados.</strong> Entre todas as instituições de ensino superior, 114 públicas fizeram a prova ou 32,4% do total. Ainda, entre aqueles com notas máximas, dez foram de instituições privadas e três comunitárias. </p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/hospitais-privados-oferecem-vagas-em-cursos-de-medicina-em-2027\" target=\"_blank\" rel=\"noopener nofollow\">Hospitais privados oferecem vagas em cursos de medicina em 2027.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-sanciona-exame-que-ira-avaliar-qualidade-de-alunos-de-medicina\" target=\"_blank\" rel=\"noopener nofollow\">Lula sanciona exame que irá avaliar qualidade de alunos de medicina .</a></li></ul>Os 49 cursos com nota máxima no Enamed estão distribuídos por 16 estados e o Distrito Federal. São Paulo (com 12), Minas Gerais (com sete), Paraná (com seis), Pernambuco (com quatro), Distrito Federal e Rio Grande do Sul (ambos com três) foram as unidades federativas que tiveram mais cursos com a nota máxima. </p>\n\n<p><strong>Os estados que não tiveram cursos com nota cinco foram o Acre, Amazonas, Amapá, o Maranhão, Mato Grosso do Sul, Rondônia, Roraima, Santa Catarina e Sergipe</strong>. A quantidade de notas máximas neste ano é a mesma de 2025, que também foi de 49 cursos. </p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da Agência Brasil no WhatsApp</a></p>\n\nEvolução das notas\n\n<p><strong>Cresceu, porém, o número de cursos com nota 4. Passou de 114, em 2025, para 132 neste ano.</strong> Os de notas três também aumentaram: de 80 para 103. Por outro lado, diminuiu a quantidade de cursos com desempenho insatisfatório: notas 2 ou 1. Foi de 107 para 58. </p>\n\n<p><strong>A proficiência no Enamed como requisito para exercer a profissão consta em medida provisória assinada pelo presidente Luiz Inácio Lula da Silva</strong></p>\n\n<p> A MP cria a política integrada para formação médica no país e também estabelece que o Enamed será aplicado, obrigatoriamente, a cada seis meses pelo Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (Inep), a todos os estudantes concluintes de cursos de medicina no Brasil. O graduado que não obtiver avaliação satisfatória no Enamed poderá refazê-la em edições semestrais seguintes.</p>\n\nResultados individuais\n\n<p>O Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (Inep) divulgou, no dia 4 deste mês, os resultados individuais do Enamed para os estudantes do quarto ano, concluintes dos cursos de medicina e participantes graduados. O desempenho individual ficou disponível no sistema do exame, mediante login e senha da conta gov.br. </p>\n\n<p>O Inep disponibilizou as versões definitivas dos gabaritos das provas da aplicação regular e da reaplicação, bem como os resultados dos recursos interpostos contra os gabaritos preliminares de ambas as aplicações. A aplicação regular do Enamed 2026 ocorreu em 13 de setembro, em todos os estados e no Distrito Federal, e a reaplicação, em 18 de outubro.</p>",
-   "imagem": "dados/imagens/enamed-49-cursos-de-medicina-ficam-com-nota-maxima-no-exame.jpg",
-   "autor": "Luiz Claudio Ferreira - Repórter da Agência Brasil",
-   "data_iso": "2026-12-16T10:31:00-03:00",
-   "editoria": "Educação",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/enamed-49-cursos-de-medicina-ficam-com-nota-maxima-no-exame",
-   "tags": [
-    "Enamed",
-    "Cursos",
-    "Medicina",
-    "Nota Máxima",
-    "MEC"
-   ]
-  },
-  {
    "id": "apos-g20-lula-diz-que-nenhum-pais-deve-buscar-supremacia-sobre-outros",
    "titulo": "Após G20, Lula diz que nenhum país deve buscar supremacia sobre outros",
    "resumo": "O presidente Lula disse nesta terça-feira (15) que nenhum país deve buscar supremacia sobre os outros. E que o Brasil precisa ser respeitado, da mesma forma como respeita países ricos como Estados Unidos e China. As declarações foram dadas...",
@@ -2405,62 +2628,6 @@ window.GM_DADOS = {
     "Canadá",
     "Comércio Internacional",
     "Diplomacia"
-   ]
-  },
-  {
-   "id": "resultado-individual-de-exame-para-docentes-sera-publicado-nesta-terca",
-   "titulo": "Resultado individual de exame para docentes será publicado nesta terça",
-   "resumo": "O Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (Inep) divulga nesta terça-feira (15) o resultado final da Prova Nacional Docente (PND) de 2026 para os candidatos participantes e para secretarias de educação que...",
-   "corpo_html": "<p><strong>O Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (Inep) divulga nesta terça-feira (15) o resultado final da Prova Nacional Docente (PND) de 2026 para os candidatos participantes e para secretarias de educação que aderiram ao exame nacional.</strong></p>\n\n<p>O exame anual tem o objetivo de auxiliar estados, municípios e o Distrito Federal a selecionar professores para as próprias redes de ensino e, desta forma, aumentar o número de docentes efetivos no magistério público do país.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/educacao/noticia/2026-09/pnd-2026-gabaritos-preliminares-estao-disponiveis\" target=\"_blank\" rel=\"noopener nofollow\">PND 2026: gabaritos preliminares já estão disponíveis.</a></li></ul>As notas do PND podem ser usadas nos processos de contratação de professores para a educação básica pública brasileira.</p>\n\n<p>Essa avaliação de docentes foi criada no ano passado e, segundo dados do Ministério da Educação (MEC), o <a href=\"https://agenciabrasil.ebc.com.br/educacao/noticia/2026-09/mais-de-10-mil-professores-sao-selecionados-prova-nacional-docente\" target=\"_blank\" rel=\"noopener nofollow\">Brasil já teve mais</a> de 10 mil professores selecionados pela PND.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil </strong>no WhatsApp</a></p>\n\nComo acessar resultados\n\n<p>Os desempenhos individuais da PND serão disponibilizados durante o dia de hoje ao participante no <a href=\"https://pnd.inep.gov.br/\" target=\"_blank\" rel=\"noopener nofollow\">Sistema PND</a>, por meio do Boletim de Desempenho.</p>\n\n<p>Para ver o resultado da prova, o candidato deve entrar na <a href=\"https://acesso.inep.gov.br/auth/realms/Producao/protocol/openid-connect/auth?client_id=pnd-web&amp;amp;redirect_uri=https%3A%2F%2Fpnd.inep.gov.br%2F%2Fselecionar-edicao&amp;amp;state=dfb58be2-7afa-497d-8f61-a5da169f7f98&amp;amp;nonce=cb8a71d7-892f-4d76-8219-e8dd9535b5e4&amp;amp;response_mode=fragment&amp;amp;response_type=code&amp;amp;scope=openid\" target=\"_blank\" rel=\"noopener nofollow\">Página do Participante</a> no portal oficial da PND, dentro do site do Inep. O usuário deve fazer o login com o número do Cadastro de Pessoa Física (CPF) e a senha da plataforma Gov.br.</p>\n\n<p>A PND 2026 contou com mais de 625,9 mil inscritos. Em 20 de setembro, as provas foram aplicadas em 806 cidades de todo o país. O gabarito preliminar e a grade de correção da questão discursiva foram divulgados em outubro deste ano no <em>site</em> do Inep.</p>\n\nRedes participantes\n\n<p>A edição deste ano conta com a adesão de 2.031 estados, municípios e o Distrito Federal. Entre os entes federativos estão 96% das capitais e 85% dos estados brasileiros, um crescimento superior a 30% em relação à edição anterior. </p>\n\n<p><strong>Do total de participantes, 615 manifestaram interesse em adotar os resultados da prova em seus processos seletivos, ainda em 2026.</strong></p>\n\n<p>Entre os estados estão Alagoas, Mato Grosso do Sul, Paraíba, Rio Grande do Norte, Rio Grande do Sul, Roraima, São Paulo e Sergipe.</p>\n\n<p>Já entre as capitais, pretendem adotar a prova Belém, Belo Horizonte, Boa Vista, Florianópolis, João Pessoa, Natal, Porto Velho, Recife, Rio de Janeiro, Salvador, São Luís, São Paulo e Vitória. </p>\n\nAdesão\n\n<p>A adesão à PND não obriga os municípios a utilizarem o exame em todos os processos seletivos para contratação de professores. Também não há prazo limite para a publicação dos editais, cabendo a cada rede de ensino definir o cronograma conforme suas necessidades de contratação e a organização dos quadros docentes.</p>\n\n<p>Após a divulgação dos resultados, os entes devem acessar o Sistema PND do Inep para consultar as notas somente daqueles docentes que se inscreveram no processo seletivo da rede de ensino local.</p>\n\n<p>Mais informações sobre como utilizar a PND em processo de seleção estão disponíveis no <a href=\"https://www.gov.br/mec/pt-br/mais-professores/documentos/GuiaApoioTcnicoPND2026vf.pdf\" target=\"_blank\" rel=\"noopener nofollow\">Guia de Apoio Técnico</a>, criado pelo Inep.</p>\n\n<p>Os gestores públicos também podem solicitar assessoramento técnico ou esclarecer dúvidas pelos canais oficiais (WhatsApp: (61) 2022-2644; e e-mail: provanacionaldocente@mec.gov.br).</p>\n\nPND\n\n<p>Criada pelo MEC em 2025, a Prova Nacional Docente integra o eixo de Valorização do programa Mais Professores para o Brasil, do governo federal.</p>\n\n<p>O público-alvo são os estudantes concluintes, os graduados em licenciatura e os profissionais da educação que tenham interesse em usar o resultado da prova em processos seletivos das redes de ensino de estados e municípios.</p>\n\n<p>O ministério esclarece que a PND não é um concurso nem é uma certificação pública para o ofício de professor. O exame também não substitui o processo de seleção da rede, que deverá publicar edital próprio, com vagas, cargos e critérios de ingresso. </p>\n\n<p>De acordo com o edital da Prova neste ano (nº 67/2026), a adesão à PND passou a ter validade por tempo indeterminado. Isso significa que as redes de ensino públicas que aderiram poderão utilizar os resultados da prova nos próximos anos sem a necessidade de nova adesão, bastando prever expressamente o uso dos resultados da prova em seus editais de seleção.</p>\n\n<p>Já as redes que tinham formalizado a adesão em 2025 tiveram que renovar o interesse em utilizar a prova em suas seleções de professores próprias.</p>\n\n<p>Anualmente, a prova tem a mesma matriz da avaliação teórica do Exame Nacional de Desempenho dos Estudantes (Enade) das Licenciaturas. Há uma parte de formação geral docente, com 30 questões objetivas e uma discursiva de formação geral, além de 50 questões objetivas de componente específico da área da licenciatura escolhida. Em 2026, foram avaliadas 21 licenciaturas. </p>",
-   "imagem": "dados/imagens/resultado-individual-de-exame-para-docentes-sera-publicado-nesta-terca.jpg",
-   "autor": "Daniella Almeida – Repórter da Agência Brasil",
-   "data_iso": "2026-12-15T11:04:00-03:00",
-   "editoria": "Educação",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/resultado-individual-de-exame-para-docentes-sera-publicado-nesta-terca",
-   "tags": [
-    "PND",
-    "Prova Nacional Docente",
-    "MEC",
-    "Inep"
-   ]
-  },
-  {
-   "id": "avioes-colidem-no-solo-em-aeroporto-de-nova-york",
-   "titulo": "Aviões colidem no solo em aeroporto de Nova York",
-   "resumo": "As caudas de dois aviões colidiram no solo no Aeroporto Internacional John F. Kennedy, em Nova York, durante a madrugada, causando ferimentos leves em três pessoas, mas sem interromper as operações do terminal, informaram autoridades nesta...",
-   "corpo_html": "<p>As caudas de dois aviões colidiram no solo no Aeroporto Internacional John F. Kennedy, em Nova York, durante a madrugada, causando ferimentos leves em três pessoas, mas sem interromper as operações do terminal, informaram autoridades nesta terça-feira (15).</p>\n\n<p><strong>Os aviões envolvidos no incidente foram o voo 008 da El Al Israel Airlines e o voo 5264 da Endeavor Air, de acordo com a Autoridade Portuária de Nova York e Nova Jersey.</strong> A El Al é a companhia aérea de bandeira de Israel, e a Endeavor é uma companhia aérea regional dos Estados Unidos (EUA) de propriedade da Delta.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-08/anvisa-atualiza-regras-de-seguranca-sanitaria-para-avioes-e-aeroportos\" target=\"_blank\" rel=\"noopener nofollow\">Anvisa atualiza regras de segurança sanitária para aviões e aeroportos.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/populacao-pode-opinar-sobre-plano-de-aeroportos-para-proximos-30-anos\" target=\"_blank\" rel=\"noopener nofollow\">População pode opinar sobre plano de aeroportos para próximos 30 anos.</a></li></ul>A Autoridade Portuária acrescentou que o incidente ocorreu por volta de 0h11 no horário da costa leste dos EUA (2h11 de Brasília).</p>\n\n<p><strong>O Corpo de Bombeiros da Cidade de Nova York informou que havia 310 passageiros no total, nos dois aviões, e que o incidente estava sob controle.</strong></p>\n\n<p>Os três feridos recusaram atendimento médico, acrescentou o Corpo de Bombeiros.</p>\n\n<p>A Administração Federal de Aviação dos EUA não respondeu imediatamente a um pedido de comentário fora do horário comercial normal.</p>\n\n<p><strong>A colisão entre as caudas ocorre no momento em que um grupo bipartidário de parlamentares da Câmara e do Senado afirmou, neste mês, ter chegado a acordo sobre uma legislação de segurança da aviação que exigiria que as aeronaves fossem equipadas com tecnologia anticolisão essencial.</strong></p>\n\n<p><em><strong>* É proibida a reprodução deste conteúdo.</strong></em></p>",
-   "imagem": "dados/imagens/avioes-colidem-no-solo-em-aeroporto-de-nova-york.jpeg",
-   "autor": "Sumedha Mukherjee, Chandni Shah e Shubham Kalia - Repórteres da Reuters *",
-   "data_iso": "2026-12-15T09:03:00-03:00",
-   "editoria": "Internacional",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/avioes-colidem-no-solo-em-aeroporto-de-nova-york",
-   "tags": [
-    "aeroporto de Nova York",
-    "aviões",
-    "Colisão",
-    "solo"
-   ]
-  },
-  {
-   "id": "lula-no-g20-apostar-na-desregulamentacao-e-receita-para-catastrofe",
-   "titulo": "Lula no G20: \"Apostar na desregulamentação é receita para catástrofe\"",
-   "resumo": "O presidente Luiz Inácio Lula da Silva criticou a defesa da desregulamentação das grandes economias mundiais para acelerar o desenvolvimento global, defendida pelo atual presidente do G20, o presidente dos Estados Unidos (EUA), Donald...",
-   "corpo_html": "<p><strong>O presidente Luiz Inácio Lula da Silva criticou a defesa da desregulamentação das grandes economias mundiais para acelerar o desenvolvimento global, defendida pelo atual presidente do G20, o presidente dos Estados Unidos (EUA), Donald Trump.</strong></p>\n\n<p> \"Apostar na desregulamentação é receita para catástrofe\", disse Lula ao discursar na primeira rodada da sessão plenária da Cúpula do G20, que tratou sobre Crescimento e Desregulamentação.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-viaja-para-o-g20-e-preve-reunioes-com-china-mexico-e-canada\" target=\"_blank\" rel=\"noopener nofollow\">Lula viaja para o G20 e prevê reuniões com China, México e Canadá.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-11/ia-pode-ajudar-responder-desastres-naturais-dizem-cientistas-ao-g20\" target=\"_blank\" rel=\"noopener nofollow\">IA pode ajudar a responder desastres naturais, dizem cientistas ao G20.</a></li></ul><strong>O brasileiro destacou que transações comerciais devem pautar-se por benefícios mútuos</strong> e que, ao aceitar a continuidade de guerras e discriminações tarifárias, o G20 se afasta de sua principal finalidade de impulsionar o crescimento econômico global.</p>\n\n<blockquote>\n<p>“Ações unilaterais são condenáveis não apenas porque afrontam regras internacionais. Elas também geram graves consequências práticas: desabastecimento, inflação e desemprego”.</p>\n</blockquote>\n\n<p>Em cinco minutos de fala, Lula criticou as decisões do grupo que reúne as 19 maiores economias do mundo e a União Europeia.</p>\n\n<p>&gt;&gt; Siga o canal da Agência Brasil no <a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">WhatsApp</a></p>\n\n<p>Segundo o presidente, a Organização Mundial do Comércio já aponta que a fragmentação do comércio global pode reduzir o Produto Interno Bruto Mundial em até 7% até 2050, e o Sul Global será o mais atingido.</p>\n\n<p><strong>Lula lembrou que esses países já são afetados por um alto endividamento e juros considerados extorsivos, que drenam recursos de nações de renda baixa e média, para as mais desenvolvidas.</strong></p>\n\n<p>“O acesso a fontes de financiamento está encolhendo. Os fluxos de investimento estrangeiro direto para países em desenvolvimento atingiram o menor patamar desde 2005. Pela primeira vez, em 20 anos, bancos multilaterais ofereceram menos fundos do que receberam de volta em pagamento”, destacou Lula.</p>\n\n<p>O presidente ressaltou ainda que a exclusão da África do Sul do G20 contrasta com a proposta de adesão de mais um país europeu ao grupo.</p>\n\n<blockquote>\n<p>“Um G20 equilibrado não admite a ausência de um país fundado como a África do Sul.”</p>\n</blockquote>\n\n<p>Lula também alertou sobre o domínio da Inteligência Artificial por grandes empresas, que pode gerar uma crise econômica como a ocorrida em 2008. Naquele ano, uma bolha especulativa foi criada por grandes bancos sobre o mercado imobiliário.</p>\n\n<p>“As companhias estão financiando umas às outras e alavancando seu valor de mercado em dívidas”, disse.<br>\n </p>\n\n<!-- scald=482975:cheio_8colunas -->\n            \n        \n    <!-- END scald=482975 -->\nPresidente da República, Luiz Inácio Lula da Silva, no G20, em Miami, durante a Sessão I: Crescimento e Desregulamentação<strong> – Foto: Ricardo Stuckert / PR</strong><!--END copyright=482975-->\n\n<p>Ele lembrou que decisões semelhantes à desregulamentação proposta por Trump só aprofundaram as desigualdades globais, e que o modelo neoliberal fracassou.</p>\n\n<blockquote>\n<p>“Pela primeira vez na história existe mais de três mil bilionários no mundo. Enquanto isso, a pobreza ainda aflige mais de 800 milhões de seres humanos.”</p>\n</blockquote>\n\n<p><strong>Lula concluiu o discurso fazendo um apelo aos líderes mundiais pelo fortalecimento do multilateralismo e pelo reforço do papel do Sul Global da Assembleia Geral das Nações Unidas</strong>, <strong>com a eleição da ex-presidente do Chile, Michelle Bachelet, para liderar o organismo internacional.</strong></p>\n\n<p>“É restaurando a credibilidade da ONU e elegendo, pela primeira vez, uma mulher latino-americana como secretária-geral, que encontraremos soluções para desafios comuns”, conclui, Lula.</p>",
-   "imagem": "dados/imagens/lula-no-g20-apostar-na-desregulamentacao-e-receita-para-catastrofe.jpg",
-   "autor": "Fabíola Sinimbú – Repórter da Agência Brasil",
-   "data_iso": "2026-12-14T15:34:00-03:00",
-   "editoria": "Internacional",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-no-g20-apostar-na-desregulamentacao-e-receita-para-catastrofe",
-   "tags": [
-    "G20",
-    "Lula",
-    "Discurso",
-    "EUA",
-    "IA",
-    "tarifaço"
    ]
   }
  ]
