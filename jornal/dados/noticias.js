@@ -8,7 +8,7 @@ window.GM_DADOS = {
   "Brasil de Fato"
  ],
  "credito_fonte": "Agência Brasil • ONU News • Agência Pública • Brasil de Fato",
- "atualizado_em": "2026-12-27T09:47:26.789017+00:00",
+ "atualizado_em": "2026-12-27T16:42:39.821553+00:00",
  "editorias": [
   "Política",
   "Economia",
@@ -23,6 +23,243 @@ window.GM_DADOS = {
   "Geral"
  ],
  "noticias": [
+  {
+   "id": "inmet-faz-novos-alertas-calor-intenso-tempestade-e-baixa-umidade",
+   "titulo": "Inmet faz novos alertas: calor intenso, tempestade e baixa umidade",
+   "resumo": "Um novo aviso de onda de calor foi emitido neste domingo (27) pelo Instituto Nacional de Meteorologia (Inmet). O alerta, de grande perigo, vai até as 23h59 de terça-feira (29) e afeta dez estados e o Distrito Federal. São esperadas...",
+   "corpo_html": "<p>Um novo aviso de onda de calor foi emitido neste domingo (27) pelo Instituto Nacional de Meteorologia (Inmet). O alerta, de grande perigo, vai até as 23h59 de terça-feira (29) e afeta dez estados e o Distrito Federal.</p>\n\n<p><strong>São esperadas temperaturas 5 graus Celsius (ºC) acima da média na Bahia, em Goiás, em Minas Gerais, no Rio de Janeiro, em Mato Grosso do Sul e em São Paulo, além de em pequenas partes de Mato Grosso, do Paraná, do Piauí e do Tocantins</strong>.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/milhares-de-cariocas-sofrem-quinto-dia-de-calor-extremo-sem-energia\" target=\"_blank\" rel=\"noopener nofollow\">Milhares de cariocas sofrem quinto dia de calor extremo sem energia.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/arborizacao-ajuda-reduzir-calor-extremo-nas-cidades-em-ate-8degc\" target=\"_blank\" rel=\"noopener nofollow\">Arborização ajuda a reduzir calor extremo nas cidades em até 8°C.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/ondas-de-calor-sao-desastres-silenciosos-alerta-pesquisadora\" target=\"_blank\" rel=\"noopener nofollow\">Ondas de calor são desastres silenciosos, alerta pesquisadora.</a></li></ul><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/calor-deve-predominar-na-maior-parte-do-pais\" target=\"_blank\" rel=\"noopener nofollow\">A maior parte desses locais já atravessa uma onda de calor desde antes do Natal</a>.</p>\n\nTempo seco\n\n<p>O Inmet emitiu ainda um alerta de baixa umidade, entre 30% e 20%, até as 18h de terça-feira (29). <strong>Há baixo risco para incêndios florestais e prejuízos à saúde</strong>.</p>\n\n<p>Nesse caso, devem ser afetados o Distrito Federal e os estados de Alagoas, Bahia, Ceará, Goiás, Maranhão, Minas Gerais, Rio Grande do Norte, Paraíba, Pernambuco, Sergipe, São Paulo e partes de Mato Grosso do Sul.</p>\n\nChuvas e tempestades\n\n<p>Outros dois alertas, de chuvas intensas e de tempestade, também estão valendo. O primeiro, com validade até a terça-feira (29), é para os estados do Acre, do Amazonas, de Rondônia e partes de Mato Grosso.</p>\n\n<p>Há previsão de chuva entre 20 e 30 milímetros por hora (mm/h) ou até 50 mm/dia, com ventos intensos, variando de 40 a 60 km/h. Há baixo risco de corte de energia elétrica, queda de galhos de árvores, alagamentos e de descargas elétricas.</p>\n\n<p><strong>O alerta de tempestade vale somente para este domingo e afeta Mato Grosso do Sul, Santa Catarina, Paraná e partes de Mato Grosso, São Paulo e Rio Grande do Sul.</strong></p>\n\n<p>São esperadas chuvas entre 20 e 30 mm/h ou até 50 mm/dia, com ventos intensos, variando entre 40 e 60 km/h. Há também possibilidade de queda de granizo, com baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos. </p>",
+   "imagem": "dados/imagens/inmet-faz-novos-alertas-calor-intenso-tempestade-e-baixa-umidade.jpg",
+   "autor": "Luciano Nascimento - repórter da Agência Brasil",
+   "data_iso": "2026-12-27T12:37:00-03:00",
+   "editoria": "Meio Ambiente",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/inmet-faz-novos-alertas-calor-intenso-tempestade-e-baixa-umidade",
+   "tags": [
+    "El Niño",
+    "Emergência Ambiental",
+    "Calor Extremo",
+    "Tempestade",
+    "Onda de Calor",
+    "Inmet"
+   ]
+  },
+  {
+   "id": "justica-determina-que-ebc-explique-transmissao-de-show-de-roger-waters",
+   "titulo": "Justiça determina que EBC explique transmissão de show de Roger Waters",
+   "resumo": "A Justiça Federal de São Paulo determinou que a Empresa Brasil de Comunicação (EBC) preste esclarecimentos, no prazo de 72 horas, sobre sua eventual participação na transmissão do show do músico britânico Roger Waters, previsto para 5 de...",
+   "corpo_html": "A Justiça Federal de São Paulo determinou que a Empresa Brasil de Comunicação (EBC) preste esclarecimentos, no prazo de 72 horas, sobre sua eventual participação na transmissão do show do músico britânico Roger Waters, previsto para 5 de janeiro de 2027, durante o festival cultural da posse presidencial, em Brasília. A determinação foi assinada pela […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/27/justica-determina-que-ebc-explique-transmissao-de-show-de-roger-waters/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-27T15:25:23+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/27/justica-determina-que-ebc-explique-transmissao-de-show-de-roger-waters/",
+   "tags": [
+    "Direitos Humanos",
+    "2027",
+    "ação civil pública",
+    "alertas sobre conteúdo",
+    "análise judicial",
+    "antissemitismo"
+   ]
+  },
+  {
+   "id": "milhares-de-cariocas-sofrem-quinto-dia-de-calor-extremo-sem-energia",
+   "titulo": "Milhares de cariocas sofrem quinto dia de calor extremo sem energia",
+   "resumo": "Milhares de pessoas atravessam os dias de calor extremo no Rio de Janeiro sem energia elétrica em suas casas. Segundo o painel de ocorrências da concessionária Light, 25.799 unidades consumidoras de energia estavam sem o fornecimento às...",
+   "corpo_html": "<p>Milhares de pessoas atravessam os dias de calor extremo no Rio de Janeiro sem energia elétrica em suas casas. Segundo o painel de ocorrências da concessionária Light, 25.799 unidades consumidoras de energia estavam sem o fornecimento às 11h37 deste domingo (27) na capital, que está <a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-enfrenta-neste-domingo-o-quinto-dia-em-alerta-maximo-de-calor\" target=\"_blank\" rel=\"noopener nofollow\">em nível máximo de alerta para as altas temperaturas desde quarta-feira (23)</a>. </p>\n\n<p><strong>Considerados os dados de todo o estado, onde a Light atende a cerca de 12 milhões de pessoas, o número de residências ou empresas sem luz chegava a 30.519</strong>.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-enfrenta-neste-domingo-o-quinto-dia-em-alerta-maximo-de-calor\" target=\"_blank\" rel=\"noopener nofollow\">Rio enfrenta neste domingo o quinto dia em alerta máximo de calor.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/ondas-de-calor-sao-desastres-silenciosos-alerta-pesquisadora\" target=\"_blank\" rel=\"noopener nofollow\">Ondas de calor são desastres silenciosos, alerta pesquisadora.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/arborizacao-ajuda-reduzir-calor-extremo-nas-cidades-em-ate-8degc\" target=\"_blank\" rel=\"noopener nofollow\">Arborização ajuda a reduzir calor extremo nas cidades em até 8°C.</a></li></ul>Na última sexta-feira (25),<a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/acao-manda-restabelecer-fornecimento-de-energia-consumidores-no-rio\" target=\"_blank\" rel=\"noopener nofollow\"> o Núcleo de Defesa dos Direitos Humanos (Nudedh) da Defensoria Pública do Rio de Janeiro (DPRJ) obteve na Justiça uma liminar que determina à empresa privada o restabelecimento do fornecimento de energia elétrica em até 24 horas</a>. Em caso de descumprimento, foi fixada multa diária de R$ 500 mil.</p>\n\n<p>Na ação, a defensoria apresentou dados da concessionária que contabilizavam mais de 44 mil unidades consumidoras sem energia elétrica no dia 24 de dezembro.</p>\n\n<p><strong>Na manhã do feriado de Natal (25), 22.074 ainda estavam sem o serviço na capital, e havia registros de interrupções que ultrapassaram quatro dias.</strong></p>\n\n<p>Com temperaturas acima dos 40 graus Celsius (°C) e a cidade no nível máximo de alerta para o calor, <strong>a defensoria destaca que a falta de energia elétrica compromete a refrigeração dos ambientes, a conservação de alimentos e medicamentos, o abastecimento de água e o funcionamento de equipamentos médicos essenciais à manutenção da vida</strong>.</p>\n\n<p>Para este domingo, a previsão é que a máxima novamente chegue a 40°C.</p>\n\n<p>A Light afirma que reforçou o número de equipes nas ruas, com 1,4 mil profissionais empenhados para atender todas as ocorrências em um momento de eventos climáticos extremos e atípicos. Para auxiliar no alívio de carga, 200 geradores foram mobilizados para uso em contingência. </p><!-- scald=483758:cheio_8colunas -->\n            \n        \n    <!-- END scald=483758 -->\nPessoas se protegem durante onda de calor na região central do Rio de Janeiro. Foto: <strong>Fernando Frazão/Agência Brasil</strong><!--END copyright=483758-->\n\nDesigualdade\n\n<p>A defensoria ressalta que <strong>os impactos da falta de energia são sentidos de forma desigual pela população, atingindo especialmente moradores de favelas e periferias, crianças, pessoas idosas, gestantes, pessoas com deficiência e pessoas com doenças crônicas</strong>.</p>\n\n<blockquote>\n<p>“É fundamental compreender que a energia elétrica não é uma mercadoria qualquer, mas um serviço público essencial e indispensável à garantia de direitos humanos fundamentais”, afirma o subcoordenador do Nudedh, Lucas Nunes.</p>\n</blockquote>\n\n<p>“Nós não podemos naturalizar que, a cada verão, milhares de pessoas sejam privadas de um serviço público essencial. É obrigação do Poder Público fiscalizar com mais rigor essas concessões de serviços públicos essenciais.”</p>\n\n<p>A ação civil pública proposta pelo Nudedh requer a condenação da concessionária à reparação dos danos materiais e morais individuais sofridos pela população atingida, bem como ao pagamento de R$ 10 milhões por danos morais coletivos.</p>\n\nFurto de energia\n\n<p>Além de apontar eventos climáticos extremos e atípicos, a Light afirma que “o elevado número de ligações clandestinas provoca sobrecarga na rede elétrica e interrupções no serviço”.</p>\n\n<p>A concessionária também alega que, sobretudo em regiões com altos índices de furto de energia, “o consumo elevado e, muitas vezes, perdulário, sobrecarrega a rede elétrica, que já atende uma alta demanda”.</p>",
+   "imagem": "dados/imagens/milhares-de-cariocas-sofrem-quinto-dia-de-calor-extremo-sem-energia.jpg",
+   "autor": "Douglas Corrêa - repórter da Agência Brasil",
+   "data_iso": "2026-12-27T12:14:00-03:00",
+   "editoria": "Meio Ambiente",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/milhares-de-cariocas-sofrem-quinto-dia-de-calor-extremo-sem-energia",
+   "tags": [
+    "onda de calor",
+    "Calor Extremo",
+    "Rio de Janeiro",
+    "racismo ambiental",
+    "energia elétrica",
+    "Light"
+   ]
+  },
+  {
+   "id": "ataque-israelense-mata-comandante-do-hezbollah-no-libano-ira-condena-operacao",
+   "titulo": "Ataque israelense mata comandante do Hezbollah no Líbano; Irã condena operação",
+   "resumo": "O presidente do Líbano, Joseph Aoun, condenou, neste domingo (27), uma nova escalada de ataques israelenses contra o território libanês, após um bombardeio nos arredores de Beirute matar Mohammad Ali Sharaf, conhecido como Hajj Abu Issa,...",
+   "corpo_html": "O presidente do Líbano, Joseph Aoun, condenou, neste domingo (27), uma nova escalada de ataques israelenses contra o território libanês, após um bombardeio nos arredores de Beirute matar Mohammad Ali Sharaf, conhecido como Hajj Abu Issa, apontado como um dos principais comandantes militares do Hezbollah. O movimento confirmou a morte do comandante, atingido em um […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/27/ataque-israelense-mata-comandante-do-hezbollah-no-libano-ira-condena-operacao/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-27T14:20:10+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/27/ataque-israelense-mata-comandante-do-hezbollah-no-libano-ira-condena-operacao/",
+   "tags": [
+    "Internacional",
+    "apoio militar ao Hezbollah",
+    "ataque israelense",
+    "ataques israelenses",
+    "ataques no Vale do Bekaa",
+    "bloqueio no aeroporto de Beirute"
+   ]
+  },
+  {
+   "id": "banco-do-brasil-anuncia-pacote-de-apoio-vitimas-das-chuvas-em-ms",
+   "titulo": "Banco do Brasil anuncia pacote de apoio a vítimas das chuvas em MS",
+   "resumo": "O Banco do Brasil (BB) anunciou medidas emergenciais para apoiar famílias, empresas e produtores rurais atingidos pelas fortes chuvas registradas em Mato Grosso do Sul durante o Natal. O pacote inclui assistência humanitária, condições...",
+   "corpo_html": "<p>O Banco do Brasil (BB) anunciou medidas emergenciais para apoiar famílias, empresas e produtores rurais atingidos pelas <a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/mato-grosso-do-sul-sofre-com-chuvas-duas-mortes-foram-confirmadas\" target=\"_blank\" rel=\"noopener nofollow\">fortes chuvas registradas em Mato Grosso do Sul</a> durante o Natal.<strong> </strong></p>\n\n<p><strong>O pacote inclui assistência humanitária, condições especiais de crédito, prorrogação de financiamentos e atendimento prioritário para acionamento de seguros.</strong></p>\n\nCrédito para famílias\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/bb-alcanca-resultado-historico-em-avaliacao-socioambiental\" target=\"_blank\" rel=\"noopener nofollow\">BB alcança resultado histórico em avaliação socioambiental.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/banco-do-brasil-passa-vender-esim-dos-correios-por-aplicativo\" target=\"_blank\" rel=\"noopener nofollow\">Banco do Brasil passa a vender eSIM dos Correios por aplicativo.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/mato-grosso-do-sul-sofre-com-chuvas-duas-mortes-foram-confirmadas\" target=\"_blank\" rel=\"noopener nofollow\">Mato Grosso do Sul sofre com chuvas; duas mortes foram confirmadas.</a></li></ul>Entre as medidas para pessoas físicas está a possibilidade de carência de até 180 dias em operações de crédito consignado, tanto para novas contratações quanto para renovação de contratos existentes.</p>\n\n<p>A concessão dependerá de alinhamento com os empregadores e adequações operacionais nos convênios de consignação.</p>\n\n<p>Clientes com financiamentos imobiliários e empréstimos com garantia de imóvel também poderão solicitar o alongamento dos prazos de pagamento, mediante avaliação e alteração contratual.</p>\n\nApoio às empresas\n\n<p>Para ajudar empresas afetadas a manter as atividades e reorganizar o fluxo de caixa, o BB prepara condições especiais para postergação de parcelas de operações de crédito.</p>\n\n<p>A medida contempla as linhas BB Capital de Giro Digital, BB Giro Empresa e BB Financiamento PJ. As condições serão disponibilizadas aos clientes elegíveis após os procedimentos operacionais necessários.</p>\n\nMedidas para produtores\n\n<p>No agronegócio, o banco prevê a destinação emergencial de recursos de crédito rural para operações de custeio e investimento, incluindo financiamentos para construção e reforma de moradias rurais pelo Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf).</p>\n\n<p>Também está prevista a prorrogação simplificada de operações de crédito rural prejudicadas pela calamidade.</p>\n\n<p>Assessores técnicos do banco atuarão no registro de alertas de safra para identificar as perdas e agilizar a análise dos pedidos. Parceiros da instituição nos municípios atingidos também serão mobilizados para prestar assistência aos agricultores.</p>\n\n<p>No Programa de Garantia da Atividade Agropecuária (Proagro), o BB acionará peritos regionais e dará prioridade ao processamento dos comunicados de perdas das localidades afetadas.</p>\n\nApoio aos municípios\n\n<p>O pacote prevê atendimento prioritário aos gestores públicos para orientar o acesso a recursos emergenciais e a utilização do Cartão de Pagamento Defesa Civil.</p>\n\n<p>O banco também oferecerá suporte no pedido, na personalização e no envio dos cartões, facilitando a utilização dos recursos destinados às ações de resposta à calamidade e à recuperação dos municípios atingidos.</p>\n\nDoações\n\n<p>A Fundação Banco do Brasil destinará R$ 100 mil para ações de assistência, além de promover uma campanha nacional de arrecadação aberta a clientes, funcionários e à sociedade.</p>\n\n<p>Os recursos serão utilizados na compra de alimentos, kits de higiene e limpeza e outros itens de primeira necessidade. A distribuição ficará sob responsabilidade de instituições parceiras da Fundação BB que atuam nas regiões afetadas.</p>\n\n<p><strong>As contribuições podem ser feitas por transferência bancária ou Pix, em conta exclusiva aberta pelo banco:</strong></p>\n\n<ul>\n\t<li>Banco: Banco do Brasil (001);</li>\n\t<li>Agência: 1607-1;</li>\n\t<li>Conta corrente: 6.700-8;</li>\n\t<li>Chave Pix: pix.enchentes.ms@fundacaobb.org.br</li>\n</ul>\n\n<p>As informações também estão disponíveis nos canais oficiais, como aplicativo, terminais de autoatendimento e redes sociais da instituição.</p>",
+   "imagem": "dados/imagens/banco-do-brasil-anuncia-pacote-de-apoio-vitimas-das-chuvas-em-ms.jpg",
+   "autor": "Wellton Máximo - repórter da Agência Brasil",
+   "data_iso": "2026-12-27T11:00:00-03:00",
+   "editoria": "Economia",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-do-brasil-anuncia-pacote-de-apoio-vitimas-das-chuvas-em-ms",
+   "tags": [
+    "Mato Grosso do Sul",
+    "Banco do Brasil",
+    "Temporal",
+    "Chuva",
+    "Crédito"
+   ]
+  },
+  {
+   "id": "rio-enfrenta-neste-domingo-o-quinto-dia-em-alerta-maximo-de-calor",
+   "titulo": "Rio enfrenta neste domingo o quinto dia em alerta máximo de calor",
+   "resumo": "No nível máximo de alerta para o calor desde quarta-feira (23), a cidade do Rio de Janeiro deve ter mais um dia com temperaturas elevadas neste domingo, alcançando os 40 graus Celsius (°C). A Prefeitura do Rio de Janeiro pede que a...",
+   "corpo_html": "<p><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-registra-41degc-nesta-quarta-e-aciona-nivel-calor-5-pela-1a-vez\" target=\"_blank\" rel=\"noopener nofollow\">No nível máximo de alerta para o calor desde quarta-feira (23)</a>, a cidade do Rio de Janeiro deve ter mais um dia com temperaturas elevadas neste domingo, alcançando os 40 graus Celsius (°C). </p>\n\n<p><strong>A Prefeitura do Rio de Janeiro pede que a população redobre a atenção com idosos, crianças e animais de estiamação, além de reforçar a hidratação e buscar se abrigar em locais mais frescos</strong>.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/ondas-de-calor-sao-desastres-silenciosos-alerta-pesquisadora\" target=\"_blank\" rel=\"noopener nofollow\">Ondas de calor são desastres silenciosos, alerta pesquisadora.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/arborizacao-ajuda-reduzir-calor-extremo-nas-cidades-em-ate-8degc\" target=\"_blank\" rel=\"noopener nofollow\">Arborização ajuda a reduzir calor extremo nas cidades em até 8°C.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/com-temperatura-elevada-rio-entra-no-quarto-dia-com-nivel-de-calor-5\" target=\"_blank\" rel=\"noopener nofollow\">Com temperatura elevada, Rio entra no quarto dia com nível de Calor 5.</a></li></ul>No sábado (26), o Instituto Nacional de Meteorologia registrou a temperatura máxima de 40°C, às 15h, na Vila Militar, na zona oeste da cidade. O índice de calor máximo, entretanto, chegou a 44.9°C às 12h, segundo o Centro de Operações e Resiliência da Prefeitura do Rio (COR-Rio).</p>\n\n<p>Para este domingo, a previsão é que a máxima novamente chegue a 40°C. A temperatura deve cair na segunda-feira (28), quando é esperada chuva fraca isolada no período da madrugada, e fraca a moderada isolada durante a tarde e a noite.</p>\n\n<p>Na quarta-feira (30), os termômetros devem voltar a atingir os 40°C.</p>\n\nRiscos à saúde\n\n<p>A Secretaria Municipal de Saúde do Rio de Janeiro orienta que a população fique atenta aos sinais do estresse térmico no corpo:</p>\n\n<ul>\n\t<li>queimaduras pela exposição solar;</li>\n\t<li>suor excessivo, que pode causar desidratação; </li>\n\t<li>insolação, que pode acontecer inclusive na sombra; </li>\n\t<li>alterações no metabolismo, como a interferência na pressão arterial e a descompensação cardiovascular. </li>\n</ul>\n\n<p><strong>Sintomas como tontura, fraqueza, sede intensa mesmo após ingestão de líquidos ou dor de cabeça forte e persistente devem ser interpretados como motivos para procurar uma unidade de saúde imediatamente.</strong></p>\n\n<p>A SMS recomenda beber bastante água, dar preferência a locais frescos e procurar refrescar a pele com borrifadas de água, lavagem do rosto e compressas frias em áreas de dobra, como pescoço e axilas.</p>\n\nRecomendações\n\n<p>Com o calor extremo, as recomendações do Centro de Operações da Prefeitura do Rio de Janeiro (COR-Rio) são:</p>\n\n<ul>\n\t<li>mesmo sem ter sede, aumentar a ingestão de água ou de sucos de frutas naturais, sem adição de açúcar;</li>\n\t<li>consumir alimentos leves, como frutas e saladas;</li>\n\t<li>usar roupas leves e frescas;</li>\n\t<li>evitar bebidas alcoólicas com elevado teor de açúcar;</li>\n\t<li>acompanhar as informações sobre os níveis de calor junto ao COR e à Secretaria Municipal de Saúde;</li>\n\t<li>usar filtro solar e evitar exposição direta ao sol, em especial, das 10h às 16h;</li>\n\t<li>não deixar de tomar medicamentos de rotina.</li>\n</ul>\n\n<p><strong>Sobre esse último ponto, a prefeitura alertou que as pessoas com hipertensão, diabetes ou insuficiência cardíaca podem ser as mais prejudicadas com o calor.</strong></p>\n\n<blockquote>\n<p>“Em caso de mal-estar, tontura ou demais sintomas provocados em decorrência do estresse térmico, procure uma unidade municipal de saúde”, indicou o Centro de Operações.</p>\n</blockquote>\n\nPontos de hidratação e resfriamento\n\n<p>A administração municipal recomenda que a população busque postos de resfriamento e hidratação em prédios públicos e também em unidades de saúde caso precise. A lista dos locais está disponível na página do <a href=\"https://cor.rio/\" target=\"_blank\" rel=\"noopener nofollow\">COR-Rio</a>.</p>\n\n<p>Os pontos de resfriamento são espaços públicos disponibilizados em diferentes regiões da cidade, como parques, vilas olímpicas, bibliotecas e equipamentos culturais. Nesses espaços, a população encontra água potável, banheiros e áreas de sombra ou climatizadas, que oferecem melhores condições para se proteger das altas temperaturas.</p>\n\n<p><strong>Neste domingo, 24 unidades de atenção primária à saúde, entre clínicas da família e centros municipais de saúde, funcionarão das 9h às 16h exclusivamente como pontos de hidratação</strong>.</p>\n\n<p>A população também poderá acessar 15 Unidades de Pronto Atendimento (UPAs), nove centros de emergência regional (CERs) e dez hospitais de emergência e pronto atendimento da prefeitura, que funcionam 24 horas.</p>",
+   "imagem": "dados/imagens/rio-enfrenta-neste-domingo-o-quinto-dia-em-alerta-maximo-de-calor.jpg",
+   "autor": "Douglas Corrêa - repórter da Agência Brasil",
+   "data_iso": "2026-12-27T10:48:00-03:00",
+   "editoria": "Meio Ambiente",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-enfrenta-neste-domingo-o-quinto-dia-em-alerta-maximo-de-calor",
+   "tags": [
+    "Calor Extremo",
+    "Calor",
+    "Rio de Janeiro",
+    "El Niño",
+    "Prefeitura do rio de Janeiro"
+   ]
+  },
+  {
+   "id": "todos-os-olhos-em-cuba-mst-integra-acoes-internacionais-em-apoio-a-soberania-da-ilha-socia",
+   "titulo": "‘Todos os olhos em Cuba’: MST integra ações internacionais em apoio à soberania da ilha socialista",
+   "resumo": "Organizações populares do Brasil integram a mobilização internacional em defesa da soberania cubana. Com a mensagem “Todos os olhos em Cuba”, o Movimento dos Trabalhadores Rurais Sem Terra (MST) convocou uma ação nas redes sociais para...",
+   "corpo_html": "Organizações populares do Brasil integram a mobilização internacional em defesa da soberania cubana. Com a mensagem “Todos os olhos em Cuba”, o Movimento dos Trabalhadores Rurais Sem Terra (MST) convocou uma ação nas redes sociais para denunciar as ameaças de agressão militar do governo de Donald Trump contra Cuba. A ação propõe a publicação de […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/27/todos-os-olhos-em-cuba-mst-integra-acoes-internacionais-em-apoio-a-soberania-da-ilha-socialista/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-27T13:35:32+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/27/todos-os-olhos-em-cuba-mst-integra-acoes-internacionais-em-apoio-a-soberania-da-ilha-socialista/",
+   "tags": [
+    "Internacional",
+    "ações de apoio",
+    "Alba Movimientos",
+    "ameaças de invasão",
+    "ameaças militares",
+    "assembleia internacional dos povos"
+   ]
+  },
+  {
+   "id": "pf-prende-advogado-investigado-por-incitar-atentado-contra-lula",
+   "titulo": "PF prende advogado investigado por incitar atentado contra Lula",
+   "resumo": "A Polícia Federal (PF) prendeu no sábado (26) o advogado Matheus Diniz Sathler Garcia, investigado por incitar um atentado contra o presidente Luiz Inácio Lula da Silva e seus apoiadores durante a cerimônia de posse presidencial, marcada...",
+   "corpo_html": "<p>A Polícia Federal (PF) prendeu no sábado (26) o advogado Matheus Diniz Sathler Garcia, investigado por incitar um atentado contra o presidente Luiz Inácio Lula da Silva e seus apoiadores durante a cerimônia de posse presidencial, marcada para 5 de janeiro, em Brasília.</p>\n\n<p>A prisão foi realizada pela Força Integrada de Combate ao Crime Organizado em Minas Gerais (Ficco/MG), após diligências da PF que permitiram localizar o investigado. Ele foi abordado pela Polícia Rodoviária Federal (PRF) e encaminhado à Delegacia da Polícia Federal em Uberlândia (MG).</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/planalto-afirma-que-seguranca-para-a-posse-de-lula-esta-garantida\" target=\"_blank\" rel=\"noopener nofollow\">Planalto afirma que segurança para a posse de Lula está garantida.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/governo-confirma-mais-31-atracoes-musicais-para-posse-de-lula\" target=\"_blank\" rel=\"noopener nofollow\">Governo confirma mais 31 atrações musicais para a posse de Lula.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/governo-cria-grupo-para-coordenar-posse-presidencial-de-2027\" target=\"_blank\" rel=\"noopener nofollow\">Governo cria grupo para coordenar posse presidencial de 2027.</a></li></ul><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/planalto-afirma-que-seguranca-para-a-posse-de-lula-esta-garantida\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Planalto afirma que segurança para a posse de Lula está garantida</a></p>\n\n<p>Em comunicado, a Polícia Federal informou que <strong>o advogado é investigado por ameaças contra o chefe do Executivo e incentivo à prática de atos violentos</strong>.</p>\n\n<p>“O preso está sendo encaminhado à Delegacia de Polícia Federal em Uberlândia para os procedimentos de polícia judiciária cabíveis, e as investigações prosseguem para o completo esclarecimento dos fatos”, informa o texto divulgado pela Comunicação Social da Polícia Federal em Minas Gerais.</p>\n\nAmeaças nas redes\n\n<p><strong>O inquérito contra Sathler foi instaurado em 22 de dezembro, após a divulgação de vídeos nas redes sociais em que o advogado convocava seguidores para impedir a posse de Lula em seu quarto mandato como presidente da República</strong>.</p>\n\n<p>Nas gravações, ele fazia referências a uma suposta mobilização contra o governo e incentivava a utilização de armas de fogo em ataques contra o presidente e apoiadores do Partido dos Trabalhadores (PT).</p>\n\n<p>Em uma das publicações, Sathler convocou seguidores para o que chamou de “batalha final” e afirmou que Lula não deveria assumir o cargo. Também fez declarações que estimulavam a violência contra pessoas identificadas como apoiadoras do presidente.</p>\n\n<p><strong>Mesmo após a repercussão do primeiro vídeo e a abertura do inquérito, o advogado criou outro perfil nas redes sociais e publicou outra gravação com manifestações ainda mais explícitas de incentivo à violência</strong>.</p>\n\nHistórico de ameaças\n\n<p>Esta não é a primeira vez que Matheus Diniz Sathler Garcia entra na mira da Polícia Federal por declarações contra um presidente da República.</p>\n\n<p><strong>Em 2015, ele foi indiciado por incitação ao crime após divulgar um vídeo com ameaças de morte contra a então presidente Dilma Rousseff</strong>. Na ocasião, a Justiça Federal determinou medidas cautelares contra o advogado.</p>\n\n<p>Sathler também disputou uma vaga na Câmara dos Deputados pelo PSDB do Distrito Federal, em 2014. Ele recebeu 1.415 votos, mas não foi eleito.</p>\n\n<p>Nas redes sociais, o advogado se apresenta como apoiador do senador Flávio Bolsonaro (PL-RJ), derrotado por Lula na disputa presidencial deste ano.</p>\n\nAfastamento no DF\n\n<p><strong>Após a prisão, o Governo do Distrito Federal determinou o afastamento preventivo de Sathler do cargo público que ocupa na Secretaria de Educação</strong>.</p>\n\n<p>A governadora Celina Leão também ordenou a abertura de um Processo Administrativo Disciplinar (PAD) para apurar a conduta do servidor na esfera administrativa.</p>\n\n<p>O procedimento ficará sob responsabilidade da Controladoria-Geral do Distrito Federal. O afastamento foi determinado enquanto os fatos investigados pelas autoridades policiais são apurados.</p>\n\nOperação Ante Impetum\n\n<p>A prisão ocorre em meio ao reforço das medidas de segurança para a cerimônia de posse presidencial, prevista para 5 de janeiro, em Brasília.</p>\n\n<p><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/operacao-busca-15-suspeitos-de-planejar-ataques-em-brasilia\" target=\"_blank\" rel=\"noopener nofollow\">Na quarta-feira (23), a Polícia Civil do Distrito Federal deflagrou a Operação Ante Impetum</a>, com apoio de órgãos federais, para investigar uma rede suspeita de planejar ataques contra instituições públicas na capital federal.</p>\n\n<p>A operação cumpriu 15 mandados de busca e apreensão em oito estados: Goiás, Rio de Janeiro, Santa Catarina, Pernambuco, São Paulo, Minas Gerais, Paraná e Mato Grosso. A ação também resultou em prisões em flagrante.</p>\n\n<p><strong>Entre os locais mencionados como alvos pelos investigados estavam o Congresso Nacional, o Senado Federal, o Palácio do Planalto, o aeroporto e o metrô de Brasília</strong>.</p>\n\n<p>As apurações apontam que os suspeitos discutiam possíveis ações violentas no período próximo à posse presidencial e <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/grupo-suspeito-de-planejar-ataques-no-df-mantinha-banco-de-talentos\" target=\"_blank\" rel=\"noopener nofollow\">mantinham um \"banco de talentos\" informal para recrutar integrantes para a rede</a>. A Polícia Federal mantém as investigações sobre as ameaças atribuídas a Sathler e a participação de outros envolvidos.</p>",
+   "imagem": "dados/imagens/pf-prende-advogado-investigado-por-incitar-atentado-contra-lula.jpg",
+   "autor": "Wellton Máximo – Repórter da Agência Brasil",
+   "data_iso": "2026-12-27T10:17:00-03:00",
+   "editoria": "Justiça",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pf-prende-advogado-investigado-por-incitar-atentado-contra-lula",
+   "tags": [
+    "Lula",
+    "posse presidencial",
+    "Operação Ante Impetum",
+    "Polícia Federal",
+    "Brasília"
+   ]
+  },
+  {
+   "id": "pf-prende-advogado-que-incitou-atentado-na-posse-de-lula-em-video-nas-redes-sociais",
+   "titulo": "PF prende advogado que incitou atentado na posse de Lula em vídeo nas redes sociais",
+   "resumo": "O advogado Matheus Diniz Sathler Garcia foi preso neste sábado (26), em Uberlândia, Minas Gerais, por suspeita de incitar a realização de um atentando durante a posse para o quarto mandato presidente Luiz Inácio Lula da Silva (PT), em 5 de...",
+   "corpo_html": "O advogado Matheus Diniz Sathler Garcia foi preso neste sábado (26), em Uberlândia, Minas Gerais, por suspeita de incitar a realização de um atentando durante a posse para o quarto mandato presidente Luiz Inácio Lula da Silva (PT), em 5 de janeiro. Garcia publicou um vídeo nas redes sociais que viralizou pelo conteúdo de incitação […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/27/pf-prende-advogado-que-incitou-atentado-na-posse-de-lula-em-video-nas-redes-sociais/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-27T13:07:01+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/27/pf-prende-advogado-que-incitou-atentado-na-posse-de-lula-em-video-nas-redes-sociais/",
+   "tags": [
+    "advogado preso",
+    "afastamento do cargo",
+    "ameaças à posse presidencial",
+    "análise de conteúdo",
+    "atentado contra Lula",
+    "atuação conjunta das forças de segurança"
+   ]
+  },
+  {
+   "id": "projeto-vai-reintroduzir-antas-em-area-de-mata-atlantica-no-rio",
+   "titulo": "Projeto vai reintroduzir antas em área de Mata Atlântica no Rio",
+   "resumo": "Quatro antas serão reintroduzidas na Mata Atlântica de Guapimirim, município da Região Metropolitana do Rio de Janeiro, pelo projeto Refauna, em parceria com a Petrobras. Os mamíferos são da espécie Tapirus terrestris, extinta há mais de...",
+   "corpo_html": "<p>Quatro antas serão reintroduzidas na Mata Atlântica de Guapimirim, município da Região Metropolitana do Rio de Janeiro, pelo projeto Refauna, em parceria com a Petrobras. Os mamíferos são da espécie <em>Tapirus terrestris</em>, extinta há mais de 100 anos na região.</p>\n\n<p>Os animais saíram do refúgio biológico da Itaipu Binacional, no Paraná, e chegaram ao Parque Estadual dos Três Picos no dia 9 de dezembro.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-11/extinta-na-natureza-ararinha-azul-nasce-no-zoologico-de-sao-paulo\" target=\"_blank\" rel=\"noopener nofollow\">Extinta na natureza, ararinha-azul nasce no zoológico de São Paulo.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/catalogo-reune-informacoes-de-quase-190-mil-especies-da-biodiversidade\" target=\"_blank\" rel=\"noopener nofollow\">Catálogo reúne informações de quase 190 mil espécies da biodiversidade.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/caatinga-pampa-e-pantanal-60-da-flora-analisada-esta-sob-ameaca\" target=\"_blank\" rel=\"noopener nofollow\">Caatinga, Pampa e Pantanal: 60% da flora analisada está sob ameaça.</a></li></ul>O processo de adaptação no parque ainda vai levar cerca de dois meses da antes da soltura, o que aumenta as chances de sobrevivência na mata.</p>\n\n<p><strong>A expectativa do projeto é de que o grupo, composto por dois machos e duas fêmeas, procrie e restabeleça a espécie na natureza</strong>.</p><!-- scald=483476:cheio_8colunas -->\n            \n        \n    <!-- END scald=483476 -->\n<!--copyright=483476-->Reintrodução de antas na Mata Atlântica. Foto: <strong>Vitor Marigo/Divulgação</strong><!--END copyright=483476-->\n\nImportância ambiental\n\n<p>Segundo a Fundação SOS Mata Atlântica, o bioma tem a floresta mais devastada do Brasil. Em 2023, o Instituto Brasileiro de Geografia e Estatística (IBGE) constatou ainda que <a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2023-05/mata-atlantica-tem-maior-numero-de-especies-ameacadas-diz-pesquisa\" target=\"_blank\" rel=\"noopener nofollow\">a Mata Atlântica concentra o maior número de espécies de plantas e animais ameaçados de extinção</a>.  </p>\n\n<p>Para a coordenadora geral do projeto Refauna Mais, Joana Macedo, o retorno das antas, conhecidas como “jardineiras da floresta”, significa uma nova oportunidade de regeneração do ecossistema.</p>\n\n<blockquote>\n<p>“Trazer de volta os animais também restaura o ambiente, especialmente os que dispersam sementes, porque eles são ótimos plantadores de árvores”, destacou.</p>\n</blockquote>\n\n<p>Em vida livre, as antas poderão interagir com 352 espécies de plantas. Segundo a coordenadora, a espécie é essencial para o plantio de árvores com sementes de grande porte.</p>\n\n<p>“Ela [a anta] come em grande quantidade, anda grandes distâncias e consegue ingerir sementes grandes que um dispersor pequeno, como um passarinho ou um roedor, não consegue”, acrescentou.</p>\n\n \n\n<!-- scald=483475:cheio_8colunas -->\n            \n        \n    <!-- END scald=483475 -->\n<!--copyright=483475-->Reintrodução de antas na Mata Atlântica. Foto: <strong>Vitor Marigo/Divulgação</strong><!--END copyright=483475-->\n\nPróximos passos\n\n<p><strong>Depois de soltas, as antas vão usar colares com GPS por cerca de um ano</strong>. O acompanhamento continuará por armadilhas fotográficas e com a ajuda de moradores, que podem enviar fotos e vídeos para o projeto quando avistarem os animais.</p>\n\n<p>Pesquisas futuras do Refauna, em parceria com a Embrapa Solos, vão estimar o nível de participação das antas na retenção de carbono no solo. As árvores que crescem a partir das sementes que elas espalham capturam o gás carbônico (CO₂), o principal gás responsável pelo aquecimento global quando acumulado na atmosfera.</p>\n\n<p>“O retorno desses animais não só contribui com a questão da crise de biodiversidade, como também para a pauta climática. A gente vai demonstrar isso a partir desses estudos com carbono”, concluiu a coordenadora.</p>\n\n<p><em>*Estagiária sob supervisão da jornalista Mariana Tokarnia.</em></p>",
+   "imagem": "dados/imagens/projeto-vai-reintroduzir-antas-em-area-de-mata-atlantica-no-rio.jpg",
+   "autor": "Ana Beatriz Oliveira*",
+   "data_iso": "2026-12-27T09:49:00-03:00",
+   "editoria": "Meio Ambiente",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/projeto-vai-reintroduzir-antas-em-area-de-mata-atlantica-no-rio",
+   "tags": [
+    "Mata Atlântica",
+    "Rio de Janeiro",
+    "biodiversidade",
+    "anta",
+    "Guapimirim",
+    "Parque Estadual dos Três Picos"
+   ]
+  },
+  {
+   "id": "farmacinha-de-maquine-rs-transforma-trajetoria-de-mulheres-em-audiolivro-e-exposicao",
+   "titulo": "Farmacinha de Maquiné (RS) transforma trajetória de mulheres em audiolivro e exposição",
+   "resumo": "Iniciativa que reúne mais de 30 anos de conhecimentos sobre plantas medicinais, cuidado coletivo e organização de mulheres rurais terá exposição fotográfica itinerante, rodas de conversa e distribuição gratuita de livros em 2027 Fonte",
+   "corpo_html": "Iniciativa que reúne mais de 30 anos de conhecimentos sobre plantas medicinais, cuidado coletivo e organização de mulheres rurais terá exposição fotográfica itinerante, rodas de conversa e distribuição gratuita de livros em 2027\n<p><a href=\"https://www.brasildefato.com.br/2026/12/27/farmacinha-de-maquine-rs-transforma-trajetoria-de-mulheres-em-audiolivro-e-exposicao/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-27T12:00:00+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/27/farmacinha-de-maquine-rs-transforma-trajetoria-de-mulheres-em-audiolivro-e-exposicao/",
+   "tags": [
+    "Agroecologia",
+    "acessibilidade",
+    "anaiara ventura",
+    "audiência pública",
+    "audiolivro gratuito",
+    "bem viver"
+   ]
+  },
+  {
+   "id": "guerra-da-ucrania-um-ano-marcado-por-escalada-militar-e-impasse-diplomatico",
+   "titulo": "Guerra da Ucrânia: um ano marcado por escalada militar e impasse diplomático",
+   "resumo": "A guerra da Ucrânia vira o ano após um 2026 marcado pela escalada dos ataques, pela retomada das negociações e por impasses políticos e territoriais que perpetuam o conflito. Apesar das tentativas de mediação dos Estados Unidos e da...",
+   "corpo_html": "A guerra da Ucrânia vira o ano após um 2026 marcado pela escalada dos ataques, pela retomada das negociações e por impasses políticos e territoriais que perpetuam o conflito. Apesar das tentativas de mediação dos Estados Unidos e da reabertura dos canais diplomáticos, Rússia e Ucrânia encerram o ano sem um acordo que permita vislumbrar […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/27/guerra-da-ucrania-um-ano-marcado-por-escalada-militar-e-impasse-diplomatico/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Serguei Monin",
+   "data_iso": "2026-12-27T10:00:00+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/27/guerra-da-ucrania-um-ano-marcado-por-escalada-militar-e-impasse-diplomatico/",
+   "tags": [
+    "Internacional",
+    "apoio ocidental",
+    "ataques à infraestrutura russa",
+    "ataques de longo alcance",
+    "avanços russos",
+    "conflito de 2026"
+   ]
+  },
   {
    "id": "cidade-de-sao-paulo-tem-dia-mais-quente-do-ano-com-372degc",
    "titulo": "Cidade de São Paulo tem dia mais quente do ano, com 37,2°C",
@@ -249,26 +486,6 @@ window.GM_DADOS = {
    "tags": []
   },
   {
-   "id": "carmo-bernardes-o-escritor-que-o-brasil-ainda-precisa-conhecer",
-   "titulo": "Carmo Bernardes: o escritor que o Brasil ainda precisa conhecer",
-   "resumo": "“Sicupira. Sariema. Piraruco”. Em “Jângala – Complexo Araguaia”, o escritor Carmo Bernardes escolheu escrever determinadas palavras da maneira como ouvia as pessoas pronunciá-las. Mais do que uma escolha estética, essa forma de escrever...",
-   "corpo_html": "“Sicupira. Sariema. Piraruco”. Em “Jângala – Complexo Araguaia”, o escritor Carmo Bernardes escolheu escrever determinadas palavras da maneira como ouvia as pessoas pronunciá-las. Mais do que uma escolha estética, essa forma de escrever revela a importância que o autor atribuía aos saberes populares. Vencedor de um importante prêmio literário internacional, autor de uma vasta produção […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/26/carmo-bernardes-o-escritor-que-o-brasil-ainda-precisa-conhecer/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Luana Ibelli",
-   "data_iso": "2026-12-26T16:00:00+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/26/carmo-bernardes-o-escritor-que-o-brasil-ainda-precisa-conhecer/",
-   "tags": [
-    "Bem Viver",
-    "antropologia",
-    "bem viver",
-    "brasil de fato",
-    "Carmo Bernardes",
-    "Complexo Araguaia"
-   ]
-  },
-  {
    "id": "lula-lamenta-incendio-em-lar-de-idosos-de-sc-e-promete-fiscalizacao",
    "titulo": "Lula lamenta incêndio em lar de idosos de SC e promete fiscalização",
    "resumo": "O presidente Luiz Inácio Lula da Silva se manifestou nesse sábado (26) sobre o trágico incêndio em um lar de idosos no município de Porto Belo (SC), que deixou 14 mortos e outros sete feridos. A tragédia ocorreu na noite de sexta-feira...",
@@ -300,61 +517,6 @@ window.GM_DADOS = {
    "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mobilidade-urbana-e-questao-de-desigualdade-social-diz-especialista",
    "tags": [
     "mobilidade urbana"
-   ]
-  },
-  {
-   "id": "lula-diz-que-anunciara-ministros-restantes-na-virada-do-ano",
-   "titulo": "Lula diz que anunciará ministros restantes na virada do ano",
-   "resumo": "O presidente Luiz Inácio Lula da Silva (PT) afirmou neste sábado (26) que só vai anunciar os ministros restantes do seu quarto mandato na virada do ano, na noite de 31 de dezembro ou em 1º de janeiro. A declaração foi dada durante...",
-   "corpo_html": "O presidente Luiz Inácio Lula da Silva (PT) afirmou neste sábado (26) que só vai anunciar os ministros restantes do seu quarto mandato na virada do ano, na noite de 31 de dezembro ou em 1º de janeiro. A declaração foi dada durante transmissão ao vivo nas redes sociais ao lado do deputado federal André […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/26/lula-diz-que-anunciara-ministros-restantes-na-virada-do-ano/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-26T15:15:14+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/26/lula-diz-que-anunciara-ministros-restantes-na-virada-do-ano/",
-   "tags": [
-    "2026",
-    "2027",
-    "43 anos",
-    "84 anos",
-    "Advocacia-Geral da União",
-    "alexandre padilha"
-   ]
-  },
-  {
-   "id": "shows-do-reveillon-no-recife-comecam-neste-sabado-26-confira-a-programacao",
-   "titulo": "Shows do Réveillon no Recife começam neste sábado (26); confira a programação",
-   "resumo": "Ludmilla, Xand Avião, Nattan, Zé Vaqueiro, Priscila Senna, Neiff e Spok são alguns dos nomes que se apresentam no Pina Fonte",
-   "corpo_html": "Ludmilla, Xand Avião, Nattan, Zé Vaqueiro, Priscila Senna, Neiff e Spok são alguns dos nomes que se apresentam no Pina\n<p><a href=\"https://www.brasildefato.com.br/2026/12/26/shows-do-reveillon-no-recife-comecam-neste-sabado-26-confira-a-programacao/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-26T15:08:52+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/26/shows-do-reveillon-no-recife-comecam-neste-sabado-26-confira-a-programacao/",
-   "tags": [
-    "Cultura",
-    "agenda de shows",
-    "ano novo",
-    "Festival",
-    "pernambuco",
-    "recife"
-   ]
-  },
-  {
-   "id": "lula-lamenta-mortes-de-idosos-em-sc-e-promete-fiscalizar-casas-de-repouso-com-novo-ministe",
-   "titulo": "Lula lamenta mortes de idosos em SC e promete fiscalizar casas de repouso com novo ministério",
-   "resumo": "O presidente Luiz Inácio Lula da Silva (PT) manifestou solidariedade, neste sábado (26), às famílias dos 14 idosos mortos em um incêndio em uma casa de repouso em Porto Belo, no litoral norte de Santa Catarina. Durante transmissão ao vivo...",
-   "corpo_html": "O presidente Luiz Inácio Lula da Silva (PT) manifestou solidariedade, neste sábado (26), às famílias dos 14 idosos mortos em um incêndio em uma casa de repouso em Porto Belo, no litoral norte de Santa Catarina. Durante transmissão ao vivo com o deputado federal André Janones, Lula prometeu ampliar a fiscalização dessas instituições em todo […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/26/lula-lamenta-mortes-de-idosos-em-sc-e-promete-fiscalizar-casas-de-repouso-com-novo-ministerio/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-26T15:02:31+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/26/lula-lamenta-mortes-de-idosos-em-sc-e-promete-fiscalizar-casas-de-repouso-com-novo-ministerio/",
-   "tags": [
-    "Brasil"
    ]
   },
   {
@@ -410,46 +572,6 @@ window.GM_DADOS = {
     "Lar de Idosos",
     "Porto Belo",
     "Santa Catarina"
-   ]
-  },
-  {
-   "id": "arborizacao-ajuda-a-reduzir-calor-extremo-nas-cidades-em-ate-8c",
-   "titulo": "Arborização ajuda a reduzir calor extremo nas cidades em até 8°C",
-   "resumo": "Nesta quarta-feira (24), o Rio de Janeiro entrou, pela primeira vez na história, no nível 5 de calor, o estágio mais elevado do protocolo da prefeitura da capital. Mas o impacto não é igual para todo mundo. Uma análise da organização de...",
-   "corpo_html": "Nesta quarta-feira (24), o Rio de Janeiro entrou, pela primeira vez na história, no nível 5 de calor, o estágio mais elevado do protocolo da prefeitura da capital. Mas o impacto não é igual para todo mundo. Uma análise da organização de pesquisa WRI Brasil, feita em mais de 60 cidades pelo mundo, mostra que […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/26/arborizacao-ajuda-a-reduzir-calor-extremo-nas-cidades-em-ate-8c/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Tatiana Alves",
-   "data_iso": "2026-12-26T14:20:41+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/26/arborizacao-ajuda-a-reduzir-calor-extremo-nas-cidades-em-ate-8c/",
-   "tags": [
-    "Crise Climática",
-    "adaptação climática",
-    "arborização e desigualdade",
-    "arborização urbana",
-    "clima e saúde pública",
-    "clima urbano"
-   ]
-  },
-  {
-   "id": "incendio-em-lar-de-idosos-deixa-14-mortos-em-porto-belo-sc-pericia-apura-causas",
-   "titulo": "Incêndio em lar de idosos deixa 14 mortos em Porto Belo (SC); perícia apura causas",
-   "resumo": "Um incêndio atingiu a Casa de Repouso Lírios do Campo, em Porto Belo, no litoral norte de Santa Catarina, na noite de sexta-feira de Natal, e deixou 14 idosos mortos. Outras sete pessoas foram resgatadas com vida e encaminhadas a unidades...",
-   "corpo_html": "Um incêndio atingiu a Casa de Repouso Lírios do Campo, em Porto Belo, no litoral norte de Santa Catarina, na noite de sexta-feira de Natal, e deixou 14 idosos mortos. Outras sete pessoas foram resgatadas com vida e encaminhadas a unidades hospitalares da região, sem estado grave, segundo o Corpo de Bombeiros Militar de Santa […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/26/incendio-em-lar-de-idosos-deixa-14-mortos-em-porto-belo-sc-pericia-apura-causas/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-26T13:26:12+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/26/incendio-em-lar-de-idosos-deixa-14-mortos-em-porto-belo-sc-pericia-apura-causas/",
-   "tags": [
-    "Geral",
-    "acolhimento familiares",
-    "alvará funcionamento regular",
-    "análise circuito câmeras",
-    "assistência social",
-    "balanço vítimas"
    ]
   },
   {
@@ -857,23 +979,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "ondas-de-calor-sao-desastres-silenciosos-alerta-pesquisadora",
-   "titulo": "Ondas de calor são desastres silenciosos, alerta pesquisadora",
-   "resumo": "Longe da praia, o vendedor ambulante Selmir Cerqueira sente no corpo os efeitos da onda de calor extremo que atinge o Rio de Janeiro e parte do país nesta véspera de Natal (24). Em uma das esquinas do centro da cidade, ele improvisa uma...",
-   "corpo_html": "<p>Longe da praia, o vendedor ambulante Selmir Cerqueira sente no corpo os efeitos da <a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/calor-deve-predominar-na-maior-parte-do-pais\" target=\"_blank\" rel=\"noopener nofollow\">onda de calor</a> extremo que atinge o Rio de Janeiro e parte do país nesta véspera de Natal (24). </p>\n\n<p><strong>Em uma das esquinas do centro da cidade, ele improvisa uma lona para ter sombra ao lado da barraquinha na qual vende alguns alimentos e bebidas.</strong></p>\n\n<blockquote>\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-registra-41degc-nesta-quarta-e-aciona-nivel-calor-5-pela-1a-vez\" target=\"_blank\" rel=\"noopener nofollow\">Rio registra 41°C e aciona nível Calor 5 pela 1ª vez.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/calor-deve-predominar-na-maior-parte-do-pais\" target=\"_blank\" rel=\"noopener nofollow\">Onda de calor predomina em grande parte do país neste Natal .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/alerta-sonoro-sobre-calor-extremo-foi-o-primeiro-ja-emitido-no-rio\" target=\"_blank\" rel=\"noopener nofollow\">Alerta sonoro sobre calor extremo foi o primeiro já emitido no Rio.</a></li></ul>“Debaixo dessa lona, o calor dobra. Evita o sol, mas fica muito abafado. Vem um calor do asfalto, e o ar não circula muito”, descreve ele à <strong>Agência Brasil</strong>.</p>\n</blockquote>\n\n<p>Outro sofrimento, conta, é ter que percorrer a pé mais de meia hora para buscar e levar a mercadoria até o depósito.<br>\n </p>\n\n<!-- scald=483780:cheio_8colunas -->\n            \n        \n    <!-- END scald=483780 -->\nVendedor ambulante, Selmir Cerqueira diz que sente no corpo a onda de calor extremo que atinge a cidade - Foto Fernando Frazão/Agência Brasil<!--END copyright=483780-->\n\n<p>Para ele, o calor extremo não é licença para ter um dia de folga. “Mesmo com o calor, tenho que levar o pão de cada dia para casa”, diz.</p>\n\n<p><strong>Se Selmir conseguiu improvisar uma sombra, essa não foi a solução para Evelyn Raquel da Silva.</strong> Depois do trabalho e na tentativa de comprar um presente de última hora, teve que enfrentar uma caminhada sob sol forte na Avenida Presidente Vargas, uma das principais da região.<br>\n </p>\n\n<!-- scald=483774:cheio_8colunas -->\n            \n        \n    <!-- END scald=483774 -->\n Evelyn Raquel Santos da Silva usa um leque para diminuir o calor extremo que atinge a cidade - Foto <strong>Fernando Frazão/Agência Brasil</strong><!--END copyright=483774-->\n\n<p>“Está insuportável”, diz, repetidamente, enquanto usa um leque para tentar atenuar a sensação de abafamento.</p>\n\n<p><strong>Na mesma avenida, Luís Augusto de Oliveira Maciel, que vive há cerca de dez anos em situação de rua, procura um espaço sombreado sob algumas árvores</strong>. Ao lado dele, a garrafa de plástico reserva a água potável que conseguiu em um posto de combustíveis.</p>\n\n<blockquote>\n<p>“Tem que estar sempre procurando uma sombra e procurando tomar líquido”, resume.<br>\n </p>\n</blockquote>\n\n<!-- scald=483779:cheio_8colunas -->\n            \n        \n    <!-- END scald=483779 -->\nLuís Augusto de Oliveira Maciel, que vive em situação de rua, busca uma sombra para se abrigar - Foto <strong>Fernando Frazão/Agência Brasil</strong><!--END copyright=483779-->\n\nNível máximo\n\n<p><strong>Desde as 17h35 de quarta-feira (23), a cidade do Rio de Janeiro está no<a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-registra-41degc-nesta-quarta-e-aciona-nivel-calor-5-pela-1a-vez\" target=\"_blank\" rel=\"noopener nofollow\"> nível 5 de calor</a>, o maior da escala. É a primeira vez que o município chegou a essa condição desde que o protocolo foi criado, em 2024. </strong></p>\n\n<p>A Defesa Civil municipal chegou a enviar um alerta para aparelhos de celular dos moradores do Rio.</p>\n\n<p><strong>O nível 5 é acionado quando há possibilidade de o índice de calor (combina temperatura e umidade) superar os 44 graus Celsius (°C) ao menos duas horas por dia,</strong> além de previsão ou registro de pelo menos dois dias com índice de calor maior que 40°C por quatro horas por dia.</p>\n\n<!-- scald=483759:medio_4colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483759 -->\n Termômetros registram altas temperaturas na região da Tijuca, zona norte do Rio de Janeiro, durante onda de calor. Foto: <strong>Fernando Frazão/Agência Brasil</strong><!--END copyright=483759-->\n\n<p>Perto do meio-dia desta quinta-feira, a <strong>Agência Brasil</strong> encontrou termômetro que indicava sensação térmica de 46°C. </p>\n\n<p><strong>No nível de calor 5, a prefeitura recomenda que a população reforce a hidratação e se mantenha em local fresco.</strong> Canais oficiais divulgam a relação de pontos de hidratação e de resfriamento.</p>\n\n<p>Os locais de resfriamento ficam em diferentes regiões da cidade, como parques, vilas olímpicas, bibliotecas e equipamentos culturais, nos quais as pessoas encontram água potável, banheiros e áreas de sombra ou climatizadas.</p>\n\n<p><strong>De acordo com a orientação da prefeitura, pessoas em situação de rua devem procurar os abrigos públicos e unidades de acolhimento, para que não fiquem expostas às altas temperaturas e tenham acesso regular à alimentação e água.</strong></p>\n\n<p>&gt;&gt; <a href=\"https://cor.rio/municipio-do-rio-entrou-em-calor-5-as-17h35-desta-quarta-feira-dia-23-de-dezembro-de-2026/\" target=\"_blank\" rel=\"noopener nofollow\">Veja aqui a lista de pontos de hidratação</a> </p>\n\nDesastre silencioso\n\n<p><strong>A pesquisadora Renata Libonati, professora do Departamento de Meteorologia da Universidade Federal do Rio de Janeiro (UFRJ), classifica as ondas de calor, cada vez mais frequentes, como “desastres silenciosos”.</strong></p>\n\n<p>“Não é desastre que tem uma evidência visual e catastrófica iminente, como estamos acostumados com as chuvas torrenciais, inundações e deslizamentos. É um ‘desastre silencioso’, mas que mata tanto quanto os outros tipos de desastres”, diz à <strong>Agência Brasil</strong>.</p>\n\n<p><strong>Ela cita um estudo que identificou 50 mil <a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-08/ondas-de-calor-ainda-sao-negligenciadas-no-brasil-diz-pesquisadora\" target=\"_blank\" rel=\"noopener nofollow\">mortes associadas</a> a ondas de calor em 20 anos, nas 14 regiões metropolitanas mais populosas do país.</strong></p>\n\n<p>Segundo Renata, <strong>o número é 20 vezes maior que o total de mortes por deslizamentos de terra em todo o Brasil no mesmo intervalo de tempo</strong>.</p><!-- scald=320508:cheio_8colunas -->\n            \n        \n    <!-- END scald=320508 -->\nProfessora Renata Libonati diz que ondas de calor são desastres silenciosos - Foto Renata Libonati/Arquivo Pessoal <!--END copyright=320508-->\n\n<p>“Até pouco tempo atrás, tínhamos aquele senso comum de que o calor faz bem, é bom para ir à praia, que estamos acostumados com o calor... Mas, na verdade, não é isso que os estudos mostram”, contextualiza.</p>\n\n<p>“Calor é prejudicial para a nossa saúde”, define a pesquisadora, que faz parte do Comitê de Especialistas em Monitoramento Climático da Organização Meteorológica Mundial (OMM), uma agência especializada das Nações Unidas.</p>\n\nImpactos à saúde\n\n<p><strong>A professora explica que o calor causa impactos diretos e indiretos. Entre os efeitos diretos, estão estresse térmico e hipertermia, a dificuldade de dissipar o calor por meio do suor.</strong></p>\n\n<p>Além disso, a forte radiação solar provoca insolação, desidratação e desequilíbrio eletrolítico.</p>\n\n<p><strong>A perda excessiva de água e sais minerais pode resultar em tontura, cãibras, confusão mental, desmaios e problemas renais.</strong></p>\n\n<p>O esforço do organismo para resfriar o sangue sobrecarrega os pulmões e o coração. “Então, temos um aumento de infartos, acidentes vasculares cerebrais e de problemas respiratórios”, diz.</p>\n\nMais prematuros\n\n<p>A especialista da UFRJ lembra ainda de estudo coordenado por ela, que analisou dados de 2 milhões de nascimentos em duas décadas, só no município do Rio de Janeiro. O levantamento concluiu que 69,4% dos nascimentos estudados foram expostos a pelo menos uma onda de calor durante a gestação.</p>\n\n<p>No período, a prematuridade aumentou de quase 9% para cerca de 12% dos nascimentos. <strong>A análise estatística confirmou que bebês expostos a mais dias de ondas de calor durante a gestação têm chance quatro vezes maior de nascer prematuros.</strong></p>\n\nDanos indiretos\n\n<p><strong>Renata Libonati aponta ainda impactos indiretos, como sobrecarga de energia e abastecimento, o que pode resultar em apagões e dificuldades para resfriar ambientes.</strong></p>\n\n<p>Há saturação dos serviços de saúde, com aumento significativo no número de atendimentos e internações.</p>\n\n<p>Ondas de calor também pioram a qualidade do ar, com mais propensão a queimadas e a incêndios.</p>\n\n<p><strong>Adicionalmente, acrescenta, a maior radiação solar interage com poluentes na superfície, gerando ozônio no nível do solo.</strong></p>\n\n<p>“O ozônio é um gás que protege a nossa saúde, quando está nos altos níveis da atmosfera, porque filtra a radiação ultravioleta, mas quando está na superfície, é altamente prejudicial”, afirma.</p>\n\nRacismo ambiental\n\n<p><strong>A pesquisadora aponta que os efeitos negativos do calor expõem o racismo ambiental, ou seja, pessoas em regiões de menor índice de desenvolvimento humano (IDH), como nas periferias, sofrem mais com as condições climáticas extremas.</strong></p>\n\n<p>Ela cita que pesquisas indicam que pessoas pretas e pardas morrem mais durante episódios de ondas de calor do que as brancas.<br>\n </p>\n\n<!-- scald=483769:cheio_8colunas -->\n            \n        \n    <!-- END scald=483769 -->\nPesquisadora diz que pessoas pretas e pardas morrem mais durante episódios de calor extremo - Foto Fernando Frazão/Agência Brasil<!--END copyright=483769-->\n\n<p>“Isso não tem nada ligado à fisiologia humana, tem a ver com as desigualdades sociais que as pessoas pretas e pardas têm em relação às brancas no nosso país”, diz.</p>\n\n<p>“Pessoas com menos de quatro anos de estudo morrem mais durante episódios de calor extremo e ondas de calor do que pessoas com alta escolaridade, mais de 12 anos de ensino”, completa.</p>\n\n<p><strong>Renata Libonati diz que pretos, pardos e pessoas com baixa escolaridade têm menos acesso à saúde, à boa alimentação e a aparelhos de ar-condicionado.</strong></p>\n\n<p>“Em geral, essas pessoas também têm que se deslocar por mais tempo durante o calor, em transportes públicos, e muitas delas trabalham a céu aberto. Então, isso tudo colabora para essa injustiça climática”, avalia.</p>\n\n<p>“As políticas públicas precisam olhar justamente para esses grupos mais vulneráveis em relação aos protocolos de enfrentamento ao calor extremo”, sustenta.</p>\n\nAlerta no celular\n\n<p><strong>A pesquisadora considera que o protocolo da prefeitura do Rio de enviar alertas de calor para aparelhos de celular é um avanço que equipara a temperatura extrema aos desastres como chuvas, inundações e deslizamentos</strong>.</p>\n\n<p>“Isso colabora bastante para a população compreender que o calor é um desastre, ou seja, é uma mudança de cultura em relação ao calor extremo”.</p>\n\nRecomendações\n\n<p><strong>A prefeitura do Rio lista as seguintes orientações para enfrentamento à onda de calor.</strong></p>\n\n<ul>\n\t<li>mesmo sem sede, aumentar a ingestão de água ou de sucos de frutas naturais, sem adição de açúcar;</li>\n\t<li>consumir alimentos leves, como frutas e saladas;</li>\n\t<li>usar roupas leves e frescas;</li>\n\t<li>evitar bebidas alcoólicas e com elevado teor de açúcar;</li>\n\t<li>usar filtro solar e evitar exposição direta ao sol, em especial, das 10h às 16h;</li>\n\t<li>não deixar de tomar medicamentos de rotina (pessoas com hipertensão, diabetes ou insuficiência cardíaca podem ser as mais prejudicadas com o calor).</li>\n</ul>\n\nVeja galeria de fotos\n\n<!-- scald=483795:cheio_8colunas {\"additionalClasses\":\"\"} -->\n      <a href=\"https://imagens.ebc.com.br/NBYvl9ilK_CiMYzIuoiqnnfROzU=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/1000017611_0.jpg?itok=yIOswGNy\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/UI_9X-lBpz9Mt7GwfCBs84gbhKo=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/1000017581_0.jpg?itok=qT9uliHh\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/VfyVUolHwAaPM1uOOgkHTgltHgk=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/1000017609_0.jpg?itok=Av4Nw3FF\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/CZBYtXpMsZR4WSEpp7Ekg81joDk=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/1000017599_0.jpg?itok=J6Q9P6Ly\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/RhI0nLYFADLrEqOG0jsmiomyajk=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/1000017593_0.jpg?itok=MxeunIug\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/fEpUcLTj3DBvZV45x5IaBGz-C7s=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/1000017589_0.jpg?itok=mP6AmgRf\" target=\"_blank\" rel=\"noopener nofollow\"></a>  \n<!-- END scald=483795 -->",
-   "imagem": "dados/imagens/ondas-de-calor-sao-desastres-silenciosos-alerta-pesquisadora.jpg",
-   "autor": "Bruno de Freitas Moura - Repórter da Agência Brasil",
-   "data_iso": "2026-12-24T16:16:00-03:00",
-   "editoria": "Meio Ambiente",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/ondas-de-calor-sao-desastres-silenciosos-alerta-pesquisadora",
-   "tags": [
-    "onda de calor",
-    "emergência ambiental",
-    "Rio de Janeiro"
-   ]
-  },
-  {
    "id": "anvisa-manda-recolher-alvejante-esmaltes-e-finalizador-de-cabelo",
    "titulo": "Anvisa manda recolher alvejante, esmaltes e finalizador de cabelo",
    "resumo": "A Agência Nacional de Vigilância Sanitária (Anvisa) determinou o imediato recolhimento de todos os lotes de um alvejante, um esmalte e um finalizador para cabelos fabricados ou já distribuídos para venda. Motivadas por irregularidades...",
@@ -953,24 +1058,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "defeso-do-caranguejo-uca-ja-esta-em-vigor-em-dez-estados-0",
-   "titulo": "Defeso do caranguejo-uçá já está em vigor em dez estados",
-   "resumo": "A captura, o transporte, beneficiamento, a industrialização e comercialização do caranguejo-uçá já está suspensa nos estados do Pará, Maranhão, Piauí, Ceará, Rio Grande do Norte, da Paraíba, de Pernambuco, Alagoas, Sergipe e da Bahia. Os...",
-   "corpo_html": "<p>A captura, o transporte, beneficiamento, a industrialização e comercialização do caranguejo-uçá já está suspensa nos estados do Pará, Maranhão, Piauí, Ceará, Rio Grande do Norte, da Paraíba, de Pernambuco, Alagoas, Sergipe e da Bahia.</p>\n\n<p><strong>Os períodos de defeso para proteção da espécie na chamada andada reprodutiva, quando o caranguejo-uçá deixa a sua toca para acasalar, foi <a href=\"https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=23/12/2026&amp;amp;jornal=515&amp;amp;pagina=410&amp;amp;totalArquivos=734\" target=\"_blank\" rel=\"noopener nofollow\">estabelecido em portaria</a> dos Ministérios da Pesca e Aquicultura (MPA) e do Meio Ambiente e Mudança do Clima (MMA).</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-05/pesquisadores-identificam-presenca-de-mercurio-e-chumbo-em-caranguejos\" target=\"_blank\" rel=\"noopener nofollow\">Pesquisadores identificam presença de mercúrio e chumbo em caranguejos.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/pesca-do-camarao-e-proibida-em-al-se-parte-da-bahia\" target=\"_blank\" rel=\"noopener nofollow\">Pesca do camarão marinho é proibida em AL, SE e parte da Bahia.</a></li></ul>A publicação estabelece a suspensão em três temporadas até 2029, sendo que na primeira temporada, para os anos de 2026/2027, <strong>a suspensão vai vigorar em seis períodos para os dez estados e em um período separado para o Maranhão, Piauí, Ceará, Rio Grande do Norte, Paraíba, Alagoas, Sergipe e Bahia.</strong></p>\n\n<p>Confira o calendário da primeira temporada:</p>\n\n<p>1º período - 23 de dezembro de 2026 a 28 de dezembro de 2026</p>\n\n<p>2º período - de 22 de janeiro de 2027 a 27 de janeiro de 2027</p>\n\n<p>3º período - de 20 de fevereiro de 2027 a 25 de fevereiro de 2027</p>\n\n<p>4º período - de 8 de março de 2027 a 13 de março de 2027 (Período exclusivo para MA, PI, CE, RN, PB, PE, AL, SE e BA)</p>\n\n<p>5º período - de 22 de março de 2027 a 27 de março de 2027</p>\n\n<p>6º período - de 6 de abril de 2027 a 11 de abril de 2027</p>\n\n<p>7º período - de 20 de abril de 2027 a 25 de abril de 2027</p>\n\n<p><strong>O estado do Amapá tem calendário próprio, que corresponde ao período de andada no estado</strong>. A primeira temporada de 2027 terá sete períodos, com início em 4 de julho, conforme o calendário a seguir:</p>\n\n<p>1º período - 4 de julho de 2027 a 9 de julho de 2027;</p>\n\n<p>2º período - 2 de agosto de 2027 a 7 de agosto de 2027;</p>\n\n<p>3º período - 31 de agosto de 2027 a 5 de setembro de 2027;</p>\n\n<p>4º período - 29 de setembro de 2027 a 4 de outubro de 2027;</p>\n\n<p>5º período - 15 de outubro de 2027 a 20 de outubro de 2027;</p>\n\n<p>6º período - 29 de outubro de 2027 a 3 de novembro de 2027; e</p>\n\n<p>7º período - de 14 de novembro de 2027 a 19 de novembro de 2027;</p>\n\n<p><strong>De acordo com nota do Ministério da Pesca e Aquicultura, a manutenção de caranguejo-uçá vivo em cativeiro ou de estoque congelado, inteiro ou em partes, para beneficiamento e comercialização no período, deve ser informada ao Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama).</strong></p>\n\n<p>Nesse caso, deve ser apresentada a Declaração de Estoque até o último dia útil que anteceder o início de cada período de defeso, conforme o modelo estabelecido na <a href=\"https://www.in.gov.br/en/web/dou/-/portaria-interministerial-mpa/mma-n-16-de-18-de-dezembro-de-2024-602959028\" target=\"_blank\" rel=\"noopener nofollow\">Portaria Interministerial</a> nº 16, de 18 de dezembro de 2024, do Ministério da Pesca e Aquicultura e do Ministério do Meio Ambiente e Mudança do Clima.</p>\n\n<p><strong>De acordo com nota divulgada pelo MPA, pescadores, comerciantes de pescado e demais integrantes da cadeia produtiva devem ficar atentos ao calendário e cumprir as restrições previstas na regulamentação.</strong></p>\n\n<p>Os demais períodos de suspensão para as próximas temporadas, entre dezembro de 2027 e novembro de 2029, podem ser consultados na <a href=\"https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=23/12/2026&amp;amp;jornal=515&amp;amp;pagina=410&amp;amp;totalArquivos=734\" target=\"_blank\" rel=\"noopener nofollow\">portaria deste ano</a> ou no <a href=\"https://www.gov.br/mpa/pt-br/assuntos/noticias/mpa-e-mma-estabelecem-calendario-de-defeso-do-caranguejo-uca-ate-2029\" target=\"_blank\" rel=\"noopener nofollow\"><em>site</em> do MPA</a>.</p>",
-   "imagem": "dados/imagens/defeso-do-caranguejo-uca-ja-esta-em-vigor-em-dez-estados-0.jpg",
-   "autor": "Fabíola Sinimbú - Repórter da Agência Brasil",
-   "data_iso": "2026-12-24T12:39:00-03:00",
-   "editoria": "Meio Ambiente",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defeso-do-caranguejo-uca-ja-esta-em-vigor-em-dez-estados-0",
-   "tags": [
-    "Caranguejo-uçá",
-    "Defeso",
-    "Captura",
-    "Proibição"
-   ]
-  },
-  {
    "id": "governo-brasileiro-repudia-declaracoes-dos-eua-contra-cuba",
    "titulo": "Governo brasileiro repudia declarações dos EUA contra Cuba",
    "resumo": "O governo brasileiro repudiou as recentes ameaças dos Estados Unidos contra Cuba. Em nota divulgada na noite desta quarta-feira (23), o Ministério das Relações Exteriores critica a realização de exercícios militares pelos EUA, próximo ao...",
@@ -1003,26 +1090,6 @@ window.GM_DADOS = {
     "Salário Mínimo",
     "2027",
     "Diário Oficial"
-   ]
-  },
-  {
-   "id": "calor-deve-predominar-na-maior-parte-do-pais",
-   "titulo": "Onda de calor predomina em grande parte do país neste Natal",
-   "resumo": "Altas temperaturas devem predominar em grande parte do país, especialmente nas regiões Centro-Oeste, Sudeste, Sul e interior do Nordeste. Nesses locais, o Instituto Nacional de Meteorologia (Inmet) anunciou aviso de grande perigo por conta...",
-   "corpo_html": "<p><strong>Altas temperaturas devem predominar em grande parte do país, especialmente nas regiões Centro-Oeste, Sudeste, Sul e interior do Nordeste. </strong>Nesses locais, o Instituto Nacional de Meteorologia (Inmet) anunciou aviso de grande perigo por conta da onda de calor que deve permanecer até segunda-feira (28). As temperaturas podem ficar até 5 °C acima da média para o período em alguns locais.</p>\n\n<!-- scald=483747:cheio_8colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483747 -->\nInmet emite aviso de grande perigo devido a onda de calor que atinge diversos estados do Brasil. Foto: <strong>Inmet/divulgação</strong><!--END copyright=483747--><p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-registra-41degc-nesta-quarta-e-aciona-nivel-calor-5-pela-1a-vez\" target=\"_blank\" rel=\"noopener nofollow\">Rio registra 41°C e aciona nível Calor 5 pela 1ª vez.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/alerta-sonoro-sobre-calor-extremo-foi-o-primeiro-ja-emitido-no-rio\" target=\"_blank\" rel=\"noopener nofollow\">Alerta sonoro sobre calor extremo foi o primeiro já emitido no Rio.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/onda-de-calor-df-e-15-estados-devem-esquentar-5oc-acima-da-media\" target=\"_blank\" rel=\"noopener nofollow\">Onda de calor: DF e 15 estados devem esquentar 5ºC acima da média.</a></li></ul>No dia de Natal e no último final de semana de 2026, o Brasil terá poucas chuvas, especialmente no interior do país. <strong>Apenas o oeste da região Norte e o extremo sul da Região Sul terão chuvas nos próximos dias, informa o Inmet.</strong></p>\n\n<p><strong>No Norte do país, as chuvas devem se concentrar especialmente nos estados do Amazonas, Acre, no oeste e norte de Rondônia, no oeste do Pará e em áreas do sul de Roraima.</strong> No sudeste do Pará e no Tocantins, as chuvas podem ocorrer de forma mais isolada. Em Boa vista a temperatura máxima chega a 37 °C.</p>\n\n<p><strong>Na Região Sul, as chuvas ficarão concentradas no centro-sul do estado do Rio Grande do Sul, com atenção especial para a faixa de fronteira com o Uruguai.</strong> Nas demais áreas do estado, em Santa Catarina e no Paraná pode chover com menos intensidade. Em Florianópolis a máxima chega a 37 °C.</p>\n\n<p><strong>No Centro-Oeste brasileiro o calor e a umidade podem formar nuvens e provocar chuvas isoladas em alguns locais de Goiás e do Mato Grosso.</strong> <strong>Em Cuiabá, os termômetros podem atingir os 39 °C.</strong></p>\n\n<p><strong>Na Região Sudeste, as chuvas isoladas também podem cair sobre o Triângulo Mineiro e no norte de São Paulo. No Rio de Janeiro, a temperatura máxima pode chegar a 40 °C.</strong></p>\n\n<p><strong>No Nordeste do país as chuvas localizadas podem ocorrer apenas no litoral do Maranhão e do Ceará, em outras regiões do Maranhão e do Piauí.</strong> O calor e baixa umidade exigem atenção no interior da região, alcançando até o norte de Minas-Gerais, no Centro-Oeste. A maior temperatura entre as capitais será em Teresina, onde os termômetros podem chegar a 39 °C.</p>",
-   "imagem": "dados/imagens/calor-deve-predominar-na-maior-parte-do-pais.jpg",
-   "autor": "Fabíola Sinimbú - Repórter da Agência Brasil",
-   "data_iso": "2026-12-24T11:22:00-03:00",
-   "editoria": "Meio Ambiente",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/calor-deve-predominar-na-maior-parte-do-pais",
-   "tags": [
-    "meteorologia",
-    "Centro-Oeste",
-    "Sudeste",
-    "Sul",
-    "calor",
-    "Emergência Ambiental"
    ]
   },
   {
@@ -1061,45 +1128,6 @@ window.GM_DADOS = {
     "Catolicismo",
     "Igreja Católica Ortodoxa"
    ]
-  },
-  {
-   "id": "1855246",
-   "titulo": "ONU marca Dia Internacional contra o Crime Cibernético",
-   "resumo": "Mais de dois terços da população mundial utilizaram a internet em 2023; criminosos utilizam vírus, links maliciosos, invadem contas para roubar dados, dinheiro e informações valiosas e depois, em muitos casos, pedir resgate.",
-   "corpo_html": "Mais de dois terços da população mundial utilizaram a internet em 2023; criminosos utilizam vírus, links maliciosos, invadem contas para roubar dados, dinheiro e informações valiosas e depois, em muitos casos, pedir resgate.",
-   "imagem": "dados/imagens/1855246.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-24T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855246",
-   "tags": []
-  },
-  {
-   "id": "1855243",
-   "titulo": "Quênia informa estar há mais de 40 dias sem qualquer caso de ebola",
-   "resumo": "Nação africana atuou para conter disseminação da doença, monitorando infectados e pessoas com quem entraram em contato direto; ao todo, foram nove notificações, com duas mortes e sete recuperações; OMS elogia ação conjunta entre governo,...",
-   "corpo_html": "Nação africana atuou para conter disseminação da doença, monitorando infectados e pessoas com quem entraram em contato direto; ao todo, foram nove notificações, com duas mortes e sete recuperações; OMS elogia ação conjunta entre governo, profissionais de saúde e população.&nbsp;",
-   "imagem": "dados/imagens/1855243.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-24T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855243",
-   "tags": []
-  },
-  {
-   "id": "1855237",
-   "titulo": "Missão de Apuração sobre Irã alerta para aumento da repressão",
-   "resumo": "Especialistas em direitos humanos divulgam comunicado um ano após protestos sobre crise econômica e a resposta brutal do governo; autoridades usam confrontos com Estados Unidos e Israel como “pretexto” para impor leis punitivas e pena de...",
-   "corpo_html": "Especialistas em direitos humanos divulgam comunicado um ano após protestos sobre crise econômica e a resposta brutal do governo; autoridades usam confrontos com Estados Unidos e Israel como “pretexto” para impor leis punitivas e pena de morte, diz texto.",
-   "imagem": "dados/imagens/1855237.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-24T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855237",
-   "tags": []
   },
   {
    "id": "recordar-tv-especial-de-natal-celebra-clara-nunes-na-tv-brasil",
@@ -1223,25 +1251,6 @@ window.GM_DADOS = {
     "Wellington Dias",
     "MDS",
     "Lula"
-   ]
-  },
-  {
-   "id": "rio-registra-41degc-nesta-quarta-e-aciona-nivel-calor-5-pela-1a-vez",
-   "titulo": "Rio registra 41°C e aciona nível Calor 5 pela 1ª vez",
-   "resumo": "A cidade do Rio de Janeiro chegou nesta quarta-feira (23) ao estágio de Calor 5 pela primeira vez desde que a escala foi criada pela prefeitura, em 2024. A temperatura máxima registrada foi de 41°C, às 12h, no Aeroporto de Jacarepaguá, na...",
-   "corpo_html": "<p>A cidade do Rio de Janeiro chegou nesta quarta-feira (23) ao estágio de Calor 5 pela primeira vez desde que a escala foi criada pela prefeitura, em 2024. <strong>A temperatura máxima registrada foi de 41°C, às 12h, no Aeroporto de Jacarepaguá, na zona sudoeste.</strong></p>\n\n<p>O nível Calor 5 é o mais crítico e alerta para a possibilidade de a temperatura superar os 44 graus Celsius (°C) por ao menos duas horas por dia, além de previsão ou registro de ao menos dois dias com índice de calor maior que 40°C.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/alerta-sonoro-sobre-calor-extremo-foi-o-primeiro-ja-emitido-no-rio\" target=\"_blank\" rel=\"noopener nofollow\">Alerta sonoro sobre calor extremo foi o primeiro já emitido no Rio.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/onda-de-calor-df-e-15-estados-devem-esquentar-5oc-acima-da-media\" target=\"_blank\" rel=\"noopener nofollow\">Onda de calor: DF e 15 estados devem esquentar 5ºC acima da média.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-do-rio-alerta-municipios-para-cuidados-com-calor-extremo\" target=\"_blank\" rel=\"noopener nofollow\">Governo do Rio alerta municípios para cuidados com calor extremo.</a></li></ul>Um alerta sonoro foi enviado pela Defesa Civil aos celulares na cidade por volta das 18h, recomendando cuidado redobrado com idosos, crianças e animais de estimação. <a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/alerta-sonoro-sobre-calor-extremo-foi-o-primeiro-ja-emitido-no-rio\" target=\"_blank\" rel=\"noopener nofollow\">Essa foi a segunda vez nesta semana que o sistema <em>Cell Broadcast </em>foi usado para alertar sobre o calor</a>.</p><!-- scald=483726:cheio_8colunas -->\n            \n        \n    <!-- END scald=483726 -->\n<!--copyright=483726-->Alerta da Defesa Civil sobre alta temperatura no Rio de Janeiro. Foto: Defesa Civil/Reprodução - <strong>Defesa Civil/Reprodução</strong><!--END copyright=483726-->\n\n<p>O município divulgará boletins meteorológicos a cada seis horas sobre a onda de calor, além de um boletim epidemiológico em até 72 horas após o fim do fenômeno climático.</p>\n\n<p>Além disso, a administração municipal recomenda que a população busque postos de resfriamento e hidratação em prédios públicos e também em unidades de saúde. A lista dos locais está disponível na página <a href=\"https://cor.rio/\" target=\"_blank\" rel=\"noopener nofollow\">COR.Rio</a>.</p>\n\nOnda de calor\n\n<p><strong>O calor registrado nesta semana não se restringe ao Rio de Janeiro </strong>e levou <a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/onda-de-calor-df-e-15-estados-devem-esquentar-5oc-acima-da-media\" target=\"_blank\" rel=\"noopener nofollow\">o Instituto Nacional de Meteorologia (Inmet) a emitir um alerta de grande perigo</a> para áreas do Nordeste, do Centro-Oeste e do Sudeste do Brasil. </p>\n\n<p>O alerta é também o mais alto na escala de risco adotada pelo instituto, que prevê temperaturas 5 graus Celsius (°C) acima da média no Distrito Federal em 15 estados, por um período maior do que cinco dias. </p>\n\nRiscos à saúde\n\n<p>A Secretaria Municipal de Saúde do Rio de Janeiro orienta que a população fique atenta aos sinais do estresse térmico no corpo:</p>\n\n<ul>\n\t<li>queimaduras pela exposição solar;</li>\n\t<li>suor excessivo, que pode causar desidratação; </li>\n\t<li>insolação, que pode acontecer inclusive na sombra; </li>\n\t<li>alterações no metabolismo, como a interferência na pressão arterial e a descompensação cardiovascular. </li>\n</ul>\n\n<p><strong>Sintomas como tontura, fraqueza, sede intensa mesmo após ingestão de líquidos ou dor de cabeça forte e persistente devem ser interpretados como motivos para procurar uma unidade de saúde imediatamente.</strong></p>\n\n<p>A SMS recomenda beber bastante água, dar preferência a locais frescos e procurar refrescar a pele com borrifadas de água, lavagem do rosto e compressas frias em áreas de dobra, como pescoço e axilas.</p>\n\nRecomendações\n\n<p>Com o calor extremo, as recomendações do Centro de Operações da Prefeitura do Rio de Janeiro (COR) são:</p>\n\n<ul>\n\t<li>mesmo sem ter sede, aumentar a ingestão de água ou de sucos de frutas naturais, sem adição de açúcar;</li>\n\t<li>consumir alimentos leves, como frutas e saladas;</li>\n\t<li>usar roupas leves e frescas;</li>\n\t<li>evitar bebidas alcoólicas com elevado teor de açúcar;</li>\n\t<li>acompanhar as informações sobre os níveis de calor junto ao COR e à Secretaria Municipal de Saúde;</li>\n\t<li>usar filtro solar e evitar exposição direta ao sol, em especial, das 10h às 16h;</li>\n\t<li>não deixar de tomar medicamentos de rotina.</li>\n</ul>\n\n<p><strong>Sobre esse último ponto, a prefeitura alertou que as pessoas com hipertensão, diabetes ou insuficiência cardíaca podem ser as mais prejudicadas com o calor.</strong></p>\n\n<blockquote>\n<p>“Em caso de mal-estar, tontura ou demais sintomas provocados em decorrência do estresse térmico, procure uma unidade municipal de saúde”, indicou o Centro de Operações.</p>\n</blockquote>\n\n<p><em>*colaborou o repórter Douglas Corrêa.</em></p>",
-   "imagem": "dados/imagens/rio-registra-41degc-nesta-quarta-e-aciona-nivel-calor-5-pela-1a-vez.jpg",
-   "autor": "Agência Brasil*",
-   "data_iso": "2026-12-23T19:41:00-03:00",
-   "editoria": "Meio Ambiente",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-registra-41degc-nesta-quarta-e-aciona-nivel-calor-5-pela-1a-vez",
-   "tags": [
-    "onda de calor",
-    "Calor Extremo",
-    "prefeitura do Rio",
-    "Rio de Janeiro",
-    "emergência ambiental"
    ]
   },
   {
@@ -1463,25 +1472,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "trabuco-anuncia-equipe-economica-do-ministerio-da-fazenda",
-   "titulo": "Trabuco anuncia equipe econômica do Ministério da Fazenda",
-   "resumo": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, anunciou nesta quarta-feira (23) os nomes que vão integrar a equipe econômica do quarto mandato do presidente Luiz Inácio Lula da Silva. A composição reúne profissionais com experiência no...",
-   "corpo_html": "<p>O futuro ministro da Fazenda, Luiz Carlos Trabuco, anunciou nesta quarta-feira (23) os nomes que vão integrar a equipe econômica do quarto mandato do presidente Luiz Inácio Lula da Silva.</p>\n\n<p>A composição reúne profissionais com experiência no setor público, no mercado financeiro e na pesquisa acadêmica, além de diferentes perspectivas sobre a política fiscal e o papel do Estado na economia<strong>.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fazenda-trabuco-mantera-chefes-da-receita-federal-e-da-pgfn\" target=\"_blank\" rel=\"noopener nofollow\">Fazenda: Trabuco manterá chefes da Receita Federal e da PGFN.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-defende-ajustes-continuos-e-preve-divida-mais-barata\" target=\"_blank\" rel=\"noopener nofollow\">Trabuco defende ajustes contínuos e prevê dívida mais barata.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/durigan-dividira-com-trabuco-decisoes-sobre-nova-pec-fiscal\" target=\"_blank\" rel=\"noopener nofollow\">Durigan dividirá com Trabuco decisões sobre nova PEC fiscal.</a></li></ul>O anúncio ocorreu após reunião entre Trabuco e Lula no Palácio da Alvorada, em Brasília.<strong> Entre os principais escolhidos estão George Santoro, para a Secretaria Executiva; Felipe Salto, para o Tesouro Nacional; Samuel Pessôa, para a Secretaria de Política Econômica; e Laura Carvalho, para a Secretaria de Reformas Econômicas.</strong></p>\n\n<p>A equipe também terá Rodrigo Toneto na chefia de gabinete e Bráulio Borges como secretário-adjunto de Política Econômica.</p>\n\nQuem são os escolhidos\n\n<p>• George Santoro: atual ministro dos Transportes, assumirá a Secretaria Executiva, segundo cargo na hierarquia da Fazenda. Foi secretário da Fazenda de Alagoas e atuou na administração tributária do Rio de Janeiro.</p>\n\n<p>• Felipe Salto: comandará o Tesouro Nacional. Economista, foi diretor-executivo da Instituição Fiscal Independente (IFI), vinculada ao Senado, e secretário da Fazenda e Planejamento de São Paulo.</p>\n\n<p>• Samuel Pessôa: ficará à frente da Secretaria de Política Econômica. Pesquisador do Instituto Brasileiro de Economia da Fundação Getulio Vargas (FGV Ibre) e do BTG Pactual, é conhecido por defender mudanças estruturais nas contas públicas, mas com preservação de políticas sociais.</p>\n\n<p>• Laura Carvalho: professora da Universidade de São Paulo (USP), assumirá a Secretaria de Reformas Econômicas. Defende o investimento público e a distribuição de renda como instrumentos de crescimento econômico.</p>\n\n<p>• Rodrigo Toneto: atual subsecretário de Política Fiscal da Fazenda, será chefe de gabinete do futuro ministro.</p>\n\n<p>• Bráulio Borges: integrará a Secretaria de Política Econômica como secretário-adjunto.</p>\n\nContinuidade na Fazenda\n\n<p>Trabuco também confirmou a permanência de integrantes da atual gestão em áreas estratégicas do ministério.</p>\n\n<p>Robinson Barreirinhas continuará à frente da Receita Federal, enquanto Anelize Almeida permanecerá no comando da Procuradoria-Geral da Fazenda Nacional (PGFN).</p>\n\n<p>Daniele Corrêa Cardoso seguirá responsável pela área de Prêmios e Apostas, e Cristiana Reis continuará à frente da Secretaria Extraordinária do Mercado de Carbono. Essas duas áreas poderão passar por mudanças na estrutura administrativa. Mathias Alencastro ficará na Secretaria de Assuntos Internacionais.</p>\n\n<p>A manutenção de Barreirinhas e Anelize ocorre durante a implementação da reforma tributária sobre o consumo, que exigirá adaptações na arrecadação e na administração dos tributos federais.</p>\n\nDiferentes visões econômicas\n\n<p>A equipe combina economistas com posições distintas sobre a condução da política fiscal e a participação do Estado na economia.</p>\n\n<p>Salto e Pessôa defendem medidas de ajuste das contas públicas e mudanças nas regras de crescimento das despesas. Para eles, o controle do endividamento é importante para criar condições para a redução dos juros e a retomada do crescimento sustentável.</p>\n\n<p>Laura Carvalho, por sua vez, tem trajetória acadêmica associada à defesa do investimento público e de políticas de distribuição de renda. A economista critica estratégias de ajuste concentradas em cortes de gastos sociais e investimentos.</p>\n\n<p>A escolha dos nomes indica a tentativa de reunir diferentes perspectivas na formulação da política econômica. A atuação conjunta das secretarias será importante para definir prioridades e propostas do novo comando da Fazenda.</p>\n\nDesafios para 2027\n\n<p>A equipe assumirá em um <strong>cenário de desaceleração econômica, inflação resistente e pressão sobre as contas públicas.</strong> Entre as principais questões que estarão na agenda do ministério estão:</p>\n\n<p>• Crescimento econômico: encontrar medidas para estimular a atividade e a produtividade;</p>\n\n<p>• Dívida pública: conter o avanço do endividamento e preservar a capacidade de financiamento do governo;</p>\n\n<p>• Política fiscal: conciliar o controle das despesas com os investimentos e programas sociais;</p>\n\n<p>• Juros e inflação: contribuir para a criação de condições econômicas que permitam a redução sustentável da taxa básica de juros;</p>\n\n<p>• Reforma tributária: conduzir a implementação das mudanças no sistema de arrecadação.</p>\n\n<p>Trabuco terá de articular as propostas da equipe com as prioridades do governo Lula e negociar medidas com o Congresso Nacional. O desafio será conciliar equilíbrio fiscal, crescimento econômico e manutenção das políticas públicas.</p>",
-   "imagem": "dados/imagens/trabuco-anuncia-equipe-economica-do-ministerio-da-fazenda.jpg",
-   "autor": "Wellton Máximo – Repórter da Agência Brasil",
-   "data_iso": "2026-12-23T15:22:00-03:00",
-   "editoria": "Economia",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-anuncia-equipe-economica-do-ministerio-da-fazenda",
-   "tags": [
-    "Ministro da Fazenda",
-    "Luiz Carlos Trabuco",
-    "Equipe Econômica",
-    "presidente Luiz Inácio Lula da Silva",
-    "Dívida Pública"
-   ]
-  },
-  {
    "id": "funai-vai-usar-tecnologia-para-comprovar-presenca-ancestral-indigena",
    "titulo": "Funai vai usar tecnologia para comprovar presença ancestral indígena",
    "resumo": "Um acordo de cooperação técnica entre a Fundação Nacional dos Povos Indígenas (Funai) e o Museu da Amazônia (Musa), firmado nesta quarta-feira (23), vai reforçar o processo de demarcação e proteção de terras indígenas com o uso de uma...",
@@ -1557,71 +1547,6 @@ window.GM_DADOS = {
     "mortes",
     "drogas"
    ]
-  },
-  {
-   "id": "1855245",
-   "titulo": "Assembleia Geral da ONU aprova Catherine Pollard como secretária-geral interina",
-   "resumo": "Endossada por aclamação na Assembleia Geral, Pollard se torna a primeira mulher a liderar as Nações Unidas, mandato inicial segue até 28 de fevereiro; em discurso, ela disse que assume cargo com “um profundo sentimento de humildade”.",
-   "corpo_html": "Endossada por aclamação na Assembleia Geral, Pollard se torna a primeira mulher a liderar as Nações Unidas, mandato inicial segue até 28 de fevereiro; em discurso, ela disse que assume cargo com “um profundo sentimento de humildade”.",
-   "imagem": "dados/imagens/1855245.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-23T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855245",
-   "tags": []
-  },
-  {
-   "id": "1855239",
-   "titulo": "Guterres lembra que milhares de pessoas passarão Natal em países em guerra",
-   "resumo": "Líder da ONU descreve situações deploráveis de frio, fome e medo que assola populações acuadas por conflitos ao redor do globo; ele pediu ações concretas pela paz nesta época do ano e após; ao ser perguntado, disse ter \"ótima impressão\" de...",
-   "corpo_html": "Líder da ONU descreve situações deploráveis de frio, fome e medo que assola populações acuadas por conflitos ao redor do globo; ele pediu ações concretas pela paz nesta época do ano e após; ao ser perguntado, disse ter \"ótima impressão\" de Catherine Pollard, indicada a secretária-geral interina.",
-   "imagem": "dados/imagens/1855239.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-23T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855239",
-   "tags": []
-  },
-  {
-   "id": "1855233",
-   "titulo": "Português também é língua de ópera, diz tenor angolano Nelson Ebo",
-   "resumo": "Artista que brilhou em locais de concerto de renome mundial, como Carnegie Hall, quer transformar poesia lusófona em música lírica; ele diz que do semba de Angola à ópera, tudo cabe no português; Ebo foi descoberto ainda adolescente pelo...",
-   "corpo_html": "Artista que brilhou em locais de concerto de renome mundial, como Carnegie Hall, quer transformar poesia lusófona em música lírica; ele diz que do semba de Angola à ópera, tudo cabe no português; Ebo foi descoberto ainda adolescente pelo ex-secretário-geral da ONU, Kofi Annan.&nbsp;",
-   "imagem": "dados/imagens/1855233.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-23T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855233",
-   "tags": []
-  },
-  {
-   "id": "1855236",
-   "titulo": "ONU supera meta de ajuda humanitária e alcança 95 milhões de pessoas este ano",
-   "resumo": "Planejamento inicial era atender 87 milhões; apesar de apenas 46% das necessidades de financiamento terem sido entregues, foco em coordenação e parcerias gerou resultados acima do esperado; em 2027 a organização pretende auxiliar 148...",
-   "corpo_html": "Planejamento inicial era atender 87 milhões; apesar de apenas 46% das necessidades de financiamento terem sido entregues, foco em coordenação e parcerias gerou resultados acima do esperado; em 2027 a organização pretende auxiliar 148 milhões de pessoas afetadas por crises.&nbsp;",
-   "imagem": "dados/imagens/1855236.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-23T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855236",
-   "tags": []
-  },
-  {
-   "id": "1855232",
-   "titulo": "Agência propõe seguro climático contra efeitos do El Niño na América Latina e Caribe",
-   "resumo": "Fenômeno climático ameaça colheitas e segurança alimentar; proposta que ajudar mais 116 mil pessoas na Guatemala, no Haiti e em Honduras; meta é apoiar governos a se prepararem com serviços financeiros e sistemas de alerta precoce; até 16...",
-   "corpo_html": "Fenômeno climático ameaça colheitas e segurança alimentar; proposta que ajudar mais 116 mil pessoas na Guatemala, no Haiti e em Honduras; meta é apoiar governos a se prepararem com serviços financeiros e sistemas de alerta precoce; até 16 milhões a mais podem enfrentar fome aguda até final deste ano.",
-   "imagem": "dados/imagens/1855232.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-23T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855232",
-   "tags": []
   },
   {
    "id": "rui-tavares-as-guerras-culturais-nao-sao-opcionais",
@@ -1831,58 +1756,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "1855230",
-   "titulo": "Crianças ucranianas passam seu quinto Natal fugindo da guerra",
-   "resumo": "Unicef alerta para aumento de 79% nas vítimas infantis; menores estão passando boa parte da infância em abrigos e escolas subterrâneas; alertas de ataque aéreo afetaram em média dezenas horas de aprendizado em toda a Ucrânia em apenas um...",
-   "corpo_html": "Unicef alerta para aumento de 79% nas vítimas infantis; menores estão passando boa parte da infância em abrigos e escolas subterrâneas; alertas de ataque aéreo afetaram em média dezenas horas de aprendizado em toda a Ucrânia em apenas um trimestre.",
-   "imagem": "dados/imagens/1855230.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-22T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855230",
-   "tags": []
-  },
-  {
-   "id": "1855221",
-   "titulo": "ONU pede ação urgente contra risco de fome no Sudão do Sul",
-   "resumo": "Agências precisam de apoio com envio de alimentação, nutrição e meios de subsistência para prevenir a fome e salvar vidas antes do período de escassez, momento em que a crise pode se agravar.",
-   "corpo_html": "Agências precisam de apoio com envio de alimentação, nutrição e meios de subsistência para prevenir a fome e salvar vidas antes do período de escassez, momento em que a crise pode se agravar.",
-   "imagem": "dados/imagens/1855221.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-22T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855221",
-   "tags": []
-  },
-  {
-   "id": "1855217",
-   "titulo": "Agência da ONU afirma que comida no Haiti é questão de estabilidade política",
-   "resumo": "Diretor executivo do Programa Mundial de Alimentos diz que paz e segurança alimentar caminham juntas; WFP informou que 650 mil crianças receberam merenda escolar; em nota separada, chefe de agência humanitária da ONU pediu proteção para...",
-   "corpo_html": "Diretor executivo do Programa Mundial de Alimentos diz que paz e segurança alimentar caminham juntas; WFP informou que 650 mil crianças receberam merenda escolar; em nota separada, chefe de agência humanitária da ONU pediu proteção para famílias afetadas por aumento da violência.",
-   "imagem": "dados/imagens/1855217.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-22T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855217",
-   "tags": []
-  },
-  {
-   "id": "1855225",
-   "titulo": "Agência da ONU debate navegação em meio a conflitos e avanços tecnológicos",
-   "resumo": "Comitê de Segurança Marítima da OMI abordou ataques contra embarcações comerciais em áreas de tensão; chefe da organização defendeu mecanismo para aumentar proteção de marinheiros; especialistas avançam em regulação de navios autônomos.",
-   "corpo_html": "Comitê de Segurança Marítima da OMI abordou ataques contra embarcações comerciais em áreas de tensão; chefe da organização defendeu mecanismo para aumentar proteção de marinheiros; especialistas avançam em regulação de navios autônomos.",
-   "imagem": "dados/imagens/1855225.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-22T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855225",
-   "tags": []
-  },
-  {
    "id": "sao-paulo-distribui-2800-frascos-de-vacina-contra-virus-mpox",
    "titulo": "São Paulo distribui 2,8 mil frascos de vacina contra vírus Mpox",
    "resumo": "O estado de São Paulo distribuiu nesta semana mais 2,8 mil frascos do imunizante contra o vírus Mpox. A maior parte das doses (2 mil) foi encaminhada para a capital paulista, onde há maior número de pessoas com indicação para receber a...",
@@ -1956,22 +1829,6 @@ window.GM_DADOS = {
     "Ouro",
     "Nauana Silva",
     "Shirlen Nascimento"
-   ]
-  },
-  {
-   "id": "dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico",
-   "titulo": "Dino pede destaque, e STF levará reforma tributária ao plenário físico",
-   "resumo": "Cerca de duas horas após o início do julgamento virtual, o adiamento da cobrança dos tributos criados pela reforma tributária sofreu uma reviravolta no Supremo Tribunal Federal (STF). O ministro Flávio Dino pediu destaque no julgamento...",
-   "corpo_html": "<p>Cerca de duas horas após o início do julgamento virtual, o adiamento da cobrança dos tributos criados pela reforma tributária sofreu uma reviravolta no Supremo Tribunal Federal (STF).<strong> O ministro Flávio Dino pediu destaque no julgamento virtual que analisa a decisão do ministro Dias Toffoli de homologar o acordo. A análise será reiniciada no plenário físico da Corte, em data ainda a ser definida pelo presidente do tribunal, Edson Fachin</strong>.</p>\n\n<p>Antes da interrupção, três ministros haviam votado a favor do adiamento: <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses\" target=\"_blank\" rel=\"noopener nofollow\">Toffoli</a>, <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-acompanha-toffoli-e-stf-tem-2-votos-para-adiar-reforma-tributaria\" target=\"_blank\" rel=\"noopener nofollow\">Luiz Fux</a> e André Mendonça. A decisão do relator prevê que a Contribuição sobre Bens e Serviços (CBS), o Imposto sobre Bens e Serviços (IBS) e o Imposto Seletivo comecem a ser cobrados em 1º de março de 2027.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses\" target=\"_blank\" rel=\"noopener nofollow\">Toffoli homologa acordo que adia reforma tributária em dois meses.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-acompanha-toffoli-e-stf-tem-2-votos-para-adiar-reforma-tributaria\" target=\"_blank\" rel=\"noopener nofollow\">Fux acompanha Toffoli, e STF tem 2 votos para adiar reforma tributária.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-reduz-penas-de-mais-27-condenados-por-atos-golpistas\" target=\"_blank\" rel=\"noopener nofollow\">Moraes reduz penas de mais 27 condenados por atos golpistas .</a></li></ul>O pedido de destaque interrompe o julgamento virtual e leva a discussão para uma sessão presencial, mas não altera a decisão de Toffoli. Continua em vigor o adiamento do início da cobrança para o início de março.</p>\n\nAcordo homologado\n\n<p>Nesta segunda-feira (21), <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses\" target=\"_blank\" rel=\"noopener nofollow\">Toffoli homologou um acordo</a> apresentado pelo governo federal e representantes de entidades empresariais para postergar a cobrança dos novos tributos. A proposta foi encaminhada ao STF no sábado (19), após <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria\" target=\"_blank\" rel=\"noopener nofollow\">empresas apontarem dificuldades</a> para adaptar sistemas e procedimentos às regras do novo modelo tributário.</p>\n\n<p>O entendimento foi construído no âmbito de ações de inconstitucionalidade apresentadas por confederações dos setores de agricultura, comércio, transporte e serviços, entre outras entidades.</p>\n\n<p>O acordo estabelece que a cobrança da CBS, do IBS e do Imposto Seletivo comece em 1º de março de 2027. Até o fim de fevereiro, haverá manutenção temporária de tributos do sistema atual, como Programa de Integração Social (PIS), o Programa de Formação do Patrimônio do Servidor Público (Pasep), a Contribuição para o Financiamento da Seguridade Social (Cofins), o Imposto sobre Produtos Industrializados (IPI), o Imposto sobre a Circulação de Mercadorias e Serviços (ICMS) e o Imposto sobre Serviços (ISS).</p>\n\nPeríodo de adaptação\n\n<p><strong>A proposta também define 2027 como um período prioritário de adaptação operacional e conformidade assistida.</strong> O objetivo é permitir que empresas e administrações tributárias ajustem sistemas, procedimentos e documentos às exigências da reforma.</p>\n\n<p>Ao homologar o entendimento, Toffoli não aceitou integralmente todas as cláusulas. O ministro deixou de validar o trecho que previa o compromisso das partes de não apresentar novos pedidos de suspensão. A possibilidade de novos requerimentos foi preservada caso surjam fatos relevantes que alterem as circunstâncias consideradas no acordo.</p>\n\n<p>Na decisão, o relator afirmou que a medida busca garantir segurança jurídica e oferecer condições para a adaptação dos contribuintes.</p>\n\n<p>A homologação, porém, não representa uma decisão sobre a constitucionalidade das normas questionadas. O mérito das ações continuará sob análise do Supremo.</p>\n\nVotos anteriores\n\n<p>Na sexta-feira (18), <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027\" target=\"_blank\" rel=\"noopener nofollow\">o STF manteve</a>, por 7 votos a 3, o início da nova etapa da reforma tributária em 1º de janeiro de 2027. Na ocasião, ficaram vencidos os ministros Luiz Fux, André Mendonça e Nunes Marques. Flávio Dino votou contra o adiamento.</p>\n\n<p>No julgamento virtual desta segunda, Fux acompanhou Toffoli, mas ressalvou que mantém seu entendimento sobre a questão de fundo, que ainda será examinada pela Corte.</p>\n\n<p>O ministro destacou que a adesão ao adiamento não antecipa sua posição sobre a constitucionalidade das regras contestadas pelas entidades empresariais.</p>\n\n<p>Na sessão de sexta-feira, Fux defendeu o adiamento da cobrança da CBS para março. Ele argumentou que deveria ser respeitada a chamada noventena, regra constitucional que estabelece prazo mínimo de 90 dias entre a publicação da norma que institui ou aumenta um tributo e o início de sua cobrança.</p>",
-   "imagem": "dados/imagens/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico.jpg",
-   "autor": "Wellton Máximo - Repórter da Agência Brasil",
-   "data_iso": "2026-12-21T21:41:00-03:00",
-   "editoria": "Justiça",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico",
-   "tags": [
-    "Flávio Dino",
-    "Reforma Tributária"
    ]
   },
   {
