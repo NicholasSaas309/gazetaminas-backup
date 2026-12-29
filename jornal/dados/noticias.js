@@ -8,7 +8,7 @@ window.GM_DADOS = {
   "Brasil de Fato"
  ],
  "credito_fonte": "Agência Brasil • ONU News • Agência Pública • Brasil de Fato",
- "atualizado_em": "2026-12-29T02:38:56.612044+00:00",
+ "atualizado_em": "2026-12-29T10:08:48.989901+00:00",
  "editorias": [
   "Política",
   "Economia",
@@ -23,6 +23,26 @@ window.GM_DADOS = {
   "Geral"
  ],
  "noticias": [
+  {
+   "id": "caso-master-expoe-teia-entre-mercado-e-tres-poderes-em-2026-e-projeta-crise-para-2027",
+   "titulo": "Caso Master expõe teia entre mercado e Três Poderes em 2026 e projeta crise para 2027",
+   "resumo": "Se as eleições gerais dominaram a disputa pública, nos bastidores do poder em Brasília o ano de 2026 teve um protagonista claro: o escândalo do Banco Master. Ao longo dos últimos 12 meses, a Operação Compliance Zero, da Polícia Federal...",
+   "corpo_html": "Se as eleições gerais dominaram a disputa pública, nos bastidores do poder em Brasília o ano de 2026 teve um protagonista claro: o escândalo do Banco Master. Ao longo dos últimos 12 meses, a Operação Compliance Zero, da Polícia Federal (PF), revelou uma rede bilionária de fraudes financeiras que conectou o ex-banqueiro Daniel Vorcaro a […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/29/caso-master-expoe-teia-entre-mercado-e-tres-poderes-em-2026-e-projeta-crise-para-2027/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Kaique Dalapola",
+   "data_iso": "2026-12-29T09:00:00+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/29/caso-master-expoe-teia-entre-mercado-e-tres-poderes-em-2026-e-projeta-crise-para-2027/",
+   "tags": [
+    "banco central",
+    "banco master",
+    "brb",
+    "caso master",
+    "ciro nogueira",
+    "congresso nacional"
+   ]
+  },
   {
    "id": "trump-vai-tentar-legitimar-ataque-a-cuba-com-apoio-da-criadagem-do-escudo-das-americas-apo",
    "titulo": "Trump vai tentar legitimar ataque a Cuba com apoio da ‘criadagem’ do Escudo das Américas, aponta analista",
@@ -494,26 +514,6 @@ window.GM_DADOS = {
     "américa latina e brasil",
     "américa latina e chantagem",
     "américa latina e china"
-   ]
-  },
-  {
-   "id": "ufrgs-comeca-a-operar-em-janeiro-a-secretaria-especial-de-emergencias-climaticas-e-ambient",
-   "titulo": "UFRGS começa a operar em janeiro a Secretaria Especial de Emergências Climáticas e Ambientais",
-   "resumo": "A Universidade Federal do Rio Grande do Sul (UFRGS) começará 2027 enfrentando, com todo o seu capital científico, os ‘solavancos’ do clima que atingem o estado, o Brasil e o mundo: a Secretaria Especial de Emergências Climáticas e...",
-   "corpo_html": "A Universidade Federal do Rio Grande do Sul (UFRGS) começará 2027 enfrentando, com todo o seu capital científico, os ‘solavancos’ do clima que atingem o estado, o Brasil e o mundo: a Secretaria Especial de Emergências Climáticas e Ambientais vai operar em janeiro em duas salas do Instituto Latino-Americano de Estudos Avançados (ILEA), no Campus […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/28/ufrgs-comeca-a-operar-em-janeiro-a-secretaria-especial-de-emergencias-climaticas-e-ambientais/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Eugênio Bortolon",
-   "data_iso": "2026-12-28T19:44:01+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/28/ufrgs-comeca-a-operar-em-janeiro-a-secretaria-especial-de-emergencias-climaticas-e-ambientais/",
-   "tags": [
-    "Socioambiental",
-    "Centro de Gestão de Riscos Climáticos",
-    "clima do Rio Grande do Sul",
-    "clima e adaptação",
-    "clima e biodiversidade",
-    "clima e economia"
    ]
   },
   {
