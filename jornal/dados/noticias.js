@@ -8,7 +8,7 @@ window.GM_DADOS = {
   "Brasil de Fato"
  ],
  "credito_fonte": "Agência Brasil • ONU News • Agência Pública • Brasil de Fato",
- "atualizado_em": "2026-12-29T18:21:54.968863+00:00",
+ "atualizado_em": "2026-12-29T23:58:35.701874+00:00",
  "editorias": [
   "Política",
   "Economia",
@@ -24,10 +24,605 @@ window.GM_DADOS = {
  ],
  "noticias": [
   {
+   "id": "tce-suspende-pregoes-de-limpeza-e-desassoreamento-do-rio-tiete-em-sp",
+   "titulo": "TCE suspende pregões de limpeza e desassoreamento do Rio Tietê em SP",
+   "resumo": "O Tribunal de Contas do Estado de São Paulo (TCESP) suspendeu nesta terça-feira (29) três editais da Agência de Águas do Estado de São Paulo (SP Águas) para obras de limpeza, desobstrução e desassoreamento do Rio Tietê, no estado de São...",
+   "corpo_html": "<p><strong>O Tribunal de Contas do Estado de São Paulo (TCESP) suspendeu nesta terça-feira (29) três editais da Agência de Águas do Estado de São Paulo (SP Águas) para obras de limpeza, desobstrução e desassoreamento do Rio Tietê, no estado de São Paulo. </strong></p>\n\n<p>A decisão de suspensão, publicada no Diário Oficial do TCESP, é do conselheiro Maxwell Borges de Moura Vieira.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-06/rio-tiete-nao-tem-trecho-livre-de-contaminacao-diz-sos-mata-atlantica\" target=\"_blank\" rel=\"noopener nofollow\">Rio Tietê não tem trecho livre de contaminação, diz SOS Mata Atlântica.</a></li></ul><strong>As sessões públicas de abertura dos pregões, agora suspensas, iriam ocorrer nesta terça-feira (pregões 78 e 80) e amanhã (pregão 81).</strong></p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no WhatsApp</a></p>\n\n<p>Os serviços oferecidos abarcam trechos compreendidos entre a divisa dos municípios de São Paulo e Itaquaquecetuba até a divisa dos municípios de Itaquaquecetuba e Poá; da divisa de Itaquaquecetuba e Poá até a Foz do Ribeirão Taiaçupeba Mirim, no município de Suzano; e da Foz do Ribeirão Taiaçupeba Mirim até a Foz do Córrego Ipiranga, no município de Mogi das Cruzes (SP).</p>\n\n<p>“Numa análise sumária, própria do presente rito, compreendo que as exordiais [informações iniciais] contêm elementos que demandam a apresentação de justificativas pela origem por apresentarem sinais de riscos ao procedimento de contratação”, disse o conselheiro, na decisão.</p>\n\n<p><strong>Os três editais somados têm valor estimado de R$ 149,7 milhões. A SP Águas foi procurada, mas ainda não se manifestou.</strong></p>",
+   "imagem": "dados/imagens/tce-suspende-pregoes-de-limpeza-e-desassoreamento-do-rio-tiete-em-sp.jpg",
+   "autor": "Bruno Bocchini - Repórter da Agência Brasil",
+   "data_iso": "2026-12-29T20:05:00-03:00",
+   "editoria": "Justiça",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tce-suspende-pregoes-de-limpeza-e-desassoreamento-do-rio-tiete-em-sp",
+   "tags": [
+    "TCE",
+    "Rio Tietê"
+   ]
+  },
+  {
+   "id": "brasil-aciona-lei-da-reciprocidade-contra-uniao-europeia",
+   "titulo": "Brasil aciona Lei da Reciprocidade contra União Europeia",
+   "resumo": "O governo brasileiro informou, nesta terça-feira (29), que acionou mecanismos previstos na Lei da Reciprocidade Econômica para adoção de “contramedidas provisórias” em relação à União Europeia (UE) devido a restrições impostas pelo bloco a...",
+   "corpo_html": "<p><strong>O governo brasileiro informou, nesta terça-feira (29), que acionou mecanismos previstos na Lei da Reciprocidade Econômica para adoção de “contramedidas provisórias” em relação à União Europeia (UE) devido a <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/ue-suspende-carnes-do-brasil-entenda-impacto-e-proximos-passos\" target=\"_blank\" rel=\"noopener nofollow\">restrições impostas pelo bloco a exportações do Brasil</a>. </strong></p>\n\n<blockquote>\n<p>“O pleito fundamenta-se na manutenção injustificada das restrições às exportações brasileiras de carne de aves e mel, apesar dos resultados amplamente favoráveis da auditoria realizada pela própria Comissão Europeia”, diz a <a href=\"http://https://www.gov.br/mre/pt-br/canais_atendimento/imprensa/notas-a-imprensa/acionamento-da-lei-de-reciprocidade-economica-em-relacao-a-uniao-europeia-2013-nota-conjunta-mre-mapa\" target=\"_blank\" rel=\"noopener nofollow\">nota interministerial.</a></p>\n</blockquote>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/uniao-europeia-sinaliza-retomada-de-compras-de-frango-e-mel-do-brasil\" target=\"_blank\" rel=\"noopener nofollow\">União Europeia sinaliza retomada de compras de frango e mel do Brasil.</a></li></ul>O comunicado conjunto do Ministério das Relações Exteriores (MRE) e do Ministério da Agricultura e Pecuária (Mapa) justifica que <strong>a ação foi necessária devido “à falta de transparência e previsibilidade, bem como o tratamento discriminatório dispensado ao Brasil”.</strong></p>\n\n<p>O governo informou que permanece aberto ao diálogo com a União Europeia, mas que usará os instrumentos jurídicos para defender os “legítimos interesses” comerciais do Brasil.</p>\n\n<p>“O recurso ao rito de adoção de contramedidas provisórias visa a conferir maior celeridade à resposta brasileira, evitar o agravamento dos prejuízos ao setor produtivo nacional e resguardar o equilíbrio das concessões comerciais negociadas no âmbito do Acordo Mercosul-UE”, conclui o comunicado conjunto.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no WhatsApp</a></p>\n\nUnião Europeia\n\n<p><strong>A Comissão da União Europeia argumenta que as restrições a essas exportações brasileiras foram adotadas por causa da suspeita da utilização de antimicrobianos na pecuária do país</strong>, imposições essas que também seriam impostas aos agricultores europeus.</p>\n\n<p>“O restabelecimento das autorizações depende das garantias prestadas e de sua validação de acordo com os procedimentos europeus, setor por setor”, disse <a href=\"https://france.representation.ec.europa.eu/informations-et-evenements/informations/suspension-de-limportation-de-certains-produits-bresiliens-faire-respecter-les-exigences-europeennes-2026-11-11_fr\" target=\"_blank\" rel=\"noopener nofollow\">comunicado da UE</a> publicado no dia 11 de novembro.</p>\n\n<p>O governo brasileiro, por sua vez, contesta esse entendimento e afirma que a legislação nacional já restringe o uso de antimicrobianos como promotores de crescimento, seguindo referências internacionais.</p>\n\n<p>No final de outubro, uma auditoria realizada no Brasil concluiu que as obrigações dos exportadores “estavam plenamente operacionais e apresentaram provas suficientes do seu funcionamento eficaz”. Contudo, a proibição segue vigente.  </p>\n\nLei da Reciprocidade\n\n<p>Aprovada no Congresso Nacional e sancionada pelo presidente Luiz Inácio Lula da Silva em 11 de abril de 2025, a <a href=\"http://https://agenciabrasil.ebc.com.br/economia/noticia/2026-07/entenda-lei-de-reciprocidade-que-o-brasil-pode-adotar-contra-os-eua\" target=\"_blank\" rel=\"noopener nofollow\">Lei da Reciprocidade</a> (nº 15.122) foi motivada, entre outros motivos, pelos tarifaços aplicados pelos Estados Unidos (EUA) contra o Brasil.  </p>\n\n<p>A lei estabelece mecanismos de respostas do Brasil a ações, políticas ou práticas unilaterais de outro país que impacte negativamente a competitividade econômica do Brasil. Ou seja, se um país adota uma medida que o prejudique o comércio brasileiro, o governo pode adotar contramedidas na mesma proporção do prejuízo econômico causado ao Brasil.</p>\n\n<p>Dentre essas contramedidas, o Brasil pode impor tributos ou taxas, acabar com isenções ou modificar tarifas de importação, além de restringir importações de bens ou serviços.</p>",
+   "imagem": "dados/imagens/brasil-aciona-lei-da-reciprocidade-contra-uniao-europeia.jpg",
+   "autor": "Lucas Pordeus León - Repórter da Agência Brasil",
+   "data_iso": "2026-12-29T19:58:00-03:00",
+   "editoria": "Economia",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-aciona-lei-da-reciprocidade-contra-uniao-europeia",
+   "tags": [
+    "União Europeia",
+    "Lei da Reciprocidade Econômica"
+   ]
+  },
+  {
+   "id": "el-nino-deve-enfraquecer-no-primeiro-semestre-e-dar-lugar-a-la-nina",
+   "titulo": "El Niño deve enfraquecer no primeiro semestre e dar lugar à La Niña",
+   "resumo": "O fenômeno climático El Niño deve continuar influenciando os padrões de chuva e temperatura no planeta até maio de 2027. Com o enfraquecimento dele, a expectativa é que La Niña ganhe força entre julho e setembro do mesmo ano. A análise é...",
+   "corpo_html": "O fenômeno climático El Niño deve continuar influenciando os padrões de chuva e temperatura no planeta até maio de 2027. Com o enfraquecimento dele, a expectativa é que La Niña ganhe força entre julho e setembro do mesmo ano. A análise é do Centro de Previsão Climática, ligado à Administração Nacional Oceânica e Atmosférica dos […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/29/el-nino-deve-enfraquecer-no-primeiro-semestre-e-dar-lugar-a-la-nina/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Rafael Cardoso",
+   "data_iso": "2026-12-29T22:33:07+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/29/el-nino-deve-enfraquecer-no-primeiro-semestre-e-dar-lugar-a-la-nina/",
+   "tags": [
+    "Crise Climática",
+    "2027",
+    "agricultores",
+    "agricultura",
+    "brasil",
+    "calor extremo"
+   ]
+  },
+  {
+   "id": "trabalhadores-de-empresas-de-onibus-encerram-greve-no-rio-de-janeiro",
+   "titulo": "Trabalhadores de empresas de ônibus encerram greve no Rio de Janeiro",
+   "resumo": "Rodoviários de duas empresas de ônibus do Rio de Janeiro encerraram na tarde desta terça-feira (29) uma greve por falta de pagamento de salários e benefícios. Houve um início de acordo entre os trabalhadores e as empresas Transportes Campo...",
+   "corpo_html": "<p><strong>Rodoviários de duas empresas de ônibus do Rio de Janeiro encerraram na tarde desta terça-feira (29) uma greve por falta de pagamento de salários e benefícios. </strong>Houve um início de acordo entre os trabalhadores e as empresas Transportes Campo Grande e Viação Pavunense.</p>\n\n<p>O movimento começou durante a madrugada. <strong>A Secretaria Municipal de Transportes disse que foram impactadas 36 linhas municipais que atendem as zonas Norte, Oeste e Central. A Rio Ônibus, sindicato das empresas de ônibus, fala em 48 linhas.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/setor-de-servicos-varia-01-em-setembro-impactado-pelos-transportes\" target=\"_blank\" rel=\"noopener nofollow\">Setor de serviços varia -0,1% em setembro, impactado pelos transportes.</a></li></ul>A Rio Ônibus responsabiliza a Prefeitura do Rio por não transferir integralmente o subsídio às empresas. Diz que o acordo firmado em 2025 estabeleceu o pagamento de R$ 9 por km rodado.</p>\n\n<p><strong>O sindicato das empresas afirma que a Prefeitura não repassou R$ 48 milhões de R$ 70 milhões devidos em novembro.</strong> E alega que houve impacto sobre as empresas, que passaram a ter dificuldades para o pagamento de salários, o décimo terceiro, a compra de combustível e a manutenção da frota.</p>\n\n<p><strong>A Secretaria Municipal de Transportes disse que a alegação da Rio Ônibus é injustificável, porque o cumprimento das obrigações trabalhistas é de responsabilidade dos empregadores.</strong> Diz que cabe aos consórcios gerir adequadamente os recursos recebidos e que o subsídio municipal tem caráter complementar à receita tarifária.</p>\n\n<p>Segundo a secretaria, os consórcios receberam R$ 1,8 bilhão entre janeiro e novembro deste ano: R$ 1,2 bilhão em receita tarifária e R$ 600 milhões em subsídios municipais. Diz ainda que os consórcios receberam R$ 95 milhões a mais do que o previsto em subsídios, por força de uma liminar em vigor desde abril.</p>\n\n<p>A <strong>Agência Brasil </strong>entrou em contato com o Sindicato dos Rodoviários do Rio de Janeiro, mas ainda não teve resposta. O espaço continua aberto para manifestação.</p>",
+   "imagem": "dados/imagens/trabalhadores-de-empresas-de-onibus-encerram-greve-no-rio-de-janeiro.jpg",
+   "autor": "Rafael Cardoso - Repórter da Agência Brasil",
+   "data_iso": "2026-12-29T19:19:00-03:00",
+   "editoria": "Geral",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/trabalhadores-de-empresas-de-onibus-encerram-greve-no-rio-de-janeiro",
+   "tags": [
+    "Greve de ônibus",
+    "Rio de Janeiro"
+   ]
+  },
+  {
+   "id": "rio-vive-mais-um-dia-sem-luz-light-admite-falta-de-preparo-para-calor",
+   "titulo": "Cidade do Rio vive mais um dia sem luz; Light admite falha",
+   "resumo": "A cidade do Rio de Janeiro permanece com ao menos 26 mil unidades sem energia elétrica, ao final da tarde desta terça-feira (29), com impacto nos bairros mais turísticos, na zona sul. Moradores, turistas, comerciantes, rede de hotéis e...",
+   "corpo_html": "<p><strong>A cidade do Rio de Janeiro permanece com ao menos 26 mil unidades sem energia elétrica, ao final da tarde desta terça-feira (29), com impacto nos bairros mais turísticos, na zona sul. Moradores, turistas, comerciantes, rede de hotéis e restaurantes cobram responsabilização da concessionária Light e o restabelecimento do fornecimento, que coloca em risco a vida e prejudica negócios na alta temporada.</strong></p>\n\n<p>A capital retornou ao nível 4 de calor no início da semana, após quase seis dias em alerta máximo. O estágio 4 corresponde a índices térmicos ainda altos, com perspectiva de continuidade ou agravamento pelos próximos três dias. Nesta terça, fez 34ºCelsius, com sensação térmica de 37ºC, segundo o Instituto Nacional de Meteorologia (Inmet). A temperatura deve subir para 38ºC na quarta e 40ºC na quinta, segundo o órgão.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/saiba-como-proteger-saude-dos-idosos-nos-dias-de-calor-intenso\" target=\"_blank\" rel=\"noopener nofollow\">Saiba como proteger a saúde dos idosos nos dias de calor intenso.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/pais-tera-953-municipios-em-alerta-para-excesso-de-calor-nesta-semana\" target=\"_blank\" rel=\"noopener nofollow\">País terá 953 municípios em alerta para excesso de calor nesta semana.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/el-nino-deve-enfraquecer-no-primeiro-semestre-e-dar-lugar-la-nina\" target=\"_blank\" rel=\"noopener nofollow\">El Niño deve enfraquecer no primeiro semestre e dar lugar à La Niña.</a></li></ul>A falta de luz ultrapassou 48h no Leme, Ipanema, pontos de Copacabana e na Rocinha. A Light, a concessionária responsável pelo abastecimento da capital, atribuiu o problema à sobrecarga do sistema durante a onda de calor.</p>\n\n<p>A reportagem da <strong>Agência Brasil</strong> identificou restaurantes, bares, farmácias e supermercados fechados entre o Leme e Copacabana e outros estabelecimentos funcionando com geradores. Semáforos também estavam desligados na área.</p>\n\n<!-- scald=484108:cheio_8colunas -->\n            \n        \n    <!-- END scald=484108 -->\n<!--copyright=484108-->Rio de Janeiro (RJ), 29/12/2026 - Semáforos apagados nos bairros de Copacabana e Leme por falta de energia<strong>. Foto: Tânia Rêgo/Agência Brasil</strong><!--END copyright=484108-->\n\n<p>O problema também atinge áreas periféricas. Em reunião com o prefeito do Rio, Eduardo Cavaliere, representantes das comunidades Rola, Faz Quem Quer, Mangueira e Caju, na zona norte, relataram que ficaram dias sem luz e água, em dezembro. A prefeitura acompanha e busca mediar a situação cobrando diretamente as concessionárias.</p>\n\nAluguel de geradores\n\n<p>O aluguel de geradores tem sido a solução encontrada por condomínios. O síndico Elson Passos recorreu ao aparelho, em Copacabana, mas disse que a solução é temporária, pois o condomínio não tem como pagar o aparelho por muito tempo.</p>\n\n<p>\"Os geradores estão a preço de ouro, pagamos R$ 8,9 mil até as 22h desta noite, depois, não sabemos o que será\", disse à <strong>TV Brasil</strong>.</p>\n\n<!-- scald=484131:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=484131 -->\n<!--copyright=484131-->Rio de Janeiro (RJ), 29/12/2026 - Geradores elétricos são instalados em Copacabana e Leme para suprir falta de energia em comércio e prédios residenciais. <strong>Foto: Tânia Rêgo/Agência Brasil</strong><!--END copyright=484131-->\n\n<p>Dono de uma cafeteria e de uma sorveteria no bairro, Leonardo Miranda também reclama dos prejuízos. \"Estamos às escuras, sem previsão nenhuma de voltar a luz. A Light nos disse, segunda-feira, que a previsão era de cinco dias, ou seja, dia 3 de janeiro. Um absurdo\".</p>\n\n<p>Diego Ornelas, outro síndico do bairro, cobra providências, pois, sem energia, não consegue colocar em funcionamento elevadores e bombas d'água, deixando idosos e acamados, pessoas mais vulneráveis ao calor, sem poder sair de casa.</p>\n\n<p>\"A situação aqui é uma vergonha, estou com meu pai, cego, diabético, de 72 anos, há mais de 24 horas, no décimo andar, sem luz. Não tenho como descer com ele e a água está acabando\", denunciou.</p>\n\n<p>O Sindicato de Hotéis e Meios de Hospedagem do Município do Rio de Janeiro (HoteisRIO) também relata prejuízos e cobra fiscalização da Agência Nacional de Energia Elétrica (Aneel).</p>\n\n<p>O presidente da entidade, Alfredo Lopes, rebate que a justificativa da sobrecarga não é suficiente, pois, a situação já era prevista, por conta do El Niño.</p>\n\n<p>\"O calor intenso é uma realidade e a rede precisa estar preparada para suportar as condições locais e o aumento do consumo, inclusive pelo uso de ar-condicionado\", criticou.</p>\n\n<p>Lopes alerta para o problema às vésperas do Réveillon e diante da ausência de geradores para a locação. \"É um quadro caótico para uma cidade acostumada a receber grandes eventos e um volume significativo de turistas\", completou.</p>\n\nMulta\n\n<p>Devido às falhas no fornecimento de energia elétrica em vários bairros desde antes do Natal, a Defensoria Pública do Estado do Rio de Janeiro pediu à Justiça Estadual para elevar de R$ 500 mil para R$ 5 milhões a multa diária fixada contra a Light por conta do problema no município. A Justiça acolheu o pedido no último dia 25, mas o serviço ainda não foi integralmente retomado.</p>\n\nLight\n\n<p>Na reunião com o prefeito, Rodrigo Brandão, diretor de Operações da Light, reconheceu que a companhia não preparou o sistema de forma adequada para a onda de calor extremo. Segundo ele, a empresa já registra mais de mil transformadores queimados.</p>\n\n<p>A partir de janeiro, a intenção é disponibilizar mais 200 geradores, que se somarão aos 150 instalados, para aliviar as áreas mais afetadas.</p>\n\n<!-- scald=484114:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=484114 -->\n<!--copyright=484114-->Rio de Janeiro (RJ), 29/12/2026 - Equipes da concessionária de energia Light trabalham para restabelecer a energia em Copacabana e Leme. <strong>Foto:Tânia Rêgo/Agência Brasil</strong><!--END copyright=484114-->\n\n<p>A Light também informou, na tarde desta terça-feira, que o problema foi resolvido em Ipanema, mas moradores relatam que a luz voltou a cair.</p>\n\n<p>\"A luz voltou às 14h, mas já caiu de novo\", contou o aposentado Julio Mourão, de 82 anos.</p>\n\n<p>\"Ainda temos água, mas a nossa geladeira já descongelou. Tivemos que jogar várias coisas fora, o elevador não funciona, a situação é bastante incômoda, a noite passada foi muito difícil, sem poder ligar os aparelhos de ar-condicionado\".</p>\n\n<p>No Leme, segundo a Light, ligações clandestinas são apontadas como causas do problema. Segundo a concessionária, o \"gato\" sobrecarrega o fornecimento e \"traz mais complexidade para ações de reparo\".</p>\n\n<p>As pessoas que tiveram prejuízos com o fornecimento devem solicitar o ressarcimento por meio dos canais de teleatendimento da Light, informou a companhia, em nota à imprensa.</p>",
+   "imagem": "dados/imagens/rio-vive-mais-um-dia-sem-luz-light-admite-falta-de-preparo-para-calor.jpg",
+   "autor": "Isabela Vieira - Repórter da Agência Brasil",
+   "data_iso": "2026-12-29T19:18:00-03:00",
+   "editoria": "Meio Ambiente",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-vive-mais-um-dia-sem-luz-light-admite-falta-de-preparo-para-calor",
+   "tags": [
+    "Energia",
+    "luz",
+    "Onda de Calor",
+    "Rio de Janeiro",
+    "Light"
+   ]
+  },
+  {
+   "id": "conselho-de-seguranca-da-onu-encerra-reuniao-sem-resolucao-sobre-ataque-dos-eua-contra-cub",
+   "titulo": "Conselho de Segurança da ONU encerra reunião sem resolução sobre ataque dos EUA contra Cuba",
+   "resumo": "Brasil, Rússia e China denunciaram ilegalidade da agressão e exigiram o fim imediato do bloqueio estadunidense Fonte",
+   "corpo_html": "Brasil, Rússia e China denunciaram ilegalidade da agressão e exigiram o fim imediato do bloqueio estadunidense\n<p><a href=\"https://www.brasildefato.com.br/2026/12/29/conselho-de-seguranca-da-onu-encerra-reuniao-sem-resolucao-sobre-ataque-dos-eua-contra-cuba/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Leonardo Fernandes",
+   "data_iso": "2026-12-29T22:17:11+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/29/conselho-de-seguranca-da-onu-encerra-reuniao-sem-resolucao-sobre-ataque-dos-eua-contra-cuba/",
+   "tags": [
+    "Internacional",
+    "Agressão dos Estados Unidos a Cuba",
+    "ataques aéreos em Havana",
+    "ataques militares dos EUA",
+    "conflito entre Cuba e EUA",
+    "conflito na América Latina"
+   ]
+  },
+  {
+   "id": "brasilia-tera-dois-pontos-facultativos-por-causa-da-posse-presidencial",
+   "titulo": "Brasília terá dois pontos facultativos por causa da posse presidencial",
+   "resumo": "Brasília terá ponto facultativo nos dias 4 e 5 de janeiro para os servidores públicos que atuam em órgãos e entidades da administração pública federal na Esplanada dos Ministérios, devido à preparação e à realização das solenidades de...",
+   "corpo_html": "<p><strong>Brasília terá ponto facultativo nos dias 4 e 5 de janeiro para os servidores públicos que atuam em órgãos e entidades da administração pública federal na Esplanada dos Ministérios</strong>, devido à preparação e à realização das solenidades de posse da Presidência da República, no quarto do presidente reeleito Luiz Inácio Lula da Silva, agendada para a próxima terça-feira (5). </p>\n\n<p><strong>Os dois pontos facultativos têm abrangência restrita a Brasília.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/ebc-esclarece-justica-sobre-transmissao-da-posse-presidencial\" target=\"_blank\" rel=\"noopener nofollow\">EBC esclarece Justiça sobre a transmissão da posse presidencial.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/planalto-afirma-que-seguranca-para-a-posse-de-lula-esta-garantida\" target=\"_blank\" rel=\"noopener nofollow\">Planalto afirma que segurança para a posse de Lula está garantida.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/esplanada-dos-ministerios-ficara-fechada-desta-quarta-ate-6-de-janeiro\" target=\"_blank\" rel=\"noopener nofollow\">Esplanada dos Ministérios ficará fechada desta quarta até 6 de janeiro.</a></li></ul>As datas constam no <a href=\"https://www.in.gov.br/en/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987\" target=\"_blank\" rel=\"noopener nofollow\">calendário oficial de feriados nacionais</a> e pontos facultativos em 2027 divulgado nesta terça-feira (29) pelo Ministério da Gestão e da Inovação em Serviços Públicos (MGI). </p>\n\n<p>&gt;&gt; Siga o canal da<strong> Agência Brasil</strong> no WhatsApp</p>\n\n<p>A antecipação do calendário tem a função de permitir que os órgãos públicos federais planejem suas atividades ao longo do ano, além de dar previsibilidade aos servidores públicos e à população que utilizam os serviços públicos prestados.</p>\n\n<p>Em 24 de novembro, o governo do Distrito Federal (GDF) já havia determinado ponto facultativo nos dias 5 e 6 de janeiro para cerimônias de posse do presidente da República e da nova gestão distrital. </p>\n\nCalendário de 2027\n\n<p>Segundo o pelo Ministério da Gestão, o calendário oficial de 2027 inclui dez feriados nacionais e dez dias de ponto facultativo. O ponto facultativo em comemoração ao Dia do Servidor Público Federal, celebrado em 28 de outubro, será transferido para o dia 1º de novembro (segunda-feira). </p>\n\n<p>O calendário abrange datas tradicionais do calendário cívico e religioso brasileiro, além do Carnaval e das vésperas de Natal e Ano Novo.</p>\n\n<p><strong>Confira o calendário de feriados nacionais e pontos facultativos em 2027:</strong></p>\n\n<ul>\n\t<li>·         1º de janeiro, Confraternização Universal (feriado nacional);</li>\n\t<li>·         4 de janeiro, preparação para Posse Presidencial, nas unidades administrativas dos órgãos e das entidades da Administração Pública federal localizadas na Esplanada dos Ministérios, em Brasília, Distrito Federal (ponto facultativo);</li>\n\t<li>·         5 de janeiro, posse Presidencial, nas unidades administrativas dos órgãos e das entidades da administração pública federal localizadas em Brasília, Distrito Federal (ponto facultativo);</li>\n\t<li>·         8 de fevereiro, Carnaval (ponto facultativo);</li>\n\t<li>·         9 de fevereiro, Carnaval (ponto facultativo);</li>\n\t<li>·         10 de fevereiro, Quarta-feira de Cinzas (ponto facultativo até as 14 horas);</li>\n\t<li>·         26 de março, Paixão de Cristo (feriado nacional);</li>\n\t<li>·         21 de abril, Tiradentes (feriado nacional);</li>\n\t<li>·         1º de maio, Dia Mundial do Trabalho (feriado nacional);</li>\n\t<li>·         27 de maio, Corpus Christi (ponto facultativo);</li>\n\t<li>·         28 de maio (ponto facultativo);</li>\n\t<li>·         7 de setembro, Independência do Brasil (feriado nacional);</li>\n\t<li>·         12 de outubro, Nossa Senhora Aparecida (feriado nacional);</li>\n\t<li>·         28 de outubro, Dia do Servidor Público federal (ponto facultativo), a ser comemorado no dia 01 de novembro;</li>\n\t<li>·         2 de novembro, Finados (feriado nacional);</li>\n\t<li>·         15 de novembro, Proclamação da República (feriado nacional);</li>\n\t<li>·         20 de novembro, Dia Nacional de Zumbi e da Consciência Negra (feriado nacional);</li>\n\t<li>·         24 de dezembro, Véspera do Natal (ponto facultativo após às 13 horas);</li>\n\t<li>·         25 de dezembro, Natal (feriado nacional); e</li>\n\t<li>·         31 de dezembro, véspera do Ano Novo (ponto facultativo após às 13 horas).</li>\n</ul>\n\nFeriados estaduais e municipais\n\n<p><strong> A portaria do Ministério da Gestão estabelece ainda que os feriados instituídos por leis estadual e municipal deverão ser observados pelas repartições públicas federais nas respectivas localidades.</strong></p>\n\n<p>A medida contempla os feriados religiosos e também a comemoração de datas relevantes de cada unidade da federação, além das datas de início e término do ano do centenário de fundação dos municípios, previstas em legislação municipal.</p>\n\n<p>A norma também prevê que o servidor ou empregado público poderá faltar ao trabalho por motivos religiosos em datas que não são feriados oficiais, com autorização prévia da chefia, desde que compense essas horas posteriormente.</p>",
+   "imagem": "dados/imagens/brasilia-tera-dois-pontos-facultativos-por-causa-da-posse-presidencial.jpg",
+   "autor": "Daniella Almeida - Repórter da Agência Brasil",
+   "data_iso": "2026-12-29T19:10:00-03:00",
+   "editoria": "Política",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/brasilia-tera-dois-pontos-facultativos-por-causa-da-posse-presidencial",
+   "tags": [
+    "MGI",
+    "Ponto Facultativo",
+    "posse presidencial"
+   ]
+  },
+  {
+   "id": "cuba-e-um-farol-para-a-humanidade-ato-em-porto-alegre-abraca-o-povo-cubano",
+   "titulo": "‘Cuba é um farol para a humanidade’: ato em Porto Alegre abraça o povo cubano",
+   "resumo": "O cubano Mario Aquiles vive há 30 anos em Porto Alegre. Nesta terça-feira (29), ele se juntou a cerca de 300 pessoas em frente ao consulado dos Estados Unidos para defender o país onde nasceu, um dia depois do bombardeio ao porto de...",
+   "corpo_html": "O cubano Mario Aquiles vive há 30 anos em Porto Alegre. Nesta terça-feira (29), ele se juntou a cerca de 300 pessoas em frente ao consulado dos Estados Unidos para defender o país onde nasceu, um dia depois do bombardeio ao porto de Havana. “Estou neste ato defendendo a soberania de Cuba, defendendo sua dignidade […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/29/cuba-e-um-farol-para-a-humanidade-ato-em-porto-alegre-abraca-o-povo-cubano/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Marcela Brandes",
+   "data_iso": "2026-12-29T22:03:18+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/29/cuba-e-um-farol-para-a-humanidade-ato-em-porto-alegre-abraca-o-povo-cubano/",
+   "tags": [
+    "Direitos Humanos",
+    "apoio ao povo cubano",
+    "Associação Cultural José Martí",
+    "ataques dos EUA a Cuba",
+    "bloqueio aos EUA",
+    "crise em Cuba"
+   ]
+  },
+  {
+   "id": "moro-anuncia-ex-prefeito-condenado-por-fraude-em-concurso-publico-e-recua-no-mesmo-dia",
+   "titulo": "Moro anuncia ex-prefeito condenado por fraude em concurso público e recua no mesmo dia",
+   "resumo": "O governador eleito do Paraná, Sergio Moro (PL), anunciou e retirou, nesta terça-feira (29), a indicação do ex-prefeito da cidade de Cândido de Abreu Richard Golba para a presidência do Instituto de Desenvolvimento Rural do Paraná...",
+   "corpo_html": "O governador eleito do Paraná, Sergio Moro (PL), anunciou e retirou, nesta terça-feira (29), a indicação do ex-prefeito da cidade de Cândido de Abreu Richard Golba para a presidência do Instituto de Desenvolvimento Rural do Paraná (IDR-Paraná). Condenado por fraude em concurso público e irregularidades na aplicação de recursos públicos, Golba teve sanções por improbidade […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/29/moro-anuncia-ex-prefeito-condenado-por-fraude-em-concurso-publico-e-recua-no-mesmo-dia/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Bruno Soares",
+   "data_iso": "2026-12-29T21:56:21+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/29/moro-anuncia-ex-prefeito-condenado-por-fraude-em-concurso-publico-e-recua-no-mesmo-dia/",
+   "tags": [
+    "administração estadual",
+    "concurso público",
+    "condenação em 2015",
+    "condenação em 2016",
+    "condenação no STJ",
+    "condenação por fraude"
+   ]
+  },
+  {
+   "id": "pelas-esquinas-de-um-ano-novo",
+   "titulo": "Pelas esquinas de um Ano Novo",
+   "resumo": "Entre tantas coisas bonitas que a música popular brasileira nos oferece, uma delas é o encontro de Carlos Drummond de Andrade e Milton Nascimento. O primeiro escreveu um poema, o segundo o musicou. “Canção Amiga”, do disco Clube da Esquina...",
+   "corpo_html": "Entre tantas coisas bonitas que a música popular brasileira nos oferece, uma delas é o encontro de Carlos Drummond de Andrade e Milton Nascimento. O primeiro escreveu um poema, o segundo o musicou. “Canção Amiga”, do disco Clube da Esquina 2, de 1978. Drummond prepara uma canção na qual sua mãe se reconheça e, vejam […]\n<p><a href=\"https://www.brasildefato.com.br/colunista/fabio-potiguar/2026/12/29/pelas-esquinas-de-um-ano-novo/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Fabio Potiguar",
+   "data_iso": "2026-12-29T21:39:49+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/colunista/fabio-potiguar/2026/12/29/pelas-esquinas-de-um-ano-novo/",
+   "tags": [
+    "ano novo",
+    "catolicismo",
+    "pernambuco",
+    "recife",
+    "réveillon",
+    "rio grande do norte"
+   ]
+  },
+  {
+   "id": "justificativa-dos-eua-para-atacar-cuba-e-ficcao-diz-brasil-na-onu",
+   "titulo": "Justificativa dos EUA para atacar Cuba é ficção, diz Brasil na ONU",
+   "resumo": "O governo brasileiro classificou a justificativa dos Estados Unidos (EUA) para atacar Cuba de “ficção”, durante reunião do Conselho de Segurança das Nações Unidas (ONU) realizada nesta terça-feira (29). No discurso, o embaixador do Brasil...",
+   "corpo_html": "<p><strong>O governo brasileiro classificou a justificativa dos Estados Unidos (EUA) para atacar Cuba de “ficção”, durante reunião do Conselho de Segurança das Nações Unidas (ONU) realizada nesta terça-feira (29).</strong></p>\n\n<p>No discurso, o embaixador do Brasil Sérgio França Danese reforçou a posição do país de condenar “veementemente” a agressão militar dos EUA contra Cuba, “em flagrante violação do direito internacional”.</p>\n\n<blockquote>\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/onu-cuba-defende-socialismo-e-acusa-eua-de-ameacarem-america-latina\" target=\"_blank\" rel=\"noopener nofollow\">ONU: Cuba defende socialismo e acusa EUA de ameaçarem a América Latina.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/na-onu-potencias-globais-questionam-agressao-dos-eua-contra-cuba\" target=\"_blank\" rel=\"noopener nofollow\">Na ONU, potências globais questionam agressão dos EUA contra Cuba.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/em-carta-conjunta-brasil-canada-e-mexico-defendem-soberania-cubana\" target=\"_blank\" rel=\"noopener nofollow\">Em carta conjunta, Brasil, Canadá e México defendem soberania cubana.</a></li></ul>“A alegação de um país de que se sente ameaçado não justifica uma agressão militar. Os firmes princípios do direito internacional não admitem exceções baseadas em interesses geopolíticos, preferências ideológicas ou ambições econômicas. A justificativa para a ação militar de ontem nos parece, no mínimo, uma ficção”, afirmou.</p>\n</blockquote>\n\n<p>A maioria dos países da região presentes na reunião de hoje do Conselho de Segurança da ONU criticou a ação dos EUA e pediu o fim das hostilidades, como México, Uruguai, Belize, Barbados e Panamá, além do secretário-geral da ONU, António Guterres. Por outro lado, Colômbia e Argentina saíram em favor da ação do governo de Donald Trump contra Cuba.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil </strong>no WhatsApp</a></p>\n\n<p><strong>Para o representante do Brasil no Conselho de Segurança da ONU, o ataque a Cuba representa uma “grave afronta” à soberania da ilha</strong>. Ele lembrou outras ações militares ilegais cometidas por Washington nas Américas nos últimos anos.</p>\n\n<blockquote>\n<p>“A prática repetida de atos ilegais não cria leis nem uma ordem estável; tolerar tais atos expõe toda a comunidade internacional a um futuro de instabilidade e arbitrariedade”, destacou Sérgio Danese.</p>\n</blockquote>\n\n<p>Presente na reunião, o representante dos EUA, embaixador Mike Waltz, voltou a justificar a agressão a Cuba com o argumento de “proteger o território americano de uma crescente ameaça militar ofensiva a apenas 145 quilômetros do meu estado natal, a Flórida”.</p>\n\n<p><strong>Para o Brasil, Cuba não representa ameaça à comunidade internacional. </strong>O embaixador Sérgio Danese lembrou outras alegações falsas apresentadas no conselho ao longo da história, “incluindo armas de destruição em massa”.</p>\n\n<p>Em 2003, para justificar a invasão e ocupação do Iraque, os EUA alegaram que o governo de Saddam Hussein teria armas de destruição em massa. Tal arsenal nunca foi encontrado.</p>\n\n<p>O diplomata brasileiro ainda mencionou a<a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-pede-reuniao-do-conselho-de-seguranca-da-onu-para-tratar-de-cuba\" target=\"_blank\" rel=\"noopener nofollow\"> carta </a>escrita pelo presidente Luiz Inácio Lula da Silva ao Conselho de Segurança pedindo que o órgão proteja a paz mundial.</p>\n\n<p>“[O presidente Lula alertou] que a paralisia do Conselho de Segurança, causada em parte pelo abuso da prerrogativa de veto, beneficia apenas aqueles que desejam dividir o mundo em esferas de influência. Quantos conflitos mais a comunidade internacional pode suportar?”, questionou Sérgio França Danese.</p>\n\nRegião de paz\n\n<p>O Brasil ainda lembrou na reunião que a América Latina e o Caribe fizeram um compromisso de ser uma região de paz. Em 2014, os 33 países da Comunidade de Estados Latino-Americanos e Caribenhos (Celac) assinaram acordo que proclamou a região como “Zona de Paz”.</p>\n\n<p>“Intervenções militares em nossa região evocam capítulos dolorosos de nossa história. O Brasil tem defendido, de forma resoluta, e continuará a defender a paz e a não intervenção em nossa região e em todo o mundo”, concluiu o embaixador Sérgio França Danese.</p>\n\nConselho de Segurança\n\n<p>A reunião de emergência do Conselho de Segurança da ONU desta terça-feira foi convocada a pedido de Cuba e com apoio da China e da Rússia para discutir o ataque de Washington contra Havana nessa segunda-feira (28).</p>\n\n<p>Potências como França, Reino Unido, China e Rússia <a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/na-onu-potencias-globais-questionam-agressao-dos-eua-contra-cuba\" target=\"_blank\" rel=\"noopener nofollow\">questionaram </a>a agressão dos EUA contra a ilha caribenha.</p>\n\n<p>O <a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/onu-cuba-defende-socialismo-e-acusa-eua-de-ameacarem-america-latina \" target=\"_blank\" rel=\"noopener nofollow\">governo de Cuba</a>, por sua vez, destacou na mesma reunião que defenderá o país, o sistema socialista e o legado da Revolução de 1959 contra as ameaças e agressões dos EUA.</p>",
+   "imagem": "dados/imagens/justificativa-dos-eua-para-atacar-cuba-e-ficcao-diz-brasil-na-onu.jpg",
+   "autor": "Lucas Pordeus León - Repórter da Agência Brasil",
+   "data_iso": "2026-12-29T18:39:00-03:00",
+   "editoria": "Internacional",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/justificativa-dos-eua-para-atacar-cuba-e-ficcao-diz-brasil-na-onu",
+   "tags": [
+    "Cuba",
+    "ONU",
+    "EUA",
+    "Estados Unidos",
+    "Conselho de Segurança da ONU"
+   ]
+  },
+  {
+   "id": "agressao-dos-estados-unidos-a-cuba-divide-governos-da-america-latina-na-onu",
+   "titulo": "Agressão dos Estados Unidos a Cuba divide governos da América Latina na ONU",
+   "resumo": "Sessão teve choque entre embaixadores; diplomata cubano chamou representantes de governo alinhados aos EUA de “lacaios” Fonte",
+   "corpo_html": "Sessão teve choque entre embaixadores; diplomata cubano chamou representantes de governo alinhados aos EUA de “lacaios”\n<p><a href=\"https://www.brasildefato.com.br/2026/12/29/agressao-dos-estados-unidos-a-cuba-divide-governos-da-america-latina-na-onu/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Leonardo Fernandes",
+   "data_iso": "2026-12-29T21:08:43+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/29/agressao-dos-estados-unidos-a-cuba-divide-governos-da-america-latina-na-onu/",
+   "tags": [
+    "Internacional",
+    "#AmericaLatina",
+    "Agressão dos Estados Unidos a Cuba",
+    "Argentina alinha a Washington",
+    "ataque militar dos EUA a Cuba",
+    "ataques ilegais dos EUA"
+   ]
+  },
+  {
+   "id": "justica-determina-que-sabesp-normalize-fornecimento-de-agua-em-taubate",
+   "titulo": "Justiça determina que Sabesp normalize fornecimento de água em Taubaté",
+   "resumo": "Uma decisão liminar da Justiça obrigou a Companhia de Saneamento Básico do Estado de São Paulo (Sabesp) a restabelecer em até 24 horas o fornecimento regular e contínuo de água encanada em todos os bairros de Taubaté atingidos pelo...",
+   "corpo_html": "<p><strong>Uma decisão liminar da Justiça obrigou a Companhia de Saneamento Básico do Estado de São Paulo (Sabesp) a restabelecer em até 24 horas o fornecimento regular e contínuo de água encanada em todos os bairros de Taubaté atingidos pelo desabastecimento de água. </strong></p>\n\n<p>A empresa também deverá fornecer água por meio de caminhões-pipa e reservatórios móveis em até oito horas. </p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/sabesp-e-multada-por-prefeitura-de-itanhaem-apos-esgoto-chegar-praia\" target=\"_blank\" rel=\"noopener nofollow\">Sabesp é multada por prefeitura de Itanhaém após esgoto chegar à praia.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/demissoes-na-sabesp-apos-privatizacao-afetam-qualidade-da-agua\" target=\"_blank\" rel=\"noopener nofollow\">Demissões na Sabesp após privatização afetam qualidade da água.</a></li></ul>O atendimento deve ser prioritário a hospitais, Unidades de Pronto Atendimento (UPAs), Unidades Básicas de Saúde (UBSs), instituições de acolhimento de crianças e adolescentes e de longa permanência de idosos. </p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil </strong>no WhatsApp</a></p>\n\nOutras ações judiciais\n\n<p><strong>Também nesta semana a prefeitura de Boituva notificou a Sabesp após falta de água em bairros, desde o último domingo. </strong>Uma reunião de emergência foi realizada na manhã desta terça-feira (29) e, segundo a prefeitura, os representantes da companhia de saneamento prometeram regularizar o abastecimento durante a tarde. </p>\n\n<p>“Segundo justificativa apresentada pelos representantes da Sabesp, o problema foi ocasionado por falhas técnicas registradas nos últimos dias, que afetaram o sistema de forma geral. Além disso, a empresa destacou que o aumento considerável no consumo de água típico deste fim de ano — impulsionado pelo calor excessivo e pelo maior fluxo de pessoas na cidade — sobrecarregou a capacidade de tratamento”, disse a prefeitura  de Boituva.</p>\n\n<p><strong>No final de novembro, o Observatório Nacional dos Direitos à Água e ao Saneamento (Ondas) ingressou com três ações com pedidos relacionados à oferta e qualidade do atendimento nas cidades de Santos, Itapeva e São José dos Campos. </strong></p>\n\n<p>As liminares favoráveis foram concedidas no dia 16 para Santos e no dia 22 para as outras duas cidades. </p>\n\n<p>Nas decisões, em tutela antecipada, os magistrados determinaram medidas emergenciais para atendimento à população e reforçaram o caráter essencial do serviço, assim como a necessidade de alternativas quando a rede de abastecimento não for suficiente, seja por aumento de consumo ou por problemas na qualidade da água disponível. </p>\n\n<p>Segundo o Painel do Ministério da Saúde para monitoramento de situações de calor extremo, 67 cidades paulistas apresentam condições severas ou baixas de calor excessivo nesta terça-feira (29). O número deve aumentar para 192 municípios na quarta-feira (30) e para 270 cidades na quinta-feira (31). </p>\n\nEmpresa\n\n<p><strong>A Sabesp informou que, até o momento, não foi notificada oficialmente sobre a ação em favor da prefeitura de Taubaté. Segundo a companhia, o abastecimento de água na cidade está normalizado nesta terça-feira (29).</strong></p>\n\n<p>\"No último fim de semana, oscilações no fornecimento de energia elétrica afetaram temporariamente o tratamento de água na Estação de Tratamento. Somado às altas temperaturas, que elevaram o consumo, esse cenário provocou intermitências no abastecimento em algumas regiões do município\", diz a empresa.</p>\n\n<p><strong>A Sabesp também disse que as medidas previstas na decisão judicial em favor do município de Itapeva já vinham sendo cumpridas</strong>. A companhia diz que investiu R$ 50 milhões no reforço do sistema de abastecimento, instalou cinco sistemas de ultrafiltração, higienizou reservatórios e redes de distribuição e intensificou o monitoramento da qualidade da água, além de garantir o fornecimento alternativo de água potável. </p>\n\n<p><strong>Em São José dos Campos, a Sabesp também diz que as medidas previstas na decisão judicial  já integram os procedimentos operacionais da Companhia.</strong> “Em casos de interrupção no abastecimento, são adotadas medidas emergenciais, incluindo o envio de caminhões-pipa, com prioridade para hospitais, unidades de saúde e demais serviços essenciais”. </p>\n\n<p><strong>No caso de Boituva, a Sabesp alega que o forte temporal que atingiu o município  domingo (27) provocou uma interrupção no fornecimento de energia elétrica </strong>que impactou a captação de água, além de danos na Estação de Tratamento de Água (ETA). </p>\n\n<p>“Devido  às altas temperaturas e ao elevado consumo de água, os reservatórios já apresentavam níveis reduzidos, o que agravou os impactos no abastecimento de diferentes regiões do município”, diz a empresa.</p><p><em>Matéria alterada às 18h57 para acrescentar posicionamento da Sabesp sobre o município de Taubaté</em></p>\n\n<p><em>*Colaborou Guilherme Jeronymo, de São Paulo</em></p>",
+   "imagem": "dados/imagens/justica-determina-que-sabesp-normalize-fornecimento-de-agua-em-taubate.jpg",
+   "autor": "Agência Brasil*",
+   "data_iso": "2026-12-29T18:07:00-03:00",
+   "editoria": "Meio Ambiente",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/justica-determina-que-sabesp-normalize-fornecimento-de-agua-em-taubate",
+   "tags": [
+    "Sabesp",
+    "abastecimento de água",
+    "Taubaté"
+   ]
+  },
+  {
+   "id": "efeito-familia-e-o-mais-determinante-no-aprendizado-dos-estudantes-afirma-professor-da-usp",
+   "titulo": "Efeito família é o mais determinante no aprendizado dos estudantes, afirma professor da USP",
+   "resumo": "A licença paternidade vai aumentar de cinco para dez dias a partir de janeiro. A mudança, prevista na lei 15.371/26, abrange tanto o nascimento de filhos quanto a adoção ou a obtenção de guarda judicial para fins de adoção de crianças e...",
+   "corpo_html": "A licença paternidade vai aumentar de cinco para dez dias a partir de janeiro. A mudança, prevista na lei 15.371/26, abrange tanto o nascimento de filhos quanto a adoção ou a obtenção de guarda judicial para fins de adoção de crianças e adolescentes. Em entrevista ao Conexão BdF, da Rádio Brasil de Fato, o colunista […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/29/efeito-familia-e-o-mais-determinante-no-aprendizado-dos-estudantes-afirma-professor-da-usp/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "José Bernardes",
+   "data_iso": "2026-12-29T21:02:54+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/29/efeito-familia-e-o-mais-determinante-no-aprendizado-dos-estudantes-afirma-professor-da-usp/",
+   "tags": [
+    "Rádio Brasil de Fato",
+    "acesso à educação de qualidade",
+    "adoção de crianças",
+    "apoio à família",
+    "aumento de dias",
+    "conexão bdf"
+   ]
+  },
+  {
+   "id": "cuba-sob-as-bombas-de-trump-a-asfixia-economica-nao-bastou-agora-e-a-guerra",
+   "titulo": "Cuba sob as bombas de Trump: a asfixia econômica não bastou, agora é a guerra",
+   "resumo": "Há momentos em que a história exige mais do que indignação: exige que a humanidade se levante. O que acontece com Cuba é um desses momentos. Durante mais de seis décadas, os EUA mantêm Cuba sob um embargo econômico que se tornou um dos...",
+   "corpo_html": "Há momentos em que a história exige mais do que indignação: exige que a humanidade se levante. O que acontece com Cuba é um desses momentos. Durante mais de seis décadas, os EUA mantêm Cuba sob um embargo econômico que se tornou um dos mais longos instrumentos de coerção internacional da história contemporânea. Não se […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/29/cuba-sob-as-bombas-de-trump-a-asfixia-economica-nao-bastou-agora-e-a-guerra/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Marcelo Leal",
+   "data_iso": "2026-12-29T20:34:35+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/29/cuba-sob-as-bombas-de-trump-a-asfixia-economica-nao-bastou-agora-e-a-guerra/",
+   "tags": [
+    "Opinião",
+    "água em Cuba",
+    "alimentação em Cuba",
+    "bloqueio",
+    "bombas",
+    "brigadas médicas"
+   ]
+  },
+  {
+   "id": "subsidios-aos-combustiveis-impediram-superavit-em-2026-diz-tesouro",
+   "titulo": "Subsídios aos combustíveis impediram superávit em 2026, diz Tesouro",
+   "resumo": "O governo federal teria alcançado superávit primário em 2026 se não fossem as medidas adotadas para conter a alta dos combustíveis provocada pela guerra no Oriente Médio. A afirmação foi feita nesta terça-feira (29) pelo secretário do...",
+   "corpo_html": "<p><strong>O governo federal teria alcançado superávit primário em 2026 se não fossem as medidas adotadas para conter a alta dos combustíveis provocada pela guerra no Oriente Médio. </strong>A afirmação foi feita nesta terça-feira (29) pelo secretário do Tesouro Nacional, Daniel Cardoso Leal.</p>\n\n<blockquote>\n<p>“Se você tirar todas as medidas de contenção do preço dos combustíveis, teria, sim, um superávit primário positivo este ano”, disse ele durante entrevista coletiva sobre os resultados das contas públicas de novembro.</p>\n</blockquote>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/projeto-quer-retirar-r-105-bi-em-subsidios-ao-diesel-da-meta-fiscal\" target=\"_blank\" rel=\"noopener nofollow\">Projeto quer retirar R$ 10,5 bi em subsídios ao diesel da meta fiscal.</a></li></ul>Segundo o secretário, o governo fez esforços para cumprir o objetivo de entregar superávit até o fim do mandato, mas precisou enfrentar dificuldades imprevistas. \"Não é uma quebra de promessa feita pelo governo\", acrescentou.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no WhatsApp</a></p>\n\n<p>De janeiro a novembro, o Governo Central acumulou déficit primário de R$ 47 bilhões. Em 12 meses, o resultado negativo chegou a R$ 23,8 bilhões, equivalente a 0,18% do Produto Interno Bruto (PIB). O resultado primário representa a diferença entre receitas e despesas, sem considerar os juros da dívida pública.</p>\n\nSubsídios aos combustíveis\n\n<p>Desde março, o <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-10/tributos-da-gasolina-sao-zerados-e-subsidios-combustiveis-ampliados\" target=\"_blank\" rel=\"noopener nofollow\">governo adotou subsídios e desonerações tributárias</a> para conter a alta dos combustíveis provocada pelo conflito no Oriente Médio. As medidas foram ampliadas e prorrogadas ao longo do ano, abrangendo diesel, gasolina e etanol.</p>\n\n<p><strong>Segundo o Tesouro, os pagamentos de subvenções aos combustíveis chegaram a R$ 52,1 bilhões até 27 de dezembro, equivalentes a 89% da dotação orçamentária atualizada de R$ 58,4 bilhões.</strong> O diesel respondeu por 93% dos pagamentos.</p>\n\n<p>Sobre a continuidade das medidas, Leal afirmou que o governo avalia periodicamente a necessidade de renová-las. \"É necessário, em algum momento, pensar numa retirada desses subsídios ou subvenções aos combustíveis\", disse.</p>\n\n<p>O secretário não apresentou uma data para a retirada dos incentivos. Segundo ele, caberá à futura equipe econômica avaliar o momento adequado para mantê-los ou começar a reduzi-los. Leal também manifestou a expectativa de que o conflito perca intensidade e os preços internacionais do petróleo recuem, diminuindo os custos das subvenções.</p>\n\n<p>A possibilidade de retirada gradual <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/governo-deve-renovar-subsidio-ao-diesel-por-mais-30-dias\" target=\"_blank\" rel=\"noopener nofollow\">já havia sido mencionada em novembro</a> pelo ministro do Planejamento e Orçamento, Bruno Moretti, que condicionou a redução dos incentivos à melhora das condições do mercado internacional de petróleo.</p>\n\nBalanço fiscal\n\n<p>Ao avaliar os últimos quatro anos, Leal afirmou que houve melhora das contas públicas. <strong>Segundo ele, o déficit estrutural caiu de um patamar próximo ou superior a 2% do PIB para cerca de 0,5% do PIB.</strong></p>\n\n<blockquote>\n<p>\"Houve, sim, um grande avanço na questão de solidez e sustentabilidade fiscal\", afirmou.</p>\n</blockquote>\n\n<p>O secretário destacou os esforços para tornar a tributação mais eficiente e melhorar a distribuição de renda sem prejudicar a população mais vulnerável. Também defendeu que houve melhora dos resultados fiscais ao longo do mandato, apesar das dificuldades enfrentadas.</p>\n\n<p>Leal reconheceu que o governo ainda não alcançou o resultado fiscal pretendido, mas manifestou expectativa de que isso ocorra em 2027.</p>",
+   "imagem": "dados/imagens/subsidios-aos-combustiveis-impediram-superavit-em-2026-diz-tesouro.jpg",
+   "autor": "Pedro Peduzzi - Repórter da Agência Brasil",
+   "data_iso": "2026-12-29T17:33:00-03:00",
+   "editoria": "Economia",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/subsidios-aos-combustiveis-impediram-superavit-em-2026-diz-tesouro",
+   "tags": [
+    "Tesouro Nacional",
+    "subsídios",
+    "Combustíveis"
+   ]
+  },
+  {
+   "id": "onu-cuba-defende-socialismo-e-acusa-eua-de-ameacarem-america-latina",
+   "titulo": "ONU: Cuba defende socialismo e acusa EUA de ameaçarem a América Latina",
+   "resumo": "O governo de Cuba reforçou, nesta terça-feira (29), em reunião do Conselho de Segurança das Nações Unidas (ONU), que continuará defendendo o país, o socialismo e a Revolução de 1959 frente às ameaças e à agressão militar dos Estados Unidos...",
+   "corpo_html": "<p><strong>O governo de Cuba reforçou, nesta terça-feira (29), em reunião do Conselho de Segurança das Nações Unidas (ONU), que continuará defendendo o país, o socialismo e a Revolução de 1959 frente às ameaças e à agressão militar dos Estados Unidos (EUA). </strong></p>\n\n<p><strong>O embaixador Ernesto Soberón Guzmán negou que o país tenha armas ofensivas e acusa o governo dos EUA de ameaçar a paz e a estabilidade na América Latina.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/na-onu-potencias-globais-questionam-agressao-dos-eua-contra-cuba\" target=\"_blank\" rel=\"noopener nofollow\">Na ONU, potências globais questionam agressão dos EUA contra Cuba.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/reino-unido-diz-nao-poder-apoiar-ataque-cuba-por-falta-de-evidencias\" target=\"_blank\" rel=\"noopener nofollow\">Reino Unido diz não poder apoiar ataque a Cuba por falta de evidências.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/em-carta-conjunta-brasil-canada-e-mexico-defendem-soberania-cubana\" target=\"_blank\" rel=\"noopener nofollow\">Em carta conjunta, Brasil, Canadá e México defendem soberania cubana.</a></li></ul>Durante a reunião de emergência do Conselho de Segurança da ONU, órgão responsável por manter a paz mundial, potências como<a href=\"http://https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/na-onu-potencias-globais-questionam-agressao-dos-eua-contra-cuba\" target=\"_blank\" rel=\"noopener nofollow\"> França, Reino Unido, China e Rússia questionaram a agressão dos EUA contra a ilha caribenha</a>.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil </strong>no WhatsApp</a></p>\n\n<p>O encontro foi convocado a pedido de Cuba, com apoio da China e da Rússia, para discutir o ataque de Washington contra Havana nessa segunda-feira (28).</p>\n\n\"Lutar até a morte\"\n\n<p>O diplomata de Havana acrescentou que os líderes do país são fiéis ao legado de Fidel Castro e que estariam preparados para lutar “até a morte”, se necessário.</p>\n\n<p>“O povo cubano não renunciará ao seu direito soberano de defender sua pátria, a Revolução e o socialismo. Quaisquer que sejam os sacrifícios necessários, as Forças Armadas Revolucionárias encontram-se em estado de prontidão total para o combate”, disse o embaixador.</p>\n\n<p>Sobre o sistema político cubano, alvo de críticas dos EUA e de outras potências ocidentais, Guzmán explicou que ele foi estabelecido pela Constituição e pelo povo do país.</p>\n\n<p>“É e continuará sendo socialista, democrático e participativo, gostem ou não os EUA. Jamais pediremos permissão para conduzir o nosso próprio destino. Isso acabou para sempre em 1959 [ano da Revolução Cubana]”, completou.</p>\n\nIntervenções dos EUA nas Américas\n\n<p>O representante de Havana ainda refutou as acusações do representante dos EUA de que o governo cubano apoiaria “terroristas” e violaria direitos humanos.</p>\n\n<p>“Foram os governos dos EUA que forneceram apoio financeiro e sustentaram as ditaduras militares na América Latina”, disse, lembrando das invasões ou intervenções dos EUA na Guatemala (1954), República Dominicana (1916-1924; 1965), Haiti (1915-1924;1994), Panamá (1989), Granada (1983) e México (1846-1848).</p>\n\n<p>“Essa é a história sórdida dos EUA na América Latina e no Caribe. Os EUA não têm autoridade moral para falar sobre direitos humanos”, concluiu Ernesto Soberón Guzmán.</p>\n\nEUA dizem que Cuba é ameaça\n\n<p>Presente na reunião, o representante dos EUA, embaixador Mike Waltz, voltou a justificar a agressão contra Cuba com o argumento de “proteger o território americano de uma crescente ameaça militar ofensiva a apenas 145 quilômetros do meu estado natal, a Flórida”.</p>\n\n<p>O diplomata estadunidense mostrou imagens de supostos drones navais que teriam sido destruídos pelos ataques contra Havana, argumentando que o governo Trump não vai esperar que “um inimigo dos EUA” desenvolva capacidade militar ofensiva.</p>\n\n<p>“O regime cubano foi alertado repetidamente, pessoalmente, por altos funcionários americanos, e persistiu em expandir seu alcance e escala”, disse.</p>\n\n<p>O diplomata Mike Waltz ainda acusou Cuba de não cumprir diversas resoluções do Conselho de Segurança da ONU sobre a situação dos direitos humanos na ilha caribenha. “Como embaixador dos EUA, não aceitarei lições de um regime que viola sistematicamente os direitos humanos e desrespeita o direito internacional”, concluiu.</p>\n\nCuba nega acusações\n\n<p>Ainda na reunião do Conselho, o embaixador cubano Ernesto Guzmán disse que as acusações do governo de Donald Trump de que Cuba seria uma ameaça aos norte-americanos são “falsas e caluniosas”.</p>\n\n<p>“Cuba não adquiriu nem desenvolveu armas ofensivas com as quais atacar o território dos EUA, nem o fará no futuro. Contudo, não renunciará ao seu direito soberano de se defender”, explicou.</p>\n\n<p>Ernesto Guzmán lembrou de quando Fidel disse ao então presidente Richard Nixon, na década de 1980, que não temia as ameaças de Washington. “Portanto, reitero: não aceitamos as ameaças e não sentimos absolutamente nenhum medo delas”, concluiu.</p>\n\nAmeaça regional e global\n\n<p>O representante de Cuba no Conselho de Segurança da ONU, Ernesto Soberón Guzmán, pediu que os países evitem novas agressões contra Cuba, o que coloca em risco a segurança regional e internacional.</p>\n\n<p>“Não se deve permitir que o governo dos EUA cometa atos de agressão contra qualquer país impunemente, minando, assim, a credibilidade e a legitimidade da ONU e de seus princípios fundadores”, disse.</p>\n\n<p>O diplomata ainda destacou o endurecimento do bloqueio econômico, financeiro e energético dos EUA contra Cuba como “castigo coletivo” contra toda população, “cujo propósito é negar ao povo cubano o direito à livre determinação e de provocar uma mudança na ordem constitucional do nosso país”.</p>\n\nEntenda\n\n<p>Desde janeiro deste ano, os EUA têm endurecido o bloqueio econômico contra Cuba com objetivo de promover uma “troca de regime” político e econômico na ilha caribenha.</p>\n\n<p>Trump classificou Cuba como ameaça \"extraordinária\" aos EUA e ameaçou outros países com tarifas caso forneçam petróleo à ilha. As medidas têm agravado a situação humanitária dos quase 9 milhões de habitantes do país.</p>\n\n<p>O aperto do cerco econômico ao país reforça a tentativa dos EUA de derrubar o governo liderado por Miguel Díaz-Canel, do Partido Comunista, que desafia a hegemonia política de Washington na América Latina há mais de seis décadas.</p>\n\n<p>O embargo dos EUA contra Cuba já dura 66 anos, com as primeiras medidas adotadas logo após a Revolução Cubana, de 1959. </p>",
+   "imagem": "dados/imagens/onu-cuba-defende-socialismo-e-acusa-eua-de-ameacarem-america-latina.jpg",
+   "autor": "Lucas Pordeus León - Repórter da Agência Brasil",
+   "data_iso": "2026-12-29T17:29:00-03:00",
+   "editoria": "Internacional",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/onu-cuba-defende-socialismo-e-acusa-eua-de-ameacarem-america-latina",
+   "tags": [
+    "ONU",
+    "Cuba",
+    "EUA",
+    "Socialismo",
+    "América Latina"
+   ]
+  },
+  {
+   "id": "vorcaro-passa-mal-no-presidio-e-e-levado-hospital-em-brasilia",
+   "titulo": "Vorcaro passa mal no presídio e é levado a hospital em Brasília",
+   "resumo": "O ex-banqueiro Daniel Vorcaro passou mal no presídio da Papudinha nesta terça-feira (29) e foi levado para realizar exames no Hospital DF Star, em Brasília. De acordo com os advogados do ex-banqueiro, Vorcaro apresentou dores abdominais e...",
+   "corpo_html": "<p><strong>O ex-banqueiro Daniel Vorcaro passou mal no presídio da Papudinha nesta terça-feira (29) e foi levado para realizar exames no Hospital DF Star, em Brasília.</strong></p>\n\n<p>De acordo com os advogados do ex-banqueiro, Vorcaro apresentou dores abdominais e foi levado por policiais militares à unidade hospitalar, onde permanece sem previsão de alta.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/caso-master-pf-prende-empresario-ligado-ibaneis-e-vorcaro\" target=\"_blank\" rel=\"noopener nofollow\">PF prende Leonardo Valverde, apontado como elo entre Ibaneis e Vorcaro.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/presidente-do-supremo-mantem-prisao-de-vorcaro\" target=\"_blank\" rel=\"noopener nofollow\">Presidente do Supremo mantém prisão de Vorcaro.</a></li></ul><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no WhatsApp</a></p>\n\n<p>O ex-banqueiro está preso desde março. Ele e mais 14 investigados já<a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-10/pf-indicia-vorcaro-e-mais-14-investigados-no-caso-master\" target=\"_blank\" rel=\"noopener nofollow\"> foram indiciados</a> pela Polícia Federal (PF) no âmbito das investigações das fraudes financeiras provocadas pelo Banco Master no processo de tentativa de compra do Banco de Brasília (BRB).</p>\n\n<p>O caso é investigado na <a href=\"https://agenciabrasil.ebc.com.br/tags/operacao-compliance-zero\" target=\"_blank\" rel=\"noopener nofollow\">Operação Compliance Zero</a>.</p>",
+   "imagem": "dados/imagens/vorcaro-passa-mal-no-presidio-e-e-levado-hospital-em-brasilia.jpg",
+   "autor": "Agência Brasil",
+   "data_iso": "2026-12-29T17:28:00-03:00",
+   "editoria": "Justiça",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/vorcaro-passa-mal-no-presidio-e-e-levado-hospital-em-brasilia",
+   "tags": [
+    "Operação Compliance Zero",
+    "Daniel Vorcaro",
+    "Banco Master",
+    "Hospital DF Star"
+   ]
+  },
+  {
+   "id": "anielle-franco-aciona-policia-federal-apos-receber-amecas-de-morte-contra-ela-e-a-filha",
+   "titulo": "Anielle Franco aciona Polícia Federal após receber ameaças de morte contra ela e a filha",
+   "resumo": "A deputada federal eleita e ex-ministra da Igualdade Racial, Anielle Franco (PT-RJ), acionou a Polícia Federal e a segurança da Câmara dos Deputados após receber ameaças de morte e estupro contra ela e a filha, de apenas seis anos. Segundo...",
+   "corpo_html": "A deputada federal eleita e ex-ministra da Igualdade Racial, Anielle Franco (PT-RJ), acionou a Polícia Federal e a segurança da Câmara dos Deputados após receber ameaças de morte e estupro contra ela e a filha, de apenas seis anos. Segundo a parlamentar, em publicação nas redes sociais, a ameaça foi feita por e-mail. O autor […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/29/anielle-franco-aciona-policia-federal-apos-receber-amecas-de-morte-contra-ela-e-a-filha/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-29T20:23:49+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/29/anielle-franco-aciona-policia-federal-apos-receber-amecas-de-morte-contra-ela-e-a-filha/",
+   "tags": [
+    "ameaças de estupro",
+    "ameaças de morte",
+    "ameaças online",
+    "anielle franco",
+    "ataques cibernéticos",
+    "ataques contra parlamentares"
+   ]
+  },
+  {
+   "id": "morador-de-cuba-relata-rotina-normal-e-populacao-mobilizada-em-defesa-do-pais-contra-agres",
+   "titulo": "Morador de Cuba relata ‘rotina normal e população mobilizada’ em defesa do país contra agressão dos EUA",
+   "resumo": "Mais de 24 horas após a agressão militar dos Estados Unidos contra Cuba, ocorrida na madrugada desta segunda-feira (28), tendo como alvo uma instalação no porto da capital, a população está mobilizada, mas tem procurado manter a rotina...",
+   "corpo_html": "Mais de 24 horas após a agressão militar dos Estados Unidos contra Cuba, ocorrida na madrugada desta segunda-feira (28), tendo como alvo uma instalação no porto da capital, a população está mobilizada, mas tem procurado manter a rotina cotidiana, também como forma de resistência. Na tarde de segunda-feira, o presidente cubano, Miguel Diaz-Cañel, discursou para […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/29/morador-de-cuba-relata-rotina-normal-e-populacao-mobilizada-em-defesa-do-pais-contra-agressao-dos-eua/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "José Bernardes",
+   "data_iso": "2026-12-29T20:14:18+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/29/morador-de-cuba-relata-rotina-normal-e-populacao-mobilizada-em-defesa-do-pais-contra-agressao-dos-eua/",
+   "tags": [
+    "Rádio Brasil de Fato",
+    "ataque dos eua a cuba",
+    "conexão bdf",
+    "conflito internacional",
+    "crise cuba eua",
+    "crise cuba eua 2026"
+   ]
+  },
+  {
+   "id": "saiba-quem-sao-os-ministros-ja-confirmados-para-o-lula-4-e-quais-pastas-ainda-aguardam-def",
+   "titulo": "Saiba quem são os ministros já confirmados para o Lula 4 e quais pastas ainda aguardam definição",
+   "resumo": "A uma semana da posse para o quarto mandato, o presidente Lula da Silva já anunciou 20 ministros que irão participar do próximo governo. Entre os nomes já confirmados, estão o vice-presidente, Geraldo Alckmin (PSB-SP), que assume a pasta...",
+   "corpo_html": "A uma semana da posse para o quarto mandato, o presidente Lula da Silva já anunciou 20 ministros que irão participar do próximo governo. Entre os nomes já confirmados, estão o vice-presidente, Geraldo Alckmin (PSB-SP), que assume a pasta inédita da Segurança Pública, o senador Camilo Santana (PT-CE), agora direcionado para a Casa Civil, e […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/29/saiba-quem-sao-os-ministros-ja-confirmados-para-o-lula-4-e-quais-pastas-ainda-aguardam-definicao/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-29T20:10:14+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/29/saiba-quem-sao-os-ministros-ja-confirmados-para-o-lula-4-e-quais-pastas-ainda-aguardam-definicao/",
+   "tags": [
+    "alexandre padilha",
+    "alianças políticas",
+    "Audo Faleiro",
+    "benedita da silva",
+    "camilo santana",
+    "casa civil"
+   ]
+  },
+  {
+   "id": "vigilancia-sanitaria-interdita-casa-de-repouso-que-pegou-fogo-em-sp",
+   "titulo": "Vigilância Sanitária interdita casa de repouso que pegou fogo em SP",
+   "resumo": "A Vigilância Sanitária Municipal de São Paulo decidiu interditar a casa de repouso que pegou fogo na madrugada do último domingo (27), na zona leste da capital paulista. Segundo a Secretaria Municipal da Saúde, duas idosas morreram no...",
+   "corpo_html": "<p><strong>A Vigilância Sanitária Municipal de São Paulo decidiu interditar a casa de repouso que <a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/idosa-morre-e-quatro-se-ferem-em-incendio-em-casa-de-repouso-em-sp\" target=\"_blank\" rel=\"noopener nofollow\">pegou fogo</a> na madrugada do último domingo (27), na zona leste da capital paulista. Segundo a Secretaria Municipal da Saúde, duas idosas morreram no incêndio – uma de 65 e outra de 78 anos. Outras duas vítimas, de 95 anos e de 60 anos, seguem internadas.</strong></p>\n\n<p>Segundo a secretaria, o estabelecimento não tinha licença sanitária ativa e também não havia solicitado o documento à Vigilância Sanitária.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/idosa-morre-e-quatro-se-ferem-em-incendio-em-casa-de-repouso-em-sp\" target=\"_blank\" rel=\"noopener nofollow\">Idosa morre e quatro se ferem em incêndio em casa de repouso em SP.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-loja-na-zona-norte-do-rio-deixa-dois-bombeiros-mortos\" target=\"_blank\" rel=\"noopener nofollow\">Incêndio em loja na zona norte do Rio deixa dois bombeiros mortos.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/lula-lamenta-incendio-em-lar-de-idosos-de-sc-e-promete-fiscalizacao\" target=\"_blank\" rel=\"noopener nofollow\">Lula lamenta incêndio em lar de idosos de SC e promete fiscalização.</a></li></ul><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no WhatsApp</a></p>\n\n<p>Por meio de nota, a pasta informou que a casa de repouso, localizada na Vila Curuçá, tinha um auto de licença de funcionamento emitido no dia 6 de novembro deste ano. Mas, de acordo com a secretaria, esse documento era apenas autodeclaratório e não dispensa a necessidade de outras licenças exigidas para o funcionamento de um estabelecimento.</p>\n\n<p>Após uma vistoria realizada ontem (28), <strong>a subprefeitura Itaim Paulista também decidiu dar início a um processo de cassação da licença de funcionamento do estabelecimento.</strong></p>\n\n<p>De acordo com a Secretaria de Segurança Pública, os primeiros indícios apontam que o fogo teria começado durante a madrugada de domingo, após um curto-circuito em um ventilador.</p>",
+   "imagem": "dados/imagens/vigilancia-sanitaria-interdita-casa-de-repouso-que-pegou-fogo-em-sp.jpg",
+   "autor": "Elaine Patricia Cruz – Repórter da Agência Brasil",
+   "data_iso": "2026-12-29T17:09:00-03:00",
+   "editoria": "Geral",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/vigilancia-sanitaria-interdita-casa-de-repouso-que-pegou-fogo-em-sp",
+   "tags": [
+    "incêndio",
+    "casa de repouso",
+    "idosos",
+    "São Paulo",
+    "Vigilância Sanitária"
+   ]
+  },
+  {
+   "id": "sabesp-e-multada-por-prefeitura-de-itanhaem-apos-esgoto-chegar-praia",
+   "titulo": "Sabesp é multada por prefeitura de Itanhaém após esgoto chegar à praia",
+   "resumo": "A prefeitura de Itanhaém, no litoral paulista, decidiu multar a Companhia de Saneamento Básico de São Paulo (Sabesp) após constatar que houve extravasamento de esgoto sanitário em cinco praias da cidade. O valor da multa foi estipulado em...",
+   "corpo_html": "<p><strong>A prefeitura de Itanhaém, no litoral paulista, decidiu multar a Companhia de Saneamento Básico de São Paulo (Sabesp) após constatar que houve extravasamento de esgoto sanitário em cinco praias da cidade. O valor da multa foi estipulado em R$ 2,25 milhões.</strong></p>\n\n<p>Após ser notificada, a Sabesp terá o prazo de 20 dias corridos para apresentar sua defesa administrativa.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/demissoes-na-sabesp-apos-privatizacao-afetam-qualidade-da-agua\" target=\"_blank\" rel=\"noopener nofollow\">Demissões na Sabesp após privatização afetam qualidade da água.</a></li></ul>Segundo a Secretaria de Defesa do Meio Ambiente e Bem-Estar Animal de Itanhaém, ações de fiscalização ambiental realizadas nos dias 17 e 18 de dezembro confirmaram que houve extravasamento de esgoto sanitário em diversos pontos da orla marítima e que este esgoto era proveniente da rede coletora que é operada pela concessionária.</p>\n\n<p>De acordo com a prefeitura, os efluentes atingiram vias públicas, galerias de drenagem pluvial, faixas de areia e também o mar.</p>\n\n<p>“A situação é especialmente preocupante diante do período de alta temporada, quando o município recebe um expressivo número de turistas e visitantes, tendo em vista os potenciais impactos sobre a balneabilidade das praias, a saúde pública, os ecossistemas costeiros e a atividade turística local”, disse a prefeitura, em nota.</p>\n\n<p>Procurada pela <strong>Agência Brasil</strong>, a Sabesp informou que ainda não foi notificada formalmente sobre a autuação e que, quando isso ocorrer, adotará as medidas cabíveis.</p>\n\n<p><strong>Por meio de nota, a companhia informou ainda que, em razão das chuvas intensas que foram registradas na cidade de Itanhaém, na última semana, com acumulado que chegou a 80 milímetros, “suas equipes atuaram prontamente no sistema de esgotamento sanitário do município”.</strong></p>\n\n<p>“A Sabesp lembra que ligar a rede de águas pluviais (calhas e ralos externos) à rede de esgoto é irregular e sobrecarrega o sistema, principalmente em períodos de chuva intensa”, escreveu a Sabesp, em nota.</p>",
+   "imagem": "dados/imagens/sabesp-e-multada-por-prefeitura-de-itanhaem-apos-esgoto-chegar-praia.jpg",
+   "autor": "Elaine Patricia Cruz – Repórter da Agência Brasil",
+   "data_iso": "2026-12-29T17:03:00-03:00",
+   "editoria": "Meio Ambiente",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/sabesp-e-multada-por-prefeitura-de-itanhaem-apos-esgoto-chegar-praia",
+   "tags": [
+    "Sabesp",
+    "esgoto",
+    "Itanhaém"
+   ]
+  },
+  {
+   "id": "eua-atacam-cuba-e-china-condena-a-acao",
+   "titulo": "EUA atacam Cuba e China condena a ação",
+   "resumo": "O governo chinês condenou o ataque dos EUA a Cuba. A agência Xinhua citou a Doutrina Monroe. Já o Diário do Povo e Global Times destacaram a soberania e o respeito à lei. Geopolítica EUA atacam Cuba e China condena a ação No último dia 28,...",
+   "corpo_html": "O governo chinês condenou o ataque dos EUA a Cuba. A agência Xinhua citou a Doutrina Monroe. Já o Diário do Povo e Global Times destacaram a soberania e o respeito à lei. Geopolítica EUA atacam Cuba e China condena a ação No último dia 28, forças dos EUA atingiram instalações militares e um estaleiro […]\n<p><a href=\"https://www.brasildefato.com.br/colunista/noticias-da-china/2026/12/29/eua-atacam-cuba-e-china-condena-a-acao/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Notícias da China",
+   "data_iso": "2026-12-29T19:56:47+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/colunista/noticias-da-china/2026/12/29/eua-atacam-cuba-e-china-condena-a-acao/",
+   "tags": [
+    "ataques ilegais",
+    "Bloqueio dos EUA contra Cuba",
+    "Carta da ONU",
+    "CGTN",
+    "China condena ataque",
+    "China Daily"
+   ]
+  },
+  {
+   "id": "banco-do-brasil-confirma-indicacao-de-rossano-maranhao-presidencia",
+   "titulo": "Banco do Brasil confirma indicação de Rossano Maranhão à presidência",
+   "resumo": "O Banco do Brasil confirmou nesta terça-feira (29) a indicação do economista Rossano Maranhão para o cargo de presidente da instituição. Rossano já ocupou a função no primeiro mandato do presidente Luiz Inácio Lula da Silva, em 2004. Em...",
+   "corpo_html": "<p>O Banco do Brasil confirmou nesta terça-feira (29) a indicação do economista Rossano Maranhão para o cargo de presidente da instituição. Rossano já ocupou a função no primeiro mandato do presidente Luiz Inácio Lula da Silva, em 2004.</p>\n\n<p>Em fato relevante enviado ao mercado, o banco informou que Maranhão vai suceder a atual presidente, Tarciana Medeiros, durante o quarto mandato de Lula, que terá início em 5 de janeiro de 2027.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/igp-m-desacelera-para-043-em-dezembro-e-fecha-o-ano-em-673\" target=\"_blank\" rel=\"noopener nofollow\">IGP-M desacelera para 0,43% em dezembro e fecha o ano em 6,73%.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/deficit-do-governo-central-cai-55-em-novembro\" target=\"_blank\" rel=\"noopener nofollow\">Déficit do Governo Central cai 55% em novembro.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desemprego-cai-para-5-menor-taxa-desde-2012\" target=\"_blank\" rel=\"noopener nofollow\">Desemprego cai para 5%, menor taxa desde 2012.</a></li></ul><strong>A indicação foi comunicada por meio de ofício enviado pelo Ministério da Fazenda ao banco e ainda será formalizada perante os órgãos de governança, para o cumprimento dos requisitos estabelecidos por lei.</strong></p>\n\n<p>Enquanto os trâmites legais estiverem em andamento, Tarciana continuará no cargo.</p>\n\n<p>No ofício, o ministério também agradeceu à presidente pelos serviços prestados durante os últimos quatro anos e reconheceu que Tarciana deixou um \"legado de excelência\".</p>\n\n<p><strong>Segundo a pasta, a atuação da presidente, primeira mulher a presidir a instituição, representou um \"marco histórico na trajetória do BB\".</strong></p>",
+   "imagem": "dados/imagens/banco-do-brasil-confirma-indicacao-de-rossano-maranhao-presidencia.jpg",
+   "autor": "Agência Brasil",
+   "data_iso": "2026-12-29T16:56:00-03:00",
+   "editoria": "Economia",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-do-brasil-confirma-indicacao-de-rossano-maranhao-presidencia",
+   "tags": [
+    "Banco do Brasil",
+    "Rossano Maranhão",
+    "Lula",
+    "Tarciana Medeiros"
+   ]
+  },
+  {
+   "id": "el-nino-deve-enfraquecer-no-primeiro-semestre-e-dar-lugar-la-nina",
+   "titulo": "El Niño deve enfraquecer no primeiro semestre e dar lugar à La Niña",
+   "resumo": "O fenômeno climático El Niño deve continuar influenciando os padrões de chuva e temperatura no planeta até maio de 2027. Com o enfraquecimento dele, a expectativa é que La Niña ganhe força entre julho e setembro do mesmo ano. A análise é...",
+   "corpo_html": "<p><strong>O fenômeno climático El Niño deve continuar influenciando os padrões de chuva e temperatura no planeta até maio de 2027. Com o enfraquecimento dele, a expectativa é que La Niña ganhe força entre julho e setembro do mesmo ano. </strong>A análise é do Centro de Previsão Climática, ligado à Administração Nacional Oceânica e Atmosférica dos Estados Unidos (NOAA, na sigla em inglês).</p>\n\n<p><strong>El Niño e La Niña são fenômenos opostos que agem sobre o Oceano Pacífico.</strong> Quando as águas ficam mais quentes que o normal, ocorre o El Niño. Quando esfriam além da média, forma-se a La Niña. Entre os dois extremos existe a neutralidade, período em que a temperatura do oceano permanece estável e não interfere na distribuição global das chuvas e temperaturas.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/inmet-aviso-de-grande-perigo-para-calor-permanece-em-10-estados-e-df\" target=\"_blank\" rel=\"noopener nofollow\">Inmet: aviso de grande perigo para calor permanece em 10 estados e DF.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/saiba-como-proteger-saude-dos-idosos-nos-dias-de-calor-intenso\" target=\"_blank\" rel=\"noopener nofollow\">Saiba como proteger a saúde dos idosos nos dias de calor intenso.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/milhares-de-cariocas-sofrem-quinto-dia-de-calor-extremo-sem-energia\" target=\"_blank\" rel=\"noopener nofollow\">Milhares de cariocas sofrem quinto dia de calor extremo sem energia.</a></li></ul><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no WhatsApp</a></p>\n\n<p>No trimestre de janeiro a março, a probabilidade de El Niño é de 100%. De abril a junho, esse percentual cai para 40% e fica por volta de 10% entre junho e agosto. A probabilidade de La Niña começa a subir entre maio e julho (10%) e chega a julho e setembro com 50%.</p>\n\n<p>Segundo o Instituto Nacional de Meteorologia (Inmet), no Brasil, o El Niño provoca excesso de chuva no Sul e aumenta o risco de seca e calor extremo no Norte e no Nordeste. Já o Centro-Oeste e o Sudeste funcionam como áreas de transição com temperaturas elevadas e ondas de calor.</p>\n\n<p><strong>O La Niña é uma preocupação para produtores rurais do Sul e Sudeste. O fenômeno traz irregularidade para as chuvas da região e pode afetar as safras de primavera e verão.</strong></p>\n\n<p>O órgão lembra que, em 2019, a falta de chuvas no final do ano fez com que o plantio de algumas culturas de grãos fosse adiada. Em outras regiões, a estiagem fez com que produtores tivessem que recorrer ao replantio, o que causou déficit financeiro.</p>",
+   "imagem": "dados/imagens/el-nino-deve-enfraquecer-no-primeiro-semestre-e-dar-lugar-la-nina.jpg",
+   "autor": "Rafael Cardoso - Repórter da Agência Brasil",
+   "data_iso": "2026-12-29T16:51:00-03:00",
+   "editoria": "Meio Ambiente",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/el-nino-deve-enfraquecer-no-primeiro-semestre-e-dar-lugar-la-nina",
+   "tags": [
+    "El Niño",
+    "La Ninã",
+    "meteorologia"
+   ]
+  },
+  {
+   "id": "copacabana-tera-esquema-especial-de-seguranca-com-35-mil-policiais",
+   "titulo": "Copacabana terá esquema especial de segurança com 3,5 mil policiais",
+   "resumo": "Com expectativa de receber 2,5 milhões de pessoas, a festa de Ano Novo na Praia de Copacabana, no Rio de Janeiro, terá esquema reforçado de segurança. A orla contará com 3.545 policiais militares, 182 viaturas, 78 torres de observação e 17...",
+   "corpo_html": "<p>Com expectativa de receber 2,5 milhões de pessoas, a festa de Ano Novo na Praia de Copacabana, no Rio de Janeiro, terá esquema reforçado de segurança. A orla contará com 3.545 policiais militares, 182 viaturas, 78 torres de observação e 17 pontos de revista, com detectores de metal e uso de reconhecimento facial.</p>\n\n<p>O planejamento de segurança foi divulgado nesta terça-feira (29) pelo governo do estado do Rio de Janeiro, em comunicado à imprensa.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/jovens-que-completam-18-anos-em-2027-devem-fazer-o-alistamento-militar\" target=\"_blank\" rel=\"noopener nofollow\">Jovens que completam 18 anos em 2027 devem fazer o alistamento militar.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/anvisa-determina-recolhimento-de-lote-de-agua-indaia\" target=\"_blank\" rel=\"noopener nofollow\">Anvisa determina recolhimento de lote de água Indaiá.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/deputada-eleita-anielle-franco-denuncia-ameaca-de-morte-pf\" target=\"_blank\" rel=\"noopener nofollow\">Deputada eleita Anielle Franco denuncia ameaça de morte à PF.</a></li></ul>No bairro, que recebe a mais tradicional festa da virada de ano, com queima de fogos e multidões, equipes especializadas em coibir roubos e furtos e prevenir distúrbios também circularão entre as pessoas. Esses policiais podem ser identificados pelos capacetes brancos.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no WhatsApp</a></p>\n\n<p><strong>O esquema especial em Copacabana prevê ainda o uso de drones, helicópteros, motos, quadriciclos e embarcações para monitorar a orla e os arredores. Torres de observação também serão posicionadas no canteiro central, no calçadão, no espelho d'água e no entorno dos três palcos montados na areia.</strong></p>\n\n<p>O planejamento inclui ainda duas lanchas do Comando de Policiamento Ambiental e um carro-comando móvel, responsável por apoiar as equipes em solo.</p>\n\n<p>Outros bairros da capital onde haverá festas pela passagem de ano também contarão com esquema especial de segurança, como Barra/Recreio, Leblon/Ipanema, Aterro do Flamengo, Penha, Piscinão de Ramos, Ilha do Governador, Paquetá, Realengo, Parque Madureira e Sepetiba.</p>\n\n<p>Fora da capital, o efetivo será aumentado em Niterói, Maricá, na Região dos Lagos e na Costa Verde, incluindo Angra e Mangaratiba, regiões que registram aumento do fluxo de turistas nesta época.</p>\n\n<p>De acordo com o governo do estado, a intenção é \"garantir que os festejos de réveillon transcorram em clima de paz\", conforme a nota à imprensa.</p>\n\nBombeiros\n\n<p><strong>Para evitar afogamentos, o Corpo de Bombeiros também montará um esquema especial em Copacabana, com 176 militares distribuídos em 20 postos.</strong> O apoio contará com sete embarcações e 14 viaturas. No mar, drones serão utilizados para emitir alertas sonoros, principalmente à noite, no bairro.</p>\n\n<p>Ao todo, 1,5 mil bombeiros foram convocados em todo o estado para atuar neste fim de ano.</p>\n\n<p>As equipes também atuam no combate a incêndios, em salvamentos e no atendimento pré-hospitalar.</p>\n\nPolícia Civil\n\n<p>O efetivo nas delegacias da zona sul, região mais turística da cidade do Rio, próxima à orla, receberá reforços e terá 3,9 mil agentes de plantão. A 12ª Delegacia de Polícia, em Copacabana, funcionará como central de flagrantes. Haverá policiais fluentes em línguas estrangeiras para realizar os atendimentos.</p>\n\n<p><strong>O aumento do efetivo também ocorrerá nas delegacias do Catete, Botafogo, Rocinha, Ipanema, Leblon e Gávea, além da Delegacia Especializada de Atendimento à Mulher. A Patrulha Maria da Penha realizará ações preventivas para impedir a violência contra as mulheres, além de distribuir material educativo nos principais eventos.</strong></p>\n\n<p>O Esquadrão Antibomba ficará responsável por ações preventivas e pela apreensão de artefatos pirotécnicos não autorizados nos eventos de Réveillon.</p>",
+   "imagem": "dados/imagens/copacabana-tera-esquema-especial-de-seguranca-com-35-mil-policiais.jpg",
+   "autor": "Isabela Vieira - Repórter da Agência Brasil",
+   "data_iso": "2026-12-29T16:21:00-03:00",
+   "editoria": "Geral",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/copacabana-tera-esquema-especial-de-seguranca-com-35-mil-policiais",
+   "tags": [
+    "Reveillon",
+    "Ano Novo",
+    "Rio de Janeiro",
+    "Copacabana",
+    "segurança",
+    "Policia"
+   ]
+  },
+  {
+   "id": "saiba-como-proteger-saude-dos-idosos-nos-dias-de-calor-intenso",
+   "titulo": "Saiba como proteger a saúde dos idosos nos dias de calor intenso",
+   "resumo": "As altas temperaturas afetam mais a população idosa, especialmente pela redução da percepção da sede e pela menor capacidade do organismo de regular a temperatura do corpo. Por isso, os cuidados com exposição ao sol, consumo de líquidos e...",
+   "corpo_html": "<p>As altas temperaturas afetam mais a população idosa, especialmente pela redução da percepção da sede e pela menor capacidade do organismo de regular a temperatura do corpo.</p>\n\n<p><strong>Por isso, os cuidados com exposição ao sol, consumo de líquidos e alimentação devem ser redobrados neste período de calor extremo que atinge diversos municípios brasileiros. </strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/pais-tera-953-municipios-em-alerta-para-excesso-de-calor-nesta-semana\" target=\"_blank\" rel=\"noopener nofollow\">País terá 953 municípios em alerta para excesso de calor nesta semana.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/sao-silvestre-antecipa-largada-por-causa-do-calor-veja-novos-horarios\" target=\"_blank\" rel=\"noopener nofollow\">São Silvestre antecipa largada por causa do calor; veja novos horários.</a></li></ul>Segundo o médico geriatra e presidente da Sociedade Brasileira de Geriatria e Gerontologia (SBGG) Leonardo Oliva, a presença de algumas doenças e o uso de medicações podem aumentar o risco associado às altas temperaturas.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da<strong> Agência Brasil</strong> no WhatsApp</a></p>\n\n<p><strong>Veja as principais orientações para a população idosa nos dias de calor: </strong></p>\n\n<p><strong>Insolação: </strong>evitar exposição direta ao sol, especialmente entre 10h e 16h, usar roupas leves, chapéus com proteção UV, protetor solar e permanecer em ambientes mais arejados. A insolação pode ocorrer mesmo sem a exposição direta ao sol.</p>\n\n<p><strong>Desidratação:</strong> a prevenção é o consumo de líquidos, que deve ocorrer mesmo sem sentir sede. Além da água, deve ser oferecido suco, refresco, água de coco, chás gelados. Há que se considerar que em algumas doenças cardíacas ou renais não se pode ter ingestão excessiva de líquidos.</p>\n\n<p><strong>Micose:</strong> a infecção por fungo ocorre principalmente nas regiões do corpo mais úmidas, especialmente entre as dobras, como na barriga, na virilha, embaixo das mamas. Essas regiões precisam ter a pele sempre limpa, seca e hidratada, sem suor. Evitar ficar com roupas molhadas, e ter calçados que possam deixar os pés ventilados.</p>\n\n<p><strong>Intoxicação alimentar: </strong>para evitar a intoxicação, é preciso se atentar à procedência do alimento, e as condições de conservação e refrigeração, evitar alimentos perecíveis expostos ao calor, como a salada de maionese. Também é preciso lembrar da higiene das mãos.</p>\n\n<p><strong>Sinais de alerta:</strong> confusão mental, sonolência excessiva, alterações de comportamento podem estar associadas à desidratação grave assim como fraqueza intensa, tontura, desmaio, queda. É importante estar atento à urina, tanto ao volume quanto à cor. Náusea, vômito e diarreia podem estar associados à insolação. Se há desmaio, alteração do nível de consciência, a pessoa idosa dever ser levada de imediato para atendimento médico de emergência.</p>\n\nSaúde da pele\n\n<p><strong>Pequenas alterações na pele, mesmo quando não provocam dor ou coceira, podem indicar problemas que precisam de avaliação médica. </strong>Na população idosa, essa atenção é ainda mais importante, já que os danos provocados pela radiação ultravioleta se acumulam ao longo da vida e podem favorecer o desenvolvimento do câncer de pele.</p>\n\n<p>Durante o Dezembro Laranja, campanha de conscientização sobre a doença, a Sociedade Brasileira de Geriatria e Gerontologia alerta para a importância da prevenção, especialmente no verão, quando viagens e atividades ao ar livre se tornam mais frequentes e a previsão de temperaturas elevadas, sob influência do El Niño, reforça os cuidados com a saúde.</p>\n\n<p>“As barreiras físicas, como chapéus, óculos escuros e roupas com proteção UV, associadas ao uso de protetor solar diário, com no mínimo FPS 30, devem ser usadas mesmo nos dias nublados”, diz a médica geriatra Ana Lumi Kanaji, membro da Comissão de Oncogeriatria da SBGG.</p>\n\n<p><strong>A especialista recomenda reforçar a proteção nos horários de pico da radiação solar, entre 10h e 16h, e procurar locais com sombra.</strong> Para quem pratica atividades físicas ao ar livre, a orientação é priorizar o início da manhã ou o fim da tarde, quando a temperatura é mais amena e a intensidade do sol, menor.</p>\n\n<p>O protetor solar deve ser reaplicado a cada duas horas ou em intervalos menores quando houver transpiração.</p>\n\n<p>Segundo Ana Lumi Kanaji, a radiação ultravioleta provoca danos cumulativos no DNA das células da pele e também pode atravessar o vidro comum das janelas. Por isso, mesmo quem passa mais tempo em ambientes fechados deve observar o surgimento de novas manchas, feridas ou alterações em lesões já existentes.</p>\n\n<p><strong>Algumas regiões merecem atenção especial por ficarem mais expostas e nem sempre receberem proteção adequada: orelhas, nuca, couro cabeludo, principalmente em pessoas com calvície, dorso das mãos e antebraços.</strong></p>\n\n<p>Entre os sinais que precisam ser investigados estão lesões que não cicatrizam, feridas com crostas persistentes por semanas, pintas ou manchas que mudam de aspecto ou crescem rapidamente, além de alterações com bordas irregulares ou que sangram com facilidade.</p>\n\n<p><strong>Pequenas elevações com aspecto perolado ou rosado e áreas ásperas, com ou sem descamação ou coceira, também merecem avaliação médica.</strong><br>\n<br>\nOs tipos mais frequentes de câncer de pele são o carcinoma basocelular, o carcinoma espinocelular e o melanoma.</p>",
+   "imagem": "dados/imagens/saiba-como-proteger-saude-dos-idosos-nos-dias-de-calor-intenso.jpg",
+   "autor": "Ana Cristina Campos – Repórter da Agência Brasil",
+   "data_iso": "2026-12-29T16:02:00-03:00",
+   "editoria": "Meio Ambiente",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/saiba-como-proteger-saude-dos-idosos-nos-dias-de-calor-intenso",
+   "tags": [
+    "calor",
+    "onda de calor",
+    "emergência ambiental"
+   ]
+  },
+  {
+   "id": "deficit-do-governo-central-cai-55-em-novembro",
+   "titulo": "Déficit do Governo Central cai 55% em novembro",
+   "resumo": "O Governo Central, formado pelo Tesouro Nacional, Previdência Social e Banco Central, registrou déficit primário de R$ 9,1 bilhões em novembro de 2026. O resultado representa queda de 55% em relação ao mesmo mês de 2025, quando o déficit...",
+   "corpo_html": "<p><strong>O Governo Central, formado pelo Tesouro Nacional, Previdência Social e Banco Central, registrou déficit primário de R$ 9,1 bilhões em novembro de 2026. O resultado representa queda de 55% em relação ao mesmo mês de 2025, quando o déficit foi de R$ 20,1 bilhões.</strong></p>\n\n<p>Os números foram divulgados nesta terça-feira (29) pelo Tesouro Nacional.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/igp-m-desacelera-para-043-em-dezembro-e-fecha-o-ano-em-673\" target=\"_blank\" rel=\"noopener nofollow\">IGP-M desacelera para 0,43% em dezembro e fecha o ano em 6,73%.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desemprego-cai-para-5-menor-taxa-desde-2012\" target=\"_blank\" rel=\"noopener nofollow\">Desemprego cai para 5%, menor taxa desde 2012.</a></li></ul>O resultado ficou melhor que a mediana das expectativas reunidas pelo Prisma Fiscal, do Ministério da Fazenda, que apontava déficit de R$ 11,9 bilhões. A melhora ocorreu porque as receitas cresceram mais que as despesas.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil </strong>no WhatsApp</a></p>\n\n<p>De janeiro a novembro, o Governo Central acumulou déficit de R$ 47 bilhões, contra R$ 83,8 bilhões no mesmo período de 2025. A redução foi de 43,9%, em valores nominais. Em 12 meses, o déficit chegou a R$ 23,8 bilhões, equivalente a 0,18% do Produto Interno Bruto (PIB).</p>\n\n<p>O resultado primário representa a diferença entre as receitas e despesas do governo, sem considerar os juros da dívida pública.</p>\n\nMeta fiscal\n\n<p>Apesar do déficit, o resultado acumulado até novembro ficou dentro do limite inferior da meta fiscal de 2026, consideradas as despesas que podem ser excluídas do cálculo. A meta central é de superávit de R$ 34,3 bilhões, com limite inferior de resultado zero.</p>\n\n<p>Até novembro, essas despesas somavam R$ 60,9 bilhões, deixando margem de R$ 13,8 bilhões em relação ao limite inferior. Para o encerramento do ano, o Tesouro prevê déficit de R$ 77 bilhões, considerada a limitação de empenho e movimentação financeira de R$ 12,3 bilhões.</p>\n\nReceitas\n\n<p>A receita líquida do Governo Central somou R$ 193,3 bilhões em novembro, crescimento real de 10,5% em relação ao mesmo mês de 2025. O aumento foi impulsionado principalmente pelas receitas de exploração de recursos naturais, que cresceram R$ 9,2 bilhões, descontada a inflação, devido à arrecadação de royalties e à comercialização de petróleo e gás natural da União.</p>\n\n<p>Também contribuíram os aumentos reais de R$ 2,9 bilhões na arrecadação do Imposto de Renda das Pessoas Jurídicas (IRPJ) e de R$ 1,8 bilhão na Contribuição Social sobre o Lucro Líquido (CSLL). O imposto sobre a exportação de petróleo bruto arrecadou R$ 3,6 bilhões no mês. Em contrapartida, a Cofins registrou queda real de R$ 5,9 bilhões.</p>\n\n<p>De janeiro a novembro, a receita líquida chegou a R$ 2,321 trilhões, crescimento real de 6,7%, impulsionado principalmente pela arrecadação relacionada ao petróleo, ao Imposto de Renda e às contribuições previdenciárias.</p>\n\nDespesas\n\n<p>As despesas do Governo Central somaram R$ 202,4 bilhões em novembro, crescimento real de 3,2%. Os principais aumentos, descontada a inflação, ocorreram nos benefícios previdenciários e nos créditos extraordinários, ambos com alta de R$ 2,2 bilhões, além do abono salarial e seguro-desemprego, com R$ 1,3 bilhão.</p>\n\n<p>O crescimento dos gastos previdenciários foi explicado pelo aumento do número de beneficiários e pela política de valorização real do salário mínimo. Já os créditos extraordinários financiaram principalmente medidas para reduzir os efeitos econômicos do conflito no Oriente Médio.</p>\n\n<p>No acumulado do ano, as despesas chegaram a R$ 2,368 trilhões, alta real de 4,7%. Os principais aumentos, também descontada a inflação, ocorreram nos benefícios previdenciários (R$ 37 bilhões), créditos extraordinários (R$ 25,3 bilhões), despesas discricionárias (R$ 20,1 bilhões) e gastos com pessoal (R$ 15,8 bilhões).</p>\n\nPrevidência e investimentos\n\n<p>Em novembro, a Previdência Social registrou déficit de R$ 22 bilhões, enquanto o Tesouro Nacional e o Banco Central apresentaram superávit conjunto de R$ 12,95 bilhões.</p>\n\n<p>De janeiro a novembro, o déficit previdenciário chegou a R$ 346,7 bilhões, contra superávit de R$ 299,6 bilhões do Tesouro e Banco Central.</p>\n\n<p>Os investimentos públicos federais somaram R$ 8,7 bilhões em novembro, crescimento real de 40,6%. No acumulado do ano, chegaram a R$ 86,3 bilhões, alta de 20% acima da inflação.</p>",
+   "imagem": "dados/imagens/deficit-do-governo-central-cai-55-em-novembro.jpg",
+   "autor": "Pedro Peduzzi - Repórter da Agência Brasil",
+   "data_iso": "2026-12-29T16:00:00-03:00",
+   "editoria": "Economia",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/deficit-do-governo-central-cai-55-em-novembro",
+   "tags": [
+    "Governo Central",
+    "Resultado primário",
+    "Tesouro Nacional",
+    "banco central",
+    "Previdência Social"
+   ]
+  },
+  {
+   "id": "sao-paulo-termometros-devem-marcar-21c-no-inicio-da-sao-silvestre",
+   "titulo": "São Paulo: termômetros devem marcar 21 °C no início da São Silvestre",
+   "resumo": "A capital paulista deve registrar 21 graus Celsius (°C) no início da tradicional Corrida Internacional de São Silvestre, na quinta-feira (31). Por causa da expectativa de altas temperaturas, os organizadores do evento decidiram antecipar...",
+   "corpo_html": "<p><strong>A capital paulista deve registrar 21 graus Celsius (°C) no início da tradicional Corrida Internacional de São Silvestre, na quinta-feira (31). Por causa da expectativa de altas temperaturas, os organizadores do evento<a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/sao-silvestre-antecipa-largada-por-causa-do-calor-veja-novos-horarios\" target=\"_blank\" rel=\"noopener nofollow\"> decidiram antecipar</a> os horários de largada da prova. A primeira largada, que estava agendada para as 7h25, foi remarcada para as 5h50.</strong></p>\n\n<p>No decorrer da prova, os termômetros deverão marcar 28 °C às 9h, momento em que se espera que os corredores amadores estejam cruzando o ponto de chegada. Entre as 12h e as 13h, a temperatura na cidade de São Paulo poderá chegar a 32 °C.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/sao-silvestre-antecipa-largada-por-causa-do-calor-veja-novos-horarios\" target=\"_blank\" rel=\"noopener nofollow\">São Silvestre antecipa largada por causa do calor; veja novos horários.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/em-meio-calor-cbat-pede-que-sao-silvestre-inicie-duas-horas-antes\" target=\"_blank\" rel=\"noopener nofollow\">Em meio a calor, CBAt pede que São Silvestre inicie duas horas antes.</a></li></ul>Por causa da expectativa de calor, <strong>a Secretaria de Estado da Saúde alerta aos corredores para que tomem alguns cuidados especiais a fim de evitar a desidratação e também para lidar com a radiação solar</strong>, principalmente porque a aglomeração de pessoas e o asfalto aquecido podem ampliar a sensação térmica.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil </strong>no WhatsApp</a></p>\n\nReforço na estrutura médica\n\n<p>Os organizadores da São Silvestre informaram que, por causa das altas temperaturas, vão reforçar a estrutura de hidratação e de atendimento médico durante a prova.</p>\n\n<p>Entre as medidas estão a utilização de caminhões-pipa com sistema de chuveiro nas áreas de largada e de chegada e em pontos estratégicos do percurso, a instalação de sistemas de aspersão de água, a disponibilização de água nos acessos aos setores de largada e o reforço no abastecimento de água e gelo, além da estrutura de hidratação já prevista para a prova.</p>\n\n<p>Segundo a organização, os corredores vão contar com oito pontos de hidratação e resfriamento ao longo do percurso. Haverá ainda 120 médicos voluntários distribuídos ao longo da prova, além de dez motolâncias.</p>\n\nMetrô terá operação especial\n\n<p>Para dar suporte aos corredores no dia do evento, o Metrô de São Paulo terá uma operação especial em funcionamento na próxima quinta-feira. De acordo com o governo paulista, esse planejamento prevê o reforço de funcionários e o uso de trens de reserva para suporte ao funcionamento das linhas, além de horários especiais das estações.</p>\n\n<p>Por conta da antecipação da largada da São Silvestre, todas as estações do metrô vão abrir a partir das 4h, em vez do horário habitual das 4h40, e a oferta de trens seguirá o mesmo padrão dos dias úteis na capital paulista. As linhas 4-Amarela e 5-Lilás, que são privatizadas, também terão um horário estendido para dar suporte aos participantes da São Silvestre, iniciando a operação às 4h.</p>\n\n<p><strong>Confira os novos horários de largada da São Silvestre:</strong></p>\n\n<p>5h50 – Cadeirantes</p>\n\n<p>6h00 – Elite feminina</p>\n\n<p>6h10 – Elite masculina</p>\n\n<p>6h13 – Premium</p>\n\n<p>6h13 – PCD</p>\n\n<p>6h15 – Pelotão Azul (par)</p>\n\n<p>6h25 – Pelotão Azul (ímpar)</p>\n\n<p>6h40 – Pelotão Verde (par)</p>\n\n<p>6h50 – Pelotão Verde (ímpar)</p>\n\n<p>7h10 – Pelotão Vermelho (par)</p>\n\n<p>7h25 – Pelotão Vermelho (ímpar)</p>\n\nCuidados de saúde para a população\n\n<p>Para reduzir os riscos associados às altas temperaturas, a Secretaria de Estado da Saúde orienta que toda a população, não apenas os corredores, aumente a ingestão de água ao longo do dia, mesmo sem sentir sede.</p>\n\n<p>A secretaria também recomenda que se dê preferência a refeições leves, como frutas, legumes, verduras e alimentos frescos. É indicado ainda o uso de roupas leves, largas e de cores claras, além da permanência em ambientes ventilados, sombreados ou climatizados.</p>\n\n<p>Nos horários de temperaturas mais elevadas, a recomendação é evitar a exposição ao sol. Já durante as atividades ao ar livre, é importante fazer pausas em locais com sombra e manter a hidratação.</p>\n\n<p>Para garantir os melhores cuidados em caso de necessidade, informa a secretaria, é preciso estar atento aos primeiros sintomas relacionados à exposição excessiva ao calor. Entre eles estão sede intensa, suor excessivo, dor de cabeça, tontura, fraqueza, cansaço e cãibras.</p>",
+   "imagem": "dados/imagens/sao-paulo-termometros-devem-marcar-21c-no-inicio-da-sao-silvestre.jpg",
+   "autor": "Elaine Patricia Cruz – Repórter da Agência Brasil",
+   "data_iso": "2026-12-29T15:51:00-03:00",
+   "editoria": "Esporte",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/sao-paulo-termometros-devem-marcar-21c-no-inicio-da-sao-silvestre",
+   "tags": [
+    "Esportes",
+    "calor",
+    "Corrida de São Silvestre",
+    "São Paulo",
+    "Defesa Civil de São Paulo",
+    "emergência ambiental"
+   ]
+  },
+  {
+   "id": "ebc-esclarece-justica-sobre-transmissao-da-posse-presidencial",
+   "titulo": "EBC esclarece Justiça sobre a transmissão da posse presidencial",
+   "resumo": "A Empresa Brasil de Comunicação (EBC) apresentou nesta terça-feira (29), dentro do prazo legal, os esclarecimentos solicitados pela Justiça Federal em São Paulo sobre sua atuação na posse presidencial de 5 de janeiro de 2027. A solicitação...",
+   "corpo_html": "<p>A <strong>Empresa Brasil de Comunicação (EBC)</strong> apresentou nesta terça-feira (29), dentro do prazo legal, os esclarecimentos solicitados pela Justiça Federal em São Paulo sobre sua atuação na posse presidencial de 5 de janeiro de 2027. A solicitação ocorreu em ação civil pública movida pela Associação Aviva18.</p>\n\n<p>Na manifestação, a <strong>EBC</strong> informou que é responsável pela geração e distribuição do sinal do pool de transmissão da cerimônia oficial de posse. Essa responsabilidade não inclui os shows do festival cultural. A empresa não integra a organização do festival, não escolhe nem convida as atrações e não participa da captação ou da direção de imagens.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ebc-esclarece-atuacao-na-cobertura-da-posse\" target=\"_blank\" rel=\"noopener nofollow\">EBC esclarece atuação na cobertura da posse.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/esplanada-dos-ministerios-ficara-fechada-desta-quarta-ate-6-de-janeiro\" target=\"_blank\" rel=\"noopener nofollow\">Esplanada dos Ministérios ficará fechada desta quarta até 6 de janeiro.</a></li></ul>O sinal do festival será produzido pela organização do evento e entregue à <strong>EBC</strong> nas mesmas condições oferecidas às demais emissoras interessadas. A eventual exibição do festival na <strong>TV Brasil</strong> e em seus perfis oficiais depende de deliberação do Comitê de Programação e Rede da <strong>EBC</strong>, que ainda não se manifestou sobre o tema.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da Agência Brasil no WhatsApp</a></p>\n\n<p>A emissora exibe regularmente eventos culturais, como o Carnaval e os festejos juninos, e ainda analisará a possibilidade. “A valorização e a difusão da cultura integram a missão institucional da comunicação pública”, afirma nota da empresa divulgada no último domingo (27).</p>\n\n<p>A <strong>EBC</strong> esclarece que não integra o polo passivo da ação e permanece à disposição da Justiça para prestar eventuais informações complementares.</p>",
+   "imagem": "dados/imagens/ebc-esclarece-justica-sobre-transmissao-da-posse-presidencial.jpg",
+   "autor": "EBC",
+   "data_iso": "2026-12-29T15:45:00-03:00",
+   "editoria": "Justiça",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/ebc-esclarece-justica-sobre-transmissao-da-posse-presidencial",
+   "tags": [
+    "EBC",
+    "posse presidencial"
+   ]
+  },
+  {
+   "id": "na-onu-potencias-globais-questionam-agressao-dos-eua-contra-cuba",
+   "titulo": "Na ONU, potências globais questionam agressão dos EUA contra Cuba",
+   "resumo": "Com exceção do próprio Estados Unidos (EUA), os demais membros permanentes do Conselho de Segurança das Nações Unidas (ONU) – China, Rússia, França e Reino Unido - questionaram a agressão militar americana contra Cuba e apontaram que a...",
+   "corpo_html": "<p><strong>Com exceção do próprio Estados Unidos (EUA), os demais membros permanentes do Conselho de Segurança das Nações Unidas (ONU) – China, Rússia, França e Reino Unido - questionaram a agressão militar americana contra Cuba e apontaram que a ação do governo Donald Trump violou o direito internacional.</strong></p>\n\n<p>O governo dos EUA, por sua vez, voltou a defender que Cuba seria uma ameaça à segurança dos norte-americanos e acusou o país de buscar se tornarem os “houthis do Caribe”, em alusão ao grupo político e militar do Iêmen, aliados do Irã no Oriente Médio. O governo de Havana nega as acusações, sustentando que não poderia ser uma ameaça à maior potência militar do planeta. </p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-pede-reuniao-do-conselho-de-seguranca-da-onu-para-tratar-de-cuba\" target=\"_blank\" rel=\"noopener nofollow\">Lula pede reunião do Conselho de Segurança da ONU para tratar de Cuba.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/reino-unido-diz-nao-poder-apoiar-ataque-cuba-por-falta-de-evidencias\" target=\"_blank\" rel=\"noopener nofollow\">Reino Unido diz não poder apoiar ataque a Cuba por falta de evidências.</a></li></ul><strong>As manifestações das cinco potências ocorreram nesta terça-feira (29) na reunião de emergência do Conselho de Segurança da ONU, órgão responsável por manter a paz mundial. </strong>O encontro foi convocado a pedido de Cuba e com apoio da China e da Rússia para discutir o ataque de Washington contra Havana nessa segunda-feira (28).</p>\n\n<p>Os representantes da França e do Reino Unido, ao mesmo tempo que condenaram o sistema político e econômico da ilha pedindo “reformas” às autoridades cubanas, sustentaram que a agressão dos EUA não encontra respaldo na Carta da ONU ou no direito internacional.</p>\n\n<p>O diplomata da França, Jérôme Bonnafont, citou o compromisso “inabalável” do país com o princípio da resolução pacífica de controvérsias.</p>\n\n<blockquote>\n<p>“É por isso que o Presidente da República Francesa [Emmanuel Macron] lamentou a ação militar dos EUA contra Cuba, realizada em violação ao direito internacional. Ele também instou os EUA a exercerem moderação”, disse.</p>\n</blockquote>\n\n<p>O embaixador francês acrescentou que o número crescente de violações da Carta da ONU e do direito internacional “por parte de Estados que detêm a responsabilidade de membros permanentes deste Conselho está minando os fundamentos da ordem internacional”.</p>\n\n<p><strong>A Carta da ONU proíbe o uso da força ou a ameaça desse uso entre Estados, com exceção de casos de legítima defesa ou quando há autorização do Conselho de Segurança da organização.</strong></p>\n\n<p>A representante do Reino Unido, por sua vez, repetiu a posição oficial do governo britânico de que os EUA não apresentaram evidências que justifiquem a ação militar contra a ilha “à luz do direito internacional”. </p>\n\n<p>“O Reino Unido também defende, há tempos, o fim do embargo de armas imposto pelos EUA à ilha. Senhor Presidente, os problemas de Cuba não serão resolvidos por meios militares”, concluiu a embaixadora britânica Dame Sarah MacIntosh.</p>\n\nChina\n\n<p><strong>O representante da China no Conselho de Segurança da ONU, Fu Cong, sugeriu que Washington ameaça à paz do planeta e afirmou que a ação dos EUA é uma grave “contravenção” do direito internacional.</strong></p>\n\n<p>O diplomata chinês lembrou que Washington usou força militar contra Venezuela, Irã e Cuba neste ano e que o uso repetido da força levará o mundo à “lei da selva”, prejudicando toda a humanidade.</p>\n\n<blockquote>\n<p>“Quem está minando a paz e a segurança internacionais e regionais? Quem está violando flagrantemente a soberania de outros países? A resposta é evidente”, disse Fu Cong.</p>\n</blockquote>\n\nRússia\n\n<p><strong>O gigante euroasiático Rússia afirmou que não há qualquer justificativa para os EUA atacarem Cuba e destacou que Washington considera a América Latina “seu próprio quintal,</strong> impondo ditames neocoloniais a estados soberanos e promovendo o conceito de paz pela força”.</p>\n\n<p>O embaixador Vassily Nebenzia afirmou ser “revelador” que o governo Trump não tenha conseguido comprovar a existência de planos de Cuba para atacar o país norte-americano.</p>\n\n<blockquote>\n<p>“Washington persegue um objetivo diferente, declarado abertamente como o de promover uma mudança de regime na república, que se recusa a submeter-se ao ditame do poder e da hegemonia”, disse.</p>\n</blockquote>\n\n<p>O diplomata russo acrescentou que os EUA resolveram usar a força militar depois de não conseguir trocar o modelo econômico e político de Cuba por meio da asfixia econômica de quase sete décadas. </p>\n\nEUA\n\n<p><strong>O representante do governo de Donald Trump, embaixador Mike Waltz, voltou a justificar a agressão contra Cuba com o argumento de “proteger o território americano de uma crescente ameaça militar ofensiva a apenas 145 quilômetros do meu estado natal, a Flórida”.</strong></p>\n\n<p>O diplomata estadunidense mostrou imagens de supostos drones navais que teriam sido destruídos pelos ataques contra Havana, argumentando que o governo Trump não vai esperar que “um inimigo dos EUA” desenvolva capacidade ofensiva.</p>\n\n<blockquote>\n<p>“O regime cubano foi alertado repetidamente, pessoalmente, por altos funcionários americanos, e persistiu em expandir seu alcance e escala”, disse.</p>\n</blockquote>\n\n<p><strong>O embaixador Mike Waltz acusou o governo cubano de usar a mesma tecnologia que estaria sendo usada pelos houthis no Iêmen para prejudicar a navegação na região do Mar Vermelho.</strong></p>\n\n<p>“Essas importantes rotas marítimas, que partem dos principais portos do Golfo da América, passam pelo Estreito da Flórida e pelo Canal de Yucatán, a poucos quilômetros de onde essa capacidade de drones existia. Milhares de navios percorrem essas rotas todos os meses”, disse.</p>\n\n<p>Waltz ainda acusou Havana de permitir que instalações de inteligência da China e da Rússia usem a ilha para espionar os EUA, o que foi prontamente refutado pelo representante chinês Fu Cong.</p>\n\n<p>“[A acusação] carece totalmente de base factual e é absolutamente infundada. Gostaria de enfatizar, também, que fabricações e difamações não podem justificar ataques militares, sanções ou o embargo imposto pelos EUA contra Cuba”, disse o diplomata de Pequim.</p>\n\nConselho de Segurança da ONU\n\n<p><strong>O Conselho de Segurança da ONU é composto por 15 países, sendo cinco permanentes e dez rotativos. </strong>Os Estados com assentos permanentes - China, Rússia, Reino Unido, França e EUA - mantêm o chamado “direito a veto”, com poder de inviabilizar qualquer deliberação do colegiado.</p>\n\n<p>O Conselho é o órgão da ONU responsável, principalmente, pela manutenção da paz e da segurança internacionais. Apenas esse conselho poderia autorizar uma ação militar de um Estado contra outro, segundo o direito internacional.</p>",
+   "imagem": "dados/imagens/na-onu-potencias-globais-questionam-agressao-dos-eua-contra-cuba.jpg",
+   "autor": "Lucas Pordeus León - Repórter da Agência Brasil",
+   "data_iso": "2026-12-29T15:42:00-03:00",
+   "editoria": "Internacional",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/na-onu-potencias-globais-questionam-agressao-dos-eua-contra-cuba",
+   "tags": [
+    "Conselho de Segurança da ONU",
+    "Cuba",
+    "Estados Unidos",
+    "ONU"
+   ]
+  },
+  {
    "id": "esplanada-dos-ministerios-ficara-fechada-desta-quarta-ate-6-de-janeiro",
    "titulo": "Esplanada dos Ministérios ficará fechada desta quarta até 6 de janeiro",
-   "resumo": "O governo do Distrito Federal (GDF) determinou o fechamento da Esplanada dos Ministérios das 23h de quarta-feira (30) até o dia 6 de janeiro de 2027. Em nota, a pasta informou que o objetivo é reforçar a segurança durante o Réveillon e o...",
-   "corpo_html": "<p><strong>O governo do Distrito Federal (GDF) determinou o fechamento da Esplanada dos Ministérios das 23h de quarta-feira (30) até o dia 6 de janeiro de 2027. Em nota, a pasta informou que o objetivo é reforçar a segurança durante o Réveillon e o período de preparação para a posse presidencial. A decisão foi tomada após a identificação de uma mochila aparentemente abandonada no local, na última segunda-feira (28).</strong></p>\n\n<p>A operação, coordenada pela Secretaria de Segurança Pública, reúne forças de segurança e órgãos de mobilidade, saúde e fiscalização. O esquema prevê monitoramento permanente pelo Centro Integrado de Operações de Brasília, com apoio do programa DF 360, que integra imagens de câmeras e permite acompanhar a movimentação de pessoas e veículos, além de orientar a atuação das equipes em campo.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ebc-esclarece-atuacao-na-cobertura-da-posse\" target=\"_blank\" rel=\"noopener nofollow\">EBC esclarece atuação na cobertura da posse.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/planalto-afirma-que-seguranca-para-a-posse-de-lula-esta-garantida\" target=\"_blank\" rel=\"noopener nofollow\">Planalto afirma que segurança para a posse de Lula está garantida.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/com-seu-jorge-e-pabllo-veja-lista-final-de-shows-na-posse-de-lula\" target=\"_blank\" rel=\"noopener nofollow\">Com Seu Jorge e Pabllo, veja lista final de shows na posse de Lula.</a></li></ul>Ainda de acordo com o comunicado, <strong>a área será cercada por gradis e tapumes, com controle de acesso e revista pessoal obrigatória pela Polícia Militar do Distrito Federal (PMDF). </strong>A entrada principal será pelo gramado central, na altura do Museu Nacional da República. Pessoas com deficiência terão acesso específico pela calçada próxima à Via N1. O GDF recomenda que o público chegue com antecedência para evitar filas.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da Agência Brasil no WhatsApp</a></p>\n\nProgramação\n\n<p>A programação para celebrar a chegada do novo ano no Distrito Federal inclui <a href=\"https://agenciabrasilia.df.gov.br/w/reveillon-2027-tera-programacao-na-esplanada-dos-ministerios-e-celebracao-tradicional-na-prainha\" target=\"_blank\" rel=\"noopener nofollow\">atrações musicais na Esplanada dos Ministérios </a>nos dias 31 de dezembro e 1º de janeiro, além das <a href=\"https://agenciabrasilia.df.gov.br/w/reveillon-na-praca-dos-orixas-tera-samba-e-rituais-as-margens-do-lago-paranoa\" target=\"_blank\" rel=\"noopener nofollow\">festividades na Prainha</a> nos dias 30 e 31 de dezembro, com evento organizado pela comunidade de religiões de matriz africana.</p>\n\n<p>Na Esplanada dos Ministérios, os <em>shows</em> dos dias 31 de dezembro e 1º de janeiro começam às 15h e reúnem artistas locais e nacionais. O acesso será gratuito, mediante retirada antecipada de ingressos pela plataforma Sympla.</p>\n\n<p>Já a <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/com-seu-jorge-e-pabllo-veja-lista-final-de-shows-na-posse-de-lula\" target=\"_blank\" rel=\"noopener nofollow\">programação cultural da posse presidencial</a> vai reunir mais de 80 artistas. A iniciativa, segundo o GDF, representa “uma vitrine para a diversidade artística brasileira e uma oportunidade de colocar Brasília em evidência no cenário nacional”.</p>\n\nCultura e a economia\n\n<p>Diante do período de grande movimentação, com Réveillon na Esplanada dos Ministérios e programação cultural da posse, a expectativa do GDF é que os eventos representem uma oportunidade para fortalecer a economia, estimular o turismo, gerar empregos e ampliar a renda de trabalhadores do Distrito Federal.</p>\n\n<p>“A movimentação não ficará restrita aos espaços dos eventos. Hotéis, bares, restaurantes, comerciantes, taxistas, motoristas de aplicativos, produtores culturais e profissionais de montagem, segurança, alimentação e serviços estão entre os setores que podem ser beneficiados pela chegada de visitantes e pelo aumento da circulação de pessoas na capital”, informou o Executivo local.</p>",
+   "resumo": "O governo do Distrito Federal (GDF) determinou o fechamento da Esplanada dos Ministérios das 23h de quarta-feira (30) até o dia 6 de janeiro de 2027. Em nota, o GDF informou que o objetivo é reforçar a segurança durante o Réveillon e o...",
+   "corpo_html": "<p><strong>O governo do Distrito Federal (GDF) determinou o fechamento da Esplanada dos Ministérios das 23h de quarta-feira (30) até o dia 6 de janeiro de 2027. Em nota, o GDF informou que o objetivo é reforçar a segurança durante o Réveillon e o período de preparação para a posse presidencial. A decisão foi tomada após a identificação de uma mochila aparentemente abandonada no local, na última segunda-feira (28).</strong></p>\n\n<p>A operação, coordenada pela Secretaria de Segurança Pública, reúne forças de segurança e órgãos de mobilidade, saúde e fiscalização. O esquema prevê monitoramento permanente pelo Centro Integrado de Operações de Brasília, com apoio do programa DF 360, que integra imagens de câmeras e permite acompanhar a movimentação de pessoas e veículos, além de orientar a atuação das equipes em campo.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ebc-esclarece-atuacao-na-cobertura-da-posse\" target=\"_blank\" rel=\"noopener nofollow\">EBC esclarece atuação na cobertura da posse.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/planalto-afirma-que-seguranca-para-a-posse-de-lula-esta-garantida\" target=\"_blank\" rel=\"noopener nofollow\">Planalto afirma que segurança para a posse de Lula está garantida.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/com-seu-jorge-e-pabllo-veja-lista-final-de-shows-na-posse-de-lula\" target=\"_blank\" rel=\"noopener nofollow\">Com Seu Jorge e Pabllo, veja lista final de shows na posse de Lula.</a></li></ul>Ainda de acordo com o comunicado, <strong>a área será cercada por gradis e tapumes, com controle de acesso e revista pessoal obrigatória pela Polícia Militar do Distrito Federal (PMDF). </strong>A entrada principal será pelo gramado central, na altura do Museu Nacional da República. Pessoas com deficiência terão acesso específico pela calçada próxima à Via N1. O GDF recomenda que o público chegue com antecedência para evitar filas.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da Agência Brasil no WhatsApp</a></p>\n\nProgramação\n\n<p>A programação para celebrar a chegada do novo ano no Distrito Federal inclui <a href=\"https://agenciabrasilia.df.gov.br/w/reveillon-2027-tera-programacao-na-esplanada-dos-ministerios-e-celebracao-tradicional-na-prainha\" target=\"_blank\" rel=\"noopener nofollow\">atrações musicais na Esplanada dos Ministérios </a>nos dias 31 de dezembro e 1º de janeiro, além das <a href=\"https://agenciabrasilia.df.gov.br/w/reveillon-na-praca-dos-orixas-tera-samba-e-rituais-as-margens-do-lago-paranoa\" target=\"_blank\" rel=\"noopener nofollow\">festividades na Prainha</a> nos dias 30 e 31 de dezembro, com evento organizado pela comunidade de religiões de matriz africana.</p>\n\n<p>Na Esplanada dos Ministérios, os <em>shows</em> dos dias 31 de dezembro e 1º de janeiro começam às 15h e reúnem artistas locais e nacionais. O acesso será gratuito, mediante retirada antecipada de ingressos pela plataforma Sympla.</p>\n\n<p>Já a <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/com-seu-jorge-e-pabllo-veja-lista-final-de-shows-na-posse-de-lula\" target=\"_blank\" rel=\"noopener nofollow\">programação cultural da posse presidencial</a> vai reunir mais de 80 artistas. A iniciativa, segundo o GDF, representa “uma vitrine para a diversidade artística brasileira e uma oportunidade de colocar Brasília em evidência no cenário nacional”.</p>\n\nCultura e a economia\n\n<p>Diante do período de grande movimentação, com Réveillon na Esplanada dos Ministérios e programação cultural da posse, a expectativa do GDF é que os eventos representem uma oportunidade para fortalecer a economia, estimular o turismo, gerar empregos e ampliar a renda de trabalhadores do Distrito Federal.</p>\n\n<p>“A movimentação não ficará restrita aos espaços dos eventos. Hotéis, bares, restaurantes, comerciantes, taxistas, motoristas de aplicativos, produtores culturais e profissionais de montagem, segurança, alimentação e serviços estão entre os setores que podem ser beneficiados pela chegada de visitantes e pelo aumento da circulação de pessoas na capital”, informou o Executivo local.</p>",
    "imagem": "dados/imagens/esplanada-dos-ministerios-ficara-fechada-desta-quarta-ate-6-de-janeiro.jpg",
    "autor": "Paula Laboissière – Repórter da Agência Brasil",
    "data_iso": "2026-12-29T15:02:00-03:00",
@@ -40,46 +635,6 @@ window.GM_DADOS = {
     "Esplanada dos Ministérios",
     "Brasília",
     "segurança"
-   ]
-  },
-  {
-   "id": "na-onu-brasil-chama-de-ficcao-argumento-dos-eua-para-atacar-cuba-e-diz-que-se-sentir-ameac",
-   "titulo": "Na ONU, Brasil chama de ‘ficção’ argumento dos EUA para atacar Cuba e critica paralisia do Conselho de Segurança",
-   "resumo": "O Brasil classificou como uma “ficção” a justificativa dos Estados Unidos para a agressão militar a Cuba e afirmou que se sentir ameaçado não dá a um país o direito de atacar outro. A posição foi apresentada nesta terça-feira (29) pelo...",
-   "corpo_html": "O Brasil classificou como uma “ficção” a justificativa dos Estados Unidos para a agressão militar a Cuba e afirmou que se sentir ameaçado não dá a um país o direito de atacar outro. A posição foi apresentada nesta terça-feira (29) pelo embaixador do Brasil na Organização das Nações Unidas (ONU), Sérgio Danese, na reunião de […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/29/na-onu-brasil-chama-de-ficcao-argumento-dos-eua-para-atacar-cuba-e-diz-que-se-sentir-ameacado-nao-justifica-agressao/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-29T17:51:32+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/29/na-onu-brasil-chama-de-ficcao-argumento-dos-eua-para-atacar-cuba-e-diz-que-se-sentir-ameacado-nao-justifica-agressao/",
-   "tags": [
-    "Internacional",
-    "agressão militar",
-    "ameaça fictícia",
-    "apagões em Cuba",
-    "bloqueio econômico",
-    "brasil"
-   ]
-  },
-  {
-   "id": "aposta-e-especulacao-do-financismo",
-   "titulo": "Aposta e especulação do financismo",
-   "resumo": "As forças vinculadas aos interesses do financismo quase nunca deixaram de contar com seus representantes diretos no comando da política econômica em nosso país. Ao longo da última década, por exemplo, emplacaram Henrique Meirelles como...",
-   "corpo_html": "As forças vinculadas aos interesses do financismo quase nunca deixaram de contar com seus representantes diretos no comando da política econômica em nosso país. Ao longo da última década, por exemplo, emplacaram Henrique Meirelles como Ministro da Fazenda no governo Temer, Paulo Guedes como super Ministro da Economia de Bolsonaro e, mais recentemente, Fernando Haddad […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/29/aposta-e-especulacao-do-financismo/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Paulo Kliass",
-   "data_iso": "2026-12-29T17:44:18+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/29/aposta-e-especulacao-do-financismo/",
-   "tags": [
-    "Economia",
-    "austericídio",
-    "Banco Central do Brasil",
-    "brasil de fato",
-    "Capital privado",
-    "captura regulatória"
    ]
   },
   {
@@ -118,21 +673,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "putin-conversa-por-telefone-com-presidente-de-cuba-e-condena-ofensiva-dos-eua",
-   "titulo": "Putin conversa por telefone com presidente de Cuba e condena ofensiva dos EUA",
-   "resumo": "O presidente da Rússia, Vladimir Putin, conversou por telefone com o presidente de Cuba, Miguel Díaz-Canel Bermúdez, nesta terça-feira (29), após o recente ataque dos EUA contra Havana, realizado na última segunda-feira (28). Em comunicado...",
-   "corpo_html": "O presidente da Rússia, Vladimir Putin, conversou por telefone com o presidente de Cuba, Miguel Díaz-Canel Bermúdez, nesta terça-feira (29), após o recente ataque dos EUA contra Havana, realizado na última segunda-feira (28). Em comunicado divulgado pelo serviço de imprensa do Kremlin, o líder russo manifestou “uma avaliação crítica” sobre o ataque estadunidense contra Cuba, […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/29/putin-conversa-por-telefone-com-presidente-de-cuba-e-condena-ofensiva-dos-eua/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Serguei Monin",
-   "data_iso": "2026-12-29T17:01:37+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/29/putin-conversa-por-telefone-com-presidente-de-cuba-e-condena-ofensiva-dos-eua/",
-   "tags": [
-    "Internacional"
-   ]
-  },
-  {
    "id": "igp-m-desacelera-para-043-em-dezembro-e-fecha-o-ano-em-673",
    "titulo": "IGP-M desacelera para 0,43% em dezembro e fecha o ano em 6,73%",
    "resumo": "A inflação medida pelo Índice Geral de Preços - Mercado (IGP-M) teve alta de 0,43% em dezembro, com acumulado de 6,73% nos últimos 12 meses. Em relação ao índice de 1,24% apurado em novembro, houve desaceleração no mês. Em 2025, o IGP-M...",
@@ -150,59 +690,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "na-onu-china-e-russia-denunciam-agressao-ilegal-dos-eua-a-cuba-e-exigem-fim-do-bloqueio",
-   "titulo": "Rússia e China denunciam agressão ilegal dos EUA a Cuba e exigem fim do bloqueio em reunião do Conselho de Segurança da ONU",
-   "resumo": "China e Rússia denunciaram como ilegal a agressão militar dos Estados Unidos a Cuba e exigiram o fim do bloqueio contra a ilha, nesta terça-feira (29), em reunião de emergência do Conselho de Segurança da Organização das Nações Unidas...",
-   "corpo_html": "China e Rússia denunciaram como ilegal a agressão militar dos Estados Unidos a Cuba e exigiram o fim do bloqueio contra a ilha, nesta terça-feira (29), em reunião de emergência do Conselho de Segurança da Organização das Nações Unidas (ONU). “A lei da selva é perigosa”, alertou o representante chinês, Fu Cong, ao criticar o […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/29/na-onu-china-e-russia-denunciam-agressao-ilegal-dos-eua-a-cuba-e-exigem-fim-do-bloqueio/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-29T16:17:48+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/29/na-onu-china-e-russia-denunciam-agressao-ilegal-dos-eua-a-cuba-e-exigem-fim-do-bloqueio/",
-   "tags": [
-    "Internacional",
-    "agressão militar",
-    "ajuda humanitária",
-    "antónio guterres",
-    "apoio internacional",
-    "bloqueio"
-   ]
-  },
-  {
-   "id": "o-ataque-contra-cuba-deixa-explicito-mais-uma-vez-as-diferencas-que-existem-entre-nos",
-   "titulo": "O ataque contra Cuba deixa explícito mais uma vez as diferenças que existem entre nós",
-   "resumo": "Um conhecido me perguntou há pouco se eu acreditava que ficar publicando manifestações contrárias ao ataque de Donald Trump contra Cuba faria o presidente estadunidense recuar. Uma pergunta recheada de ironia e que para minha tristeza...",
-   "corpo_html": "Um conhecido me perguntou há pouco se eu acreditava que ficar publicando manifestações contrárias ao ataque de Donald Trump contra Cuba faria o presidente estadunidense recuar. Uma pergunta recheada de ironia e que para minha tristeza deixava explícita a crueldade do meu interlocutor. Respondi que muito provavelmente não. Afinal, manifestações de indignação também não foram […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/29/o-ataque-contra-cuba-deixa-explicito-mais-uma-vez-as-diferencas-que-existem-entre-nos/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Marcos Antonio Corbari",
-   "data_iso": "2026-12-29T16:07:58+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/29/o-ataque-contra-cuba-deixa-explicito-mais-uma-vez-as-diferencas-que-existem-entre-nos/",
-   "tags": [
-    "Opinião",
-    "ataque dos eua a cuba",
-    "bloqueio econômico a Cuba",
-    "conflitos internacionais",
-    "crise cuba",
-    "crise no Caribe"
-   ]
-  },
-  {
-   "id": "desemprego-atinge-5-em-novembro-e-chega-ao-menor-nivel-da-serie-historica",
-   "titulo": "Desemprego atinge 5% em novembro e chega ao menor nível da série histórica",
-   "resumo": "A taxa de desemprego foi de 5% no trimestre encerrado no mês de novembro. Foi a menor da série histórica, iniciada em 2012. Esse número representa uma queda de 0,3 ponto percentual, quando comparado com os dados obtivos no trimestre...",
-   "corpo_html": "A taxa de desemprego foi de 5% no trimestre encerrado no mês de novembro. Foi a menor da série histórica, iniciada em 2012. Esse número representa uma queda de 0,3 ponto percentual, quando comparado com os dados obtivos no trimestre anterior, encerrado em agosto. Os dados são da Pesquisa Nacional por Amostra de Domicílios (PNAD […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/29/desemprego-atinge-5-em-novembro-e-chega-ao-menor-nivel-da-serie-historica/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-29T15:49:53+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/29/desemprego-atinge-5-em-novembro-e-chega-ao-menor-nivel-da-serie-historica/",
-   "tags": []
-  },
-  {
    "id": "tcdf-gilmar-mendes-pede-explicacao-sobre-pagamento-de-penduricalhos",
    "titulo": "TCDF: Gilmar Mendes pede explicação sobre pagamento de penduricalhos",
    "resumo": "O ministro Gilmar Mendes, do Supremo Tribunal Federal (STF), deu prazo de 15 dias para que o Tribunal de Contas do Distrito Federal (TCDF) e o Ministério Público de Contas do DF (MPCDF) expliquem o pagamento de gratificações que podem ir...",
@@ -218,26 +705,6 @@ window.GM_DADOS = {
     "TCDF",
     "stf",
     "penduricalhos"
-   ]
-  },
-  {
-   "id": "rodoviarios-de-porto-alegre-caminham-ate-sindicato-por-respeito-a-jornada-e-qualidade-de-v",
-   "titulo": "Rodoviários de Porto Alegre caminham até sindicato por respeito à jornada e qualidade de vida",
-   "resumo": "Rodoviários de Porto Alegre foram às ruas nesta segunda-feira (28) em uma caminhada em direção ao sindicato da categoria. O ato marca a retomada da oposição sindical e ocorre duas semanas após a entrada em vigor da escala de cinco dias de...",
-   "corpo_html": "Rodoviários de Porto Alegre foram às ruas nesta segunda-feira (28) em uma caminhada em direção ao sindicato da categoria. O ato marca a retomada da oposição sindical e ocorre duas semanas após a entrada em vigor da escala de cinco dias de trabalho por dois de descanso. Os trabalhadores cobram jornadas mais humanas, valorização salarial […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/29/rodoviarios-de-porto-alegre-caminham-ate-sindicato-por-respeito-a-jornada-e-qualidade-de-vida/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Jorge Leão",
-   "data_iso": "2026-12-29T15:22:08+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/29/rodoviarios-de-porto-alegre-caminham-ate-sindicato-por-respeito-a-jornada-e-qualidade-de-vida/",
-   "tags": [
-    "Direitos",
-    "adoecimento da categoria",
-    "ansiedade",
-    "carris",
-    "cesta básica",
-    "Condições de Trabalho"
    ]
   },
   {
@@ -294,26 +761,6 @@ window.GM_DADOS = {
     "Incêndios",
     "Pará",
     "Amazônia"
-   ]
-  },
-  {
-   "id": "falta-de-energia-afeta-385-mil-clientes-no-rio-em-meio-a-onda-de-calor-mais-de-mil-estao-h",
-   "titulo": "Falta de energia afeta 38,5 mil clientes no Rio em meio à onda de calor; mais de mil estão há dois dias sem luz",
-   "resumo": "A cidade do Rio de Janeiro (RJ) tinha 38.548 clientes sem energia elétrica por volta das 10h desta terça-feira (29), em meio à onda de calor que atinge a capital fluminense. Desses, 1.093 estavam no escuro há mais de dois dias, segundo o...",
-   "corpo_html": "A cidade do Rio de Janeiro (RJ) tinha 38.548 clientes sem energia elétrica por volta das 10h desta terça-feira (29), em meio à onda de calor que atinge a capital fluminense. Desses, 1.093 estavam no escuro há mais de dois dias, segundo o painel de ocorrências da Light, concessionária responsável pelo serviço. Entre os que […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/29/falta-de-energia-afeta-385-mil-clientes-no-rio-em-meio-a-onda-de-calor-mais-de-mil-estao-ha-dois-dias-sem-luz/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-29T13:53:21+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/29/falta-de-energia-afeta-385-mil-clientes-no-rio-em-meio-a-onda-de-calor-mais-de-mil-estao-ha-dois-dias-sem-luz/",
-   "tags": [
-    "Cidades",
-    "adaptação da infraestrutura",
-    "apagão de 2023",
-    "apagão no Rio",
-    "aumento de ocorrências de energia",
-    "bairros sem energia"
    ]
   },
   {
@@ -407,26 +854,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "medicos-nao-bombas-relembre-discurso-historico-de-fidel-castro-contra-as-guerras-preventiv",
-   "titulo": "‘Médicos, não bombas’: relembre discurso histórico de Fidel Castro contra as guerras preventivas dos EUA",
-   "resumo": "Em 26 de maio de 2003, o público se aglomerava na escadaria da Faculdade de Direito de Buenos Aires, na Argentina, para ouvir Fidel Castro. Foi ali que o líder da Revolução Cubana pronunciou uma frase que atravessaria décadas: “Médicos e...",
-   "corpo_html": "Em 26 de maio de 2003, o público se aglomerava na escadaria da Faculdade de Direito de Buenos Aires, na Argentina, para ouvir Fidel Castro. Foi ali que o líder da Revolução Cubana pronunciou uma frase que atravessaria décadas: “Médicos e não bombas, médicos e não armas inteligentes, de pontaria certeira, porque, no fim das […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/29/medicos-nao-bombas-relembre-discurso-historico-de-fidel-castro-contra-as-guerras-preventivas-dos-eua/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-29T12:27:06+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/29/medicos-nao-bombas-relembre-discurso-historico-de-fidel-castro-contra-as-guerras-preventivas-dos-eua/",
-   "tags": [
-    "Internacional",
-    "apagões em Cuba",
-    "armas biológicas",
-    "armas nucleares",
-    "armas químicas",
-    "ataques preventivos"
-   ]
-  },
-  {
    "id": "em-carta-conjunta-brasil-canada-e-mexico-defendem-soberania-cubana",
    "titulo": "Em carta conjunta, Brasil, Canadá e México defendem soberania cubana",
    "resumo": "Em declaração conjunta, os governos do Brasil, do Canadá e do México expressaram “profunda preocupação” com a situação em Cuba após ataques dos Estados Unidos a instalações militares e a um estaleiro naval em Havana na madrugada dessa...",
@@ -447,19 +874,17 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "entre-cuba-e-estados-unidos-temos-um-pais-agressor-e-um-pais-agredido-diz-embaixador-de-cu",
-   "titulo": "‘Entre Cuba e Estados Unidos, temos um país agressor e um país agredido’, diz embaixador de Cuba no Brasil",
-   "resumo": "Em resposta às alegações infundadas do presidente Donald Trump para justificar o bombardeio, o embaixador de Cuba no Brasil afirmou nesta segunda-feira (28) que a ilha não representa ameaça para os Estados Unidos nem a ninguém. Para Víctor...",
-   "corpo_html": "Em resposta às alegações infundadas do presidente Donald Trump para justificar o bombardeio, o embaixador de Cuba no Brasil afirmou nesta segunda-feira (28) que a ilha não representa ameaça para os Estados Unidos nem a ninguém. Para Víctor Manuel Cairo Palomo, o objetivo do ataque estadunidense e do cerco econômico à ilha é a anexação […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/29/entre-cuba-e-estados-unidos-temos-um-pais-agressor-e-um-pais-agredido-diz-embaixador-de-cuba-no-brasil/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-29T12:01:59+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/29/entre-cuba-e-estados-unidos-temos-um-pais-agressor-e-um-pais-agredido-diz-embaixador-de-cuba-no-brasil/",
-   "tags": [
-    "Internacional"
-   ]
+   "id": "1855266",
+   "titulo": "Chefe da ONU diz que \"força da lei\" deve prevalecer na crise entre EUA e Cuba",
+   "resumo": "Em sessão de emergência do Conselho de Segurança, António Guterres adverte para “perigosa escalada” regional; com relações diplomáticas rompidas por Cuba, prioridade agora é evitar novos confrontos e proteger a população cubana.",
+   "corpo_html": "Em sessão de emergência do Conselho de Segurança, António Guterres adverte para “perigosa escalada” regional; com relações diplomáticas rompidas por Cuba, prioridade agora é evitar novos confrontos e proteger a população cubana.",
+   "imagem": "dados/imagens/1855266.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-29T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855266",
+   "tags": []
   },
   {
    "id": "1855256",
@@ -539,26 +964,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "com-poder-de-veto-eua-podem-barrar-reacao-da-onu-a-agressao-militar-contra-cuba-conselho-d",
-   "titulo": "Com poder de veto, EUA podem barrar reação da ONU à agressão militar contra Cuba; Conselho de Segurança se reúne nesta terça (29)",
-   "resumo": "O Conselho de Segurança da Organização das Nações Unidas (ONU) realiza nesta terça-feira (29), às 12h, no horário de Brasília, uma reunião de emergência para discutir a agressão militar dos Estados Unidos contra Cuba. Qualquer medida...",
-   "corpo_html": "O Conselho de Segurança da Organização das Nações Unidas (ONU) realiza nesta terça-feira (29), às 12h, no horário de Brasília, uma reunião de emergência para discutir a agressão militar dos Estados Unidos contra Cuba. Qualquer medida concreta, porém, pode ser barrada pelo próprio país agressor, que tem poder de veto no órgão. A sessão foi […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/29/com-poder-de-veto-eua-podem-barrar-reacao-da-onu-a-agressao-militar-contra-cuba-conselho-de-seguranca-se-reune-nesta-terca-29/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-29T10:55:44+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/29/com-poder-de-veto-eua-podem-barrar-reacao-da-onu-a-agressao-militar-contra-cuba-conselho-de-seguranca-se-reune-nesta-terca-29/",
-   "tags": [
-    "Internacional",
-    "antónio guterres",
-    "ataque dos eua a cuba",
-    "ataques militares dos EUA",
-    "bloqueio contra Cuba",
-    "condenação do ataque"
-   ]
-  },
-  {
    "id": "retrospectiva-2026-o-ano-dourado-do-brasil-na-olimpiada-de-inverno",
    "titulo": "Retrospectiva: 2026, o ano dourado do Brasil na Olimpíada de Inverno",
    "resumo": "Em fevereiro, LucasBraathen foi campeão olímpico noslalom gigante, nos Jogos de Inverno de Milão-Cortina- Rafael Bello/COB/Direitos Reservados Acostumado a seguir a edição mais conhecida dos Jogos Olímpicos, que acontece no meio do ano sob...",
@@ -607,26 +1012,6 @@ window.GM_DADOS = {
    "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/o-brasil-e-o-mundo-em-2026-relembre-12-fatos-marcantes",
    "tags": [
     "retrospectiva 2026"
-   ]
-  },
-  {
-   "id": "caso-master-expoe-teia-entre-mercado-e-tres-poderes-em-2026-e-projeta-crise-para-2027",
-   "titulo": "Caso Master expõe teia entre mercado e Três Poderes em 2026 e projeta crise para 2027",
-   "resumo": "Se as eleições gerais dominaram a disputa pública, nos bastidores do poder em Brasília o ano de 2026 teve um protagonista claro: o escândalo do Banco Master. Ao longo dos últimos 12 meses, a Operação Compliance Zero, da Polícia Federal...",
-   "corpo_html": "Se as eleições gerais dominaram a disputa pública, nos bastidores do poder em Brasília o ano de 2026 teve um protagonista claro: o escândalo do Banco Master. Ao longo dos últimos 12 meses, a Operação Compliance Zero, da Polícia Federal (PF), revelou uma rede bilionária de fraudes financeiras que conectou o ex-banqueiro Daniel Vorcaro a […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/29/caso-master-expoe-teia-entre-mercado-e-tres-poderes-em-2026-e-projeta-crise-para-2027/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Kaique Dalapola",
-   "data_iso": "2026-12-29T09:00:00+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/29/caso-master-expoe-teia-entre-mercado-e-tres-poderes-em-2026-e-projeta-crise-para-2027/",
-   "tags": [
-    "banco central",
-    "banco master",
-    "brb",
-    "caso master",
-    "ciro nogueira",
-    "congresso nacional"
    ]
   },
   {
@@ -737,23 +1122,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "cubanos-fazem-ato-em-havana-contra-ataques-dos-estados-unidos",
-   "titulo": "Cubanos fazem ato em Havana contra ataques dos Estados Unidos",
-   "resumo": "Milhares de cubanos se reuniram na noite desta segunda-feira (28) na praça da Dignidade, em Havana, em protesto contra os ataques dos Estados Unidos à ilha. Durante o ato, grupos de trabalhadores, estudantes e aposentados levantaram a...",
-   "corpo_html": "<p><strong>Milhares de cubanos se reuniram na noite desta segunda-feira (28) na praça da Dignidade, em Havana, em protesto contra os ataques dos Estados Unidos à ilha. </strong></p>\n\n<p>Durante o ato, grupos de trabalhadores, estudantes e aposentados levantaram a bandeira do país e cartazes com frases como “Aqui ninguém se rende”. E caminharam em direção à embaixada dos Estados Unidos na capital cubana. Segundo o Canal Latino-americano e Caribenho (Telesur), também houve manifestações em cidades do interior do país. </p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/oposicao-quer-restringir-poder-de-guerra-de-trump-apos-agressao-cuba\" target=\"_blank\" rel=\"noopener nofollow\">Oposição quer restringir poder de guerra de Trump após agressão a Cuba.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/cubanos-tentam-manter-rotina-apos-ataque-do-estados-unidos\" target=\"_blank\" rel=\"noopener nofollow\">Cubanos tentam manter rotina após ataque dos Estados Unidos.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/cuba-rompe-relacoes-diplomaticas-com-os-eua-e-pede-acao-da-onu\" target=\"_blank\" rel=\"noopener nofollow\">Cuba rompe relações diplomáticas com os EUA e pede ação da ONU.</a></li></ul>Falando aos manifestantes da tribuna antiimperialista José Martí, em Havana, o presidente cubano Diáz-Canel acusou os Estados Unidos de violarem o direito  internacional e negou que tivesse tentado negociar com Washington após os ataques.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil </strong>no WhatsApp</a></p>\n\n<p>“Não entramos em diálogo sob pressão, coação ou intimidação”, disse. </p>\n\n<p>Díaz-Canel também afirmou que Cuba não fabrica armas nem representa ameaça a nenhum país. E comparou a agressão contra a ilha aos ataques dos Estados Unidos contra o Iraque em 2003, quando o Pentágono alegou que o país do Golfo Pérsico tinha armas de destruição em massa. Esse arsenal nunca foi encontrado.  </p>\n\nAtos pelo mundo\n\n<p>Manifestantes em diversas partes do mundo também se reuniram em apoio à Cuba. No Brasil, <a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/manifestantes-queimam-bandeira-dos-eua-em-ato-contra-ataque-cuba\" target=\"_blank\" rel=\"noopener nofollow\">manifestantes queimaram uma bandeira norte-americana em frente à Embaixada dos Estados Unidos em Brasília</a>. Também houve um<a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/manifestantes-em-sao-paulo-condenam-ataque-dos-eua-cuba\" target=\"_blank\" rel=\"noopener nofollow\"> ato pacífico em frente ao Consulado dos Estados Unidos na capital paulista</a>.</p>\n\n<p>Em Bogotá, na Colômbia, os manifestantes também se reuniram em frente à Embaixada estadunidense. Eles carregavam bandeiras cubanas e cartazes com imagens do ex-presidente do país, Fidel Castro. </p>\n\n<p>Em Santiago, no Chile, grupos que condenavam o ataque contra Cuba se encontraram em frente à embaixada com manifestantes favoráveis à agressão dos Estados Unidos. E em Caracas, na Venezuela, os manifestantes lembraram os ataques ao próprio país há um ano, em 3 de janeiro deste ano. </p>\n\n<p>A agência de notícias Reuters também registrou atos de apoio à Cuba na Alemanha, Espanha, Grécia, Itália, Inglaterra e Turquia. Na França, os manifestantes queimaram a bandeira dos Estados Unidos na Praça da República, em Paris, e levantaram cartazes com frases como “Queremos viver em um mundo sem guerras”. </p>\n\nEntenda\n\n<p>Os Estados Unidos bombardearam a capital cubana nesta segunda-feira (28). Os ataques começaram às 3h no horário de Cuba, 4h no horário de Brasília. O presidente <a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-diz-que-eua-atacaram-alvos-militares-em-cuba\" target=\"_blank\" rel=\"noopener nofollow\">Donald Trump afirmou que o alvo eram instalações militares</a> e que “todas as armas ofensivas foram eliminadas e destruídas”.</p>\n\n<p>Cuba nega que tenha armas ofensivas e que ofereça perigo ao país vizinho. </p>\n\n<p>Desde o início do ano, Washington ameaça invadir Cuba e derrubar o governo de Díaz-Canel. Trump também intensificou o bloqueio econômico que a ilha sofre há mais de seis décadas ao cortar o fornecimento de combustível. O bloqueio levou o país a uma crise econômica e humanitária sem precedentes. </p>\n\n<p><em>*Com informações da Telesur e Reuters</em></p>",
-   "imagem": "dados/imagens/cubanos-fazem-ato-em-havana-contra-ataques-dos-estados-unidos.jpg",
-   "autor": "Iara Balduino - Repórter da Agência Brasil",
-   "data_iso": "2026-12-28T19:50:00-03:00",
-   "editoria": "Internacional",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/cubanos-fazem-ato-em-havana-contra-ataques-dos-estados-unidos",
-   "tags": [
-    "Cuba",
-    "EUA",
-    "ataque"
-   ]
-  },
-  {
    "id": "ato-no-rio-cobra-estatua-em-memoria-precursor-da-festa-de-reveillon",
    "titulo": "Ato no Rio cobra estátua em memória a precursor da festa de Réveillon",
    "resumo": "A presença de praticantes de religiões de matriz africana vestindo branco e de oferendas a Iemanjá faz parte da história do Réveillon de Copacabana, no Rio de Janeiro. A tradição ganhou força a partir da década de 1950, com a mobilização...",
@@ -809,22 +1177,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "oposicao-quer-restringir-poder-de-guerra-de-trump-apos-agressao-cuba",
-   "titulo": "Oposição quer restringir poder de guerra de Trump após agressão a Cuba",
-   "resumo": "A oposição nos Estados Unidos (EUA) promete apresentar resolução no Congresso do país para restringir os poderes de guerra do presidente Donald Trump após a agressão militar contra Cuba realizada na madrugada desta segunda-feira (28)....",
-   "corpo_html": "<p><strong>A oposição nos Estados Unidos (EUA) promete apresentar resolução no Congresso do país para restringir os poderes de guerra do presidente Donald Trump após a agressão militar contra Cuba realizada na madrugada desta segunda-feira (28).</strong></p>\n\n<p><strong>Lideranças democratas criticaram a ação dizendo que o presidente Trump não apresentou motivos que justifiquem uma agressão militar à ilha caribenha.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/secretario-geral-da-onu-condena-agressao-militar-dos-eua-contra-cuba\" target=\"_blank\" rel=\"noopener nofollow\">Secretário-Geral da ONU condena agressão militar dos EUA contra Cuba.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-diz-que-cuba-e-ameaca-e-promete-devastacao-caso-haja-retaliacao\" target=\"_blank\" rel=\"noopener nofollow\">Trump diz que Cuba é ameaça e promete devastação caso haja retaliação.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-condena-ataques-dos-eua-cuba-flagrante-violacao\" target=\"_blank\" rel=\"noopener nofollow\">Brasil condena ataques dos EUA a Cuba: “flagrante violação”.</a></li></ul>O líder democrata no Senado, Chuck Schumer, prometeu ações contra o governo a partir do dia 3 de janeiro, quando os <a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/democratas-conquistam-congresso-em-esmagadora-rejeicao-trump\" target=\"_blank\" rel=\"noopener nofollow\">parlamentares eleitos em novembro deste ano</a> assumem o Congresso norte-americano.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no WhatsApp</a></p>\n\n<p>“Os senadores democratas vão apresentar imediatamente uma resolução sobre os poderes de guerra determinando que Trump remova nossas forças de hostilidades contra Cuba. E vamos obrigar Rubio, Hegseth e outros integrantes do governo a depor em público e sob juramento”, disse o parlamentar.</p>\n\n<p><strong>O governo Trump perdeu a maioria na Câmara e no Senado nas eleições de meio de mandato que renovaram o Parlamento.</strong> Segundo Schumer, Trump <a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/guerra-economia-ia-e-casos-de-corrupcao-derrotam-trump-nos-eua\" target=\"_blank\" rel=\"noopener nofollow\">enfrentará um Senado “muito diferente”</a> a partir da próxima semana.</p>\n\n<p>O senador por Nova York ainda questionou a informação de Trump de que o governo teria consultado o chamado “grupo dos oito”, formado por oito parlamentares que recebem informações sensíveis da inteligência dos EUA.  </p>\n\n<blockquote>\n<p>“O aventureirismo militar irresponsável de Donald Trump nos levou agora a atacar um país vizinho sem apresentar sequer um indício de evidência antecipadamente para justificá-lo. Nem eu nem o Congresso fomos consultados, e o presidente não ofereceu nenhuma explicação ao povo americano antes de lançar esses ataques. A presidência não é uma licença para fazer guerra por capricho”, criticou Chuck Schumer.</p>\n</blockquote>\n\n<p>O líder dos democratas na Câmara, o deputado Hakeem Jeffries, também condenou a ação do que chamou de “máquina de guerra de Trump”.</p>\n\n<blockquote>\n<p>“A Câmara dos Representantes pode e vai tomar medidas para impedir o aventureirismo militar imprudente e dispendioso”, disse o democrata que deve se tornar o novo presidente da Câmara dos EUA.</p>\n</blockquote>\n\n<p>Ainda segundo Jeffries, nenhuma prova que justifique um ataque militar contra Cuba foi apresentada ao Congresso ou ao povo americano.</p>\n\n<p>“Os Estados Unidos não precisam começar outra guerra. Devemos encerrar a que já está em curso no Oriente Médio”, completou.</p>\n\n<p>Durante este ano, os democratas tentaram aprovar uma resolução para limitar os poderes de guerra de Trump e encerrar a guerra contra o Irã. Porém, os projetos não avançaram devido às maiorias republicanas nas duas casas legislativas.</p>\n\nContenção democrata\n\n<p>O diretor-executivo da Brazil Office Alliance, Paulo Abrão, avaliou que as maiorias democratas na Câmara e no Senado a partir de 3 de janeiro vão ampliar a capacidade de conter as ações militares de Trump. Por outro lado, pondera que uma resolução sobre poderes de guerra é um instrumento insuficiente para impedir novos ataques.</p>\n\n<blockquote>\n<p>“Embora a Constituição atribua ao Congresso o poder de declarar guerra, sucessivos presidentes norte-americanos têm ampliado suas prerrogativas para realizar operações militares sem autorização parlamentar prévia”, lembrou à <strong>Agência Brasil</strong>.</p>\n</blockquote>\n\n<p>Além disso, o especialista afirma que Trump poderá vetar a resolução. “E os democratas não dispõem, sozinhos, dos dois terços necessários para derrubar um veto presidencial”, explicou.</p>\n\n<p>O professor de história da Universidade de Brown, dos EUA, James N. Green, avalia que os democratas podem fazer “muito barulho”, mas que é difícil conter Trump.</p>\n\n<p>“Isso porque Trump tem todo o poder de fazer qualquer ação no cenário internacional na medida que ele não chama isso de guerra, mas ele vai ser muito acercado pelos democratas do Congresso”, comentou para a <strong>Agência Brasil</strong>.</p>\n\nFoco no orçamento\n\n<p>O diretor-executivo da Brazil Office Alliance, que reúne especialistas brasileiros que atuam nos EUA destacou que a forma mais eficiente para conter o poder de Trump é por meio do orçamento.</p>\n\n<p>“Os democratas poderão restringir o financiamento de operações militares não autorizadas, condicionar a aprovação do orçamento de defesa e ampliar os mecanismos de investigação e fiscalização sobre a política externa e militar da administração Trump”, disse Abrão.</p>\n\n<p>O líder dos democratas na Comissão de Relações Exteriores da Câmara dos EUA, deputado Gregory Meeks, afirmou, em nota, que a oposição vai utilizar todos os instrumentos legislativos e de fiscalização disponíveis “para responsabilizar este governo, interromper o financiamento de uma guerra não autorizada em Cuba e recuperar a autoridade constitucional do Congresso sobre questões de guerra e paz”</p>\n\n<p><strong>Para Abrão, o novo Congresso talvez não consiga impedir cada iniciativa militar isolada do presidente, mas poderá dificultar uma campanha militar prolongada contra Cuba.</strong></p>\n\n<blockquote>\n<p>“O caso de Cuba poderá se converter, assim, em um dos primeiros grandes testes da capacidade do novo Congresso de restabelecer os limites constitucionais do poder presidencial nos Estados Unidos. Será o primeiro grande teste do novo equilíbrio de forças nos EUA”, concluiu o especialista. </p>\n</blockquote>",
-   "imagem": "dados/imagens/oposicao-quer-restringir-poder-de-guerra-de-trump-apos-agressao-cuba.jpg",
-   "autor": "Lucas Pordeus León - Repórter da Agência Brasil",
-   "data_iso": "2026-12-28T17:50:00-03:00",
-   "editoria": "Internacional",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/oposicao-quer-restringir-poder-de-guerra-de-trump-apos-agressao-cuba",
-   "tags": [
-    "Cuba",
-    "Donald Trump"
-   ]
-  },
-  {
    "id": "reveillon-em-copacabana-tera-show-de-drones-e-12-minutos-de-fogos",
    "titulo": "Réveillon em Copacabana terá show de drones e 12 minutos de fogos",
    "resumo": "A festa de Ano Novo na Praia de Copacabana, no Rio de Janeiro, terá 12 minutos de queima de fogos, um balé de 2.027 drones e shows de Djavan, Simone Mendes, Xande de Pilares, Revelação com Ferrugem, Pedro Sampaio e da escola de samba...",
@@ -842,24 +1194,6 @@ window.GM_DADOS = {
     "reveillon",
     "Djavan",
     "Xande de Pilares"
-   ]
-  },
-  {
-   "id": "manifestantes-queimam-bandeira-dos-eua-em-ato-contra-ataque-cuba",
-   "titulo": "Manifestantes queimam bandeira dos EUA em ato contra ataque a Cuba",
-   "resumo": "Manifestantes queimaram uma bandeira dos Estados Unidos em frente à Embaixada norte-americana em Brasília, na manhã desta segunda-feira (28), durante o ato de repúdio à ofensiva militar norte-americana contra Havana, anunciada horas antes...",
-   "corpo_html": "<p><strong>Manifestantes queimaram uma bandeira dos Estados Unidos em frente à Embaixada norte-americana em Brasília, na manhã desta segunda-feira (28), durante o ato de repúdio à ofensiva militar norte-americana contra Havana, <a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-diz-que-eua-atacaram-alvos-militares-em-cuba\" target=\"_blank\" rel=\"noopener nofollow\">anunciada horas antes pelo presidente Donald Trump</a>.</strong></p>\n\n<p>No ato observado à distância pela Polícia militar do Distrito Federal, a dirigente da Associação de Cubanos Residentes no Brasil (Ancreb), Sol Elena Rodriguez, que vive há 30 anos no Brasil, falou da angústia que sente desde essa madrugada e prestou apoio a todos os que vivem na ilha caribenha. </p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/secretario-geral-da-onu-condena-agressao-militar-dos-eua-contra-cuba\" target=\"_blank\" rel=\"noopener nofollow\">Secretário-Geral da ONU condena agressão militar dos EUA contra Cuba.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-condena-ataques-dos-eua-cuba-flagrante-violacao\" target=\"_blank\" rel=\"noopener nofollow\">Brasil condena ataques dos EUA a Cuba: “flagrante violação”.</a></li></ul>Ao microfone, ela relatou que começou a receber notícias locais por meio dos parentes e ex-vizinhos que deixou na terra natal. </p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no WhatsApp</a></p>\n\n<p>“Todo mundo está muito forte lá! Eles não vão admitir uma intervenção militar e vão lutar até as últimas consequências”, prevê a professora cubana.  </p>\n\n<p>Munidos de bandeiras nacional, faixas e cartazes e vestindo camisetas com imagens dos líderes da Revolução Cubana Fidel Castro e Ernesto Che Guevara, estudantes universitários, representantes de movimentos sociais e de sindicatos defenderam a soberania de todos os países latino-americanos. </p>\n\n<p><strong>Os manifestantes também relembraram a operação militar estadunidense, em 3 de janeiro deste ano, que capturou o ex-presidente Nicolás Maduro e sua esposa, Cília Flores, levando-os a Nova York (EUA) para responder a acusações ligadas ao narcoterrorismo. </strong></p>\n\n<p>O servidor público do Distrito Federal Clayton Avelar entende que a ação dos Estados Unidos contra Cuba ofende todos os princípios do direito internacional que regem as relações entre os países. </p>\n\n<blockquote>\n<p>“Não podemos ficar omissos diante disso. Porque se hoje fazem um ataque contra Cuba — já o fizeram contra a Venezuela — podem fazer, amanhã, contra o Brasil ou qualquer outro país que ouse expressar a sua soberania e a sua autodeterminação”, disse o servidor, que também é presidente do Sindicato dos Servidores da Assistência Social.  </p>\n</blockquote>\n\n<!-- scald=483925:cheio_8colunas -->\n            \n        \n    <!-- END scald=483925 -->\n<!--copyright=483925-->Brasília (DF), 28/12/2026 - Manifestantes protestam contra os ataques a Cuba, em frente à embaixada Americana. Foto: <strong>Marcelo Camargo/Agência Brasil</strong><!--END copyright=483925--><br>\n\n<p>Diante da representação oficial do governo dos Estados Unidos no Brasil, a professora de história da rede pública do Distrito Federal Vilmara Pereira do Carmo organizou os presentes a gritarem juntos palavras de ordem pelo fim do embargo econômico imposto a Cuba por Washington desde os anos 1960 e pela liberdade da nação caribenha. </p>\n\n<p>“Essa ação ostensiva e covarde de Trump em Cuba dá um recado muito claro para nós, latinas e latino-americanos: os Estados Unidos não vão largar do nosso pé. E nós estamos aqui, hoje, para dizer: ‘saiam de Cuba!’\".  </p>\n\n<p>Outro cubano presente no manifesto foi o médico Orlando Cruz, que trabalhou no Programa Mais Médicos do governo brasileiro, em 2014. O profissional defendeu o direito de auto-organização de sua pátria. Apesar de ter dúvidas sobre o futuro, Orlando espera que Cuba resista. Ele ainda cobrou solidariedade da comunidade internacional.</p>\n\n<blockquote>\n<p>“Ninguém sabe o que realmente pode acontecer. É uma ameaça muito grande. Cuba ajudou tantos países e foi camarada com tantas pessoas que espero que haja um pouco de reciprocidade com Cuba neste momento. E espero que o governo brasileiro, que tenha a mesma reciprocidade que Cuba teve com o Brasil também.”</p>\n</blockquote>\n\n<!-- scald=483931:cheio_8colunas -->\n            \n        \n    <!-- END scald=483931 -->\n<!--copyright=483931-->Brasília (DF), 28/12/2026 - O cubano Orlando Cruz participa de protesto contra os ataques a Cuba, em frente à embaixada Americana. Foto: <strong>Marcelo Camargo/Agência Brasil</strong><!--END copyright=483931--><br>\n\nEstado Palestino \n\n<p><strong>Os manifestantes ampliaram a pauta do protesto e também se posicionaram em defesa do reconhecimento internacional do Estado Palestino e contra o alinhamento estratégico dos Estados Unidos e Israel nos ataques contra a Faixa de Gaza,</strong> que mataram cerca de 75 mil pessoas naquele território, desde outubro de 2023. </p>\n\n<p>O bancário aposentado Otamir de Castro, que integra comitês de ajuda ao povo cubano e em defesa da Palestina, avalia que a tensão no mundo é muito grande.</p>\n\n<blockquote>\n<p>“Os partidos, os movimentos, as pessoas solidárias têm que se unir para evitar a insanidade dos mais fortes. Nessa dureza da vida, devemos ter solidariedade, principalmente, às mulheres e às crianças que sofrem e são arruinadas debaixo das bombas que estão jogando em alguns países”, lamentou.</p>\n</blockquote>\n\n<p>Para Otamir, há décadas, a intromissão dos Estados Unidos na soberania de Cuba vai além dos aspectos econômicos. “É um revanchismo ideológico que não aceita a soberania dos países, a independência e que quer a dominação centralizada, como os Estados Unidos sempre fizeram em nome do poder.”</p>",
-   "imagem": "dados/imagens/manifestantes-queimam-bandeira-dos-eua-em-ato-contra-ataque-cuba.jpg",
-   "autor": "Daniella Almeida - Repórter da Agência Brasil",
-   "data_iso": "2026-12-28T16:49:00-03:00",
-   "editoria": "Internacional",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/manifestantes-queimam-bandeira-dos-eua-em-ato-contra-ataque-cuba",
-   "tags": [
-    "Cuba",
-    "manifestação",
-    "EUA",
-    "Donald Trump"
    ]
   },
   {
@@ -1027,23 +1361,6 @@ window.GM_DADOS = {
     "Golpe de Estado",
     "8 de janeiro",
     "trama golpista"
-   ]
-  },
-  {
-   "id": "destaque-de-cbs-aumenta-mesmo-com-adiamento-de-reforma-tributaria",
-   "titulo": "Destaque de CBS aumenta mesmo com adiamento de reforma tributária",
-   "resumo": "Apesar do adiamento em dois meses do início da reforma tributária, o percentual de notas fiscais com o destaque da Contribuição sobre Bens e Serviços (CBS) não caiu. Conforme os dados mais recentes do Painel da Reforma Tributária, da...",
-   "corpo_html": "<p>Apesar do adiamento em dois meses do início da reforma tributária, o percentual de notas fiscais com o destaque da Contribuição sobre Bens e Serviços (CBS) não caiu. Conforme os dados mais recentes do <a href=\"https://app.powerbi.com/view?r=eyJrIjoiNzg5MDA4M2UtYWZiZC00Y2U5LTkzYjctNTc4MzBkYTU0ZDhkIiwidCI6IjZmNDlhYTQzLTgyMmEtNGMyMC05NjcwLWRiNzcwMGJmMWViMCJ9\" target=\"_blank\" rel=\"noopener nofollow\">Painel da Reforma Tributária</a>, da Receita Federal, <strong>80,3% de um total de 6,03 bilhões de documentos especificavam o novo tributo.</strong></p>\n\n<p>O painel registra o período de 30 dias corridos até a madrugada deste domingo (27). Em 4 de dezembro, o percentual de documentos fiscais com a CBS destacada em 30 dias acumulados estava em 75,2%. Em 17 de dezembro, dois dias antes de o governo propor o <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria\" target=\"_blank\" rel=\"noopener nofollow\">adiamento da reforma tributária</a>, estava em 79,9%.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses\" target=\"_blank\" rel=\"noopener nofollow\">Toffoli homologa acordo que adia reforma tributária em dois meses.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/reforma-tributaria-senado-aprova-cbs-de-105-para-2027\" target=\"_blank\" rel=\"noopener nofollow\">Reforma tributária: Senado aprova CBS de 10,5% para 2027.</a></li></ul>A mesma tendência pode ser observada em relação às empresas. <strong>No acumulado de 30 dias até a madrugada deste domingo, 57,2% destacavam a CBS em 100% das notas, de um total de 1,54 milhão de estabelecimentos fornecedores, 22,7% destacavam em parte dos documentos e 20% não destacavam.</strong></p>\n\n<p>Em 4 de dezembro, 49% dos estabelecimentos fornecedores especificavam o novo tributo, contra 27,8% que destacavam parcialmente e 23,2% que não destacavam. Em 17 de dezembro, o percentual tinha subido para 56,9% de empresas com destaques em todos os documentos, 23,3% que destacavam parcialmente e 19,8% sem destacar.</p>\n\nPrincipais números\n\n<p>Notas com destaque da CBS</p>\n\n<ul>\n\t<li>4/12: 75,2%;</li>\n\t<li>17/12: 79,9%;</li>\n\t<li>27/12: 80,3%.</li>\n</ul>\n\n<p>Estabelecimentos com 100% das notas com destaque:</p>\n\n<ul>\n\t<li>4/12: 49%;</li>\n\t<li>17/12: 56,9%;</li>\n\t<li>27/12: 57,2%.</li>\n</ul>\n\nPeríodo de testes\n\n<p>Conforme o <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses\" target=\"_blank\" rel=\"noopener nofollow\">acordo homologado</a> na semana passada pelo ministro Dias Toffoli, do Supremo Tribunal Federal (STF), <strong>o início da cobrança da CBS e do Imposto sobre Bens e Serviços (IBS) foi adiado de 1º de janeiro para 1º de março de 2027.</strong> A cobrança do Imposto Seletivo (IS), conhecido como Imposto do Pecado, também começará em março.</p>\n\n<p>O acordo foi firmado entre o governo federal e confederações do setor produtivo, que apontaram dificuldades operacionais e pendências na regulamentação do novo sistema tributário.</p>\n\n<p><strong>A extensão do período de testes não significa que as empresas terão de deixar de destacar a CBS e o IBS. Apenas que não serão punidas em caso de erros ou omissões até 28 de fevereiro.</strong></p>\n\n<p>Na última quarta-feira (23), a Receita Federal esclareceu que as empresas devem continuar emitindo os documentos fiscais com as especificações dos novos tributos, conforme o <a href=\"https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/orientacoes-da-reforma-tributaria/cronograma\" target=\"_blank\" rel=\"noopener nofollow\">cronograma</a> fixado pelo Fisco e pelo Comitê Gestor do IBS (CGIBS).</p>\n\nAlíquotas\n\n<p>A Receita também esclareceu que, apesar do adiamento da reforma tributária, as empresas deverão preencher o destaque da CBS com indicação das alíquotas reais da CBS (10,4%) e do IBS (0,1%), aplicando-se eventuais redutores.</p>\n\n<p>Em janeiro e fevereiro, no período de testes, essas alíquotas serão deduzidas dos atuais tributos a serem substituídos pela CBS e pelo IBS:</p>\n\n<ul>\n\t<li>Programa de Integração Social (PIS), tributo federal;</li>\n\t<li>Contribuição para o Financiamento da Seguridade Social (Cofins), tributo federal;</li>\n\t<li>Imposto sobre a Circulação de Mercadorias e Serviços (ICMS), arrecadado pelos estados;</li>\n\t<li>Imposto sobre Serviços (ISS), arrecadado pelos municípios.</li>\n</ul>\n\n<p>Em 2026, <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-01/reforma-tributaria-entra-em-fase-de-testes-em-2026\" target=\"_blank\" rel=\"noopener nofollow\">primeiro ano de testes da reforma tributária</a>, as empresas que destacam os novos tributos cobram uma alíquota simbólica de 0,9% de CBS e 0,1% de IBS, que é deduzida dos tributos atuais.</p>",
-   "imagem": "dados/imagens/destaque-de-cbs-aumenta-mesmo-com-adiamento-de-reforma-tributaria.jpg",
-   "autor": "Wellton Máximo - Repórter da Agência Brasil",
-   "data_iso": "2026-12-28T12:27:00-03:00",
-   "editoria": "Economia",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/destaque-de-cbs-aumenta-mesmo-com-adiamento-de-reforma-tributaria",
-   "tags": [
-    "Reforma Tributária",
-    "CBS",
-    "Receita Federal"
    ]
   },
   {
@@ -1279,46 +1596,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "idosa-morre-e-quatro-se-ferem-em-incendio-em-casa-de-repouso-em-sp",
-   "titulo": "Idosa morre e quatro se ferem em incêndio em casa de repouso em SP",
-   "resumo": "Uma idosa de 78 anos morreu neste domingo (27) devido a um incêndio na casa de repouso em que residia, na zona leste de São Paulo. Outras quatro idosas, com idades entre 60 e 96 anos, ficaram feridas. O imóvel em que funcionava o...",
-   "corpo_html": "<p>Uma idosa de 78 anos morreu neste domingo (27) devido a um incêndio na casa de repouso em que residia, na zona leste de São Paulo. Outras quatro idosas, com idades entre 60 e 96 anos, ficaram feridas.</p>\n\n<p><strong>O imóvel em que funcionava o estabelecimento não estava liberado pelo Corpo de Bombeiros para desempenhar suas atividades. </strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-loja-na-zona-norte-do-rio-deixa-dois-bombeiros-mortos\" target=\"_blank\" rel=\"noopener nofollow\">Incêndio em loja na zona norte do Rio deixa dois bombeiros mortos.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/lula-lamenta-incendio-em-lar-de-idosos-de-sc-e-promete-fiscalizacao\" target=\"_blank\" rel=\"noopener nofollow\">Lula lamenta incêndio em lar de idosos de SC e promete fiscalização.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/inmet-faz-novos-alertas-calor-intenso-tempestade-e-baixa-umidade\" target=\"_blank\" rel=\"noopener nofollow\">Inmet faz novos alertas: calor intenso, tempestade e baixa umidade.</a></li></ul>A falta do documento chamado Auto de Vistoria, emitido pela corporação para atestar que o local dispunha de condições adequadas para operar, foi confirmada pela Secretaria da Segurança Pública (SSP) à <strong>Agência Brasil</strong>. </p>\n\n<p>De acordo com a secretaria estadual, a pessoa responsável pelo estabelecimento emitiu \"licença de funcionamento e protocolo relativo ao projeto técnico perante o Corpo de Bombeiros\", mas deixou pendente a inspeção e o documento que a comprovaria.</p>\n\n<p><strong>Segundo a SSP, a Polícia Civil investiga as circunstâncias do incêndio, e os primeiros indícios são de que o fogo teria começado durante a madrugada, após um ventilador entrar em curto-circuito. </strong></p>\n\n<p>O caso foi registrado no 63º Distrito Policial (Vila Jacuí), e as investigações ficarão a cargo do 22º Distrito Policial (São Miguel Paulista).</p>\n\nSanta Catarina\n\n<p><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-lar-de-idosos-deixa-14-mortos-em-porto-belo-sc\" target=\"_blank\" rel=\"noopener nofollow\">Outro incêndio em uma casa de repouso na cidade de Porto Belo (SC) deixou 14 moradores mortos na última sexta-feira (25)</a>, quando foi celebrado o Natal. O material do imóvel, parcialmente feito de madeira e PVC, fez com que as chamas se alastrassem rapidamente. </p>\n\n<p>A Prefeitura de Porto Belo decretou luto oficial de sete dias, em homenagem às vítimas e em respeito aos familiares. </p>\n\n<p>A gestão municipal também disponibilizou o serviço de acolhimento e apoio psicológico à comunidade \"direta ou indiretamente afetada\" pelo incidente, conforme anunciado em <a href=\"https://www.instagram.com/p/DhayOLpmiHN/?img_index=1\" target=\"_blank\" rel=\"noopener nofollow\">perfil oficial nas redes sociais</a>. O efetivo de funcionários conta com reforço de uma equipe da Força Nacional do SUS (Sistema Único de Saúde).</p>\n\n<p>O atendimento ficará centralizado no Ambulatório de Saúde Mental, da Unidade de Pronto Atendimento (UPA) 24h, situada na Avenida Governador Celso Ramos, 1927, bairro Jardim Dourado.</p>",
-   "imagem": "dados/imagens/idosa-morre-e-quatro-se-ferem-em-incendio-em-casa-de-repouso-em-sp.jpg",
-   "autor": "Agência Brasil",
-   "data_iso": "2026-12-27T16:21:00-03:00",
-   "editoria": "Geral",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/idosa-morre-e-quatro-se-ferem-em-incendio-em-casa-de-repouso-em-sp",
-   "tags": [
-    "Incêndio",
-    "idosos",
-    "casa de repouso",
-    "São Paulo",
-    "Corpo de Bombeiros",
-    "polícia civil"
-   ]
-  },
-  {
-   "id": "prazo-para-autonomos-de-alta-renda-emitirem-cnpj-tecnico-vai-ate-28-2",
-   "titulo": "Prazo para autônomos de alta renda emitirem CNPJ técnico vai até 28/2",
-   "resumo": "O adiamento em dois meses da Reforma Tributária postergou, para 1º de março de 2027, a obrigatoriedade de inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) técnico para pessoas físicas que exercem determinadas atividades econômicas....",
-   "corpo_html": "<p>O adiamento em dois meses da Reforma Tributária postergou, para 1º de março de 2027, a obrigatoriedade de inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) técnico para pessoas físicas que exercem determinadas atividades econômicas. <strong>A medida beneficia principalmente profissionais autônomos de alta renda, que antes precisavam fazer o cadastro até 31 de dezembro</strong>.</p>\n\n<p>O adiamento foi anunciado na última quarta-feira (23) pelo Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS), em razão da prorrogação do período de testes da reforma.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico\" target=\"_blank\" rel=\"noopener nofollow\">Dino pede destaque, e STF levará reforma tributária ao plenário físico.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses\" target=\"_blank\" rel=\"noopener nofollow\">Toffoli homologa acordo que adia reforma tributária em dois meses.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria\" target=\"_blank\" rel=\"noopener nofollow\">Governo aceita aumentar período de testes da reforma tributária.</a></li></ul><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil </strong>no WhatsApp</a></p>\n\n<p>Mesmo com o adiamento, o CGIBS recomenda que os contribuintes não deixem o cadastro para a última hora e façam o procedimento antes de 28 de fevereiro. A Receita Federal manterá disponível o serviço <a href=\"https://www.gov.br/pt-br/servicos/inscrever-ou-atualizar-cnpj-de-pessoa-fisica-com-atividade-economica\" target=\"_blank\" rel=\"noopener nofollow\">Pessoa Física com Atividade Econômica (PFAE)</a> para o cadastro do CNPJ técnico.</p>\n\n<p>Lançado no fim de novembro, o PFAE está disponível no portal <a href=\"http://Gov.br\" target=\"_blank\" rel=\"noopener nofollow\">Gov.br</a>. O cadastro do CNPJ técnico exige conta de nível prata ou ouro e autodeclaração de regularidade profissional.</p>\n\nComo será a regra\n\n<p>O CNPJ técnico não transforma a pessoa física em empresa nem exige a abertura de uma sociedade. Trata-se de uma identificação cadastral para contribuintes do Imposto sobre Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS), tributos criados pela reforma.</p>\n\n<p>A exigência não vale para toda a população. A medida alcança pessoas físicas que exercem atividades econômicas e se enquadram nas condições previstas na legislação para recolhimento dos novos tributos e emissão de documentos fiscais.</p>\n\n<p><strong>Entre os grupos que devem observar as mudanças estão:</strong></p>\n\n<ul>\n\t<li>Autônomos e prestadores de serviços com faturamento superior a R$ 55 mil por ano, conforme o enquadramento legal;</li>\n\t<li>Pessoas físicas que fornecem bens ou serviços de forma habitual;</li>\n\t<li>Profissionais que precisam emitir documentos fiscais no novo sistema.</li>\n</ul>\n\n<p>Trabalhadores com carteira assinada, aposentados sem atividade econômica própria e investidores pessoas físicas, em regra, não estão sujeitos à obrigação.</p>\n\nNanoempreendedores\n\n<p>Categoria criada pela Reforma Tributária para trabalhadores com faturamento anual de até R$ 55 mil, metade do teto do microempreendedor individual (MEI), <a href=\"https://www.in.gov.br/web/dou/-/ato-conjunto-rfb/cgibs-n-6-de-28-de-agosto-de-2026-728792244\" target=\"_blank\" rel=\"noopener nofollow\">os nanoempreendedores tiveram a exigência de CNPJ e documentos fiscais prorrogada para 1º de janeiro de 2029</a>.</p>\n\n<p>Esse grupo não será contribuinte do IBS nem da CBS, desde que permaneça dentro dos limites e condições estabelecidos pela legislação.</p>\n\n<p>No entanto, a expectativa é que, no caso de fornecedores de bens ou de serviços, haja pressão das empresas contratantes para a inscrição no CNPJ, porque a Reforma Tributária estabelece o abatimento de créditos de impostos ao longo da cadeia produtiva.</p>\n\n<p>Dessa forma, <strong>fornecedores sem CNPJ e sem nota fiscal tenderão a perder contratos porque os compradores não poderão descontar os créditos no pagamento da CBS e do IBS</strong>.</p>\n\n<p>O adiamento, porém, não encerrou a discussão. Entidades do setor produtivo defendem a dispensa definitiva do CNPJ e da emissão de notas fiscais para esses trabalhadores.</p>\n\n<p>Segundo as organizações, as exigências podem aumentar a burocracia e dificultar a formalização de pessoas que dependem de atividades de pequena escala para complementar a renda.</p>\n\n<p>Quem está enquadrado como MEI continuará com o CNPJ normalmente, sem necessidade de nova inscrição.</p>\n\nProdutores rurais\n\n<p>Produtores rurais pessoas físicas e transportadores autônomos de cargas também receberam prazo maior. <a href=\"https://www.in.gov.br/web/dou/-/ato-conjunto-rfb/cgibs-n-8-de-13-de-novembro-de-2026-745254316\" target=\"_blank\" rel=\"noopener nofollow\">A exigência da inscrição obrigatória no CNPJ foi estendida também para 1º de janeiro de 2029</a> para quem não optou pelo regime regular do IBS e da CBS.</p>\n\n<p><strong>No caso dos produtores rurais, a regra prevê a exigência de inscrição para aqueles com receita anual superior a R$ 3,6 milhões, conforme o enquadramento tributário</strong>. Para os demais, a regulamentação ainda está sendo detalhada.</p>\n\n<p>A medida busca evitar entraves na comercialização e no transporte de produtos, especialmente no setor de hortifrúti, cuja cadeia depende de pequenos produtores e transportadores autônomos.</p>\n\nProfissionais liberais\n\n<p>A mudança também exige atenção dos profissionais liberais que trabalham em nome próprio, categoria que, na prática, abrange trabalhadores autônomos de alta renda.</p>\n\n<p><strong>Esses profissionais, como advogados, médicos, dentistas, psicólogos e terapeutas, deverão ter inscrição no CNPJ a partir de março de 2027</strong>.</p>\n\n<p>No caso dos advogados, a Ordem dos Advogados do Brasil (OAB) esclarece que a criação do CNPJ é obrigatória, mesmo para quem seja sócio de uma sociedade de advogados.</p>\n\n<p>O cadastro não transforma o profissional em pessoa jurídica. A inscrição é necessária para identificá-lo como contribuinte dos novos tributos.</p>\n\n<p><strong>A partir de março de 2027, os honorários advocatícios também estarão sujeitos à CBS.</strong> Os serviços advocatícios terão redução de 30% nas alíquotas do IBS e da CBS, conforme as regras da reforma.</p>\n\nPessoa Física com Atividade Econômica\n\nInspirado no cadastro dos microempreendedores individuais, o serviço PFAE simplifica a inscrição no CNPJ. A proposta prevê:\n\n<ul>\n\t<li>cadastro digital e automatizado;</li>\n\t<li>redução de exigências burocráticas;</li>\n\t<li>agilidade no processo de inscrição;</li>\n\t<li>integração com plataformas de emissão fiscal eletrônica.</li>\n</ul>\n\n<p>O sistema está disponível desde 30 de novembro. Durante o período de testes da Reforma Tributária, os órgãos devem oferecer ambiente de testes para adaptação dos emissores de documentos fiscais, além de manuais e orientações aos contribuintes.</p>\n\nConfira os prazos\n\n<ul>\n\t<li><strong>novembro de 2026:</strong> lançamento do sistema simplificado PFAE;</li>\n\t<li><strong>1º de março de 2027:</strong> início da obrigatoriedade do CNPJ técnico para os contribuintes enquadrados nas regras;</li>\n\t<li><strong>1º de janeiro de 2029:</strong> previsão de aplicação das regras a nanoempreendedores, transportadores autônomos e produtores rurais com renda bruta acima de R$ 3,6 milhões por ano, conforme a legislação.</li>\n</ul>\n\n<p>A Receita Federal orienta que os contribuintes realizem o cadastro antecipadamente. Apesar do adiamento, os sistemas permanecem abertos para regularização até 28 de fevereiro de 2027.</p>\n\n<p><em>*Título atualizado para ajuste em 28/12 às 20h38</em></p>",
-   "imagem": "dados/imagens/prazo-para-autonomos-de-alta-renda-emitirem-cnpj-tecnico-vai-ate-28-2.jpg",
-   "autor": "Wellton Máximo - repórter da Agência Brasil",
-   "data_iso": "2026-12-27T15:24:00-03:00",
-   "editoria": "Economia",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-autonomos-de-alta-renda-emitirem-cnpj-tecnico-vai-ate-28-2",
-   "tags": [
-    "reforma tributária",
-    "CNPJ",
-    "Trabalhadores autônomos",
-    "IBS",
-    "CBS",
-    "nanoempreendedores"
-   ]
-  },
-  {
    "id": "economia-circular-vai-integrar-curriculos-da-educacao-profissional",
    "titulo": "Economia Circular vai integrar currículos da Educação Profissional",
    "resumo": "A Economia Circular, modelo de produção e consumo que busca manter em circulação materiais e recursos pelo maior tempo possível, vai integrar a base curricular da Rede Federal de Educação Profissional e Tecnológica (EPT) do país. A...",
@@ -1333,23 +1610,6 @@ window.GM_DADOS = {
     "economia circular",
     "Currículos",
     "Educação Profissional"
-   ]
-  },
-  {
-   "id": "incendio-em-loja-na-zona-norte-do-rio-deixa-dois-bombeiros-mortos",
-   "titulo": "Incêndio em loja na zona norte do Rio deixa dois bombeiros mortos",
-   "resumo": "Dois militares do Corpo de Bombeiros morreram neste domingo (27) no combate a um incêndio de grandes proporções no bairro do Méier, na zona norte do Rio de Janeiro. Um dos militares, um soldado, chegou a ser levado com vida para o Hospital...",
-   "corpo_html": "<p>Dois militares do Corpo de Bombeiros morreram neste domingo (27) no combate a um incêndio de grandes proporções no bairro do Méier, na zona norte do Rio de Janeiro.</p>\n\n<p>Um dos militares, um soldado, chegou a ser levado com vida para o Hospital Municipal Salgado Filho, no mesmo bairro, mas não resistiu aos ferimentos. O outro, um aspirante a oficial, combatia as chamas no subsolo da loja, onde o fogo teria começado, e seu corpo ainda não havia sido resgatado até o fechamento dessa reportagem.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-lar-de-idosos-deixa-14-mortos-em-porto-belo-sc\" target=\"_blank\" rel=\"noopener nofollow\">Incêndio em lar de idosos deixa 14 mortos em Porto Belo (SC) .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/milhares-de-cariocas-sofrem-quinto-dia-de-calor-extremo-sem-energia\" target=\"_blank\" rel=\"noopener nofollow\">Milhares de cariocas sofrem quinto dia de calor extremo sem energia.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-enfrenta-neste-domingo-o-quinto-dia-em-alerta-maximo-de-calor\" target=\"_blank\" rel=\"noopener nofollow\">Rio enfrenta neste domingo o quinto dia em alerta máximo de calor.</a></li></ul>Um terceiro bombeiro foi socorrido e está sob cuidados médicos no Hospital Central Aristarcho Pessoa (HCAP), da corporação, no bairro do Rio Comprido, na zona norte da cidade.</p>\n\n<p>Outro ferido pelo incêndio seria uma pessoa em situação de rua que passava pelo local. Ela também foi levada para o Hospital Salgado Filho.</p>\n\nProdutos de fácil combustão\n\n<p>O incêndio foi na loja Casa &amp; Lazer, que vende produtos de fácil combustão, como vasilhas de plástico, material eletrodoméstico e descartáveis. O comércio tem cerca de 1 mil metros quadrados e fica na esquina das ruas Dias da Cruz e Ana Barbosa, no centro comercial do bairro.</p>\n\n<p>De acordo com os bombeiros, “o acesso ao subsolo é feito por uma escada caracol, em espaço reduzido, com temperatura elevada, muita fumaça e visibilidade zero\".</p>\n\n<p>O incêndio começou por volta das 6h, e bombeiros de três quartéis trabalham para controlá-lo há mais de sete horas.</p>\n\n<p>O quartel do Méier foi acionado às 5h51 e chegou ao local às 6h02. Cerca de 30 viaturas, de 14 quartéis, foram mobilizadas, incluindo equipes especializadas, ambulâncias e plataforma mecânica.</p>\n\n<p>A Diretoria-Geral de Assistência Social do Corpo de Bombeiros afirma que está no local para dar suporte aos familiares. \"A corporação se solidariza com as famílias, os amigos e os companheiros de farda. As circunstâncias da ocorrência serão apuradas.\"</p>",
-   "imagem": "dados/imagens/incendio-em-loja-na-zona-norte-do-rio-deixa-dois-bombeiros-mortos.jpg",
-   "autor": "Douglas Corrêa - repórter da Agência Brasil",
-   "data_iso": "2026-12-27T14:56:00-03:00",
-   "editoria": "Geral",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-loja-na-zona-norte-do-rio-deixa-dois-bombeiros-mortos",
-   "tags": [
-    "Incêndio",
-    "Corpo de Bombeiros",
-    "Rio de Janeiro"
    ]
   },
   {
@@ -1392,141 +1652,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "milhares-de-cariocas-sofrem-quinto-dia-de-calor-extremo-sem-energia",
-   "titulo": "Milhares de cariocas sofrem quinto dia de calor extremo sem energia",
-   "resumo": "Milhares de pessoas atravessam os dias de calor extremo no Rio de Janeiro sem energia elétrica em suas casas. Segundo o painel de ocorrências da concessionária Light, 25.799 unidades consumidoras de energia estavam sem o fornecimento às...",
-   "corpo_html": "<p>Milhares de pessoas atravessam os dias de calor extremo no Rio de Janeiro sem energia elétrica em suas casas. Segundo o painel de ocorrências da concessionária Light, 25.799 unidades consumidoras de energia estavam sem o fornecimento às 11h37 deste domingo (27) na capital, que está <a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-enfrenta-neste-domingo-o-quinto-dia-em-alerta-maximo-de-calor\" target=\"_blank\" rel=\"noopener nofollow\">em nível máximo de alerta para as altas temperaturas desde quarta-feira (23)</a>. </p>\n\n<p><strong>Considerados os dados de todo o estado, onde a Light atende a cerca de 12 milhões de pessoas, o número de residências ou empresas sem luz chegava a 30.519</strong>.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-enfrenta-neste-domingo-o-quinto-dia-em-alerta-maximo-de-calor\" target=\"_blank\" rel=\"noopener nofollow\">Rio enfrenta neste domingo o quinto dia em alerta máximo de calor.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/ondas-de-calor-sao-desastres-silenciosos-alerta-pesquisadora\" target=\"_blank\" rel=\"noopener nofollow\">Ondas de calor são desastres silenciosos, alerta pesquisadora.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/arborizacao-ajuda-reduzir-calor-extremo-nas-cidades-em-ate-8degc\" target=\"_blank\" rel=\"noopener nofollow\">Arborização ajuda a reduzir calor extremo nas cidades em até 8°C.</a></li></ul>Na última sexta-feira (25),<a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/acao-manda-restabelecer-fornecimento-de-energia-consumidores-no-rio\" target=\"_blank\" rel=\"noopener nofollow\"> o Núcleo de Defesa dos Direitos Humanos (Nudedh) da Defensoria Pública do Rio de Janeiro (DPRJ) obteve na Justiça uma liminar que determina à empresa privada o restabelecimento do fornecimento de energia elétrica em até 24 horas</a>. Em caso de descumprimento, foi fixada multa diária de R$ 500 mil.</p>\n\n<p>Na ação, a defensoria apresentou dados da concessionária que contabilizavam mais de 44 mil unidades consumidoras sem energia elétrica no dia 24 de dezembro.</p>\n\n<p><strong>Na manhã do feriado de Natal (25), 22.074 ainda estavam sem o serviço na capital, e havia registros de interrupções que ultrapassaram quatro dias.</strong></p>\n\n<p>Com temperaturas acima dos 40 graus Celsius (°C) e a cidade no nível máximo de alerta para o calor, <strong>a defensoria destaca que a falta de energia elétrica compromete a refrigeração dos ambientes, a conservação de alimentos e medicamentos, o abastecimento de água e o funcionamento de equipamentos médicos essenciais à manutenção da vida</strong>.</p>\n\n<p>Para este domingo, a previsão é que a máxima novamente chegue a 40°C.</p>\n\n<p>A Light afirma que reforçou o número de equipes nas ruas, com 1,4 mil profissionais empenhados para atender todas as ocorrências em um momento de eventos climáticos extremos e atípicos. Para auxiliar no alívio de carga, 200 geradores foram mobilizados para uso em contingência. </p><!-- scald=483758:cheio_8colunas -->\n            \n        \n    <!-- END scald=483758 -->\nPessoas se protegem durante onda de calor na região central do Rio de Janeiro. Foto: <strong>Fernando Frazão/Agência Brasil</strong><!--END copyright=483758-->\n\nDesigualdade\n\n<p>A defensoria ressalta que <strong>os impactos da falta de energia são sentidos de forma desigual pela população, atingindo especialmente moradores de favelas e periferias, crianças, pessoas idosas, gestantes, pessoas com deficiência e pessoas com doenças crônicas</strong>.</p>\n\n<blockquote>\n<p>“É fundamental compreender que a energia elétrica não é uma mercadoria qualquer, mas um serviço público essencial e indispensável à garantia de direitos humanos fundamentais”, afirma o subcoordenador do Nudedh, Lucas Nunes.</p>\n</blockquote>\n\n<p>“Nós não podemos naturalizar que, a cada verão, milhares de pessoas sejam privadas de um serviço público essencial. É obrigação do Poder Público fiscalizar com mais rigor essas concessões de serviços públicos essenciais.”</p>\n\n<p>A ação civil pública proposta pelo Nudedh requer a condenação da concessionária à reparação dos danos materiais e morais individuais sofridos pela população atingida, bem como ao pagamento de R$ 10 milhões por danos morais coletivos.</p>\n\nFurto de energia\n\n<p>Além de apontar eventos climáticos extremos e atípicos, a Light afirma que “o elevado número de ligações clandestinas provoca sobrecarga na rede elétrica e interrupções no serviço”.</p>\n\n<p>A concessionária também alega que, sobretudo em regiões com altos índices de furto de energia, “o consumo elevado e, muitas vezes, perdulário, sobrecarrega a rede elétrica, que já atende uma alta demanda”.</p>",
-   "imagem": "dados/imagens/milhares-de-cariocas-sofrem-quinto-dia-de-calor-extremo-sem-energia.jpg",
-   "autor": "Douglas Corrêa - repórter da Agência Brasil",
-   "data_iso": "2026-12-27T12:14:00-03:00",
-   "editoria": "Meio Ambiente",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/milhares-de-cariocas-sofrem-quinto-dia-de-calor-extremo-sem-energia",
-   "tags": [
-    "Onda de Calor",
-    "Emergência Ambiental",
-    "Calor Extremo",
-    "Rio de Janeiro",
-    "racismo ambiental",
-    "Energia Elétrica"
-   ]
-  },
-  {
-   "id": "banco-do-brasil-anuncia-pacote-de-apoio-vitimas-das-chuvas-em-ms",
-   "titulo": "Banco do Brasil anuncia pacote de apoio a vítimas das chuvas em MS",
-   "resumo": "O Banco do Brasil (BB) anunciou medidas emergenciais para apoiar famílias, empresas e produtores rurais atingidos pelas fortes chuvas registradas em Mato Grosso do Sul durante o Natal. O pacote inclui assistência humanitária, condições...",
-   "corpo_html": "<p>O Banco do Brasil (BB) anunciou medidas emergenciais para apoiar famílias, empresas e produtores rurais atingidos pelas <a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/mato-grosso-do-sul-sofre-com-chuvas-duas-mortes-foram-confirmadas\" target=\"_blank\" rel=\"noopener nofollow\">fortes chuvas registradas em Mato Grosso do Sul</a> durante o Natal.<strong> </strong></p>\n\n<p><strong>O pacote inclui assistência humanitária, condições especiais de crédito, prorrogação de financiamentos e atendimento prioritário para acionamento de seguros.</strong></p>\n\nCrédito para famílias\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/bb-alcanca-resultado-historico-em-avaliacao-socioambiental\" target=\"_blank\" rel=\"noopener nofollow\">BB alcança resultado histórico em avaliação socioambiental.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/banco-do-brasil-passa-vender-esim-dos-correios-por-aplicativo\" target=\"_blank\" rel=\"noopener nofollow\">Banco do Brasil passa a vender eSIM dos Correios por aplicativo.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/mato-grosso-do-sul-sofre-com-chuvas-duas-mortes-foram-confirmadas\" target=\"_blank\" rel=\"noopener nofollow\">Mato Grosso do Sul sofre com chuvas; duas mortes foram confirmadas.</a></li></ul>Entre as medidas para pessoas físicas está a possibilidade de carência de até 180 dias em operações de crédito consignado, tanto para novas contratações quanto para renovação de contratos existentes.</p>\n\n<p>A concessão dependerá de alinhamento com os empregadores e adequações operacionais nos convênios de consignação.</p>\n\n<p>Clientes com financiamentos imobiliários e empréstimos com garantia de imóvel também poderão solicitar o alongamento dos prazos de pagamento, mediante avaliação e alteração contratual.</p>\n\nApoio às empresas\n\n<p>Para ajudar empresas afetadas a manter as atividades e reorganizar o fluxo de caixa, o BB prepara condições especiais para postergação de parcelas de operações de crédito.</p>\n\n<p>A medida contempla as linhas BB Capital de Giro Digital, BB Giro Empresa e BB Financiamento PJ. As condições serão disponibilizadas aos clientes elegíveis após os procedimentos operacionais necessários.</p>\n\nMedidas para produtores\n\n<p>No agronegócio, o banco prevê a destinação emergencial de recursos de crédito rural para operações de custeio e investimento, incluindo financiamentos para construção e reforma de moradias rurais pelo Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf).</p>\n\n<p>Também está prevista a prorrogação simplificada de operações de crédito rural prejudicadas pela calamidade.</p>\n\n<p>Assessores técnicos do banco atuarão no registro de alertas de safra para identificar as perdas e agilizar a análise dos pedidos. Parceiros da instituição nos municípios atingidos também serão mobilizados para prestar assistência aos agricultores.</p>\n\n<p>No Programa de Garantia da Atividade Agropecuária (Proagro), o BB acionará peritos regionais e dará prioridade ao processamento dos comunicados de perdas das localidades afetadas.</p>\n\nApoio aos municípios\n\n<p>O pacote prevê atendimento prioritário aos gestores públicos para orientar o acesso a recursos emergenciais e a utilização do Cartão de Pagamento Defesa Civil.</p>\n\n<p>O banco também oferecerá suporte no pedido, na personalização e no envio dos cartões, facilitando a utilização dos recursos destinados às ações de resposta à calamidade e à recuperação dos municípios atingidos.</p>\n\nDoações\n\n<p>A Fundação Banco do Brasil destinará R$ 100 mil para ações de assistência, além de promover uma campanha nacional de arrecadação aberta a clientes, funcionários e à sociedade.</p>\n\n<p>Os recursos serão utilizados na compra de alimentos, kits de higiene e limpeza e outros itens de primeira necessidade. A distribuição ficará sob responsabilidade de instituições parceiras da Fundação BB que atuam nas regiões afetadas.</p>\n\n<p><strong>As contribuições podem ser feitas por transferência bancária ou Pix, em conta exclusiva aberta pelo banco:</strong></p>\n\n<ul>\n\t<li>Banco: Banco do Brasil (001);</li>\n\t<li>Agência: 1607-1;</li>\n\t<li>Conta corrente: 6.700-8;</li>\n\t<li>Chave Pix: pix.enchentes.ms@fundacaobb.org.br</li>\n</ul>\n\n<p>As informações também estão disponíveis nos canais oficiais, como aplicativo, terminais de autoatendimento e redes sociais da instituição.</p>",
-   "imagem": "dados/imagens/banco-do-brasil-anuncia-pacote-de-apoio-vitimas-das-chuvas-em-ms.jpg",
-   "autor": "Wellton Máximo - repórter da Agência Brasil",
-   "data_iso": "2026-12-27T11:00:00-03:00",
-   "editoria": "Economia",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-do-brasil-anuncia-pacote-de-apoio-vitimas-das-chuvas-em-ms",
-   "tags": [
-    "Mato Grosso do Sul",
-    "Banco do Brasil",
-    "Temporal",
-    "Chuva",
-    "Crédito"
-   ]
-  },
-  {
-   "id": "rio-enfrenta-neste-domingo-o-quinto-dia-em-alerta-maximo-de-calor",
-   "titulo": "Rio enfrenta neste domingo o quinto dia em alerta máximo de calor",
-   "resumo": "No nível máximo de alerta para o calor desde quarta-feira (23), a cidade do Rio de Janeiro deve ter mais um dia com temperaturas elevadas neste domingo, alcançando os 40 graus Celsius (°C). A Prefeitura do Rio de Janeiro pede que a...",
-   "corpo_html": "<p><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-registra-41degc-nesta-quarta-e-aciona-nivel-calor-5-pela-1a-vez\" target=\"_blank\" rel=\"noopener nofollow\">No nível máximo de alerta para o calor desde quarta-feira (23)</a>, a cidade do Rio de Janeiro deve ter mais um dia com temperaturas elevadas neste domingo, alcançando os 40 graus Celsius (°C). </p>\n\n<p><strong>A Prefeitura do Rio de Janeiro pede que a população redobre a atenção com idosos, crianças e animais de estiamação, além de reforçar a hidratação e buscar se abrigar em locais mais frescos</strong>.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/ondas-de-calor-sao-desastres-silenciosos-alerta-pesquisadora\" target=\"_blank\" rel=\"noopener nofollow\">Ondas de calor são desastres silenciosos, alerta pesquisadora.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/arborizacao-ajuda-reduzir-calor-extremo-nas-cidades-em-ate-8degc\" target=\"_blank\" rel=\"noopener nofollow\">Arborização ajuda a reduzir calor extremo nas cidades em até 8°C.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/com-temperatura-elevada-rio-entra-no-quarto-dia-com-nivel-de-calor-5\" target=\"_blank\" rel=\"noopener nofollow\">Com temperatura elevada, Rio entra no quarto dia com nível de Calor 5.</a></li></ul>No sábado (26), o Instituto Nacional de Meteorologia registrou a temperatura máxima de 40°C, às 15h, na Vila Militar, na zona oeste da cidade. O índice de calor máximo, entretanto, chegou a 44.9°C às 12h, segundo o Centro de Operações e Resiliência da Prefeitura do Rio (COR-Rio).</p>\n\n<p>Para este domingo, a previsão é que a máxima novamente chegue a 40°C. A temperatura deve cair na segunda-feira (28), quando é esperada chuva fraca isolada no período da madrugada, e fraca a moderada isolada durante a tarde e a noite.</p>\n\n<p>Na quarta-feira (30), os termômetros devem voltar a atingir os 40°C.</p>\n\nRiscos à saúde\n\n<p>A Secretaria Municipal de Saúde do Rio de Janeiro orienta que a população fique atenta aos sinais do estresse térmico no corpo:</p>\n\n<ul>\n\t<li>queimaduras pela exposição solar;</li>\n\t<li>suor excessivo, que pode causar desidratação; </li>\n\t<li>insolação, que pode acontecer inclusive na sombra; </li>\n\t<li>alterações no metabolismo, como a interferência na pressão arterial e a descompensação cardiovascular. </li>\n</ul>\n\n<p><strong>Sintomas como tontura, fraqueza, sede intensa mesmo após ingestão de líquidos ou dor de cabeça forte e persistente devem ser interpretados como motivos para procurar uma unidade de saúde imediatamente.</strong></p>\n\n<p>A SMS recomenda beber bastante água, dar preferência a locais frescos e procurar refrescar a pele com borrifadas de água, lavagem do rosto e compressas frias em áreas de dobra, como pescoço e axilas.</p>\n\nRecomendações\n\n<p>Com o calor extremo, as recomendações do Centro de Operações da Prefeitura do Rio de Janeiro (COR-Rio) são:</p>\n\n<ul>\n\t<li>mesmo sem ter sede, aumentar a ingestão de água ou de sucos de frutas naturais, sem adição de açúcar;</li>\n\t<li>consumir alimentos leves, como frutas e saladas;</li>\n\t<li>usar roupas leves e frescas;</li>\n\t<li>evitar bebidas alcoólicas com elevado teor de açúcar;</li>\n\t<li>acompanhar as informações sobre os níveis de calor junto ao COR e à Secretaria Municipal de Saúde;</li>\n\t<li>usar filtro solar e evitar exposição direta ao sol, em especial, das 10h às 16h;</li>\n\t<li>não deixar de tomar medicamentos de rotina.</li>\n</ul>\n\n<p><strong>Sobre esse último ponto, a prefeitura alertou que as pessoas com hipertensão, diabetes ou insuficiência cardíaca podem ser as mais prejudicadas com o calor.</strong></p>\n\n<blockquote>\n<p>“Em caso de mal-estar, tontura ou demais sintomas provocados em decorrência do estresse térmico, procure uma unidade municipal de saúde”, indicou o Centro de Operações.</p>\n</blockquote>\n\nPontos de hidratação e resfriamento\n\n<p>A administração municipal recomenda que a população busque postos de resfriamento e hidratação em prédios públicos e também em unidades de saúde caso precise. A lista dos locais está disponível na página do <a href=\"https://cor.rio/\" target=\"_blank\" rel=\"noopener nofollow\">COR-Rio</a>.</p>\n\n<p>Os pontos de resfriamento são espaços públicos disponibilizados em diferentes regiões da cidade, como parques, vilas olímpicas, bibliotecas e equipamentos culturais. Nesses espaços, a população encontra água potável, banheiros e áreas de sombra ou climatizadas, que oferecem melhores condições para se proteger das altas temperaturas.</p>\n\n<p><strong>Neste domingo, 24 unidades de atenção primária à saúde, entre clínicas da família e centros municipais de saúde, funcionarão das 9h às 16h exclusivamente como pontos de hidratação</strong>.</p>\n\n<p>A população também poderá acessar 15 Unidades de Pronto Atendimento (UPAs), nove centros de emergência regional (CERs) e dez hospitais de emergência e pronto atendimento da prefeitura, que funcionam 24 horas.</p>",
-   "imagem": "dados/imagens/rio-enfrenta-neste-domingo-o-quinto-dia-em-alerta-maximo-de-calor.jpg",
-   "autor": "Douglas Corrêa - repórter da Agência Brasil",
-   "data_iso": "2026-12-27T10:48:00-03:00",
-   "editoria": "Meio Ambiente",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-enfrenta-neste-domingo-o-quinto-dia-em-alerta-maximo-de-calor",
-   "tags": [
-    "Calor Extremo",
-    "Calor",
-    "Rio de Janeiro",
-    "El Niño",
-    "Prefeitura do rio de Janeiro"
-   ]
-  },
-  {
-   "id": "pf-prende-advogado-investigado-por-incitar-atentado-contra-lula",
-   "titulo": "PF prende advogado investigado por incitar atentado contra Lula",
-   "resumo": "A Polícia Federal (PF) prendeu no sábado (26) o advogado Matheus Diniz Sathler Garcia, investigado por incitar um atentado contra o presidente Luiz Inácio Lula da Silva e seus apoiadores durante a cerimônia de posse presidencial, marcada...",
-   "corpo_html": "<p>A Polícia Federal (PF) prendeu no sábado (26) o advogado Matheus Diniz Sathler Garcia, investigado por incitar um atentado contra o presidente Luiz Inácio Lula da Silva e seus apoiadores durante a cerimônia de posse presidencial, marcada para 5 de janeiro, em Brasília.</p>\n\n<p>A prisão foi realizada pela Força Integrada de Combate ao Crime Organizado em Minas Gerais (Ficco/MG), após diligências da PF que permitiram localizar o investigado. Ele foi abordado pela Polícia Rodoviária Federal (PRF) e encaminhado à Delegacia da Polícia Federal em Uberlândia (MG).</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/planalto-afirma-que-seguranca-para-a-posse-de-lula-esta-garantida\" target=\"_blank\" rel=\"noopener nofollow\">Planalto afirma que segurança para a posse de Lula está garantida.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/governo-confirma-mais-31-atracoes-musicais-para-posse-de-lula\" target=\"_blank\" rel=\"noopener nofollow\">Governo confirma mais 31 atrações musicais para a posse de Lula.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/governo-cria-grupo-para-coordenar-posse-presidencial-de-2027\" target=\"_blank\" rel=\"noopener nofollow\">Governo cria grupo para coordenar posse presidencial de 2027.</a></li></ul><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/planalto-afirma-que-seguranca-para-a-posse-de-lula-esta-garantida\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Planalto afirma que segurança para a posse de Lula está garantida</a></p>\n\n<p>Em comunicado, a Polícia Federal informou que <strong>o advogado é investigado por ameaças contra o chefe do Executivo e incentivo à prática de atos violentos</strong>.</p>\n\n<p>“O preso está sendo encaminhado à Delegacia de Polícia Federal em Uberlândia para os procedimentos de polícia judiciária cabíveis, e as investigações prosseguem para o completo esclarecimento dos fatos”, informa o texto divulgado pela Comunicação Social da Polícia Federal em Minas Gerais.</p>\n\nAmeaças nas redes\n\n<p><strong>O inquérito contra Sathler foi instaurado em 22 de dezembro, após a divulgação de vídeos nas redes sociais em que o advogado convocava seguidores para impedir a posse de Lula em seu quarto mandato como presidente da República</strong>.</p>\n\n<p>Nas gravações, ele fazia referências a uma suposta mobilização contra o governo e incentivava a utilização de armas de fogo em ataques contra o presidente e apoiadores do Partido dos Trabalhadores (PT).</p>\n\n<p>Em uma das publicações, Sathler convocou seguidores para o que chamou de “batalha final” e afirmou que Lula não deveria assumir o cargo. Também fez declarações que estimulavam a violência contra pessoas identificadas como apoiadoras do presidente.</p>\n\n<p><strong>Mesmo após a repercussão do primeiro vídeo e a abertura do inquérito, o advogado criou outro perfil nas redes sociais e publicou outra gravação com manifestações ainda mais explícitas de incentivo à violência</strong>.</p>\n\nHistórico de ameaças\n\n<p>Esta não é a primeira vez que Matheus Diniz Sathler Garcia entra na mira da Polícia Federal por declarações contra um presidente da República.</p>\n\n<p><strong>Em 2015, ele foi indiciado por incitação ao crime após divulgar um vídeo com ameaças de morte contra a então presidente Dilma Rousseff</strong>. Na ocasião, a Justiça Federal determinou medidas cautelares contra o advogado.</p>\n\n<p>Sathler também disputou uma vaga na Câmara dos Deputados pelo PSDB do Distrito Federal, em 2014. Ele recebeu 1.415 votos, mas não foi eleito.</p>\n\n<p>Nas redes sociais, o advogado se apresenta como apoiador do senador Flávio Bolsonaro (PL-RJ), derrotado por Lula na disputa presidencial deste ano.</p>\n\nAfastamento no DF\n\n<p><strong>Após a prisão, o Governo do Distrito Federal determinou o afastamento preventivo de Sathler do cargo público que ocupa na Secretaria de Educação</strong>.</p>\n\n<p>A governadora Celina Leão também ordenou a abertura de um Processo Administrativo Disciplinar (PAD) para apurar a conduta do servidor na esfera administrativa.</p>\n\n<p>O procedimento ficará sob responsabilidade da Controladoria-Geral do Distrito Federal. O afastamento foi determinado enquanto os fatos investigados pelas autoridades policiais são apurados.</p>\n\nOperação Ante Impetum\n\n<p>A prisão ocorre em meio ao reforço das medidas de segurança para a cerimônia de posse presidencial, prevista para 5 de janeiro, em Brasília.</p>\n\n<p><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/operacao-busca-15-suspeitos-de-planejar-ataques-em-brasilia\" target=\"_blank\" rel=\"noopener nofollow\">Na quarta-feira (23), a Polícia Civil do Distrito Federal deflagrou a Operação Ante Impetum</a>, com apoio de órgãos federais, para investigar uma rede suspeita de planejar ataques contra instituições públicas na capital federal.</p>\n\n<p>A operação cumpriu 15 mandados de busca e apreensão em oito estados: Goiás, Rio de Janeiro, Santa Catarina, Pernambuco, São Paulo, Minas Gerais, Paraná e Mato Grosso. A ação também resultou em prisões em flagrante.</p>\n\n<p><strong>Entre os locais mencionados como alvos pelos investigados estavam o Congresso Nacional, o Senado Federal, o Palácio do Planalto, o aeroporto e o metrô de Brasília</strong>.</p>\n\n<p>As apurações apontam que os suspeitos discutiam possíveis ações violentas no período próximo à posse presidencial e <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/grupo-suspeito-de-planejar-ataques-no-df-mantinha-banco-de-talentos\" target=\"_blank\" rel=\"noopener nofollow\">mantinham um \"banco de talentos\" informal para recrutar integrantes para a rede</a>. A Polícia Federal mantém as investigações sobre as ameaças atribuídas a Sathler e a participação de outros envolvidos.</p>",
-   "imagem": "dados/imagens/pf-prende-advogado-investigado-por-incitar-atentado-contra-lula.jpg",
-   "autor": "Wellton Máximo – Repórter da Agência Brasil",
-   "data_iso": "2026-12-27T10:17:00-03:00",
-   "editoria": "Justiça",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pf-prende-advogado-investigado-por-incitar-atentado-contra-lula",
-   "tags": [
-    "Lula",
-    "posse presidencial",
-    "Operação Ante Impetum",
-    "Polícia Federal",
-    "Brasília"
-   ]
-  },
-  {
-   "id": "projeto-vai-reintroduzir-antas-em-area-de-mata-atlantica-no-rio",
-   "titulo": "Projeto vai reintroduzir antas em área de Mata Atlântica no Rio",
-   "resumo": "Quatro antas serão reintroduzidas na Mata Atlântica de Guapimirim, município da Região Metropolitana do Rio de Janeiro, pelo projeto Refauna, em parceria com a Petrobras. Os mamíferos são da espécie Tapirus terrestris, extinta há mais de...",
-   "corpo_html": "<p>Quatro antas serão reintroduzidas na Mata Atlântica de Guapimirim, município da Região Metropolitana do Rio de Janeiro, pelo projeto Refauna, em parceria com a Petrobras. Os mamíferos são da espécie <em>Tapirus terrestris</em>, extinta há mais de 100 anos na região.</p>\n\n<p>Os animais saíram do refúgio biológico da Itaipu Binacional, no Paraná, e chegaram ao Parque Estadual dos Três Picos no dia 9 de dezembro.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-11/extinta-na-natureza-ararinha-azul-nasce-no-zoologico-de-sao-paulo\" target=\"_blank\" rel=\"noopener nofollow\">Extinta na natureza, ararinha-azul nasce no zoológico de São Paulo.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/catalogo-reune-informacoes-de-quase-190-mil-especies-da-biodiversidade\" target=\"_blank\" rel=\"noopener nofollow\">Catálogo reúne informações de quase 190 mil espécies da biodiversidade.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/caatinga-pampa-e-pantanal-60-da-flora-analisada-esta-sob-ameaca\" target=\"_blank\" rel=\"noopener nofollow\">Caatinga, Pampa e Pantanal: 60% da flora analisada está sob ameaça.</a></li></ul>O processo de adaptação no parque ainda vai levar cerca de dois meses da antes da soltura, o que aumenta as chances de sobrevivência na mata.</p>\n\n<p><strong>A expectativa do projeto é de que o grupo, composto por dois machos e duas fêmeas, procrie e restabeleça a espécie na natureza</strong>.</p><!-- scald=483476:cheio_8colunas -->\n            \n        \n    <!-- END scald=483476 -->\n<!--copyright=483476-->Reintrodução de antas na Mata Atlântica. Foto: <strong>Vitor Marigo/Divulgação</strong><!--END copyright=483476-->\n\nImportância ambiental\n\n<p>Segundo a Fundação SOS Mata Atlântica, o bioma tem a floresta mais devastada do Brasil. Em 2023, o Instituto Brasileiro de Geografia e Estatística (IBGE) constatou ainda que <a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2023-05/mata-atlantica-tem-maior-numero-de-especies-ameacadas-diz-pesquisa\" target=\"_blank\" rel=\"noopener nofollow\">a Mata Atlântica concentra o maior número de espécies de plantas e animais ameaçados de extinção</a>.  </p>\n\n<p>Para a coordenadora geral do projeto Refauna Mais, Joana Macedo, o retorno das antas, conhecidas como “jardineiras da floresta”, significa uma nova oportunidade de regeneração do ecossistema.</p>\n\n<blockquote>\n<p>“Trazer de volta os animais também restaura o ambiente, especialmente os que dispersam sementes, porque eles são ótimos plantadores de árvores”, destacou.</p>\n</blockquote>\n\n<p>Em vida livre, as antas poderão interagir com 352 espécies de plantas. Segundo a coordenadora, a espécie é essencial para o plantio de árvores com sementes de grande porte.</p>\n\n<p>“Ela [a anta] come em grande quantidade, anda grandes distâncias e consegue ingerir sementes grandes que um dispersor pequeno, como um passarinho ou um roedor, não consegue”, acrescentou.</p>\n\n \n\n<!-- scald=483475:cheio_8colunas -->\n            \n        \n    <!-- END scald=483475 -->\n<!--copyright=483475-->Reintrodução de antas na Mata Atlântica. Foto: <strong>Vitor Marigo/Divulgação</strong><!--END copyright=483475-->\n\nPróximos passos\n\n<p><strong>Depois de soltas, as antas vão usar colares com GPS por cerca de um ano</strong>. O acompanhamento continuará por armadilhas fotográficas e com a ajuda de moradores, que podem enviar fotos e vídeos para o projeto quando avistarem os animais.</p>\n\n<p>Pesquisas futuras do Refauna, em parceria com a Embrapa Solos, vão estimar o nível de participação das antas na retenção de carbono no solo. As árvores que crescem a partir das sementes que elas espalham capturam o gás carbônico (CO₂), o principal gás responsável pelo aquecimento global quando acumulado na atmosfera.</p>\n\n<p>“O retorno desses animais não só contribui com a questão da crise de biodiversidade, como também para a pauta climática. A gente vai demonstrar isso a partir desses estudos com carbono”, concluiu a coordenadora.</p>\n\n<p><em>*Estagiária sob supervisão da jornalista Mariana Tokarnia.</em></p>",
-   "imagem": "dados/imagens/projeto-vai-reintroduzir-antas-em-area-de-mata-atlantica-no-rio.jpg",
-   "autor": "Ana Beatriz Oliveira*",
-   "data_iso": "2026-12-27T09:49:00-03:00",
-   "editoria": "Meio Ambiente",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/projeto-vai-reintroduzir-antas-em-area-de-mata-atlantica-no-rio",
-   "tags": [
-    "Mata Atlântica",
-    "Rio de Janeiro",
-    "biodiversidade",
-    "anta",
-    "Guapimirim",
-    "Parque Estadual dos Três Picos"
-   ]
-  },
-  {
-   "id": "cidade-de-sao-paulo-tem-dia-mais-quente-do-ano-com-372degc",
-   "titulo": "Cidade de São Paulo tem dia mais quente do ano, com 37,2°C",
-   "resumo": "Os termômetros na capital São Paulo registraram neste sábado (26) a maior temperatura do ano: 37,2 graus Celsius (°C). O dado é do Instituto Nacional de Meteorologia (Inmet) e a marca foi aferida no bairro de Interlagos, Zona Sul da...",
-   "corpo_html": "<p><strong>Os termômetros na capital São Paulo registraram neste sábado (26) a maior temperatura do ano: 37,2 graus Celsius (°C). O dado é do Instituto Nacional de Meteorologia (Inmet) e a marca foi aferida no bairro de Interlagos, Zona Sul da capital paulista, às 15h.</strong></p>\n\n<p>Apesar da temperatura elevada, a máxima histórica ainda são os 37,8°C registrados em 2014.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/com-temperatura-elevada-rio-entra-no-quarto-dia-com-nivel-de-calor-5\" target=\"_blank\" rel=\"noopener nofollow\">Com temperatura elevada, Rio entra no quarto dia com nível de Calor 5.</a></li></ul>A cidade de São Paulo vem quebrando recordes de calor nesta semana. <strong>Na última quinta (25), os termômetros marcaram 36,6°C, que foi a maior temperatura para um dia de Natal em 83 anos, desde 1943.</strong></p>\n\n<p>Segundo a Defesa Civil de São Paulo, a onda de calor vai persistir em todo o estado até a próxima quinta-feira (31), mantendo temperaturas elevadas em praticamente todas as regiões.</p>\n\n<p>As máximas devem chegar a pelo menos 35°C, com possibilidade de atingir 42°C em pontos isolados das regiões oeste e noroeste.</p>\n\n<p>Ainda de acordo com a Defesa Civil, a passagem de uma frente fria no domingo (27) e segunda-feira (28) cria condições para tempestades com raios, granizo e rajadas de vento que podem chegar a 75 quilômetros por hora (km/h).</p>",
-   "imagem": "dados/imagens/cidade-de-sao-paulo-tem-dia-mais-quente-do-ano-com-372degc.jpg",
-   "autor": "Agência Brasil",
-   "data_iso": "2026-12-26T17:08:00-03:00",
-   "editoria": "Meio Ambiente",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/cidade-de-sao-paulo-tem-dia-mais-quente-do-ano-com-372degc",
-   "tags": [
-    "Calor",
-    "Emergência Ambiental",
-    "São Paulo",
-    "Inmet",
-    "meteorologia"
-   ]
-  },
-  {
-   "id": "policia-do-rio-apura-morte-de-jovem-na-cidade-de-deus",
-   "titulo": "Polícia do Rio apura morte de jovem na Cidade de Deus",
-   "resumo": "A Polícia Civil do Rio de Janeiro investiga a morte do adolescente de 16 anos, Daniel dos Santos, após ser atingido no peito por um disparo na Cidade de Deus, zona sudoeste do Rio. De acordo com a Secretaria de Estado da Polícia Civil...",
-   "corpo_html": "<p><strong>A Polícia Civil do Rio de Janeiro investiga a morte do adolescente de 16 anos, Daniel dos Santos, após ser atingido no peito por um disparo na Cidade de Deus, zona sudoeste do Rio.</strong></p>\n\n<p>De acordo com a Secretaria de Estado da Polícia Civil (Sepol), as investigações estão sob responsabilidade da Delegacia de Homicídios da Capital (DHC). Segundo o órgão, a denúncia da família de que a bala que feriu o jovem teria saído da arma de um policial militar está sendo investigada.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-lar-de-idosos-deixa-14-mortos-em-porto-belo-sc\" target=\"_blank\" rel=\"noopener nofollow\">Incêndio em lar de idosos deixa 14 mortos em Porto Belo (SC) .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/acao-manda-restabelecer-fornecimento-de-energia-consumidores-no-rio\" target=\"_blank\" rel=\"noopener nofollow\">Justiça manda restabelecer energia a consumidores no Rio.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/casa-de-idosos-em-porto-belo-estava-com-alvara-regular-diz-prefeitura\" target=\"_blank\" rel=\"noopener nofollow\">Casa de idosos em Porto Belo estava com alvará regular, diz prefeitura.</a></li></ul>“A arma de um policial militar envolvido foi recolhida e será submetida à perícia. Testemunhas são ouvidas e outras diligências estão em andamento para esclarecer os fatos.”</p>\n\n<p><strong>Em vídeos postados nas redes sociais, moradores e parentes mostram a revolta com a morte do jovem. Em áudio, uma mulher afirma que Daniel estava com amigos soltando bombinhas quando foi atingido.</strong></p>\n\n<p>“Ele estava soltando bombinha do lado do DPO [Destacamento de Policiamento Ostensivo da Polícia Militar]. Ele e mais umas crianças. Aí o policial atirou e o tiro pegou no tórax. O menino já caiu morto.”</p>\n\n<p><strong>A família quer que as imagens das câmeras ao redor do DPO sejam analisadas nas investigações. </strong>“Tem três câmeras aqui, todas funcionando. Dá para ver pelo infravermelho. Lá de cima soltaram um tiro e mataram o moleque. Aí eu pergunto para vocês. Como é que a favela não se revolta desse jeito?”, afirmou o parente indignado com a morte de Daniel.</p>\n\nProtesto\n\n<p><strong>Moradores da Cidade de Deus e familiares do adolescente protestaram pela morte do adolescente na madrugada deste sábado (26), em frente à Unidade de Polícia Pacificadora (UPP), da Cidade de Deus.</strong> Os manifestantes atravessaram um ônibus na Estrada Miguel Salazar Mendes de Moraes, uma das principais vias da localidade, e atearam fogo em lixeiras.</p>\n\n<p><strong>Daniel foi levado para uma Unidade de Pronto Atendimento (UPA) da região, mas chegou sem vida.</strong></p>\n\n<p>“A coordenação da UPA Cidade de Deus informa que a vítima chegou à unidade na madrugada deste sábado (26) já sem vida. A equipe médica realizou manobras de reanimação, mas, infelizmente, não foi possível reverter o quadro”, informou em nota, acrescentando que o corpo foi encaminhado ao Instituto Médico Legal (IML).</p>\n\n<p>Também em nota, a assessoria de imprensa da Secretaria de Estado de Polícia Militar (SEPM) informou que, conforme o comando do 18º BPM (Jacarepaguá), um adolescente foi atingido por disparo de arma de fogo na Cidade de Deus, na madrugada deste sábado (26). “Ele foi socorrido e encaminhado a uma Unidade de Pronto Atendimento da região, mas não resistiu aos ferimentos”.</p>\n\n<p><strong>A nota destaca que a Corregedoria-Geral da Corporação também apura as circunstâncias do ocorrido. “Foi acionada e atua para esclarecer os fatos. A secretaria colabora integralmente com as investigações conduzidas pela Polícia Civil”, completou.</strong></p>\n\n<p>A SEPM acrescentou que durante a manifestação de parentes e moradores após o jovem ser atingido, equipes de Rondas Especiais e Controle de Multidão (Recom) e do 18º BPM atuaram no local, e a situação foi controlada. “O policiamento permanece reforçado na região.”</p>",
-   "imagem": "dados/imagens/policia-do-rio-apura-morte-de-jovem-na-cidade-de-deus.jpg",
-   "autor": "Cristina Indio do Brasil - Repórter da Agência Brasil",
-   "data_iso": "2026-12-26T17:00:00-03:00",
-   "editoria": "Geral",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-do-rio-apura-morte-de-jovem-na-cidade-de-deus",
-   "tags": [
-    "Polícia do Rio",
-    "morte de jovem",
-    "Daniel dos Santos",
-    "adolescente",
-    "Cidade de Deus"
-   ]
-  },
-  {
    "id": "palmeirenses-gomez-e-flaco-disputam-rei-da-america-com-messi-e-paredes",
    "titulo": "Palmeirenses Gómez e Flaco disputam Rei da America com Messi e Paredes",
    "resumo": "Campeões da Libertadores e da Copa do Brasil em 2026, o zagueiro Gustavo Gómez e o atacante Flaco López, do Palmeiras, estão na final do prêmio Rei da América de 2026. A premiação é uma realização do jornal El País, do Uruguai. Os atletas...",
@@ -1544,25 +1669,6 @@ window.GM_DADOS = {
     "Palmeiras",
     "Flaco López",
     "Gustavo Gómez"
-   ]
-  },
-  {
-   "id": "caso-master-fachin-da-prazo-de-5-dias-para-mendonca-rebater-pgr",
-   "titulo": "Caso Master: Fachin dá prazo de 5 dias para Mendonça rebater PGR",
-   "resumo": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, estabeleceu, neste sábado (26), o prazo de cinco dias corridos, a contar de 7 de janeiro, para que o ministro André Mendonça se manifeste, caso queira, sobre o pedido...",
-   "corpo_html": "<p><strong>O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, estabeleceu, neste sábado (26), o prazo de cinco dias corridos, a contar de 7 de janeiro, para que o ministro André Mendonça se manifeste, caso queira, sobre o pedido da Procuradoria-Geral da República (PGR) para afastá-lo da relatoria do caso Master. </strong></p>\n\n<p><a href=\"https://noticias.stf.jus.br/postsnoticias/presidente-do-stf-abre-prazo-para-ministro-andre-mendonca-se-manifestar-sobre-pedido-de-mudanca-de-relatoria-do-caso-master/\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt;Confira decisão do STF</a> </p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pgr-pede-que-fachin-reassuma-relatoria-do-caso-master\" target=\"_blank\" rel=\"noopener nofollow\">PGR pede que Fachin reassuma relatoria do caso Master.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mais-57-condenados-pelos-atos-golpistas-tem-pena-reduzida\" target=\"_blank\" rel=\"noopener nofollow\">Mais 57 condenados pelos atos golpistas têm pena reduzida.</a></li></ul>Na decisão, Fachin determinou que seja dada ciência oficial ao colega sobre a solicitação, \"facultando-lhe, querendo, manifestar-se\" dentro do período fixado </p>\n\n<p><strong>A solicitação foi protocolada pela PGR na véspera de Natal (24). No documento, a procuradoria pede o \"afastamento imediato\" de Mendonça e a troca definitiva do responsável pelo processo. </strong></p>\n\n<p>A sugestão é que a relatoria passe diretamente para a Presidência do STF ou, como segunda opção, seja feita \"a redistribuição dos feitos mediante sorteio, com a exclusão de outros ministros\".</p>\n\nRelatoria\n\n<p>Mesmo com o pedido da PGR, Fachin avaliou que é necessário ouvir André Mendonça antes de tomar qualquer decisão sobre o caso. No despacho, o presidente justificou que a etapa é indispensável \"em atenção à garantia do juiz natural e às atribuições regimentais do Ministro Relator\".</p>\n\n<p><strong>Apesar de o Judiciário estar em período de recesso e férias, Fachin destacou que o regimento do STF \"contempla a prática de atos durante o recesso e as férias forenses\", o que permite a tomada de decisões como essa fora do calendário regular.</strong></p>\n\n<p>Em nota à imprensa, o STF reforçou que, embora haja solicitação do afastamento de Mendonça, a PGR não pediu expressamente que a medida fosse adotada sem ouvir o atual relator. “Nem apresentou razões específicas para dispensar essa etapa\". </p>\n\nMérito\n\n<p>O presidente do STF deixou claro que a notificação enviada neste sábado é uma etapa inicial.</p>\n\n<blockquote>\n<p>\"Não implica recebimento do requerimento, definição de sua natureza jurídica ou instauração de incidente processual\". </p>\n</blockquote>\n\n<p><strong>Segundo Fachin, ficam \"integralmente reservados para momento ulterior os exames de admissibilidade, cabimento, urgência e eventual procedência\". Com isso, a análise a respeito da solicitação da PGR ficará para depois do prazo dado ao ministro André Mendonça.</strong></p>",
-   "imagem": "dados/imagens/caso-master-fachin-da-prazo-de-5-dias-para-mendonca-rebater-pgr.jpg",
-   "autor": "Luiz Claudio Ferreira - Repórter da Agência Brasil",
-   "data_iso": "2026-12-26T15:24:00-03:00",
-   "editoria": "Justiça",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/caso-master-fachin-da-prazo-de-5-dias-para-mendonca-rebater-pgr",
-   "tags": [
-    "stf",
-    "Caso Master",
-    "Edson Fachin",
-    "André Mendonça",
-    "PGR"
    ]
   },
   {
@@ -1601,23 +1707,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "capital-paulista-registra-natal-mais-quente-desde-1943",
-   "titulo": "Capital paulista tem Natal mais quente desde 1943",
-   "resumo": "A capital paulista registrou, nesta sexta-feira (25), a maior temperatura em um dia de Natal desde o início das medições meteorológicas na estação do Mirante de Santana, zona norte da cidade, em 1943. Até às 15h, os termômetros chegaram a...",
-   "corpo_html": "<p>A capital paulista registrou, nesta sexta-feira (25), a maior temperatura em um dia de Natal desde o início das medições meteorológicas na estação do Mirante de Santana, zona norte da cidade, em 1943. Até às 15h, os termômetros chegaram a 36,6 °C, superando o recorde anterior para a data, de 35,9 °C, registrado na estação em 2025.</p>\n\n<p>Os dados são do Centro de Gerenciamento de Emergências (CGE) da Defesa Civil do Estado de São Paulo.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/ondas-de-calor-sao-desastres-silenciosos-alerta-pesquisadora\" target=\"_blank\" rel=\"noopener nofollow\">Ondas de calor são desastres silenciosos, alerta pesquisadora.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/arborizacao-ajuda-reduzir-calor-extremo-nas-cidades-em-ate-8degc\" target=\"_blank\" rel=\"noopener nofollow\">Arborização ajuda a reduzir calor extremo nas cidades em até 8°C.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/calor-deve-predominar-na-maior-parte-do-pais\" target=\"_blank\" rel=\"noopener nofollow\">Onda de calor predomina em grande parte do país neste Natal .</a></li></ul>Na quinta-feira (24), a cidade registrou a temperatura mais alta do ano: 36,9ᵒC. Neste caso, o registro foi feito pela estação meteorológica de Interlagos. No Mirante do Santana, o termômetro havia registrado 36ᵒC.</p>\n\n<p>Segundo a Defesa Civil, o calor intenso continua em todo o estado até amanhã (26), mantendo a sensação de abafamento e a possibilidade de pancadas isoladas de chuva. No Vale do Ribeira e em algumas localidades do interior, as temperaturas podem ultrapassar os 40 °C. A previsão é que novos recordes ainda podem ser registrados.</p>\n\nOrientações da Defesa Civil \n\n<p><strong>No calor:</strong></p>\n\n<p>* Beba água regularmente;</p>\n\n<p>* Evite exposição prolongada ao sol e reduza atividades físicas nos horários mais quentes;</p>\n\n<p>* Mantenha os ambientes arejados;</p>\n\n<p>* Redobre a atenção com crianças, idosos e pessoas com doenças crônicas;</p>\n\n<p>* Garanta água fresca e sombra aos animais de estimação;</p>\n\n<p>* Nunca deixe crianças ou animais dentro de veículos estacionados.</p>\n\n<p><strong>Em caso de chuva forte e raios:</strong></p>\n\n<p>* Busque abrigo em locais fechados;</p>\n\n<p>* Evite áreas abertas e não se abrigue sob árvores;</p>\n\n<p>* Não enfrente áreas alagadas nem tente atravessar enxurradas, a pé ou de carro.</p>\n\n<p><strong>Em áreas de risco:</strong></p>\n\n<p>* Observe sinais de deslizamento, como rachaduras no solo e nas paredes, inclinação de árvores e postes, água barrenta e estalos no terreno;</p>\n\n<p>* Ao ouvir qualquer ruído, deixe o local imediatamente.</p>\n\n<p>A população pode receber alertas da Defesa Civil por SMS, enviando o CEP para o número 40199. Em situações de emergência, os telefones são 199, da Defesa Civil, e 193, do Corpo de Bombeiros.</p>",
-   "imagem": "dados/imagens/capital-paulista-registra-natal-mais-quente-desde-1943.jpg",
-   "autor": "Camila Boehm - Repórter da Agência Brasil",
-   "data_iso": "2026-12-26T09:24:00-03:00",
-   "editoria": "Meio Ambiente",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/capital-paulista-registra-natal-mais-quente-desde-1943",
-   "tags": [
-    "São Paulo",
-    "capital paulista",
-    "dia mais quente"
-   ]
-  },
-  {
    "id": "exposicao-no-rio-traz-historia-de-quilombos-do-para-e-do-maranhao",
    "titulo": "Exposição no Rio traz a história de quilombos do Pará e do Maranhão",
    "resumo": "A exposição Entre Mares, Rios e Florestas: Ofícios Quilombolas no Pará e no Maranhão, dá ao visitante a oportunidade de conhecer e observar uma história cultural ancestral, que pela resiliência de seus representantes permanece para futuras...",
@@ -1634,25 +1723,6 @@ window.GM_DADOS = {
     "UFOPA",
     "Pará",
     "Maranhão"
-   ]
-  },
-  {
-   "id": "perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027",
-   "titulo": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
-   "resumo": "O perdão das dívidas previdenciárias dos microempreendedores individuais (MEIs) no ano que vem será automático e gratuito, sem a necessidade de solicitação. O cancelamento começará em 1º de janeiro de 2027 e beneficiará cerca de 4 milhões...",
-   "corpo_html": "<p>O perdão das dívidas previdenciárias dos microempreendedores individuais (MEIs) no ano que vem será automático e gratuito, sem a necessidade de solicitação.</p>\n\n<p><strong>O cancelamento começará em 1º de janeiro de 2027 e beneficiará cerca de 4 milhões de contribuintes</strong>, segundo a Procuradoria-Geral da Fazenda Nacional (PGFN).</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-06/mtur-microempreendedoras-vitimas-de-violencia-terao-credito-especial\" target=\"_blank\" rel=\"noopener nofollow\">Microempreendedoras vítimas de violência terão crédito especial.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-10/perdao-das-dividas-de-meis-e-medida-fiscal-necessaria-diz-ministro\" target=\"_blank\" rel=\"noopener nofollow\">Perdão das dívidas de MEIs é medida fiscal “necessária”, diz ministro.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-10/perdao-de-dividas-e-novo-teto-do-mei-entenda-o-que-muda\" target=\"_blank\" rel=\"noopener nofollow\">Perdão de dívidas e novo teto do MEI: entenda o que muda.</a></li></ul>Serão zerados os débitos federais do empreendedor com o Instituto Nacional do Seguro Social (INSS) vencidos até 13 de outubro de 2026.</p>\n\n<p>Tanto os inscritos na Dívida Ativa da União quanto os não inscritos e administrados pela Receita Federal estão incluídos no cancelamento. Juros e multas também serão abatidos. </p>\n\nDívida Ativa da União\n\n<p>No caso dos débitos inscritos na Dívida Ativa da União, basta acessar a página <a href=\"https://www.regularize.pgfn.gov.br/\" target=\"_blank\" rel=\"noopener nofollow\">Regularize</a> e verificar se o código de receita 1573 consta no extrato detalhado.</p>\n\n<p><strong>A PGFN recomenda que o contribuinte aguarde até 10 de janeiro para consultar se o saldo foi zerado no portal</strong>. As dívidas não inscritas podem ser acompanhadas no <em>site</em> de serviços da Receita Federal.</p>\n\nComo não perder o benefício\n\n<p>Para quem seguir com o MEI ativo, será necessário pagar em dia as parcelas do Documento de Arrecadação do Simples Nacional do MEI (DAS-MEI) de janeiro a junho de 2027. <strong>Caso haja atrasos no ano que vem, o benefício será perdido e as dívidas voltarão a ser cobradas.</strong></p>\n\n<p>O perdão não será automático para dívidas em discussão na Justiça. Segundo a Procuradoria, o contribuinte deverá desistir do processo, sem pagar honorários advocatícios. </p>\n\nRisco de golpes\n\n<p>O procurador-geral adjunto da Dívida Ativa da União e do Fundo de Garantia do Tempo de Serviço (FGTS) da PGFN, Theo Lucas Borges, alerta para possíveis golpes em nome do órgão.</p>\n\n<p><strong>A orientação é não clicar em links suspeitos, não fornecer dados pessoais ou bancários em <em>sites</em> não oficiais e utilizar apenas os canais de atendimento da Procuradoria e o portal de serviços da Receita Federal.</strong></p>\n\n<blockquote>\n<p>“Para ter acesso ao benefício, não é preciso pagar nenhuma taxa, nem contratar advogado ou contador. Será tudo automático e gratuito”, reforça o procurador.</p>\n</blockquote>\n\n<p><em>*Estagiária sob supervisão da jornalista Mariana Tokarnia.</em></p>",
-   "imagem": "dados/imagens/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027.jpg",
-   "autor": "Ana Beatriz Oliveira*",
-   "data_iso": "2026-12-25T17:05:00-03:00",
-   "editoria": "Economia",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027",
-   "tags": [
-    "MEI",
-    "microempreendedor individual",
-    "dívidas",
-    "PGFN",
-    "INSS"
    ]
   },
   {
@@ -1756,24 +1826,6 @@ window.GM_DADOS = {
     "segurança",
     "emprego",
     "renda"
-   ]
-  },
-  {
-   "id": "pgr-pede-que-fachin-reassuma-relatoria-do-caso-master",
-   "titulo": "PGR pede que Fachin reassuma relatoria do caso Master",
-   "resumo": "O procurador-geral da República, Paulo Gonet, pediu ao presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, que reassuma a supervisão de todas as investigações relacionadas ao caso Master. Gonet apresentou a solicitação a...",
-   "corpo_html": "<p>O procurador-geral da República, Paulo Gonet, pediu ao presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, que reassuma a supervisão de todas as investigações relacionadas ao caso Master.</p>\n\n<p><strong>Gonet apresentou a solicitação a Fachin nesta quinta-feira (24), em caráter cautelar, por receio de que eventuais decisões individuais (monocráticas) expedidas durante o recesso do Poder Judiciário (que só retornará aos trabalhos regulares em fevereiro de 2027) comprometam a validade de toda a investigação.</strong></p>\n\n<blockquote>\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/caso-master-mendonca-determina-o-bloqueio-de-bens-de-ibaneis-e-rueda\" target=\"_blank\" rel=\"noopener nofollow\">Caso Master: Mendonça determina o bloqueio de bens de Ibaneis e Rueda.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-devolve-andre-mendonca-relatoria-do-caso-master-no-stf\" target=\"_blank\" rel=\"noopener nofollow\">Fachin devolve a André Mendonça relatoria do Caso Master no STF.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/caso-master-mendonca-determina-o-bloqueio-de-bens-de-ibaneis-e-rueda\" target=\"_blank\" rel=\"noopener nofollow\">Caso Master: Mendonça determina o bloqueio de bens de Ibaneis e Rueda.</a></li></ul>“Sabidamente, mesmo durante as férias forenses do tribunal, decisões monocráticas podem ser expedidas. O procedimento de investigação do caso Master pode, desse modo, ter curso, com novas decisões, durante o período de recesso”, afirma Gonet na petição.</p>\n</blockquote>\n\n<p><strong>Em seu pedido, o chefe do Ministério Público Federal argumenta que a medida urgente é necessária para eliminar riscos à validade jurídica da apuração</strong> — que investiga suspeita de fraudes na casa das dezenas de bilhões de reais — e garantir o livre andamento dos trabalhos policiais até que o plenário da Corte julgue a questão de ordem sobre quem conduzirá o processo.</p>\n\n<p><strong>Atualmente, a relatoria dos procedimentos investigatórios relacionados à Operação Compliance Zero – também conhecido como caso Master – está a cargo do ministro André Mendonça, do STF</strong>. No entanto, na avaliação do procurador-geral, a forma como Mendonça vem conduzindo o inquérito pode suscitar questionamentos sobre a imparcialidade do processo, sendo um fator de risco jurídico.</p>\n\n<blockquote>\n<p>“[Daí porque] manter a relatoria de todo o caso com Vossa Excelência [Fachin], a partir de aval a ser obtido do plenário, previne que decisões tomadas pelo atual relator [Mendonça] sejam contestadas com argumentos que podem ser desde logo evitados\", sustenta Gonet após elencar algumas decisões de Mendonça “com impacto direto sobre a condução dos trabalhos”, como a determinação de afastamento do diretor-geral da Polícia Federal, Andrei Rodrigues.</p>\n</blockquote>\n\n<p><strong>Para Gonet, a solução para a controvérsia sobre a relatoria do caso é Fachin, na condição de presidente da Corte, assumir permanentemente a condução do inquérito.</strong> Ou que, caso os demais ministros rejeitem a proposta, seja sorteado um novo relator, excluindo do sorteio Alexandre de Moraes, André Mendonça, Dias Toffoli e Kassio Nunes Marques – cujos nomes Gonet não cita na petição.</p>\n\n<p><strong>O procurador afirma ainda que seria prejudicial para o Poder Judiciário e para os próprios investigados, que têm direito à presunção de inocência, se um processo longo e complexo acabasse anulado por vício formal diante de suspeitas de parcialidade do julgador.</strong></p>\n\n<blockquote>\n<p>“A Corte tem diante de si um muito rumoroso procedimento, com investigados presos, e que tem por objeto indícios de fraudes na casa das dezenas de bilhões de reais. Não se há de correr risco quanto ao modo como deve ser conduzido”, finaliza o procurador-geral.</p>\n</blockquote>",
-   "imagem": "dados/imagens/pgr-pede-que-fachin-reassuma-relatoria-do-caso-master.jpg",
-   "autor": "Alex Rodrigues - Repórter da Agência Brasil",
-   "data_iso": "2026-12-24T17:50:00-03:00",
-   "editoria": "Justiça",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pgr-pede-que-fachin-reassuma-relatoria-do-caso-master",
-   "tags": [
-    "Caso Master",
-    "relatoria PGR",
-    "Paulo Gonet",
-    "Edson Fachin"
    ]
   },
   {
@@ -2133,23 +2185,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "lula-anuncia-rui-costa-no-ministerio-de-minas-e-energia",
-   "titulo": "Lula anuncia Rui Costa no Ministério de Minas e Energia",
-   "resumo": "O senador eleito Rui Costa será o próximo ministro de Minas e Energia (MME) do governo federal, a partir de janeiro de 2027. O anúncio foi oficializado nesta quarta-feira (23), após reunião do presidente Luiz Inácio Lula da Silva com Costa...",
-   "corpo_html": "<p><strong>O senador eleito Rui Costa será o próximo ministro de Minas e Energia (MME) do governo federal, a partir de janeiro de 2027. </strong></p>\n\n<p>O anúncio foi oficializado nesta quarta-feira (23), após reunião do presidente Luiz Inácio Lula da Silva com Costa e o atual ministro de Minas e Energia, Alexandre Silveira, ocorrida no Palácio da Alvorada.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/planalto-afirma-que-seguranca-para-a-posse-de-lula-esta-garantida\" target=\"_blank\" rel=\"noopener nofollow\">Planalto afirma que segurança para a posse de Lula está garantida.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-anuncia-equipe-economica-do-ministerio-da-fazenda\" target=\"_blank\" rel=\"noopener nofollow\">Trabuco anuncia equipe econômica do Ministério da Fazenda.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ministro-defende-frente-ampla-com-lealdade-lula-no-congresso\" target=\"_blank\" rel=\"noopener nofollow\">Ministro defende frente ampla com lealdade a Lula no Congresso.</a></li></ul>Filiado ao PT, Rui Costa foi eleito senador pelo estado na Bahia nas últimas eleições. Entre 2023 e meados de 2026, ele ocupou o cargo de ministro-chefe da Casa Civil no governo Lula.</p>\n\n<p>No encontro, segundo nota à imprensa divulgada pelo Planalto, o presidente agradeceu os quatro anos de trabalho de Silveira à frente do MME, \"enfatizou sua competência e a capacidade de negociar e resistir a pressões num setor muito estratégico para o país\".</p>\n\n<p>Segundo o comunicado, Silveira também entregou ao presidente um livro com o balanço de gestão e ressaltou a implementação dos programas Gás do Povo e Luz do Povo, além da reforma do setor elétrico.</p>\n\n<p>Rui Costa parabenizou Silveira pelas realizações dos últimos quatro anos e se comprometeu a seguir fortalecendo o setor energético no Brasil.</p>\n\nNomes confirmados\n\n<p>Com este anúncio, chegam a nove o número de ministros confirmados para o quarto governo Lula. No último fim de semana, o <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros\" target=\"_blank\" rel=\"noopener nofollow\">presidente confirmou</a> que os atuais ministros Esther Dweck (Gestão e Inovação em Serviços Públicos), Luiz Marinho (Trabalho e Emprego) e Margareth Menezes (Cultura) permanecerão nos cargos que ocupam. Já para o Ministério das Relações Exteriores, Lula indicou o embaixador Audo Araújo Faleiro, que substituirá o também embaixador Mauro Vieira.</p>\n\n<p>Na semana anterior, Lula já tinha confirmado a <a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/lula-anuncia-que-padilha-permanecera-frente-do-ministerio-da-saude\" target=\"_blank\" rel=\"noopener nofollow\">permanência no cargo do atual ministro da Saúde, Alexandre Padilha</a>, e anunciado o banqueiro Luiz Carlos Trabuco para comandar o Ministério da Fazenda.</p>\n\n<p>Além disso, o presidente já tinha anunciado o convite ao atual ministro do Desenvolvimento, Indústria, Comércio e Serviços (MDIC), Márcio Elias Rosa, para assumir o <a href=\"http://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-anuncia-marcio-fernando-elias-rosa-para-ministro-da-defesa\" target=\"_blank\" rel=\"noopener nofollow\">Ministério da Defesa</a>, e ao vice-presidente Geraldo Alckmin para comandar o novo <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/futuro-ministro-da-seguranca-alckmin-garante-firmeza-contra-o-crime\" target=\"_blank\" rel=\"noopener nofollow\">Ministério da Segurança Pública</a>.</p>\n\n<p>Embora o número total de ministérios do próximo governo ainda não esteja definido, o que foi anunciado até agora ainda representa uma parcela das indicações a serem preenchidas pelo presidente Lula. Segundo reportagens publicadas pela imprensa, a montagem da nova Esplanada prevê a ampliação do espaço de partidos de centro e centro-direita, incluindo legendas que apoiaram candidaturas adversárias na última eleição, em uma tentativa de fortalecer a base governista no Congresso Nacional.</p>\n\n<p>A estratégia busca garantir maior sustentação parlamentar em um cenário considerado mais desafiador a partir de 2027, especialmente no Senado, que terá uma composição mais inclinada à direita e maior presença da oposição bolsonarista.</p>",
-   "imagem": "dados/imagens/lula-anuncia-rui-costa-no-ministerio-de-minas-e-energia.jpeg",
-   "autor": "Pedro Rafael Vilela - Repórter da Agência Brasil",
-   "data_iso": "2026-12-23T15:36:00-03:00",
-   "editoria": "Política",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-rui-costa-no-ministerio-de-minas-e-energia",
-   "tags": [
-    "Lula",
-    "ministério de minas e energia",
-    "Rui Costa"
-   ]
-  },
-  {
    "id": "funai-vai-usar-tecnologia-para-comprovar-presenca-ancestral-indigena",
    "titulo": "Funai vai usar tecnologia para comprovar presença ancestral indígena",
    "resumo": "Um acordo de cooperação técnica entre a Fundação Nacional dos Povos Indígenas (Funai) e o Museu da Amazônia (Musa), firmado nesta quarta-feira (23), vai reforçar o processo de demarcação e proteção de terras indígenas com o uso de uma...",
@@ -2166,19 +2201,6 @@ window.GM_DADOS = {
     "funai",
     "museu da amazônia"
    ]
-  },
-  {
-   "id": "1855245",
-   "titulo": "Assembleia Geral da ONU aprova Catherine Pollard como secretária-geral interina",
-   "resumo": "Endossada por aclamação na Assembleia Geral, Pollard se torna a primeira mulher a liderar as Nações Unidas, mandato inicial segue até 28 de fevereiro; em discurso, ela disse que assume cargo com “um profundo sentimento de humildade”.",
-   "corpo_html": "Endossada por aclamação na Assembleia Geral, Pollard se torna a primeira mulher a liderar as Nações Unidas, mandato inicial segue até 28 de fevereiro; em discurso, ela disse que assume cargo com “um profundo sentimento de humildade”.",
-   "imagem": "dados/imagens/1855245.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-23T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855245",
-   "tags": []
   },
   {
    "id": "rui-tavares-as-guerras-culturais-nao-sao-opcionais",
@@ -2401,23 +2423,6 @@ window.GM_DADOS = {
     "meio ambiente",
     "povos indígenas",
     "saúde"
-   ]
-  },
-  {
-   "id": "arthur-sales-do-mamelodi-sundowns-e-internado-apos-pancada-na-cabeca",
-   "titulo": "Arthur Sales, do Mamelodi Sundowns, é internado após pancada na cabeça",
-   "resumo": "O brasileiro Arthur Sales, atleta do clube sul-africano Mamelodi Sundowns, recentemente vice-campeão do Intercontinental de clubes contra o PSG, foi internado após sofrer um choque de cabeça no treinamento do time neste sábado (19). O...",
-   "corpo_html": "<p><strong>O brasileiro Arthur Sales, atleta do clube sul-africano Mamelodi Sundowns, recentemente vice-campeão do Intercontinental de clubes contra o PSG, foi internado após sofrer um choque de cabeça no treinamento do time neste sábado (19). </strong>O clube divulgou <a href=\"https://x.com/Masandawana/status/2134649817129226374\" target=\"_blank\" rel=\"noopener nofollow\">nota em suas redes sociais</a> demonstrando que o estado de saúde do jogador gera preocupação.</p>\n\n<p><strong>Na nota, o Mamelodi Sundowns informa que Arthur segue em cuidados médicos após passar por uma cirurgia de emergência no sábado, na Cidade do Cabo. </strong>O texto também pede por privacidade para a família neste momento e solicita orações pelo jogador.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/mamelodi-sundowns-encara-psg-na-quarta-em-busca-de-titulo-inedito\" target=\"_blank\" rel=\"noopener nofollow\">Mamelodi Sundowns encara PSG na quarta em busca de título inédito .</a></li></ul>A equipe estava na cidade para o confronto contra o Stellenbosch, pela liga sul-africana, que seria realizado neste domingo. No entanto, o duelo foi adiado pela liga justamente em razão da comoção pelo caso do brasileiro.</p>\n\n<p>Na <a href=\"https://www.instagram.com/p/DhLA3QONyuX/?cnvx=MWw2NWd3M3V0cXg5ZQ%3D%3D\" target=\"_blank\" rel=\"noopener nofollow\">nota de divulgação do adiamento</a>, a PSL (liga do país) diz que a decisão foi tomada devido a circunstâncias excepcionais, levando em consideração o bem-estar emocional e mental dos atletas e staff do Mamelodi Sundowns.</p>",
-   "imagem": "dados/imagens/arthur-sales-do-mamelodi-sundowns-e-internado-apos-pancada-na-cabeca.jpg",
-   "autor": "Igor Santos - Repórter da EBC",
-   "data_iso": "2026-12-20T15:18:00-03:00",
-   "editoria": "Esporte",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/arthur-sales-do-mamelodi-sundowns-e-internado-apos-pancada-na-cabeca",
-   "tags": [
-    "Esportes",
-    "Arthur Sales",
-    "Mamelodi Sundowns"
    ]
   },
   {
