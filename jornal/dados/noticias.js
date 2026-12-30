@@ -8,7 +8,7 @@ window.GM_DADOS = {
   "Brasil de Fato"
  ],
  "credito_fonte": "Agência Brasil • ONU News • Agência Pública • Brasil de Fato",
- "atualizado_em": "2026-12-29T23:58:35.701874+00:00",
+ "atualizado_em": "2026-12-30T04:42:33.589621+00:00",
  "editorias": [
   "Política",
   "Economia",
@@ -23,6 +23,104 @@ window.GM_DADOS = {
   "Geral"
  ],
  "noticias": [
+  {
+   "id": "trump-abre-reuniao-do-escudo-das-americas-repetindo-falsas-acusacoes-contra-cuba",
+   "titulo": "Trump abre reunião do Escudo das Américas repetindo falsas acusações contra Cuba",
+   "resumo": "O presidente dos Estados Unidos, Donald Trump, abriu a reunião do Escudo das Américas repetindo falsas acusações sobre Cuba, nesta terça-feira (29), em Mar-A-Lago, resort pessoal dele. O estadunidense espera obter manifestações de apoio do...",
+   "corpo_html": "O presidente dos Estados Unidos, Donald Trump, abriu a reunião do Escudo das Américas repetindo falsas acusações sobre Cuba, nesta terça-feira (29), em Mar-A-Lago, resort pessoal dele. O estadunidense espera obter manifestações de apoio do grupo aliado, depois das críticas da comunidade internacional ao ataque realizado contra a ilha, nesta segunda-feira (28). Trump disse que […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/29/trump-abre-reuniao-do-escudo-das-americas-repetindo-falsas-acusacoes-contra-cuba/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-30T01:15:32+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/29/trump-abre-reuniao-do-escudo-das-americas-repetindo-falsas-acusacoes-contra-cuba/",
+   "tags": [
+    "Internacional",
+    "acusações falsas",
+    "alianças dos EUA",
+    "apoio internacional",
+    "armas cubanas",
+    "ataque contra Cuba"
+   ]
+  },
+  {
+   "id": "lula-telefona-para-presidente-de-cuba-e-presta-solidariedade",
+   "titulo": "Lula telefona para presidente de Cuba e presta solidariedade",
+   "resumo": "O presidente Luiz Inácio Lula da Silva telefonou nesta terça-feira (29) para o presidente de Cuba, Miguel Díaz-Canel, para prestar solidariedade após os ataques dos Estados Unidos a Havana. De acordo com o Palácio do Planalto, Lula...",
+   "corpo_html": "<p><strong>O presidente Luiz Inácio Lula da Silva telefonou nesta terça-feira (29) para o presidente de Cuba, Miguel Díaz-Canel, para prestar solidariedade após os ataques dos Estados Unidos a Havana.</strong></p>\n\n<p>De acordo com o Palácio do Planalto, Lula criticou a omissão do Conselho de Segurança da Organização das Nações Unidas (ONU) e condenou o uso do poder econômico e bélico contra a soberania da ilha caribenha.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/justificativa-dos-eua-para-atacar-cuba-e-ficcao-diz-brasil-na-onu\" target=\"_blank\" rel=\"noopener nofollow\">Justificativa dos EUA para atacar Cuba é ficção, diz Brasil na ONU.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/onu-cuba-defende-socialismo-e-acusa-eua-de-ameacarem-america-latina\" target=\"_blank\" rel=\"noopener nofollow\">ONU: Cuba defende socialismo e acusa EUA de ameaçarem a América Latina.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/na-onu-potencias-globais-questionam-agressao-dos-eua-contra-cuba\" target=\"_blank\" rel=\"noopener nofollow\">Na ONU, potências globais questionam agressão dos EUA contra Cuba.</a></li></ul>O presidente também defendeu que os países da América Latina e o Caribe \"permaneçam como zona de paz e cooperação\".</p>\n\n<p>Durante a conversa, <a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-pede-reuniao-do-conselho-de-seguranca-da-onu-para-tratar-de-cuba\" target=\"_blank\" rel=\"noopener nofollow\">o presidente de Cuba citou a carta enviada por Lula à ONU para condenar os ataques</a> e agradeceu o apoio do governo brasileiro.</p>\n\nEntenda\n\n<p>Na madrugada de segunda-feira (28), os Estados Unidos bombardearam Havana, capital do país. Os ataques começaram às 3h no horário de Cuba, 4h no horário de Brasília.</p>\n\n<p>Para justificar os ataques, o presidente Donald Trump afirmou que o alvo eram instalações militares e que “todas as armas ofensivas foram eliminadas e destruídas”.</p>\n\n<p><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/onu-cuba-defende-socialismo-e-acusa-eua-de-ameacarem-america-latina\" target=\"_blank\" rel=\"noopener nofollow\">Cuba nega que tenha armas ofensivas e que ofereça perigo ao país vizinho</a>.</p>\n\n<p>O Conselho de Segurança das Nações Unidas realizou nesta terça-feira (29) uma reunião de emergência sobre o tema. Com exceção do próprio Estados Unidos (EUA), os demais membros permanentes do Conselho de Segurança das Nações Unidas (ONU) – China, Rússia, França e Reino Unido - <a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/na-onu-potencias-globais-questionam-agressao-dos-eua-contra-cuba\" target=\"_blank\" rel=\"noopener nofollow\">questionaram a agressão militar americana contra Cuba</a> e apontaram que a ação do governo Donald Trump violou o direito internacional.</p>",
+   "imagem": "dados/imagens/lula-telefona-para-presidente-de-cuba-e-presta-solidariedade.jpeg",
+   "autor": "Agência Brasil",
+   "data_iso": "2026-12-29T21:17:00-03:00",
+   "editoria": "Internacional",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-telefona-para-presidente-de-cuba-e-presta-solidariedade",
+   "tags": [
+    "Lula",
+    "Cuba",
+    "EUA",
+    "Miguel Díaz-Canel",
+    "ONU"
+   ]
+  },
+  {
+   "id": "lula-expressa-solidariedade-em-telefonema-ao-presidente-de-cuba",
+   "titulo": "Lula expressa solidariedade em telefonema ao presidente de Cuba",
+   "resumo": "O presidente Luiz Inácio Lula da Silva ligou nesta terça-feira (29) para o presidente cubano, Miguel Díaz-Canel, e expressou solidariedade ao país caribenho após o ataque dos Estados Unidos. Na ligação, Lula “criticou a omissão do Conselho...",
+   "corpo_html": "O presidente Luiz Inácio Lula da Silva ligou nesta terça-feira (29) para o presidente cubano, Miguel Díaz-Canel, e expressou solidariedade ao país caribenho após o ataque dos Estados Unidos. Na ligação, Lula “criticou a omissão do Conselho de Segurança da ONU e condenou o uso do poder econômico e bélico contra a soberania dos países”, […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/29/lula-expressa-solidariedade-em-telefonema-ao-presidente-de-cuba/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-30T00:13:56+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/29/lula-expressa-solidariedade-em-telefonema-ao-presidente-de-cuba/",
+   "tags": [
+    "Internacional",
+    "apoio do Brasil a Cuba",
+    "apoio internacional a Cuba",
+    "ataque dos eua a cuba",
+    "comunicação do Palácio do Planalto",
+    "condena à ação unilateral"
+   ]
+  },
+  {
+   "id": "acidente-com-lanchas-deixa-pelo-menos-dois-mortos-em-buzios-rj",
+   "titulo": "Acidente com lanchas deixa pelo menos dois mortos em Búzios (RJ)",
+   "resumo": "Duas lanchas naufragaram nesta terça-feira (29) na Praia dos Ossos, em Armação dos Búzios, na Região dos Lagos, no estado do Rio de Janeiro. Segundo o Corpo de Bombeiros, pelo menos duas pessoas morreram e uma está desaparecida. Em nota...",
+   "corpo_html": "<p><strong>Duas lanchas naufragaram nesta terça-feira (29) na Praia dos Ossos, em Armação dos Búzios, na Região dos Lagos, no estado do Rio de Janeiro. Segundo o Corpo de Bombeiros, pelo menos duas pessoas morreram e uma está desaparecida.</strong></p>\n\n<p>Em nota oficial nas redes sociais, o Santos Futebol Clube disse que o desaparecido é o goleiro Diógenes Vinicius, de 25 anos, que assumiu a vaga de titular na equipe no final do Campeonato Brasileiro deste ano.</p>\n\n<p>O clube disse estar acompanhando o caso e aguardar informações oficiais das buscas. Também afirmou estar em contato com autoridades e ter se colocado à disposição da família para prestar apoio.</p>\n\n<p><strong>O Corpo de Bombeiros disse ter contabilizado, até o momento, 25 pessoas envolvidas no acidente</strong>. A maioria apresentou ferimentos leves e foi conduzida para atendimento médico por ambulâncias da corporação e da Prefeitura de Búzios, e por embarcações civis.</p>\n\n<p>Os militares do quartel de Búzios realizam buscas na região para localizar Diógenes Vinicius, com apoio do quartel de Cabo Frio, município vizinho.</p>",
+   "imagem": "dados/imagens/acidente-com-lanchas-deixa-pelo-menos-dois-mortos-em-buzios-rj.jpg",
+   "autor": "Rafael Cardoso - Repórter da Agência Brasil",
+   "data_iso": "2026-12-29T21:07:00-03:00",
+   "editoria": "Geral",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/acidente-com-lanchas-deixa-pelo-menos-dois-mortos-em-buzios-rj",
+   "tags": [
+    "Búzios",
+    "Acidente",
+    "Desaparecido",
+    "Diógenes Vinicius",
+    "santos"
+   ]
+  },
+  {
+   "id": "brasil-aciona-lei-de-reciprocidade-contra-a-uniao-europeia",
+   "titulo": "Brasil aciona Lei de Reciprocidade contra a União Europeia",
+   "resumo": "O governo do presidente Luiz Inácio Lula da Silva (PT) informou, nesta terça-feira (29), que acionou a Lei da Reciprocidade Econômica para adoção de “contramedidas provisórias” em reação às restrições impostas pela União Europeia (UE)...",
+   "corpo_html": "O governo do presidente Luiz Inácio Lula da Silva (PT) informou, nesta terça-feira (29), que acionou a Lei da Reciprocidade Econômica para adoção de “contramedidas provisórias” em reação às restrições impostas pela União Europeia (UE) contra exportações de produtos da pecuária do Brasil. O comunicado conjunto é assinado pelos ministérios das Relações Exteriores (MRE) e […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/29/brasil-aciona-lei-de-reciprocidade-contra-a-uniao-europeia/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-30T00:02:26+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/29/brasil-aciona-lei-de-reciprocidade-contra-a-uniao-europeia/",
+   "tags": [
+    "Economia",
+    "antimicrobianos",
+    "auditoria UE",
+    "brasil",
+    "Brasil e acordos internacionais",
+    "Brasil e agricultura"
+   ]
+  },
   {
    "id": "tce-suspende-pregoes-de-limpeza-e-desassoreamento-do-rio-tiete-em-sp",
    "titulo": "TCE suspende pregões de limpeza e desassoreamento do Rio Tietê em SP",
@@ -43,7 +141,7 @@ window.GM_DADOS = {
    "id": "brasil-aciona-lei-da-reciprocidade-contra-uniao-europeia",
    "titulo": "Brasil aciona Lei da Reciprocidade contra União Europeia",
    "resumo": "O governo brasileiro informou, nesta terça-feira (29), que acionou mecanismos previstos na Lei da Reciprocidade Econômica para adoção de “contramedidas provisórias” em relação à União Europeia (UE) devido a restrições impostas pelo bloco a...",
-   "corpo_html": "<p><strong>O governo brasileiro informou, nesta terça-feira (29), que acionou mecanismos previstos na Lei da Reciprocidade Econômica para adoção de “contramedidas provisórias” em relação à União Europeia (UE) devido a <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/ue-suspende-carnes-do-brasil-entenda-impacto-e-proximos-passos\" target=\"_blank\" rel=\"noopener nofollow\">restrições impostas pelo bloco a exportações do Brasil</a>. </strong></p>\n\n<blockquote>\n<p>“O pleito fundamenta-se na manutenção injustificada das restrições às exportações brasileiras de carne de aves e mel, apesar dos resultados amplamente favoráveis da auditoria realizada pela própria Comissão Europeia”, diz a <a href=\"http://https://www.gov.br/mre/pt-br/canais_atendimento/imprensa/notas-a-imprensa/acionamento-da-lei-de-reciprocidade-economica-em-relacao-a-uniao-europeia-2013-nota-conjunta-mre-mapa\" target=\"_blank\" rel=\"noopener nofollow\">nota interministerial.</a></p>\n</blockquote>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/uniao-europeia-sinaliza-retomada-de-compras-de-frango-e-mel-do-brasil\" target=\"_blank\" rel=\"noopener nofollow\">União Europeia sinaliza retomada de compras de frango e mel do Brasil.</a></li></ul>O comunicado conjunto do Ministério das Relações Exteriores (MRE) e do Ministério da Agricultura e Pecuária (Mapa) justifica que <strong>a ação foi necessária devido “à falta de transparência e previsibilidade, bem como o tratamento discriminatório dispensado ao Brasil”.</strong></p>\n\n<p>O governo informou que permanece aberto ao diálogo com a União Europeia, mas que usará os instrumentos jurídicos para defender os “legítimos interesses” comerciais do Brasil.</p>\n\n<p>“O recurso ao rito de adoção de contramedidas provisórias visa a conferir maior celeridade à resposta brasileira, evitar o agravamento dos prejuízos ao setor produtivo nacional e resguardar o equilíbrio das concessões comerciais negociadas no âmbito do Acordo Mercosul-UE”, conclui o comunicado conjunto.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no WhatsApp</a></p>\n\nUnião Europeia\n\n<p><strong>A Comissão da União Europeia argumenta que as restrições a essas exportações brasileiras foram adotadas por causa da suspeita da utilização de antimicrobianos na pecuária do país</strong>, imposições essas que também seriam impostas aos agricultores europeus.</p>\n\n<p>“O restabelecimento das autorizações depende das garantias prestadas e de sua validação de acordo com os procedimentos europeus, setor por setor”, disse <a href=\"https://france.representation.ec.europa.eu/informations-et-evenements/informations/suspension-de-limportation-de-certains-produits-bresiliens-faire-respecter-les-exigences-europeennes-2026-11-11_fr\" target=\"_blank\" rel=\"noopener nofollow\">comunicado da UE</a> publicado no dia 11 de novembro.</p>\n\n<p>O governo brasileiro, por sua vez, contesta esse entendimento e afirma que a legislação nacional já restringe o uso de antimicrobianos como promotores de crescimento, seguindo referências internacionais.</p>\n\n<p>No final de outubro, uma auditoria realizada no Brasil concluiu que as obrigações dos exportadores “estavam plenamente operacionais e apresentaram provas suficientes do seu funcionamento eficaz”. Contudo, a proibição segue vigente.  </p>\n\nLei da Reciprocidade\n\n<p>Aprovada no Congresso Nacional e sancionada pelo presidente Luiz Inácio Lula da Silva em 11 de abril de 2025, a <a href=\"http://https://agenciabrasil.ebc.com.br/economia/noticia/2026-07/entenda-lei-de-reciprocidade-que-o-brasil-pode-adotar-contra-os-eua\" target=\"_blank\" rel=\"noopener nofollow\">Lei da Reciprocidade</a> (nº 15.122) foi motivada, entre outros motivos, pelos tarifaços aplicados pelos Estados Unidos (EUA) contra o Brasil.  </p>\n\n<p>A lei estabelece mecanismos de respostas do Brasil a ações, políticas ou práticas unilaterais de outro país que impacte negativamente a competitividade econômica do Brasil. Ou seja, se um país adota uma medida que o prejudique o comércio brasileiro, o governo pode adotar contramedidas na mesma proporção do prejuízo econômico causado ao Brasil.</p>\n\n<p>Dentre essas contramedidas, o Brasil pode impor tributos ou taxas, acabar com isenções ou modificar tarifas de importação, além de restringir importações de bens ou serviços.</p>",
+   "corpo_html": "<p><strong>O governo brasileiro informou, nesta terça-feira (29), que acionou mecanismos previstos na Lei da Reciprocidade Econômica para adoção de “contramedidas provisórias” em relação à União Europeia (UE) devido a <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/ue-suspende-carnes-do-brasil-entenda-impacto-e-proximos-passos\" target=\"_blank\" rel=\"noopener nofollow\">restrições impostas pelo bloco a exportações do Brasil</a>. </strong></p>\n\n<blockquote>\n<p>“O pleito fundamenta-se na manutenção injustificada das restrições às exportações brasileiras de carne de aves e mel, apesar dos resultados amplamente favoráveis da auditoria realizada pela própria Comissão Europeia”, diz a <a href=\"http://https://www.gov.br/mre/pt-br/canais_atendimento/imprensa/notas-a-imprensa/acionamento-da-lei-de-reciprocidade-economica-em-relacao-a-uniao-europeia-2013-nota-conjunta-mre-mapa\" target=\"_blank\" rel=\"noopener nofollow\">nota interministerial.</a></p>\n</blockquote>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/uniao-europeia-sinaliza-retomada-de-compras-de-frango-e-mel-do-brasil\" target=\"_blank\" rel=\"noopener nofollow\">União Europeia sinaliza retomada de compras de frango e mel do Brasil.</a></li></ul>O comunicado conjunto do Ministério das Relações Exteriores (MRE) e do Ministério da Agricultura e Pecuária (Mapa) justifica que <strong>a ação foi necessária devido “à falta de transparência e previsibilidade, bem como o tratamento discriminatório dispensado ao Brasil”.</strong></p>\n\n<p>O governo informou que permanece aberto ao diálogo com a União Europeia, mas que usará os instrumentos jurídicos para defender os “legítimos interesses” comerciais do Brasil.</p>\n\n<p>“O recurso ao rito de adoção de contramedidas provisórias visa a conferir maior celeridade à resposta brasileira, evitar o agravamento dos prejuízos ao setor produtivo nacional e resguardar o equilíbrio das concessões comerciais negociadas no âmbito do Acordo Mercosul-UE”, conclui o comunicado conjunto.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no WhatsApp</a></p>\n\nUnião Europeia\n\n<p><strong>A Comissão da União Europeia argumenta que as restrições a essas exportações brasileiras foram adotadas por causa da suspeita da utilização de antimicrobianos na pecuária do país</strong>, imposições essas que também seriam impostas aos agricultores europeus.</p>\n\n<p>“O restabelecimento das autorizações depende das garantias prestadas e de sua validação de acordo com os procedimentos europeus, setor por setor”, disse <a href=\"https://france.representation.ec.europa.eu/informations-et-evenements/informations/suspension-de-limportation-de-certains-produits-bresiliens-faire-respecter-les-exigences-europeennes-2026-11-11_fr\" target=\"_blank\" rel=\"noopener nofollow\">comunicado da UE</a> publicado no dia 11 de novembro.</p>\n\n<p>O governo brasileiro, por sua vez, contesta esse entendimento e afirma que a legislação nacional já restringe o uso de antimicrobianos como promotores de crescimento, seguindo referências internacionais.</p>\n\n<p>No final de outubro, uma auditoria realizada no Brasil concluiu que as obrigações dos exportadores “estavam plenamente operacionais e apresentaram provas suficientes do seu funcionamento eficaz”. Contudo, a proibição segue vigente.  </p>\n\nLei da Reciprocidade\n\n<p>Aprovada no Congresso Nacional e sancionada pelo presidente Luiz Inácio Lula da Silva em 11 de abril de 2025, a <a href=\"http://https://agenciabrasil.ebc.com.br/economia/noticia/2026-07/entenda-lei-de-reciprocidade-que-o-brasil-pode-adotar-contra-os-eua\" target=\"_blank\" rel=\"noopener nofollow\">Lei da Reciprocidade</a> (nº 15.122) foi motivada, entre outros motivos, pelos tarifaços aplicados pelos Estados Unidos contra o Brasil.  </p>\n\n<p>A lei estabelece mecanismos de respostas do Brasil a ações, políticas ou práticas unilaterais de outro país que impacte negativamente a competitividade econômica do Brasil. Ou seja, se um país adota uma medida que prejudique o comércio brasileiro, o governo pode adotar contramedidas na mesma proporção do prejuízo econômico causado ao Brasil.</p>\n\n<p>Dentre essas contramedidas, o Brasil pode impor tributos ou taxas, acabar com isenções ou modificar tarifas de importação, além de restringir importações de bens ou serviços.</p>",
    "imagem": "dados/imagens/brasil-aciona-lei-da-reciprocidade-contra-uniao-europeia.jpg",
    "autor": "Lucas Pordeus León - Repórter da Agência Brasil",
    "data_iso": "2026-12-29T19:58:00-03:00",
@@ -378,46 +476,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "morador-de-cuba-relata-rotina-normal-e-populacao-mobilizada-em-defesa-do-pais-contra-agres",
-   "titulo": "Morador de Cuba relata ‘rotina normal e população mobilizada’ em defesa do país contra agressão dos EUA",
-   "resumo": "Mais de 24 horas após a agressão militar dos Estados Unidos contra Cuba, ocorrida na madrugada desta segunda-feira (28), tendo como alvo uma instalação no porto da capital, a população está mobilizada, mas tem procurado manter a rotina...",
-   "corpo_html": "Mais de 24 horas após a agressão militar dos Estados Unidos contra Cuba, ocorrida na madrugada desta segunda-feira (28), tendo como alvo uma instalação no porto da capital, a população está mobilizada, mas tem procurado manter a rotina cotidiana, também como forma de resistência. Na tarde de segunda-feira, o presidente cubano, Miguel Diaz-Cañel, discursou para […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/29/morador-de-cuba-relata-rotina-normal-e-populacao-mobilizada-em-defesa-do-pais-contra-agressao-dos-eua/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "José Bernardes",
-   "data_iso": "2026-12-29T20:14:18+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/29/morador-de-cuba-relata-rotina-normal-e-populacao-mobilizada-em-defesa-do-pais-contra-agressao-dos-eua/",
-   "tags": [
-    "Rádio Brasil de Fato",
-    "ataque dos eua a cuba",
-    "conexão bdf",
-    "conflito internacional",
-    "crise cuba eua",
-    "crise cuba eua 2026"
-   ]
-  },
-  {
-   "id": "saiba-quem-sao-os-ministros-ja-confirmados-para-o-lula-4-e-quais-pastas-ainda-aguardam-def",
-   "titulo": "Saiba quem são os ministros já confirmados para o Lula 4 e quais pastas ainda aguardam definição",
-   "resumo": "A uma semana da posse para o quarto mandato, o presidente Lula da Silva já anunciou 20 ministros que irão participar do próximo governo. Entre os nomes já confirmados, estão o vice-presidente, Geraldo Alckmin (PSB-SP), que assume a pasta...",
-   "corpo_html": "A uma semana da posse para o quarto mandato, o presidente Lula da Silva já anunciou 20 ministros que irão participar do próximo governo. Entre os nomes já confirmados, estão o vice-presidente, Geraldo Alckmin (PSB-SP), que assume a pasta inédita da Segurança Pública, o senador Camilo Santana (PT-CE), agora direcionado para a Casa Civil, e […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/29/saiba-quem-sao-os-ministros-ja-confirmados-para-o-lula-4-e-quais-pastas-ainda-aguardam-definicao/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-29T20:10:14+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/29/saiba-quem-sao-os-ministros-ja-confirmados-para-o-lula-4-e-quais-pastas-ainda-aguardam-definicao/",
-   "tags": [
-    "alexandre padilha",
-    "alianças políticas",
-    "Audo Faleiro",
-    "benedita da silva",
-    "camilo santana",
-    "casa civil"
-   ]
-  },
-  {
    "id": "vigilancia-sanitaria-interdita-casa-de-repouso-que-pegou-fogo-em-sp",
    "titulo": "Vigilância Sanitária interdita casa de repouso que pegou fogo em SP",
    "resumo": "A Vigilância Sanitária Municipal de São Paulo decidiu interditar a casa de repouso que pegou fogo na madrugada do último domingo (27), na zona leste da capital paulista. Segundo a Secretaria Municipal da Saúde, duas idosas morreram no...",
@@ -451,26 +509,6 @@ window.GM_DADOS = {
     "Sabesp",
     "esgoto",
     "Itanhaém"
-   ]
-  },
-  {
-   "id": "eua-atacam-cuba-e-china-condena-a-acao",
-   "titulo": "EUA atacam Cuba e China condena a ação",
-   "resumo": "O governo chinês condenou o ataque dos EUA a Cuba. A agência Xinhua citou a Doutrina Monroe. Já o Diário do Povo e Global Times destacaram a soberania e o respeito à lei. Geopolítica EUA atacam Cuba e China condena a ação No último dia 28,...",
-   "corpo_html": "O governo chinês condenou o ataque dos EUA a Cuba. A agência Xinhua citou a Doutrina Monroe. Já o Diário do Povo e Global Times destacaram a soberania e o respeito à lei. Geopolítica EUA atacam Cuba e China condena a ação No último dia 28, forças dos EUA atingiram instalações militares e um estaleiro […]\n<p><a href=\"https://www.brasildefato.com.br/colunista/noticias-da-china/2026/12/29/eua-atacam-cuba-e-china-condena-a-acao/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Notícias da China",
-   "data_iso": "2026-12-29T19:56:47+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/colunista/noticias-da-china/2026/12/29/eua-atacam-cuba-e-china-condena-a-acao/",
-   "tags": [
-    "ataques ilegais",
-    "Bloqueio dos EUA contra Cuba",
-    "Carta da ONU",
-    "CGTN",
-    "China condena ataque",
-    "China Daily"
    ]
   },
   {
@@ -874,58 +912,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "1855266",
-   "titulo": "Chefe da ONU diz que \"força da lei\" deve prevalecer na crise entre EUA e Cuba",
-   "resumo": "Em sessão de emergência do Conselho de Segurança, António Guterres adverte para “perigosa escalada” regional; com relações diplomáticas rompidas por Cuba, prioridade agora é evitar novos confrontos e proteger a população cubana.",
-   "corpo_html": "Em sessão de emergência do Conselho de Segurança, António Guterres adverte para “perigosa escalada” regional; com relações diplomáticas rompidas por Cuba, prioridade agora é evitar novos confrontos e proteger a população cubana.",
-   "imagem": "dados/imagens/1855266.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-29T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855266",
-   "tags": []
-  },
-  {
-   "id": "1855256",
-   "titulo": "Crise de verbas impede atendimento de saúde no leste do Mediterrâneo, diz OMS",
-   "resumo": "Região enfrenta&nbsp;fechamento de serviços de saúde, redução de operações por equipes médicas e tem população sem acesso a cuidados de saúde essenciais; falha de equipamentos críticos coloca vidas em risco; Líbano tem recursos até finais...",
-   "corpo_html": "Região enfrenta&nbsp;fechamento de serviços de saúde, redução de operações por equipes médicas e tem população sem acesso a cuidados de saúde essenciais; falha de equipamentos críticos coloca vidas em risco; Líbano tem recursos até finais de março; Organização Mundial da Saúde apela a doadores para ampliar apoio financeiro em 2027.",
-   "imagem": "dados/imagens/1855256.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-29T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855256",
-   "tags": []
-  },
-  {
-   "id": "1855264",
-   "titulo": "“Decisões de vida ou morte”: chefe da ajuda alerta para crise no Sudão em 2027",
-   "resumo": "Líder da equipe nacional da ONU fala de milhões isolados e escassez pela metade dos fundos necessários; Denise Brown alerta que falta de recursos torna auxílio em decisões de vida ou morte; ela alerta que paz, proteção e ajuda contínua não...",
-   "corpo_html": "Líder da equipe nacional da ONU fala de milhões isolados e escassez pela metade dos fundos necessários; Denise Brown alerta que falta de recursos torna auxílio em decisões de vida ou morte; ela alerta que paz, proteção e ajuda contínua não podem esperar.",
-   "imagem": "dados/imagens/1855264.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-29T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855264",
-   "tags": []
-  },
-  {
-   "id": "1855261",
-   "titulo": "Chefe de Direitos Humanos na ONU alerta para aumento de ataques a pessoas Lgbtiq+",
-   "resumo": "Volker Turk criticou políticos que baseiam campanhas em retórica de ódio contra esses grupos; relatos recebidos pelo Alto Comissariado indicam que em 94 países, quase metade das organizações sobre o tema perderam financiamento; ele disse...",
-   "corpo_html": "Volker Turk criticou políticos que baseiam campanhas em retórica de ódio contra esses grupos; relatos recebidos pelo Alto Comissariado indicam que em 94 países, quase metade das organizações sobre o tema perderam financiamento; ele disse que violência e discriminação precisam acabar.",
-   "imagem": "dados/imagens/1855261.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-29T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855261",
-   "tags": []
-  },
-  {
    "id": "militante-do-mst-conta-como-esta-havana-apos-ataque-dos-eua",
    "titulo": "Militante do MST conta como está Havana após ataque dos EUA",
    "resumo": "Militante do Movimento dos Trabalhadores Rurais Sem Terra (MST), a brasileira Eró Silva vive em Havana há seis meses, onde atua politicamente em um grupo de colaboração e solidariedade do movimento social brasileiro com Cuba. Ela conversou...",
@@ -1085,23 +1071,6 @@ window.GM_DADOS = {
     "Associação Brasileira de Imprensa",
     "Fenaj",
     "jornalismo"
-   ]
-  },
-  {
-   "id": "embaixador-apela-para-paises-deterem-guerra-de-trump-contra-cuba",
-   "titulo": "Embaixador apela para países deterem guerra de Trump contra Cuba",
-   "resumo": "O embaixador de Cuba no Brasil, Víctor Manuel Cairo Palomo, apelou, nesta segunda-feira (28), para que a Organização das Nações Unidas (ONU) e os países mais influentes do mundo atuem para deter a guerra do presidente dos Estados Unidos...",
-   "corpo_html": "<p><strong>O embaixador de Cuba no Brasil, Víctor Manuel Cairo Palomo, apelou, nesta segunda-feira (28), para que a Organização das Nações Unidas (ONU) e os países mais influentes do mundo atuem para deter a <a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-diz-que-eua-atacaram-alvos-militares-em-cuba\" target=\"_blank\" rel=\"noopener nofollow\">guerra do presidente dos Estados Unidos (EUA), Donald Trump, contra Cuba.</a></strong></p>\n\n<p>“A comunidade internacional tem o dever de pôr fim a esse crime contra Cuba”, disse o diplomata, destacando a importância do Brics e do Conselho de Segurança da ONU para barrar uma guerra no Caribe.</p>\n\n<blockquote>\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/cubanos-fazem-ato-em-havana-contra-ataques-dos-estados-unidos\" target=\"_blank\" rel=\"noopener nofollow\">Cubanos fazem ato em Havana contra ataques dos Estados Unidos.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/oposicao-quer-restringir-poder-de-guerra-de-trump-apos-agressao-cuba\" target=\"_blank\" rel=\"noopener nofollow\">Oposição quer restringir poder de guerra de Trump após agressão a Cuba.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-condena-ataques-dos-eua-cuba-flagrante-violacao\" target=\"_blank\" rel=\"noopener nofollow\">Brasil condena ataques dos EUA a Cuba: “flagrante violação”.</a></li></ul>“A comunidade internacional, em especial os países do Brics, do Conselho de Segurança e outros muito influentes, pode desempenhar um papel fundamental em deter os planos de guerra contra Cuba”, afirmou Víctor Palomo.  </p>\n</blockquote>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da<strong> Agência Brasil </strong>no WhatsApp</a></p>\n\n<p>Em coletiva de imprensa, em Brasília, o diplomata cubano chamou a justificativa dos EUA de que Cuba seria uma ameaça à segurança dos norte-americanos de “mentira”. </p>\n\n<blockquote>\n<p>“Convocamos a sociedade civil e os movimentos sociais e políticos a condenar a agressão contra Cuba. Cabe aos líderes, aos povos, às pessoas de bem do mundo evitar esta guerra e utilizar tudo o que estiver ao seu alcance para que o governo dos EUA ponha fim ao castigo coletivo e ao genocídio contra o povo cubano”, destacou.  </p>\n</blockquote>\n\nPosição do Brasil\n\n<p><strong>O embaixador cubano Víctor Palomo ainda agradeceu a posição do governo brasileiro que <a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-condena-ataques-dos-eua-cuba-flagrante-violacao\" target=\"_blank\" rel=\"noopener nofollow\">condenou a agressão militar de Washington</a> contra a ilha caribenha.</strong></p>\n\n<p>“Reitero meu agradecimento ao governo brasileiro com um posicionamento muito forte de condena à agressão contra o povo”, disse.</p>\n\n<p>O diplomata Palomo conversou, por telefone, com o assessor especial da presidência da República do Brasil, embaixador Celso Amorim, que lhe informou que o Brasil solicitará uma reunião de emergência do Conselho de Segurança da ONU para discutir a agressão dos EUA contra Cuba.</p>\n\nEstado delinquente e expansionista\n\n<p><strong>Para o diplomata cubano em Brasília, os EUA atuam como um “Estado delinquente” que viola o direito internacional utilizando a força militar e o poder econômico. </strong></p>\n\n<p>“Não é possível aceitar que o país queira impor ao resto do mundo suas condições porque hoje é Cuba, e amanhã? Quem pode ser amanhã?”.</p>\n\n<p>O embaixador Víctor Palomo classificou o bombardeio dos EUA de “agressão injustificada”, alegando que o país caribenho não poderia ser uma ameaça à segurança da principal potência do planeta.</p>\n\n<blockquote>\n<p>“Os Estados Unidos são a maior potência global do ponto de vista nuclear. Como um país pequeno como Cuba pode ser uma ameaça para os EUA? É uma mentira”, argumentou.</p>\n</blockquote>\n\n<p>O representante de Havana alertou que o expansionismo dos EUA terá consequências para toda América Latina e o mundo, não apenas para Cuba e citou a agressão à Venezuela, ao Irã e as ameaças contra outros países.</p>\n\n<p>“A ameaça de agressão ao Panamá, com o canal de Panamá, a Groenlândia, pelo território de Groenlândia, tudo isso forma parte do expansionismo do EUA. Os pretextos são muitos”, acrescentou.</p>\n\nEntenda\n\n<p><strong>Após bombardear um estaleiro em Havana, o presidente dos EUA, Donald Trump, afirmou, sem apresentar provas, que Cuba estaria desenvolvendo um programa de armas e drones que colocariam em risco a segurança dos norte-americanos.</strong></p>\n\n<p>Em resposta ao ataque, <a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/cuba-reagira-com-forca-mas-evitara-escalada-militar-diz-diaz-canel\" target=\"_blank\" rel=\"noopener nofollow\">Cuba rompeu relações diplomáticas</a> com a Casa Branca e pediu reunião de emergência da ONU para discutir a agressão dos EUA contra a ilha, classificando as justificativas de Trump como “falsas”.</p>\n\n<p>Cuba sofre um bloqueio econômico dos EUA há quase sete décadas. Com o início do segundo mandato do presidente Donald Trump, o bloqueio ficou mais restrito com as ameaças aos países que fornecerem petróleo à ilha. O endurecimento do bloqueio tem deteriorado as condições da população de quase nove milhões de pessoas.</p>",
-   "imagem": "dados/imagens/embaixador-apela-para-paises-deterem-guerra-de-trump-contra-cuba.jpg",
-   "autor": "Lucas Pordeus León - Repórter da Agência Brasil",
-   "data_iso": "2026-12-28T20:15:00-03:00",
-   "editoria": "Internacional",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/embaixador-apela-para-paises-deterem-guerra-de-trump-contra-cuba",
-   "tags": [
-    "Cuba",
-    "Estados Unidos",
-    "Donald Trump"
    ]
   },
   {
@@ -1415,88 +1384,6 @@ window.GM_DADOS = {
     "Chuvas",
     "São Paulo",
     "Mortes"
-   ]
-  },
-  {
-   "id": "1855260",
-   "titulo": "Líder da ONU condena ataque a Cuba e diz que mundo não pode ter mais um conflito",
-   "resumo": "António Guterres afirmou que ação militar dos Estados Unidos viola o direito internacional; ele pediu que as duas nações evitem qualquer escalada e busquem o caminho do diálogo e da diplomacia.",
-   "corpo_html": "António Guterres afirmou que ação militar dos Estados Unidos viola o direito internacional; ele pediu que as duas nações evitem qualquer escalada e busquem o caminho do diálogo e da diplomacia.",
-   "imagem": "dados/imagens/1855260.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-28T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855260",
-   "tags": []
-  },
-  {
-   "id": "1855255",
-   "titulo": "ONU: Guerra no Sudão cruza fronteiras e pode refletir-se no Chifre da África",
-   "resumo": "Secretário-geral expressa grave preocupação com ofensivas e ataques de drones no estado oriental de Gedaref; agências de notícias informaram que governo de Cartum declarou Etiópia “Estado agressor”, enquanto milhares fogem dos combates.",
-   "corpo_html": "Secretário-geral expressa grave preocupação com ofensivas e ataques de drones no estado oriental de Gedaref; agências de notícias informaram que governo de Cartum declarou Etiópia “Estado agressor”, enquanto milhares fogem dos combates.",
-   "imagem": "dados/imagens/1855255.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-28T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855255",
-   "tags": []
-  },
-  {
-   "id": "1855253",
-   "titulo": "Escassez de areia para construção pode travar o desenvolvimento, diz relatório",
-   "resumo": "Recurso natural essencial para produção de concreto está sendo extraído de forma excessiva; demanda deve aumentar em 45% até 2060; extração causa impactos ambientais em rios, praias e no fundo do mar; apesar de “ilusão de abundância”,...",
-   "corpo_html": "Recurso natural essencial para produção de concreto está sendo extraído de forma excessiva; demanda deve aumentar em 45% até 2060; extração causa impactos ambientais em rios, praias e no fundo do mar; apesar de “ilusão de abundância”, areia é finita e ritmo da retirada supera o da reposição.&nbsp;",
-   "imagem": "dados/imagens/1855253.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-28T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855253",
-   "tags": []
-  },
-  {
-   "id": "1855250",
-   "titulo": "ONU leva apoio ao Equador após chuvas que mataram mais de 100",
-   "resumo": "Cheias associadas ao&nbsp;fenômeno El Niño afetaram mais de 373 mil equatorianos;&nbsp; agências da organização preparam distribuição de alimentos e fornecimento de brigadas médicas; estradas bloqueiam passagem de alimentos; chuvas no...",
-   "corpo_html": "Cheias associadas ao&nbsp;fenômeno El Niño afetaram mais de 373 mil equatorianos;&nbsp; agências da organização preparam distribuição de alimentos e fornecimento de brigadas médicas; estradas bloqueiam passagem de alimentos; chuvas no Natal superaram quantidade de um mês inteiro.",
-   "imagem": "dados/imagens/1855250.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-28T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855250",
-   "tags": []
-  },
-  {
-   "id": "1855248",
-   "titulo": "Escalada do conflito no Sudão leva milhares a fugir no sudeste",
-   "resumo": "Confrontos entre militares rivais no estado de Gedaref ameaça mais de 55 mil refugiados e 150 mil deslocados internos que vivem na região; guerra começou em abril de 2023.",
-   "corpo_html": "Confrontos entre militares rivais no estado de Gedaref ameaça mais de 55 mil refugiados e 150 mil deslocados internos que vivem na região; guerra começou em abril de 2023.",
-   "imagem": "dados/imagens/1855248.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-28T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855248",
-   "tags": []
-  },
-  {
-   "id": "filmagens-indicam-que-incendio-em-loja-no-rio-foi-criminoso",
-   "titulo": "Filmagens indicam que incêndio em loja no Rio foi criminoso",
-   "resumo": "Câmeras de segurança da loja loja Casa &amp; Lazer, no Méier, zona norte do Rio, mostram que um homem invadiu o prédio na madrugada desse domingo (27) e acendeu fogo para decidir o que podia furtar do local. A Polícia Civil investiga se...",
-   "corpo_html": "<p><strong>Câmeras de segurança da loja loja Casa &amp; Lazer, no Méier, zona norte do Rio, mostram que um homem invadiu o prédio na madrugada desse domingo (27) e acendeu fogo para decidir o que podia furtar do local. A Polícia Civil investiga se tal atitude resultou no<a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-loja-na-zona-norte-do-rio-deixa-dois-bombeiros-mortos\" target=\"_blank\" rel=\"noopener nofollow\"> incêndio que matou dois bombeiros</a>.</strong></p>\n\n<p>O homem magro e sem camisa entrou, por volta as 5h, por uma janela lateral da loja especializada na venda de artigos de plástico, louças, e produtos de utilidades e decoração.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/filmagens-indicam-que-incendio-em-loja-no-rio-foi-criminoso\" target=\"_blank\" rel=\"noopener nofollow\">Filmagens indicam que incêndio em loja no Rio foi criminoso.</a></li></ul>Para poder verificar o que tinha no salão, o homem acendeu um pedaço de papel e começou a procurar o que poderia levar. Ele repetiu essa ação por mais duas vezes. Em seguida, foi embora pela janela lateral por onde entrou. Já havia fumaça no local.</p>\n\n<p>Devido ao calor extremo e materiais de fácil combustão o fogo se alastrou rapidamente. Os bombeiros levaram mais de nove horas para resfriar o prédio e entrar com segurança, devido ao fogo e a fumaça.</p>\n\nMortes\n\n<p><strong>Dois bombeiros morreram e dois ficaram feridos durante o incêndio. O aspirante a oficial do Corpo de Bombeiros Renato Rodrigues de Carvalho Junior, de 23 anos, e o soldado Guilherme Alexander de Castro Souza, de 25 anos, morreram no combate às chamas.</strong></p>\n\n<p>O aspirante Renato foi localizado pelas equipes no subsolo da loja, após horas de buscas. O soldado Guilherme chegou a ser socorrido e levado para o Hospital Municipal Salgado Filho, mas não resistiu.</p>\n\n<p>O soldado BM Thiago Augusto Dutra de Carvalho Junior, de 27 anos, está em observação no Hospital Central Aristarcho Pessoa e passa bem.</p>\n\n<p>O 2º tenente Leonel Romulo de Oliveira Tranin, de 48 anos, teve um corte leve, recebeu atendimento e já teve alta.</p>\n\n<p>O quartel do Méier foi acionado às 5h51 e chegou ao local às 6h02. A loja tem mais de mil metros quadrados. Mais de 40 viaturas foram destinadas à operação, incluindo equipes especializadas, ambulâncias, plataforma mecânica e o apoio da Defesa Civil.</p>\n\n<p><a href=\"https://web.whatsapp.com/\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da Agência Brasil no WhatsApp</a></p>\n\nSolidariedade\n\n<p><strong>Em nota, o governo do estado e o Corpo de Bombeiros solidarizam-se com as famílias. \"As circunstâncias da ocorrência estão sendo apuradas pela Polícia Civil”, destacaram no texto.</strong></p>\n\n<p>O prefeito do Rio, Eduardo Cavaliere, esteve no local do incêndio acompanhando o trabalho dos bombeiros. Em postagem nas redes sociais, ele ressaltou a coragem dos bombeiros.</p>\n\n<blockquote>\n<p>“As primeiras informações apontam indícios de um incêndio criminoso. A prefeitura do Rio colocará à disposição da Polícia Civil todas as imagens e recursos tecnológicos das câmeras da prefeitura para auxiliar nas investigações, na identificação e prisão de eventuais responsáveis.”</p>\n</blockquote>\n\n<p><br>\n<em>*Matéria alterada às 9h55 para esclarecer informação.</em></p>",
-   "imagem": "dados/imagens/filmagens-indicam-que-incendio-em-loja-no-rio-foi-criminoso.jpg",
-   "autor": "Douglas Corrêa - Repórter da Agência Brasil",
-   "data_iso": "2026-12-28T08:42:00-03:00",
-   "editoria": "Geral",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/filmagens-indicam-que-incendio-em-loja-no-rio-foi-criminoso",
-   "tags": [
-    "Rio de Janeiro",
-    "Incêndio",
-    "Corpo de Bombeiros"
    ]
   },
   {
@@ -1923,45 +1810,6 @@ window.GM_DADOS = {
     "Catolicismo",
     "Igreja Católica Ortodoxa"
    ]
-  },
-  {
-   "id": "1855246",
-   "titulo": "ONU marca Dia Internacional contra o Crime Cibernético",
-   "resumo": "Mais de dois terços da população mundial utilizaram a internet em 2023; criminosos utilizam vírus, links maliciosos, invadem contas para roubar dados, dinheiro e informações valiosas e depois, em muitos casos, pedir resgate.",
-   "corpo_html": "Mais de dois terços da população mundial utilizaram a internet em 2023; criminosos utilizam vírus, links maliciosos, invadem contas para roubar dados, dinheiro e informações valiosas e depois, em muitos casos, pedir resgate.",
-   "imagem": "dados/imagens/1855246.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-24T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855246",
-   "tags": []
-  },
-  {
-   "id": "1855243",
-   "titulo": "Quênia informa estar há mais de 40 dias sem qualquer caso de ebola",
-   "resumo": "Nação africana atuou para conter disseminação da doença, monitorando infectados e pessoas com quem entraram em contato direto; ao todo, foram nove notificações, com duas mortes e sete recuperações; OMS elogia ação conjunta entre governo,...",
-   "corpo_html": "Nação africana atuou para conter disseminação da doença, monitorando infectados e pessoas com quem entraram em contato direto; ao todo, foram nove notificações, com duas mortes e sete recuperações; OMS elogia ação conjunta entre governo, profissionais de saúde e população.&nbsp;",
-   "imagem": "dados/imagens/1855243.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-24T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855243",
-   "tags": []
-  },
-  {
-   "id": "1855237",
-   "titulo": "Missão de Apuração sobre Irã alerta para aumento da repressão",
-   "resumo": "Especialistas em direitos humanos divulgam comunicado um ano após protestos sobre crise econômica e a resposta brutal do governo; autoridades usam confrontos com Estados Unidos e Israel como “pretexto” para impor leis punitivas e pena de...",
-   "corpo_html": "Especialistas em direitos humanos divulgam comunicado um ano após protestos sobre crise econômica e a resposta brutal do governo; autoridades usam confrontos com Estados Unidos e Israel como “pretexto” para impor leis punitivas e pena de morte, diz texto.",
-   "imagem": "dados/imagens/1855237.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-24T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855237",
-   "tags": []
   },
   {
    "id": "recordar-tv-especial-de-natal-celebra-clara-nunes-na-tv-brasil",
