@@ -8,7 +8,7 @@ window.GM_DADOS = {
   "Brasil de Fato"
  ],
  "credito_fonte": "Agência Brasil • ONU News • Agência Pública • Brasil de Fato",
- "atualizado_em": "2026-12-30T04:42:33.589621+00:00",
+ "atualizado_em": "2026-12-30T12:22:30.397949+00:00",
  "editorias": [
   "Política",
   "Economia",
@@ -23,6 +23,276 @@ window.GM_DADOS = {
   "Geral"
  ],
  "noticias": [
+  {
+   "id": "tv-brasil-celebra-2027-com-shows-exclusivos-do-trem-do-samba",
+   "titulo": "TV Brasil celebra 2027 com shows exclusivos do Trem do Samba",
+   "resumo": "Para celebrar a virada para o ano de 2027 em alto astral, a TV Brasil apresenta nesta quinta-feira (31), às 23h30, as principais atrações do Trem do Samba, tradicional evento da agenda cultural carioca acompanhado pela emissora pública no...",
+   "corpo_html": "<p><strong>Para celebrar a virada para o ano de 2027 em alto astral, a TV Brasil apresenta nesta quinta-feira (31), às 23h30, as principais atrações do Trem do Samba</strong>, tradicional evento da agenda cultural carioca acompanhado pela emissora pública no início de dezembro, com exclusividade, pelo quarto ano consecutivo.</p>\n\n<p>A programação reúne a performance de bambas que animam a noite com clássicos do cancioneiro nacional. Em cerca de três horas de apresentação, o canal exibe os shows de astros como Leci Brandão, Neguinho da Beija-Flor e Marquinhos de Oswaldo Cruz no palco Paulo da Portela.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ebc-lanca-edital-de-r-70-milhoes-para-o-audiovisual-independente\" target=\"_blank\" rel=\"noopener nofollow\">EBC e Ancine lançam edital para produções audiovisuais independentes.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/selecao-tv-brasil-2027-e-lancado-em-salvador-com-r-70-milhoes-do-fsa\" target=\"_blank\" rel=\"noopener nofollow\">Seleção TV Brasil 2027 é lançado em Salvador com R$ 70 milhões do FSA.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/shows-na-central-do-brasil-iniciam-comemoracao-do-trem-do-samba\" target=\"_blank\" rel=\"noopener nofollow\">Shows na Central do Brasil iniciam comemoração do Trem do Samba.</a></li></ul>A veterana Leci Brandão canta os sucessos <em>Sorriso Aberto</em>, <em>Zé do Caroço</em>, <em>Café com Pão</em>, <em>Alvará</em>, <em>Madalena</em> e <em>Quem é do Mar não Enjoa</em>. Já Neguinho da Beija-flor solta a voz para entoar <em>A Deusa da Passarela</em>, <em>Contos de Areia</em>, <em>Bum Bum Paticumbum Prugurundum</em> e <em>O Campeão</em>. Marquinhos de Oswaldo Cruz abre o coração para interpretar <em>Exaltação à Mangueira</em>, <em>Geografia Popular</em>, <em>Quem Samba Fica</em>, <em>Vou Festejar</em> e <em>Caciqueando</em>.</p>\n\n<p>O especial Trem do Samba escolhido pela <strong>TV Brasil </strong>para festejar a chegada de 2027 conta com a participação de personalidades. Anfitrião do evento, Marquinhos de Oswaldo Cruz recebe Jongo da Serrinha, Kiko Horta e a velha guarda de três escolas de samba: Império Serrano, Mangueira e Portela. Para conduzir e cortejar o estandarte oficial do evento, o Trem do Samba conta com o casal de mestre-sala e porta-bandeira formado por Jerônimo da Portela e Selminha Sorriso.</p>\n\n<p>Transmitida ao vivo pelo canal público em dezembro na telinha, a atração especial está disponível na íntegra no app <strong>TV Brasil Play</strong> e no <a href=\"https://www.youtube.com/watch?v=F1Y71rpauzE\" target=\"_blank\" rel=\"noopener nofollow\">Youtube</a> da emissora.</p>\n\nSobre o Trem do Samba\n\n<!-- scald=449248:cheio_8colunas -->\n            \n        \n    <!-- END scald=449248 -->\nMúsico e compositor Marquinhos de Oswaldo Cruz, organizador do Trem do Samba - <strong>Fernando Frazão/Agência Brasil</strong><!--END copyright=449248--><br>\n\n<p>Idealizado por Marquinhos de Oswaldo Cruz, o Trem do Samba completou 31 anos em 2026. O evento é comemorado em 2 de dezembro, Dia Nacional do Samba. Com a iniciativa, o anfitrião busca resgatar a história, além de valorizar personalidades que marcaram época como Candeia, Tia Doca, Monarco e Manacéia. A festa é inspirada na viagem de trem que Paulo da Portela e outros bambas faziam no início do século 20 para fugir da repressão da polícia ao gênero musical.</p>\n\n<p>Como manda a tradição, os sambistas se reuniram na Central do Brasil e partiram em direção à Zona Norte da capital no trem das 18h04, acompanhados da velha guarda de diversas escolas de samba da Cidade Maravilhosa. Com intervalos de 20 minutos, mais dois trens seguiram para a viagem, com as principais rodas de samba do Rio tocando em seus vagões. Após a chegada em Oswaldo Cruz, os artistas se apresentaram em três palcos em diferentes locais do bairro.</p>\n\n<p><strong>Ao vivo e on demand</strong></p>\n\n<p>Acompanhe a programação da TV Brasil pelo canal aberto, TV por assinatura e parabólica. Sintonize: https://tvbrasil.ebc.com.br/comosintonizar.</p>\n\n<p>Seus programas favoritos estão no TV Brasil Play, pelo site http://tvbrasilplay.com.br ou por aplicativo no smartphone. O app pode ser baixado gratuitamente e está disponível para Android e iOS. Assista também pela WebTV: https://tvbrasil.ebc.com.br/webtv.</p>\n\n<p><strong>Serviço</strong><br>\nEspecial de Ano Novo - Trem do Samba - quinta-feira, dia 31/12, às 23h30, na <strong>TV Brasil</strong></p>",
+   "imagem": "dados/imagens/tv-brasil-celebra-2027-com-shows-exclusivos-do-trem-do-samba.jpg",
+   "autor": "EBC",
+   "data_iso": "2026-12-30T09:00:00-03:00",
+   "editoria": "Cultura",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-celebra-2027-com-shows-exclusivos-do-trem-do-samba",
+   "tags": [
+    "Ano Novo",
+    "TV Brasil",
+    "EBC",
+    "Trem do Samba"
+   ]
+  },
+  {
+   "id": "1855272",
+   "titulo": "Unicef: após cheias no Equador, crianças correm risco de doenças",
+   "resumo": "Fenômeno climático provocou inundações limitando acesso à água potável e expondo crianças a atos de violência e separação familiar; até meados de dezembro, mais de 189 mil pessoas precisam de assistência humanitária; um terço são crianças.",
+   "corpo_html": "Fenômeno climático provocou inundações limitando acesso à água potável e expondo crianças a atos de violência e separação familiar; até meados de dezembro, mais de 189 mil pessoas precisam de assistência humanitária; um terço são crianças.",
+   "imagem": "dados/imagens/1855272.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-30T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855272",
+   "tags": []
+  },
+  {
+   "id": "1855270",
+   "titulo": "Países lusófonos são pontes contra agravamento de conflitos no mundo, diz Guterres",
+   "resumo": "Na última entrevista ao Podcast ONU News, líder ONU elogia Brasil por respeitar direito internacional e ter “autoridade moral”; ao deixar organização após 10 anos, António Guterres revela de momento mais dramático, cita impasse no Conselho...",
+   "corpo_html": "Na última entrevista ao Podcast ONU News, líder ONU elogia Brasil por respeitar direito internacional e ter “autoridade moral”; ao deixar organização após 10 anos, António Guterres revela de momento mais dramático, cita impasse no Conselho de Segurança, critica “clima de impunidade” e conta que gostava de caminhar por Nova Iorque sem ser reconhecido na rua.",
+   "imagem": "dados/imagens/1855270.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-30T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855270",
+   "tags": []
+  },
+  {
+   "id": "trump-flavio-bolsonaro-e-van-hattem-conquistam-o-trofeu-escrotidao-2026",
+   "titulo": "Trump, Flávio Bolsonaro e Van Hattem conquistam o Troféu Escrotidão 2026",
+   "resumo": "Depois das agressões contra Cuba e Irã e seu apoio irrestrito ao genocídio praticado por Israel em Gaza, o presidente Donald Trump foi, mais uma vez, agraciado com o Troféu Escrotidão no segmento internacional da premiação. Esta foi, pelo...",
+   "corpo_html": "Depois das agressões contra Cuba e Irã e seu apoio irrestrito ao genocídio praticado por Israel em Gaza, o presidente Donald Trump foi, mais uma vez, agraciado com o Troféu Escrotidão no segmento internacional da premiação. Esta foi, pelo menos, a decisão da confraria Bagassa que acaba de eleger seus destaques negativos de 2026. “Nesse […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/30/trump-flavio-bolsonaro-e-van-hattem-conquistam-o-trofeu-escrotidao-2026/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-30T12:00:00+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/30/trump-flavio-bolsonaro-e-van-hattem-conquistam-o-trofeu-escrotidao-2026/",
+   "tags": [
+    "Geral",
+    "Antônio Oliveira",
+    "Bagassa",
+    "Benyamin Netanyahu",
+    "Carlos Bastos",
+    "comentários polêmicos"
+   ]
+  },
+  {
+   "id": "justica-decreta-prisao-de-homem-suspeito-de-atear-fogo-loja-no-rio",
+   "titulo": "Justiça decreta prisão de homem suspeito de atear fogo a loja no Rio",
+   "resumo": "O suspeito de atear fogo a uma loja de decoração no Rio Darlan Rodrigues, de 43 anos, ficará preso preventivamente. Dois bombeiros morreram no combate ao incêndio e um terceiro ficou ferido. A decisão foi tomada após audiência de custódia,...",
+   "corpo_html": "<p><strong>O suspeito de <a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-loja-na-zona-norte-do-rio-deixa-dois-bombeiros-mortos\" target=\"_blank\" rel=\"noopener nofollow\">atear fogo a uma loja de decoração no Rio</a> Darlan Rodrigues, de 43 anos, ficará preso preventivamente. Dois bombeiros morreram no combate ao <a href=\"https://agenciabrasil.ebc.com.br/tags/incendio-1\" target=\"_blank\" rel=\"noopener nofollow\">incêndio</a> e um terceiro ficou ferido.</strong></p>\n\n<p>A decisão foi tomada após audiência de custódia, nessa terça-feira (29). Darlan tem 30 registros criminais em seu histórico.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/filmagens-indicam-que-incendio-em-loja-no-rio-foi-criminoso\" target=\"_blank\" rel=\"noopener nofollow\">Filmagens indicam que incêndio em loja no Rio foi criminoso.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-loja-na-zona-norte-do-rio-deixa-dois-bombeiros-mortos\" target=\"_blank\" rel=\"noopener nofollow\">Incêndio em loja na zona norte do Rio deixa dois bombeiros mortos.</a></li></ul>Na madrugada de domingo (27), pouco depois das 5 horas, Darlan <a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/filmagens-indicam-que-incendio-em-loja-no-rio-foi-criminoso\" target=\"_blank\" rel=\"noopener nofollow\">foi filmado pelas câmeras de segurança do comércio</a>, com uma espécie de tocha nas mãos para iluminar o interior da loja. </p>\n\n<p>O incêndio começou no subsolo do imóvel, destinado ao armazenamento de mercadorias.</p>\n\n<p>Na decisão, o juiz Danilo Cronemberger destacou a gravidade dos fatos, o risco de reiteração delitiva e a necessidade de garantia da ordem pública.</p>\n\n<blockquote>\n<p>“As circunstâncias descritas evidenciam que a conduta investigada ultrapassou significativamente a esfera de lesão ao patrimônio, atingindo bens jurídicos de elevada relevância, como a vida, a integridade física e a segurança coletiva.”</p>\n</blockquote>\n\n<p><strong>O juiz considerou ainda as 30 anotações criminais do suspeito. </strong>“A gravidade das consequências, associada à forma de execução da conduta, constitui elemento relevante para a aferição da necessidade de proteção da ordem pública, sobretudo quando examinada em conjunto com os demais dados relativos à trajetória criminal recente do custodiado.”</p>",
+   "imagem": "dados/imagens/justica-decreta-prisao-de-homem-suspeito-de-atear-fogo-loja-no-rio.jpg",
+   "autor": "Agência Brasil",
+   "data_iso": "2026-12-30T08:54:00-03:00",
+   "editoria": "Justiça",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/justica-decreta-prisao-de-homem-suspeito-de-atear-fogo-loja-no-rio",
+   "tags": [
+    "Rio de Janeiro",
+    "Incêndio",
+    "bombeiros"
+   ]
+  },
+  {
+   "id": "escudo-das-americas-em-declaracao-conjunta-aliados-de-trump-endossam-pretexto-para-agressa",
+   "titulo": "Escudo das Américas: em declaração conjunta, aliados de Trump endossam pretexto para agressão a Cuba e omitem ataque a Havana",
+   "resumo": "Um dia depois de bombardear Cuba, o presidente dos Estados Unidos, Donald Trump, reuniu aliados da América Latina e do Caribe em seu resort na Flórida e saiu de lá com uma declaração conjunta que endossa as acusações de Washington contra a...",
+   "corpo_html": "Um dia depois de bombardear Cuba, o presidente dos Estados Unidos, Donald Trump, reuniu aliados da América Latina e do Caribe em seu resort na Flórida e saiu de lá com uma declaração conjunta que endossa as acusações de Washington contra a ilha. O documento do Escudo das Américas, divulgado pela Casa Branca na terça-feira […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/30/escudo-das-americas-em-declaracao-conjunta-aliados-de-trump-endossam-pretexto-para-agressao-a-cuba-e-omitem-ataque-a-havana/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-30T11:36:10+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/30/escudo-das-americas-em-declaracao-conjunta-aliados-de-trump-endossam-pretexto-para-agressao-a-cuba-e-omitem-ataque-a-havana/",
+   "tags": [
+    "Internacional",
+    "alianças de Trump",
+    "América Latina e Trump",
+    "ataques dos EUA a Cuba",
+    "ataques militares dos EUA",
+    "críticas ao ataque a Cuba"
+   ]
+  },
+  {
+   "id": "o-teatro-volta-ao-palco-mais-antigo-do-rs-satolep-em-cena-estreia-em-janeiro-em-pelotas",
+   "titulo": "O teatro volta ao palco mais antigo do RS: Satolep em Cena estreia em janeiro em Pelotas",
+   "resumo": "A cena teatral do Rio Grande do Sul ganha um novo ponto de encontro no início do ano. Nos dias 8, 9 e 10 de janeiro de 2027, o histórico Theatro Sete de Abril, em Pelotas, será palco da primeira edição do Satolep em Cena – Mostras...",
+   "corpo_html": "A cena teatral do Rio Grande do Sul ganha um novo ponto de encontro no início do ano. Nos dias 8, 9 e 10 de janeiro de 2027, o histórico Theatro Sete de Abril, em Pelotas, será palco da primeira edição do Satolep em Cena – Mostras Teatrais. O festival promoverá três dias de intensa […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/30/o-teatro-volta-ao-palco-mais-antigo-do-rs-satolep-em-cena-estreia-em-janeiro-em-pelotas/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-30T11:30:00+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/30/o-teatro-volta-ao-palco-mais-antigo-do-rs-satolep-em-cena-estreia-em-janeiro-em-pelotas/",
+   "tags": [
+    "Cultura",
+    "arte cênica",
+    "cultura gaúcha",
+    "cultura pelotense",
+    "Espetáculos Teatrais",
+    "festival teatral"
+   ]
+  },
+  {
+   "id": "lci-e-lca-passam-pagar-ir-de-5-em-2027-veja-o-que-muda",
+   "titulo": "LCI e LCA passam a pagar IR de 5% em 2027; veja o que muda",
+   "resumo": "A partir desta sexta-feira (1º), quem investir em novas Letras de Crédito Imobiliário (LCI), Letras de Crédito do Agronegócio (LCA) e outros títulos de renda fixa terá de pagar 5% de Imposto de Renda (IR) sobre os rendimentos. A alíquota...",
+   "corpo_html": "<p><strong>A partir desta sexta-feira (1º), quem investir em novas Letras de Crédito Imobiliário (LCI), Letras de Crédito do Agronegócio (LCA) e outros títulos de renda fixa terá de pagar 5% de <a href=\"https://agenciabrasil.ebc.com.br/tags/imposto-de-renda\" target=\"_blank\" rel=\"noopener nofollow\">Imposto de Renda (IR)</a> sobre os rendimentos. </strong></p>\n\n<p>A alíquota também alcançará Certificados de Recebíveis Imobiliários (CRI), Certificados de Recebíveis do Agronegócio (CRA) e Letras Imobiliárias Garantidas (LIG).</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-preve-fundo-para-investimentos-com-economia-de-recursos\" target=\"_blank\" rel=\"noopener nofollow\">Pacote fiscal prevê fundo para investimentos com economia de recursos.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-projeto-de-pacote-fiscal-do-governo\" target=\"_blank\" rel=\"noopener nofollow\">Câmara aprova projeto de pacote fiscal do governo.</a></li></ul>A mudança está prevista na <a href=\"https://portaldalegislacao.presidencia.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15588.htm\" target=\"_blank\" rel=\"noopener nofollow\">Lei 15.588/2026</a>, publicada no <em>Diário Oficial da União</em> em 16 de dezembro e que instituiu o <a href=\"https://agenciabrasil.ebc.com.br/tags/pacote-fiscal-0\" target=\"_blank\" rel=\"noopener nofollow\">pacote de ajuste fiscal </a>do governo. A cobrança será feita diretamente na fonte e incidirá apenas sobre os ganhos.</p>\n\n<p><strong>A nova regra não atinge todos os investimentos dessas modalidades. Os títulos emitidos e integralizados (efetivamente pagos pelo investidor) até 31 de dezembro de 2026 continuarão isentos, mesmo que sejam negociados posteriormente no mercado secundário, quando os papéis trocam de donos.</strong></p>\n\n<p>O fim da isenção reduz a rentabilidade líquida das novas aplicações e pode alterar a concorrência entre esses papéis com investimentos de renda fixa que já pagam IR, como Certificados de Depósito Bancário (CDB).</p>\n\n<p>Especialistas recomendam que os investidores comparem os ganhos depois dos impostos e considerem também os riscos, os prazos e a possibilidade de resgate antes de escolher onde aplicar o dinheiro.</p>\n\nQuais títulos serão taxados?\n\n<p>A nova tributação alcança cinco modalidades de investimento que eram isentas de Imposto de Renda para pessoas físicas, desde que atendidos os requisitos legais:</p>\n\n<ul>\n\t<li>letra de Crédito Imobiliário (LCI): título emitido por instituições financeiras para captar recursos destinados ao financiamento do setor imobiliário;</li>\n\t<li>letra de Crédito do Agronegócio (LCA): funciona de maneira semelhante à LCI, mas os recursos são direcionados ao financiamento de atividades do agronegócio;</li>\n\t<li>certificado de Recebíveis Imobiliários(CRI): título vinculado a pagamentos futuros de operações do setor imobiliário, como parcelas de imóveis e aluguéis;</li>\n\t<li>certificado de Recebíveis do Agronegócio (CRA): investimento lastreado em recebíveis de operações do agronegócio;</li>\n\t<li>letra Imobiliária Garantida (LIG): título emitido por instituições financeiras para financiar o setor imobiliário, com uma carteira de ativos adicionais destinada a garantir o pagamento aos investidores.</li>\n</ul>\n\n<p>Esses papéis fazem parte da renda fixa. Ao investir, a pessoa disponibiliza recursos para financiar atividades econômicas e recebe, em troca, uma remuneração conforme as condições contratadas.</p>\n\nQuem já investiu será afetado?\n\n<p><strong>Não. A regra de transição preserva a isenção dos títulos que tenham sido emitidos e integralizados até 31 de dezembro de 2026.</strong></p>\n\n<p>Isso significa que quem já possui uma LCI, LCA, CRI, CRA ou LIG dentro dessas condições continuará recebendo os rendimentos sem pagar o novo imposto, mesmo que o vencimento aconteça em 2027 ou depois.</p>\n\n<p>A proteção também vale se o título for vendido posteriormente no mercado secundário, ambiente em que investidores negociam papéis que já foram emitidos.</p>\n\n<p>É importante observar que os dois requisitos precisam ser cumpridos: emissão e integralização até o fim de 2026. Um título emitido em dezembro, mas pago somente em janeiro de 2027, por exemplo, não se enquadra na regra de transição.</p>\n\nComo será a cobrança?\n\n<p>O imposto terá alíquota fixa de 5%, independentemente do prazo da aplicação. A retenção será feita diretamente na fonte, no momento previsto para o pagamento dos rendimentos.</p>\n\n<p>A cobrança incidirá exclusivamente sobre o ganho obtido, e não sobre o valor total investido.</p>\n\n<p>Veja um exemplo:</p>\n\n<ul>\n\t<li>valor aplicado: R$ 50 mil;</li>\n\t<li>rendimento bruto: R$ 6 mil;</li>\n\t<li>imposto de Renda (5%): R$ 300;</li>\n\t<li>rendimento líquido: R$ 5,7 mil;</li>\n\t<li>valor final da aplicação: R$ 55,7 mil.</li>\n</ul>\n\n<p>Nesse caso, o investidor pagará R$ 300 de imposto e ficará com R$ 5,7 mil de rendimento.</p>\n\nQuanto vai render?\n\n<p>A nova tributação reduz o retorno líquido das aplicações, mas não significa que LCI e LCA deixarão de ser vantajosas.</p>\n\n<p>Para entender o impacto, é preciso comparar os títulos com outros investimentos, especialmente os CDBs, que pagam Imposto de Renda segundo uma tabela regressiva.</p>\n\n<p>No caso dos CDBs, as alíquotas variam conforme o prazo:</p>\n\n<ul>\n\t<li>até 180 dias: 22,5%;</li>\n\t<li>de 181 a 360 dias: 20%;</li>\n\t<li>de 361 a 720 dias: 17,5%;</li>\n\t<li>acima de 720 dias: 15%.</li>\n</ul>\n\n<p>Considerando investimentos com prazo superior a 720 dias, um CDB que remunera 100% do CDI, sujeito à alíquota de 15%, oferece retorno líquido de aproximadamente 85% do CDI.</p>\n\n<p>Para alcançar resultado semelhante, uma LCI ou LCA – sujeita ao novo imposto de 5% – precisaria pagar cerca de 89,5% do CDI.</p>\n\n<p>A comparação, entretanto, depende das taxas oferecidas, do prazo, da liquidez e do risco de crédito de cada aplicação.</p>\n\nInvestimentos com isenção\n\n<p>Nem todos os investimentos de renda fixa perderão o benefício fiscal. Entre os títulos que continuam isentos de Imposto de Renda para pessoas físicas, desde que cumpridos os requisitos legais, estão:</p>\n\n<ul>\n\t<li>debêntures incentivadas: títulos emitidos por empresas para financiar projetos de infraestrutura;</li>\n\t<li>letra de Crédito do Desenvolvimento (LCD): instrumento utilizado para captar recursos destinados a projetos de desenvolvimento econômico e social.</li>\n</ul>\n\n<p>A tributação também não altera, por si só, as regras de isenção dos rendimentos distribuídos por Fundos de Investimento Imobiliário (FIIs) e Fundos de Investimento nas Cadeias Produtivas Agroindustriais (Fiagro) a pessoas físicas. O benefício permanece condicionado ao cumprimento dos requisitos previstos na legislação.</p>\n\n<p>No entanto, os próprios fundos passam a pagar 5% de IR sobre os rendimentos de aplicações em novos títulos de LCI, LCA, CRI, CRA e LIG adquiridos a partir deste ano. Isso pode reduzir o resultado disponível para distribuição aos cotistas.</p>\n\nAinda vale a pena?\n\n<p>Mesmo com o fim da isenção, LCI e LCA podem continuar competitivas em relação a outras modalidades de renda fixa.</p>\n\n<p><strong>A alíquota de 5% ainda é inferior à tributação aplicada aos CDBs e aos títulos do Tesouro Direto, por exemplo. Além disso, os bancos poderão oferecer taxas maiores nas novas emissões para compensar parte do impacto do imposto e manter o interesse dos investidores.</strong></p>\n\n<p>O investidor deve considerar o retorno depois dos custos, dos impostos e da inflação, sem deixar de avaliar os riscos envolvidos.</p>\n\n<p>Os especialistas recomendam cautela antes de antecipar aplicações exclusivamente para aproveitar a isenção que terminou em 2026. A busca por um benefício tributário não deve levar o investidor a assumir prazos ou riscos de crédito incompatíveis com seus objetivos.</p>\n\nO que considerar antes de investir?\n\n<p>A mudança exige atenção na comparação entre os produtos, mas não significa que o investidor precise modificar imediatamente toda a carteira.</p>\n\n<p>Antes de aplicar, vale observar:</p>\n\n<ul>\n\t<li>rentabilidade líquida: compare quanto sobrará depois do desconto dos impostos;</li>\n\t<li>prazo: verifique se o vencimento é compatível com o momento em que pretende utilizar o dinheiro;</li>\n\t<li>liquidez: confira se existe possibilidade de resgate antecipado e quais são as condições;</li>\n\t<li>risco de crédito: avalie a capacidade de pagamento da instituição ou empresa emissora;</li>\n\t<li>garantias: verifique se o investimento conta com proteção do Fundo Garantidor de Créditos (FGC);</li>\n\t<li>inflação: considere se o ganho real da aplicação compensa o risco e o prazo.</li>\n</ul>\n\n<p><strong>CDBs, LCIs e LCAs contam, em regra, com a cobertura do <a href=\"https://agenciabrasil.ebc.com.br/tags/fgc\" target=\"_blank\" rel=\"noopener nofollow\">Fundo Garantidor de Créditos (FGC)</a> de até R$ 250 mil por CPF ou CNPJ, por instituição financeira ou conglomerado, respeitado o limite global de R$ 1 milhão em garantias pagas a cada período de quatro anos.</strong></p>\n\n<p>CRIs, CRAs e debêntures incentivadas não contam com essa proteção.</p>\n\nBancos pagarão mais em abril\n\n<p><strong>A Lei 15.588/2026 prevê ainda o aumento da alíquota da Contribuição Social sobre o Lucro Líquido (CSLL) de determinadas instituições financeiras, de 20% para 25%, a partir de 1º de abril de 2027.</strong></p>\n\n<p>Tributo federal que incide sobre o lucro das empresas, a CSLL financia a seguridade social.</p>\n\n<p>O aumento pode pressionar os custos dos bancos e influenciar as condições oferecidas em operações de crédito, como empréstimos e financiamentos imobiliários e de veículos.</p>\n\n<p>Segundo especialistas, parte dos custos poderá ser repassada aos consumidores, mas isso não é automático. A taxa básica de juros (Selic), a inadimplência e a concorrência entre as instituições também influenciam o custo do crédito.</p>\n\n<p>Além disso, o aumento da tributação não autoriza, por si só, alterações unilaterais nos juros de contratos firmados anteriormente.</p>",
+   "imagem": "dados/imagens/lci-e-lca-passam-pagar-ir-de-5-em-2027-veja-o-que-muda.jpg",
+   "autor": "Wellton Máximo – Repórter da Agência Brasil",
+   "data_iso": "2026-12-30T08:06:00-03:00",
+   "editoria": "Economia",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lci-e-lca-passam-pagar-ir-de-5-em-2027-veja-o-que-muda",
+   "tags": [
+    "Imposto de Renda",
+    "Receita Federal",
+    "Investimento",
+    "Pacote Fiscal"
+   ]
+  },
+  {
+   "id": "exposicao-ao-sol-exige-cuidados-para-evitar-complicacoes-veja-dicas",
+   "titulo": "Exposição ao sol exige cuidados para evitar complicações; veja dicas",
+   "resumo": "A exposição direta e excessiva ao sol em dias de altas temperaturas pode provocar consequências mais imediatas, como queimaduras, exaustão térmica, desidratação e insolação, além de efeitos de longo prazo, como indisposição acumulada,...",
+   "corpo_html": "<p>A exposição direta e excessiva ao sol em dias de altas temperaturas pode provocar consequências mais imediatas, como queimaduras, exaustão térmica, desidratação e insolação, além de efeitos de longo prazo, como indisposição acumulada, envelhecimento da pele e, em casos mais graves, câncer de pele.</p>\n\n<p>O calor pode ainda agravar algumas doenças cardíacas, respiratórias e renais, alerta o médico Euclides Colaço, diretor do Departamento de Comunicação da Sociedade Brasileira de Medicina de Família e Comunidade. <strong>Entre os principais cuidados, recomenda-se evitar a exposição solar prolongada, principalmente entre as 10h e as 16h.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/saiba-como-proteger-saude-dos-idosos-nos-dias-de-calor-intenso\" target=\"_blank\" rel=\"noopener nofollow\">Saiba como proteger a saúde dos idosos nos dias de calor intenso.</a></li></ul>Confira outras recomendações do especialista:</p>\n\n<ul>\n\t<li>Utilize protetor solar com fator de proteção solar (FPS) no mínimo 30. Ao escolher o produto, dê preferência àqueles que oferecem proteção contra os raios UVA e UVB. A reaplicação deve ser feita a cada duas horas, mas, em caso de transpiração excessiva ou contato com a água, como no mar e na piscina, é necessário reaplicar antes desse período para garantir a proteção. O filtro solar deve ser aplicado durante todo o ano, mesmo em dias nublados. Embora não previna a insolação, ajuda a prevenir queimaduras solares, retarda o envelhecimento precoce da pele e previne o câncer de pele;</li>\n\t<li>Use roupas leves, além de bonés ou chapéus com abas, que evitam o contato direto da luz solar com o rosto, e óculos de sol com proteção ultravioleta. Sobre esse último item, é preciso tomar cuidado com a procedência, porque óculos escuros que não oferecem proteção adequada podem prejudicar a visão, causando o efeito contrário ao da proteção;</li>\n\t<li>Priorize ambientes mais arejados e frescos e evite deixar as janelas fechadas. Quando estiver em locais abertos, dê preferência a caminhar na sombra ou fazer paradas estratégicas para evitar a exposição prolongada ao sol;</li>\n\t<li>Beba água regularmente, aumentando a quantidade diária, mesmo quando não sentir sede. Idosos e crianças merecem atenção redobrada quanto à hidratação e ao monitoramento da frequência do consumo de água;</li>\n\t<li>Evite atividades intensas nos horários de pico de calor, principalmente para pessoas que estão começando uma rotina de exercícios ou praticando esportes aos quais não estão habituadas. Tenha cuidado com o horário e a intensidade. Vá devagar, escolha os horários mais frescos e aumente a carga e a frequência gradativamente.</li>\n</ul>\n\n<p>Segundo Euclides Colaço, que é médico de família e comunidade e atua em unidade básica de saúde em Poços de Caldas (MG), em épocas de calor, o consumo de bebidas alcoólicas, como cerveja, pode aumentar, com o objetivo de amenizar a sensação de temperatura elevada. Porém, o álcool provoca maior desidratação, pois o organismo perde água durante o processo de metabolização da bebida.</p>\n\n<p><strong>Como as pessoas podem se prevenir contra insolação, desidratação, micoses e intoxicação alimentar?</strong></p>\n\n<p><strong>Insolação:</strong> o organismo tem mecanismos naturais para controlar a temperatura, e um deles é a transpiração. Diante de situações de calor intenso, esses mecanismos podem se tornar insuficientes, desencadeando a insolação. A prevenção envolve hidratação adequada, repouso em ambientes frescos, redução do esforço físico, uso de roupas leves e apropriadas e pausas regulares para quem trabalha exposto ao sol, como ambulantes, trabalhadores da limpeza urbana, carteiros, entregadores, entre outros.</p>\n\n<p>É fundamental nunca deixar crianças, idosos, pessoas com deficiência ou com mobilidade reduzida, além de animais domésticos, sozinhos dentro de veículos estacionados, expostos ou não diretamente ao sol, mesmo que seja por um pequeno intervalo. É muito comum que esse tipo de situação provoque insolação.</p>\n\n<p><strong>Desidratação:</strong> é preciso beber água ao longo do dia e em quantidade suficiente, mesmo sem sentir sede. O consumo de frutas e outros alimentos ricos em água também ajuda a evitar a desidratação. A necessidade de líquidos varia muito conforme a idade, o peso, a temperatura do ambiente, as condições de saúde de cada pessoa e a intensidade da atividade física a que já está habituada. Pessoas que têm alguma condição de saúde que possa limitar a ingestão de líquidos, como alguns problemas renais e cardíacos, podem buscar orientação individualizada junto aos profissionais de saúde que as acompanham.</p>\n\n<p>Para crianças pequenas, principalmente aquelas que estão na fase de aleitamento materno exclusivo, é preciso seguir a recomendação específica: até os 6 meses de idade, não é necessário oferecer água, mesmo em dias mais quentes. Basta que a mãe mantenha uma boa hidratação, o que também favorece a hidratação do bebê. Já para as crianças maiores, que passaram da fase de aleitamento exclusivo, a recomendação deve ser adequada conforme a idade.</p>\n\n<p><strong>Micoses:</strong> são infecções causadas por fungos. Normalmente, no calor e em épocas de férias, como o verão, a transpiração e a umidade aumentam muito, favorecendo a proliferação desses microrganismos, especialmente nos pés, nas virilhas e em outras regiões que contêm dobras de pele. O recomendado é secar bem essas áreas após o banho, evitar permanecer com roupas molhadas, principalmente as usadas em piscinas e no mar, trocar regularmente as meias, utilizar calçados ventilados, se possível, e chinelos em banheiros e vestiários públicos, além de não compartilhar toalhas e outros itens de higiene pessoal.</p>\n\n<p><strong>Intoxicação alimentar: </strong>também é muito comum em períodos de calor intenso. As temperaturas elevadas favorecem a proliferação de microrganismos em alimentos que não são conservados na geladeira ou no congelador, ou que são armazenados de forma inadequada, acelerando sua deterioração. Para evitar esse problema, é essencial lavar sempre as mãos antes de manusear os alimentos ou fazer as refeições, utilizar água potável, higienizar os alimentos e cozinhar adequadamente carnes e ovos. Evitar a contaminação cruzada entre alimentos crus e cozidos e manter os alimentos perecíveis devidamente refrigerados também é fundamental.</p>\n\n<p>Nas festas de fim de ano, nas ceias de Natal e Ano Novo, é comum que os pratos fiquem expostos por algum tempo, inclusive aqueles que demandam refrigeração, como saladas com molhos, maionese, sobremesas com cremes, produtos derivados do leite e pescados. Por isso, nos almoços que ocorrem em horários mais quentes, é importante manter esses pratos na geladeira e retirá-los somente no momento de servir, sem deixá-los expostos por muito tempo. Todas essas situações favorecem a proliferação de microrganismos que causam intoxicação alimentar.</p>\n\n<p>Com as comidas compradas prontas na rua, também é preciso ter muito cuidado. Pode-se consumi-las, mas é necessário atenção, já que é um pouco mais difícil saber como foi feito o armazenamento e a conservação até o momento do consumo. Isso porque o alimento contaminado nem sempre apresenta alterações no cheiro ou na aparência. Por isso, tenha atenção ao consumir alimentos na rua, em locais muito quentes, como a praia. Observe as condições de higiene e como os ingredientes são armazenados e conservados.</p>\n\n<p><strong>Quais são os sintomas aos quais as pessoas devem ficar atentas e que indicam a necessidade de procurar atendimento médico?</strong></p>\n\n<p>Segundo o médico Euclides Colaço, os primeiros sinais de que o organismo apresenta quando não está bem e está sofrendo com o calor podem ser dor de cabeça, tontura, fraqueza, sede intensa, sensação de ressecamento na boca, náuseas, cãibras musculares, suor e transpiração excessivos, palpitações, urina muito escurecida ou uma diminuição muito grande do volume urinário.</p>\n\n<p>Diante desses sintomas, Colaço recomenda interromper a atividade que está realizando, procurar um ambiente fresco e iniciar a hidratação, caso a pessoa esteja consciente e consiga beber normalmente. Se os sintomas persistirem ou se agravarem, é necessário procurar atendimento médico.</p>\n\n<p>Confusão mental, desmaio, convulsão, temperatura corporal muito elevada, dificuldade para respirar e alteração da consciência são sinais de gravidade e exigem atendimento médico imediato. Nesses casos, o Serviço de Atendimento Móvel de Urgência (Samu) poderá ser acionado. Enquanto se aguarda o socorro, deve-se iniciar o resfriamento corporal e evitar oferecer líquidos pela boca se a pessoa estiver com dificuldade para engolir ou apresentar alteração da consciência.</p>\n\n<p>Nos casos de intoxicação alimentar, deve-se ficar atentos a vômitos repetidos, diarreia intensa, presença de sangue nas fezes, febre, principalmente quando persistente, dor abdominal intensa e dificuldade para ingerir líquidos.</p>\n\n<p>Nas mucosas, situações como coceira persistente, descamação, fissuras na pele e alterações cutâneas justificam uma avaliação em saúde. Principalmente pacientes oncológicos, pessoas com alguma alteração na imunidade, com diabetes, com doenças crônicas, crianças, idosos, gestantes e trabalhadores expostos ao calor merecem sempre atenção especial e individualizada.</p>",
+   "imagem": "dados/imagens/exposicao-ao-sol-exige-cuidados-para-evitar-complicacoes-veja-dicas.jpg",
+   "autor": "Ana Cristina Campos - Repórter da Agência Brasil",
+   "data_iso": "2026-12-30T08:02:00-03:00",
+   "editoria": "Meio Ambiente",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/exposicao-ao-sol-exige-cuidados-para-evitar-complicacoes-veja-dicas",
+   "tags": [
+    "Calor",
+    "Emergência Ambiental",
+    "Exposição ao sol"
+   ]
+  },
+  {
+   "id": "futebol-feminino-2026-foi-de-novos-protagonistas-e-selecao-irregular",
+   "titulo": "Futebol feminino: 2026 foi de novos protagonistas e seleção irregular",
+   "resumo": "O ano que antecede o da Copa do Mundo Feminina no Brasil foi histórico. A seleção brasileira colocou mais uma taça no armário, desta vez a primeira em um torneio da Federação Internacional de Futebol (Fifa). Já o cenário nacional teve...",
+   "corpo_html": "<p>O ano que antecede o da Copa do Mundo Feminina no Brasil foi histórico. A seleção brasileira colocou mais uma taça no armário, desta vez a primeira em um torneio da Federação Internacional de Futebol (Fifa). Já o cenário nacional teve novos protagonistas e um surpreendente ocaso do clube que dominava a modalidade no país.</p>\n\n<p>Ao longo de 2026, a seleção dirigida por Arthur Elias esteve 12 vezes em campo. Foram seis vitórias, dois empates e quatro derrotas. Um ano irregular pensando em aproveitamento - 55,5%, superior apenas aos 50% de 2023, atingidos entre outubro e dezembro, quando o técnico iniciou o trabalho na Amarelinha. Entre 2024 e 2025, a estatística ficou acima dos 70%.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-10/sao-paulo-segura-corinthians-e-e-campeao-brasileiro-pela-1a-vez\" target=\"_blank\" rel=\"noopener nofollow\">São Paulo segura Corinthians e é campeão brasileiro pela 1ª vez.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-11/inter-conquista-copa-do-brasil-de-futebol-feminino-sobre-o-flamengo\" target=\"_blank\" rel=\"noopener nofollow\">Inter conquista Copa do Brasil de futebol feminino sobre o Flamengo.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/titulo-da-copinha-coroa-ano-historico-da-ferroviaria-na-base-feminina\" target=\"_blank\" rel=\"noopener nofollow\">Título da Copinha coroa ano histórico da Ferroviária na base feminina.</a></li></ul>Marcada por testes e 48 jogadoras monitoradas pela comissão técnica, a temporada teve tropeços, como a primeira derrota do Brasil para a Venezuela (1 a 0 em março, na Cidade do México). Ao mesmo tempo, um importante triunfo por 2 a 1 sobre os Estados Unidos, em junho, no qual a Neo Química Arena, em São Paulo, foi tomada pelo clima de Copa do Mundo, com apoio e pressão da torcida brasileiras sobre as rivais do início ao fim.</p>\n\n<!-- scald=483723:medio_4colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483723 -->\nSeleção brasileira fez valer o favoritismo e conquistou em abril o torneio amistoso Fifa Series ao derrotar o Canadá na final  - <strong>Lívia Villas Boas/CBF/Direitos Reservados</strong><!--END copyright=483723-->\n\n<p>Em abril, o Brasil disputou o Fifa Series, torneio amistoso criado pela entidade para fomentar jogos entre seleções de diferentes níveis e continentes. A Arena Pantanal, em Cuiabá, foi uma das três sedes do evento, inédito no futebol feminino - no masculino, já ocorria desde 2024.</p>\n\n<p>As brasileiras não tiveram dificuldades para golear Coreia do Sul e Zâmbia nas duas primeiras rodadas, por 5 a 1 e 6 a 1, respectivamente. Com saldo de gols superior ao do Canadá, que também ganhou os dois confrontos, a seleção de Arthur Elias chegou à última partida podendo até empatar. Mas fez melhor: venceu por 1 a 0, gol da atacante Aline Gomes, e garantiu a taça.</p>\n\nCrise das Brabas\n\n<p>No cenário de clubes, o ano iniciou recheado de expectativas no Corinthians. Representante brasileiro e sul-americano na primeira Copa das Campeãs da Fifa, equivalente feminino da Copa Intercontinental, que ocorreu em Londres (Inglaterra), o Timão estreou fazendo 1 a 0 no Gotham, atual vencedor da liga dos Estados Unidos (NWSL Shield) - uma das mais fortes do planeta - e do torneio da Confederação de Futebol da América do Norte, Central e Caribe (Concacaf).</p>\n\n<!-- scald=451672:medio_4colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=451672 -->\n As Brabas começaram o ano com vitória sobre o Gotham, atual campeão da liga dos Estados Unidos, no jogo de estreia da primeira edição da Copa das Campeãs da Fifa - <strong>corinthiansfutebolfeminino/ Instagram</strong><!--END copyright=451672-->\n\n<p>Em seguida, vendeu caro a derrota na final para o Arsenal, campeão europeu, por 3 a 2. As Brabas perdiam por 2 a 1 até os 51 minutos da etapa final, quando a atacante Vic Albuquerque, de pênalti, levou o jogo para a prorrogação, na qual as inglesas, fisicamente mais inteiras diante de um adversário em início de temporada, acabaram levando a melhor.</p>\n\n<p>O bom nível poderia ser o pontapé inicial de um ano marcante. E foi, mas não como o torcedor esperava. Pela primeira vez desde que voltou à modalidade, em 2016, o Corinthians encerrou uma temporada feminina sem títulos. Fram cinco vices, três treinadores e quedas precoces na Copa do Brasil (oitavas de final) e no Campeonato Paulista (quartas).</p>\n\n<p>O segundo vice veio em fevereiro, na Supercopa do Brasil, para o rival Palmeiras, nos pênaltis. Depois, vieram derrotas nas finais do Campeonato Brasileiro (São Paulo), da Libertadores (Cruzeiro) e até mesmo da Copa Paulista (Santos). Este último torneio reuniu equipes que não alcançaram as semifinais do Estadual.</p>\n\n<p>As Brabas finalizaram o ano com dez derrotas, mais do que em qualquer outra temporada. Para comparação, entre 2024 e 2025, as alvinegras perderam sete jogos, apenas. Além disso, nos bastidores, as atletas conviveram com atrasos em salários e premiações, sofrendo com reflexos da grave crise financeira e política que tomou o clube em 2026.</p>\n\nBrasil tricolor\n\n<p>O protagonismo outrora corintiano se dividiu ao longo da temporada. No Brasileirão, que teve transmissão ao vivo da <strong>TV Brasil</strong>, ele foi do São Paulo, campeão inédito no atual formato da competição realizada pela Confederação Brasileira de Futebol (CBF), iniciado em 2013 - as tricolores já haviam vencido a primeira edição do modelo antigo do torneio, em 1997, que perdurou até 2001.</p>\n\n<!-- scald=475624:medio_4colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=475624 -->\nAs Soberanas conquistaram o Brasileirão 2026 e impediram o hexa consecutivo do Corinthians com placar agregado de 3 a 1 na decisão (jogos de ida e volta) - <strong>Paulo Pinto/Agência Brasil</strong><!--END copyright=475624-->\n\n<p>Após uma histórica vitória por 2 a 1 na Neo Química Arena, na partida de ida, as Soberanas seguraram o empate por 1 a 1 na volta, diante de 49.405 torcedores. O público no Morumbis superou os 44.529 presentes no estádio alvinegro dois anos antes, também em uma final de Brasileirão entre os dois rivais, tornando-se o maior em uma partida de futebol feminino entre clubes no país.</p>\n\n<p>Não à toa, o São Paulo teve quatro jogadoras entre as 11 da seleção da temporada na primeira edição do Prêmio TV Brasil Petrobras Para Elas, iniciativa inédita para reconhecer os destaques do futebol feminino brasileiro. As laterais Bruna Calderan e Bia Menezes, a zagueira Tayla e a volante Robinha foram as escolhidas, além do técnico Thiago Viana.</p>\n\n<p>Já a melhor jogadora de 2026 foi uma goleira. Decisiva na classificação do Bahia às semifinais do Brasileirão, defendendo pênaltis diante do Palmeiras, Yanne não somente foi o destaque da posição como superou a meia Serrana, campeã pelo São Paulo, e a atacante Marília, artilheira do Cruzeiro, para ser a craque do ano em que foi convocada à seleção principal pela primeira vez.</p>\n\nAmérica celeste\n\n<p>E por falar em Cruzeiro, as Cabulosas fizeram história ao conquistarem, de maneira inédita, a Libertadores, logo no ano de estreia delas no torneio. A equipe mineira resistiu aos 2.850 metros de altitude da capital equatoriana Quito para disputar seis jogos em 15 dias e ainda buscar, de forma épica, um título que parecia perdido na final diante do Corinthians.</p>\n\n<!-- scald=478609:medio_4colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=478609 -->\nCom reação incrível, Cruzeiro bate Corinthians e levanta a taça da Libertadores aos 2.850 metros de altitude de Quito (Equador) - <strong>Gustavo Martins/Cruzeiro</strong><!--END copyright=478609-->\n\n<p>As paulistas, que buscavam a sétima conquista continental (a quarta seguida), abriram 2 a 0 no primeiro tempo e marcaram mais um já na volta do intervalo. O Cruzeiro descontou para 3 a 2 com gols da artilheira Byanca Brasil e da zagueira Vitória Calhau, mas logo sofreu o quarto. A 15 minutos do fim, a lateral Ketlin fez o terceiro das mineiras, tornando a final imprevisível.</p>\n\n<p>Nos acréscimos, a atacante Letícia Ferreira cravou o 4 a 4 e levou a decisão aos pênaltis. A goleira Camila Rodrigues, contestada pela torcida e que só atuou na Libertadores devido à lesão da titular Cláudia, defendeu a cobrança da lateral Gi Fernandes, garantindo às Cabulosas a taça e, de quebra, a vaga sul-americana na Copa das Campeãs de 2027, que será em Miami (Estados Unidos) - as mineiras terão o Barcelona (Espanha) pela frente na semifinal.</p>\n\nCopa das Gurias\n\n<p>A Copa do Brasil também teve um campeão inédito. Em uma campanha marcada por classificações nos pênaltis em três de cinco fases que disputou, o Internacional ficou com o título ao superar o Flamengo. As Gurias Coloradas venceram por 3 a 1 no Estádio Luso-Brasileiro, no Rio de Janeiro, e também ganharam no Beira-Rio, em Porto Alegre, por 1 a 0.</p>\n\n<!-- scald=483725:medio_4colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=483725 -->\n<!--copyright=483725-->Gurias Coloradas sobraram em campo diante do Flamengo e conquistaram o título da Copa do Brasil pela primeira vez na história - <strong>Luciana Vermell/CBF/direitos reservados</strong><!--END copyright=483725-->\n\n<p>A conquista dá uma cara melhor à temporada do time gaúcho, que ficou fora do mata-mata do Brasileirão pelo segundo ano seguido. Apesar de vivo na Copa do Brasil, após deixar o arquirrival Grêmio (0x0 no tempo normal e 4x2 nas penalidades) e o Coritiba (1x0) para trás, o clube acabou trocando de treinador, com a saída de Maurício Salgado e a efetivação de Fred Constantino.</p>\n\n<p>Sob novo comando, o Inter passou nos pênaltis por Atlético-MG (após empates por 1x1 e 0x0) e Red Bull Bragantino (vitória por 3x1 e derrota por 0x2), chegando à final diante do Flamengo. A goleira Gabi Barbieri foi a protagonista da campanha, decisiva nas disputas na marca da cal, enquanto Sole Jaimes (três gols) e Valéria (dois) lideraram o ataque colorado.</p>\n\nJuventude grená\n\n<p>Na base, Ferroviária e Flamengo disputaram o protagonismo ao vencerem as duas competições organizadas pela CBF, ambas com as finais transmitidas ao vivo pela <strong>TV Brasil</strong>. As Guerreiras Grenás levaram o troféu inédito do Brasileirão sub-17, enquanto as Meninas da Gávea garantiram o bi no sub-20.</p>\n\n<p>Dá para dizer que o tira-teima ficou para a Copinha F Petrobras, torneio sub-20 criado em 2023 para seguir os passos da Copa São Paulo de Futebol Júnior, a Copinha, mais tradicional competição masculina de base do país, realizada em São Paulo. As equipes mediram forças nas semifinais. Após o empate sem gols com bola rolando, a goleira Isa Faichel cresceu nos pênaltis, sendo decisiva no triunfo da Ferroviária por 5 a 4, no Canindé.</p>\n\n<!-- scald=482885:medio_4colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=482885 -->\nO time sub-20 da Ferroviária conquistou o título inédito da Copinha F após golear o Fluminense (4 a 0) na final, disputada no último dia 12, em São Paulo - <strong>Mauro Horita/Ag. Paulistão</strong><!--END copyright=482885-->\n\n<p>O time do interior ainda conquistou o título inédito da Copinha F - que também foi exibida ao vivo pela<strong> TV Brasil</strong> - com direito a goleada sobre o Fluminense, por 4 a 0, também no Canindé, em grande atuação da meio-campista Lara. Ela, aliás, mostrou que tem estrela em decisões. Foram dois gols diante do Tricolor carioca e outros três no jogo de ida da final do Brasileirão sub-17, no empate em 4 a 4 com o Internacional, na Arena da Fonte Luminosa, em Araraquara (SP).</p>\n\n<p>O feito coroou o ano quase perfeito da Ferrinha na base, atingindo seis de sete finais possíveis, do sub-13 ao sub-20, com quatro taças. O que dá fôlego à meta do clube para 2027, que é chegar a 60% do elenco profissional formado em Araraquara. Atualmente, as pratas da casa representam 48% do time.</p>",
+   "imagem": "dados/imagens/futebol-feminino-2026-foi-de-novos-protagonistas-e-selecao-irregular.jpg",
+   "autor": "Lincoln Chaves - Repórter da EBC",
+   "data_iso": "2026-12-30T07:31:00-03:00",
+   "editoria": "Esporte",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/futebol-feminino-2026-foi-de-novos-protagonistas-e-selecao-irregular",
+   "tags": [
+    "Esportes",
+    "Futebol Feminino",
+    "2026",
+    "Retrospectiva",
+    "Seleção Brasileira",
+    "São Paulo"
+   ]
+  },
+  {
+   "id": "2026-em-imagens-veja-fotos-que-marcaram-o-ano",
+   "titulo": "2026 em imagens: veja fotos que marcaram o ano",
+   "resumo": "Em 2026, a equipe de fotografia da Agência BrasilNotícias relacionadas:O Brasil e o mundo em 2026: relembre 12 fatos marcantes . esteve presente nos principais acontecimentos que mobilizaram o país. Por meio das lentes de seus...",
+   "corpo_html": "<p>Em 2026, a equipe de fotografia da <strong>Agência Brasil</strong><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/o-brasil-e-o-mundo-em-2026-relembre-12-fatos-marcantes\" target=\"_blank\" rel=\"noopener nofollow\">O Brasil e o mundo em 2026: relembre 12 fatos marcantes  .</a></li></ul>  esteve presente nos principais acontecimentos que mobilizaram o país. Por meio das lentes de seus profissionais, o jornalismo público registrou fatos, personagens e realidades que ajudam a compreender a história do Brasil.<h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/o-brasil-e-o-mundo-em-2026-relembre-12-fatos-marcantes\" target=\"_blank\" rel=\"noopener nofollow\">O Brasil e o mundo em 2026: relembre 12 fatos marcantes  .</a></li></ul> </p>\n\n<p>Na política, o país viveu momentos de intensos debates, decisões e disputas, acompanhados de perto pela cobertura jornalística. O período de defeso eleitoral também trouxe desafios à produção, à organização e à disponibilização do conteúdo jornalístico, reforçando o compromisso da <strong>Agência Brasil</strong> com a responsabilidade editorial e o interesse público.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/o-brasil-e-o-mundo-em-2026-relembre-12-fatos-marcantes\" target=\"_blank\" rel=\"noopener nofollow\">O Brasil e o mundo em 2026: relembre 12 fatos marcantes  .</a></li></ul> </p>\n\n<!-- scald=483982:cheio_8colunas -->\n            \n        \n    <!-- END scald=483982 -->\nFoto de 24/10/2026 - Retrospectiva 2026 - Presidente Lula encerra campanha com caminhada na avenida Paulista. Foto: Paulo Pinto/Agencia Brasil<h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/o-brasil-e-o-mundo-em-2026-relembre-12-fatos-marcantes\" target=\"_blank\" rel=\"noopener nofollow\">O Brasil e o mundo em 2026: relembre 12 fatos marcantes  .</a></li></ul> \n\n<p>Também foi um ano em que a luta contra o feminicídio e a violência contra as mulheres permaneceu em evidência. Outro destaque foram os<h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/o-brasil-e-o-mundo-em-2026-relembre-12-fatos-marcantes\" target=\"_blank\" rel=\"noopener nofollow\">O Brasil e o mundo em 2026: relembre 12 fatos marcantes  .</a></li></ul>  eventos climáticos extremos, que provocaram destruição, deixaram famílias desabrigadas e causaram perdas de vidas e danos materiais. Os fotógrafos cumpriram o papel de documentar os impactos das tragédias e dar visibilidade às populações atingidas.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/o-brasil-e-o-mundo-em-2026-relembre-12-fatos-marcantes\" target=\"_blank\" rel=\"noopener nofollow\">O Brasil e o mundo em 2026: relembre 12 fatos marcantes  .</a></li></ul> </p>\n\n<!-- scald=483990:cheio_8colunas -->\n            \n        \n    <!-- END scald=483990 -->\nFoto de 01/03/2026 - Estragos devido às fortes chuvas e transbordamento do Rio Ubá, em Minas Gerais - Foto: Tânia Rego/Agência Brasil<!--END copyright=483990-->\n\n<p>Ao longo do ano, cada imagem representou mais do que o registro de um acontecimento. Revelou o olhar atento dos fotógrafos que estiveram nas ruas, nos plenários, nas cidades atingidas por desastres e nos diferentes espaços onde a história acontecia.<h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/o-brasil-e-o-mundo-em-2026-relembre-12-fatos-marcantes\" target=\"_blank\" rel=\"noopener nofollow\">O Brasil e o mundo em 2026: relembre 12 fatos marcantes  .</a></li></ul> É por meio desse trabalho que a <strong>Agência Brasil</strong> cumpre uma de suas missões fundamentais: oferecer à sociedade informação de interesse público, com credibilidade, pluralidade e compromisso com a cidadania.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/o-brasil-e-o-mundo-em-2026-relembre-12-fatos-marcantes\" target=\"_blank\" rel=\"noopener nofollow\">O Brasil e o mundo em 2026: relembre 12 fatos marcantes  .</a></li></ul> </p>\n\n<!-- scald=483986:cheio_8colunas -->\n            \n        \n    <!-- END scald=483986 -->\nFoto de 22/11/2026 – Retrospectiva 2026 - A Parada do Orgulho LGBTI Rio acontece em Copacabana. Foto: Fernando Frazão/Agência Brasil\n\n<p>O ano também foi marcado por um importante reconhecimento ao jornalismo público: a <strong>Agência Brasil</strong><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/o-brasil-e-o-mundo-em-2026-relembre-12-fatos-marcantes\" target=\"_blank\" rel=\"noopener nofollow\">O Brasil e o mundo em 2026: relembre 12 fatos marcantes  .</a></li></ul> recebeu o <a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-09/fotografo-tomaz-silva-da-agencia-brasil-vence-premio-vladimir-herzog\" target=\"_blank\" rel=\"noopener nofollow\">Prêmio Jornalístico Vladimir Herzog de Anistia e Direitos Humanos</a>, uma das mais importantes premiações do jornalismo brasileiro.<h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/o-brasil-e-o-mundo-em-2026-relembre-12-fatos-marcantes\" target=\"_blank\" rel=\"noopener nofollow\">O Brasil e o mundo em 2026: relembre 12 fatos marcantes  .</a></li></ul> O trabalho vencedor foi do fotógrafo Tomaz Silva, durante a Operação Contenção. A conquista reafirma a relevância de uma cobertura comprometida com a cidadania e a defesa da dignidade humana.<h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/o-brasil-e-o-mundo-em-2026-relembre-12-fatos-marcantes\" target=\"_blank\" rel=\"noopener nofollow\">O Brasil e o mundo em 2026: relembre 12 fatos marcantes  .</a></li></ul> </p>\n\n<p>Cada fotografia é um fragmento da história. Juntas, elas formam um retrato do Brasil, contado pelo olhar atento de profissionais comprometidos com a informação, a memória e o interesse público.</p>\n\n<!-- scald=484002:cheio_8colunas -->\n      <a href=\"https://imagens.ebc.com.br/AoLlfwccXa4m0V3zfndiD-lBfII=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/28/55156356912_23d26a3db9_o.jpg?itok=E2sOfK7A\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/A_8lLdqMDleFHKwvvR8OfTC0wSw=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/28/54918718337_b41942bb53_o.jpg?itok=Ly5Jpna-\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/ruyhEbtgMPG2m0sdgy7BEi2d3MI=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/28/55026195275_540bbf9156_o.jpg?itok=zP3jEIpQ\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/OKvm2957hIAB04qIM-MM4gel9HA=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/28/55101298711_0bd523388a_o.jpg?itok=QHSrMC-y\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/xSAPIEJBp_QUZb5BEs898BKc4Gc=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/28/55080913692_492fc3b35f_o.jpg?itok=oDKx7_6g\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/MQsA-bWC7fl-xAkxjFJPuEwLY8E=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/28/55071391652_ebc0225cbd_o.jpg?itok=V_ruIXmr\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/uvLvkIh9R4yTxW4TdGE45NyZW0Q=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/28/55136052833_d562e1319e_o.jpg?itok=4avoXHlS\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/WA5uUxI-9J0I1TsK0q8YP-vhwAQ=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/28/55123643400_935f5bc732_o.jpg?itok=EpYdmidI\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/SEWVM_Z6cUk43Cfxq-JRTnOah8Q=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/28/55671172753_35b9122b6f_o.jpg?itok=Vx97la7U\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/OAh2h5jlWQxrNoDdGkwhgS4WHuk=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/28/55671895675_31b7149fb0_o.jpg?itok=W3rKuON0\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/Dpl1-G_U3Xu7GvURmToN9UXGLLk=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/28/55668062656_4b1a524214_o.jpg?itok=4j6VoykM\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/cCAoLS0uBdJFgwxf-kkyuR-Q6Os=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/28/55630550250_d840d9e20d_o.jpg?itok=NF4a7EYW\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/DG5k0IQgy5vSZMIMd5YeufkEjlI=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/28/55627540939_bdb09c296b_o.jpg?itok=W2oMv9rJ\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/TGC42SjYbrjFcYDQcPFGDcRr69Y=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/28/55623485805_c89f942116_o.jpg?itok=AtEuu86v\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/BufWa9SWp4DjsKlWk-MgbYdrKWc=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/28/55623165008_d567d29cfb_o.jpg?itok=grNZeycy\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/ZyvvnOJMSM5cNYUXWvAHniuv7eQ=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/28/55630125346_bd3af84d83_o.jpg?itok=DQvizJnh\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/tHbki1HblGinZ70F9LgmwWm_F_M=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/28/55623037413_c60b8b7672_o.jpg?itok=PIiHXhSi\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/Evvb09FSDdjzBRCHiwTBrzCZL5E=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/28/55620001999_673912685c_o.jpg?itok=vAGRU7lh\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/R-mAxZXiyJmb5gYEBc0U5uEkTTE=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/28/55219555406_2ae6fd2963_o.jpg?itok=aW4a_oMd\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/JrOde_yw_ubYzwEXwXgpHvHM0qE=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/28/55192367962_2676b85381_o.jpg?itok=IAna7Pzn\" target=\"_blank\" rel=\"noopener nofollow\"></a>      <a href=\"https://imagens.ebc.com.br/YOylGIVsF9DtcTM-zNgnCSIgGzw=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/06/30/toms2220.jpg?itok=AMUJBVIy\" target=\"_blank\" rel=\"noopener nofollow\"></a>  \n<!-- END scald=484002 -->\n<!--copyright=484002-->Galeria - Retrospectiva 2026 - Agência Brasil<!--END copyright=484002-->\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/o-brasil-e-o-mundo-em-2026-relembre-12-fatos-marcantes\" target=\"_blank\" rel=\"noopener nofollow\">O Brasil e o mundo em 2026: relembre 12 fatos marcantes  .</a></li></ul> </p>",
+   "imagem": "dados/imagens/2026-em-imagens-veja-fotos-que-marcaram-o-ano.jpg",
+   "autor": "Agência Brasil",
+   "data_iso": "2026-12-30T07:30:00-03:00",
+   "editoria": "Geral",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/2026-em-imagens-veja-fotos-que-marcaram-o-ano",
+   "tags": [
+    "retrospectiva 2026"
+   ]
+  },
+  {
+   "id": "abono-salarial-prazo-para-saque-termina-nesta-quarta-feira",
+   "titulo": "Abono salarial: prazo para saque termina nesta quarta-feira",
+   "resumo": "Os trabalhadores com direito ao abono salarial 2026, referente ao ano-base 2024, têm até esta quarta-feira (30) para sacar o benefício. Segundo a Caixa Econômica Federal, ainda existem aproximadamente R$ 63 milhões disponíveis,...",
+   "corpo_html": "<p><strong>Os trabalhadores com direito ao <a href=\"https://agenciabrasil.ebc.com.br/tags/abono-salarial\" target=\"_blank\" rel=\"noopener nofollow\">abono salarial</a> 2026, referente ao ano-base 2024, têm até esta quarta-feira (30) para sacar o benefício. Segundo a <a href=\"https://www.caixa.gov.br/Paginas/home-caixa.aspx\" target=\"_blank\" rel=\"noopener nofollow\">Caixa Econômica Federal</a>, ainda existem aproximadamente R$ 63 milhões disponíveis, distribuídos em cerca de 66 mil parcelas que não foram retiradas por 64 mil beneficiários.</strong></p>\n\n<p>Após o encerramento do prazo, os valores não sacados serão devolvidos ao <a href=\"https://www.gov.br/mds/pt-br/acoes-e-programas/fundo-de-amparo-ao-trabalhador-fat\" target=\"_blank\" rel=\"noopener nofollow\">Fundo de Amparo ao Trabalhador (FAT)</a>. Por isso, quem ainda não recebeu o dinheiro deve consultar a disponibilidade do pagamento e verificar as formas de retirada.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mte-240-mil-pessoas-ainda-nao-sacaram-o-abono-salarial-de-2026\" target=\"_blank\" rel=\"noopener nofollow\">MTE: 240 mil pessoas ainda não sacaram o abono salarial de 2026.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/abono-salarial-2027-comeca-ser-pago-dia-15-de-fevereiro\" target=\"_blank\" rel=\"noopener nofollow\">Abono salarial 2027 começa a ser pago dia 15 de fevereiro.</a></li></ul>O calendário de pagamentos começou em fevereiro e seguiu o mês de nascimento dos trabalhadores. A última liberação ocorreu em 17 de agosto, contemplando os nascidos em <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-08/trabalhadores-nascidos-em-novembro-e-dezembro-recebem-abono-salarial\" target=\"_blank\" rel=\"noopener nofollow\">novembro e dezembro</a>.</p>\n\nQuem pode receber?\n\n<p><strong>O abono salarial é destinado aos trabalhadores da iniciativa privada e do serviço público que atendam aos critérios estabelecidos pelo Ministério do Trabalho e Emprego (MTE).</strong></p>\n\n<p>Para ter direito ao benefício referente a 2024, é necessário:</p>\n\n<ul>\n\t<li>estar cadastrado no Programa de Integração Social (PIS) ou no Programa de Formação de Patrimônio do Servidor Público (Pasep) há pelo menos cinco anos;</li>\n\t<li>ter recebido remuneração média mensal de até R$ 2.766 em 2024;</li>\n\t<li>ter trabalhado com carteira assinada por, no mínimo, 30 dias no ano-base;</li>\n\t<li>ter os dados trabalhistas informados corretamente pelo empregador no e-Social.</li>\n</ul>\n\n<p>Os trabalhadores da iniciativa privada recebem o PIS pela Caixa Econômica Federal. Os servidores públicos vinculados ao Pasep recebem pelo Banco do Brasil.</p>\n\nQual é o valor?\n\n<p>O valor do abono salarial é proporcional à quantidade de meses trabalhados durante o ano-base 2024. O cálculo considera o salário mínimo vigente no ano de pagamento, dividido por 12 e multiplicado pelo número de meses trabalhados.</p>\n\n<p>Na contagem, períodos de trabalho iguais ou superiores a 15 dias são considerados como um mês completo.</p>\n\nComo sacar?\n\n<p><strong>A Caixa faz o pagamento, preferencialmente, por crédito em conta corrente ou poupança.</strong> Quem não tem conta no banco pode receber por meio da Poupança Social Digital, aberta automaticamente e movimentada pelo aplicativo Caixa Tem, sem cobrança de tarifas.</p>\n\n<p>Também existem outras opções de saque:</p>\n\n<ul>\n\t<li>caixas eletrônicos: utilizando Cartão Social e senha ou biometria, quando disponível.</li>\n\t<li>casas lotéricas: mediante apresentação do Cartão Social e senha.</li>\n\t<li>correspondentes Caixa Aqui: nos canais habilitados.</li>\n\t<li>agências da Caixa: mediante apresentação de documento oficial de identificação.</li>\n</ul>\n\nOnde consultar?\n\n<p>Os trabalhadores podem verificar se têm valores disponíveis e consultar informações sobre o pagamento pelos seguintes canais:</p>\n\n<ul>\n\t<li>aplicativo Benefícios Sociais Caixa;</li>\n\t<li>aplicativo Caixa Tem;</li>\n\t<li>portal Cidadão: cidadao.caixa.gov.br;</li>\n\t<li>atendimento Caixa Cidadão: 0800-726-0207.</li>\n</ul>\n\n<p>Para esclarecer dúvidas sobre direito ao benefício, valores, dados cadastrais e calendário, também é possível procurar o Ministério do Trabalho e Emprego pelos seguintes canais:</p>\n\n<ul>\n\t<li>aplicativo Carteira de Trabalho Digital;</li>\n\t<li>portal Gov.br;</li>\n\t<li>telefone 158.</li>\n</ul>",
+   "imagem": "dados/imagens/abono-salarial-prazo-para-saque-termina-nesta-quarta-feira.jpg",
+   "autor": "Wellton Máximo – Repórter da Agência Brasil",
+   "data_iso": "2026-12-30T07:27:00-03:00",
+   "editoria": "Economia",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/abono-salarial-prazo-para-saque-termina-nesta-quarta-feira",
+   "tags": [
+    "abono salarial",
+    "Caixa",
+    "Banco do Brasil",
+    "PIS",
+    "Pasep"
+   ]
+  },
+  {
+   "id": "receita-paga-lote-da-malha-fina-do-imposto-de-renda-nesta-quarta",
+   "titulo": "Receita paga lote da malha fina do Imposto de Renda nesta quarta",
+   "resumo": "Cerca de 141 mil contribuintes que caíram na malha fina e regularizaram as pendências com o Fisco acertarão as contas com o Leão. A Receita Federal paga nesta quarta-feira (30) o lote da malha fina de dezembro. O lote também contempla...",
+   "corpo_html": "<p>Cerca de 141 mil contribuintes que caíram na malha fina e regularizaram as pendências com o Fisco acertarão as contas com o Leão. <strong>A Receita Federal paga nesta quarta-feira (30) o lote da malha fina de dezembro. </strong>O lote também contempla restituições residuais de anos anteriores.</p>\n\n<p>O pagamento será feito ao longo do dia. Ao todo, 141.594 contribuintes recebem R$ 498,5 milhões. Desse total, R$ 332,27 milhões vão para contribuintes com prioridade legal no reembolso.</p>\n\n<p>As restituições estão distribuídas da seguinte forma:</p>\n\n<ul>\n\t<li>90.968 contribuintes que usaram a declaração pré-preenchida e/ou optaram simultaneamente por receber a restituição via Pix (prioridade não prevista por lei);</li>\n\t<li>24.690 contribuintes de 60 a 79 anos (prioridade legal);</li>\n\t<li>11.402 contribuintes sem prioridade;</li>\n\t<li>5.678 contribuintes cuja maior fonte de renda seja o magistério (prioridade legal);</li>\n\t<li>5.195 contribuintes acima de 80 anos (prioridade legal);</li>\n\t<li>3.661 contribuintes com deficiência física ou mental ou doença grave (prioridade legal).</li>\n</ul>\n\n<p><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-abre-consulta-lote-da-malha-fina-do-imposto-de-renda\" target=\"_blank\" rel=\"noopener nofollow\">Aberta no último dia 22</a>, a consulta pode ser feita na <a href=\"https://www.gov.br/receitafederal/pt-br\" target=\"_blank\" rel=\"noopener nofollow\">página da Receita Federal</a> na internet. Basta o contribuinte clicar em Meu Imposto de Renda e, em seguida, no botão Consultar a Restituição. Também é possível fazer a consulta no aplicativo da Receita Federal para <em>tablets</em> e <em>smartphones</em>.</p>\n\nPagamento\n\n<p><strong>O pagamento será feito na conta ou na chave Pix do tipo CPF informada na declaração do Imposto de Renda.</strong> Caso o contribuinte não esteja na lista, deverá entrar no <a href=\"https://cav.receita.fazenda.gov.br/\" target=\"_blank\" rel=\"noopener nofollow\">Centro Virtual de Atendimento ao Contribuinte</a> (e-CAC) e tirar o extrato da declaração. Se verificar uma pendência, pode enviar uma declaração retificadora e esperar os próximos lotes da malha fina.</p>\n\n<p>Se por algum motivo a restituição não for depositada na conta informada na declaração, como no caso de conta desativada, os valores ficarão disponíveis para resgate por até um ano no Banco do Brasil.</p>\n\n<p>Nesse caso, o cidadão poderá agendar o crédito em qualquer conta bancária em seu nome, por meio do <a href=\"https://www.bb.com.br/irpf\" target=\"_blank\" rel=\"noopener nofollow\">Portal BB</a> ou ligando para a Central de Relacionamento do banco, nos telefones 4004-0001 (capitais), 0800-729-0001 (demais localidades) e 0800-729-0088 (telefone especial exclusivo para deficientes auditivos).</p>\n\n<p>Caso o contribuinte não resgate o valor de sua restituição depois de um ano, deverá requerer o valor no Portal e-CAC. Ao entrar na página, o cidadão deve acessando o menu Declarações e Demonstrativos, clicar em Meu Imposto de Renda e, em seguida, no campo Solicitar restituição não resgatada na rede bancária.</p>",
+   "imagem": "dados/imagens/receita-paga-lote-da-malha-fina-do-imposto-de-renda-nesta-quarta.jpg",
+   "autor": "Wellton Máximo – Repórter da Agência Brasil",
+   "data_iso": "2026-12-30T07:14:00-03:00",
+   "editoria": "Economia",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-paga-lote-da-malha-fina-do-imposto-de-renda-nesta-quarta",
+   "tags": [
+    "Receita Federal",
+    "IRPF",
+    "Imposto de Renda",
+    "Restituição",
+    "Lote Residual",
+    "Malha Fina"
+   ]
+  },
+  {
+   "id": "apos-eleger-deputada-federal-mst-em-pernambuco-quer-assentar-15-mil-familias-e-reconstruir",
+   "titulo": "Após eleger deputada federal, MST em Pernambuco quer assentar 15 mil famílias e reconstruir o PT no interior do estado",
+   "resumo": "Encontro estadual do movimento celebrou eleição de Lula e Rosa Amorim, avaliou o ano de 2026 e traçou planos para 2027 Fonte",
+   "corpo_html": "Encontro estadual do movimento celebrou eleição de Lula e Rosa Amorim, avaliou o ano de 2026 e traçou planos para 2027\n<p><a href=\"https://www.brasildefato.com.br/2026/12/30/apos-eleger-deputada-federal-mst-em-pernambuco-quer-assentar-15-mil-familias-e-reconstruir-o-pt-no-interior-do-estado/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Vinicius Sobreira",
+   "data_iso": "2026-12-30T09:13:00+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/30/apos-eleger-deputada-federal-mst-em-pernambuco-quer-assentar-15-mil-familias-e-reconstruir-o-pt-no-interior-do-estado/",
+   "tags": [
+    "caruaru",
+    "militância sem terra",
+    "Movimento dos Sem Terra",
+    "movimento dos trabalhadores rurais sem terra",
+    "partido dos trabalhadores",
+    "pernambuco"
+   ]
+  },
+  {
+   "id": "2026-nao-deixou-o-haiti-em-paz",
+   "titulo": "2026 não deixou o Haiti em paz",
+   "resumo": "Difícil não ter ouvido falar do Haiti neste ano. Seja por causa da Copa do Mundo, da invasão de Nayib Bukele, ou, indiretamente, pela política anti-imigratória de Donald Trump, a situação do país gerou bastante repercussão na mídia...",
+   "corpo_html": "Difícil não ter ouvido falar do Haiti neste ano. Seja por causa da Copa do Mundo, da invasão de Nayib Bukele, ou, indiretamente, pela política anti-imigratória de Donald Trump, a situação do país gerou bastante repercussão na mídia internacional. E não sem razão: sem governo legítimo, com 1,5 milhão de refugiados internos e 40% da […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/30/2026-nao-deixou-o-haiti-em-paz/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Cha Dafol",
+   "data_iso": "2026-12-30T09:00:00+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/30/2026-nao-deixou-o-haiti-em-paz/",
+   "tags": [
+    "Internacional",
+    "aip",
+    "ajuda humanitária",
+    "alba movimentos",
+    "Alix Didier Fils-Aimé",
+    "conflito armado no Haiti"
+   ]
+  },
   {
    "id": "trump-abre-reuniao-do-escudo-das-americas-repetindo-falsas-acusacoes-contra-cuba",
    "titulo": "Trump abre reunião do Escudo das Américas repetindo falsas acusações contra Cuba",
@@ -286,26 +556,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "pelas-esquinas-de-um-ano-novo",
-   "titulo": "Pelas esquinas de um Ano Novo",
-   "resumo": "Entre tantas coisas bonitas que a música popular brasileira nos oferece, uma delas é o encontro de Carlos Drummond de Andrade e Milton Nascimento. O primeiro escreveu um poema, o segundo o musicou. “Canção Amiga”, do disco Clube da Esquina...",
-   "corpo_html": "Entre tantas coisas bonitas que a música popular brasileira nos oferece, uma delas é o encontro de Carlos Drummond de Andrade e Milton Nascimento. O primeiro escreveu um poema, o segundo o musicou. “Canção Amiga”, do disco Clube da Esquina 2, de 1978. Drummond prepara uma canção na qual sua mãe se reconheça e, vejam […]\n<p><a href=\"https://www.brasildefato.com.br/colunista/fabio-potiguar/2026/12/29/pelas-esquinas-de-um-ano-novo/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Fabio Potiguar",
-   "data_iso": "2026-12-29T21:39:49+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/colunista/fabio-potiguar/2026/12/29/pelas-esquinas-de-um-ano-novo/",
-   "tags": [
-    "ano novo",
-    "catolicismo",
-    "pernambuco",
-    "recife",
-    "réveillon",
-    "rio grande do norte"
-   ]
-  },
-  {
    "id": "justificativa-dos-eua-para-atacar-cuba-e-ficcao-diz-brasil-na-onu",
    "titulo": "Justificativa dos EUA para atacar Cuba é ficção, diz Brasil na ONU",
    "resumo": "O governo brasileiro classificou a justificativa dos Estados Unidos (EUA) para atacar Cuba de “ficção”, durante reunião do Conselho de Segurança das Nações Unidas (ONU) realizada nesta terça-feira (29). No discurso, o embaixador do Brasil...",
@@ -325,26 +575,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "agressao-dos-estados-unidos-a-cuba-divide-governos-da-america-latina-na-onu",
-   "titulo": "Agressão dos Estados Unidos a Cuba divide governos da América Latina na ONU",
-   "resumo": "Sessão teve choque entre embaixadores; diplomata cubano chamou representantes de governo alinhados aos EUA de “lacaios” Fonte",
-   "corpo_html": "Sessão teve choque entre embaixadores; diplomata cubano chamou representantes de governo alinhados aos EUA de “lacaios”\n<p><a href=\"https://www.brasildefato.com.br/2026/12/29/agressao-dos-estados-unidos-a-cuba-divide-governos-da-america-latina-na-onu/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Leonardo Fernandes",
-   "data_iso": "2026-12-29T21:08:43+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/29/agressao-dos-estados-unidos-a-cuba-divide-governos-da-america-latina-na-onu/",
-   "tags": [
-    "Internacional",
-    "#AmericaLatina",
-    "Agressão dos Estados Unidos a Cuba",
-    "Argentina alinha a Washington",
-    "ataque militar dos EUA a Cuba",
-    "ataques ilegais dos EUA"
-   ]
-  },
-  {
    "id": "justica-determina-que-sabesp-normalize-fornecimento-de-agua-em-taubate",
    "titulo": "Justiça determina que Sabesp normalize fornecimento de água em Taubaté",
    "resumo": "Uma decisão liminar da Justiça obrigou a Companhia de Saneamento Básico do Estado de São Paulo (Sabesp) a restabelecer em até 24 horas o fornecimento regular e contínuo de água encanada em todos os bairros de Taubaté atingidos pelo...",
@@ -359,46 +589,6 @@ window.GM_DADOS = {
     "Sabesp",
     "abastecimento de água",
     "Taubaté"
-   ]
-  },
-  {
-   "id": "efeito-familia-e-o-mais-determinante-no-aprendizado-dos-estudantes-afirma-professor-da-usp",
-   "titulo": "Efeito família é o mais determinante no aprendizado dos estudantes, afirma professor da USP",
-   "resumo": "A licença paternidade vai aumentar de cinco para dez dias a partir de janeiro. A mudança, prevista na lei 15.371/26, abrange tanto o nascimento de filhos quanto a adoção ou a obtenção de guarda judicial para fins de adoção de crianças e...",
-   "corpo_html": "A licença paternidade vai aumentar de cinco para dez dias a partir de janeiro. A mudança, prevista na lei 15.371/26, abrange tanto o nascimento de filhos quanto a adoção ou a obtenção de guarda judicial para fins de adoção de crianças e adolescentes. Em entrevista ao Conexão BdF, da Rádio Brasil de Fato, o colunista […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/29/efeito-familia-e-o-mais-determinante-no-aprendizado-dos-estudantes-afirma-professor-da-usp/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "José Bernardes",
-   "data_iso": "2026-12-29T21:02:54+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/29/efeito-familia-e-o-mais-determinante-no-aprendizado-dos-estudantes-afirma-professor-da-usp/",
-   "tags": [
-    "Rádio Brasil de Fato",
-    "acesso à educação de qualidade",
-    "adoção de crianças",
-    "apoio à família",
-    "aumento de dias",
-    "conexão bdf"
-   ]
-  },
-  {
-   "id": "cuba-sob-as-bombas-de-trump-a-asfixia-economica-nao-bastou-agora-e-a-guerra",
-   "titulo": "Cuba sob as bombas de Trump: a asfixia econômica não bastou, agora é a guerra",
-   "resumo": "Há momentos em que a história exige mais do que indignação: exige que a humanidade se levante. O que acontece com Cuba é um desses momentos. Durante mais de seis décadas, os EUA mantêm Cuba sob um embargo econômico que se tornou um dos...",
-   "corpo_html": "Há momentos em que a história exige mais do que indignação: exige que a humanidade se levante. O que acontece com Cuba é um desses momentos. Durante mais de seis décadas, os EUA mantêm Cuba sob um embargo econômico que se tornou um dos mais longos instrumentos de coerção internacional da história contemporânea. Não se […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/29/cuba-sob-as-bombas-de-trump-a-asfixia-economica-nao-bastou-agora-e-a-guerra/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Marcelo Leal",
-   "data_iso": "2026-12-29T20:34:35+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/29/cuba-sob-as-bombas-de-trump-a-asfixia-economica-nao-bastou-agora-e-a-guerra/",
-   "tags": [
-    "Opinião",
-    "água em Cuba",
-    "alimentação em Cuba",
-    "bloqueio",
-    "bombas",
-    "brigadas médicas"
    ]
   },
   {
@@ -453,26 +643,6 @@ window.GM_DADOS = {
     "Daniel Vorcaro",
     "Banco Master",
     "Hospital DF Star"
-   ]
-  },
-  {
-   "id": "anielle-franco-aciona-policia-federal-apos-receber-amecas-de-morte-contra-ela-e-a-filha",
-   "titulo": "Anielle Franco aciona Polícia Federal após receber ameaças de morte contra ela e a filha",
-   "resumo": "A deputada federal eleita e ex-ministra da Igualdade Racial, Anielle Franco (PT-RJ), acionou a Polícia Federal e a segurança da Câmara dos Deputados após receber ameaças de morte e estupro contra ela e a filha, de apenas seis anos. Segundo...",
-   "corpo_html": "A deputada federal eleita e ex-ministra da Igualdade Racial, Anielle Franco (PT-RJ), acionou a Polícia Federal e a segurança da Câmara dos Deputados após receber ameaças de morte e estupro contra ela e a filha, de apenas seis anos. Segundo a parlamentar, em publicação nas redes sociais, a ameaça foi feita por e-mail. O autor […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/29/anielle-franco-aciona-policia-federal-apos-receber-amecas-de-morte-contra-ela-e-a-filha/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-29T20:23:49+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/29/anielle-franco-aciona-policia-federal-apos-receber-amecas-de-morte-contra-ela-e-a-filha/",
-   "tags": [
-    "ameaças de estupro",
-    "ameaças de morte",
-    "ameaças online",
-    "anielle franco",
-    "ataques cibernéticos",
-    "ataques contra parlamentares"
    ]
   },
   {
@@ -805,7 +975,7 @@ window.GM_DADOS = {
    "id": "anvisa-determina-recolhimento-de-lote-de-agua-indaia",
    "titulo": "Anvisa determina recolhimento de lote de água Indaiá",
    "resumo": "A Agência Nacional de Vigilância Sanitária (Anvisa) determinou o recolhimento do lote 260718 da água mineral natural sem gás da marca Indaiá. A resolução foi publicada nesta terça-feira (29) no Diário Oficial da União. Em nota, a Anvisa...",
-   "corpo_html": "<p><strong>A <a href=\"https://agenciabrasil.ebc.com.br/tags/anvisa\" target=\"_blank\" rel=\"noopener nofollow\">Agência Nacional de Vigilância Sanitária (Anvisa)</a> determinou o recolhimento do lote 260718 da água mineral natural sem gás da marca Indaiá. A <a href=\"https://www.in.gov.br/en/web/dou/-/resolucao-re-n-5.058-de-28-de-dezembro-de-2026-753058703\" target=\"_blank\" rel=\"noopener nofollow\">resolução</a> foi publicada nesta terça-feira (29) no <em>Diário Oficial da União</em>.</strong></p>\n\n<p>Em nota, a Anvisa informou que um laudo do Laboratório Central de Saúde Pública do Distrito Federal apontou resultado insatisfatório em análise microbiológica, com detecção da bactéria Pseudomonas aeruginosa em uma amostra de 250 ml.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-proibe-bioestimulador-de-colageno-falsificado\" target=\"_blank\" rel=\"noopener nofollow\">Anvisa proíbe bioestimulador de colágeno falsificado.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-aprova-registro-de-insulina-de-aplicacao-semanal\" target=\"_blank\" rel=\"noopener nofollow\">Anvisa aprova registro de insulina de aplicação semanal.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-manda-recolher-alvejante-esmaltes-e-finalizador-de-cabelo\" target=\"_blank\" rel=\"noopener nofollow\">Anvisa manda recolher alvejante, esmaltes e finalizador de cabelo.</a></li></ul>As garrafas de 500 ml do lote, de acordo com a agência, não podem ser comercializadas, distribuídas nem utilizadas. O produto é fabricado pela empresa Carmo Mineração, Indústria e Comércio (Água Salute).</p>\n\n<p>A <strong>Agência Brasil </strong>entrou em contato com o fabricante e aguarda posicionamento.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da Agência Brasil no WhatsApp</a></p>",
+   "corpo_html": "<p><strong>A <a href=\"https://agenciabrasil.ebc.com.br/tags/anvisa\" target=\"_blank\" rel=\"noopener nofollow\">Agência Nacional de Vigilância Sanitária (Anvisa)</a> determinou o recolhimento do lote 260718 da água mineral natural sem gás da marca Indaiá. A <a href=\"https://www.in.gov.br/en/web/dou/-/resolucao-re-n-5.058-de-28-de-dezembro-de-2026-753058703\" target=\"_blank\" rel=\"noopener nofollow\">resolução</a> foi publicada nesta terça-feira (29) no <em>Diário Oficial da União</em>.</strong></p>\n\n<p>Em nota, a Anvisa informou que um laudo do Laboratório Central de Saúde Pública do Distrito Federal apontou resultado insatisfatório em análise microbiológica, com detecção da bactéria Pseudomonas aeruginosa em uma amostra de 250 ml.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-proibe-bioestimulador-de-colageno-falsificado\" target=\"_blank\" rel=\"noopener nofollow\">Anvisa proíbe bioestimulador de colágeno falsificado.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-aprova-registro-de-insulina-de-aplicacao-semanal\" target=\"_blank\" rel=\"noopener nofollow\">Anvisa aprova registro de insulina de aplicação semanal.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-manda-recolher-alvejante-esmaltes-e-finalizador-de-cabelo\" target=\"_blank\" rel=\"noopener nofollow\">Anvisa manda recolher alvejante, esmaltes e finalizador de cabelo.</a></li></ul>As garrafas de 500 ml do lote, de acordo com a agência, não podem ser comercializadas, distribuídas nem utilizadas. O produto é fabricado pela empresa Carmo Mineração, Indústria e Comércio (Água Salute).</p>\n\n<p>A <strong>Agência Brasil </strong>entrou em contato com o fabricante e aguarda posicionamento.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da Agência Brasil no WhatsApp</a></p>\n\nIndaiá\n\n<p>A Indaiá informa que a determinação se refere exclusivamente ao lote 260718 e que as unidades foram comercializadas estritamente no Distrito Federal e em Goiás.</p>\n\n<p>De acordo com a empresa, análises microbiológicas feitas no lote por laboratório externo independente, antes da liberação para venda, apresentaram resultados em conformidade, que serão submetidos à avaliação da Anvisa.</p>\n\n<p>Os consumidores que detenham garrafas de 500 ml pertencentes ao lote 260718 devem entrar em contato com o Serviço de Atendimento ao Consumidor (SAC), pelo telefone 0800 215 5976.</p>\n\n<p><br>\n<em>*Matéria atualizada às 8h26 de 30/12 para acrescentar posicionamento da Indaiá.</em></p>",
    "imagem": "dados/imagens/anvisa-determina-recolhimento-de-lote-de-agua-indaia.jpg",
    "autor": "Paula Laboissière – Repórter da Agência Brasil",
    "data_iso": "2026-12-29T10:52:00-03:00",
@@ -814,7 +984,7 @@ window.GM_DADOS = {
    "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/anvisa-determina-recolhimento-de-lote-de-agua-indaia",
    "tags": [
     "Anvisa",
-    "água",
+    "Água",
     "Vigilância Sanitária"
    ]
   },
@@ -910,6 +1080,58 @@ window.GM_DADOS = {
     "Canadá",
     "México"
    ]
+  },
+  {
+   "id": "1855266",
+   "titulo": "Chefe da ONU diz que \"força da lei\" deve prevalecer na crise entre EUA e Cuba",
+   "resumo": "Em sessão de emergência do Conselho de Segurança, António Guterres adverte para “perigosa escalada” regional; com relações diplomáticas rompidas por Cuba, prioridade agora é evitar novos confrontos e proteger a população cubana.",
+   "corpo_html": "Em sessão de emergência do Conselho de Segurança, António Guterres adverte para “perigosa escalada” regional; com relações diplomáticas rompidas por Cuba, prioridade agora é evitar novos confrontos e proteger a população cubana.",
+   "imagem": "dados/imagens/1855266.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-29T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855266",
+   "tags": []
+  },
+  {
+   "id": "1855256",
+   "titulo": "Crise de verbas impede atendimento de saúde no leste do Mediterrâneo, diz OMS",
+   "resumo": "Região enfrenta&nbsp;fechamento de serviços de saúde, redução de operações por equipes médicas e tem população sem acesso a cuidados de saúde essenciais; falha de equipamentos críticos coloca vidas em risco; Líbano tem recursos até finais...",
+   "corpo_html": "Região enfrenta&nbsp;fechamento de serviços de saúde, redução de operações por equipes médicas e tem população sem acesso a cuidados de saúde essenciais; falha de equipamentos críticos coloca vidas em risco; Líbano tem recursos até finais de março; Organização Mundial da Saúde apela a doadores para ampliar apoio financeiro em 2027.",
+   "imagem": "dados/imagens/1855256.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-29T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855256",
+   "tags": []
+  },
+  {
+   "id": "1855264",
+   "titulo": "“Decisões de vida ou morte”: chefe da ajuda alerta para crise no Sudão em 2027",
+   "resumo": "Líder da equipe nacional da ONU fala de milhões isolados e escassez pela metade dos fundos necessários; Denise Brown alerta que falta de recursos torna auxílio em decisões de vida ou morte; ela alerta que paz, proteção e ajuda contínua não...",
+   "corpo_html": "Líder da equipe nacional da ONU fala de milhões isolados e escassez pela metade dos fundos necessários; Denise Brown alerta que falta de recursos torna auxílio em decisões de vida ou morte; ela alerta que paz, proteção e ajuda contínua não podem esperar.",
+   "imagem": "dados/imagens/1855264.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-29T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855264",
+   "tags": []
+  },
+  {
+   "id": "1855261",
+   "titulo": "Chefe de Direitos Humanos na ONU alerta para aumento de ataques a pessoas Lgbtiq+",
+   "resumo": "Volker Turk criticou políticos que baseiam campanhas em retórica de ódio contra esses grupos; relatos recebidos pelo Alto Comissariado indicam que em 94 países, quase metade das organizações sobre o tema perderam financiamento; ele disse...",
+   "corpo_html": "Volker Turk criticou políticos que baseiam campanhas em retórica de ódio contra esses grupos; relatos recebidos pelo Alto Comissariado indicam que em 94 países, quase metade das organizações sobre o tema perderam financiamento; ele disse que violência e discriminação precisam acabar.",
+   "imagem": "dados/imagens/1855261.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-29T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855261",
+   "tags": []
   },
   {
    "id": "militante-do-mst-conta-como-esta-havana-apos-ataque-dos-eua",
@@ -1110,42 +1332,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "aeroporto-campo-de-marte-retoma-voos-comerciais-apos-90-anos",
-   "titulo": "Aeroporto Campo de Marte retoma voos comerciais após 90 anos",
-   "resumo": "Após 90 anos operando apenas voos da aviação particular, o Aeroporto Campo de Marte, localizado na zona norte da capital paulista, retomou sua operação para atender também a voos comerciais. O Campo de Marte foi o primeiro aeroporto de São...",
-   "corpo_html": "<p><strong>Após 90 anos operando apenas voos da aviação particular, o Aeroporto Campo de Marte, localizado na zona norte da capital paulista, retomou sua operação para atender também a voos comerciais. </strong>O Campo de Marte foi o primeiro aeroporto de São Paulo, inaugurado em 1929.</p>\n\n<p><strong>A retomada no Campo de Marte começou com voos oferecidos pela Azul Conecta, empresa de aviação regional e de negócios da Azul. </strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/voos-cancelados-causam-impacto-no-aeroporto-internacional-de-guarulhos\" target=\"_blank\" rel=\"noopener nofollow\">Voos cancelados causam impacto no Aeroporto Internacional de Guarulhos.</a></li></ul>Os voos entre Campo de Marte e Angra dos Reis (RJ) vão acontecer diariamente até o dia 3 de janeiro e serão realizados com aeronaves Cessna Grand Caravan, com capacidade para até nove passageiros.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no WhatsApp</a></p>\n\n<p>Segundo a PAX Aeroportos, concessionária responsável pela administração do aeroporto, um dos objetivos é fazer com que o Campo de Marte passe a conectar voos para localidades que não contam atualmente com voos comerciais regulares.</p>\n\n<p>Entre janeiro e novembro deste ano, o Aeroporto Campo de Marte registrou 64,3 mil movimentos, ocupando a 12ª posição entre os aeroportos mais movimentados do país e a segunda colocação em volume de operações da aviação geral.</p>\n\nVoos por instrumentos\n\n<p>Além da retomada dos voos comerciais, o aeroporto começou nesta segunda-feira (28) a operar sob Regras de Voo por Instrumentos (IFR, na sigla em inglês).</p>\n\n<p><strong>Segundo a Força Aérea Brasileira (FAB), com essa mudança, as condições operacionais do aeroporto serão ampliadas, oferecendo mais previsibilidade a pilotos e operadores, especialmente em situações de condições meteorológicas adversas. </strong></p>\n\n<p>Até então, o terminal operava exclusivamente sob regras de voo visual (VFR, na sigla em inglês), modelo em que os pilotos dependem de condições mínimas de visibilidade e de altura da base das nuvens para realizar as operações.</p>\n\n<p>Inicialmente, a operação por IFR vai acontecer de forma gradativa por um período de seis meses, conforme coordenação do Departamento de Controle do Espaço Aéreo (Decea) e da Secretaria Nacional de Aviação Civil. </p>\n\n<p>O investimento feito pela concessionária foi de R$ 120 milhões, que contemplou obras de modernização e de adequação da infraestrutura aeroportuária como melhorias na pista de pouso e decolagem, pistas de táxi, áreas de segurança, iluminação, sinalização e drenagem. </p>",
-   "imagem": "dados/imagens/aeroporto-campo-de-marte-retoma-voos-comerciais-apos-90-anos.jpg",
-   "autor": "Elaine Patricia Cruz – Repórter da Agência Brasil",
-   "data_iso": "2026-12-28T18:44:00-03:00",
-   "editoria": "Economia",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aeroporto-campo-de-marte-retoma-voos-comerciais-apos-90-anos",
-   "tags": [
-    "Campo de Marte",
-    "Aviação",
-    "PAX Aeroportos",
-    "FAB"
-   ]
-  },
-  {
-   "id": "banco-central-amplia-protecao-ao-consumidor-em-emprestimos-pelo-pix",
-   "titulo": "Banco Central amplia proteção ao consumidor em empréstimos pelo Pix",
-   "resumo": "A oferta de empréstimos durante pagamentos por Pix terá novas regras para ampliar a transparência, a segurança e a proteção ao consumidor. As instituições financeiras deverão informar claramente os custos e as condições do crédito, evitar...",
-   "corpo_html": "<p><strong>A oferta de empréstimos durante pagamentos por Pix terá novas regras para ampliar a transparência, a segurança e a proteção ao consumidor. As instituições financeiras deverão informar claramente os custos e as condições do crédito, evitar estímulos à contratação por impulso e assegurar que o cliente saiba que está assumindo uma dívida.</strong></p>\n\n<p>As medidas foram anunciadas nesta segunda-feira (28) pelo Banco Central (BC) e <strong>deverão ser implementadas a partir de 1º de julho de 2027.</strong> As mudanças também abrangem cobranças que permitem pagamento por Pix ou boleto e o uso do Pix Automático em contas-salário.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix\" target=\"_blank\" rel=\"noopener nofollow\">BC comunica exposição de dados de 471 mil chaves Pix.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pix-bate-recorde-e-supera-331-milhoes-de-transacoes-em-um-dia\" target=\"_blank\" rel=\"noopener nofollow\">Pix bate recorde e supera 331 milhões de transações em um dia.</a></li></ul><strong>Uma das principais novidades é que as instituições financeiras só poderão apresentar ofertas de empréstimo durante um pagamento por Pix se o cliente tiver autorizado previamente o recebimento dessas propostas. Mesmo após a autorização, será necessário esperar pelo menos 24 horas para apresentar a primeira oferta.</strong></p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil </strong>no WhatsApp</a></p>\n\n<p>Atualmente, algumas instituições já permitem contratar empréstimos no momento de fazer um Pix. Nesses casos, quem recebe a transferência tem acesso imediato ao valor integral do pagamento, enquanto o cliente assume uma dívida com a instituição financeira.</p>\n\n<p>Pelas novas regras, os aplicativos deverão deixar claro que o consumidor está contratando um empréstimo, e não apenas escolhendo outra forma de pagamento.</p>\n\n<p><strong>Antes da contratação, deverão ser informados o valor do crédito, as parcelas, as condições de pagamento, o custo total da operação em reais e o custo efetivo total (CET), que inclui juros, tarifas e outros encargos</strong>.</p>\n\n<p>As instituições também não poderão induzir o consumidor a contratar crédito em vez de utilizar o dinheiro disponível na conta.</p>\n\nControle dos empréstimos\n\n<p>Os aplicativos deverão oferecer uma área chamada \"Empréstimo no Pix\", na qual o consumidor poderá simular operações, consultar empréstimos contratados e acompanhar os pagamentos. O espaço também deverá apresentar alertas sobre os riscos do endividamento e as consequências de atrasos.</p>\n\n<p>O BC esclareceu que as regras de segurança e devolução de valores do Pix continuarão válidas mesmo quando a transferência for feita com dinheiro de empréstimos.</p>\n\nPagamentos em duplicidade\n\n<p>Outra mudança envolve as cobranças híbridas, que permitem pagar uma mesma conta por Pix ou boleto bancário.</p>\n\n<p>Para evitar pagamentos em duplicidade, os aplicativos deverão apresentar informações mais claras sobre a situação da cobrança, inclusive quando o pagamento por Pix não estiver mais disponível. Também haverá orientações sobre devoluções e pagamentos agendados.</p>\n\nPix Automático em contas-salário\n\n<p>A atualização também estabelece requisitos para permitir o uso do Pix Automático em contas-salário, modalidade destinada a pagamentos recorrentes.</p>\n\n<p>O serviço dependerá de autorização prévia do titular da conta, que poderá acompanhar e administrar as autorizações concedidas, os limites e os pagamentos realizados.</p>\n\n<p>Segundo o Banco Central, as mudanças buscam dar aos consumidores mais informações e controle sobre suas decisões financeiras.</p>",
-   "imagem": "dados/imagens/banco-central-amplia-protecao-ao-consumidor-em-emprestimos-pelo-pix.jpg",
-   "autor": "Pedro Peduzzi - Repórter da Agência Brasil",
-   "data_iso": "2026-12-28T18:08:00-03:00",
-   "editoria": "Economia",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-central-amplia-protecao-ao-consumidor-em-emprestimos-pelo-pix",
-   "tags": [
-    "banco central",
-    "PIX",
-    "empréstimos",
-    "bancos"
-   ]
-  },
-  {
    "id": "reveillon-em-copacabana-tera-show-de-drones-e-12-minutos-de-fogos",
    "titulo": "Réveillon em Copacabana terá show de drones e 12 minutos de fogos",
    "resumo": "A festa de Ano Novo na Praia de Copacabana, no Rio de Janeiro, terá 12 minutos de queima de fogos, um balé de 2.027 drones e shows de Djavan, Simone Mendes, Xande de Pilares, Revelação com Ferrugem, Pedro Sampaio e da escola de samba...",
@@ -1202,25 +1388,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "demissoes-na-sabesp-apos-privatizacao-afetam-qualidade-da-agua",
-   "titulo": "Demissões na Sabesp após privatização afetam qualidade da água",
-   "resumo": "Dados de organizações têm revelado aumento de casos de contaminação da água em cidades paulistas abastecidas pela Companhia de Saneamento Básico do Estado de São Paulo (Sabesp). Levantamento do Sistema de Informação de Vigilância da...",
-   "corpo_html": "<p><strong>Dados de organizações têm revelado aumento de casos de contaminação da água em cidades paulistas abastecidas pela Companhia de Saneamento Básico do Estado de São Paulo (Sabesp).</strong></p>\n\n<p>Levantamento do Sistema de Informação de Vigilância da Qualidade da Água para Consumo Humano (Sisagua), do Ministério da Saúde, divulgado no último dia 18, mostrou 238 registros da presença da bactéria <em>Escherichia coli (E. coli)</em>, indicativa de contaminação fecal, na água de 106 cidades paulistas abastecidas pela Sabesp, entre dezembro de 2025 e novembro de 2026. Esse nível de contaminação fecal está fora dos padrões de potabilidade estabelecidos pelo ministério.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2025-07/apos-privatizacao-sabesp-registra-mais-receita-demissoes-e-vazamentos\" target=\"_blank\" rel=\"noopener nofollow\">Após privatização, Sabesp registra mais receita, demissão e vazamentos.</a></li></ul><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no WhatsApp</a></p>\n\n<p>Em Itapeva, uma mudança no controle químico pode ter sido o responsável por um surto local de gastroenterite, provocado pela multiplicação de um protozoário. Os problemas começaram em setembro e só foram identificados corretamente em novembro. Há uma investigação em andamento para determinar as responsabilidades.</p>\n\n<p><strong>Para organizações da sociedade civil e especialistas, a queda na qualidade da água está relacionada ao modelo de privatização adotado na Sabesp, que levou a uma redução do quadro de funcionários, com impacto direto na qualidade e na frequência da água recebida pela população.</strong></p>\n\n<blockquote>\n<p>“A Sabesp teve muitos cortes de pessoal e isso impacta. É um problema de modelagem e que não garante o produto final. Quando isso acontece, o lucro passa na frente. Esse processo da queda da qualidade da água é fruto do projeto de privatização”, diz a vereadora Marina Bragante (PSB), eleita deputada estadual e integrante da plataforma De Olho na Água SP, que divulgou os dados referentes ao Sisagua.</p>\n</blockquote>\n\n<p>A plataforma permite a consulta gratuita sobre a qualidade da água nos municípios paulistas a partir de dados do Ministério da Saúde.</p>\n\n<p>Amauri Polachi, ex-funcionário da Sabesp em cargos técnicos e de gerência e atualmente integrante do Observatório dos Direitos à Água e ao Saneamento (Ondas) e do Comitê da Bacia Hidrográfica do Alto Tietê (CBH-AT), afirma que a diminuição das equipes compromete o tempo de resposta aos problemas e aumenta as denúncias.</p>\n\n<blockquote>\n<p>“Na prática, um mesmo funcionário atende várias unidades, com deslocamentos longos e difíceis, pois parte dos postos fica em regiões de difícil acesso. A qualidade do controle obviamente cai”, explica.</p>\n</blockquote>\n\n<p>A Sabesp tornou-se, segundo o Procon São Paulo, a empresa com maior número de reclamações, somando 6.879 notificações em 2025.</p>\n\n<p>Segundo Polachi, outro fator que pode contribuir para a má qualidade é a tentativa de economizar recursos na gestão dos produtos químicos utilizados no tratamento, justificada pela adoção de processos mais modernos, o que pode provocar alterações na composição da água.</p>\n\n<p>“Nossos encanamentos, em sua maioria, são de ferro. Mudanças em elementos como o PH podem favorecer o desprendimento de deposições, oxidações, que dão aquele aspecto escuro e turvo à água”, aponta.</p>\n\n<p>O Ondas ingressou com uma ação civil pública na Justiça paulista para solicitar medidas que garantam a qualidade da água. Também ajuizou outras duas ações semelhantes, relativas ao abastecimento em São José dos Campos e Santos. Esta última obteve liminar favorável no dia 16 de dezembro, com determinação de aplicação de multas que podem chegar a R$ 300 mil por dia em caso de descumprimento das medidas relacionadas à oferta e à qualidade da água.</p>\n\nSabesp\n\n<p><strong>Consultada, a Sabesp afirma que “mantém uma ampla estrutura de controle da qualidade da água distribuída à população, com mais de 1.200 equipamentos e 192 profissionais especializados, responsáveis pela realização de mais de 2 milhões de ensaios por ano”.</strong></p>\n\n<p>A empresa acrescenta que os episódios de coloração da água “podem estar associados à movimentação de sedimentos naturalmente acumulados nas tubulações, especialmente em situações de manutenção ou de variações de pressão e vazão na rede”. Nesses casos, a empresa diz que realiza vistorias, descargas na rede e análises para identificar as causas e normalizar o abastecimento.</p>\n\nTrabalhadores\n\n<p>O Sindicato dos Trabalhadores em Água, Esgoto e Meio Ambiente do Estado de São Paulo (Sintaema) afirmou à <strong>Agência Brasil</strong> que os funcionários que permaneceram na Sabesp após a privatização enfrentam sobrecarga de trabalho, assédio para que peçam demissão e problemas na gestão de pessoas.</p>\n\n<p>Uma fiscalização do Ministério do Trabalho e Emprego (MTE) encaminhou 346 autuações por infrações trabalhistas na empresa ao Ministério Público do Trabalho, segundo o auditor-fiscal Renato Bignami. A inspeção também identificou mais de 72 mil horas extras não pagas entre abril e setembro de 2026, equivalentes a R$ 3.503.073,29 devidos a 4.915 trabalhadores. A empresa foi notificada no final de novembro.</p>\n\n<p>“Além desses resultados, permanecem no horizonte as próximas fases da atuação fiscal, que deverão envolver, entre outros aspectos, as empresas terceirizadas e a apuração da mora contumaz, especialmente diante da distribuição de dividendos aos acionistas. São informações importantes que demonstram a dimensão dos problemas identificados e o alcance da atuação fiscalizatória, inclusive em suas próximas etapas”, informou Bignami.</p>\n\nReceita\n\n<p>No terceiro trimestre de 2026, Sabesp registrou crescimento de 9% na receita líquida ajustada em relação ao mesmo período de 2025, alcançando R$ 5,9 bilhões. Segundo a companhia, o resultado foi “impulsionado pelo reajuste tarifário e pelo aumento do volume, com contribuição das novas economias adicionadas por meio da universalização”. A previsão de dividendos para 2026 é de R$ 2,6 bilhões, acima dos R$ 1,9 bilhão distribuídos em 2025.</p>\n\n<p>No quadro de funcionários, a empresa tem 9.057 colaboradores, redução de 2,7% em relação ao terceiro trimestre do ano anterior e de 3,4% na média de empregados.</p>\n\n<p>Em comunicado, a Sabesp informou ter realizado dois programas de demissão voluntária, com cerca de 3,8 mil adesões. Segundo a empresa, o Ministério Público do Trabalho ouviu funcionários que aderiram aos programas, os quais negaram ter sofrido assédio ou discriminação.</p>\n\n<p>A companhia também afirmou ter contratado cerca de “2 mil profissionais para reforçar as equipes de plano de investimentos e da antecipação da universalização”. Além disso, promoveu outros 500 funcionários, “valorizando a experiência de quem está na empresa”.</p>",
-   "imagem": "dados/imagens/demissoes-na-sabesp-apos-privatizacao-afetam-qualidade-da-agua.jpg",
-   "autor": "Guilherme Jeronymo - Repórter da Agência Brasil",
-   "data_iso": "2026-12-28T15:57:00-03:00",
-   "editoria": "Geral",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/demissoes-na-sabesp-apos-privatizacao-afetam-qualidade-da-agua",
-   "tags": [
-    "Sabesp",
-    "Qualidade da Água",
-    "contaminação fecal",
-    "São Paulo",
-    "privatização da Sabesp"
-   ]
-  },
-  {
    "id": "pais-tera-953-municipios-em-alerta-para-excesso-de-calor-nesta-semana",
    "titulo": "País terá 953 municípios em alerta para excesso de calor nesta semana",
    "resumo": "Até o fim do ano, 953 municípios brasileiros devem estar em alerta para o excesso de calor. Segundo o Ministério da Saúde, 751 municípios estarão em situação classificada como severa ou extrema devido ao calor. A classificação para nível...",
@@ -1252,26 +1419,6 @@ window.GM_DADOS = {
     "Anvisa",
     "Insulina",
     "Diabetes"
-   ]
-  },
-  {
-   "id": "mercado-eleva-previsao-de-inflacao-e-reduz-de-crescimento-economico",
-   "titulo": "Mercado eleva previsão de inflação e reduz a de crescimento econômico",
-   "resumo": "O mercado financeiro elevou a previsão de inflação e reduziu a estimativa de crescimento da economia brasileira em 2026. Segundo o boletim Focus, divulgado nesta segunda-feira (28) pelo Banco Central (BC), a projeção para o Índice Nacional...",
-   "corpo_html": "<p>O mercado financeiro elevou a previsão de inflação e reduziu a estimativa de crescimento da economia brasileira em 2026. Segundo o boletim Focus, divulgado nesta segunda-feira (28) pelo Banco Central (BC), <strong>a projeção para o Índice Nacional de Preços ao Consumidor Amplo (IPCA), considerado a inflação oficial do país, passou de 5,20% para 5,21%. </strong>Há quatro semanas, a expectativa era de inflação de 5,17%.</p>\n\n<p><strong>Já a previsão de crescimento do Produto Interno Bruto (PIB), a soma de todos os bens e serviços produzidos no país, caiu de 1,69% para 1,67%. </strong>Há quatro semanas, o mercado projetava expansão de 1,70%.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-previa-da-inflacao-sobe-067-em-dezembro\" target=\"_blank\" rel=\"noopener nofollow\">Prévia da inflação acelera em dezembro e faz ano fechar em 5,08%.</a></li></ul>O relatório é o último de 2026 e reúne as expectativas de instituições financeiras para os principais indicadores econômicos do país. Com a proximidade do encerramento do ano, as projeções tendem a se aproximar dos resultados efetivos, uma vez que grande parte das informações econômicas do período já é conhecida.</p>\n\nDólar e Selic\n\n<p><strong>Para o dólar, a estimativa apresentada no Focus permaneceu em R$ 5,68 ao final de 2026, mesmo valor da semana anterior </strong>– e acima dos R$ 5,60 projetados há quatro semanas.</p>\n\n<p>O relatório não apresenta, nesta edição, projeção para a taxa básica de juros (Selic) de 2026. Isso ocorre porque o Comitê de Política Monetária (Copom) já fez sua última reunião do ano, em 9 de dezembro, quando decidiu <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-mantem-juros-basicos-em-1375-ao-ano-por-segunda-vez-seguida\" target=\"_blank\" rel=\"noopener nofollow\">manter a taxa em 13,75% ao ano</a>. Dessa forma, não há mais decisões sobre os juros básicos previstas para 2026.</p>\n\nProjeções para os próximos anos\n\n<p>Para 2027, as expectativas do mercado para os quatro índices (IPCA, PIB, câmbio e Selic) permaneceram estáveis em relação à semana anterior.</p>\n\n<p>A previsão de inflação ficou em 5,38%, enquanto a estimativa de crescimento do PIB permaneceu em 0,60%. Para a Selic, a projeção continuou em 12,75% ao ano, e a cotação esperada para o dólar ficou em R$ 5,55.</p>\n\n<p>Apesar da estabilidade semanal, as expectativas para 2027 mudaram em relação às divulgadas há quatro semanas. Naquele período, o mercado projetava inflação de 5,19% e crescimento econômico de 0,90%.</p>\n\n<p>Para 2028, três dos quatro indicadores permaneceram estáveis. A exceção foi o IPCA, cuja projeção subiu de 4,07% para 4,10%. As expectativas para o PIB, a Selic e o câmbio continuaram em 1,60%, 11% ao ano e R$ 5,60, respectivamente.</p>\n\nInflação e juros\n\n<p>As projeções de inflação para 2026 e 2027 permanecem acima do teto da meta estabelecida pelo Conselho Monetário Nacional (CMN).</p>\n\n<p>A meta é de 3%, com intervalo de tolerância de 1,5 ponto percentual para mais ou para menos. Isso significa que a inflação pode variar entre 1,5% e 4,5% sem ultrapassar os limites estabelecidos.</p>\n\n<p>Desde 2025, o sistema de metas é contínuo, considerando a inflação acumulada em 12 meses. A meta é considerada descumprida quando o índice permanece fora do intervalo de tolerância por seis meses consecutivos.</p>\n\n<p>Para controlar a inflação, o Banco Central utiliza como principal instrumento a taxa Selic, definida pelo Copom.</p>\n\n<p>Quando a Selic aumenta, os juros cobrados em empréstimos e financiamentos tendem a subir, encarecendo o crédito e desestimulando o consumo e os investimentos. Com a redução da demanda, a tendência é de menor pressão sobre os preços.</p>\n\n<p>Por outro lado, juros elevados também podem dificultar o crescimento da economia, ao reduzir o consumo e os investimentos.</p>\n\n<p>Quando a Selic diminui, o crédito tende a ficar mais barato, estimulando a produção e o consumo. Esse movimento favorece a atividade econômica, mas pode aumentar a pressão sobre a inflação.</p>\n\n<p>A Selic está atualmente em 13,75% ao ano, após a decisão do Copom de manter a taxa na última reunião de 2026.</p>",
-   "imagem": "dados/imagens/mercado-eleva-previsao-de-inflacao-e-reduz-de-crescimento-economico.jpg",
-   "autor": "Pedro Peduzzi - Repórter da Agência Brasil",
-   "data_iso": "2026-12-28T15:13:00-03:00",
-   "editoria": "Economia",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-eleva-previsao-de-inflacao-e-reduz-de-crescimento-economico",
-   "tags": [
-    "boletim Focus",
-    "banco central",
-    "mercado financeiro",
-    "inflação",
-    "PIB",
-    "crescimento da economia"
    ]
   },
   {
@@ -1387,6 +1534,71 @@ window.GM_DADOS = {
    ]
   },
   {
+   "id": "1855260",
+   "titulo": "Líder da ONU condena ataque a Cuba e diz que mundo não pode ter mais um conflito",
+   "resumo": "António Guterres afirmou que ação militar dos Estados Unidos viola o direito internacional; ele pediu que as duas nações evitem qualquer escalada e busquem o caminho do diálogo e da diplomacia.",
+   "corpo_html": "António Guterres afirmou que ação militar dos Estados Unidos viola o direito internacional; ele pediu que as duas nações evitem qualquer escalada e busquem o caminho do diálogo e da diplomacia.",
+   "imagem": "dados/imagens/1855260.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-28T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855260",
+   "tags": []
+  },
+  {
+   "id": "1855255",
+   "titulo": "ONU: Guerra no Sudão cruza fronteiras e pode refletir-se no Chifre da África",
+   "resumo": "Secretário-geral expressa grave preocupação com ofensivas e ataques de drones no estado oriental de Gedaref; agências de notícias informaram que governo de Cartum declarou Etiópia “Estado agressor”, enquanto milhares fogem dos combates.",
+   "corpo_html": "Secretário-geral expressa grave preocupação com ofensivas e ataques de drones no estado oriental de Gedaref; agências de notícias informaram que governo de Cartum declarou Etiópia “Estado agressor”, enquanto milhares fogem dos combates.",
+   "imagem": "dados/imagens/1855255.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-28T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855255",
+   "tags": []
+  },
+  {
+   "id": "1855253",
+   "titulo": "Escassez de areia para construção pode travar o desenvolvimento, diz relatório",
+   "resumo": "Recurso natural essencial para produção de concreto está sendo extraído de forma excessiva; demanda deve aumentar em 45% até 2060; extração causa impactos ambientais em rios, praias e no fundo do mar; apesar de “ilusão de abundância”,...",
+   "corpo_html": "Recurso natural essencial para produção de concreto está sendo extraído de forma excessiva; demanda deve aumentar em 45% até 2060; extração causa impactos ambientais em rios, praias e no fundo do mar; apesar de “ilusão de abundância”, areia é finita e ritmo da retirada supera o da reposição.&nbsp;",
+   "imagem": "dados/imagens/1855253.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-28T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855253",
+   "tags": []
+  },
+  {
+   "id": "1855250",
+   "titulo": "ONU leva apoio ao Equador após chuvas que mataram mais de 100",
+   "resumo": "Cheias associadas ao&nbsp;fenômeno El Niño afetaram mais de 373 mil equatorianos;&nbsp; agências da organização preparam distribuição de alimentos e fornecimento de brigadas médicas; estradas bloqueiam passagem de alimentos; chuvas no...",
+   "corpo_html": "Cheias associadas ao&nbsp;fenômeno El Niño afetaram mais de 373 mil equatorianos;&nbsp; agências da organização preparam distribuição de alimentos e fornecimento de brigadas médicas; estradas bloqueiam passagem de alimentos; chuvas no Natal superaram quantidade de um mês inteiro.",
+   "imagem": "dados/imagens/1855250.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-28T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855250",
+   "tags": []
+  },
+  {
+   "id": "1855248",
+   "titulo": "Escalada do conflito no Sudão leva milhares a fugir no sudeste",
+   "resumo": "Confrontos entre militares rivais no estado de Gedaref ameaça mais de 55 mil refugiados e 150 mil deslocados internos que vivem na região; guerra começou em abril de 2023.",
+   "corpo_html": "Confrontos entre militares rivais no estado de Gedaref ameaça mais de 55 mil refugiados e 150 mil deslocados internos que vivem na região; guerra começou em abril de 2023.",
+   "imagem": "dados/imagens/1855248.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-28T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855248",
+   "tags": []
+  },
+  {
    "id": "de-olho-nas-redes-ataques-a-universidades-crescem-em-2026-liderados-pela-direita",
    "titulo": "De olho nas redes, ataques a universidades crescem em 2026 liderados pela direita",
    "resumo": "No dia 23 de fevereiro de 2026, membros do partido Missão se dirigiram ao Instituto de Filosofia e Ciências Humanas da Universidade Estadual de Campinas (Unicamp) para pintar muros pichados no campus. A ação foi transmitida e divulgada nas...",
@@ -1497,45 +1709,6 @@ window.GM_DADOS = {
     "economia circular",
     "Currículos",
     "Educação Profissional"
-   ]
-  },
-  {
-   "id": "ebc-esclarece-atuacao-na-cobertura-da-posse",
-   "titulo": "EBC esclarece atuação na cobertura da posse",
-   "resumo": "A Empresa Brasil de Comunicação (EBC) esclareceu, neste domingo (27), que sua responsabilidade pela geração e distribuição do sinal da posse do presidente Luiz Inácio Lula da Silva, marcada para 5 de janeiro de 2027, está restrita à...",
-   "corpo_html": "<p>A <strong>Empresa Brasil de Comunicação</strong> (<strong>EBC</strong>) esclareceu, neste domingo (27), que sua responsabilidade pela geração e distribuição do sinal da posse do presidente Luiz Inácio Lula da Silva, marcada para 5 de janeiro de 2027, está restrita à cerimônia oficial. A empresa não é responsável pela geração do sinal dos shows que integram a programação do festival cultural.</p>\n\n<p>A <strong>EBC</strong> informou que receberá o sinal do festival e avalia a possibilidade de sua exibição na <strong>TV Brasil</strong>, assim como faz regularmente com outros eventos de relevância artística e cultural em diferentes regiões do país.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ebc-adota-medidas-para-implantar-escala-5x2-para-todos-os-empregados\" target=\"_blank\" rel=\"noopener nofollow\">EBC adota medidas para implantar escala 5x2 para todos os empregados.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ebc-lanca-edital-de-r-70-milhoes-para-o-audiovisual-independente\" target=\"_blank\" rel=\"noopener nofollow\">EBC e Ancine lançam edital para produções audiovisuais independentes.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/ebc-aprova-politica-de-diversidade-e-inclusao\" target=\"_blank\" rel=\"noopener nofollow\">EBC aprova política de diversidade e inclusão .</a></li></ul>Em nota, a empresa reafirmou que “a valorização e a difusão da cultura integram a missão institucional da comunicação pública”.</p>\n\nCultura e comunicação pública\n\n<p>A promoção da diversidade cultural brasileira e a ampliação do acesso da população às manifestações artísticas estão entre os compromissos da comunicação pública.</p>\n\n<p>Ao longo do ano, a <strong>EBC </strong>realiza coberturas de diferentes manifestações e eventos culturais, a exemplo do Carnaval, dos festejos juninos, da Noite da Beleza Negra e do Festival de Música da Rádio Educadora.</p>\n\n<p>A cobertura desses eventos contribui para democratizar o acesso à cultura, dar visibilidade à produção artística e valorizar a diversidade das expressões culturais brasileiras.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da Agência Brasil no WhatsApp</a></p>\n\nAção judicial\n\n<p>A manifestação da <strong>EBC</strong> ocorre após decisão da Justiça Federal em São Paulo que determinou à empresa a apresentação, no prazo de 72 horas, de informações sobre a eventual transmissão do show do músico Roger Waters, que integra a programação cultural da posse.</p>\n\n<p>A <strong>EBC</strong> esclareceu que não é ré na ação civil pública, movida contra a União, e que apresentará as informações solicitadas pela Justiça dentro do prazo estabelecido.</p>\n\n<p>A decisão foi assinada pela juíza Ivana Pacheco, em ação ajuizada pela Aviva18, entidade que afirma atuar no enfrentamento ao antissemitismo e ao racismo e na defesa dos direitos humanos.</p>\n\n<p>A organização solicita esclarecimentos sobre a eventual utilização de estruturas e equipamentos públicos na apresentação, incluindo telões, equipamentos de sonorização, canais institucionais e sinal de transmissão.</p>\n\n<p>A participação de Roger Waters no festival tem sido questionada por setores da comunidade judaica, que acusam o músico de declarações antissemitas. O artista rejeita as acusações.</p>\n\n<p>A entidade afirma que o objetivo da ação é impedir a utilização de estruturas oficiais para a veiculação de conteúdos discriminatórios ou antissemitas e ressalta que não solicitou o cancelamento do show.</p>\n\nNota da <strong>EBC</strong>\n\n<p><strong>Confira a íntegra do comunicado:</strong></p>\n\n<p><em>A <strong>Empresa Brasil de Comunicação </strong>(<strong>EBC</strong>) esclarece que sua responsabilidade pela geração e distribuição do sinal está restrita ao pool de transmissão da cerimônia oficial de posse do presidente da República, não sendo responsável pela geração do sinal dos shows que integram a programação do festival cultural.</em></p>\n\n<p><em>A <strong>EBC</strong> receberá o sinal do festival e avalia a possibilidade de sua exibição na <strong>TV Brasil</strong>, assim como faz regularmente com outros eventos de relevância artística e cultural, a exemplo do Carnaval, dos festejos juninos, da Noite da Beleza Negra e do Festival de Música da Rádio Educadora.</em></p>\n\n<p><em>A valorização e a difusão da cultura integram a missão institucional da comunicação pública.</em></p>\n\n<p><em>A <strong>EBC</strong> foi intimada a prestar informações na ação civil pública movida contra a União, da qual não é ré, e apresentará os esclarecimentos à Justiça Federal dentro do prazo.</em></p>",
-   "imagem": "dados/imagens/ebc-esclarece-atuacao-na-cobertura-da-posse.jpg",
-   "autor": "Agência Brasil",
-   "data_iso": "2026-12-27T14:19:00-03:00",
-   "editoria": "Justiça",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ebc-esclarece-atuacao-na-cobertura-da-posse",
-   "tags": [
-    "EBC",
-    "Empresa Brasil de Comunicação",
-    "posse presidencial",
-    "TV Brasil",
-    "Roger Waters"
-   ]
-  },
-  {
-   "id": "inmet-faz-novos-alertas-calor-intenso-tempestade-e-baixa-umidade",
-   "titulo": "Inmet faz novos alertas: calor intenso, tempestade e baixa umidade",
-   "resumo": "Um novo aviso de onda de calor foi emitido neste domingo (27) pelo Instituto Nacional de Meteorologia (Inmet). O alerta, de grande perigo, vai até as 23h59 de terça-feira (29) e afeta dez estados e o Distrito Federal. São esperadas...",
-   "corpo_html": "<p>Um novo aviso de onda de calor foi emitido neste domingo (27) pelo Instituto Nacional de Meteorologia (Inmet). O alerta, de grande perigo, vai até as 23h59 de terça-feira (29) e afeta dez estados e o Distrito Federal.</p>\n\n<p><strong>São esperadas temperaturas 5 graus Celsius (ºC) acima da média na Bahia, em Goiás, em Minas Gerais, no Rio de Janeiro, em Mato Grosso do Sul e em São Paulo, além de em pequenas partes de Mato Grosso, do Paraná, do Piauí e do Tocantins</strong>.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/milhares-de-cariocas-sofrem-quinto-dia-de-calor-extremo-sem-energia\" target=\"_blank\" rel=\"noopener nofollow\">Milhares de cariocas sofrem quinto dia de calor extremo sem energia.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/arborizacao-ajuda-reduzir-calor-extremo-nas-cidades-em-ate-8degc\" target=\"_blank\" rel=\"noopener nofollow\">Arborização ajuda a reduzir calor extremo nas cidades em até 8°C.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/ondas-de-calor-sao-desastres-silenciosos-alerta-pesquisadora\" target=\"_blank\" rel=\"noopener nofollow\">Ondas de calor são desastres silenciosos, alerta pesquisadora.</a></li></ul><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/calor-deve-predominar-na-maior-parte-do-pais\" target=\"_blank\" rel=\"noopener nofollow\">A maior parte desses locais já atravessa uma onda de calor desde antes do Natal</a>.</p>\n\nTempo seco\n\n<p>O Inmet emitiu ainda um alerta de baixa umidade, entre 30% e 20%, até as 18h de terça-feira (29). <strong>Há baixo risco para incêndios florestais e prejuízos à saúde</strong>.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil </strong>no WhatsApp</a></p>\n\n<p>Nesse caso, devem ser afetados o Distrito Federal e os estados de Alagoas, Bahia, Ceará, Goiás, Maranhão, Minas Gerais, Rio Grande do Norte, Paraíba, Pernambuco, Sergipe, São Paulo e partes de Mato Grosso do Sul.</p>\n\nChuvas e tempestades\n\n<p>Outros dois alertas, de chuvas intensas e de tempestade, também estão valendo. O primeiro, com validade até a terça-feira (29), é para os estados do Acre, do Amazonas, de Rondônia e partes de Mato Grosso.</p>\n\n<p>Há previsão de chuva entre 20 e 30 milímetros por hora (mm/h) ou até 50 mm/dia, com ventos intensos, variando de 40 a 60 km/h. Há baixo risco de corte de energia elétrica, queda de galhos de árvores, alagamentos e de descargas elétricas.</p>\n\n<p><strong>O alerta de tempestade vale somente para este domingo e afeta Mato Grosso do Sul, Santa Catarina, Paraná e partes de Mato Grosso, São Paulo e Rio Grande do Sul.</strong></p>\n\n<p>São esperadas chuvas entre 20 e 30 mm/h ou até 50 mm/dia, com ventos intensos, variando entre 40 e 60 km/h. Há também possibilidade de queda de granizo, com baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos. </p>",
-   "imagem": "dados/imagens/inmet-faz-novos-alertas-calor-intenso-tempestade-e-baixa-umidade.jpg",
-   "autor": "Luciano Nascimento - repórter da Agência Brasil",
-   "data_iso": "2026-12-27T12:37:00-03:00",
-   "editoria": "Meio Ambiente",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/inmet-faz-novos-alertas-calor-intenso-tempestade-e-baixa-umidade",
-   "tags": [
-    "El Niño",
-    "emergência ambiental",
-    "Calor Extremo",
-    "tempestade",
-    "onda de calor",
-    "Inmet"
    ]
   },
   {
@@ -1810,6 +1983,19 @@ window.GM_DADOS = {
     "Catolicismo",
     "Igreja Católica Ortodoxa"
    ]
+  },
+  {
+   "id": "1855246",
+   "titulo": "ONU marca Dia Internacional contra o Crime Cibernético",
+   "resumo": "Mais de dois terços da população mundial utilizaram a internet em 2023; criminosos utilizam vírus, links maliciosos, invadem contas para roubar dados, dinheiro e informações valiosas e depois, em muitos casos, pedir resgate.",
+   "corpo_html": "Mais de dois terços da população mundial utilizaram a internet em 2023; criminosos utilizam vírus, links maliciosos, invadem contas para roubar dados, dinheiro e informações valiosas e depois, em muitos casos, pedir resgate.",
+   "imagem": "dados/imagens/1855246.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-24T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855246",
+   "tags": []
   },
   {
    "id": "recordar-tv-especial-de-natal-celebra-clara-nunes-na-tv-brasil",
@@ -2165,26 +2351,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "brasil-encerra-world-masters-de-judo-com-um-ouro-e-dois-bronzes",
-   "titulo": "Brasil encerra World Masters de Judô com um ouro e dois bronzes",
-   "resumo": "O Brasil subiu ao pódio três vezes (um ouro e dois bronzes) no World Masters de Judô, última competição de 2026, com os atletas mais bem ranqueados de cada categoria de peso. No encerramento da disputa em Dushanbe (Tajiquistão) no domingo...",
-   "corpo_html": "<p>O Brasil subiu ao pódio três vezes (um ouro e dois bronzes) no World Masters de Judô, última competição de 2026, com os atletas mais bem ranqueados de cada categoria de peso. No encerramento da disputa em Dushanbe (Tajiquistão) no domingo (20), o brasiliense Guilherme Schimidt garantiu a medalha de bronze na categoria até 90 quilos. Na véspera, a paulista Nauana Silva já havia conquistado o ouro nos 70 kg e Shirlen Nascimento o bronze nos 57 kg na sexta (18), primeiro dia de lutas. Os medalhistas somaram pontos no ranking classificatório para a Olimpíada de Los Angeles 2028.</p>\n\n<blockquote>\n<p>É BRONZEEEE!! GUILHERME SCHIMIDT CONQUISTA MAIS UMA MEDALHA EM 2026 E SOBE AO PÓDIO DO WORLD MASTERS PELA SEGUNDA VEZ! Em 2023, ainda no -81kg, ele foi prata. Agora, no -90kg, é bronze!! SÉTIMA medalha internacional em 2026 😱 https://t.co/Elkt40nntK</p>\n— Judô Brasil (@JudoCBJ) <a href=\"https://x.com/JudoCBJ/status/2134625471576904109?ref_src=twsrc%5Etfw\" target=\"_blank\" rel=\"noopener nofollow\">December 20, 2026</a></blockquote>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/em-nova-posicao-raphina-lidera-barca-na-campanha-pelo-titulo-espanhol\" target=\"_blank\" rel=\"noopener nofollow\">Em nova posição, Raphina lidera Barça na campanha pelo título espanhol.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/sindicato-alerta-para-excesso-de-carga-de-trabalho-sobre-jogadoras\" target=\"_blank\" rel=\"noopener nofollow\">Sindicato alerta para excesso de carga de trabalho sobre jogadoras.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/gabriel-medina-conquista-tetracampeonato-mundial-de-surfe-no-havai\" target=\"_blank\" rel=\"noopener nofollow\">Gabriel Medina conquista tetracampeonato mundial de surfe no Havaí.</a></li></ul>Bronze olímpico por equipes nos Jogos de Paris, Schimidt subiu ao pódio com vitória de virada sobre o georgiano Luka Javakhishvill, segundo cabeça de chave do torneio. O pódio no World Masters coroou uma temporada ímpar na carreira do judoca de 26 anos.</p>\n\n<blockquote>\n<p>“Estou muito feliz por poder sair daqui com essa medalha de bronze. Acabou que não foi a medalha que eu gostaria, que era a medalha de ouro, mas fechar o ano com minha sétima conquista no Circuito é muito especial”, disse Schimidt em depoimento à Confederação Brasileira de Judô (CBJ).</p>\n</blockquote>\n\n<p>O brasiliense foi bronze no Grand Slam de Tibilisi em março e, na sequência, faturou duas pratas (Grand Slam de Astana e Grand Prix de Qingdão), bronze no Grand Prix de Lima e duas vezes ouro (Grand Slam de Budapeste e Grand Prix de Zagreb). Após o bronze em Dushanbe, Schimidt subiu para a terceira posição no ranking mundial dos 90kg.</p>\n\n<blockquote>\n\n \n\n \n\n \n\n \n\n<a href=\"https://www.instagram.com/reel/DhJB--QFQYG/?utm_source=ig_embed&amp;amp;utm_campaign=loading\" target=\"_blank\" rel=\"noopener nofollow\"></a>\n\n<a href=\"https://www.instagram.com/reel/DhJB--QFQYG/?utm_source=ig_embed&amp;amp;utm_campaign=loading\" target=\"_blank\" rel=\"noopener nofollow\">Ver esse post no Instagram</a>\n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n<p><a href=\"https://www.instagram.com/reel/DhJB--QFQYG/?utm_source=ig_embed&amp;amp;utm_campaign=loading\" target=\"_blank\" rel=\"noopener nofollow\">Um post compartilhado por Judô Brasil | CBJ (@judocbj)</a></p>\n\n</blockquote>\n\n<p>No sábado (19), Nauana tornou-se a quinta atleta na história do judo brasileiro a ser campeã do World Masters, juntando-se a Mayra Aguiar, Rafael Silva, Maria Portela e Daniel Cargnin. A judoca paulista superou na final dos 70 kg a russa Madina Butkereit, atual vice-campeã olímpica. Desde abril, quando subiu de categoria (dos 63 kg para 70 kg) Nauana foi ouro no Pan-Americano, no Panamá, e um bronze Grand Slam de Astana.</p>\n\n<p>Quem saiu do World Masters com medalha de bronze no pescoço foi Shirlen Nascimento, após passar por quatro lutas. Na úlitma delas, derrotou a mongol Ariunzaya Terbish. Atul número 5 do mundo nos 57 kg, a paranaense fecha o ano em alta. Foi bicampeã pan-americana, prata no Grand Slam de Abu Dhabi e ouro no Grand Pri de Zagreb.</p>\n\n<blockquote>\n<p>É BRONZE PARA SHIRLEN NASCIMENTO NO WORLD MASTERS DE JUDÔ! 🥉🇧🇷 Em Dushanbe, Shirlen venceu Seija Ballhaus na repescagem e superou Ariunzaya Terbish na luta pelo bronze. É o quarto pódio internacional da brasileira em 2026! #JudoBrasil #JudoMasters https://t.co/RY5PrhLQnP</p>\n— Judô Brasil (@JudoCBJ) <a href=\"https://x.com/JudoCBJ/status/2133924848090964088?ref_src=twsrc%5Etfw\" target=\"_blank\" rel=\"noopener nofollow\">December 18, 2026</a></blockquote>",
-   "imagem": "dados/imagens/brasil-encerra-world-masters-de-judo-com-um-ouro-e-dois-bronzes.jpg",
-   "autor": "Agência Brasil",
-   "data_iso": "2026-12-21T21:44:00-03:00",
-   "editoria": "Esporte",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/brasil-encerra-world-masters-de-judo-com-um-ouro-e-dois-bronzes",
-   "tags": [
-    "Esportes",
-    "Guilherme Schimidt",
-    "World Masters de Judô",
-    "Ouro",
-    "Nauana Silva",
-    "Shirlen Nascimento"
-   ]
-  },
-  {
    "id": "reveillon-no-rio-passaporte-do-metro-e-vendido-exclusivamente-online",
    "titulo": "Réveillon no Rio: passaporte do metrô é vendido exclusivamente online",
    "resumo": "A partir desta segunda-feira (21), a venda do passaporte de embarque no MetrôRio para ida e volta do réveillon 2027, na praia de Copacabana, será exclusivamente pelo aplicativo ou site oficial da concessionária. A venda digital será...",
@@ -2271,24 +2437,6 @@ window.GM_DADOS = {
     "meio ambiente",
     "povos indígenas",
     "saúde"
-   ]
-  },
-  {
-   "id": "exposicao-fotografica-em-sao-luis-faz-homenagem-aos-imperios-africanos",
-   "titulo": "Exposição fotográfica em São Luís faz homenagem aos impérios africanos",
-   "resumo": "Na capital maranhense, a exposição fotográfica Preto Real celebra a nobreza de reinos africanos. A exposição resgata a memória e o imaginário dos impérios africanos antes da invasão e da colonização europeia. A iniciativa reúne 19...",
-   "corpo_html": "<p><strong>Na capital maranhense, a exposição fotográfica Preto Real celebra a nobreza de reinos africanos. A exposição resgata a memória e o imaginário dos impérios africanos antes da invasão e da colonização europeia.</strong></p>\n\n<p><strong>A iniciativa reúne 19 fotografias coloridas, sendo 18 retratos de crianças e jovens negros da comunidade do Cajueiro, localizada na zona rural litorânea de São Luís.</strong> Cada um foi caracterizado com trajes e adornos étnicos.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/espetaculo-natalino-no-recife-ressalta-elementos-da-cultura-nordestina\" target=\"_blank\" rel=\"noopener nofollow\">Espetáculo natalino no Recife ressalta elementos da cultura nordestina.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/presente-de-natal-vencedores-do-jabuti-compartilham-dicas-de-livros\" target=\"_blank\" rel=\"noopener nofollow\">Presente de Natal: vencedores do Jabuti compartilham dicas de livros.</a></li></ul>As imagens homenageiam a realeza de civilizações ancestrais como Kush, Mali, Axum, Ashanti e Songhai, onde hoje é o Egito e o todo o sul do deserto do Saara.</p>\n\n<p><strong>Os trabalhos são do fotógrafo Ribamar Carvalho, que</strong> <strong>usou a arte para combater o racismo e fortalecer a autoestima dos participantes.</strong></p>\n\n<p>Antes do ensaio fotográfico, feito em um estúdio montado dentro de uma escola municipal, os jovens e os pais participaram de aulas explicando o legado e a soberania dos antigos reinos africanos.</p>\n\n<p>Segundo a curadora Patrícia Fonseca, o principal objetivo é reavaliar o ensino da História e desconstruir estereótipos.</p>\n\n<p><strong>A exposição Preto Real permanece em cartaz até fevereiro no Espaço de Artes, na Procuradoria-Geral de Justiça de São Luís.</strong></p>",
-   "imagem": "dados/imagens/exposicao-fotografica-em-sao-luis-faz-homenagem-aos-imperios-africanos.jpg",
-   "autor": "Gabriel Corrêa - repórter da Rádio Nacional",
-   "data_iso": "2026-12-20T13:16:00-03:00",
-   "editoria": "Cultura",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/exposicao-fotografica-em-sao-luis-faz-homenagem-aos-imperios-africanos",
-   "tags": [
-    "África",
-    "História africana",
-    "exposição",
-    "Maranhão"
    ]
   },
   {
