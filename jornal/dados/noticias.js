@@ -8,7 +8,7 @@ window.GM_DADOS = {
   "Brasil de Fato"
  ],
  "credito_fonte": "Agência Brasil • ONU News • Agência Pública • Brasil de Fato",
- "atualizado_em": "2026-12-31T00:47:24.254030+00:00",
+ "atualizado_em": "2026-12-31T07:30:33.623685+00:00",
  "editorias": [
   "Política",
   "Economia",
@@ -23,6 +23,63 @@ window.GM_DADOS = {
   "Geral"
  ],
  "noticias": [
+  {
+   "id": "nancy-morejon-poesia-cubana-para-enfrentar-a-malvadeza",
+   "titulo": "Nancy Morejón: poesia cubana para enfrentar a malvadeza",
+   "resumo": "Por Elio Flores* É isso o que dignifica nossa lutasair pelo mundo e ainda nos ver,em Universidades e Favelas,em Metrôs e Arranha-céus,entre viradas e mutaçõesvarrendo merdaparindo versos. (Nancy Morejón, Cimarrones) Nancy Morejón nasceu na...",
+   "corpo_html": "Por Elio Flores* É isso o que dignifica nossa lutasair pelo mundo e ainda nos ver,em Universidades e Favelas,em Metrôs e Arranha-céus,entre viradas e mutaçõesvarrendo merdaparindo versos. (Nancy Morejón, Cimarrones) Nancy Morejón nasceu na cidade de Havana, Cuba, em 1944. Poetisa, ensaísta, tradutora e pesquisadora da obra do poeta afro-cubano Nicolás Guillén (1902-1989). No contexto […]\n<p><a href=\"https://www.brasildefato.com.br/colunista/historia-publica-narrativas-negras/2026/12/30/nancy-morejon-poesia-cubana-para-enfrentar-a-malvadeza/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "História Pública & Narrativas Afro-Atlânticas",
+   "data_iso": "2026-12-31T00:50:05+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/colunista/historia-publica-narrativas-negras/2026/12/30/nancy-morejon-poesia-cubana-para-enfrentar-a-malvadeza/",
+   "tags": [
+    "Aimé Césaire",
+    "cuba",
+    "Édouard Glissant",
+    "Jacques Roumain",
+    "mulher negra",
+    "nacionalismo cubano"
+   ]
+  },
+  {
+   "id": "lula-diz-que-buscara-posto-para-marina-silva-nivel-internacional",
+   "titulo": "Lula diz que buscará posto para Marina Silva a nível internacional",
+   "resumo": "O presidente Luiz Inácio Lula da Silva disse nesta quarta-feira (30) que irá buscar um posto para que a ex-ministra do Meio Ambiente Marina Silva represente o Brasil a nível internacional. “Acho que a Marina é uma das pessoas mais...",
+   "corpo_html": "<p><strong>O presidente Luiz Inácio Lula da Silva disse nesta quarta-feira (30) que irá buscar um posto para que a ex-ministra do Meio Ambiente Marina Silva represente o Brasil a nível internacional.</strong></p>\n\n<p>“Acho que a Marina é uma das pessoas mais respeitadas no mundo na questão ambiental”, disse Lula durante live semanal ao lado do deputado André Janones (Rede-MG).</p>\n\n<blockquote>\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-mais-21-nomes-para-compor-ministerio-veja-lista-completa\" target=\"_blank\" rel=\"noopener nofollow\">Lula anuncia mais 21 nomes para compor ministério; veja lista completa.</a></li></ul>“Quero escarafunchar uma coisa importante em nível internacional para que a Marina possa representar o Brasil”.</p>\n</blockquote>\n\n<p>A fala de Lula ocorreu após <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-mais-21-nomes-para-compor-ministerio-veja-lista-completa\" target=\"_blank\" rel=\"noopener nofollow\">o anúncio de mais 21 nomes para compor o primeiro escalão do seu quarto mandato</a>, que começa em 5 de janeiro, quando ele toma posse. Ao todo, foram confirmados 41 ministérios.</p>\n\n<p>Uma campanha para que Marina Silva continuasse como ministra do Meio Ambiente chegou a ser promovida em redes sociais pela base eleitoral do presidente, mas o nome dela acabou ficando de fora. Para comandar a pasta, Lula acabou escolhendo o engenheiro florestal Jorge Viana, ex-governador e ex-senador do Acre, mesmo estado de Marina.</p>\n\n<p>Ao comentar a indicação, o presidente afirmou que em todos os seus governos convidou Marina para ser ministra, mas que dessa vez ele achou que “ela está cansada” do cargo.</p>\n\n<p>Lula garantiu que vai chamar Marina para conversar sobre a Autoridade Climática Nacional, para cuidar do tema, uma das principais bandeiras da ex-ministra. “Vamos ver o que é possível fazer”, afirmou o presidente.</p>\n\nAnúncio dos ministros\n\n<p>Com o anúncio desta quarta-feira (30), ficam confirmados 41 ministérios no quarto mandato de Lula.</p>\n\n<p><strong>&gt;&gt; Veja quem são os novos ministros: </strong></p>\n\n<p>Casa Civil da Presidência da República<br>\nCamilo Santana</p>\n\n<p>Secretaria de Projetos Estratégicos para o Desenvolvimento e Soberania da Presidência da República<br>\nMiriam Belchior</p>\n\n<p>Secretaria de Comunicação Social da Presidência da República<br>\nReginaldo Lopes</p>\n\n<p>Secretaria Geral da Presidência da República<br>\nGuilherme Boulos</p>\n\n<p>Secretaria de Relações Institucionais da Presidência da República<br>\nIsnaldo Bulhões</p>\n\n<p>Advocacia Geral da União<br>\nJorge Messias</p>\n\n<p>Controladoria Geral da União<br>\nVinicius Carvalho</p>\n\n<p>Gabinete de Segurança Institucional<br>\nGeneral Tomás Miguel Miné Ribeiro Paiva</p>\n\n<p>Ministério da Agricultura e Pecuária<br>\nDomingos Neto</p>\n\n<p>Ministério das Cidades<br>\nGilberto Kassab</p>\n\n<p>Ministério da Ciência, Tecnologia e Inovação<br>\nJoão Campos</p>\n\n<p>Ministério das Comunicações<br>\nJáder Filho</p>\n\n<p>Ministério da Cultura<br>\nMargareth Menezes</p>\n\n<p>Ministério da Defesa<br>\nMárcio Elias Rosa</p>\n\n<p>Ministério do Desenvolvimento Agrário e Agricultura Familiar<br>\nFernanda Machiavelli</p>\n\n<p>Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome<br>\nGleisi Hoffmann</p>\n\n<p>Ministério do Desenvolvimento, Indústria, Comércio e Serviços<br>\nAguinaldo Ribeiro</p>\n\n<p>Ministério dos Direitos Humanos e Cidadania<br>\nMarcelo Freixo</p>\n\n<p>Ministério dos Direitos e Proteção à Pessoa Idosa<br>\nBenedita da Silva</p>\n\n<p>Ministério da Educação<br>\nRafael Fonteles</p>\n\n<p>Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte<br>\nLuciana Santos</p>\n\n<p>Ministério do Esporte<br>\nCláudio Cajado</p>\n\n<p>Ministério da Fazenda<br>\nLuiz Carlos Trabuco</p>\n\n<p>Ministério da Gestão e Inovação em Serviços Públicos<br>\nEsther Dweck</p>\n\n<p>Ministério da Igualdade Racial<br>\nJack Rocha</p>\n\n<p>Ministério da Integração e Desenvolvimento Regional<br>\nPedro Lucas Fernandes</p>\n\n<p>Ministério da Justiça<br>\nMarco Aurélio de Carvalho</p>\n\n<p>Ministério do Meio Ambiente e Mudança do Clima<br>\nJorge Viana</p>\n\n<p>Ministério de Minas e Energia<br>\nRui Costa</p>\n\n<p>Ministério das Mulheres<br>\nFátima Bezerra</p>\n\n<p>Ministério da Pesca e Aquicultura<br>\nMurilo Galdino</p>\n\n<p>Ministério do Planejamento e Orçamento<br>\nBruno Moretti</p>\n\n<p>Ministério de Portos e Aeroportos<br>\nAnderson Pomini</p>\n\n<p>Ministério dos Povos Indígenas<br>\nJoênia Wapichana</p>\n\n<p>Ministério da Previdência Social<br>\nPaulo Pimenta</p>\n\n<p>Ministério das Relações Exteriores<br>\nAudo Faleiro</p>\n\n<p>Ministério da Saúde<br>\nAlexandre Padilha</p>\n\n<p>Ministério da Segurança Pública<br>\nGeraldo Alckmin</p>\n\n<p>Ministério do Trabalho e Emprego<br>\nLuiz Marinho</p>\n\n<p>Ministérios dos Transportes<br>\nRenan Filho</p>\n\n<p>Ministério do Turismo<br>\nMoses Rodrigues </p>",
+   "imagem": "dados/imagens/lula-diz-que-buscara-posto-para-marina-silva-nivel-internacional.jpg",
+   "autor": "Felipe Pontes - Repórter da Agência Brasil",
+   "data_iso": "2026-12-30T21:45:00-03:00",
+   "editoria": "Política",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-buscara-posto-para-marina-silva-nivel-internacional",
+   "tags": [
+    "Marina Silva",
+    "Lula",
+    "meio ambiente"
+   ]
+  },
+  {
+   "id": "a-hipocrisia-da-diplomacia",
+   "titulo": "A Hipocrisia da diplomacia",
+   "resumo": "Mais uma vez os Estados Unidos violam a soberania de Cuba. De fato, essa nova violação é mais “grave”, porque trata-se de um ataque militar em solo cubano. Mas, não nos esqueçamos da base naval permanente na Baia de Guantanamo. Também não...",
+   "corpo_html": "Mais uma vez os Estados Unidos violam a soberania de Cuba. De fato, essa nova violação é mais “grave”, porque trata-se de um ataque militar em solo cubano. Mas, não nos esqueçamos da base naval permanente na Baia de Guantanamo. Também não nos esqueçamos que faz mais de seis décadas que Cuba vive um bloqueio […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/30/a-hipocrisia-da-diplomacia/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Leonardo Severo",
+   "data_iso": "2026-12-31T00:41:32+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/30/a-hipocrisia-da-diplomacia/",
+   "tags": [
+    "Opinião",
+    "ajuda humanitária",
+    "atitudes humanitárias",
+    "atos concretos",
+    "base de guantánamo",
+    "bloqueio econômico"
+   ]
+  },
   {
    "id": "brasil-alerta-que-tarifa-de-10-sobre-aeronaves-prejudica-eua",
    "titulo": "Brasil alerta que tarifa de 10% sobre aeronaves prejudica EUA",
@@ -39,6 +96,26 @@ window.GM_DADOS = {
     "aeronaves",
     "EUA",
     "brasil"
+   ]
+  },
+  {
+   "id": "lula-volta-a-criticar-ataque-de-trump-contra-cuba-e-diz-que-eua-tentam-enganar-o-mundo",
+   "titulo": "Lula volta a criticar ataque de Trump contra Cuba e diz que EUA ‘tentam enganar o mundo’",
+   "resumo": "O presidente brasileiro Luiz Inácio Lula da Silva (PT) voltou a criticar o ataque ordenado pelo presidente dos Estados Unidos, Donald Trump, contra Cuba, ocorrido na segunda-feira (28) e disse que o país inventa histórias para justificar...",
+   "corpo_html": "O presidente brasileiro Luiz Inácio Lula da Silva (PT) voltou a criticar o ataque ordenado pelo presidente dos Estados Unidos, Donald Trump, contra Cuba, ocorrido na segunda-feira (28) e disse que o país inventa histórias para justificar ações ilegais. “É impressionante a capacidade de inventar história que os EUA tem para tentar enganar o mundo”, […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/30/lula-volta-a-criticar-ataque-de-trump-contra-cuba-e-diz-que-eua-tentam-enganar-o-mundo/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-31T00:02:08+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/30/lula-volta-a-criticar-ataque-de-trump-contra-cuba-e-diz-que-eua-tentam-enganar-o-mundo/",
+   "tags": [
+    "1 milhão de pessoas",
+    "146 vagas",
+    "170 delegações",
+    "170 vagas",
+    "áfrica do sul",
+    "AGU Unificado"
    ]
   },
   {
@@ -462,59 +539,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "moradores-de-santarem-pa-protestam-contra-poluicao-do-ar-e-queimadas-povo-esta-sem-respira",
-   "titulo": "Moradores de Santarém (PA) protestam contra poluição do ar e queimadas: ‘povo está sem respirar’",
-   "resumo": "Moradores de Santarém, no Pará, ocuparam a sede da prefeitura, nesta quarta-feira (30), para cobrar medidas urgentes contra as queimadas e pela melhora da qualidade do ar na região. O município tem sido afetado há dias por uma onda de...",
-   "corpo_html": "Moradores de Santarém, no Pará, ocuparam a sede da prefeitura, nesta quarta-feira (30), para cobrar medidas urgentes contra as queimadas e pela melhora da qualidade do ar na região. O município tem sido afetado há dias por uma onda de incêndios, que tem aumentado o número de intoxicações respiratórias e a sobrecarga de atendimentos nos […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/30/moradores-de-santarem-pa-protestam-contra-poluicao-do-ar-e-queimadas-povo-esta-sem-respirar/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Afonso Bezerra",
-   "data_iso": "2026-12-30T19:35:03+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/30/moradores-de-santarem-pa-protestam-contra-poluicao-do-ar-e-queimadas-povo-esta-sem-respirar/",
-   "tags": [
-    "Crise Climática",
-    "amazônia em perigo",
-    "auricélia arapiuns",
-    "capacidade hospitalar",
-    "cobrança de ações",
-    "concentração de poluentes"
-   ]
-  },
-  {
-   "id": "terras-raras-e-os-caminhos-para-um-projeto-de-desenvolvimento-nacional-2",
-   "titulo": "Terras raras e os caminhos para um projeto de desenvolvimento nacional",
-   "resumo": "A disputa entre Estados Unidos e China pelo controle dos minerais estratégicos se tornou um dos eixos centrais da geopolítica atual. Esses minerais são indispensáveis para a produção de armamentos, drones e aviões, para as tecnologias...",
-   "corpo_html": "A disputa entre Estados Unidos e China pelo controle dos minerais estratégicos se tornou um dos eixos centrais da geopolítica atual. Esses minerais são indispensáveis para a produção de armamentos, drones e aviões, para as tecnologias digitais, a inteligência artificial e para a transição energética. Controlar suas reservas, sua extração e seu processamento significa, portanto, […]\n<p><a href=\"https://www.brasildefato.com.br/colunista/marina-paula/2026/12/30/terras-raras-e-os-caminhos-para-um-projeto-de-desenvolvimento-nacional-2/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Marina Paula Oliveira",
-   "data_iso": "2026-12-30T19:14:36+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/colunista/marina-paula/2026/12/30/terras-raras-e-os-caminhos-para-um-projeto-de-desenvolvimento-nacional-2/",
-   "tags": []
-  },
-  {
-   "id": "2027-e-o-que-vira",
-   "titulo": "2027 e o que virá",
-   "resumo": "",
-   "corpo_html": "",
-   "imagem": "",
-   "autor": "Valerio Arcary",
-   "data_iso": "2026-12-30T19:12:57+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/colunista/valerio-arcary/2026/12/30/2027-e-o-que-vira/",
-   "tags": [
-    "amazônia",
-    "bolsonarismo",
-    "brasil",
-    "Brasil 2027",
-    "capitalismo",
-    "classe dominante"
-   ]
-  },
-  {
    "id": "moraes-nega-aplicacao-da-lei-da-dosimetria-e-mantem-pena-de-bolsonaro",
    "titulo": "Moraes nega aplicação da Lei da Dosimetria e mantém pena de Bolsonaro",
    "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), decidiu nesta quarta-feira (30) negar a redução da condenação do ex-presidente Jair Bolsonaro no processo da trama golpista. Na decisão, o ministro rejeitou pedido dos...",
@@ -835,6 +859,19 @@ window.GM_DADOS = {
     "EBC",
     "Trem do Samba"
    ]
+  },
+  {
+   "id": "1855280",
+   "titulo": "Moçambique deve reforçar segurança após ataques a cristãos no país",
+   "resumo": "Em comunicado, o Ministério da Defesa citou gravidade dos recentes atos de violência terrorista nas províncias de Cabo Delgado e Niassa, sublinhando que a proteção da vida humana, e o direito de confessar a religião sem receios.",
+   "corpo_html": "Em comunicado, o Ministério da Defesa citou gravidade dos recentes atos de violência terrorista nas províncias de Cabo Delgado e Niassa, sublinhando que a proteção da vida humana, e o direito de confessar a religião sem receios.",
+   "imagem": "dados/imagens/1855280.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-30T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855280",
+   "tags": []
   },
   {
    "id": "1855278",
@@ -1777,19 +1814,6 @@ window.GM_DADOS = {
    "tags": []
   },
   {
-   "id": "1855250",
-   "titulo": "ONU leva apoio ao Equador após chuvas que mataram mais de 100",
-   "resumo": "Cheias associadas ao&nbsp;fenômeno El Niño afetaram mais de 373 mil equatorianos;&nbsp; agências da organização preparam distribuição de alimentos e fornecimento de brigadas médicas; estradas bloqueiam passagem de alimentos; chuvas no...",
-   "corpo_html": "Cheias associadas ao&nbsp;fenômeno El Niño afetaram mais de 373 mil equatorianos;&nbsp; agências da organização preparam distribuição de alimentos e fornecimento de brigadas médicas; estradas bloqueiam passagem de alimentos; chuvas no Natal superaram quantidade de um mês inteiro.",
-   "imagem": "dados/imagens/1855250.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-28T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855250",
-   "tags": []
-  },
-  {
    "id": "de-olho-nas-redes-ataques-a-universidades-crescem-em-2026-liderados-pela-direita",
    "titulo": "De olho nas redes, ataques a universidades crescem em 2026 liderados pela direita",
    "resumo": "No dia 23 de fevereiro de 2026, membros do partido Missão se dirigiram ao Instituto de Filosofia e Ciências Humanas da Universidade Estadual de Campinas (Unicamp) para pintar muros pichados no campus. A ação foi transmitida e divulgada nas...",
@@ -2188,23 +2212,6 @@ window.GM_DADOS = {
     "Banco Master",
     "cldf",
     "Operação Compliance Zero"
-   ]
-  },
-  {
-   "id": "wellington-dias-deixara-ministerio-para-ser-lider-do-governo-no-senado",
-   "titulo": "Wellington Dias deixará ministério para ser líder do governo no Senado",
-   "resumo": "O senador Wellington Dias (PT-PI) deixará o Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome (MDS) para assumir a liderança do governo no Senado. Dias ocupou a pasta ao longo dos quatro anos do atual mandato do...",
-   "corpo_html": "<p><strong>O senador Wellington Dias (PT-PI) deixará o Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome (MDS) para assumir a liderança do governo no Senado. </strong></p>\n\n<p>Dias ocupou a pasta ao longo dos quatro anos do atual mandato do presidente Luiz Inácio Lula da Silva. Em nota divulgada nesta quarta-feira (23), a assessoria do parlamentar confirmou o convite do presidente e destacou a disposição do senador em aprovar os projetos prioritários do governo na próxima legislatura.</p>\n\n<blockquote>\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/bndes-seleciona-instituicoes-para-o-restaura-rio-doce\" target=\"_blank\" rel=\"noopener nofollow\">BNDES seleciona instituições para o Restaura Rio Doce.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camilo-santana-assume-casa-civil-lula-anuncia-mais-nove-ministros\" target=\"_blank\" rel=\"noopener nofollow\">Camilo Santana assume Casa Civil; Lula anuncia mais nove ministros.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-rui-costa-no-ministerio-de-minas-e-energia\" target=\"_blank\" rel=\"noopener nofollow\">Lula anuncia Rui Costa no Ministério de Minas e Energia.</a></li></ul>\"Wellington Dias recebe a nova missão com entusiasmo e senso de responsabilidade. Com muito diálogo e articulação política, trabalhará para fortalecer a base do governo, construir consensos e garantir a aprovação das propostas e dos projetos prioritários do presidente Lula \", informou.</p>\n</blockquote>\n\n<p>Em breve balanço à frente do MDS, Wellington Dias destacou o fato de o Brasil ter saído novamente do Mapa da Fome da ONU e ter alcançado o menor índice de pobreza da série histórica medida pelo Instituto Brasileiro de Geografia e Estatística (IBGE).</p>\n\n<p>A pasta que cuida da área social, incluindo programas como o Bolsa Família, será comandada a partir do ano que vem pela deputada federal Gleisi Hoffmann (PT-PR), cuja <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camilo-santana-assume-casa-civil-lula-anuncia-mais-nove-ministros\" target=\"_blank\" rel=\"noopener nofollow\">indicação por Lula também foi oficializada</a> nesta quarta-feira pelo Palácio do Planalto, juntamente com outros nove nomes de integrantes da Esplanada dos Ministérios do próximo governo.  </p>",
-   "imagem": "dados/imagens/wellington-dias-deixara-ministerio-para-ser-lider-do-governo-no-senado.jpg",
-   "autor": "Pedro Rafael Vilela - Repórter da Agência Brasil",
-   "data_iso": "2026-12-23T19:44:00-03:00",
-   "editoria": "Política",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/wellington-dias-deixara-ministerio-para-ser-lider-do-governo-no-senado",
-   "tags": [
-    "Wellington Dias",
-    "MDS",
-    "Lula"
    ]
   },
   {
