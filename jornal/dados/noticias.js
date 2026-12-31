@@ -8,7 +8,7 @@ window.GM_DADOS = {
   "Brasil de Fato"
  ],
  "credito_fonte": "Agência Brasil • ONU News • Agência Pública • Brasil de Fato",
- "atualizado_em": "2026-12-30T19:57:31.269790+00:00",
+ "atualizado_em": "2026-12-31T00:47:24.254030+00:00",
  "editorias": [
   "Política",
   "Economia",
@@ -24,10 +24,412 @@ window.GM_DADOS = {
  ],
  "noticias": [
   {
+   "id": "brasil-alerta-que-tarifa-de-10-sobre-aeronaves-prejudica-eua",
+   "titulo": "Brasil alerta que tarifa de 10% sobre aeronaves prejudica EUA",
+   "resumo": "O governo brasileiro enviou manifestação oficial ao Escritório do Representante Comercial dos Estados Unidos (USTR, na sigla em inglês) alertando que a tarifa proposta de 10% sobre aeronaves prontas do Brasil prejudica os Estados Unidos,...",
+   "corpo_html": "<p><strong>O governo brasileiro enviou manifestação oficial ao Escritório do Representante Comercial dos Estados Unidos (USTR, na sigla em inglês) alertando que a tarifa proposta de 10% sobre aeronaves prontas do Brasil prejudica os Estados Unidos, refutando os argumentos do governo de Donald Trump para adoção de novas taxas.  </strong></p>\n\n<blockquote>\n<p>“Os custos das tarifas propostas recairiam principalmente sobre as companhias aéreas, refinarias, fabricantes e consumidores dos EUA. Os jatos regionais em questão não competem com nenhuma aeronave fabricada nos EUA”, diz o <a href=\"https://comments.ustr.gov/s/commentdetails?rid=283KRMCGYH\" target=\"_blank\" rel=\"noopener nofollow\">documento</a> enviado nessa terça-feira (29).</p>\n</blockquote>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lei-antidesmatamento-da-uniao-europeia-entra-em-vigor-e-afeta-brasil\" target=\"_blank\" rel=\"noopener nofollow\">Lei Antidesmatamento da União Europeia entra em vigor e afeta Brasil.</a></li></ul>A manifestação ocorreu no âmbito do processo aberto pelo USTR Jamieson Greer que propõe tarifas adicionais de 10% sobre as importações de açúcar e taxas de 10% para aeronaves prontas do Brasil importadas pelos EUA.</p>\n\n<p>“E o açúcar é uma matéria-prima necessária para a indústria americana, visto que a produção dos EUA não atende à demanda interna”, lembrou o governo brasileiro.</p>\n\n<p>O prazo para manifestações escritas no processo contra o Brasil termina nesta quarta-feira (30). Haverá uma audiência pública para discutir o tema no dia 14 de janeiro, nos EUA. Em seguida, o governo de Donald Trump deve decidir se acolhe a sugestão das taxas sugeridas pelo USTR.</p>\n\n<p>No documento enviado, o governo brasileiro destacou que o comércio bilateral aeroespecial entre os dois países favorece os EUA. Entre janeiro de 2022 e setembro de 2026, o Brasil importou US$ 42,7 bilhões, enquanto exportou US$ 10 bilhões.</p>\n\n<p>“Tarifas americanas mais altas poderiam perturbar as relações de fornecimento refletidas nesses números”, ponderou o governo brasileiro.</p>\n\n<p>Na tentativa de sensibilizar as autoridades do governo Trump, o Brasil destacou ainda que a empresa brasileira Embraer contribui para sustentar 12,7 mil empregos nos EUA devido as compras que realiza no mercado norte-americano. Além disso, a Embraer prevê um superávit a favor dos EUA no setor de US$ 8 bilhões até 2031 caso a tarifa de 10% não seja aplicada.  </p>\n\n<p>“A Embraer informa que mais de 2 mil das suas aeronaves comerciais operam nos EUA, transportando aproximadamente 100 milhões de passageiros por ano, ou cerca de 10% do tráfego aéreo de passageiros americano. Uma taxa de 10% aumentaria os custos para os EUA, transportadoras e seus passageiros ou atrasar a renovação da frota”, diz o documento oficial.</p>\n\n<p>Segundo o Brasil, as medidas tarifárias dos EUA adotadas até o momento contribuíram para reduzir a importância dos norte-americanos no comércio brasileiro em benefício de outros mercados.</p>\n\n<p>“A participação dos EUA nas exportações totais do Brasil caiu de 12,0% em 2024 para 10,8% em 2025 e para aproximadamente 10% no período de janeiro a novembro de 2026, enquanto as exportações brasileiras para outros mercados continuaram a crescer”, diz a manifestação do Brasil.</p>\n\nRefuta argumentos\n\n<p>O governo brasileiro ainda refutou o argumento usado pelo USTR para propor novas tarifas ao Brasil de que as negociações não teriam avançado.</p>\n\n<p>“O histórico de engajamento bilateral não corrobora nenhuma das premissas. Em meados de julho de 2026, autoridades brasileiras e americanas já haviam realizado mais de trinta reuniões desde a abertura da investigação”, diz o texto.</p>\n\n<p>O Brasil acrescentou que está preparado para analisar as propostas do governo Trump e se engajar em negociações para um acordo que evite novas tarifas e suspensa as taxas adicionais já adotadas.</p>",
+   "imagem": "dados/imagens/brasil-alerta-que-tarifa-de-10-sobre-aeronaves-prejudica-eua.jpg",
+   "autor": "Lucas Pordeus León - Repórter da Agência Brasil",
+   "data_iso": "2026-12-30T21:22:00-03:00",
+   "editoria": "Economia",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-alerta-que-tarifa-de-10-sobre-aeronaves-prejudica-eua",
+   "tags": [
+    "tarifas",
+    "aeronaves",
+    "EUA",
+    "brasil"
+   ]
+  },
+  {
+   "id": "policia-civil-e-mprj-investigam-naufragio-com-quatro-mortes-em-buzios",
+   "titulo": "Polícia Civil e MPRJ investigam naufrágio com quatro mortes em Búzios",
+   "resumo": "A Polícia Civil e o Ministério Público do Estado do Rio de Janeiro (MPRJ) informaram nesta quarta-feira (30) a abertura de investigações sobre o naufrágio de uma lancha em Armação dos Búzios, na Região dos Lagos, que deixou quatro mortos....",
+   "corpo_html": "<p><strong>A Polícia Civil e o Ministério Público do Estado do Rio de Janeiro (MPRJ) informaram nesta quarta-feira (30) a abertura de investigações sobre o naufrágio de uma lancha em Armação dos Búzios, na Região dos Lagos, que deixou quatro mortos. Serão apuradas as causas do acidente e possíveis responsabilidades criminais.</strong></p>\n\n<p><strong>Entre as vítimas estão o goleiro do Santos Futebol Clube Diógenes Vinicius da Silva; o filho dele, Miguel Vinícius da Silva Coutinho, de 11 meses; a mãe do goleiro, Vilma Maria da Silva; e a babá Katia Regina Nunes Pereira.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/corpo-de-goleiro-do-santos-e-encontrado-apos-acidente-em-buzios\" target=\"_blank\" rel=\"noopener nofollow\">Corpo de goleiro do Santos é encontrado após acidente em Búzios.</a></li></ul>Segundo a Polícia Civil, o grupo realizava um passeio marítimo, dividido em duas embarcações.<strong> Mar revolto, ventos intensos e condições da maré teriam comprometido a estabilidade de uma das lanchas, que tombou e lançou parte dos ocupantes ao mar.</strong></p>\n\n<p>A Polícia Civil também informa que o condutor da lancha foi preso em flagrante pelo crime de homicídio doloso, por não ter zelado pelos passageiros e por abandonar o local nadando, sem prestar socorro às vítimas. As testemunhas disseram que ele não forneceu orientações sobre protocolos de segurança e localização dos coletes salva-vidas.</p>\n\n<p><strong>O MPRJ também apura se houve excesso de passageiros e de peso na embarcação</strong>. A promotoria solicitou informações à 127ª Delegacia de Polícia (Búzios), à Capitania dos Portos em Cabo Frio, ao prefeito de Armação de Búzios, ao 18º Grupamento de Bombeiros Militar (GBM) e ao Hospital Rodolpho Perissé, com prazo de dois dias corridos para resposta.</p>\n\nAlta velocidade\n\n<p>A viúva do goleiro Diógenes, Maria Clara Coutinho, publicou um relato sobre o acidente nas redes sociais. Ela diz que havia 23 pessoas nas duas lanchas, entre familiares e amigos. A maior delas, com 13 pessoas, foi a que tombou no mar.</p>\n\n<p><strong>Maria Clara diz que a embarcação estava em velocidade muito alta e que havia apenas um colete salva-vidas nela.</strong></p>\n\n<blockquote>\n<p>“Não pulamos. Fomos arremessados ao mar”, diz a viúva. “A correnteza estava muito forte, e fomos nos afastando uns dos outros. A maioria de nós não sabia nadar, incluindo eu e Diógenes”.</p>\n</blockquote>\n\n<p>Ela diz ter suplicado por ajuda para o condutor da lancha, que partiu com a embarcação e não retornou. Relata ainda que algumas pessoas foram resgatadas por outras embarcações que passavam pelo local. Maria Clara diz que está tomando medidas judiciais em relação ao caso.</p>\n\nVelório\n\n<p><strong>O Santos FC decretou luto oficial de três dias e disse que prestará toda a assistência aos familiares de Diógenes. </strong>O goleiro, o filho Miguel e a mãe Vilma serão velados na próxima sexta-feira (1º), no Cemitério Memorial Necrópole Ecumênica, em Santos (SP), das 10h às 14h.</p>\n\n<p>O sepultamento ocorrerá na sequência. O clube informou que, por decisão da família, o funeral será restrito aos familiares e amigos pessoais.</p>\n\n<p>Kátia, babá de Miguel, será velada em cerimônia particular em Praia Grande, no litoral paulista, também por decisão da família dela.</p>\n\nCarreira interrompida\n\n<p>Segundo o Santos, Diógenes chegou ao clube em 2020, aos 19 anos, para atuar no sub-20. Ele foi um dos destaques da campanha do vice-campeonato da Copa São Paulo de Futebol Júnior, em 2022.</p>\n\n<p>A estreia profissional aconteceu no dia 28 de outubro de 2024. O goleiro atuou 20 vezes pelo time principal e encerrou o ano como titular, atuando nos últimos 12 jogos desta temporada.</p>\n\n<p>Além do Santos, dezenas de outros clubes se manifestaram nas redes sociais com mensagens de homenagem ao goleiro e solidariedade à família. Entre eles, Internacional, Palmeiras, Flamengo, Corinthians, São Paulo, Vasco, Botafogo, Fluminense, Cruzeiro, Grêmio, Atlético-MG, Bahia, Vitória, Athletico Paranaense, Coritiba, Chapecoense e Sport.</p>\n\n<p>Também houve manifestação do Real Madrid, da Espanha.</p>\n\n<p>A Confederação Brasileira de Futebol (CBF) publicou nota de profundo pesar pelas mortes e disse se solidarizar com os familiares e amigos do atleta, seus companheiros de equipe, integrantes da comissão técnica e toda a torcida santista.</p>\n\n<p>Houve postagens também por parte do presidente da Confederação Sul-Americana de Futebol (Conmebol), Alejandro Domínguez, e do presidente da Federação Internacional de Futebol (Fifa), Gianni Infantino. Este último falou em “perda devastadora” e que a notícia “deixou a comunidade do futebol em choque”.</p>\n\n&gt;&gt; Veja na TV Brasil",
+   "imagem": "dados/imagens/policia-civil-e-mprj-investigam-naufragio-com-quatro-mortes-em-buzios.jpg",
+   "autor": "Rafael Cardoso - Repórter da Agência Brasil",
+   "data_iso": "2026-12-30T20:49:00-03:00",
+   "editoria": "Esporte",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/policia-civil-e-mprj-investigam-naufragio-com-quatro-mortes-em-buzios",
+   "tags": [
+    "Esportes",
+    "Diógenes Silva",
+    "Goleiro",
+    "santos",
+    "Naufrágio",
+    "Búzios"
+   ]
+  },
+  {
+   "id": "pf-prepara-esquema-de-seguranca-para-posse-de-lula",
+   "titulo": "PF prepara esquema de segurança para posse de Lula",
+   "resumo": "A Polícia Federal (PF) prepara um esquema especial de segurança para a posse do presidente Luiz Inácio Lula da Silva no seu quarto mandato, que será realizada na próxima terça-feira, dia 5 de janeiro, em Brasília. De acordo com a...",
+   "corpo_html": "<p><strong>A Polícia Federal (PF) prepara um esquema especial de segurança para a posse do presidente Luiz Inácio Lula da Silva no seu quarto mandato, que será realizada na próxima terça-feira, dia 5 de janeiro, em Brasília.</strong></p>\n\n<p>De acordo com a corporação, agentes federais participarão das ações para garantir a segurança das autoridades nacionais e internacionais que confirmaram presença na cerimônia. O efetivo empregado não foi divulgado.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ebc-tera-programacao-especial-para-cobertura-da-posse-e-de-shows\" target=\"_blank\" rel=\"noopener nofollow\">EBC terá programação especial para cobertura da posse e de shows.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/planalto-afirma-que-seguranca-para-a-posse-de-lula-esta-garantida\" target=\"_blank\" rel=\"noopener nofollow\">Planalto afirma que segurança para a posse de Lula está garantida.</a></li></ul><strong>Os policiais serão responsáveis pelo acompanhamento de chefes de Estado, representantes de organismos internacionais, além de autoridades federais. </strong>As primeiras comitivas chegaram ao Brasil no dia 26 de dezembro e já estão sobre proteção.</p>\n\nCrimes pela internet\n\n<p><strong>A PF também vai combater eventuais ataques cibernéticos e contará com equipes especializadas na identificação de ameaças digitais.</strong></p>\n\n<p>O controle migratório nos aeroportos também será reforçado para garantir o deslocamento das delegações estrangeiras.</p>",
+   "imagem": "dados/imagens/pf-prepara-esquema-de-seguranca-para-posse-de-lula.jpg",
+   "autor": "Agência Brasil",
+   "data_iso": "2026-12-30T20:44:00-03:00",
+   "editoria": "Justiça",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pf-prepara-esquema-de-seguranca-para-posse-de-lula",
+   "tags": [
+    "posse presidencial",
+    "Polícia Federal"
+   ]
+  },
+  {
+   "id": "em-2027-oriente-medio-seguira-sendo-alvo-de-israel-e-eua-tentarao-impor-sua-nova-ordem-mun",
+   "titulo": "Em 2027, Oriente Médio seguirá sendo alvo de Israel e EUA tentarão impor ‘sua nova ordem mundial’",
+   "resumo": "O ano de 2026 termina sem grandes novidades no que diz respeito aos conflitos no Oriente Médio. O genocídio em Gaza segue acontecendo diante dos olhos do mundo todo e os ataques de Israel ao Líbano, com o argumento de destruir o Hezbollah,...",
+   "corpo_html": "O ano de 2026 termina sem grandes novidades no que diz respeito aos conflitos no Oriente Médio. O genocídio em Gaza segue acontecendo diante dos olhos do mundo todo e os ataques de Israel ao Líbano, com o argumento de destruir o Hezbollah, seguem fazendo vítimas civis. A última investida contra o país, no dia […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/30/em-2027-oriente-medio-seguira-sendo-alvo-de-israel-e-eua-tentarao-impor-sua-nova-ordem-mundial/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "José Bernardes",
+   "data_iso": "2026-12-30T23:28:33+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/30/em-2027-oriente-medio-seguira-sendo-alvo-de-israel-e-eua-tentarao-impor-sua-nova-ordem-mundial/",
+   "tags": [
+    "Internacional",
+    "análise de segurança internacional",
+    "análise política",
+    "assimetria de poder",
+    "ataques israelenses",
+    "china"
+   ]
+  },
+  {
+   "id": "sancionada-lei-que-cria-cota-nacional-nos-streamings",
+   "titulo": "Sancionada lei que cria cota nacional nos streamings",
+   "resumo": "O presidente Luiz Inácio Lula da Silva sancionou nesta terça-feira (29) a lei que regulamenta a oferta de serviços de vídeo sob demanda (streaming) no mercado brasileiro. De acordo com a nova legislação, aprovada neste mês pelo Senado, as...",
+   "corpo_html": "<p>O presidente Luiz Inácio Lula da Silva sancionou nesta terça-feira (29) a lei que regulamenta a oferta de serviços de vídeo sob demanda (streaming) no mercado brasileiro. <strong>De acordo com a nova legislação, <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-aprova-regulacao-do-streaming-que-vai-sancao-presidencial\" target=\"_blank\" rel=\"noopener nofollow\">aprovada neste mês pelo Senado</a>, as plataformas terão de reservar, de forma gradual, pelo menos 10% do catálogo para produções brasileiras. Além disso, deverão pagar uma contribuição anual de até 3% sobre o faturamento no país, por meio da Contribuição para o Desenvolvimento da Indústria Cinematográfica Nacional (Condecine).</strong></p>\n\n<p>A legislação abrange serviços de vídeo sob demanda, como a Netflix, Prime Video e Disney+; plataformas de compartilhamento de vídeos, como YouTube e TikTok; além de serviços de televisão pela internet que atendam usuários no Brasil, mesmo que as empresas tenham sede no exterior.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-aprova-regulacao-do-streaming-que-vai-sancao-presidencial\" target=\"_blank\" rel=\"noopener nofollow\">Senado aprova regulação do streaming, que vai à sanção presidencial.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-11/nova-plataforma-de-streaming-exibira-filmes-de-paises-do-brics\" target=\"_blank\" rel=\"noopener nofollow\">Nova plataforma de streaming exibirá filmes de países do Brics.</a></li></ul>As exceções ficam para conteúdos jornalísticos, eventos esportivos ao vivo, jogos eletrônicos, conteúdos religiosos, videoaulas educacionais e vídeos amadores e não remunerados postados por usuários comuns. O texto prevê prazo de 180 dias para que as empresas se credenciem junto à Agência Nacional do Cinema (Ancine).</p>\n\n<p>Lula vetou alguns trechos do projeto de lei aprovado pelo Congresso. Entre eles, a dispensa do cumprimento da cota para plataformas com menos de 200 mil usuários registrados no país. </p>\n\nCondecine\n\n<p>As alíquotas da Condecine serão aplicadas sobre o faturamento bruto no mercado nacional, variando em função do porte da empresa.</p>\n\n<p>No caso do streaming (VoD) e TV por internet, a alíquota será progressiva, de zero a 3%. Estão isentas empresas de pequeno porte, com faturamento abaixo do teto do Simples Nacional (R$ 4,8 milhões).</p>\n\n<p>O mesmo limite será aplicado às plataformas de compartilhamento de vídeos. Mas nesse caso, a alíquota será progressiva até 0,8%. Os recursos irão para o Fundo Setorial do Audiovisual (FSA).</p>\n\n<p>As plataformas de streaming e TV por internet podem abater até 60% do imposto devido caso invistam diretamente no licenciamento de obras brasileiras.</p>\n\nCota de tela\n\n<p>Plataformas de vídeo sob demanda precisarão ter, no mínimo, 10% do catálogo composto por obras brasileiras (sendo pelo menos metade de produtoras brasileiras independentes). Essa cota será implantada aos poucos: começa em 2% um ano após a lei entrar em vigor e sobe 1,6% ao ano até atingir os 10%.</p>\n\n<p><em>*com informações da Agência Senado</em></p>",
+   "imagem": "dados/imagens/sancionada-lei-que-cria-cota-nacional-nos-streamings.jpg",
+   "autor": "Agência Brasil*",
+   "data_iso": "2026-12-30T20:19:00-03:00",
+   "editoria": "Cultura",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/sancionada-lei-que-cria-cota-nacional-nos-streamings",
+   "tags": [
+    "cota de tela",
+    "serviço de streaming"
+   ]
+  },
+  {
+   "id": "lula-anuncia-mais-21-nomes-para-compor-ministerio-veja-lista-completa",
+   "titulo": "Lula anuncia mais 21 nomes para compor ministério; veja lista completa",
+   "resumo": "O presidente Luiz Inácio Lula da Silva anunciou nesta quarta-feira (30) mais 21 nomes para o gabinete ministerial de seu quarto mandato, que tem início no próximo dia 5 de janeiro. Com o anúncio, ficam confirmados 41 ministérios. Entre os...",
+   "corpo_html": "<p><strong>O presidente Luiz Inácio Lula da Silva anunciou nesta quarta-feira (30) mais 21 nomes para o gabinete ministerial de seu quarto mandato, que tem início no próximo dia 5 de janeiro. Com o anúncio, ficam confirmados 41 ministérios.</strong></p>\n\n<p>Entre os anunciados estão o advogado Marco Aurélio de Carvalho para a pasta da Justiça e o governador reeleito do Piauí, o petista Rafael Fonteles, como ministro da Educação.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-kassab-em-cidades-e-fatima-bezerra-na-pasta-de-mulheres\" target=\"_blank\" rel=\"noopener nofollow\">Lula anuncia Kassab em Cidades, e Fátima Bezerra na pasta de Mulheres.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-rui-costa-no-ministerio-de-minas-e-energia\" target=\"_blank\" rel=\"noopener nofollow\">Lula anuncia Rui Costa no Ministério de Minas e Energia.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros\" target=\"_blank\" rel=\"noopener nofollow\">Lula anuncia Audo Faleiro no MRE e permanência de mais três ministros.</a></li></ul>Candidato derrotado ao governo de Pernambuco, o ex-prefeito do Recife João Campos (PSB) será o novo ministro da Ciência e Tecnologia.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil </strong>no WhatsApp</a></p>\n\n<p>Contrariando uma campanha pública pela manutenção de Marina Silva no governo, Lula decidiu nomear o ex-deputado Jorge Viana para o Meio Ambiente. Com histórico de atuação na área, o deputado eleito Marcelo Freixo (PT) foi anunciado para a pasta dos Direitos Humanos.</p>\n\n<p>Bruno Moretti vai continuar no Planejamento. Já o deputado eleito pela Paraíba Aguinaldo Ribeiro (PP) vai ficar responsável pela pasta da Indústria e Comércio. Derrotado na corrida ao Senado pelo Rio Grande do Sul, o deputado Paulo Pimenta (PT) fica a cargo da Previdência Social.</p>\n\n<p>O atual comandante do Exército, o general Tomás Paiva ficará à frente do Gabinete de Segurança Institucional (GSI). Atual presidente do porto de Santos, o advogado Anderson Pomini, indicado pelo Republicanos, será o novo ministro de Portos e Aeroportos.</p>\n\n<p>O deputado Claudio Cajado (PP) será ministro dos Esportes, enquanto o deputado Domingos Neto (PSD) foi anunciado para a pasta da Agricultura. A Integração e Desenvolvimento Regional será chefiada pelo deputado Pedro Lucas Fernandes (União).</p>\n\n<p>Na pasta dedicada aos Povos Indígenas, o presidente indicou Joênia Wapichana, que hoje preside a Fundação Nacional dos Povos Indígenas (Funai). O deputado Murilo Galdino (Republicanos) fica responsável pela Pesca e Moses Rodrigues (União) vai para os Turismo.</p>\n\n<p>O senador Renan Filho (MDB) será ministro dos Transportes pela segunda vez, enquanto o deputado eleito Jáder Filho (MDB) vai chefiar as Comunicações. No Desenvolvimento Agrário será mantida Fernanda Machiavelli, e no Empreendedorismo fica Luciana Santos (PCdoB).</p>\n\nDemais nomes\n\n<p><strong>Em oportunidades anteriores, Lula já havia confirmado 20 indicações para o primeiro escalão de seu quarto mandato como presidente, que começa em 5 de janeiro.</strong></p>\n\n<p>A lista inclui lideranças petistas, como o senador Camilo Santana (PT-CE), que assumirá a Casa Civil; a deputada federal Gleisi Hoffmann (PT-PR), que será titular do Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome; e o deputado federal Reginaldo Lopes (PT-MG), indicado para a Secretaria de Comunicação Social da Presidência da República (Secom).</p>\n\n<p>A também deputada federal Benedita da Silva (PT-RJ), em fim de mandato na Câmara, será ministra dos Direitos e Proteção à Pessoa Idosa, nova pasta a ser criada pelo presidente Lula. Outra novidade é a deputada federal Jack Rocha (PT-ES), no Ministério da Igualdade Racial.</p>\n\n<p>O presidente Lula também oficializou Miriam Belchior na futura Secretaria de Projetos Estratégicos para o Desenvolvimento e Soberania da Presidência da República. Atualmente, Miriam ocupa a chefia da Casa Civil.</p>\n\n<p>Ministros que já ocupam seus cargos também tiveram a continuidade oficializada, como Guilherme Boulos (PT-SP), na Secretaria-Geral da Presidência da República; Jorge Messias, na Advocacia-Geral da União (AGU); e Vinicius Carvalho, na Controladoria-Geral da União (CGU).</p>\n\n<p>O <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-rui-costa-no-ministerio-de-minas-e-energia\" target=\"_blank\" rel=\"noopener nofollow\">senador eleito Rui Costa</a>, ex-ministro da Casa Civil, também foi anunciado como o próximo ministro de Minas e Energia (MME), sucedendo Alexandre Silveira.</p>\n\n<p>Em 20 de dezembro, o presidente havia confirmado que os atuais ministros Esther Dweck (Gestão e Inovação em Serviços Públicos), Luiz Marinho (Trabalho e Emprego) e Margareth Menezes (Cultura) <a href=\"https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fagenciabrasil.ebc.com.br%2Fpolitica%2Fnoticia%2F2026-12%2Flula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros&amp;amp;data=05%7C02%7Cflash%40ebc.com.br%7C12817e976a104b53ea1008df66c62ce8%7Ce075469d06dd42f0a2a97f7bafaf3370%7C0%7C0%7C639342673472415997%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;amp;sdata=HdAwUG8MKik68R%2F%2BwAGN00mLKJ0wHa5o9GexZfWIPrs%3D&amp;amp;reserved=0\" target=\"_blank\" rel=\"noopener nofollow\">permanecerão nos cargos que ocupam.</a></p>\n\n<p>Já para o Ministério das Relações Exteriores, L<a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros\" target=\"_blank\" rel=\"noopener nofollow\">ula indicou o embaixador Audo Araújo Faleiro</a>, que substituirá o também embaixador Mauro Vieira.</p>\n\n<p>Na semana anterior, Lula havia confirmado a permanência no cargo do atual <a href=\"https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsaude%2Fnoticia%2F2026-12%2Flula-anuncia-que-padilha-permanecera-frente-do-ministerio-da-saude&amp;amp;data=05%7C02%7Cflash%40ebc.com.br%7C12817e976a104b53ea1008df66c62ce8%7Ce075469d06dd42f0a2a97f7bafaf3370%7C0%7C0%7C639342673472431409%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;amp;sdata=XLMwK1J%2FxbVVkZ4SBv2bWGF627Oi%2Blm8fo44PqERIBY%3D&amp;amp;reserved=0\" target=\"_blank\" rel=\"noopener nofollow\">ministro da Saúde, Alexandre Padilha,</a> e anunciado o banqueiro <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/trabuco-aceita-convite-de-lula-para-comandar-fazenda-diz-planalto\" target=\"_blank\" rel=\"noopener nofollow\">Luiz Carlos Trabuco para comandar o Ministério da Fazenda</a>.</p>\n\n<p>Além disso, o presidente já tinha anunciado o convite ao atual ministro do Desenvolvimento, Indústria, Comércio e Serviços (MDIC),<a href=\"https://nam02.safelinks.protection.outlook.com/?url=http%3A%2F%2Fagenciabrasil.ebc.com.br%2Fpolitica%2Fnoticia%2F2026-12%2Fgoverno-anuncia-marcio-fernando-elias-rosa-para-ministro-da-defesa&amp;amp;data=05%7C02%7Cflash%40ebc.com.br%7C12817e976a104b53ea1008df66c62ce8%7Ce075469d06dd42f0a2a97f7bafaf3370%7C0%7C0%7C639342673472447343%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;amp;sdata=UdC447pC8ixTJ2U95TqynP8wDOcuOb8pNvN7WAeqEOM%3D&amp;amp;reserved=0\" target=\"_blank\" rel=\"noopener nofollow\"> Márcio Elias Rosa, para assumir o Ministério da Defesa</a>, e ao vice-presidente <a href=\"https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fagenciabrasil.ebc.com.br%2Fpolitica%2Fnoticia%2F2026-12%2Ffuturo-ministro-da-seguranca-alckmin-garante-firmeza-contra-o-crime&amp;amp;data=05%7C02%7Cflash%40ebc.com.br%7C12817e976a104b53ea1008df66c62ce8%7Ce075469d06dd42f0a2a97f7bafaf3370%7C0%7C0%7C639342673472464812%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;amp;sdata=hS2aD%2Ft1QXZV9Kahnu6HpPxsV9IeAn5jivE0uU97PxE%3D&amp;amp;reserved=0\" target=\"_blank\" rel=\"noopener nofollow\">Geraldo Alckmin para comandar o novo Ministério da Segurança Pública</a>.</p>\n\nConfira a lista completa dos ministros:\n\n<p>Casa Civil da Presidência da República<br>\nCamilo Santana</p>\n\n<p>Secretaria de Projetos Estratégicos para o Desenvolvimento e Soberania da Presidência da República<br>\nMiriam Belchior</p>\n\n<p>Secretaria de Comunicação Social da Presidência da República<br>\nReginaldo Lopes</p>\n\n<p>Secretaria Geral da Presidência da República<br>\nGuilherme Boulos</p>\n\n<p>Secretaria de Relações Institucionais da Presidência da República<br>\nIsnaldo Bulhões</p>\n\n<p>Advocacia Geral da União<br>\nJorge Messias</p>\n\n<p>Controladoria Geral da União<br>\nVinicius Carvalho</p>\n\n<p>Gabinete de Segurança Institucional<br>\nGeneral Tomás Miguel Miné Ribeiro Paiva</p>\n\n<p>Ministério da Agricultura e Pecuária<br>\nDomingos Neto</p>\n\n<p>Ministério das Cidades<br>\nGilberto Kassab</p>\n\n<p>Ministério da Ciência, Tecnologia e Inovação<br>\nJoão Campos</p>\n\n<p>Ministério das Comunicações<br>\nJáder Filho</p>\n\n<p>Ministério da Cultura<br>\nMargareth Menezes</p>\n\n<p>Ministério da Defesa<br>\nMárcio Elias Rosa</p>\n\n<p>Ministério do Desenvolvimento Agrário e Agricultura Familiar<br>\nFernanda Machiavelli</p>\n\n<p>Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome<br>\nGleisi Hoffmann</p>\n\n<p>Ministério do Desenvolvimento, Indústria, Comércio e Serviços<br>\nAguinaldo Ribeiro</p>\n\n<p>Ministério dos Direitos Humanos e Cidadania<br>\nMarcelo Freixo</p>\n\n<p>Ministério dos Direitos e Proteção à Pessoa Idosa<br>\nBenedita da Silva</p>\n\n<p>Ministério da Educação<br>\nRafael Fonteles</p>\n\n<p>Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte<br>\nLuciana Santos</p>\n\n<p>Ministério do Esporte<br>\nCláudio Cajado</p>\n\n<p>Ministério da Fazenda<br>\nLuiz Carlos Trabuco</p>\n\n<p>Ministério da Gestão e Inovação em Serviços Públicos<br>\nEsther Dweck</p>\n\n<p>Ministério da Igualdade Racial<br>\nJack Rocha</p>\n\n<p>Ministério da Integração e Desenvolvimento Regional<br>\nPedro Lucas Fernandes</p>\n\n<p>Ministério da Justiça<br>\nMarco Aurélio de Carvalho</p>\n\n<p>Ministério do Meio Ambiente e Mudança do Clima<br>\nJorge Viana</p>\n\n<p>Ministério de Minas e Energia<br>\nRui Costa</p>\n\n<p>Ministério das Mulheres<br>\nFátima Bezerra</p>\n\n<p>Ministério da Pesca e Aquicultura<br>\nMurilo Galdino</p>\n\n<p>Ministério do Planejamento e Orçamento<br>\nBruno Moretti</p>\n\n<p>Ministério de Portos e Aeroportos<br>\nAnderson Pomini</p>\n\n<p>Ministério dos Povos Indígenas<br>\nJoênia Wapichana</p>\n\n<p>Ministério da Previdência Social<br>\nPaulo Pimenta</p>\n\n<p>Ministério das Relações Exteriores<br>\nAudo Faleiro</p>\n\n<p>Ministério da Saúde<br>\nAlexandre Padilha</p>\n\n<p>Ministério da Segurança Pública<br>\nGeraldo Alckmin</p>\n\n<p>Ministério do Trabalho e Emprego<br>\nLuiz Marinho</p>\n\n<p>Ministérios dos Transportes<br>\nRenan Filho</p>\n\n<p>Ministério do Turismo<br>\nMoses Rodrigues </p>",
+   "imagem": "dados/imagens/lula-anuncia-mais-21-nomes-para-compor-ministerio-veja-lista-completa.jpg",
+   "autor": "Felipe Pontes - Repórter da Agência Brasil",
+   "data_iso": "2026-12-30T19:51:00-03:00",
+   "editoria": "Política",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-mais-21-nomes-para-compor-ministerio-veja-lista-completa",
+   "tags": [
+    "ministros",
+    "novos ministros",
+    "Lula"
+   ]
+  },
+  {
+   "id": "nova-mp-nao-vale-para-mega-da-virada-e-premio-continua-em-r-1-bilhao",
+   "titulo": "Nova MP não vale para Mega da Virada e prêmio continua em R$ 1 bilhão",
+   "resumo": "A Advocacia-Geral da União (AGU) e a Caixa esclareceram nesta quarta-feira (30) que a Medida Provisória (MP) 1.407 de 2026 não vai impactar no valor do prêmio da Mega da Virada, estimado em R$ 1 bilhão. Segundo a AGU, o prêmio será...",
+   "corpo_html": "<p><strong>A Advocacia-Geral da União (AGU) e a Caixa esclareceram nesta quarta-feira (30) que a Medida Provisória (MP) 1.407 de 2026 não vai impactar no valor do prêmio da Mega da Virada, estimado em R$ 1 bilhão.</strong></p>\n\n<p>Segundo a AGU, o prêmio será calculado conforme as regras vigentes em 3 de novembro de 2026, quando o concurso bilionário foi lançado. A edição da MP ocorreu no dia 10 de dezembro de 2026.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/caixa-passa-pagar-premios-de-loterias-pix-em-apostas-digitais\" target=\"_blank\" rel=\"noopener nofollow\">Caixa passa a pagar prêmios de loterias via Pix em apostas digitais.</a></li></ul>Conforme as novas regras estabelecidas pela MP, entidades que gerem o esporte olímpico brasileiro terão aumento nos repasses oriundos dos valores arrecadados com as apostas. Com isso, os valores dos próximos sorteios poderão diminuir.</p>\n\n<blockquote>\n<p>\"Dessa forma, todos os apostadores da Mega da Virada 2026 concorrem ao prêmio sob as condições originalmente estabelecidas, independentemente da data em que realizaram suas apostas. A medida resguarda a segurança jurídica e o princípio constitucional da proteção ao ato jurídico perfeito\", afirmou a AGU.</p>\n</blockquote>\n\nApostas\n\n<p><strong>As apostas para a Mega da Virada 2026 podem ser feitas até as 22h do dia 31 de dezembro nas lotéricas de todo o país</strong>, pelo internet banking, app Loterias Caixa ou portal Loterias Caixa.</p>\n\n<p>Os bolões Caixa poderão ser adquiridos, digitalmente, até as 9h da data do sorteio, pelo site loteriaisonline.caixa.gov.br. A aposta simples custa R$ 6.</p>\n\n<p><strong>O sorteio ocorrerá às 11h do dia 1º de janeiro de 2027, no Espaço da Sorte, em São Paulo (SP).</strong></p>",
+   "imagem": "dados/imagens/nova-mp-nao-vale-para-mega-da-virada-e-premio-continua-em-r-1-bilhao.jpg",
+   "autor": "Agência Brasil",
+   "data_iso": "2026-12-30T19:51:00-03:00",
+   "editoria": "Economia",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/nova-mp-nao-vale-para-mega-da-virada-e-premio-continua-em-r-1-bilhao",
+   "tags": [
+    "mega da virada",
+    "Caixa",
+    "AGU"
+   ]
+  },
+  {
+   "id": "composicao-do-ministerio-de-lula-4-indica-escolha-por-conciliacao-afirma-cientista-politic",
+   "titulo": "Composição do ministério de Lula 4 indica escolha por conciliação, afirma cientista político",
+   "resumo": "O presidente da República, Luiz Inácio Lula da Silva (PT), já escolheu todos os nomes para compor os ministérios do quarto mandato. O anúncio foi feito nesta quarta-feira (30). Partidos como PP, PSD, MDB, Republicanos e também o União...",
+   "corpo_html": "O presidente da República, Luiz Inácio Lula da Silva (PT), já escolheu todos os nomes para compor os ministérios do quarto mandato. O anúncio foi feito nesta quarta-feira (30). Partidos como PP, PSD, MDB, Republicanos e também o União Brasil já tem espaço garantido no novo governo em troca de apoio às pautas do Executivo […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/30/composicao-do-ministerio-de-lula-4-indica-escolha-por-conciliacao-afirma-cientista-politico/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "José Bernardes",
+   "data_iso": "2026-12-30T22:49:12+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/30/composicao-do-ministerio-de-lula-4-indica-escolha-por-conciliacao-afirma-cientista-politico/",
+   "tags": [
+    "alianças parlamentares",
+    "análise política",
+    "coalizão política",
+    "composição governamental",
+    "conciliação política",
+    "conexão bdf"
+   ]
+  },
+  {
+   "id": "ministerio-da-cultura-destina-r-9-mi-16-organizacoes-sociais",
+   "titulo": "Ministério da Cultura destina R$ 9 mi a 16 organizações sociais",
+   "resumo": "O Ministério da Cultura (MinC) assinou termos de compromisso cultural com 16 organizações da sociedade civil selecionadas no 2º Edital de Seleção para Fomento à Rede de Pontões de Cultura Viva. As parcerias somam R$ 9,08 milhões em...",
+   "corpo_html": "<p><strong>O Ministério da Cultura (MinC) assinou termos de compromisso cultural com 16 organizações da sociedade civil selecionadas no 2º Edital de Seleção para Fomento à Rede de Pontões de Cultura Viva. As parcerias somam R$ 9,08 milhões em investimentos e preveem ações de formação, intercâmbio de conhecimentos, comunicação e mobilização cultural em todo o país.</strong></p>\n\n<p>Os recursos estão distribuídos em dois eixos. O primeiro, regional e territorial, contempla seis organizações, com investimento de R$ 3,08 milhões. Há uma entidade selecionada para cada região brasileira e outra para o território da Bacia do Rio Doce.</p>\n\n<p>O segundo eixo - nacional, temático e identitário - reúne dez organizações e concentra R$ 6 milhões. As iniciativas contempladas abrangem culturas tradicionais e populares, povos indígenas, culturas urbanas e periféricas, territórios rurais e cultura alimentar, cultura da infância, linguagens artísticas, livro e leitura, cultura e saúde, além de duas organizações ligadas aos povos e comunidades tradicionais de matriz africana.</p>\n\n<p>O edital de fomento é conduzido pela Secretaria de Cidadania e Diversidade Cultural do MinC. Segundo o ministério, a suplementação de recursos da Fundação Nacional de Artes (Funarte), da Secretaria de Formação Artística e Cultural, Livro e Leitura e do Ministério da Saúde permitiu ampliar de 13 para 16 o número de organizações contempladas.</p>\n\nArticulação comunitária\n\n<p>Os projetos terão duração inicial de 12 meses, com possibilidade de prorrogação por igual período. Entre as ações previstas estão a formação e participação de pelo menos 174 agentes Jovens Cultura Viva e a criação de comitês gestores com representantes de, no mínimo, 130 Pontos e Pontões de Cultura certificados no cadastro nacional.</p>\n\n<p>Seis das 16 organizações contempladas ingressaram por meio de vagas reservadas: quatro destinadas a pessoas negras, pretas e pardas, e duas a pessoas indígenas. Segundo o Ministério da Cultura, não houve proponentes para preencher as vagas destinadas a pessoas com deficiência.</p>\n\n<p>O edital tem vigência até 24 de novembro de 2028, com possibilidade de prorrogação por mais dois anos. Nesse período, outras organizações classificadas poderão ser convocadas, desde que haja disponibilidade orçamentária e financeira.</p>",
+   "imagem": "dados/imagens/ministerio-da-cultura-destina-r-9-mi-16-organizacoes-sociais.jpg",
+   "autor": "Agência Brasil",
+   "data_iso": "2026-12-30T19:25:00-03:00",
+   "editoria": "Cultura",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ministerio-da-cultura-destina-r-9-mi-16-organizacoes-sociais",
+   "tags": [
+    "Pontões de Cultura Viva",
+    "Ministério da Cultura"
+   ]
+  },
+  {
+   "id": "apos-ataque-cuba-trump-reune-apoio-de-aliados-latino-americanos",
+   "titulo": "Após ataque à Cuba, Trump reúne apoio de aliados latino-americanos",
+   "resumo": "Após a agressão militar contra Cuba, o presidente Donald Trump reuniu apoio de países latino-americanos do chamado “Escudo das Américas” em encontro na Flórida, nos Estados Unidos (EUA). A reunião resultou em uma declaração, publicada...",
+   "corpo_html": "<p><strong>Após a agressão militar contra Cuba, o presidente Donald Trump reuniu apoio de países latino-americanos do chamado “Escudo das Américas” em encontro na Flórida, nos Estados Unidos (EUA).</strong></p>\n\n<p>A reunião resultou em uma declaração, publicada nesta quarta-feira (30) pela Casa Branca, em que os países latino-americanos “reconhecem” as preocupações de segurança do governo norte-americano em relação a Cuba.</p>\n\n<blockquote>\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/mais-de-100-especialistas-dos-eua-chamam-ataque-cuba-de-ilegal\" target=\"_blank\" rel=\"noopener nofollow\">Mais de 100 especialistas dos EUA chamam ataque à Cuba de ilegal.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-telefona-para-presidente-de-cuba-e-presta-solidariedade\" target=\"_blank\" rel=\"noopener nofollow\">Lula telefona para presidente de Cuba e presta solidariedade .</a></li></ul>“Nós, Chefes de Estado e de Governo dos países participantes do Escudo das Américas, reconhecemos as preocupações de segurança expressas pelos EUA em relação ao alegado desenvolvimento de capacidades de drones e mísseis em Cuba”, <a href=\"https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba/#_ftnref1\" target=\"_blank\" rel=\"noopener nofollow\">diz o documento</a>.</p>\n</blockquote>\n\n<p><strong>Além do presidente dos EUA, a declaração foi assinada pelos presidentes da Argentina, Bolívia, Colômbia, Costa Rica, República Dominicana, Equador, El Salvador, Guiana, Honduras, Panamá, Paraguai, Peru e Trinidad e Tobago.</strong> Segundo o governo Trump, o Chile não assinou devido a “restrições de tempo”.</p>\n\n<p>Os governos ainda reafirmaram o compromisso de “enfrentar as ameaças à paz e à segurança no Hemisfério Ocidental, com a devida consideração pela estabilidade regional”.</p>\n\n<p><strong>Por fim, a declaração diz se solidarizar com o povo cubano “em suas aspirações por liberdade” </strong>e apela para que o governo de Havana “se abstenha de intensificar a violência contra seu próprio povo ou contra qualquer nação membro ou cidadãos do Escudo das Américas”.</p>\n\n<p>A posição desses países é diferente da de países como Brasil, México, Canadá, Reino Unido, França e China, entre outros, que condenaram a agressão de Trump contra Cuba como uma violação do direito internacional. O governo de Havana, por sua vez, nega que seja uma ameaça aos EUA.</p>\n\n<p>Durante a reunião realizada nesta terça-feira (29) na residência de Donald Trump, em Mar-e-Lago, o presidente dos EUA afirmou que, entre os objetivos do Escudo das Américas, está o de “expulsar o comunismo do nosso hemisfério, esmagar ameaças comuns e garantir que adversários estrangeiros nunca tenham um ponto de apoio na nossa parte do mundo”.</p>\n\n<p>Liderado por Trump, o Escudo das Américas foi criado em março deste ano com a justificativa de combater os cartéis de drogas na América Latina e afastar “influências estrangeiras” da região. </p>\n\n<p><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-09/escudo-das-americas-usa-carteis-para-barrar-china-dizem-especialistas\" target=\"_blank\" rel=\"noopener nofollow\">Especialistas consultados pela <strong>Agência Brasil </strong></a>avaliam que a coalizão usa o combate aos cartéis como pretexto para interferir nos países da América Latina e barrar a influência econômica da China no continente. </p>\n\n<p>Durante a reunião de ontem, Trump afirmou que os EUA estão investidos nos países do bloco, mas alertou que, “contudo, precisamos reduzir a influência externa em portos, redes de energia, instalações espaciais, cabos submarinos e outras infraestruturas críticas”.</p>\n\nQuintal dos EUA\n\n<p>Presente na reunião de ontem na Flórida, o presidente da Argentina, Javier Milei, destacou que apoia “todas as iniciativas” que Trump realizar em relação a Cuba uma vez que o país caribenho seria, na visão de Milei, “um fator de desestabilização, de terror e de horror na região”.</p>\n\n<p>O chefe de gabinete da Casa Branca, Stephen Miller, ao agradecer a presença dos chefes de Estado do Escudo das Américas, chamou a América Latina e o Caribe de “quintal” dos EUA.</p>\n\n<p>“Esta é a nossa vizinhança, o nosso quintal, a nossa região; é onde vivemos. Apenas o Presidente Trump teve a visão e a sabedoria para compreender que a nossa segurança econômica e a nossa segurança física começam em casa”, afirmou.</p>\n\nEntenda\n\n<p>As hostilidades contra Cuba por parte de Washington cresceram no segundo mandato de Trump, que impôs um embargo a venda de petróleo a ilha que tem <a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-02/cubanos-relatam-cotidiano-em-havana-pior-momento-que-ja-vivemos\" target=\"_blank\" rel=\"noopener nofollow\">agravado a situação humanitária</a> dos 9 milhões de habitantes do país.   </p>\n\n<p>As medidas da Casa Branca têm aumentado os apagões na ilha e levado a elevação dos preços de produtos básicos, a redução do transporte público e uma menor oferta da cesta básica alimentar subsidiada pelo Estado.</p>\n\n<p>Cuba é alvo de um bloqueio econômico e financeiro dos EUA há quase sete décadas que tem como objetivo forçar a queda do governo e do sistema político e econômico da ilha, tido como um desafio a hegemonia política dos EUA na América Latina.</p>",
+   "imagem": "dados/imagens/apos-ataque-cuba-trump-reune-apoio-de-aliados-latino-americanos.jpg",
+   "autor": "Lucas Pordeus León - Repórter da Agência Brasil",
+   "data_iso": "2026-12-30T19:17:00-03:00",
+   "editoria": "Internacional",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/apos-ataque-cuba-trump-reune-apoio-de-aliados-latino-americanos",
+   "tags": [
+    "Cuba",
+    "Estados Unidos",
+    "Donald Trump"
+   ]
+  },
+  {
+   "id": "lula-fecha-equipe-ministerial-para-novo-governo-confira-todos-os-nomes",
+   "titulo": "Lula fecha equipe ministerial para novo governo; confira todos os nomes",
+   "resumo": "O presidente da República, Luiz Inácio Lula da Silva (PT) finalizou as negociações e fechou os nomes de todos os ministros e ministras que vão compor o primeiro escalão do quarto mandato à frente do governo federal. A nova equipe foi...",
+   "corpo_html": "O presidente da República, Luiz Inácio Lula da Silva (PT) finalizou as negociações e fechou os nomes de todos os ministros e ministras que vão compor o primeiro escalão do quarto mandato à frente do governo federal. A nova equipe foi anunciada nesta quarta-feira (30). Segundo Lula, a definição aconteceu após semanas intensas de conversas […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/30/lula-fecha-equipe-ministerial-para-novo-governo-confira-todos-os-nomes/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-30T22:09:00+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/30/lula-fecha-equipe-ministerial-para-novo-governo-confira-todos-os-nomes/",
+   "tags": [
+    "Aguinhaldo Ribeiro",
+    "alexandre padilha",
+    "Anderson Pomini",
+    "Audo Faleiro",
+    "benedita da silva",
+    "brasil"
+   ]
+  },
+  {
+   "id": "putin-critica-acoes-dos-eua-contra-cuba-em-ligacao-com-trump",
+   "titulo": "Putin critica ações dos EUA contra Cuba em ligação com Trump",
+   "resumo": "O presidente dos Estados Unidos, Donald Trump, conversou por telefone nesta quarta-feira (30) com o presidente russo, Vladimir Putin. A situação de Cuba esteve entre os assuntos discutidos, em meio ao agravamento das tensões entre Havana e...",
+   "corpo_html": "O presidente dos Estados Unidos, Donald Trump, conversou por telefone nesta quarta-feira (30) com o presidente russo, Vladimir Putin. A situação de Cuba esteve entre os assuntos discutidos, em meio ao agravamento das tensões entre Havana e Washington e às denúncias de uma ofensiva estadunidense contra a ilha. Segundo Yuri Ushakov, assessor de política externa […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/30/putin-critica-acoes-dos-eua-contra-cuba-em-ligacao-com-trump/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Raissa Neves",
+   "data_iso": "2026-12-30T21:41:54+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/30/putin-critica-acoes-dos-eua-contra-cuba-em-ligacao-com-trump/",
+   "tags": [
+    "Internacional",
+    "Abu Dhabi",
+    "ataques russos",
+    "cessar-fogo",
+    "conflito ucraniano",
+    "Conselho de Segurança da ONU"
+   ]
+  },
+  {
+   "id": "diaz-canel-volta-a-condenar-ataque-dos-eua-e-afirma-que-cuba-nao-se-ajoelhara",
+   "titulo": "Díaz-Canel volta a condenar ataque dos EUA e afirma que Cuba ‘não se ajoelhará’",
+   "resumo": "Na rádio cubana, líder da ilha responde às ameaças de Washington e convoca solidariedade internacional Fonte",
+   "corpo_html": "Na rádio cubana, líder da ilha responde às ameaças de Washington e convoca solidariedade internacional\n<p><a href=\"https://www.brasildefato.com.br/2026/12/30/diaz-canel-volta-a-condenar-ataque-dos-eua-e-afirma-que-cuba-nao-se-ajoelhara/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Leonardo Fernandes",
+   "data_iso": "2026-12-30T21:40:41+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/30/diaz-canel-volta-a-condenar-ataque-dos-eua-e-afirma-que-cuba-nao-se-ajoelhara/",
+   "tags": [
+    "Internacional",
+    "2026 em Cuba",
+    "2027 em Cuba",
+    "Agressão dos Estados Unidos a Cuba",
+    "apoio internacional a Cuba",
+    "ataque dos estados unidos"
+   ]
+  },
+  {
+   "id": "mais-de-100-especialistas-dos-eua-chamam-ataque-cuba-de-ilegal",
+   "titulo": "Mais de 100 especialistas dos EUA chamam ataque à Cuba de ilegal",
+   "resumo": "Mais de 100 especialistas em direito internacional sediados nos Estados Unidos (EUA) classificaram a agressão militar do governo Donald Trump contra Cuba como “ilegal” e uma violação da Carta das Nações Unidas (ONU). “O recurso da força...",
+   "corpo_html": "<p><strong>Mais de 100 especialistas em direito internacional sediados nos Estados Unidos (EUA) classificaram a agressão militar do governo Donald Trump contra Cuba como “ilegal” e uma violação da Carta das Nações Unidas (ONU).</strong></p>\n\n<p>“O recurso da força pelos EUA contra Cuba é claramente ilegal. Após os ataques ilegais contra a Venezuela e o Irã, esta é a terceira agressão dos EUA neste ano”, escreveram os estudiosos de universidades norte-americanas como as de Stanford, Boston, Oxford, Yale, Columbia, entre outras.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-telefona-para-presidente-de-cuba-e-presta-solidariedade\" target=\"_blank\" rel=\"noopener nofollow\">Lula telefona para presidente de Cuba e presta solidariedade .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-condena-ataques-dos-eua-cuba-flagrante-violacao\" target=\"_blank\" rel=\"noopener nofollow\">Brasil condena ataques dos EUA a Cuba: “flagrante violação”.</a></li></ul>Compõem ainda a lista de assinaturas do documento líderes de associações de direito internacional, de organizações não governamentais e escritórios jurídicos; além de ex-consultores do governo e ex-advogados militares.</p>\n\n<blockquote>\n<p>“[A Carta da ONU] proíbe o recurso à força entre Estados. Um Estado só pode recorrer à força contra outro Estado com a autorização do Conselho de Segurança da ONU, ou em defesa própria ou de outro Estado contra um ataque armado em curso ou iminente”, destaca <a href=\"https://www.justsecurity.org/180712/100-internatonal-law-experts-cuba/\" target=\"_blank\" rel=\"noopener nofollow\">a carta aberta</a>.</p>\n</blockquote>\n\n<p><strong>Os profissionais do direito internacional afirmam que Cuba não está envolvida em nenhum ataque contra os EUA ou qualquer outro país</strong>. “Não há indicação de que tal ataque armado fosse iminente”, dizem.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil </strong>no WhatsApp</a></p>\n\n<p>Os especialistas rejeitaram as manifestações das lideranças do governo dos EUA de que Cuba estaria produzindo um programa ofensivo de drones e mísseis que “poderia ameaçar diretamente os EUA”.</p>\n\n<blockquote>\n<p>“Nenhuma dessas declarações fornece uma base legal para um ataque militar contra Cuba, pois nenhuma delas afirma ou sequer insinua um ataque armado em curso ou iminente”, diz o documento.</p>\n</blockquote>\n\n<p>O fato de um Estado possuir ou desenvolver armas que “poderiam” ser usadas contra outro país não justificaria o ataque dos EUA contra Cuba, ainda segundo a Carta Aberta.</p>\n\n<p>“Se esse fosse o padrão, os países do mundo todo poderiam atacar uns aos outros à vontade”, explicaram.</p>\n\n<p><strong>Os especialistas concluem o texto apelando para que o Congresso dos EUA e a “todos que detêm influência” para pressionem, “com a máxima urgência”, para impedir que os EUA realizem novos ataques.</strong></p>\n\nEntenda \n\n<p>O <a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-condena-ataques-dos-eua-cuba-flagrante-violacao\" target=\"_blank\" rel=\"noopener nofollow\">ataque militar dos EUA contra Cuba</a> na última segunda-feira (28) foi condenado por diversos países, incluindo aliados ocidentais como França e Reino Unido. O Brasil, México e Canadá também denunciaram a ação como ilegal. Por outro lado, Colômbia e Argentina estão entre os países que apoiaram a agressão. </p>\n\n<p>As hostilidades contra Cuba por parte de Washington cresceram no segundo mandato de Trump, que impôs um embargo a venda de petróleo a ilha que tem <a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-02/cubanos-relatam-cotidiano-em-havana-pior-momento-que-ja-vivemos\" target=\"_blank\" rel=\"noopener nofollow\">agravado a situação humanitária</a> dos 9 milhões de habitantes do país.  </p>\n\n<p>As medidas da Casa Branca têm aumentado os apagões na ilha e levado a elevação dos preços de produtos básicos, a redução do transporte público e uma menor oferta da cesta básica alimentar subsidiada pelo Estado. </p>\n\n<p>Cuba é alvo de um bloqueio econômico e financeiro dos EUA há quase sete décadas que tem como objetivo forçar a queda do governo e do sistema político e econômico da ilha, tido como um desafio à hegemonia política dos EUA na América Latina. </p>",
+   "imagem": "dados/imagens/mais-de-100-especialistas-dos-eua-chamam-ataque-cuba-de-ilegal.jpg",
+   "autor": "Lucas Pordeus León - Repórter da Agência Brasil",
+   "data_iso": "2026-12-30T18:38:00-03:00",
+   "editoria": "Internacional",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/mais-de-100-especialistas-dos-eua-chamam-ataque-cuba-de-ilegal",
+   "tags": [
+    "Cuba",
+    "Estados Unidos"
+   ]
+  },
+  {
+   "id": "prf-inicia-operacao-reveillon-20262027-nesta-quinta-feira",
+   "titulo": "PRF inicia Operação Réveillon 2026/2027 nesta quinta-feira",
+   "resumo": "A Polícia Rodoviária Federal (PRF) começa às 0h desta quinta-feira (31) a Operação Ano Novo 2026 nas rodovias federais. A fiscalização irá até as 23h59 do próximo domingo (3) para garantir a mobilidade e segurança viária neste fim e início...",
+   "corpo_html": "<p><strong>A Polícia Rodoviária Federal (PRF) começa às 0h desta quinta-feira (31) a Operação Ano Novo 2026 nas rodovias federais.</strong> A fiscalização irá até as 23h59 do próximo domingo (3) para garantir a mobilidade e segurança viária neste fim e início de ano.</p>\n\n<p>O período é marcado por confraternizações, consumo de bebidas alcoólicas e aumento da circulação de veículos nas rodovias brasileiras, uma vez que mais motoristas se deslocam para celebrar com familiares e amigos.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/corpo-de-goleiro-do-santos-e-encontrado-apos-acidente-em-buzios\" target=\"_blank\" rel=\"noopener nofollow\">Corpo de goleiro do Santos é encontrado após acidente em Búzios.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/parana-confirma-duas-mortes-em-acidentes-relacionados-chuvas\" target=\"_blank\" rel=\"noopener nofollow\">Paraná confirma duas mortes em acidentes relacionados às chuvas.</a></li></ul>A iniciativa federal, que sucede a Operação Natal, contará com ações educativas e de orientação aos usuários das rodovias. <strong>A fiscalização também será intensificada no período para coibir condutas de risco.</strong></p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil </strong>no WhatsApp</a></p>\n\nAtuação\n\n<p>Em razão do consumo de bebidas nas festas, as ações de segurança vão mirar no combate à condução de veículos sob a influência de álcool.</p>\n\n<p>A PRF também trabalhará com foco no combate ao excesso de velocidade, ao uso de celular na direção e a ultrapassagens proibidas. Todos essas condutas elevam drasticamente o risco de colisões frontais e ocorrências de alta gravidade.</p>\n\n<p>A PRF também observará o transporte adequado de passageiros, pets e bagagens e incentivará ao uso de cadeirinhas e cinto de segurança por todos os ocupantes dos veículos.</p>\n\n<p>As crianças devem ser transportadas em dispositivos de retenção adequados, conforme a legislação brasileira. Bagagens devem ser acomodadas em compartimentos próprios, evitando riscos em caso de acidentes.</p>\n\nEmbriaguez ao volante\n\n<p>Nesta segunda-feira (29), a Polícia Rodoviária Federal divulgou um vídeo de conscientização contra a embriaguez à direção. A iniciativa apresenta o depoimento da policial rodoviária federal Lectícia Swaroski, que perdeu o companheiro em um acidente de trânsito envolvendo uma motorista embriagada, em agosto deste ano, no litoral do Paraná.</p>Operação RodoVida\n\n<p>A mobilização da PRF para as festas de fim de ano faz parte da Operação RodoVida, que segue até 14 fevereiro de 2027. O aumento do fluxo pelas rodovias federais do país ocorre devido às férias escolare, às festas de Natal, Ano Novo e ao Carnaval.</p>\n\n<p>Excepcionalmente, em 2027, a RodoVida incluiu a Operação Posse Presidencial, marcada para 5 de janeiro, em Brasília.</p>\n\nOrientações aos motoristas\n\n<p>Segundo a PRF, entre os tipos de sinistros mais comuns estão as colisões traseiras, transversais e frontais, além das saídas das rodovias.</p>\n\n<p><strong>A PRF orienta que, antes de viajar, os condutores verifiquem as condições do veículo, com atenção especial aos itens de segurança, como freios, pneus e sistemas de iluminação e sinalização.</strong></p>\n\n<p>A viagem deve ser planejada para evitar longos períodos de condução ininterrupta, respeitando pausas de descanso, especialmente após quatro horas ao volante.</p>\n\n<p><strong>Todos os ocupantes do veículo devem utilizar o cinto de segurança.  O uso de telefone celular ao volante é expressamente proibido.</strong></p>\n\n<p>Os motoristas devem respeitar a sinalização, os limites de velocidade e realizar ultrapassagens somente em locais permitidos e com segurança. A PRF alerta que ultrapassagens mal executadas estão entre as principais causas de mortes nas rodovias federais.</p>\n\n<p><strong>Em situações de emergência nas rodovias federais, a orientação é acionar a PRF pelo telefone 191.</strong></p>",
+   "imagem": "dados/imagens/prf-inicia-operacao-reveillon-20262027-nesta-quinta-feira.jpeg",
+   "autor": "Daniella Almeida - Repórter da Agência Brasil",
+   "data_iso": "2026-12-30T18:20:00-03:00",
+   "editoria": "Geral",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/prf-inicia-operacao-reveillon-20262027-nesta-quinta-feira",
+   "tags": [
+    "PRF",
+    "Operação Ano Novo",
+    "trânsito"
+   ]
+  },
+  {
+   "id": "protesto-em-santarem-cobra-medidas-urgentes-contra-queimadas-e-fumaca",
+   "titulo": "Protesto em Santarém cobra medidas urgentes contra queimadas e fumaça",
+   "resumo": "Uma manifestação em frente à Prefeitura de Santarém, no oeste do Pará, cobra medidas urgentes das autoridades para combater queimadas e fumaça que há meses intoxicam a população local. O ato reúne representantes dos povos indígenas, de...",
+   "corpo_html": "<p><strong>Uma manifestação em frente à Prefeitura de Santarém, no oeste do Pará, cobra medidas urgentes das autoridades para combater queimadas e fumaça que há meses intoxicam a população local.</strong></p>\n\n<p>O ato reúne representantes dos povos indígenas, de comunidades tradicionais, movimentos populares e organizações sociais desde o início da manhã desta quarta-feira (30) e se estende durante a tarde. Um dos manifestantes chegou a ser preso pela Polícia Militar, mas pagou fiança e foi liberado.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/ministerio-reforca-combate-em-areas-que-levam-fumaca-santarem\" target=\"_blank\" rel=\"noopener nofollow\">Ministério reforça combate em áreas que levam fumaça a Santarém.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/santarem-tem-2a-morte-causada-por-intoxicacao-causada-por-queimadas\" target=\"_blank\" rel=\"noopener nofollow\">Santarém tem segunda morte por intoxicação causada por queimadas.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/povos-indigenas-cobram-medidas-contra-queimadas-em-santarem\" target=\"_blank\" rel=\"noopener nofollow\">Povos indígenas cobram medidas contra queimadas em Santarém.</a></li></ul>A liderança indígena Auricélia Arapium é uma das que está à frente da mobilização. Ela afirma que a situação passou do limite tolerável e exigiu respostas urgentes para a crise.</p>\n\n<blockquote>\n<p>“Não aguentamos mais fumaça e fogo. É um descaso do Poder Público. Queremos que municipal, estadual e federal ajam imediatamente. Não temos dia nem hora para sair daqui da prefeitura. Queremos respostas concretas para salvar a população de Santarém\", diz a líder, em publicação nas redes sociais.</p>\n</blockquote>\n\n<p>O grupo cobra uma reunião com o prefeito José Maria Tapajós. Também reivindica o envio de aeronaves para reforçar o combate aos incêndios, auxílio emergencial às comunidades atingidas e aos pequenos agricultores que perderam a produção pela ausência de chuvas.</p>\n\n<!-- scald=484234:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=484234 -->\n<!--copyright=484234-->30/12/2026 - Santarém - Protesto em Santarém cobra medidas urgentes contra queimadas e fumaça. <strong>Foto:</strong> <strong>Terra de Direitos/ Divulgação</strong><!--END copyright=484234-->\n\n<p>Além disso, pede a suspensão de todas as atividades que exponham a população à fumaça, incluindo festas públicas e privadas e atividades laborais. Os manifestantes denunciam que profissionais de diferentes setores, como da educação básica e da construção civil, continuam expostos à poluição durante a jornada de trabalho.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil </strong>no WhatsApp</a></p>\n\nFumaça\n\n<p>A poluição do ar tem chegado a níveis extremos em Santarém. A situação ficou ainda mais grave a partir da véspera de Natal, quando a qualidade do ar passou a ter classificação péssima na maior parte do tempo.</p>\n\n<p>Os últimos três dias foram os mais críticos. O Conselho Nacional do Meio Ambiente classifica a qualidade do ar em cinco níveis, de bom a péssimo, segundo a concentração de material particulado fino (MP2,5), poluente associado à doenças cardiovasculares.</p>\n\n<p>Para ser considerado bom, o ar deve ter concentração média de até 15 microgramas por metro cúbico (µg/m³) de MP2,5 em 24 horas. O referencial de emergência do nível péssimo é de 150 µg/m³.</p>\n\n<p>Na última segunda-feira (28), Santarém registrou média diária de 302,2 µg/m³. O valor chegou a ser de 500 µg/m³ às 6h. Ou seja, a poluição média neste dia foi 20 vezes superior ao recomendado para a saúde humana e dez vezes superior à referência de emergência do nível péssimo.</p>\n\n<p>Os dados estão na <a href=\"https://airqualitystmufopa.pages.dev/\" target=\"_blank\" rel=\"noopener nofollow\">plataforma FioAres</a> Ar, iniciativa da Universidade Federal do Oeste do Pará (Ufopa), Fundação Oswaldo Cruz (Fiocruz) e o Ministério do Meio Ambiente e Mudança do Clima (MMA).</p>\n\nSaúde pública em colapso\n\n<p>A Secretaria Municipal de Saúde informou na terça-feira (29), em reunião do Comitê Municipal de Crise, que o Hospital Municipal Dr. Alberto Tolentino Sotelo está com 126% da capacidade comprometida. O índice é de 95% na Unidade de Pronto Atendimento (UPA).</p>\n\n<p>O último boletim da prefeitura informa que, até 29 de dezembro, Santarém havia registrado 1.375 atendimentos por intoxicação relacionada à fumaça em 2026. Pelo menos três mortes estão relacionadas à intoxicação.</p>\n\n<p>A organização sem fins lucrativos Terra de Direitos diz que, mesmo com o cenário de agravamento das condições climáticas e de saúde, a Força Nacional do Sistema Único de Saúde (SUS) deixou Santarém em 19 de dezembro.</p>\n\n<p>“A gravidade da situação exige uma resposta imediata e articulada das diferentes esferas de governo. Não é possível que a população continue exposta à fumaça, com os serviços de saúde sobrecarregados e sem estrutura suficiente para combater os incêndios. É preciso adotar medidas emergenciais para proteger vidas e garantir o atendimento às comunidades atingidas\", cobra a assessora jurídica da Terra de Direitos, Bruna Balbi.</p>\n\nQueimadas no Pará\n\n<p>A fumaça que atinge Santarém é proveniente de incêndios florestais de regiões próximas. No último monitoramento, de terça-feira (29), os municípios com mais focos de queimadas no Pará eram Porto de Moz (156 focos), Almeirim (146) e Prainha (70).</p>\n\n<p>Os dados estão no<a href=\"https://ufopar.ibamaufopa.com.br/#queimadas\" target=\"_blank\" rel=\"noopener nofollow\"> portal do Laboratório de Agrometeorologia com Modelagem da Bioeconomia e Diagnóstico Ambiental (LAMBDA)</a>, da Universidade Federal do Oeste do Pará (Ufopa).</p>\n\n<p>A ONG Terra de Direitos diz que o apoio das Forças Armadas foi desmobilizado e apenas uma aeronave permaneceu em operação para o combate aos incêndios. Diz que a falta de estrutura também atinge as brigadas indígenas.</p>\n\n<p>O relato é de que, na Terra Indígena Maró, 88 brigadistas atuam no combate ao fogo com apenas 15 equipamentos de proteção individual (EPIs), quatro assopradores e três bombas costais.</p>\n\nPrefeitura\n\n<p>A Prefeitura de Santarém publicou um decreto na segunda-feira (28) em que proíbe atividades esportivas, recreativas e de lazer em espaços públicos municipais abertos enquanto os índices de qualidade do ar permanecerem críticos. </p>\n\n<p>Em nota no site oficial, diz que tem adotado medidas para enfrentar a estiagem e os incêndios florestais desde outubro. Cita decretos de situação de emergência, proibição de queimadas, suspensão das autorizações municipais para uso do fogo, declaração de emergência em saúde pública e criação do Centro de Operações de Emergência (COE Saúde).</p>\n\n<p>Também diz que encaminhou na terça-feira (29) um ofício ao Governo Federal e ao Governo do Estado do Pará para solicitar reforço e continuidade das ações de combate aos incêndios florestais e de proteção à saúde da população.</p>\n\n<p>Foi pedida ampliação e manutenção do suporte aéreo, terrestre e aquático, com aeronaves, veículos, embarcações e equipes especializadas, principalmente nas áreas de difícil acesso. E permanência da Força Nacional do SUS, com atendimento também às populações indígenas, quilombolas, ribeirinhas e rurais.</p>\n\nGoverno federal\n\n<p>O Ministério do Meio Ambiente e Mudança do Clima (MMA) informou que o<a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/ministerio-reforca-combate-em-areas-que-levam-fumaca-santarem\" target=\"_blank\" rel=\"noopener nofollow\"> governo reforçou desde a terça-feira (29) o combate aos incêndios</a> na Reserva Extrativista (Resex) Verde para Sempre, em Porto de Moz (PA). Foram mobilizados seis aviões Air Tractor para lançamento de água na região. Outros dois permanecerão em Santarém.</p>\n\n<p>O MMA diz que a dinâmica dos incêndios sofreu mudanças. Há cerca de um mês, a situação mais crítica estava no Chapadão, perto de Uruará e Santarém. Agora, a atenção está em Porto de Moz, Prainha e Almeirim.</p>\n\n<p>A pasta explica que a região tem vegetação típica de áreas alagáveis, como capins de várzea e aningais. Nesses ecossistemas, a queima é lenta e incompleta, libera mais partículas e produz fumaça mais densa. Os ventos de leste para oeste, ao longo da calha do rio Amazonas, levam a fumaça em direção a Santarém e ajudam a explicar a piora da qualidade do ar nos últimos dias.</p>\n\n<p>Segundo o MMA, as equipes técnicas identificaram aumento localizado de focos de calor em áreas rurais, associado, segundo avaliação preliminar, ao uso do fogo para limpeza de pastagens e manejo de áreas produtivas. E diz que os incêndios são provocados como estratégia de desmatamento e invasão de terras públicas.</p>",
+   "imagem": "dados/imagens/protesto-em-santarem-cobra-medidas-urgentes-contra-queimadas-e-fumaca.jpg",
+   "autor": "Rafael Cardoso - Repórter da Agência Brasil",
+   "data_iso": "2026-12-30T17:48:00-03:00",
+   "editoria": "Meio Ambiente",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/protesto-em-santarem-cobra-medidas-urgentes-contra-queimadas-e-fumaca",
+   "tags": [
+    "Incêndios",
+    "Fumaça",
+    "Santarém",
+    "Pará"
+   ]
+  },
+  {
+   "id": "nao-podemos-perder-a-ternura-da-revolucao-brasileiros-relatam-os-dias-apos-ataque-a-cuba",
+   "titulo": "‘Não podemos perder a ternura da Revolução’: brasileiros relatam os dias após ataque a Cuba",
+   "resumo": "Integrantes do MST e estudantes de medicina condenam a ofensiva dos EUA e reafirmam solidariedade ao povo cubano Fonte",
+   "corpo_html": "Integrantes do MST e estudantes de medicina condenam a ofensiva dos EUA e reafirmam solidariedade ao povo cubano\n<p><a href=\"https://www.brasildefato.com.br/2026/12/30/nao-podemos-perder-a-ternura-da-revolucao-brasileiros-relatam-os-dias-apos-ataque-a-cuba/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Gabriel Vera Lopes",
+   "data_iso": "2026-12-30T20:35:59+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/30/nao-podemos-perder-a-ternura-da-revolucao-brasileiros-relatam-os-dias-apos-ataque-a-cuba/",
+   "tags": [
+    "Internacional",
+    "ataque dos estados unidos à cuba",
+    "bloqueio econômico dos EUA contra Cuba",
+    "bombardeio em Havana",
+    "cooperação internacional de Cuba",
+    "críticas ao governo dos EUA"
+   ]
+  },
+  {
+   "id": "moraes-reduz-pena-de-oficiais-da-pmdf-condenados-pelo-8-de-janeiro",
+   "titulo": "Moraes reduz pena de oficiais da PMDF condenados pelo 8 de janeiro",
+   "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), decidiu nesta quarta-feira (30) reduzir em dois anos as penas de cinco ex-integrantes da cúpula da Polícia Militar do Distrito Federal (PMDF) condenados no processo da...",
+   "corpo_html": "<p><strong>O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), decidiu nesta quarta-feira (30) reduzir em dois anos as penas de cinco ex-integrantes da cúpula da Polícia Militar do Distrito Federal (PMDF) condenados no processo da trama golpista.</strong></p>\n\n<p><strong>Moraes aceitou pedido protocolado pelas defesas e reduziu o tempo de condenação de 16 para 14 anos de prisão em regime fechado.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-mantem-penas-de-aliados-de-bolsonaro-por-trama-golpista\" target=\"_blank\" rel=\"noopener nofollow\">Moraes mantém penas de aliados de Bolsonaro por trama golpista.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-nega-aplicacao-da-lei-da-dosimetria-e-mantem-pena-de-bolsonaro\" target=\"_blank\" rel=\"noopener nofollow\">Moraes nega aplicação da Lei da Dosimetria e mantém pena de Bolsonaro.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-reduz-pena-de-mais-47-condenados-pelos-ataques-de-8-de-janeiro\" target=\"_blank\" rel=\"noopener nofollow\">Moraes reduz pena de mais 47 condenados pelos ataques de 8 de janeiro.</a></li></ul>A decisão vai beneficiar Fábio Augusto Vieira, ex-comandante-geral; Klepter Rosa Gonçalves, ex-subcomandante-geral; e os coronéis Jorge Eduardo Barreto Naime, Paulo José Ferreira de Sousa e Marcelo Casimiro Vasconcelos. Todos estão presos para cumprimento das penas.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil </strong>no WhatsApp</a></p>\n\n<p><strong>O ministro entendeu que os oficiais podem ser beneficiados pela Lei da Dosimetria, aprovada pelo Congresso para beneficiar condenados pela trama golpista.</strong></p>\n\n<p>Segundo o ministro, as penas foram reduzidas, pois os crimes de abolição violenta do Estado Democrático de Direito e Golpe de Estado foram praticados \"no mesmo contexto\", como exige a lei. </p>\n\n<blockquote>\n<p>\"Na presente hipótese, não há dúvidas de que ambos os crimes foram praticados no mesmo contexto, devendo, portanto, incidir a nova regra de concurso formal prevista pela Lei nº 15.402/2026 (Lei da Dosimetria)\", justificou.</p>\n</blockquote>\n\nBolsonaro\n\n<p>Mais cedo, <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-nega-aplicacao-da-lei-da-dosimetria-e-mantem-pena-de-bolsonaro\" target=\"_blank\" rel=\"noopener nofollow\">Moraes negou a aplicação da Lei da Dosimetria ao ex-presidente Jair Bolsonaro e manteve a condenação a 27 anos e três meses de prisão na trama golpista</a>.</p>\n\n<p>Pelo entendimento do ministro, Bolsonaro não tem direito ao benefício por ter sido considerado \"líder de organização criminosa\". </p>\n\n<p>A mesma justificativa foi aplicada por Moraes <a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-mantem-penas-de-aliados-de-bolsonaro-por-trama-golpista\" target=\"_blank\" rel=\"noopener nofollow\">ao manter as condenações de seis aliados do ex-presidente</a>, que cumpre prisão domiciliar por razões de saúde.</p>",
+   "imagem": "dados/imagens/moraes-reduz-pena-de-oficiais-da-pmdf-condenados-pelo-8-de-janeiro.jpg",
+   "autor": "André Richter - Repórter da Agência Brasil",
+   "data_iso": "2026-12-30T17:31:00-03:00",
+   "editoria": "Justiça",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-reduz-pena-de-oficiais-da-pmdf-condenados-pelo-8-de-janeiro",
+   "tags": [
+    "Lei da Dosimetria",
+    "Alexandre de Moraes",
+    "8 de janeiro",
+    "stf",
+    "PMDF",
+    "ato golpista"
+   ]
+  },
+  {
+   "id": "lei-antidesmatamento-da-uniao-europeia-entra-em-vigor-e-afeta-brasil",
+   "titulo": "Lei Antidesmatamento da União Europeia entra em vigor e afeta Brasil",
+   "resumo": "Entrou em vigor, nesta quarta-feira (30), as regras da Lei Antidesmatamento da União Europeia (EUDR, na sigla em inglês). A legislação exige dos exportadores a comprovação de que os produtos não tenham origem em áreas florestais desmatadas...",
+   "corpo_html": "<p><strong>Entrou em vigor, nesta quarta-feira (30), as regras da Lei Antidesmatamento da União Europeia (EUDR, na sigla em inglês). </strong></p>\n\n<p><strong>A legislação exige dos exportadores a comprovação de que os produtos não tenham origem em áreas florestais desmatadas a partir de 1º de janeiro de 2021, independentemente se o desmatamento foi legal ou ilegal no país de origem.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-aciona-lei-da-reciprocidade-contra-uniao-europeia\" target=\"_blank\" rel=\"noopener nofollow\">Brasil aciona Lei da Reciprocidade contra União Europeia.</a></li></ul>A lei abarca sete produtos:</p>\n\n<ul>\n\t<li>Carne bovina,</li>\n\t<li>Soja,</li>\n\t<li>Café,</li>\n\t<li>Cacau,</li>\n\t<li>Óleo de palma,</li>\n\t<li>Madeira e</li>\n\t<li>Borracha.</li>\n</ul>\n\n<p>As regras passam a valer para grandes e médias empresas a partir de hoje. As pequenas e micro companhias terão até 30 de junho de 2027 para se adaptar. </p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no WhatsApp</a></p>\n\n<p>O <a href=\"https://environment.ec.europa.eu/news/groundbreaking-eu-deforestation-law-apply-end-year-2026-12-15_en\" target=\"_blank\" rel=\"noopener nofollow\">bloco europeu justificou a criação</a> da nova regra para “reduzir a contribuição da UE para o desmatamento e a degradação florestal, a perda de biodiversidade e as emissões de gases de efeito estufa”.</p>\n\n<p>A Confederação Nacional de Agricultura (CNA) do Brasil, que reúne empresários do setor, tem criticado as novas regras como “unilaterais” e “protecionistas”, destacando que a EUDR não leva em consideração a legislação brasileira.</p>\n\n<p>Um <a href=\"https://repositorio.ipea.gov.br/entities/publication/41549cf6-3f8c-4678-8ffa-ca873fdc5a8b\" target=\"_blank\" rel=\"noopener nofollow\">estudo do Instituto de Pesquisa Econômica Aplicada (Ipea)</a> avaliou que a nova Lei da UE pode ter implicações “significativas” em relação as exportações do Brasil para UE.</p>\n\n<p>“O Cerrado e a Amazônia têm maior potencial de perda de exportações, com impactos mais pronunciados para a soja no Cerrado e para a carne bovina na Amazônia”, concluiu o Ipea.</p>\n\n<p>Por outro lado, organizações ambientalistas apoiam a legislação, apesar de criticarem o fato de o Cerrado ficar parcialmente de fora das novas regras devido a sua formação majoritariamente de savana, e não de floresta.</p>\n\n<p>A <a href=\"https://www.wwf.org.br/nossosconteudos/biomas/cerrado/ecosystem/\" target=\"_blank\" rel=\"noopener nofollow\">WWF Brasil estima</a> que apenas 26% do Cerrado é abrangido pelas exigências da EUDR. “Abordagens focadas exclusivamente em florestas podem gerar uma pressão de destruição ainda maior sobre ecossistemas não florestais”, diz a organização.</p>\n\nPrograma Agro Brasil + Sustentável\n\n<p><strong>Em dezembro de 2024, o Brasil lançou o <a href=\"https://www.gov.br/agricultura/pt-br/assuntos/sustentabilidade/programa-agro-brasil-sustentavel/perguntas-frequentes/perguntas-frequentes\" target=\"_blank\" rel=\"noopener nofollow\">Programa Agro Brasil + Sustentável</a> para ajudar os produtores a conseguir comprovação necessária para exportar para o bloco europeu a partir das exigências da Lei Antidesmatamento. </strong></p>\n\n<p>Em setembro deste ano, foi aprovado o Relatório de Análise Socioambiental para Operações de Exportação (RASOE). Este é o documento oficial do governo brasileiro que informa o cumprimento das exigências socioambientais para exportação, incluindo a União Europeia.</p>\n\n<p>“O sistema consolida informações de várias bases de dados de forma transparente e confiável, em áreas como proteção ambiental, desmatamento, regularização fundiária, condições trabalhistas e respeito aos direitos humanos, inclusive direitos dos povos indígenas”, <a href=\"https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/aprovacao-de-resolucao-da-camex-sobre-o-relatorio-de-analise-socioambiental-para-operacoes-de-exportacao-rasoe\" target=\"_blank\" rel=\"noopener nofollow\">diz nota do Mapa</a>.</p>\n\nComércio agropecuário Brasil-UE\n\n<p>A União Europeia foi, em 2025, o segundo principal destino das exportações agropecuárias do Brasil, com 14,9% do total exportado, ficando atrás apenas da China (32,7%). Os <a href=\"https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/agronegocio-brasileiro-fecha-2025-com-recorde-em-exportacoes-de-us-169-bilhoes-e-superavit-de-us-149-07-bilhoes\" target=\"_blank\" rel=\"noopener nofollow\">dados são do Ministério da Agricultura e Pecuária (Mapa)</a>.</p>\n\n<p>Já o Brasil é o principal fornecedor de produtos agropecuários para União Europeia, chegando a 9,9% do total em 2025, segundo <a href=\"https://agriculture.ec.europa.eu/document/download/44c07325-7be7-470b-bcd4-563337b0e154_es?filename=agrifood-brazil_en.pdf\" target=\"_blank\" rel=\"noopener nofollow\">dados do bloco europeu</a>.</p>\n\n<p>As novas restrições começam a ser aplicadas em um momento de expansão do comércio entre Brasil e União Europeia após a entrada em vigor do acordo Mercosul-UE.</p>\n\n<p>Segundo o Mapa, <a href=\"https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/acordo-mercosul-uniao-europeia-completa-seis-meses-com-alta-de-14-8-nas-exportacoes-do-agronegocio-brasileiro\" target=\"_blank\" rel=\"noopener nofollow\">as exportações do agronegócio brasileiro</a> cresceram 14,8% nos primeiros seis meses do início do acordo com o Mercosul, entre maio e setembro de 2026, chegando a US$ 12,21 bilhões.</p>",
+   "imagem": "dados/imagens/lei-antidesmatamento-da-uniao-europeia-entra-em-vigor-e-afeta-brasil.jpg",
+   "autor": "Lucas Pordeus León - Repórter da Agência Brasil",
+   "data_iso": "2026-12-30T17:25:00-03:00",
+   "editoria": "Economia",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lei-antidesmatamento-da-uniao-europeia-entra-em-vigor-e-afeta-brasil",
+   "tags": [
+    "Lei Antidesmatamento",
+    "União Europeia",
+    "agricultura",
+    "pecuária",
+    "Ministério da Agricultura"
+   ]
+  },
+  {
+   "id": "moraes-mantem-condenacao-de-jair-bolsonaro-a-27-anos-e-3-meses-de-prisao-por-tentativa-de-",
+   "titulo": "Moraes mantém condenação de Jair Bolsonaro a 27 anos e 3 meses de prisão por tentativa de golpe de Estado",
+   "resumo": "O ministro do Supremo Tribunal Federal (STF), Alexandre de Moraes, negou o pedido da defesa do ex-presidente Jair Bolsonaro (PL) pela redução da pena e manteve a condenação a 27 anos e três meses por comandar uma tentativa de golpe de...",
+   "corpo_html": "O ministro do Supremo Tribunal Federal (STF), Alexandre de Moraes, negou o pedido da defesa do ex-presidente Jair Bolsonaro (PL) pela redução da pena e manteve a condenação a 27 anos e três meses por comandar uma tentativa de golpe de Estado. Moraes entendeu que trechos da Lei da Dosimetria, aprovada em 2026 no Congresso, […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/30/moraes-mantem-condenacao-de-jair-bolsonaro-a-27-anos-e-3-meses-de-prisao-por-tentativa-de-golpe-de-estado/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-30T20:02:01+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/30/moraes-mantem-condenacao-de-jair-bolsonaro-a-27-anos-e-3-meses-de-prisao-por-tentativa-de-golpe-de-estado/",
+   "tags": [
+    "1 mês e 10 dias",
+    "22 anos",
+    "27 anos e 3 meses",
+    "384 condenados revisados",
+    "455 condenados beneficiados",
+    "8 de janeiro de 2023"
+   ]
+  },
+  {
+   "id": "brasilia-recebe-shows-festas-populares-e-programacao-gratuita-no-reveillon",
+   "titulo": "Brasília recebe shows, festas populares e programação gratuita no Réveillon",
+   "resumo": "O Distrito Federal se despede de 2026 e recebe o novo ano com uma programação cultural que reúne música, festas populares, manifestações da cultura afro-brasileira e atividades gratuitas. Entre quinta-feira (31) e domingo (3), moradores...",
+   "corpo_html": "O Distrito Federal se despede de 2026 e recebe o novo ano com uma programação cultural que reúne música, festas populares, manifestações da cultura afro-brasileira e atividades gratuitas. Entre quinta-feira (31) e domingo (3), moradores poderão aproveitar shows na Esplanada dos Ministérios, celebrações às margens do Lago Paranoá, feiras de artistas independentes e eventos que […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/30/brasilia-recebe-shows-festas-populares-e-programacao-gratuita-no-reveillon/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Ana Gonçalves",
+   "data_iso": "2026-12-30T20:00:58+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/30/brasilia-recebe-shows-festas-populares-e-programacao-gratuita-no-reveillon/",
+   "tags": [
+    "Cultura"
+   ]
+  },
+  {
+   "id": "ataque-dos-eua-a-cuba-expoe-crise-da-onu-e-tentativa-de-manter-hegemonia-na-america-latina",
+   "titulo": "Ataque dos EUA a Cuba expõe crise da ONU e tentativa de manter hegemonia na América Latina, diz professor chinês",
+   "resumo": "O ataque militar dos Estados Unidos contra Cuba, em 28 de dezembro, abriu uma nova etapa de tensão no continente americano e reacendeu o debate sobre os limites do uso da força nas relações internacionais. Para o professor Liu Baocheng, da...",
+   "corpo_html": "O ataque militar dos Estados Unidos contra Cuba, em 28 de dezembro, abriu uma nova etapa de tensão no continente americano e reacendeu o debate sobre os limites do uso da força nas relações internacionais. Para o professor Liu Baocheng, da Universidade de Economia e Negócios Internacionais (UIBE), em Pequim, a ação representa uma grave […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/30/ataque-dos-eua-a-cuba-expoe-crise-da-onu-e-tentativa-de-manter-hegemonia-na-america-latina-diz-professor-chines/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Bruno Falci",
+   "data_iso": "2026-12-30T19:59:29+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/30/ataque-dos-eua-a-cuba-expoe-crise-da-onu-e-tentativa-de-manter-hegemonia-na-america-latina-diz-professor-chines/",
+   "tags": [
+    "Internacional",
+    "américa latina",
+    "assistência humanitária",
+    "ataque dos eua a cuba",
+    "caribe",
+    "cartas da onu"
+   ]
+  },
+  {
    "id": "moraes-mantem-penas-de-aliados-de-bolsonaro-por-trama-golpista",
    "titulo": "Moraes mantém penas de aliados de Bolsonaro por trama golpista",
    "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), decidiu nesta quarta-feira (30) manter a condenação de aliados do ex-presidente Jair Bolsonaro que foram condenados no processo da trama golpista. Assim como ocorreu no...",
-   "corpo_html": "<p>O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), decidiu nesta quarta-feira (30) manter a condenação de aliados do ex-presidente Jair Bolsonaro que foram condenados no processo da trama golpista.</p>\n\n<p><strong><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-nega-aplicacao-da-lei-da-dosimetria-e-mantem-pena-de-bolsonaro\" target=\"_blank\" rel=\"noopener nofollow\">Assim como ocorreu no caso do ex-presidente</a>, Moraes negou a aplicação da Lei da Dosimetria aos condenados que pertenciam ao núcleo crucial da organização criminosa que tentou dar um golpe de Estado durante os atos de 8 de janeiro de 2023.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-nega-aplicacao-da-lei-da-dosimetria-e-mantem-pena-de-bolsonaro\" target=\"_blank\" rel=\"noopener nofollow\">Moraes nega aplicação da Lei da Dosimetria e mantém pena de Bolsonaro.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/governo-cassa-aposentadoria-de-silvinei-vasques\" target=\"_blank\" rel=\"noopener nofollow\">Governo cassa aposentadoria de Silvinei Vasques, condenado pelo STF.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/justica-decreta-prisao-de-homem-suspeito-de-atear-fogo-loja-no-rio\" target=\"_blank\" rel=\"noopener nofollow\">Justiça decreta prisão de homem suspeito de atear fogo a loja no Rio.</a></li></ul>Com a decisão foram mantidas as penas dos seguintes condenados:</p>\n\n<ul>\n\t<li>Almir Garnier, ex-comandante da Marinha: 24 anos de prisão;</li>\n\t<li>Alexandre Ramagem, ex-diretor da Agência Brasileira de Inteligência (Abin): 16 anos;</li>\n\t<li>Anderson Torres, ex-ministro da Justiça e ex-secretário de segurança do Distrito Federal: 24 anos;</li>\n\t<li>Augusto Heleno, ex-ministro do Gabinete de Segurança Institucional (GSI): 21 anos;</li>\n\t<li>Paulo Sérgio Nogueira, ex-ministro da Defesa: 19 anos;</li>\n\t<li>Walter Braga Netto, ex-ministro e candidato à vice na chapa de 2022: 26 anos.</li>\n</ul>\n\n<p><strong>No entendimento de Alexandre de Moraes, as defesas dos condenados não têm razão ao pedir a redução da pena com base na nova lei.</strong></p>\n\n<p>Segundo o ministro, eles compuseram o núcleo de liderança da trama golpista e não podem ser beneficiados pela norma, que autorizou a redução somente em casos de crimes cometidos no \"contexto de multidão\".</p>\n\n<p>A mesma fundamentação foi utilizada em todos os pedidos dos aliados de Bolsonaro.</p>\n\n<blockquote>\n<p>\"Os fatos pelos quais o réu foi condenado não preenchem ambos os requisitos legais, pois suas diversas condutas não foram praticadas em contexto de multidão, bem como o sentenciado não foi somente um executor na Praça dos Três Poderes no dia 8 de janeiro de 2023, mas sim um dos integrantes principais do Núcleo Central da Organização Criminosa\", afirmou.</p>\n</blockquote>\n\n<p><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2025-09/stf-condena-bolsonaro-27-anos-e-tres-meses-de-prisao\" target=\"_blank\" rel=\"noopener nofollow\">No ano passado, Bolsonaro foi condenado pelo Supremo a 27 anos e três meses de prisão</a> pelos crimes de organização criminosa armada, tentativa de abolição violenta do Estado Democrático de Direito, golpe de Estado, dano qualificado pela violência e grave ameaça e deterioração de patrimônio tombado.</p>\n\n<p><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2025-08/moraes-decreta-prisao-domiciliar-de-bolsonaro\" target=\"_blank\" rel=\"noopener nofollow\">Atualmente, o ex-presidente cumpre prisão domiciliar por razões de saúde.</a></p>",
+   "corpo_html": "<p>O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), decidiu nesta quarta-feira (30) manter a condenação de aliados do ex-presidente Jair Bolsonaro que foram condenados no processo da trama golpista.</p>\n\n<p><strong><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-nega-aplicacao-da-lei-da-dosimetria-e-mantem-pena-de-bolsonaro\" target=\"_blank\" rel=\"noopener nofollow\">Assim como ocorreu no caso do ex-presidente</a>, Moraes negou a aplicação da Lei da Dosimetria aos condenados que pertenciam ao núcleo crucial da organização criminosa que tentou dar um golpe de Estado durante os atos de 8 de janeiro de 2023.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-nega-aplicacao-da-lei-da-dosimetria-e-mantem-pena-de-bolsonaro\" target=\"_blank\" rel=\"noopener nofollow\">Moraes nega aplicação da Lei da Dosimetria e mantém pena de Bolsonaro.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/governo-cassa-aposentadoria-de-silvinei-vasques\" target=\"_blank\" rel=\"noopener nofollow\">Governo cassa aposentadoria de Silvinei Vasques, condenado pelo STF.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/justica-decreta-prisao-de-homem-suspeito-de-atear-fogo-loja-no-rio\" target=\"_blank\" rel=\"noopener nofollow\">Justiça decreta prisão de homem suspeito de atear fogo a loja no Rio.</a></li></ul>Com a decisão foram mantidas as penas dos seguintes condenados:</p>\n\n<ul>\n\t<li>Almir Garnier, ex-comandante da Marinha: 24 anos de prisão;</li>\n\t<li>Alexandre Ramagem, ex-diretor da Agência Brasileira de Inteligência (Abin): 16 anos;</li>\n\t<li>Anderson Torres, ex-ministro da Justiça e ex-secretário de segurança do Distrito Federal: 24 anos;</li>\n\t<li>Augusto Heleno, ex-ministro do Gabinete de Segurança Institucional (GSI): 21 anos;</li>\n\t<li>Paulo Sérgio Nogueira, ex-ministro da Defesa: 19 anos;</li>\n\t<li>Walter Braga Netto, ex-ministro e candidato à vice na chapa de 2022: 26 anos.</li>\n</ul>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil </strong>no WhatsApp</a></p>\n\n<p><strong>No entendimento de Alexandre de Moraes, as defesas dos condenados não têm razão ao pedir a redução da pena com base na nova lei.</strong></p>\n\n<p>Segundo o ministro, eles compuseram o núcleo de liderança da trama golpista e não podem ser beneficiados pela norma, que autorizou a redução somente em casos de crimes cometidos no \"contexto de multidão\".</p>\n\n<p>A mesma fundamentação foi utilizada em todos os pedidos dos aliados de Bolsonaro.</p>\n\n<blockquote>\n<p>\"Os fatos pelos quais o réu foi condenado não preenchem ambos os requisitos legais, pois suas diversas condutas não foram praticadas em contexto de multidão, bem como o sentenciado não foi somente um executor na Praça dos Três Poderes no dia 8 de janeiro de 2023, mas sim um dos integrantes principais do Núcleo Central da Organização Criminosa\", afirmou.</p>\n</blockquote>\n\n<p><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2025-09/stf-condena-bolsonaro-27-anos-e-tres-meses-de-prisao\" target=\"_blank\" rel=\"noopener nofollow\">No ano passado, Bolsonaro foi condenado pelo Supremo a 27 anos e três meses de prisão</a> pelos crimes de organização criminosa armada, tentativa de abolição violenta do Estado Democrático de Direito, golpe de Estado, dano qualificado pela violência e grave ameaça e deterioração de patrimônio tombado.</p>\n\n<p><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2025-08/moraes-decreta-prisao-domiciliar-de-bolsonaro\" target=\"_blank\" rel=\"noopener nofollow\">Atualmente, o ex-presidente cumpre prisão domiciliar por razões de saúde.</a></p>",
    "imagem": "dados/imagens/moraes-mantem-penas-de-aliados-de-bolsonaro-por-trama-golpista.jpg",
    "autor": "André Richter - Repórter da Agência Brasil",
    "data_iso": "2026-12-30T16:52:00-03:00",
@@ -37,7 +439,7 @@ window.GM_DADOS = {
    "tags": [
     "stf",
     "trama golpista",
-    "Pena",
+    "pena",
     "Lei da Dosimetria",
     "Bolsonaro",
     "Alexandre de Moraes"
@@ -47,7 +449,7 @@ window.GM_DADOS = {
    "id": "divida-publica-federal-sobre-182-em-novembro-e-vai-r-967-tri",
    "titulo": "Dívida pública federal sobre 1,82% em novembro e vai a R$ 9,67 tri",
    "resumo": "Novas emissões de títulos públicos e a incorporação de juros ao valor principal elevaram a dívida pública federal (DPF) em 1,82% em novembro, para R$ 9,67 trilhões, mostra o Relatório Mensal da Dívida, divulgado pelo Tesouro Nacional nesta...",
-   "corpo_html": "<p><strong>Novas emissões de títulos públicos e a incorporação de juros ao valor principal elevaram a dívida pública federal (DPF) em 1,82% em novembro, para R$ 9,67 trilhões, mostra o <em>Relatório Mensal da Dívida</em>, divulgado pelo Tesouro Nacional nesta quarta-feira (30).</strong></p>\n\n<p><strong>O valor representa um acréscimo de R$ 173,20 bilhões em relação aos R$ 9,5 trilhões registrados em outubro</strong>. Desde o início do ano, a alta é de 12,03%, o equivalente a R$ 1,04 trilhão em 11 meses.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lci-e-lca-passam-pagar-ir-de-5-em-2027-veja-o-que-muda\" target=\"_blank\" rel=\"noopener nofollow\">LCI e LCA passam a pagar IR de 5% em 2027; veja o que muda.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/deficit-do-governo-central-cai-55-em-novembro\" target=\"_blank\" rel=\"noopener nofollow\">Déficit do Governo Central cai 55% em novembro.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-propoe-avaliacao-de-r-547-bilhoes-em-beneficios-tributarios\" target=\"_blank\" rel=\"noopener nofollow\">Governo propõe avaliação de R$ 547 bilhões em benefícios tributários.</a></li></ul>Desse montante, 95% são relativos aos juros incorporados na dívida, isto é, ao valor que os papéis renderam, elevando seu valor nominal.</p>\n\n<p>A dívida pública federal corresponde ao dinheiro que o governo pega emprestado no mercado para pagar suas despesas. A maior parte desse dinheiro é trocada por títulos a serem pagos no futuro com juros, que são comprados por pessoas físicas e instituições financeiras, além de fundos de investimento e previdência.</p>\n\n<p><strong>Apesar da alta, a dívida pública está abaixo do previsto. </strong>De acordo com o Plano Anual de Financiamento (PAF), apresentado em janeiro e revisado em setembro, o estoque da DPF deve encerrar 2026 entre R$ 9,7 trilhões e R$ 10,3 trilhões.</p>\n\n<p>O grosso da dívida é composto, por exemplo, pela Dívida Pública Mobiliária interna (DPMFi), que são os famosos títulos do Tesouro, vendidos no mercado nacional. Eles equivalem a R$ 9,3 trilhões do total da dívida pública federal.</p>\n\n<p>A maior emissão, em novembro, foi de títulos prefixados, que tem uma taxa de juro fixa até o vencimento. No mês passado foi emitido um saldo líquido de R$ 73,41 bilhões desse tipo de papel, já descontados os resgates.</p>\n\n<p>Com isso, os prefixados elevaram sua participação no total da dívida de 20,8% para 21,4%. A maior fatia, contudo, continua a ser de títulos com taxa flutuante, ligados à variação da Selic, que correspondem a 51,7% do total. E 23,1% são títulos atrelados à inflação. Uma parte menor, de 3,8%, são papéis relacionados ao câmbio.</p>\n\n<p>No momento, esses papéis foram emitidos com um prazo médio de vencimento 3,57 anos. O custo médio da DPMFi é de 13,01%. Isso é o que o governo paga a mais pelo dinheiro que pega emprestado.</p>\n\n<p>Além dos títulos nacionais, o governo também emite papéis no exterior, acumulando a chamada Dívida Pública Mobiliária Externa (DPFe). Contudo, nesse caso o montante é menor, com o estaque somando R$ 369,26 bilhões em novembro, 3,82% da dívida pública federal. O prazo médio de vencimento é de 6,72 anos.</p>\n\n<p><strong>No caso de toda a dívida pública federal, o custo médio passou de 12,72% em outubro para 12,87% em novembro.</strong></p>",
+   "corpo_html": "<p><strong>Novas emissões de títulos públicos e a incorporação de juros ao valor principal elevaram a dívida pública federal (DPF) em 1,82% em novembro, para R$ 9,67 trilhões, mostra o <em>Relatório Mensal da Dívida</em>, divulgado pelo Tesouro Nacional nesta quarta-feira (30).</strong></p>\n\n<p><strong>O valor representa um acréscimo de R$ 173,20 bilhões em relação aos R$ 9,5 trilhões registrados em outubro</strong>. Desde o início do ano, a alta é de 12,03%, o equivalente a R$ 1,04 trilhão em 11 meses.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lci-e-lca-passam-pagar-ir-de-5-em-2027-veja-o-que-muda\" target=\"_blank\" rel=\"noopener nofollow\">LCI e LCA passam a pagar IR de 5% em 2027; veja o que muda.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/deficit-do-governo-central-cai-55-em-novembro\" target=\"_blank\" rel=\"noopener nofollow\">Déficit do Governo Central cai 55% em novembro.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-propoe-avaliacao-de-r-547-bilhoes-em-beneficios-tributarios\" target=\"_blank\" rel=\"noopener nofollow\">Governo propõe avaliação de R$ 547 bilhões em benefícios tributários.</a></li></ul>Desse montante, 95% são relativos aos juros incorporados na dívida, isto é, ao valor que os papéis renderam, elevando seu valor nominal.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no WhatsApp</a></p>\n\n<p>A dívida pública federal corresponde ao dinheiro que o governo pega emprestado no mercado para pagar suas despesas. A maior parte desse dinheiro é trocada por títulos a serem pagos no futuro com juros, que são comprados por pessoas físicas e instituições financeiras, além de fundos de investimento e previdência.</p>\n\n<p><strong>Apesar da alta, a dívida pública está abaixo do previsto. </strong>De acordo com o Plano Anual de Financiamento (PAF), apresentado em janeiro e revisado em setembro, o estoque da DPF deve encerrar 2026 entre R$ 9,7 trilhões e R$ 10,3 trilhões.</p>\n\n<p>O grosso da dívida é composto, por exemplo, pela Dívida Pública Mobiliária interna (DPMFi), que são os famosos títulos do Tesouro, vendidos no mercado nacional. Eles equivalem a R$ 9,3 trilhões do total da dívida pública federal.</p>\n\n<p>A maior emissão, em novembro, foi de títulos prefixados, que tem uma taxa de juro fixa até o vencimento. No mês passado foi emitido um saldo líquido de R$ 73,41 bilhões desse tipo de papel, já descontados os resgates.</p>\n\n<p>Com isso, os prefixados elevaram sua participação no total da dívida de 20,8% para 21,4%. A maior fatia, contudo, continua a ser de títulos com taxa flutuante, ligados à variação da Selic, que correspondem a 51,7% do total. E 23,1% são títulos atrelados à inflação. Uma parte menor, de 3,8%, são papéis relacionados ao câmbio.</p>\n\n<p>No momento, esses papéis foram emitidos com um prazo médio de vencimento 3,57 anos. O custo médio da DPMFi é de 13,01%. Isso é o que o governo paga a mais pelo dinheiro que pega emprestado.</p>\n\n<p>Além dos títulos nacionais, o governo também emite papéis no exterior, acumulando a chamada Dívida Pública Mobiliária Externa (DPFe). Contudo, nesse caso o montante é menor, com o estoque somando R$ 369,26 bilhões em novembro, 3,82% da dívida pública federal. O prazo médio de vencimento é de 6,72 anos.</p>\n\n<p><strong>No caso de toda a dívida pública federal, o custo médio passou de 12,72% em outubro para 12,87% em novembro.</strong></p>",
    "imagem": "dados/imagens/divida-publica-federal-sobre-182-em-novembro-e-vai-r-967-tri.jpg",
    "autor": "Felipe Pontes - Repórter da Agência Brasil",
    "data_iso": "2026-12-30T16:51:00-03:00",
@@ -57,6 +459,59 @@ window.GM_DADOS = {
    "tags": [
     "Dívida Pública Federal",
     "Tesouro Nacional"
+   ]
+  },
+  {
+   "id": "moradores-de-santarem-pa-protestam-contra-poluicao-do-ar-e-queimadas-povo-esta-sem-respira",
+   "titulo": "Moradores de Santarém (PA) protestam contra poluição do ar e queimadas: ‘povo está sem respirar’",
+   "resumo": "Moradores de Santarém, no Pará, ocuparam a sede da prefeitura, nesta quarta-feira (30), para cobrar medidas urgentes contra as queimadas e pela melhora da qualidade do ar na região. O município tem sido afetado há dias por uma onda de...",
+   "corpo_html": "Moradores de Santarém, no Pará, ocuparam a sede da prefeitura, nesta quarta-feira (30), para cobrar medidas urgentes contra as queimadas e pela melhora da qualidade do ar na região. O município tem sido afetado há dias por uma onda de incêndios, que tem aumentado o número de intoxicações respiratórias e a sobrecarga de atendimentos nos […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/30/moradores-de-santarem-pa-protestam-contra-poluicao-do-ar-e-queimadas-povo-esta-sem-respirar/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Afonso Bezerra",
+   "data_iso": "2026-12-30T19:35:03+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/30/moradores-de-santarem-pa-protestam-contra-poluicao-do-ar-e-queimadas-povo-esta-sem-respirar/",
+   "tags": [
+    "Crise Climática",
+    "amazônia em perigo",
+    "auricélia arapiuns",
+    "capacidade hospitalar",
+    "cobrança de ações",
+    "concentração de poluentes"
+   ]
+  },
+  {
+   "id": "terras-raras-e-os-caminhos-para-um-projeto-de-desenvolvimento-nacional-2",
+   "titulo": "Terras raras e os caminhos para um projeto de desenvolvimento nacional",
+   "resumo": "A disputa entre Estados Unidos e China pelo controle dos minerais estratégicos se tornou um dos eixos centrais da geopolítica atual. Esses minerais são indispensáveis para a produção de armamentos, drones e aviões, para as tecnologias...",
+   "corpo_html": "A disputa entre Estados Unidos e China pelo controle dos minerais estratégicos se tornou um dos eixos centrais da geopolítica atual. Esses minerais são indispensáveis para a produção de armamentos, drones e aviões, para as tecnologias digitais, a inteligência artificial e para a transição energética. Controlar suas reservas, sua extração e seu processamento significa, portanto, […]\n<p><a href=\"https://www.brasildefato.com.br/colunista/marina-paula/2026/12/30/terras-raras-e-os-caminhos-para-um-projeto-de-desenvolvimento-nacional-2/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Marina Paula Oliveira",
+   "data_iso": "2026-12-30T19:14:36+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/colunista/marina-paula/2026/12/30/terras-raras-e-os-caminhos-para-um-projeto-de-desenvolvimento-nacional-2/",
+   "tags": []
+  },
+  {
+   "id": "2027-e-o-que-vira",
+   "titulo": "2027 e o que virá",
+   "resumo": "",
+   "corpo_html": "",
+   "imagem": "",
+   "autor": "Valerio Arcary",
+   "data_iso": "2026-12-30T19:12:57+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/colunista/valerio-arcary/2026/12/30/2027-e-o-que-vira/",
+   "tags": [
+    "amazônia",
+    "bolsonarismo",
+    "brasil",
+    "Brasil 2027",
+    "capitalismo",
+    "classe dominante"
    ]
   },
   {
@@ -76,26 +531,6 @@ window.GM_DADOS = {
     "pena",
     "Lei da Dosimetria",
     "Alexandre de Moraes"
-   ]
-  },
-  {
-   "id": "marina-silva-fora-do-ministerio-do-meio-ambiente-sera-ausencia-enorme-diz-especialista",
-   "titulo": "Marina Silva fora do Ministério do Meio Ambiente será ‘ausência enorme’, diz especialista",
-   "resumo": "O presidente Lula deve anunciar Jorge Viana, ex-governador do Acre, ainda nesta quarta-feira (30) para comandar o Ministério do Meio Ambiente. Isso contraria grande parte da ala progressista e de ambientalistas que queriam a recondução de...",
-   "corpo_html": "O presidente Lula deve anunciar Jorge Viana, ex-governador do Acre, ainda nesta quarta-feira (30) para comandar o Ministério do Meio Ambiente. Isso contraria grande parte da ala progressista e de ambientalistas que queriam a recondução de Marina Silva à pasta. Em entrevista ao Conexão BdF, da Rádio Brasil de Fato, Márcio Astrini, secretário-executivo do Observatório […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/30/marina-silva-fora-do-ministerio-do-meio-ambiente-sera-ausencia-enorme-diz-especialista/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "José Bernardes",
-   "data_iso": "2026-12-30T18:36:28+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/30/marina-silva-fora-do-ministerio-do-meio-ambiente-sera-ausencia-enorme-diz-especialista/",
-   "tags": [
-    "Rádio Brasil de Fato",
-    "5 mil",
-    "academia de pilotos",
-    "acre",
-    "ambientalistas",
-    "Autoridade Climática"
    ]
   },
   {
@@ -155,26 +590,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "sabesp-recebe-multa-por-poluir-cinco-praias-em-cidade-da-baixada-santista",
-   "titulo": "Sabesp recebe multa por poluir cinco praias em cidade da Baixada Santista",
-   "resumo": "A Companhia de Saneamento Básico de São Paulo (Sabesp) foi multada pela Prefeitura de Itanhaém, na Baixada Santista, por poluir pelo menos cinco praias da região. A fiscalização ambiental identificou, entre os dias 17 e 18 dezembro, o...",
-   "corpo_html": "A Companhia de Saneamento Básico de São Paulo (Sabesp) foi multada pela Prefeitura de Itanhaém, na Baixada Santista, por poluir pelo menos cinco praias da região. A fiscalização ambiental identificou, entre os dias 17 e 18 dezembro, o extravasamento do sistema de esgosto na região. O valor da multa pode chegar a R$ 2,25 milhões. […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/30/sabesp-recebe-multa-por-poluir-cinco-praias-em-cidade-da-baixada-santista/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-30T18:14:14+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/30/sabesp-recebe-multa-por-poluir-cinco-praias-em-cidade-da-baixada-santista/",
-   "tags": [
-    "Geral",
-    "25 milhões",
-    "alta temporada",
-    "baixada santista",
-    "balneabilidade das praias",
-    "cobranças indevidas"
-   ]
-  },
-  {
    "id": "ligue-180-orientacoes-contra-violencia-mais-que-dobram-em-dezembro",
    "titulo": "Ligue 180: orientações contra violência mais que dobram em dezembro",
    "resumo": "No mês de dezembro, a Central de Atendimento à Mulher (Ligue 180) registrou o dobro de atendimentos relativos a pedidos de orientações sobre enfrentamento à violência contra as mulheres, em comparação com o mesmo período de 2025. As...",
@@ -193,26 +608,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "ao-atacar-cuba-trump-sinaliza-desejo-de-consolidar-uma-grande-america-do-norte-afirma-hist",
-   "titulo": "Ao atacar Cuba, Trump sinaliza desejo de consolidar ‘uma grande América do Norte’, afirma historiador",
-   "resumo": "A reunião do Conselho de Segurança da ONU terminou sem uma resolução prática sobre a agressão militar dos Estados Unidos contra Cuba, mostrando que o governo Donald Trump poderá sair, mais uma vez, impune. Paralelamente, na noite desta...",
-   "corpo_html": "A reunião do Conselho de Segurança da ONU terminou sem uma resolução prática sobre a agressão militar dos Estados Unidos contra Cuba, mostrando que o governo Donald Trump poderá sair, mais uma vez, impune. Paralelamente, na noite desta terça-feira (29), o Escudo das Américas emitiu um comunicado conjunto em apoio ao ataque de Trump. Em […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/30/ao-atacar-cuba-trump-sinaliza-desejo-de-consolidar-uma-grande-america-do-norte-afirma-historiador/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "José Bernardes",
-   "data_iso": "2026-12-30T17:33:53+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/30/ao-atacar-cuba-trump-sinaliza-desejo-de-consolidar-uma-grande-america-do-norte-afirma-historiador/",
-   "tags": [
-    "Internacional",
-    "agressão militar dos EUA contra Cuba",
-    "Brasil e México",
-    "conexão bdf",
-    "conflito internacional",
-    "Conselho de Segurança da ONU"
-   ]
-  },
-  {
    "id": "ebc-tera-programacao-especial-para-cobertura-da-posse-e-de-shows",
    "titulo": "EBC terá programação especial para cobertura da posse e de shows",
    "resumo": "A Empresa Brasil de Comunicação (EBC) prepara uma programação especial para a próxima terça-feira (5), quando acontece a posse do presidente Luiz Inácio Lula da Silva e do vice-presidente Geraldo Alckmin. A partir das 8h, a TV Brasil abre...",
@@ -227,26 +622,6 @@ window.GM_DADOS = {
     "posse presidencial",
     "TV Brasil",
     "EBC"
-   ]
-  },
-  {
-   "id": "apagao-no-rio-em-meio-a-onda-de-calor-expoe-falta-de-planejamento-para-mudancas-climaticas",
-   "titulo": "Apagão no Rio em meio à onda de calor expõe falta de planejamento para mudanças climáticas, diz engenheiro",
-   "resumo": "Mais de 24 mil unidades consumidoras do Rio de Janeiro (RJ) permanecem sem energia elétrica diante de uma das mais fortes ondas de calor. Às 13h50 desta quarta-feira (30), o painel de ocorrências da Light, uma das concessionárias que atuam...",
-   "corpo_html": "Mais de 24 mil unidades consumidoras do Rio de Janeiro (RJ) permanecem sem energia elétrica diante de uma das mais fortes ondas de calor. Às 13h50 desta quarta-feira (30), o painel de ocorrências da Light, uma das concessionárias que atuam no estado, indicava 24.014 unidades sem luz. Pela manhã, eram mais de 32 mil. O […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/30/apagao-no-rio-em-meio-a-onda-de-calor-expoe-falta-de-planejamento-para-mudancas-climaticas-diz-engenheiro/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Afonso Bezerra",
-   "data_iso": "2026-12-30T17:05:40+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/30/apagao-no-rio-em-meio-a-onda-de-calor-expoe-falta-de-planejamento-para-mudancas-climaticas-diz-engenheiro/",
-   "tags": [
-    "Cidades",
-    "adaptação à temperatura",
-    "adaptação climática",
-    "adaptação da rede elétrica",
-    "aneel",
-    "apagão"
    ]
   },
   {
@@ -281,26 +656,6 @@ window.GM_DADOS = {
     "Emergência Ambiental",
     "Rio de Janeiro",
     "Energia"
-   ]
-  },
-  {
-   "id": "fim-de-ano-em-pernambuco-e-marcado-por-desaparecimentos-no-grande-recife-e-sertao",
-   "titulo": "Fim de ano em Pernambuco é marcado por desaparecimentos no Grande Recife e Sertão",
-   "resumo": "No Recife, estudante está sumida após viagem em mototáxi; Em Petrolina, estudante desaparece após abordagem policial Fonte",
-   "corpo_html": "No Recife, estudante está sumida após viagem em mototáxi; Em Petrolina, estudante desaparece após abordagem policial\n<p><a href=\"https://www.brasildefato.com.br/2026/12/30/fim-de-ano-em-pernambuco-e-marcado-por-desaparecimentos-no-grande-recife-e-sertao/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-30T16:40:48+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/30/fim-de-ano-em-pernambuco-e-marcado-por-desaparecimentos-no-grande-recife-e-sertao/",
-   "tags": [
-    "Cidades",
-    "desaparecimento",
-    "pernambuco",
-    "petrolina",
-    "pm",
-    "recife"
    ]
   },
   {
@@ -408,26 +763,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "moro-escolhe-condenado-por-improbidade-para-a-amep-e-multado-por-licitacao-irregular-para-",
-   "titulo": "Moro indica condenado por improbidade para a Amep e multado por licitação irregular para o DER no Paraná",
-   "resumo": "O recuo na indicação de Richard Golba não encerra a lista de nomes com antecedentes de improbidade administrativa ou punições por órgãos de controle no futuro governo do Paraná. Sergio Moro (PL), ex-juiz da Lava Jato que fez do combate à...",
-   "corpo_html": "O recuo na indicação de Richard Golba não encerra a lista de nomes com antecedentes de improbidade administrativa ou punições por órgãos de controle no futuro governo do Paraná. Sergio Moro (PL), ex-juiz da Lava Jato que fez do combate à corrupção uma bandeira política, escolheu para uma diretoria da Agência de Assuntos Metropolitanos do […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/30/moro-escolhe-condenado-por-improbidade-para-a-amep-e-multado-por-licitacao-irregular-para-o-der/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Bruno Soares",
-   "data_iso": "2026-12-30T14:06:41+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/30/moro-escolhe-condenado-por-improbidade-para-a-amep-e-multado-por-licitacao-irregular-para-o-der/",
-   "tags": [
-    "4 milhões",
-    "48 milhão",
-    "alteração de edital",
-    "amep",
-    "bloqueio de ativos",
-    "certidão negativa"
-   ]
-  },
-  {
    "id": "saude-aciona-forca-nacional-do-sus-para-enfrentar-calor-extremo-no-rio",
    "titulo": "Saúde aciona Força Nacional do SUS para enfrentar calor extremo no Rio",
    "resumo": "O Ministério da Saúde acionou a Força Nacional do Sistema Único de Saúde (SUS) no Rio de Janeiro para apoiar o enfrentamento ao calor extremo na região. As equipes vão reforçar a capacidade de resposta da rede assistencial na capital e na...",
@@ -444,86 +779,6 @@ window.GM_DADOS = {
     "Força Nacional do SUS",
     "calor",
     "emergência ambiental"
-   ]
-  },
-  {
-   "id": "defensoria-cobra-plano-de-acao-de-equatorial-e-rge-apos-interrupcoes-prolongadas-de-energi",
-   "titulo": "Defensoria cobra plano de ação de Equatorial e RGE após interrupções prolongadas de energia no RS",
-   "resumo": "A Defensoria Pública do Estado do Rio Grande do Sul (DPE/RS), por meio do Núcleo de Defesa do Consumidor e de Tutelas Coletivas (Nudecontu), expediu, nesta terça-feira (29), dois ofícios requisitando informações e providências urgentes às...",
-   "corpo_html": "A Defensoria Pública do Estado do Rio Grande do Sul (DPE/RS), por meio do Núcleo de Defesa do Consumidor e de Tutelas Coletivas (Nudecontu), expediu, nesta terça-feira (29), dois ofícios requisitando informações e providências urgentes às concessionárias de energia CEEE Grupo Equatorial e RGE Sul Distribuidora de Energia (CPFL RGE). A medida é motivada pelas […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/30/defensoria-cobra-plano-de-acao-de-equatorial-e-rge-apos-interrupcoes-prolongadas-de-energia-no-rs/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Sul21",
-   "data_iso": "2026-12-30T13:45:02+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/30/defensoria-cobra-plano-de-acao-de-equatorial-e-rge-apos-interrupcoes-prolongadas-de-energia-no-rs/",
-   "tags": [
-    "Cidades",
-    "72 municípios afetados",
-    "Agência Nacional de Energia Elétrica",
-    "assistente virtual Clara",
-    "canais de comunicação",
-    "CEEE Equatorial"
-   ]
-  },
-  {
-   "id": "dezoito-mulheres-foram-vitimas-de-feminicidio-no-norte-e-noroeste-do-rio-grande-do-sul-em-",
-   "titulo": "Dezoito mulheres foram vítimas de feminicídio no norte e noroeste do Rio Grande do Sul em 2026",
-   "resumo": "Glória era professora. Maria Lourdes tinha uma filha que tentava se manter por perto. Noraysis e Evelin estão entre as mais jovens. Elas fazem parte das 18 mulheres mortas por feminicídio no norte e noroeste do Rio Grande do Sul em 2026,...",
-   "corpo_html": "Glória era professora. Maria Lourdes tinha uma filha que tentava se manter por perto. Noraysis e Evelin estão entre as mais jovens. Elas fazem parte das 18 mulheres mortas por feminicídio no norte e noroeste do Rio Grande do Sul em 2026, ano em que o estado superou o número de vítimas registrado em 2025. […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/30/dezoito-mulheres-foram-vitimas-de-feminicidio-no-norte-e-noroeste-do-rio-grande-do-sul-em-2026/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-30T13:16:57+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/30/dezoito-mulheres-foram-vitimas-de-feminicidio-no-norte-e-noroeste-do-rio-grande-do-sul-em-2026/",
-   "tags": [
-    "Direitos Humanos",
-    "feminicídio 2026",
-    "feminicídio e medidas protetivas",
-    "feminicídio e políticas públicas",
-    "feminicídio e violência doméstica",
-    "feminicídio em 2026"
-   ]
-  },
-  {
-   "id": "diogenes-goleiro-do-santos-e-encontrado-morto-em-buzios-rj-acidente-de-lancha-matou-quatro",
-   "titulo": "Diógenes, goleiro do Santos, é encontrado morto em Búzios (RJ); acidente de lancha matou quatro pessoas",
-   "resumo": "O goleiro do Santos Diógenes Vinicius da Silva, de 25 anos, foi encontrado morto nesta quarta-feira (30) em Armação dos Búzios (RJ). Ele estava desaparecido desde terça-feira (29), quando a lancha em que passeava com a família tombou na...",
-   "corpo_html": "O goleiro do Santos Diógenes Vinicius da Silva, de 25 anos, foi encontrado morto nesta quarta-feira (30) em Armação dos Búzios (RJ). Ele estava desaparecido desde terça-feira (29), quando a lancha em que passeava com a família tombou na Praia dos Ossos. A identificação do corpo foi confirmada pelo delegado Lauro Coelho Ferreira Neto, responsável […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/30/diogenes-goleiro-do-santos-e-encontrado-morto-em-buzios-rj-acidente-de-lancha-matou-quatro-pessoas/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-30T13:08:33+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/30/diogenes-goleiro-do-santos-e-encontrado-morto-em-buzios-rj-acidente-de-lancha-matou-quatro-pessoas/",
-   "tags": [
-    "Geral",
-    "acidente de lancha",
-    "acidente marítimo",
-    "autorização para transporte",
-    "babá morta",
-    "Búzios"
-   ]
-  },
-  {
-   "id": "melo-confirma-impacto-da-escala-5x2-no-preco-da-passagem-de-onibus-em-porto-alegre",
-   "titulo": "Melo confirma impacto da escala 5×2 no preço da passagem de ônibus em Porto Alegre",
-   "resumo": "O prefeito de Porto Alegre, Sebastião Melo (MDB), confirmou que a passagem de ônibus da Capital vai subir em janeiro e que o cálculo do reajuste incluirá o impacto da escala 5×2. Em novembro, ele já havia associado o fim da escala 6×1 a...",
-   "corpo_html": "O prefeito de Porto Alegre, Sebastião Melo (MDB), confirmou que a passagem de ônibus da Capital vai subir em janeiro e que o cálculo do reajuste incluirá o impacto da escala 5×2. Em novembro, ele já havia associado o fim da escala 6×1 a uma tarifa mais cara. O novo valor será divulgado na segunda […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/30/melo-confirma-impacto-da-escala-5x2-no-preco-da-passagem-de-onibus-em-porto-alegre/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-30T13:06:42+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/30/melo-confirma-impacto-da-escala-5x2-no-preco-da-passagem-de-onibus-em-porto-alegre/",
-   "tags": [
-    "Transporte",
-    "30",
-    "307 linhas ônibus",
-    "600 mil passageiros dia",
-    "aumento passagem",
-    "aumento tarifa 2027"
    ]
   },
   {
@@ -564,26 +819,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "acidente-de-lancha-em-buzios-rj-deixa-tres-mortos-goleiro-do-santos-esta-desaparecido",
-   "titulo": "Acidente de lancha em Búzios (RJ) deixa três mortos; goleiro do Santos está desaparecido",
-   "resumo": "Três pessoas morreram em um acidente de lancha na Praia dos Ossos, em Armação dos Búzios (RJ), na terça-feira (29). As equipes de resgate prosseguem nesta quarta-feira (30) com as buscas pelo goleiro do Santos Diógenes Vinicius da Silva,...",
-   "corpo_html": "Três pessoas morreram em um acidente de lancha na Praia dos Ossos, em Armação dos Búzios (RJ), na terça-feira (29). As equipes de resgate prosseguem nesta quarta-feira (30) com as buscas pelo goleiro do Santos Diógenes Vinicius da Silva, de 25 anos, que está desaparecido. As vítimas são a mãe do jogador, Vilma Maria Silva, […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/30/acidente-de-lancha-em-buzios-rj-deixa-tres-mortos-goleiro-do-santos-esta-desaparecido/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-30T12:15:27+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/30/acidente-de-lancha-em-buzios-rj-deixa-tres-mortos-goleiro-do-santos-esta-desaparecido/",
-   "tags": [
-    "Cidades",
-    "acidente com crianças",
-    "acidente com lancha alugada",
-    "acidente com ondas altas",
-    "acidente de lancha",
-    "acidente marítimo no Brasil"
-   ]
-  },
-  {
    "id": "tv-brasil-celebra-2027-com-shows-exclusivos-do-trem-do-samba",
    "titulo": "TV Brasil celebra 2027 com shows exclusivos do Trem do Samba",
    "resumo": "Para celebrar a virada para o ano de 2027 em alto astral, a TV Brasil apresenta nesta quinta-feira (31), às 23h30, as principais atrações do Trem do Samba, tradicional evento da agenda cultural carioca acompanhado pela emissora pública no...",
@@ -600,6 +835,19 @@ window.GM_DADOS = {
     "EBC",
     "Trem do Samba"
    ]
+  },
+  {
+   "id": "1855278",
+   "titulo": "Haiti rumo a 2027: segurança \"tem melhoras\", mas paz ainda não está garantida",
+   "resumo": "Na sua última visita oficial ao país caribenho, a vice-secretária-geral Amina Mohammed, visitou o país, e contou à ONU News ver esperança nas mulheres e nos jovens; violência, deslocamento e preparação das eleições continuam sendo desafios...",
+   "corpo_html": "Na sua última visita oficial ao país caribenho, a vice-secretária-geral Amina Mohammed, visitou o país, e contou à ONU News ver esperança nas mulheres e nos jovens; violência, deslocamento e preparação das eleições continuam sendo desafios urgentes.\n&nbsp;",
+   "imagem": "dados/imagens/1855278.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-30T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855278",
+   "tags": []
   },
   {
    "id": "1855274",
@@ -639,26 +887,6 @@ window.GM_DADOS = {
    "fonte": "ONU News",
    "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855270",
    "tags": []
-  },
-  {
-   "id": "trump-flavio-bolsonaro-e-van-hattem-conquistam-o-trofeu-escrotidao-2026",
-   "titulo": "Trump, Flávio Bolsonaro e Van Hattem conquistam o Troféu Escrotidão 2026",
-   "resumo": "Depois das agressões contra Cuba e Irã e seu apoio irrestrito ao genocídio praticado por Israel em Gaza, o presidente Donald Trump foi, mais uma vez, agraciado com o Troféu Escrotidão no segmento internacional da premiação. Esta foi, pelo...",
-   "corpo_html": "Depois das agressões contra Cuba e Irã e seu apoio irrestrito ao genocídio praticado por Israel em Gaza, o presidente Donald Trump foi, mais uma vez, agraciado com o Troféu Escrotidão no segmento internacional da premiação. Esta foi, pelo menos, a decisão da confraria Bagassa que acaba de eleger seus destaques negativos de 2026. “Nesse […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/30/trump-flavio-bolsonaro-e-van-hattem-conquistam-o-trofeu-escrotidao-2026/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-30T12:00:00+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/30/trump-flavio-bolsonaro-e-van-hattem-conquistam-o-trofeu-escrotidao-2026/",
-   "tags": [
-    "Geral",
-    "Antônio Oliveira",
-    "Bagassa",
-    "Benyamin Netanyahu",
-    "Carlos Bastos",
-    "comentários polêmicos"
-   ]
   },
   {
    "id": "justica-decreta-prisao-de-homem-suspeito-de-atear-fogo-loja-no-rio",
@@ -767,26 +995,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "receita-paga-lote-da-malha-fina-do-imposto-de-renda-nesta-quarta",
-   "titulo": "Receita paga lote da malha fina do Imposto de Renda nesta quarta",
-   "resumo": "Cerca de 141 mil contribuintes que caíram na malha fina e regularizaram as pendências com o Fisco acertarão as contas com o Leão. A Receita Federal paga nesta quarta-feira (30) o lote da malha fina de dezembro. O lote também contempla...",
-   "corpo_html": "<p>Cerca de 141 mil contribuintes que caíram na malha fina e regularizaram as pendências com o Fisco acertarão as contas com o Leão. <strong>A Receita Federal paga nesta quarta-feira (30) o lote da malha fina de dezembro. </strong>O lote também contempla restituições residuais de anos anteriores.</p>\n\n<p>O pagamento será feito ao longo do dia. Ao todo, 141.594 contribuintes recebem R$ 498,5 milhões. Desse total, R$ 332,27 milhões vão para contribuintes com prioridade legal no reembolso.</p>\n\n<p>As restituições estão distribuídas da seguinte forma:</p>\n\n<ul>\n\t<li>90.968 contribuintes que usaram a declaração pré-preenchida e/ou optaram simultaneamente por receber a restituição via Pix (prioridade não prevista por lei);</li>\n\t<li>24.690 contribuintes de 60 a 79 anos (prioridade legal);</li>\n\t<li>11.402 contribuintes sem prioridade;</li>\n\t<li>5.678 contribuintes cuja maior fonte de renda seja o magistério (prioridade legal);</li>\n\t<li>5.195 contribuintes acima de 80 anos (prioridade legal);</li>\n\t<li>3.661 contribuintes com deficiência física ou mental ou doença grave (prioridade legal).</li>\n</ul>\n\n<p><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-abre-consulta-lote-da-malha-fina-do-imposto-de-renda\" target=\"_blank\" rel=\"noopener nofollow\">Aberta no último dia 22</a>, a consulta pode ser feita na <a href=\"https://www.gov.br/receitafederal/pt-br\" target=\"_blank\" rel=\"noopener nofollow\">página da Receita Federal</a> na internet. Basta o contribuinte clicar em Meu Imposto de Renda e, em seguida, no botão Consultar a Restituição. Também é possível fazer a consulta no aplicativo da Receita Federal para <em>tablets</em> e <em>smartphones</em>.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da Agência Brasil no WhatsApp</a></p>\n\nPagamento\n\n<p><strong>O pagamento será feito na conta ou na chave Pix do tipo CPF informada na declaração do Imposto de Renda.</strong> Caso o contribuinte não esteja na lista, deverá entrar no <a href=\"https://cav.receita.fazenda.gov.br/\" target=\"_blank\" rel=\"noopener nofollow\">Centro Virtual de Atendimento ao Contribuinte</a> (e-CAC) e tirar o extrato da declaração. Se verificar uma pendência, pode enviar uma declaração retificadora e esperar os próximos lotes da malha fina.</p>\n\n<p>Se por algum motivo a restituição não for depositada na conta informada na declaração, como no caso de conta desativada, os valores ficarão disponíveis para resgate por até um ano no Banco do Brasil.</p>\n\n<p>Nesse caso, o cidadão poderá agendar o crédito em qualquer conta bancária em seu nome, por meio do <a href=\"https://www.bb.com.br/irpf\" target=\"_blank\" rel=\"noopener nofollow\">Portal BB</a> ou ligando para a Central de Relacionamento do banco, nos telefones 4004-0001 (capitais), 0800-729-0001 (demais localidades) e 0800-729-0088 (telefone especial exclusivo para deficientes auditivos).</p>\n\n<p>Caso o contribuinte não resgate o valor de sua restituição depois de um ano, deverá requerer o valor no Portal e-CAC. Ao entrar na página, o cidadão deve acessando o menu Declarações e Demonstrativos, clicar em Meu Imposto de Renda e, em seguida, no campo Solicitar restituição não resgatada na rede bancária.</p>",
-   "imagem": "dados/imagens/receita-paga-lote-da-malha-fina-do-imposto-de-renda-nesta-quarta.jpg",
-   "autor": "Wellton Máximo – Repórter da Agência Brasil",
-   "data_iso": "2026-12-30T07:14:00-03:00",
-   "editoria": "Economia",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-paga-lote-da-malha-fina-do-imposto-de-renda-nesta-quarta",
-   "tags": [
-    "Receita Federal",
-    "IRPF",
-    "Imposto de Renda",
-    "restituição",
-    "lote residual",
-    "malha fina"
-   ]
-  },
-  {
    "id": "lula-telefona-para-presidente-de-cuba-e-presta-solidariedade",
    "titulo": "Lula telefona para presidente de Cuba e presta solidariedade",
    "resumo": "O presidente Luiz Inácio Lula da Silva telefonou nesta terça-feira (29) para o presidente de Cuba, Miguel Díaz-Canel, para prestar solidariedade após os ataques dos Estados Unidos a Havana. De acordo com o Palácio do Planalto, Lula...",
@@ -838,22 +1046,6 @@ window.GM_DADOS = {
    "tags": [
     "TCE",
     "Rio Tietê"
-   ]
-  },
-  {
-   "id": "brasil-aciona-lei-da-reciprocidade-contra-uniao-europeia",
-   "titulo": "Brasil aciona Lei da Reciprocidade contra União Europeia",
-   "resumo": "O governo brasileiro informou, nesta terça-feira (29), que acionou mecanismos previstos na Lei da Reciprocidade Econômica para adoção de “contramedidas provisórias” em relação à União Europeia (UE) devido a restrições impostas pelo bloco a...",
-   "corpo_html": "<p><strong>O governo brasileiro informou, nesta terça-feira (29), que acionou mecanismos previstos na Lei da Reciprocidade Econômica para adoção de “contramedidas provisórias” em relação à União Europeia (UE) devido a <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/ue-suspende-carnes-do-brasil-entenda-impacto-e-proximos-passos\" target=\"_blank\" rel=\"noopener nofollow\">restrições impostas pelo bloco a exportações do Brasil</a>. </strong></p>\n\n<blockquote>\n<p>“O pleito fundamenta-se na manutenção injustificada das restrições às exportações brasileiras de carne de aves e mel, apesar dos resultados amplamente favoráveis da auditoria realizada pela própria Comissão Europeia”, diz a <a href=\"http://https://www.gov.br/mre/pt-br/canais_atendimento/imprensa/notas-a-imprensa/acionamento-da-lei-de-reciprocidade-economica-em-relacao-a-uniao-europeia-2013-nota-conjunta-mre-mapa\" target=\"_blank\" rel=\"noopener nofollow\">nota interministerial.</a></p>\n</blockquote>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/uniao-europeia-sinaliza-retomada-de-compras-de-frango-e-mel-do-brasil\" target=\"_blank\" rel=\"noopener nofollow\">União Europeia sinaliza retomada de compras de frango e mel do Brasil.</a></li></ul>O comunicado conjunto do Ministério das Relações Exteriores (MRE) e do Ministério da Agricultura e Pecuária (Mapa) justifica que <strong>a ação foi necessária devido “à falta de transparência e previsibilidade, bem como o tratamento discriminatório dispensado ao Brasil”.</strong></p>\n\n<p>O governo informou que permanece aberto ao diálogo com a União Europeia, mas que usará os instrumentos jurídicos para defender os “legítimos interesses” comerciais do Brasil.</p>\n\n<p>“O recurso ao rito de adoção de contramedidas provisórias visa a conferir maior celeridade à resposta brasileira, evitar o agravamento dos prejuízos ao setor produtivo nacional e resguardar o equilíbrio das concessões comerciais negociadas no âmbito do Acordo Mercosul-UE”, conclui o comunicado conjunto.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no WhatsApp</a></p>\n\nUnião Europeia\n\n<p><strong>A Comissão da União Europeia argumenta que as restrições a essas exportações brasileiras foram adotadas por causa da suspeita da utilização de antimicrobianos na pecuária do país</strong>, imposições essas que também seriam impostas aos agricultores europeus.</p>\n\n<p>“O restabelecimento das autorizações depende das garantias prestadas e de sua validação de acordo com os procedimentos europeus, setor por setor”, disse <a href=\"https://france.representation.ec.europa.eu/informations-et-evenements/informations/suspension-de-limportation-de-certains-produits-bresiliens-faire-respecter-les-exigences-europeennes-2026-11-11_fr\" target=\"_blank\" rel=\"noopener nofollow\">comunicado da UE</a> publicado no dia 11 de novembro.</p>\n\n<p>O governo brasileiro, por sua vez, contesta esse entendimento e afirma que a legislação nacional já restringe o uso de antimicrobianos como promotores de crescimento, seguindo referências internacionais.</p>\n\n<p>No final de outubro, uma auditoria realizada no Brasil concluiu que as obrigações dos exportadores “estavam plenamente operacionais e apresentaram provas suficientes do seu funcionamento eficaz”. Contudo, a proibição segue vigente.  </p>\n\nLei da Reciprocidade\n\n<p>Aprovada no Congresso Nacional e sancionada pelo presidente Luiz Inácio Lula da Silva em 11 de abril de 2025, a <a href=\"http://https://agenciabrasil.ebc.com.br/economia/noticia/2026-07/entenda-lei-de-reciprocidade-que-o-brasil-pode-adotar-contra-os-eua\" target=\"_blank\" rel=\"noopener nofollow\">Lei da Reciprocidade</a> (nº 15.122) foi motivada, entre outros motivos, pelos tarifaços aplicados pelos Estados Unidos contra o Brasil.  </p>\n\n<p>A lei estabelece mecanismos de respostas do Brasil a ações, políticas ou práticas unilaterais de outro país que impacte negativamente a competitividade econômica do Brasil. Ou seja, se um país adota uma medida que prejudique o comércio brasileiro, o governo pode adotar contramedidas na mesma proporção do prejuízo econômico causado ao Brasil.</p>\n\n<p>Dentre essas contramedidas, o Brasil pode impor tributos ou taxas, acabar com isenções ou modificar tarifas de importação, além de restringir importações de bens ou serviços.</p>",
-   "imagem": "dados/imagens/brasil-aciona-lei-da-reciprocidade-contra-uniao-europeia.jpg",
-   "autor": "Lucas Pordeus León - Repórter da Agência Brasil",
-   "data_iso": "2026-12-29T19:58:00-03:00",
-   "editoria": "Economia",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-aciona-lei-da-reciprocidade-contra-uniao-europeia",
-   "tags": [
-    "União Europeia",
-    "Lei da Reciprocidade Econômica"
    ]
   },
   {
@@ -942,23 +1134,6 @@ window.GM_DADOS = {
     "Sabesp",
     "abastecimento de água",
     "Taubaté"
-   ]
-  },
-  {
-   "id": "subsidios-aos-combustiveis-impediram-superavit-em-2026-diz-tesouro",
-   "titulo": "Subsídios aos combustíveis impediram superávit em 2026, diz Tesouro",
-   "resumo": "O governo federal teria alcançado superávit primário em 2026 se não fossem as medidas adotadas para conter a alta dos combustíveis provocada pela guerra no Oriente Médio. A afirmação foi feita nesta terça-feira (29) pelo secretário do...",
-   "corpo_html": "<p><strong>O governo federal teria alcançado superávit primário em 2026 se não fossem as medidas adotadas para conter a alta dos combustíveis provocada pela guerra no Oriente Médio. </strong>A afirmação foi feita nesta terça-feira (29) pelo secretário do Tesouro Nacional, Daniel Cardoso Leal.</p>\n\n<blockquote>\n<p>“Se você tirar todas as medidas de contenção do preço dos combustíveis, teria, sim, um superávit primário positivo este ano”, disse ele durante entrevista coletiva sobre os resultados das contas públicas de novembro.</p>\n</blockquote>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/projeto-quer-retirar-r-105-bi-em-subsidios-ao-diesel-da-meta-fiscal\" target=\"_blank\" rel=\"noopener nofollow\">Projeto quer retirar R$ 10,5 bi em subsídios ao diesel da meta fiscal.</a></li></ul>Segundo o secretário, o governo fez esforços para cumprir o objetivo de entregar superávit até o fim do mandato, mas precisou enfrentar dificuldades imprevistas. \"Não é uma quebra de promessa feita pelo governo\", acrescentou.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no WhatsApp</a></p>\n\n<p>De janeiro a novembro, o Governo Central acumulou déficit primário de R$ 47 bilhões. Em 12 meses, o resultado negativo chegou a R$ 23,8 bilhões, equivalente a 0,18% do Produto Interno Bruto (PIB). O resultado primário representa a diferença entre receitas e despesas, sem considerar os juros da dívida pública.</p>\n\nSubsídios aos combustíveis\n\n<p>Desde março, o <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-10/tributos-da-gasolina-sao-zerados-e-subsidios-combustiveis-ampliados\" target=\"_blank\" rel=\"noopener nofollow\">governo adotou subsídios e desonerações tributárias</a> para conter a alta dos combustíveis provocada pelo conflito no Oriente Médio. As medidas foram ampliadas e prorrogadas ao longo do ano, abrangendo diesel, gasolina e etanol.</p>\n\n<p><strong>Segundo o Tesouro, os pagamentos de subvenções aos combustíveis chegaram a R$ 52,1 bilhões até 27 de dezembro, equivalentes a 89% da dotação orçamentária atualizada de R$ 58,4 bilhões.</strong> O diesel respondeu por 93% dos pagamentos.</p>\n\n<p>Sobre a continuidade das medidas, Leal afirmou que o governo avalia periodicamente a necessidade de renová-las. \"É necessário, em algum momento, pensar numa retirada desses subsídios ou subvenções aos combustíveis\", disse.</p>\n\n<p>O secretário não apresentou uma data para a retirada dos incentivos. Segundo ele, caberá à futura equipe econômica avaliar o momento adequado para mantê-los ou começar a reduzi-los. Leal também manifestou a expectativa de que o conflito perca intensidade e os preços internacionais do petróleo recuem, diminuindo os custos das subvenções.</p>\n\n<p>A possibilidade de retirada gradual <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/governo-deve-renovar-subsidio-ao-diesel-por-mais-30-dias\" target=\"_blank\" rel=\"noopener nofollow\">já havia sido mencionada em novembro</a> pelo ministro do Planejamento e Orçamento, Bruno Moretti, que condicionou a redução dos incentivos à melhora das condições do mercado internacional de petróleo.</p>\n\nBalanço fiscal\n\n<p>Ao avaliar os últimos quatro anos, Leal afirmou que houve melhora das contas públicas. <strong>Segundo ele, o déficit estrutural caiu de um patamar próximo ou superior a 2% do PIB para cerca de 0,5% do PIB.</strong></p>\n\n<blockquote>\n<p>\"Houve, sim, um grande avanço na questão de solidez e sustentabilidade fiscal\", afirmou.</p>\n</blockquote>\n\n<p>O secretário destacou os esforços para tornar a tributação mais eficiente e melhorar a distribuição de renda sem prejudicar a população mais vulnerável. Também defendeu que houve melhora dos resultados fiscais ao longo do mandato, apesar das dificuldades enfrentadas.</p>\n\n<p>Leal reconheceu que o governo ainda não alcançou o resultado fiscal pretendido, mas manifestou expectativa de que isso ocorra em 2027.</p>",
-   "imagem": "dados/imagens/subsidios-aos-combustiveis-impediram-superavit-em-2026-diz-tesouro.jpg",
-   "autor": "Pedro Peduzzi - Repórter da Agência Brasil",
-   "data_iso": "2026-12-29T17:33:00-03:00",
-   "editoria": "Economia",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/subsidios-aos-combustiveis-impediram-superavit-em-2026-diz-tesouro",
-   "tags": [
-    "Tesouro Nacional",
-    "subsídios",
-    "Combustíveis"
    ]
   },
   {
@@ -1253,24 +1428,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "ministerio-reforca-combate-em-areas-que-levam-fumaca-santarem",
-   "titulo": "Ministério reforça combate em áreas que levam fumaça a Santarém",
-   "resumo": "A partir desta terça-feira (29), seis aviões Air Tractor, usados no lançamento de água, passam a atuar no combate aos incêndios na Reserva Extrativista (Resex) Verde para Sempre, em Porto de Moz (PA), uma das principais origens da fumaça...",
-   "corpo_html": "<p><strong>A partir desta terça-feira (29), seis aviões Air Tractor, usados no lançamento de água, passam a atuar no <a href=\"https://agenciabrasil.ebc.com.br/tags/incendios-florestais-0\" target=\"_blank\" rel=\"noopener nofollow\">combate aos incêndios</a> na Reserva Extrativista (Resex) Verde para Sempre, em Porto de Moz (PA), uma das principais origens da fumaça que chega a <a href=\"https://agenciabrasil.ebc.com.br/tags/santarem\" target=\"_blank\" rel=\"noopener nofollow\">Santarém</a>. Outras duas aeronaves permanecem em Santarém.</strong></p>\n\n<p>Em nota, o Ministério do Meio Ambiente e Mudança do Clima informou que foram extintos 295 incêndios florestais no Pará. Ao todo, 1.141 profissionais foram mobilizados no estado, sendo 961 no oeste do Pará e 180 nas demais regiões.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/queimadas-no-para-impulsionam-degradacao-florestal-na-amazonia\" target=\"_blank\" rel=\"noopener nofollow\">Queimadas no Pará impulsionam degradação florestal na Amazônia.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/para-tem-recorde-de-area-queimada-em-novembro-119-milhao-de-hectares\" target=\"_blank\" rel=\"noopener nofollow\">Pará tem recorde de área queimada em novembro: 1,19 milhão de hectares.</a></li></ul>No oeste, estavam em campo 162 veículos, quatro embarcações e 17 aeronaves e, no restante do estado, 12 veículos.</p>\n\n<p>Segundo a pasta, a área queimada no Pará vem diminuindo desde outubro, quando foi registrado o pico de 2026, passando de 1,36 milhão de hectares para 917 mil em novembro e 252 mil em dezembro, até o dia 27. Nos 17 municípios da Operação Pará Oeste, foram 632 mil, 415 mil e 121 mil hectares, respectivamente – patamares semelhantes aos de setembro.</p>\n\nAmazônia\n\n<p>Os números mostram que, entre 1º de janeiro e 27 de dezembro, o bioma Amazônia registrou 6,09 milhões de hectares queimados – 58,7% a menos que no mesmo período de 2024, ano do El Niño anterior. No Pará, a redução foi de 48%.</p>\n\n<blockquote>\n<p>“Os incêndios passaram a se concentrar em outra região. Há cerca de um mês, a situação mais crítica estava no Chapadão, perto de Uruará e Santarém. Agora, a atenção está em Porto de Moz, Prainha e Almeirim, incluindo a Resex Verde para Sempre”, destacou o ministério.</p>\n</blockquote>\n\n<p>“Nesses ecossistemas, de vegetação típica de áreas alagáveis, como capins de várzea e aningais, a queima é lenta e incompleta e libera mais partículas, o que produz fumaça mais densa. Os ventos de leste para oeste, ao longo da calha do rio Amazonas, levam essa fumaça em direção a Santarém e ajudam a explicar a piora da qualidade do ar nos últimos dias”, completou a pasta.</p>\n\n<p>Equipes técnicas identificaram aumento localizado de focos de calor em áreas rurais, associado, segundo avaliação preliminar, ao uso do fogo para limpeza de pastagens e manejo de áreas produtivas.</p>\n\n<p>“Os incêndios também são provocados como estratégia de desmatamento e invasão de terras públicas.”</p>\n\nChuvas\n\n<p>A nota alerta que dezembro marca a transição para a estação chuvosa e que as primeiras chuvas podem estimular a retomada do uso do fogo para limpeza e manejo de áreas rurais.</p>\n\n<p>“As chuvas registradas até agora não foram suficientes para reverter os efeitos da estiagem prolongada e a vegetação segue suscetível ao fogo”.</p>\n\nUso do fogo\n\n<p><strong>O <a href=\"https://sistemas.semas.pa.gov.br/legislacao/normas/view/956598\" target=\"_blank\" rel=\"noopener nofollow\">decreto estadual nº 5.767/2026</a>, de 11 de novembro, suspendeu até 12 de março de 2027 as autorizações para uso do fogo no Pará, salvo prorrogação ou alteração normativa.</strong> Em 31 municípios, entre eles Santarém, Porto de Moz, Prainha e Almeirim, a prática está proibida, inclusive a queima controlada.</p>\n\n<blockquote>\n<p>“O uso do fogo sem autorização ou em desacordo com a lei pode configurar crime.”</p>\n</blockquote>",
-   "imagem": "dados/imagens/ministerio-reforca-combate-em-areas-que-levam-fumaca-santarem.jpg",
-   "autor": "Paula Laboissière – Repórter da Agência Brasil",
-   "data_iso": "2026-12-29T11:20:00-03:00",
-   "editoria": "Meio Ambiente",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/ministerio-reforca-combate-em-areas-que-levam-fumaca-santarem",
-   "tags": [
-    "Emergência Ambiental",
-    "Incêndios",
-    "Pará",
-    "Amazônia"
-   ]
-  },
-  {
    "id": "anvisa-determina-recolhimento-de-lote-de-agua-indaia",
    "titulo": "Anvisa determina recolhimento de lote de água Indaiá",
    "resumo": "A Agência Nacional de Vigilância Sanitária (Anvisa) determinou o recolhimento do lote 260718 da água mineral natural sem gás da marca Indaiá. A resolução foi publicada nesta terça-feira (29) no Diário Oficial da União. Em nota, a Anvisa...",
@@ -1416,24 +1573,6 @@ window.GM_DADOS = {
    "tags": []
   },
   {
-   "id": "militante-do-mst-conta-como-esta-havana-apos-ataque-dos-eua",
-   "titulo": "Militante do MST conta como está Havana após ataque dos EUA",
-   "resumo": "Militante do Movimento dos Trabalhadores Rurais Sem Terra (MST), a brasileira Eró Silva vive em Havana há seis meses, onde atua politicamente em um grupo de colaboração e solidariedade do movimento social brasileiro com Cuba. Ela conversou...",
-   "corpo_html": "<p><strong>Militante do <a href=\"https://agenciabrasil.ebc.com.br/tags/mst\" target=\"_blank\" rel=\"noopener nofollow\">Movimento dos Trabalhadores Rurais Sem Terra (MST)</a>, a brasileira Eró Silva vive em Havana há seis meses, onde atua politicamente em um grupo de colaboração e solidariedade do movimento social brasileiro com <a href=\"https://agenciabrasil.ebc.com.br/tags/cuba\" target=\"_blank\" rel=\"noopener nofollow\">Cuba</a>. </strong></p>\n\n<p>Ela conversou com a <strong>Agência Brasil</strong> menos de 24 horas depois do <a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-diz-que-eua-atacaram-alvos-militares-em-cuba\" target=\"_blank\" rel=\"noopener nofollow\">ataque dos Estados Unidos ao país caribenho</a>. No momento do ataque, na madrugada dessa segunda-feira (28), Eró estava em casa, no bairro de Vedado, em Havana, e conta ter ouvido uma explosão de forma distante. </p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-pede-reuniao-do-conselho-de-seguranca-da-onu-para-tratar-de-cuba\" target=\"_blank\" rel=\"noopener nofollow\">Lula pede reunião do Conselho de Segurança da ONU para tratar de Cuba.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lideres-mundiais-condenam-ataques-dos-eua-contra-cuba\" target=\"_blank\" rel=\"noopener nofollow\">Líderes mundiais condenam ataques dos EUA contra Cuba.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-diz-que-cuba-e-ameaca-e-promete-devastacao-caso-haja-retaliacao\" target=\"_blank\" rel=\"noopener nofollow\">Trump diz que Cuba é ameaça e promete devastação caso haja retaliação.</a></li></ul>O <a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-condena-ataques-dos-eua-cuba-flagrante-violacao\" target=\"_blank\" rel=\"noopener nofollow\">Brasil</a> e <a href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lideres-mundiais-condenam-ataques-dos-eua-contra-cuba\" target=\"_blank\" rel=\"noopener nofollow\">outros países</a> condenaram a ofensiva. O governo brasileiro classificou os ataques de “flagrante violação do direito internacional e da Carta das Nações Unidas”.</p>\n\n<!-- scald=484043:medio_4colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=484043 -->\nEró Silva vive em Havana há seis meses e diz que população busca normalidade. <strong>Foto:</strong> <strong>Eró Silva/ Arquivo Pessoal</strong><!--END copyright=484043-->\n\n<p>Na entrevista a seguir, ela descreve um clima de indignação entre os moradores, critica as justificativas norte-americanas e afirma que, apesar da tensão, pretende permanecer no país.</p>\n\n<p><strong>Agência Brasil: </strong>Onde você estava no momento em que o ataque ocorreu? Você chegou a ouvir o bombardeio? </p>\n\n<p><strong>Eró Silva: </strong>No momento do ataque, eu ouvi muito pouco, mas deu para ouvir a explosão. Onde eu estava, na minha casa, não deu para ouvir sirenes e também não houve movimentação no bairro. Aqui existe uma organização de bairro que é para o cuidado e a defesa dos moradores.</p>\n\n<p>Eu fiquei em casa, liguei na Telesur [rede de televisão], fui ouvindo ali as informações e também acompanhando a partir da rede X. Eu moro em Havana, no bairro de Vedado, deu para ouvir [o bombardeio], mas não com tanta intensidade. Não precisei me deslocar, fiquei tranquila na minha casa. </p>\n\n<p>Fiquei aguardando um comunicado oficial das redes sociais ou das páginas cubanas. Isso ocorreu já por volta das 6 horas ou 7 horas da manhã, depois que eles verificaram tudo que tinha acontecido para poder informar. </p>\n\n<blockquote>\n<p>Eu fui me sentindo segura, porque [em caso de emergência] o próprio país poderia informar ou a própria comissão de bairro poderia informar.</p>\n</blockquote>\n\n<p><strong>Agência Brasil: </strong>Como está o fornecimento de energia elétrica e das comunicações? Você está conseguindo se comunicar com a família no Brasil?</p>\n\n<p><strong>Eró Silva: </strong>Não tivemos nenhum tipo de corte de energia elétrica, pelo menos no bairro onde eu moro. Nos últimos meses, desde janeiro de 2026, Cuba tem denunciado o agravamento do bloqueio, principalmente do energético. Cuba tem denunciado os apagões e o quanto isso impacta na sociedade, na vida das pessoas.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da Agência Brasil no WhatsApp</a></p>\n\n<p>Estamos agora no período de inverno em Cuba e existe uma demanda energética menor. Além disso, Cuba vem se preparando nos últimos períodos com uma transição energética a partir de painéis solares e também na organização de suas termelétricas.</p>\n\n<p>Temos mais horas de luz e, neste momento, não tivemos nenhum tipo de corte de energia elétrica. Cuba tem um aplicativo que mostra o mapa do fornecimento de energia e [no período do ataque] era um mapa completo, toda a Havana tinha luz naquele momento. Eu não fiquei nenhum momento sem luz e não fiquei também sem internet.</p>\n\n<p>Consegui acompanhar ao vivo a Telesul, consegui falar com todas as pessoas que estavam buscando informações do Brasil. Tanto meu número cubano quanto meu número brasileiro estão funcionando.</p>\n\n<blockquote>\n<p>Não tive nenhum problema de interrupção de conexão com o celular. Pude falar com a minha família, pude falar com a militância do Movimento Sem Terra, pude falar e dar notícias sobre outras pessoas, pude buscar informações da nossa brigada aqui em Cuba. </p>\n</blockquote>\n\n<p><strong>Agência Brasil: </strong>Houve alguma alteração no cotidiano de vocês? O governo passou alguma orientação?</p>\n\n<p><strong>Eró Silva: </strong>Foi esclarecido pelo governo que foi um o ataque dos Estados Unidos, e que ocorreu em uma zona portuária, em um espaço específico. Foi informado que, infelizmente, uma pessoa ficou ferida. </p>\n\n<p>A orientação era manter a vida acontecendo, os postos de trabalhos abertos, as atividades que pudessem acontecer durante o percurso do dia a dia. Não havia motivos específicos para fazer uma paralisação da cidade ou dos postos de trabalho, além daqueles que estão neste período em recesso por conta do final de ano.</p>\n\n<p>Então não teve uma alteração no nosso cotidiano. Pela manhã, tinha o coletivo que faz a limpeza nas ruas, recolhendo os lixos. Eu não senti, de forma alguma, mudanças na rotina. </p>\n\n<p>Conversando com algumas pessoas que estavam mais em Havana Velha, por exemplo, tudo estava tranquilo, as pessoas estavam despertando para poder ir para o seu trabalho. </p>\n\n<blockquote>\n<p>É um país que se preocupa com o seu povo e um país que está buscando informar aquilo que ocorreu.</p>\n</blockquote>\n\n<p><strong>Agência Brasil: </strong>Qual é o clima entre os cubanos neste momento?</p>\n\n<p><strong>Eró Silva: </strong>A vida prosseguiu aqui em Cuba dentro da sua busca pela normalidade, mas também de indignação, é lógico. Afinal de contas, você tem um país tentando subjugar a independência que foi conquistada a muito custo há mais de 60 anos.</p>\n\n<p>As pessoas foram para seus postos de trabalho, foram cuidar da cidade, foram cuidar dos seus e se mantiveram ativos. Foi chamada uma mobilização para o espaço José Martí, que é o espaço anti-imperialista, foi chamada uma marcha [que ocorreu na tarde dessa segunda-feira]. A população compareceu.</p>\n\n<blockquote>\n<p>A televisão foi extremamente informativa sobre tudo o que se passou, sobre todos os procedimentos que Cuba, o governo, estava tomando diante do ataque, e deixando muito claro todo o apoio para as famílias que moram ali no entorno do local bombardeado. Ali é um bairro extremamente populoso.</p>\n</blockquote>\n\n<p>Você vai tendo uma certa calma, no sentido que você tem um governo que você confia, você tem um estado que está buscando olhar para essa coletividade.</p>\n\n<p>E essa coletividade tem uma organização que é por bairros, que é por quadra, por município.</p>\n\n<p>Se fosse um processo mais incisivo [do ataque dos EUA], teriam sido acionadas as estratégias de organização popular que existem em Cuba. <br>\n </p>\n\n<!-- scald=483927:cheio_8colunas -->\n            \n        \n    <!-- END scald=483927 -->\nAté o momento, Brasil não cogita retirar brasileiros de Cuba. <strong>Foto: Marcelo Camargo/Agência Brasil</strong><!--END copyright=483927-->\n\n<p><strong>Agência Brasil: </strong>Você precisou entrar em contato com a Embaixada do Brasil em Havana ou recebeu alguma orientação?</p>\n\n<p><strong>Eró Silva: </strong>Eu faço parte de uma organização social, uma brigada permanente aqui em Cuba. Nós temos um canal direto com a embaixada do Brasil aqui. E o que nós recebemos da embaixada é que devemos ficar atentos aos canais da própria embaixada. </p>\n\n<p>Até o momento, não foi cogitado o Brasil retirar os brasileiros que estão estudando ou em tarefas de trabalho aqui.</p>\n\n<p>Existe hoje uma comunidade brasileira aqui em Cuba. São pesquisadores, professores de universidades, que estão aqui e que têm um canal com a embaixada para tirar dúvidas, para acolher. </p>\n\n<p>A embaixada colocou números de telefone à disposição, e informou para todos os brasileiros residentes aqui em Cuba que qualquer questão eles vão nos avisar.</p>\n\n<p><strong>Agência Brasil: </strong>Como você avalia as justificativas dos Estados Unidos para o ataque?</p>\n\n<p><strong>Eró Silva: </strong>Cuba passa há quase 70 anos por um bloqueio e muitas sanções. Parece que nesse último período, os Estados Unidos desencadearam uma estratégia nas grandes mídias, redes sociais, de um certo terror psicológico [contra o povo cubano] muito intenso e criando muitas narrativas.</p>\n\n<p>Cuba é um país bloqueado em que não é possível, por exemplo, fazer transferência de tecnologia, por conta dos próprios embargos, que são impostos pelos Estados Unidos.</p>\n\n<p>Não se justifica [o ataque], a princípio, de acordo com as informações que já foram transmitidas, de que ali [o local bombardeado] era uma área de produção de tecnologia de guerra. Os próprios vizinhos que estavam ali identificam que aquele espaço não seria para isso.</p>\n\n<p>Para mim, toda justificativa que os Estados Unidos criaram para poder atacar Cuba foi muito mais por um interesse político diante do que está acontecendo neste momento no próprio Congresso nos Estados Unidos, do que por Cuba ser, de fato, uma ameaça para eles.<br>\n </p>\n\n<!-- scald=483916:cheio_8colunas -->\n            \n        \n    <!-- END scald=483916 -->\n<!--copyright=483916-->Eró Silva diz que local atacado pelos EUA não serve à produção de tecnologia de guerra, de acordo com vizinhos. <strong>Foto: REUTERS/Norlys Perez/ Proibido reprodução</strong><!--END copyright=483916-->\n\n<p><strong>Agência Brasil: </strong>Você pretende permanecer em Cuba?</p>\n\n<p><strong>Eró Silva: </strong>Sim. Eu assumi uma tarefa pelo Movimento dos Trabalhadores Rurais Sem Terra. Sou uma representante política do MST aqui, com vários trabalhos de cooperação técnica, de solidariedade, impulsionando outras campanhas a partir do Brasil. </p>\n\n<p>As nossas tarefas variam de dois a três anos. O movimento confiou em mim para estar aqui e eu me sinto muito honrada de estar em Cuba neste momento.</p>\n\n<p>Pretendo permanecer. Por ora, eu confio muito na organização e no cuidado da defesa coletiva que o país tem desenvolvido nesses últimos anos, não foi de 15 dias para cá.</p>\n\n<p>Cuba tem um sistema de estrutura organizada para cuidar do seu povo em que o povo cuida do povo. Aqui eu sinto que as famílias, as pessoas, buscam discutir sempre sobre a solidariedade, sobre humanidade e principalmente o que Cuba mais prega para todos, que Cuba é um território de paz.</p>\n\n<blockquote>\n<p>Cuba não está exportando bombas, pelo contrário, ela exporta tecnologia de vacina, ela exporta médicos, quando um país passa por alguma catástrofe. O Brasil teve durante tantos anos o programa Mais Médicos [com médicos cubanos]. </p>\n</blockquote>\n\n<p>Nós temos muito que agradecer a Cuba. Então, sim, eu permaneço em Cuba até o momento que for necessário.</p>",
-   "imagem": "dados/imagens/militante-do-mst-conta-como-esta-havana-apos-ataque-dos-eua.jpg",
-   "autor": "Bruno Bocchini - Repórter da Agência Brasil",
-   "data_iso": "2026-12-29T08:49:00-03:00",
-   "editoria": "Internacional",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/militante-do-mst-conta-como-esta-havana-apos-ataque-dos-eua",
-   "tags": [
-    "Cuba",
-    "EUA",
-    "Donald Trump",
-    "MST"
-   ]
-  },
-  {
    "id": "especulacao-imobiliaria-e-turismo-ameacam-indigenas-pataxo-na-bahia",
    "titulo": "Especulação imobiliária e turismo ameaçam indígenas Pataxó na Bahia",
    "resumo": "Praias de águas claras, resorts, pousadas e destinos frequentados por visitantes se espalham pelo litoral sul da Bahia, entre Prado, Cumuruxatiba e Porto Seguro. A Costa do Descobrimento — região conhecida pela chegada das primeiras...",
@@ -1474,22 +1613,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "justica-decreta-prisao-de-homem-que-cobrou-r-80-mil-por-amendoim",
-   "titulo": "Justiça decreta prisão de homem que cobrou R$ 80 mil por amendoim",
-   "resumo": "A Justiça do Rio de Janeiro transformou a prisão em flagrante em preventiva de Caio Costa Pessanha, conhecido pelo apelido de Picolé, durante audiência de custódia por cobrar de um turista filipino quase R$ 80 mil por um pacote de amendoim...",
-   "corpo_html": "<p><strong>A Justiça do <a href=\"https://agenciabrasil.ebc.com.br/tags/rio-de-janeiro\" target=\"_blank\" rel=\"noopener nofollow\">Rio de Janeiro</a> transformou a prisão em flagrante em preventiva de Caio Costa Pessanha, conhecido pelo apelido de Picolé, durante audiência de custódia por cobrar de um turista filipino quase R$ 80 mil por um pacote de amendoim que custava R$ 20, na <a href=\"https://agenciabrasil.ebc.com.br/tags/copacabana\" target=\"_blank\" rel=\"noopener nofollow\">praia de Copacabana</a>, zona sul do Rio.</strong></p>\n\n<p>Ele foi preso na sexta-feira de Natal (25) por agentes da Força Municipal de Segurança e encaminhado para a Delegacia Especial de Apoio ao Turismo (Deat), no bairro do Leblon.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/reveillon-em-copacabana-tera-show-de-drones-e-12-minutos-de-fogos\" target=\"_blank\" rel=\"noopener nofollow\">Réveillon em Copacabana terá show de drones e 12 minutos de fogos.</a></li></ul>O homem fez uma série de transações bancárias que, somadas, chegaram a quase quatro mil vezes o preço do amendoim. De acordo com investigações, Picolé faz parte de uma quadrilha especializada em golpes da maquininha contra turistas estrangeiros.</p>\n\n<p>Durante a audiência de custódia, o Ministério Público do Rio de Janeiro (MPRJ) ressaltou “a gravidade concreta dos fatos e o risco de reiteração delitiva levando em consideração os antecedentes criminais atribuídos ao custodiado”. O vendedor responde a outros processos, entre eles crime contra o patrimônio.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da Agência Brasil no WhatsApp</a><br>\n </p>",
-   "imagem": "dados/imagens/justica-decreta-prisao-de-homem-que-cobrou-r-80-mil-por-amendoim.jpg",
-   "autor": "Douglas Corrêa - Repórter da Agência Brasil",
-   "data_iso": "2026-12-29T07:30:00-03:00",
-   "editoria": "Justiça",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/justica-decreta-prisao-de-homem-que-cobrou-r-80-mil-por-amendoim",
-   "tags": [
-    "Rio de Janeiro",
-    "turismo"
-   ]
-  },
-  {
    "id": "o-brasil-e-o-mundo-em-2026-relembre-12-fatos-marcantes",
    "titulo": "O Brasil e o mundo em 2026: relembre 12 fatos marcantes",
    "resumo": "Catástrofes ambientais, guerras, eleições, Copa do Mundo, emergências em saúde e crises institucionais. Dois mil e vinte seis foi marcado por tensões políticas, dentro e fora do Brasil, além de desafios sociais, econômicos e ambientais. No...",
@@ -1523,42 +1646,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "lula-pede-reuniao-do-conselho-de-seguranca-da-onu-para-tratar-de-cuba",
-   "titulo": "Lula pede reunião do Conselho de Segurança da ONU para tratar de Cuba",
-   "resumo": "O presidente Luiz Inácio Lula da Silva fez um apelo aos membros do Conselho de Segurança das Nações Unidas (ONU) para que intervenham na busca pela paz e pelo multilateralismo. A declaração ocorre após os ataques dos Estados Unidos contra...",
-   "corpo_html": "<p>O presidente Luiz Inácio Lula da Silva fez um apelo aos membros do Conselho de Segurança das Nações Unidas (ONU) para que intervenham na busca pela paz e pelo multilateralismo. A declaração ocorre após os ataques dos Estados Unidos contra Cuba na manhã desta segunda-feira (28). </p>\n\n<p>Em uma carta aberta endereçada aos membros permanentes do Conselho, Lula afirmou que “as ações militares dos Estados Unidos contra Cuba afrontam a preservação da América Latina e do Caribe como zona de paz e desafiam novamente o Conselho de Segurança da ONU”. </p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no WhatsApp</a></p>\n\n<p>O presidente afirmou ainda que “o Conselho tem a obrigação de resgatar a força do multilateralismo e a credibilidade da ONU, citou o embargo contra a ilha e criticou o poder de veto dos países permanentes. Para ele, esse poder é usado de forma abusiva e “só beneficia aqueles que desejam dividir o mundo em zonas de influência”. </p>\n\n<p>Lula também pediu, na carta, que o Conselho se reúna urgentemente. Há uma reunião do Conselho marcada para esta terça-feira (29) às 10h no horário de Nova York, 12h no horário de Brasília. Não há informações, porém, se os ataques dos Estados Unidos à Cuba estarão na pauta do encontro.   </p>\n\nConselho de Segurança da ONU\n\n<p>O Conselho de Segurança da ONU é formado por 15 países. Dez têm assento rotativo e são eleitos para um mandato de dois anos. Outros cinco têm assento permanente desde a criação da ONU: Estados Unidos, Rússia, França, Reino Unido e China. Todos os cinco têm poder de veto, o que permite que um desses países bloqueie, sozinho, a aprovação de temas importantes, incluindo resoluções sobre intervenções militares, missões de paz ou sanções.</p>\n\n<p>Há décadas o Brasil defende o fim do poder de veto e uma reforma do Conselho. O governo brasileiro argumenta que o uso recorrente dos vetos paralisa a atuação da ONU diante de conflitos armados e ataques unilaterais.</p>",
-   "imagem": "dados/imagens/lula-pede-reuniao-do-conselho-de-seguranca-da-onu-para-tratar-de-cuba.jpg",
-   "autor": "Iara Balduino - Repórter da Agência Brasil",
-   "data_iso": "2026-12-28T21:23:00-03:00",
-   "editoria": "Internacional",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-pede-reuniao-do-conselho-de-seguranca-da-onu-para-tratar-de-cuba",
-   "tags": [
-    "Cuba",
-    "Estados Unidos",
-    "Conselho de Segurança",
-    "ONU"
-   ]
-  },
-  {
-   "id": "moraes-nega-visita-de-silas-malafaia-bolsonaro-em-prisao-domiciliar",
-   "titulo": "Moraes nega visita de Silas Malafaia a Bolsonaro em prisão domiciliar",
-   "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), negou nesta segunda-feira (28) pedido do pastor Silas Malafaia (foto) para visitar o ex-presidente Jair Bolsonaro na prisão domiciliar. O ministro decidiu vetar a visita...",
-   "corpo_html": "<p>O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), negou nesta segunda-feira (28) pedido do pastor Silas Malafaia (foto) para visitar o ex-presidente Jair Bolsonaro na prisão domiciliar.</p>\n\n<p>O ministro decidiu vetar a visita por entender que o encontro teria “finalidade política”.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-nega-reducao-de-pena-ao-ex-deputado-daniel-silveira\" target=\"_blank\" rel=\"noopener nofollow\">Moraes nega redução de pena ao ex-deputado Daniel Silveira.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-reduz-pena-de-mais-47-condenados-pelos-ataques-de-8-de-janeiro\" target=\"_blank\" rel=\"noopener nofollow\">Moraes reduz pena de mais 47 condenados pelos ataques de 8 de janeiro.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-propoe-mudar-regimento-para-conter-guerra-de-liminares-no-stf\" target=\"_blank\" rel=\"noopener nofollow\">Fachin propõe mudar regimento para conter guerra de liminares no STF.</a></li></ul>Moraes explicou que Bolsonaro está com os direitos políticos suspensos em virtude da condenação definitiva na ação penal da trama golpista e não pode realizar atividade político-partidária.</p>\n\n<blockquote>\n<p>“Na presente hipótese, a defesa não apresentou fundamentos específicos para as visitas. Contudo, é fato notório que a reunião com Silas Malafaia envolve disputa no âmbito do espectro político vinculado ao sentenciado, conforme fartamente noticiado pela imprensa”, justificou. </p>\n</blockquote>\n\n<p>No ano passado, Bolsonaro foi condenado pelo Supremo a 27 anos e três meses de prisão pelos crimes de organização criminosa armada, tentativa de abolição violenta do Estado Democrático de Direito, golpe de Estado, dano qualificado pela violência e grave ameaça e deterioração de patrimônio tombado.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no WhatsApp</a></p>\n\n<p>Atualmente, o ex-presidente cumpre prisão domiciliar por razões de saúde.</p>\n\nOutro lado\n\n<p>Pelas redes sociais, Silas Malafaia criticou a decisão de Moraes e reiterou apoio ao ex-presidente.</p>\n\n<p>“Meu amigo Bolsonaro, conte sempre com as minhas orações e o meu apoio, independente se posso ou não visitá-lo”, afirmou.</p>",
-   "imagem": "dados/imagens/moraes-nega-visita-de-silas-malafaia-bolsonaro-em-prisao-domiciliar.jpg",
-   "autor": "André Richter - Repórter da Agência Brasil",
-   "data_iso": "2026-12-28T20:32:00-03:00",
-   "editoria": "Justiça",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-nega-visita-de-silas-malafaia-bolsonaro-em-prisao-domiciliar",
-   "tags": [
-    "Alexandre de Moraes",
-    "Silas Malafaia",
-    "Jair Bolsonaro",
-    "stf"
-   ]
-  },
-  {
    "id": "ato-no-rio-cobra-estatua-em-memoria-precursor-da-festa-de-reveillon",
    "titulo": "Ato no Rio cobra estátua em memória a precursor da festa de Réveillon",
    "resumo": "A presença de praticantes de religiões de matriz africana vestindo branco e de oferendas a Iemanjá faz parte da história do Réveillon de Copacabana, no Rio de Janeiro. A tradição ganhou força a partir da década de 1950, com a mobilização...",
@@ -1575,26 +1662,6 @@ window.GM_DADOS = {
     "umbanda",
     "Copacabana",
     "Rio de Janeiro"
-   ]
-  },
-  {
-   "id": "reveillon-em-copacabana-tera-show-de-drones-e-12-minutos-de-fogos",
-   "titulo": "Réveillon em Copacabana terá show de drones e 12 minutos de fogos",
-   "resumo": "A festa de Ano Novo na Praia de Copacabana, no Rio de Janeiro, terá 12 minutos de queima de fogos, um balé de 2.027 drones e shows de Djavan, Simone Mendes, Xande de Pilares, Revelação com Ferrugem, Pedro Sampaio e da escola de samba...",
-   "corpo_html": "<p>A festa de Ano Novo na Praia de Copacabana, no Rio de Janeiro, terá 12 minutos de queima de fogos, um balé de 2.027 drones e <strong>shows de Djavan, Simone Mendes, Xande de Pilares, Revelação com Ferrugem, Pedro Sampaio e da escola de samba Unidos do Viradouro.</strong></p>\n\n<p>Chamado de Palco Rio, o espaço que receberá os shows terá 50 metros de frente e 18 metros de altura, cerca de sete metros a mais que na edição anterior, além de 1.700 metros quadrados de painéis de LED. Segundo os organizadores, será o maior palco já construído para o Réveillon na praia.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/demissoes-na-sabesp-apos-privatizacao-afetam-qualidade-da-agua\" target=\"_blank\" rel=\"noopener nofollow\">Demissões na Sabesp após privatização afetam qualidade da água.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/filmagens-indicam-que-incendio-em-loja-no-rio-foi-criminoso\" target=\"_blank\" rel=\"noopener nofollow\">Filmagens indicam que incêndio em loja no Rio foi criminoso.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/idosa-morre-e-quatro-se-ferem-em-incendio-em-casa-de-repouso-em-sp\" target=\"_blank\" rel=\"noopener nofollow\">Idosa morre e quatro se ferem em incêndio em casa de repouso em SP.</a></li></ul><strong>As apresentações com drones serão divididas em dois momentos. A primeira ocorrerá minutos antes da meia noite e será inspirada no universo de Harry Potter e a Pedra Filosofal, série de televisão baseada nos livros da escritora J. K. Rowling. Após a virada do ano, um balé de 2.027 drones prestará homenagem à cidade.</strong></p>\n\n<p>O Rio Réveillon 2027 também prevê ações de responsabilidade socioambiental. Duzentos catadores serão mobilizados do Leme ao Forte de Copacabana para uma operação de coleta seletiva. A expectativa é recolher até 50 toneladas de materiais recicláveis, mais que o dobro do volume registrado na última edição da festa.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da Agência Brasil no WhatsApp</a></p>\n\n<p>A operação será realizada pela Associação de Catadores do Aterro Metropolitano de Jardim Gramacho (ACAMJG) e pelo Movimento Nacional Eu Sou Catador (MESC).</p>\n\n<p>Promovido pela Prefeitura do Rio, por meio da Riotur, o Réveillon terá mais de 70 atrações musicais distribuídas por 13 palcos da cidade, da Zona Sul à Zona Oeste. A festa também ocorrerá em Madureira, Flamengo, Ilha do Governador, Paquetá, Realengo, Ramos, Penha, Sepetiba, Parque Oeste e Pedra de Guaratiba.</p>\n\n<p><strong>Palco Rio Copacabana</strong></p>\n\n<p><strong>Local:</strong> Avenida Atlântica, altura do número 1.702</p>\n\n<p><u>Programação:</u></p>\n\n<p>18h às 20h: DJ JP<br>\n20h às 21h30: Djavan<br>\n22h09 às 23h39: Simone Mendes<br>\n0h16 às 1h26: Xande de Pilares e Revelação com Ferrugem<br>\n1h55 às 3h05: Pedro Sampaio<br>\n3h22 às 3h47: Unidos do Viradouro</p>",
-   "imagem": "dados/imagens/reveillon-em-copacabana-tera-show-de-drones-e-12-minutos-de-fogos.jpg",
-   "autor": "Agência Brasil",
-   "data_iso": "2026-12-28T16:57:00-03:00",
-   "editoria": "Geral",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/reveillon-em-copacabana-tera-show-de-drones-e-12-minutos-de-fogos",
-   "tags": [
-    "Rio de Janeiro",
-    "Copacabana",
-    "ano novo",
-    "reveillon",
-    "Djavan",
-    "Xande de Pilares"
    ]
   },
   {
@@ -1723,19 +1790,6 @@ window.GM_DADOS = {
    "tags": []
   },
   {
-   "id": "1855248",
-   "titulo": "Escalada do conflito no Sudão leva milhares a fugir no sudeste",
-   "resumo": "Confrontos entre militares rivais no estado de Gedaref ameaça mais de 55 mil refugiados e 150 mil deslocados internos que vivem na região; guerra começou em abril de 2023.",
-   "corpo_html": "Confrontos entre militares rivais no estado de Gedaref ameaça mais de 55 mil refugiados e 150 mil deslocados internos que vivem na região; guerra começou em abril de 2023.",
-   "imagem": "dados/imagens/1855248.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-28T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855248",
-   "tags": []
-  },
-  {
    "id": "de-olho-nas-redes-ataques-a-universidades-crescem-em-2026-liderados-pela-direita",
    "titulo": "De olho nas redes, ataques a universidades crescem em 2026 liderados pela direita",
    "resumo": "No dia 23 de fevereiro de 2026, membros do partido Missão se dirigiram ao Instituto de Filosofia e Ciências Humanas da Universidade Estadual de Campinas (Unicamp) para pintar muros pichados no campus. A ação foi transmitida e divulgada nas...",
@@ -1846,26 +1900,6 @@ window.GM_DADOS = {
     "economia circular",
     "Currículos",
     "Educação Profissional"
-   ]
-  },
-  {
-   "id": "palmeirenses-gomez-e-flaco-disputam-rei-da-america-com-messi-e-paredes",
-   "titulo": "Palmeirenses Gómez e Flaco disputam Rei da America com Messi e Paredes",
-   "resumo": "Campeões da Libertadores e da Copa do Brasil em 2026, o zagueiro Gustavo Gómez e o atacante Flaco López, do Palmeiras, estão na final do prêmio Rei da América de 2026. A premiação é uma realização do jornal El País, do Uruguai. Os atletas...",
-   "corpo_html": "<p><strong>Campeões da Libertadores e da Copa do Brasil em 2026, o zagueiro Gustavo Gómez e o atacante Flaco López, do Palmeiras, estão na final do prêmio Rei da América de 2026</strong>. A premiação é uma realização do jornal <em>El País</em>, do Uruguai. </p>\n\n<p>Os atletas do time paulista disputam a honraria com os argentinos Lionel Messi, do Inter Miami, e Leandro Paredes, do Boca Juniors. <strong>O vencedor será conhecido no dia 31 de dezembro. </strong></p>\n\n<p>O último ganhador brasileiro foi Luiz Henrique, destaque do Botafogo em 2024. O uruguaio Arrascaeta, pelo Flamengo, ficou em segundo em 2022 e em terceiro em 2019, além de levar o título em 2025.</p>\n\nMelhor técnico \n\n<p>Abel Ferreira, do Palmeiras, campeão da Copa do Brasil e da Libertadores com o Palmeiras, é um dos finalistas ao prêmio de melhor técnico da América em 2026.</p>\n\n<p>Joaquín Papa, treinador do Flamengo para o começo da temporada de 2027, é um dos concorrentes ao título pelo trabalho no Independiente Del Valle, do Equador. Foram três títulos em 2026: Liga Equatoriana, Taça do Equador e Supertaça Equatoriana.</p>\n\n<p>Além deles, o treinador Lionel Scaloni, vice-campeão mundial com a Argentina, também está na final do prêmio de melhor técnico.</p>",
-   "imagem": "dados/imagens/palmeirenses-gomez-e-flaco-disputam-rei-da-america-com-messi-e-paredes.jpg",
-   "autor": "Juliano Justo – repórter da EBC",
-   "data_iso": "2026-12-26T16:04:00-03:00",
-   "editoria": "Esporte",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/palmeirenses-gomez-e-flaco-disputam-rei-da-america-com-messi-e-paredes",
-   "tags": [
-    "Esportes",
-    "Rei da América 2026",
-    "Futebol",
-    "Palmeiras",
-    "Flaco López",
-    "Gustavo Gómez"
    ]
   },
   {
@@ -2174,26 +2208,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "lula-assina-indulto-de-natal-que-exclui-crimes-contra-a-democracia",
-   "titulo": "Lula assina indulto de Natal que exclui crimes contra a democracia",
-   "resumo": "O presidente Luiz Inácio Lula da Silva assinou o decreto de indulto natalino de 2026. O ato, publicado no Diário Oficial da União (DOU) desta quarta-feira (23), concede perdão ou redução de pena para quem se enquadra em critérios...",
-   "corpo_html": "<p>O presidente Luiz Inácio Lula da Silva assinou o decreto de indulto natalino de 2026. O ato, publicado no <em>Diário Oficial da União (DOU)</em> desta quarta-feira (23), concede perdão ou redução de pena para quem se enquadra em critérios específicos. <strong>Este ano, a medida não será aplicada a quem cumpre pena por crimes hediondos, enquadrados na Lei Antifacção, estupro, feminicídio, violência contra a mulher e por atentados ao Estado Democrático de Direito, entre outros.</strong></p>\n\n<p>O indulto natalino é um benefício concedido pelo presidente da República, com o perdão ou redução da pena. <strong>A concessão não é automática e depende de análise individual do juiz da execução penal.</strong></p>\n\n<p>Este ano, também não receberão o indulto as pessoas condenadas, por tortura, racismo, por crimes financeiros e por crimes contra a administração pública, quando a pena for inferior a quatro anos de prisão; condenados por crimes de organização criminosa; de manter alguém em condição análoga à escravidão e contra o sistema financeiro nacional, quando a pena foi maior que 4 anos de prisão.</p>\n\n<p>A medida não se aplica aos condenados por peculato, corrupção e prevaricação, quando a pena foi maior que 4 anos de prisão; abuso de autoridade; quem praticou crime contra crianças e adolescentes, a exemplo da exploração sexual; crimes ambientais; e os previstos no Código Penal Militar.</p>\n\n<p><strong>Têm preferência para receber o perdão mulheres que não tenham cometido crimes com violência ou grave ameaça, nem falta grave durante a detenção e que sejam: mães de filhos menores de 16 anos; avós responsáveis por netos com menos de 16 anos. </strong></p>\n\n<p>Também se enquadram para receber o indulto avós responsáveis por netos com menos de 16 anos de idade; idosas ou que tenham alguma deficiência. Mulheres idosas ou jovens condenadas por crimes sem violência ou grave ameaça que tenham mais de 60 anos ou menos de 21 anos e que já tenham cumprido um oitavo da pena.</p>\n\n<p>Mulheres com deficiência condenadas por crimes cometidos sem violência ou grave ameaça e que sejam consideradas pessoas com deficiência, sem precisar ter cumprido tempo mínimo da pena.</p>\n\n<p>O indulto também prevê a redução da pena para os casos de mulheres condenadas por crimes sem violência ou grave ameaça que são reincidentes, desde que condenadas a até oito anos.</p>\n\n<p>Nestes caos poderá ser aplicada a redução de um quarto da pena, desde que tenham cumprido pelo menos um terço da condenação.</p>\n\n<p>Mulheres não reincidentes com filhos menores de 16 anos ou com deficiência ou doença crônica grave. Elas poderão ter a redução de dois terços da pena, desde que tenham cumprido um quinto da condenação.</p>\n\n<p>A medida vale ainda para mulheres reincidentes com filhos menores de 16 anos ou com deficiência ou doença crônica grave. O decreto prevê a redução de metade da pena, desde que tenham cumprido um quinto da condenação.</p>\n\n<p>O decreto concede ainda indulto coletivo a quem foi preso por crimes sem violência ou grave ameaça: com condenações de até 8 anos e que tenha cumprido um quinto da pena para não reincidentes ou um terço para reincidentes ou condenados até 12 anos, cumpridos um terço da pena para os não reincidentes e pela metade nos caos de reincidência.</p>\n\n<p>Também são contemplados condenados que tenham cumprido 15 anos ininterruptos de prisão, se não reincidentes, ou 20 anos, se reincidentes.</p>\n\n<p>O decreto também prevê o benefício para quem está no regime semiaberto, aberto ou em livramento condicional, desde que atendam determinados critérios.</p>\n\n<p>Pessoas condenadas ao pagamento de multa poderão receber o indulto quando o valor da multa não ultrapassar o mínimo estabelecido pelo Ministério da Fazenda para a cobrança judicial de dívidas com a União; e quando o valor for superior a esse limite, mas a pessoa condenada não tiver condições financeiras de pagar.</p>",
-   "imagem": "dados/imagens/lula-assina-indulto-de-natal-que-exclui-crimes-contra-a-democracia.jpg",
-   "autor": "Luciano Nascimento - Repórter da Agência Brasil",
-   "data_iso": "2026-12-23T17:39:00-03:00",
-   "editoria": "Política",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-assina-indulto-de-natal-que-exclui-crimes-contra-a-democracia",
-   "tags": [
-    "Indulto de Natal",
-    "Presidente Lula",
-    "Decreto",
-    "redução da pena",
-    "8 de janeiro",
-    "Golpe de Estado"
-   ]
-  },
-  {
    "id": "governo-e-justica-reconhecem-erro-na-prisao-de-chineses-na-ditadura",
    "titulo": "Governo e Justiça reconhecem erro na prisão de chineses na ditadura",
    "resumo": "Apenas três dias depois de o Brasil mergulhar nas trevas que durariam mais de 20 anos, nove cidadãos chineses sentiram a mão pesada da ditadura militar instaurada no país. Eram comerciantes, jornalistas e economistas, todos vivendo...",
@@ -2303,24 +2317,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "mostra-com-80-obras-de-picasso-circula-pelo-pais-e-chega-ao-rio",
-   "titulo": "Mostra com 80 obras de Picasso circula pelo país e chega ao Rio",
-   "resumo": "Na manhã desta terça-feira (22), uma fila com dezenas de pessoas se formava do lado de fora da Galeria Vão, novo espaço cultural que fica no Centro de Ciências e Culturas do Sesc RJ, na região central do Rio de Janeiro. A espera do público...",
-   "corpo_html": "<p>Na manhã desta terça-feira (22), uma fila com dezenas de pessoas se formava do lado de fora da Galeria Vão, novo espaço cultural que fica no Centro de Ciências e Culturas do Sesc RJ, na região central do Rio de Janeiro.</p>\n\n<p>A espera do público era para acompanhar a inauguração da exposição gratuita <em>Picasso ─ A Construção de um Gênio</em>, organizada pelo Serviço Social do Comércio (Sesc) para receber visitantes na capital fluminense até 14 de fevereiro. <a href=\"https://www.ingresso.com/espetaculos/picasso-a-construcao-de-um-genio\" target=\"_blank\" rel=\"noopener nofollow\">Os ingressos são gratuitos, mas precisam ser retirados pela internet</a>. </p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/exposicao-fotografica-em-sao-luis-faz-homenagem-aos-imperios-africanos\" target=\"_blank\" rel=\"noopener nofollow\">Exposição fotográfica em São Luís faz homenagem aos impérios africanos.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/espetaculo-natalino-no-recife-ressalta-elementos-da-cultura-nordestina\" target=\"_blank\" rel=\"noopener nofollow\">Espetáculo natalino no Recife ressalta elementos da cultura nordestina.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/presente-de-natal-vencedores-do-jabuti-compartilham-dicas-de-livros\" target=\"_blank\" rel=\"noopener nofollow\">Presente de Natal: vencedores do Jabuti compartilham dicas de livros.</a></li></ul><strong>Na mostra, estão 120 obras originais sobre a trajetória do pintor e escultor Pablo Picasso (1881-1973), 80 delas produzidas pelo próprio espanhol</strong>, nascido na cidade de Málaga. O número foi definido como referência ao aniversário da instituição, que completa oito décadas em 2026.</p>\n\nLinguagem “abrasileirada”\n\n<p>O diretor-geral da exposição, Álvaro Moura, conta que, além de oferecer ao público obras inéditas, a mostra, que roda o país, apresenta uma forma de exibição que “chocou os europeus”, por ser feita com “linguagem abrasileirada”, caracterizada por estéticas diferentes e cores que provocam o imaginário brasileiro.</p>\n\n<blockquote>\n<p>“O modelo de exposições europeu, hoje, tem pouca cenografia, muita peça colocada em parede. Aqui, a gente preferiu fazer uma experiência diferente”, disse.</p>\n</blockquote><!-- scald=483655:cheio_8colunas -->\n            \n        \n    <!-- END scald=483655 -->\n Exposição <em>Picasso - A Construção de um Gênio</em>, na Galeria VÃO do Centro de Ciências e Culturas do SESC RJ. Foto: <strong>Fernando Frazão/Agência Brasil</strong><!--END copyright=483655-->\n\n<p>Ele descreve que <strong>a exposição é feita com muita cor e peças táteis, que reproduzem os originais presentes, além de uma narrativa mais contemporânea, “mais voltada para o público brasileiro”</strong>. Há também uma instalação que permite ao visitante se fotografar e ser exibido em um quadro pintado por uma representação virtual de Picasso.</p>\n\n<p>“É um jeito diferente de pensar exposição, de mostrar um DNA brasileiro, um DNA mais alegre, mais para cima. É fazer uma exposição com a cor do Brasil, com a cara do Brasil”, explicou à <strong>Agência Brasil</strong>.</p>\n\nMais de 115 mil visitantes\n\n<p>A mostra chegou ao Brasil em agosto e esteve primeiro em Vitória, antes de passar por Belo Horizonte e chegar ao Rio de Janeiro. Nas duas primeiras capitais, atraiu cerca de 115 mil visitantes. Nos próximos meses, seguirá para Brasília, Goiânia, Recife e Belém.</p><!-- scald=483624:cheio_8colunas -->\n            \n        \n    <!-- END scald=483624 -->\n<em>Exposição Picasso - A Construção de um Gênio</em>, na Galeria VÃO do Centro de Ciências e Culturas do SESC RJ. Foto: <strong>Fernando Frazão/Agência Brasil</strong><!--END copyright=483624-->\n\n<p>A data da inauguração foi perfeita para a estudante Beatriz Camargo de Souza, que se diz “fascinada pela arte”.</p>\n\n<p>Ela mora em Bom Jesus do Itabapoana, no noroeste fluminense, quase na divisa com o Espírito Santo, e comemorou o fato de a abertura coincidir com a passagem dela pelo Rio.</p>\n\n<p>“Foi muito bom. Ver isso tudo é uma coisa muito boa, saber que ainda tem muita gente que preserva e que aprecia esse tipo de arte”, disse à<strong> Agência Brasil</strong>.</p>\n\nFases da vida\n\n<p>A exposição tenta retratar as diversas fases da vida de Picasso, como o nascimento do cubismo, movimento que teve início na primeira década do Século 20 (1907), com a obra <em>Les Demoiselles d'Avignon</em>.</p>\n\n<p>O estilo rompeu com a ideia de que a arte deve copiar a natureza, mudando a forma como o mundo enxergava a pintura e a perspectiva tradicional.</p><!-- scald=483629:cheio_8colunas -->\n            \n        \n    <!-- END scald=483629 -->\n<em>Exposição Picasso - A Construção de um Gênio</em>, na Galeria VÃO do Centro de Ciências e Culturas do SESC RJ. Foto:  <strong>Fernando Frazão/Agência Brasil</strong><!--END copyright=483629-->\n\n<p>Álvaro Moura contextualiza que, até então, a história da arte consistia em reproduzir na tela o retrato o mais próximo possível da realidade da pessoa retratada.</p>\n\n<p>“Picasso rompe com esse padrão ao mostrar que a arte não precisava ser apenas uma reprodução fiel. Ele transforma a terceira dimensão em duas dimensões, pegando as multifaces e colocando-as em um plano bidimensional”, descreve.</p>\n\nObras reunidas\n\n<p><strong>Outra parte da atração é destinada aos <em>Saltimbancos</em>, um conjunto de 14 gravuras que mostram acrobatas, artistas itinerantes, mães e crianças.</strong></p>\n\n<p>De acordo com os organizadores, é raro toda a suíte dos <em>Saltimbancos</em> estar reunida em apenas uma exposição.</p>\n\n<p><strong>Outra coleção completa é <em>Tauromaquia</em>, formada por 26 gravuras que ilustram touradas</strong>. Picasso conta uma única tourada do começo ao fim, dos touros no pasto, passando pela entrada na arena e pelas etapas rituais, até a morte do touro pela espada.</p>\n\n<p>Um espaço da galeria é dedicado à fase em que Picasso levou a arte dele para as cerâmicas.</p>\n\n<p>“Aos 60 anos, ele se reinventa e vira ceramista”, diz o diretor-geral.</p><!-- scald=483639:cheio_8colunas -->\n            \n        \n    <!-- END scald=483639 -->\nExposição<em> Picasso - A Construção de um Gênio, na Galeria</em> VÃO do Centro de Ciências e Culturas do SESC RJ. Foto: <strong>Fernando Frazão/Agência Brasil</strong><!--END copyright=483639-->\n\n<p>Ao morrer, o pintor e escultor deixou cerca de 50 mil obras, entre pinturas, desenhos, gravuras, esculturas e cerâmicas.</p>\n\n<p><strong>O trabalho mais famoso, <em>Guernica</em>, não está na exposição, mas o registro do processo de criação da obra, sim.</strong></p>\n\n<p>A pintura, de 1937, retrata o bombardeio da cidade basca de Guernica, durante a Guerra Civil Espanhola, e é considerada um símbolo universal contra a violência e o sofrimento civil.</p>\n\nOutros artistas\n\n<p>Uma fotografia original da pintura, feita por Dora Maar (1907-1997), está exposta na Galeria Vão. A fotógrafa francesa foi uma das mulheres do pintor espanhol e tem outras obras na exposição.</p>\n\n<p>Outra artista que também tem parte do acervo no espaço é a pintora Françoise Gilot (1921-2023). A francesa também foi mulher de Picasso.</p><!-- scald=483654:cheio_8colunas -->\n            \n        \n    <!-- END scald=483654 -->\n<em>Exposição Picasso - A Construção de um Gênio</em>, na Galeria VÃO do Centro de Ciências e Culturas do SESC RJ. Foto: <strong>Fernando Frazão/Agência Brasil</strong><!--END copyright=483654-->\n\n<p>Uma das salas apresenta fotografias de momentos da vida pessoal de Picasso, feitas pelo fotojornalista húngaro Robert Capa (1913-1954). Uma delas é a icônica imagem de Pablo e Françoise em uma praia.</p>\n\n<p>Um dos fundadores da agência Magnum, o fotógrafo de guerra é apontado como um dos responsáveis pela popularização de Picasso.</p>\n\n<p>“Hoje, é a rede social que faz o artista virar um ícone. No mundo de 50, 60 anos atrás, o que fazia o artista virar um ícone eram as grandes revistas da época, a <em>Time</em>, a <em>Life</em>, a <em>People</em>. O mundo descobre o Picasso através das lentes de Robert Capa, em um verão na Riviera Francesa”, conta Moura.</p>\n\nCultura e reflexão\n\n<p>O analista de artes visuais da Gerência de Cultura do Sesc RJ, Felipe Capello, aponta que investir em uma “exposição desse porte” para oferecê-la de forma gratuita é “uma forma de reafirmar o compromisso da instituição com as suas bases a partir da cultura”.</p>\n\n<p>Em uma mensagem aos visitantes, o curador da coleção, Luca Baroni, faz uma reflexão sobre como seria a relação de Picasso, um artista que morreu há mais de 50 anos, com a inteligência artificial (IA).</p>\n\n<p>Ele escreve que, em 1964, ao falar sobre os novos cérebros mecânicos ou máquinas de calcular, Picasso afirmou: \"Mas eles são inúteis. Só podem lhe dar respostas”.</p><!-- scald=483652:cheio_8colunas -->\n            \n        \n    <!-- END scald=483652 -->\n<!--copyright=483652-->Exposição <em>Picasso - A Construção de um Gênio</em>, por Fernando Frazão/Agência Brasil<!--END copyright=483652-->\n\n<p>Para o curador, agora, na era da IA, a provocação do artista adquire nova relevância.</p>\n\n<p>“As respostas, por si só, não são suficientes. Também precisamos saber fazer perguntas. É justamente isso que a arte de Picasso continua a fazer: transformar nossa percepção da realidade e nos convidar a imaginá-la de outra maneira”, pontua.</p>",
-   "imagem": "dados/imagens/mostra-com-80-obras-de-picasso-circula-pelo-pais-e-chega-ao-rio.jpg",
-   "autor": "Bruno de Freitas Moura ─ Repórter da Agência Brasil",
-   "data_iso": "2026-12-22T17:47:00-03:00",
-   "editoria": "Cultura",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/mostra-com-80-obras-de-picasso-circula-pelo-pais-e-chega-ao-rio",
-   "tags": [
-    "Pablo Picasso",
-    "Sesc",
-    "exposição",
-    "Rio de Janeiro"
-   ]
-  },
-  {
    "id": "brasileira-se-torna-primeira-mestra-surdocega-da-america-latina",
    "titulo": "Brasileira se torna primeira mestra surdocega da América Latina",
    "resumo": "O ano era 1992, a cidade era Itabuna, no sul da Bahia. Grávida de seis meses, Sandra Farias deu à luz duas meninas, Janinne e Jéssica. Em decorrência da prematuridade do parto, Janinne ficou surdocega. Em busca de profissionais que...",
@@ -2354,22 +2350,6 @@ window.GM_DADOS = {
     "Google",
     "lobby",
     "política"
-   ]
-  },
-  {
-   "id": "reveillon-no-rio-passaporte-do-metro-e-vendido-exclusivamente-online",
-   "titulo": "Réveillon no Rio: passaporte do metrô é vendido exclusivamente online",
-   "resumo": "A partir desta segunda-feira (21), a venda do passaporte de embarque no MetrôRio para ida e volta do réveillon 2027, na praia de Copacabana, será exclusivamente pelo aplicativo ou site oficial da concessionária. A venda digital será...",
-   "corpo_html": "<p><strong>A partir desta segunda-feira (21), a venda do passaporte de embarque no MetrôRio para ida e volta do réveillon 2027, na praia de Copacabana, será exclusivamente pelo aplicativo ou site oficial da concessionária.</strong></p>\n\n<p>A venda digital será encerrada às 18h do dia 31 ou antes, caso os bilhetes se esgotem. Somente passageiros que tiverem o passaporte (QR Code e pulseira de retorno) poderão embarcar no sistema durante a operação especial na noite do dia 31, a partir das 19h, respeitando o horário da faixa do bilhete adquirido; e no retorno até as 5h da madrugada do dia 1º.  A venda presencial do bilhete especial na estação Carioca/Centro foi encerrada no último domingo (20).</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/exposicao-fotografica-em-sao-luis-faz-homenagem-aos-imperios-africanos\" target=\"_blank\" rel=\"noopener nofollow\">Exposição fotográfica em São Luís faz homenagem aos impérios africanos.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-do-rio-alerta-para-chuva-intensa-na-maior-parte-do-estado\" target=\"_blank\" rel=\"noopener nofollow\">Defesa Civil do Rio alerta para chuva intensa na maior parte do estado.</a></li></ul><strong>Este ano também haverá pulseira de retorno, que será entregue assim que o cliente validar o bilhete especial nas catracas na ida ao evento,</strong> e que tem como objetivo agilizar e melhorar o fluxo de embarque da volta. O preço do passaporte do metrô para o réveillon de Copacabana é de R$ 15,80, com direito a ida e volta do evento.</p>\n\n<p>Para a ida, os clientes poderão escolher, no ato da compra, cinco faixas de horário: 19h às 20h; 20h às 21h; 21h às 22h; 22h às 23h; e 23h à meia-noite. Já na volta, de meia-noite até as 5h do dia 1º, o embarque será sem horário fixo, somente com a utilização da pulseira de retorno.</p>\n\n<p>A pulseira de retorno é obrigatória para o embarque pós-evento em Copacabana. Mesmo quem não utilizar o QR Code na ida e for embarcar no metrô após meia-noite, deve retirar a pulseira, o que poderá ser feito somente nas estações Cardeal Arcoverde/Copacabana, Siqueira Campos/Copacabana, Cantagalo/Copacabana, General Osório/Ipanema e Jardim Oceânico/Barra da Tijuca, das 13h às 22h do dia 31. </p>\n\n<p>O MetrôRio orienta ainda que os clientes se planejem para comprar os QR Codes com antecedência, já que os bilhetes digitais podem se esgotar rapidamente. A operação especial de réveillon do MetrôRio garante o deslocamento de forma rápida e segura para quem vai à festa de virada de ano na praia de Copacabana.  </p>\n\n<p><strong>No dia 31, a partir das 19h, não serão aceitos os cartões do MetrôRio, Riocard Mais e Jaé, nem pagamento por aproximação (NFC). </strong>Ou seja, esses cartões poderão ser utilizados somente até as 18h59 e voltarão a valer a partir das 7h do dia 1º de janeiro, juntamente com a reabertura para embarques no sistema metroviário, que neste dia funcionará em horário de feriado (das 7h às 23h). </p>\n\n<p>A concessionária recomenda que os passageiros deem preferência à estação Siqueira Campos/Copacabana para ida e volta do evento.</p>\n\n<p>Na ida, os bilhetes especiais serão aceitos em todas as estações, exceto Cardeal Arcoverde/Copacabana. A empresa reforça que os clientes cheguem às estações somente na faixa horária de embarque do bilhete adquirido.</p>\n\n<p>A partir de meia-noite, as pulseiras de retorno só serão aceitas nas estações abertas para embarque, que são Cardeal Arcoverde/Copacabana, Siqueira Campos/Copacabana, Cantagalo/Copacabana, General Osório/Ipanema e Jardim Oceânico/Barra da Tijuca.</p>",
-   "imagem": "dados/imagens/reveillon-no-rio-passaporte-do-metro-e-vendido-exclusivamente-online.jpg",
-   "autor": "Douglas Corrêa - Repórter da Agência Brasil",
-   "data_iso": "2026-12-21T21:26:00-03:00",
-   "editoria": "Cultura",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/reveillon-no-rio-passaporte-do-metro-e-vendido-exclusivamente-online",
-   "tags": [
-    "Réveillon",
-    "Rio de Janeiro"
    ]
   },
   {
@@ -2470,7 +2450,7 @@ window.GM_DADOS = {
    "id": "caminhos-da-reportagem-mostra-educacao-bilingue-na-fronteira",
    "titulo": "Caminhos da Reportagem mostra educação bilíngue na fronteira",
    "resumo": "A TV Brasil exibe neste sábado (19) Oiapoque: educação bilíngue na fronteira, episódio inédito do Caminhos da Reportagem que mostra o lugar em que Brasil e Guiana Francesa se encontram e onde português e francês se misturam. A partir desta...",
-   "corpo_html": "<p><strong>A TV Brasil exibe neste sábado (19) <em>Oiapoque: educação bilíngue na fronteira</em>, episódio inédito do <em>Caminhos da Reportagem </em>que mostra o lugar em que Brasil e Guiana Francesa se encontram e onde português e francês se misturam. </strong></p>\n\n<p><strong>A partir desta semana, o programa jornalístico ganha mais um dia de exibição na grade da emissora pública e passa a ir ao ar aos sábados às 19h, com reprise nas segundas-feiras às 23h. </strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/programa-caminhos-da-reportagem-vence-premio-de-tvs-latinoamericanas\" target=\"_blank\" rel=\"noopener nofollow\">Programa Caminhos da Reportagem vence prêmio de TVs latinoamericanas.</a></li></ul>Nem todo mundo sabe, mas o Brasil faz fronteira com a França. Na região Norte, mais precisamente no Amapá, os dois países compartilham uma linha divisória de 730 quilômetros, a maior divisa francesa com outra nação.</p>\n\n<p><strong>E isso se explica porque a Guiana Francesa, um dos dez vizinhos do Brasil, é um território ultramarino.</strong> É como se fosse um estado da França na América do Sul – o que inspirou a educação bilíngue dos dois lados da fronteira.</p>\n\n<blockquote>\n<p>“Em 1996, foram assinados acordos de cooperação entre Brasil e França e uma declaração de intenção de colaboração entre Amapá e Guiana Francesa. E, entre essas colaborações, estava o ensino da língua francesa no Amapá e o ensino da língua portuguesa na Guiana Francesa”, lembra o professor Olaci Carvalho, da Universidade Federal do Amapá.</p>\n</blockquote>\n\n<p><strong>Um exemplo prático desses acordos são as classes equivalentes, mais conhecidas como “espelho”</strong>, explica o professor francês Nicolas Casuccio. “A classe miroir é muito importante, porque é uma forma de descobrir o ensino, os desafios e o ambiente dessa cooperação”.</p>\n\n<p>A equipe de reportagem acompanhou uma dessas classes. A aula da professora de Geografia Tatiane da Silva foi gravada na escola Joaquim Caetano, no Oiapoque, e enviada para a Cité Scolaire, em Saint Georges. “Uma história tem vários olhares e percepções. Eu contei uma percepção, mas existem várias maneiras de contar a mesma história”, diz a professora.</p>\n\n<p>Histórias que têm como palco uma fronteira rica em sabores e culturas. “Você tem russos, chineses, indianos e populações originárias. Tudo isso circula por esse ambiente fronteiriço”, conta o professor de Relações Internacionais Gutemberg de Vilhena Silva.</p>\n\n<p>“O Amapá Jazz Festival traz a música franco-guianense para o Amapá e leva música daqui para a Guiana Francesa. Essa troca sempre existiu. Agora, a gente está transformando isso em algo formal”, complementa a secretária de Cultura do Amapá, Clícia Vieira Miceli.</p>\n\n<p><strong>Ao longo de uma semana, a equipe do Caminhos da Reportagem ouviu crianças, adolescentes, estudantes universitários, professores e formadores de professores. </strong>Pessoas que se desdobram para oferecer educação bilíngue em escolas públicas.</p>\n\n<p>Campeão de um concurso promovido pela embaixada da França, o estudante Thiago Alberto, de 9 anos, publicou um livro em português e francês sobre um tema que ele e os amigos conhecem de perto. “A gente falou do desmatamento da Amazônia”.</p>\n\n<p>“O ChatGPT nunca vai substituir o aprendizado de línguas, porque novos idiomas podem abrir a mente e o coração das pessoas”, afirma o embaixador da França no Brasil, Julien Steimer.</p>\n\nSobre o programa\n\n<p><strong>No ar desde 2008, o Caminhos da Reportagem é uma das produções jornalísticas brasileiras mais prestigiadas pelo público e a crítica. </strong>No final de 2025, o programa da TV Brasil ultrapassou a marca de 100 prêmios recebidos.</p>\n\n<p>Os reconhecimentos atestam a relevância editorial, a qualidade jornalística e o compromisso da equipe com reportagens aprofundadas sobre os mais variados temas de interesse público.</p>\n\n<p>A produção disponibiliza as edições especiais no site http://tvbrasil.ebc.com.br/caminhosdareportagem e no <a href=\"https://www.youtube.com/tvbrasil\" target=\"_blank\" rel=\"noopener nofollow\">YouTube da emissora pública</a>. As matérias anteriores também estão no aplicativo TV Brasil Play, disponível nas versões Android e iOS, e <a href=\"http://tvbrasilplay.com.br\" target=\"_blank\" rel=\"noopener nofollow\">no site</a>.</p>\n\nAo vivo e on demand\n\n<p>Acompanhe a programação da TV Brasil pelo canal aberto, TV por assinatura e parabólica. Sintonize: <a href=\"https://tvbrasil.ebc.com.br/comosintonizar\" target=\"_blank\" rel=\"noopener nofollow\">https://tvbrasil.ebc.com.br/comosintonizar</a>.</p>",
+   "corpo_html": "<p><strong>A TV Brasil exibe neste sábado (19) <em>Oiapoque: educação bilíngue na fronteira</em>, episódio inédito do <em>Caminhos da Reportagem </em>que mostra o lugar em que Brasil e Guiana Francesa se encontram e onde português e francês se misturam. </strong></p>\n\n<p><strong>A partir desta semana, o programa jornalístico ganha mais um dia de exibição na grade da emissora pública e passa a ir ao ar aos sábados às 19h, com reprise nas segundas-feiras às 23h. </strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/programa-caminhos-da-reportagem-vence-premio-de-tvs-latinoamericanas\" target=\"_blank\" rel=\"noopener nofollow\">Programa Caminhos da Reportagem vence prêmio de TVs latino-americanas.</a></li></ul>Nem todo mundo sabe, mas o Brasil faz fronteira com a França. Na região Norte, mais precisamente no Amapá, os dois países compartilham uma linha divisória de 730 quilômetros, a maior divisa francesa com outra nação.</p>\n\n<p><strong>E isso se explica porque a Guiana Francesa, um dos dez vizinhos do Brasil, é um território ultramarino.</strong> É como se fosse um estado da França na América do Sul – o que inspirou a educação bilíngue dos dois lados da fronteira.</p>\n\n<blockquote>\n<p>“Em 1996, foram assinados acordos de cooperação entre Brasil e França e uma declaração de intenção de colaboração entre Amapá e Guiana Francesa. E, entre essas colaborações, estava o ensino da língua francesa no Amapá e o ensino da língua portuguesa na Guiana Francesa”, lembra o professor Olaci Carvalho, da Universidade Federal do Amapá.</p>\n</blockquote>\n\n<p><strong>Um exemplo prático desses acordos são as classes equivalentes, mais conhecidas como “espelho”</strong>, explica o professor francês Nicolas Casuccio. “A classe miroir é muito importante, porque é uma forma de descobrir o ensino, os desafios e o ambiente dessa cooperação”.</p>\n\n<p>A equipe de reportagem acompanhou uma dessas classes. A aula da professora de Geografia Tatiane da Silva foi gravada na escola Joaquim Caetano, no Oiapoque, e enviada para a Cité Scolaire, em Saint Georges. “Uma história tem vários olhares e percepções. Eu contei uma percepção, mas existem várias maneiras de contar a mesma história”, diz a professora.</p>\n\n<p>Histórias que têm como palco uma fronteira rica em sabores e culturas. “Você tem russos, chineses, indianos e populações originárias. Tudo isso circula por esse ambiente fronteiriço”, conta o professor de Relações Internacionais Gutemberg de Vilhena Silva.</p>\n\n<p>“O Amapá Jazz Festival traz a música franco-guianense para o Amapá e leva música daqui para a Guiana Francesa. Essa troca sempre existiu. Agora, a gente está transformando isso em algo formal”, complementa a secretária de Cultura do Amapá, Clícia Vieira Miceli.</p>\n\n<p><strong>Ao longo de uma semana, a equipe do Caminhos da Reportagem ouviu crianças, adolescentes, estudantes universitários, professores e formadores de professores. </strong>Pessoas que se desdobram para oferecer educação bilíngue em escolas públicas.</p>\n\n<p>Campeão de um concurso promovido pela embaixada da França, o estudante Thiago Alberto, de 9 anos, publicou um livro em português e francês sobre um tema que ele e os amigos conhecem de perto. “A gente falou do desmatamento da Amazônia”.</p>\n\n<p>“O ChatGPT nunca vai substituir o aprendizado de línguas, porque novos idiomas podem abrir a mente e o coração das pessoas”, afirma o embaixador da França no Brasil, Julien Steimer.</p>\n\nSobre o programa\n\n<p><strong>No ar desde 2008, o Caminhos da Reportagem é uma das produções jornalísticas brasileiras mais prestigiadas pelo público e a crítica. </strong>No final de 2025, o programa da TV Brasil ultrapassou a marca de 100 prêmios recebidos.</p>\n\n<p>Os reconhecimentos atestam a relevância editorial, a qualidade jornalística e o compromisso da equipe com reportagens aprofundadas sobre os mais variados temas de interesse público.</p>\n\n<p>A produção disponibiliza as edições especiais no site http://tvbrasil.ebc.com.br/caminhosdareportagem e no <a href=\"https://www.youtube.com/tvbrasil\" target=\"_blank\" rel=\"noopener nofollow\">YouTube da emissora pública</a>. As matérias anteriores também estão no aplicativo TV Brasil Play, disponível nas versões Android e iOS, e <a href=\"http://tvbrasilplay.com.br\" target=\"_blank\" rel=\"noopener nofollow\">no site</a>.</p>\n\nAo vivo e on demand\n\n<p>Acompanhe a programação da TV Brasil pelo canal aberto, TV por assinatura e parabólica. Sintonize: <a href=\"https://tvbrasil.ebc.com.br/comosintonizar\" target=\"_blank\" rel=\"noopener nofollow\">https://tvbrasil.ebc.com.br/comosintonizar</a>.</p>",
    "imagem": "dados/imagens/caminhos-da-reportagem-mostra-educacao-bilingue-na-fronteira.jpg",
    "autor": "EBC",
    "data_iso": "2026-12-19T11:06:00-03:00",
