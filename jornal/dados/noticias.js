@@ -8,7 +8,7 @@ window.GM_DADOS = {
   "Brasil de Fato"
  ],
  "credito_fonte": "Agência Brasil • ONU News • Agência Pública • Brasil de Fato",
- "atualizado_em": "2026-12-31T15:49:34.167217+00:00",
+ "atualizado_em": "2026-12-31T21:37:01.595525+00:00",
  "editorias": [
   "Política",
   "Economia",
@@ -23,6 +23,279 @@ window.GM_DADOS = {
   "Geral"
  ],
  "noticias": [
+  {
+   "id": "anac-prorroga-prazo-para-obras-no-aeroporto-de-fernando-de-noronha",
+   "titulo": "Anac prorroga prazo para obras no Aeroporto de Fernando de Noronha",
+   "resumo": "A Agência Nacional de Aviação Civil (Anac) informou que aprovou a revisão do cronograma das obras de recuperação do pavimento do Aeroporto de Fernando de Noronha (PE). Com isso, ficou estabelecido o dia 30 de abril de 2027 como novo prazo...",
+   "corpo_html": "<p><strong>A Agência Nacional de Aviação Civil (Anac) informou que aprovou a revisão do cronograma das obras de recuperação do pavimento do Aeroporto de Fernando de Noronha (PE). Com isso, ficou estabelecido o dia 30 de abril de 2027 como novo prazo para a conclusão dos serviços na pista de pouso e decolagem. Anteriormente, a previsão de conclusão era em 31 de dezembro de 2026.  </strong></p>\n\n<p>A decisão está na Portaria nº 20.606, publicada no Diário Oficial da União (DOU) desta quinta-feira (31). </p>\n\n<p>A Anac considerou a evolução das obras e as questões climáticas, logísticas e técnicas apresentadas pelo governo do estado de Pernambuco, responsável pela execução das intervenções. </p>\n\n<p>Com a revisão do cronograma, fica mantida a quantidade de voos comerciais atualmente autorizada, sem a aplicação da redução de frequências prevista para o caso de descumprimento do prazo anterior. Permanece também a restrição de pousos e decolagens de aeronaves a jato em condições de pista molhada. </p>\n\n<p>A Anac disse que continuará acompanhando a evolução das obras e as condições de segurança das operações no aeroporto. A retirada das restrições operacionais continuará a depender da comprovação do atendimento às condições de segurança estabelecidas pela agência reguladora. </p>",
+   "imagem": "dados/imagens/anac-prorroga-prazo-para-obras-no-aeroporto-de-fernando-de-noronha.jpg",
+   "autor": "Agência Brasil",
+   "data_iso": "2026-12-31T16:44:00-03:00",
+   "editoria": "Economia",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/anac-prorroga-prazo-para-obras-no-aeroporto-de-fernando-de-noronha",
+   "tags": [
+    "Anac",
+    "Fernando de Noronha"
+   ]
+  },
+  {
+   "id": "porto-alegre-decreta-situacao-de-emergencia-apos-temporal",
+   "titulo": "Porto Alegre decreta situação de emergência após temporal",
+   "resumo": "A prefeitura de Porto Alegre decretou situação de emergência em razão do vendaval que atingiu a capital rio-grandense na última quarta-feira (30). A cidade registrou rajadas superiores a 100 quilômetros por hora (km/h). O decreto,...",
+   "corpo_html": "<p><strong>A prefeitura de Porto Alegre <a href=\"https://dopaonlineupload.procempa.com.br/dopaonlineupload/6304_ce_642869_1.pdf\" target=\"_blank\" rel=\"noopener nofollow\">decretou situação de emergência</a> em razão do vendaval que atingiu a capital rio-grandense na última quarta-feira (30). </strong>A cidade registrou rajadas superiores a 100 quilômetros por hora (km/h).</p>\n\n<p><strong>O decreto, publicado nesta quinta-feira (31), autoriza a mobilização de todos os órgãos municipais, sob o gerenciamento da defesa civil, para ações de resposta ao desastre, reabilitação de cenário e reconstrução.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/parte-de-porto-alegre-pode-passar-virada-de-ano-sem-agua-e-luz\" target=\"_blank\" rel=\"noopener nofollow\">Parte de Porto Alegre pode passar virada do ano sem água e luz.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/chuvas-no-rio-grande-do-sul-causam-duas-mortes-e-deixam-16-feridos\" target=\"_blank\" rel=\"noopener nofollow\">Chuvas no RS causam duas mortes e deixam 16 feridos.</a></li></ul>Em nota, a prefeitura informou que os fortes ventos causaram danos materiais e ambientais em diversas regiões da cidade, com centenas de casas e edificações danificadas e mais de 500 árvores tombadas, além de dezenas de vias obstruídas.</p>\n\n<p>“Postes e fiações danificados comprometeram o fornecimento de energia elétrica, com reflexos em serviços essenciais: 25 estações do Departamento Municipal de Água e Esgotos (Dmae) ficaram paralisadas por falta de energia, e hospitais e unidades de saúde tiveram atendimentos suspensos”.</p>\n\n<p>Ainda de acordo com o comunicado, as estruturas que seriam utilizadas durante as comemorações do réveillon no Parque Harmonia colapsaram com a ventania e o evento foi cancelado.</p>\n\n<p>“Com a declaração de emergência, fica autorizada a convocação de voluntários para reforçar as ações de resposta e a realização de campanhas de arrecadação de recursos junto à comunidade, sob coordenação da defesa civil municipal”, destacou a nota.</p>\n\n<p><strong>A prefeitura lembrou que o decreto também dispensa de licitação contratos de aquisição de bens, prestação de serviços e obras de reabilitação de áreas atingidas, desde que concluídos no prazo máximo de 180 dias, sem prorrogação.</strong></p>\n\nÁgua e energia\n\n<p>Mais cedo, o prefeito de Porto Alegre, Sebastião Melo, disse que há possibilidade de que parte da população da capital rio-grandense <a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/parte-de-porto-alegre-pode-passar-virada-de-ano-sem-agua-e-luz\" target=\"_blank\" rel=\"noopener nofollow\">passe a virada de ano sem serviços de energia e abastecimento de água</a>.</p>\n\n<p>A declaração foi feita depois que Melo se reuniu com a direção da CEEE Equatorial, na sede da companhia de energia elétrica, para alinhar ações e agilizar o atendimento às ocorrências decorrentes do temporal.</p>\n\n<p>“Minha impressão é que vários lares porto-alegrenses entrarão o ano sem água e sem luz. É uma triste e dura realidade, mas não temos como mensurar ainda porque eles [equipes da CEEE Equatorial] têm a tarde toda para trabalhar”, completou.</p>",
+   "imagem": "dados/imagens/porto-alegre-decreta-situacao-de-emergencia-apos-temporal.jpeg",
+   "autor": "Paula Laboissière – Repórter da Agência Brasil",
+   "data_iso": "2026-12-31T16:25:00-03:00",
+   "editoria": "Meio Ambiente",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/porto-alegre-decreta-situacao-de-emergencia-apos-temporal",
+   "tags": [
+    "chuvas",
+    "Porto Alegre",
+    "situação de emergência"
+   ]
+  },
+  {
+   "id": "prazo-para-exigencia-de-biometria-em-beneficios-sociais-e-ampliado",
+   "titulo": "Prazo para exigência de biometria em benefícios sociais é ampliado",
+   "resumo": "O governo federal ampliou até 30 de junho de 2027 o prazo de dispensa da exigência de cadastro biométrico para a concessão, manutenção e renovação de benefícios sociais e previdenciários. Em nota, o Ministério da Gestão e da Inovação em...",
+   "corpo_html": "<p><strong>O governo federal ampliou até 30 de junho de 2027 o prazo de dispensa da exigência de cadastro biométrico para a concessão, manutenção e renovação de benefícios sociais e previdenciários.</strong></p>\n\n<p>Em nota, o Ministério da Gestão e da Inovação em Serviços Públicos (MGI) informou que a medida contempla pessoas que solicitarem salário-maternidade, salário-paternidade, benefício de afastamento protetivo previsto na Lei Maria da Penha, benefício por incapacidade, pensão por morte e seguro-desemprego, além daquelas que se enquadrem em critérios de concessão do abono salarial.</p>\n\n<p>Também estão contempladas famílias elegíveis ao Programa Bolsa Família, identificadas no Cadastro Único para Programas Sociais do Governo Federal (CadÚnico), ou que já sejam beneficiárias do programa, e pessoas que já recebem o Benefício de Prestação Continuada (BPC).</p>\n\n<p>O governo também ampliou o prazo de utilização de registros biométricos das bases da Carteira Nacional de Habilitação (CNH), do Tribunal Superior Eleitoral (TSE) e da Polícia Federal. Esses registros poderão ser utilizados até 30 de junho de 2028, desde que a coleta da biometria tenha sido realizada até 30 de junho de 2027.</p>\n\n<blockquote>\n<p>“Com a atualização dos prazos, o governo assegura mais tempo para que a população regularize seu cadastro biométrico, inclusive por meio da emissão gratuita da primeira via da Carteira de Identidade Nacional (CIN)”, destacou a pasta.</p>\n</blockquote>\n\n<p>“A medida busca evitar prejuízos aos cidadãos e assegurar uma transição gradual para a utilização da biometria da nova carteira”, completou a nota.</p>\n\n<p>Ainda de acordo com o ministério, casos atuais de dispensa de exigência de cadastro biométrico permanecem em vigor. São eles:</p>\n\n<ul>\n\t<li>pessoas com mais de 80 anos,</li>\n\t<li>pessoas migrantes, refugiadas e apátridas,</li>\n\t<li>pessoas residentes no exterior ou em localidades de difícil acesso expressamente listadas,</li>\n\t<li>pessoas com impossibilidade de deslocamento por mais de 30 dias por questões de saúde ou deficiência.</li>\n</ul>\n\n<p>“A partir de 1º de julho de 2028, encerrado o período de transição, será aceita exclusivamente a biometria da CIN, observadas as hipóteses de dispensa previstas na legislação”, concluiu o ministério.</p>",
+   "imagem": "dados/imagens/prazo-para-exigencia-de-biometria-em-beneficios-sociais-e-ampliado.jpg",
+   "autor": "Agência Brasil",
+   "data_iso": "2026-12-31T15:47:00-03:00",
+   "editoria": "Economia",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-exigencia-de-biometria-em-beneficios-sociais-e-ampliado",
+   "tags": [
+    "Cadastro Biométrico",
+    "Benefícios Sociais",
+    "Biometria"
+   ]
+  },
+  {
+   "id": "corridas-de-rua-marcam-virada-do-ano-e-inspiram-metas-para-2027",
+   "titulo": "Corridas de rua marcam a virada do ano e inspiram metas para 2027",
+   "resumo": "O último dia do ano, no Brasil, tradicionalmente é marcado pela corrida de São Silvestre, em 15,4 km das ruas do centro de São Paulo. Neste ano, a 101ª edição contou com cerca de 46 mil inscritos. A prova internacional mais famosa do país...",
+   "corpo_html": "<p>O último dia do ano, no Brasil, tradicionalmente é marcado pela corrida de São Silvestre, em 15,4 km das ruas do centro de São Paulo. Neste ano, a <a href=\"https://agenciabrasil.ebc.com.br/radioagencia-nacional/esportes/audio/2026-12/corrida-de-sao-silvestre-chega-101-edicoes-com-46-mil-inscritos\" target=\"_blank\" rel=\"noopener nofollow\">101ª edição contou com cerca de 46 mil inscritos</a>.</p>\n\n<p><strong>A prova internacional mais famosa do país não é a única corrida na virada do ano. Em outras cidades brasileiras, corredores amadores e profissionais também encararam o asfalto na 17ª São Silvestre do Cerrado, entre Goiânia e Trindade (GO); na 16ª Corrida da Virada de São Luís; no Desafio das Plataformas 21K Cidreira-Tramandaí, no litoral norte do Rio Grande do Sul; na 26ª São Silvestrinha de Santa Clara d'Oeste (SP); entre outras.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/sao-silvestre-nubia-de-oliveira-repete-3deg-lugar-dos-ultimos-anos\" target=\"_blank\" rel=\"noopener nofollow\">São Silvestre: Núbia de Oliveira repete 3° lugar dos últimos anos .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/queniano-samwel-nyamai-mailu-vence-sao-silvestre\" target=\"_blank\" rel=\"noopener nofollow\">Queniano Samwel Nyamai Mailu vence a São Silvestre.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/foi-minha-melhor-sao-silvestre-diz-brasileira-nubia-de-oliveira\" target=\"_blank\" rel=\"noopener nofollow\">“Foi minha melhor São Silvestre”, diz brasileira Núbia de Oliveira.</a></li></ul>Para muitos corredores, este momento representa o fechamento de um ciclo para seguir com fôlego renovado para o ano que se inicia em algumas horas. Participante da Corrida da Virada 2026, em Brasília, o auxiliar de serviços gerais Erasmo Ferreira Neto, de 66 anos, contou que, em 2027, quer focar em provas de 10 quilômetros (km), 15 km e 21 km. Para ele, já está de \"bom tamanho\", apesar da insistência de amigos corredores para que ele complete uma maratona (42 km).</p><!-- scald=484176:cheio_8colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=484176 -->\n<!--copyright=484176-->Brasília/DF 29/12/2026 - Praticantes buscam promover hábitos saudáveis, superar metas e alcançar objetivos novos para o Ano Novo. Na foto: Erasmo Ferreira Neto, auxiliar de serviços gerais . Foto: <strong>Valter Campanato/Agência Brasil</strong><!--END copyright=484176-->\n\n<p>Erasmo tem oito anos de prática. A corrida lhe trouxe bem-estar e perda de peso. Antes, sofria muito com enxaqueca e dores no corpo, que sumiram depois que começou a correr, em 2019. Ele também destacou a melhora na qualidade do sono, mais disposição e manutenção da forma física. A corrida virou hábito em uma pista na Escola Classe Comunidade de Aprendizagem do Paranoá, a 18 km do centro da capital federal. “Nesta idade, ainda estou ativo. Na hora que eu chego do trabalho, troco a roupa e vou correr. Se eu não for, parece que está faltando alguma coisa naquele dia para eu terminar minha jornada”.</p>\n\nCorrida o ano todo\n\n<p><strong>A corrida de rua tem crescido no Brasil. Dados da Associação Brasileira de Organizadores de Corridas de Rua e Esportes Outdoor (Abraceo) mostram a expansão de 85% no número de provas no país, em 2025, em relação a 2024.</strong></p>\n\n<p>Um estudo da Ticket Sports, plataforma de comercialização de eventos esportivos, confirma um mercado em pleno crescimento. A estimativa é de que o Brasil tenha hoje 14,6 milhões de corredores, contra aproximadamente 9 milhões em 2022. Desse universo, cerca de 3,4 milhões participam de eventos esportivos, a maioria deles, corridas.</p>\n\n<p>O levantamento de 2025 contabiliza mais de 2,9 milhões de inscrições vendidas em eventos esportivos, sendo dois terços deles corridas de rua. A idade média do público caiu para 38 anos, em relação a 2024.</p>\n\n<p>O estudo também aponta uma mobilidade cada vez maior dos atletas. Em 2025, 52% dos inscritos participaram de eventos esportivos fora de sua cidade ou estado. E há registro de crescimento acelerado da base internacional, tanto de atletas estrangeiros inscritos em eventos no Brasil, quanto brasileiros que competem em provas internacionais.</p>\n\nO que move cada corredor\n\n<p>Cada um corre por um motivo que pode passar ao largo do alto desempenho. Muitos colocam o tênis em busca de saúde, bem-estar e aliviar o estresse ou para pertencer a uma comunidade. Outros celebraram a cura de uma enfermidade grave, o contato com a natureza. Há também quem homenageie um parente, um amigo. Tem também o grupo dos que querem socializar.</p>\n\n<p>Mas, o quesito superação de metas pessoais aparece para a maioria. Cruzar a linha de chegada de uma prova disputada, aumentar a distância ou diminuir o <em>pace</em>, que para os não letrados no universo das corridas significa o tempo que se leva para percorrer 1 km.</p>\n\n<p>O corpo em movimento e a vontade de continuar descobrindo até onde ele pode ir no próximo ano são as motivações do veterinário Franco Metzker Poggiani, de 46 anos, natural de Piracicaba (SP), que começou a correr por necessidade. O objetivo era sair do sedentarismo. Hoje, ele define a corrida como sinônimo de liberdade e destaca que o clima quente e seco de Brasília é muito favorável à prática.</p>\n\n<!-- scald=484171:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=484171 -->\n<!--copyright=484171-->Brasília/DF 29/12/2026 - Cresce número de corridas de rua. Foto:<strong>Valter Campanato/Agência Brasil</strong><!--END copyright=484171-->\n\n<p>Ao terminar seu treino no Parque da Cidade D. Sarah Kubitschek, em Brasília, Franco conta que o hábito dele também influenciou sua família: a esposa começou a correr e suas filhas gêmeas, de 12 anos, gostam de se exercitar. Franco enxerga o esporte como uma disputa consigo mesmo, mais do que preocupação com o relógio. “Gosto de tentar vencer distâncias maiores, como as ultramaratonas. Eu fiz a prova da África, que tem ser concluída em até 12 horas”, conta.</p>\n\n<p>A prova a que ele se refere é a <em>Comrades Marathon</em> (Maratona dos Camaradas), a maior e mais antiga ultramaratona do mundo, disputada anualmente na África do Sul.</p>\n\nDicas para quem quer correr\n\n<p>O atleta e treinador de corrida de rua, Fabiano Fernandes, de Brasília, percebe um aumento na demanda por sua assessoria no início de cada ano por conta das metas estabelecidas para uma nova rotina dos aspirantes a corredor.</p>\n\n<!-- scald=484313:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=484313 -->\n<!--copyright=484313-->31/12/2026 - Fabiano Fernandes, preparador Físico para corridas de rua. Foto: <strong>Fabiano Fernandes/ Arquivo Pessoal</strong><!--END copyright=484313-->\n\n<p>Ele explica que a corrida de rua é uma modalidade democrática para iniciar alguma atividade física porque serve para diferentes perfis de praticantes, idades, níveis de intensidade e objetivos. Em geral, também é acessível por exigir poucos equipamentos.</p>\n\n<p>Mas ele alerta que vai além de ter vontade de sair por aí. Com a experiência de ter treinado cerca de 650 alunos em sua assessoria esportiva, tanto presencialmente em Brasília, quanto online com alunos em outros estados e países, o profissional frisa que, antes de dar o primeiro passo, um médico deve ser consultado. “O médico vai fazer um <em>check-up</em> com aqueles exames de sangue básicos: hemograma, colesterol, glicemia e vitaminas. É importante você dizer que quer iniciar a prática da corrida de rua. Então, se estiver apto e o médico lhe liberar, poderá fazer atividade física na rua”.</p>\n\n<p>Fabiano dá outras orientações para que a ideia da corrida vire um hábito saudável e sem lesões:</p>\n\n<ul>\n\t<li><strong>começo gradual</strong>: estabelecer metas pequenas, alternando trote e caminhada de duas a três vezes por semana, em sessões de 20 a 30 minutos;</li>\n\t<li><strong>fortalecimento muscular</strong>: o treino de força (musculação) é necessário para suportar o impacto repetitivo da corrida, evitar dores/lesões e promover saúde ao longo da vida;</li>\n\t<li><strong>equipamento adequado</strong>: usar tênis com bom amortecimento e um número acima do habitual. A folga na região dos dedos evita lesões e perda de unhas quando os pés incham devido ao aumento da circulação;</li>\n\t<li><strong>alimentação e orientação</strong>: cuidar da dieta e buscar um treinador específico aceleram a evolução;</li>\n\t<li><strong>treino em grupo</strong>: embora seja possível correr sozinho, treinar em grupo favorece a socialização, novas amizades e a participação frequente em eventos;</li>\n\t<li><strong>constância</strong>: para que o hábito dure e não seja apenas moda, é preciso praticar com consciência, focado na qualidade de vida.</li>\n</ul>\n\n<p>Fabiano, que corre desde criança quando gostava de jogar futebol, testou-se mais uma vez na São Silvestre, desta quinta-feira. Sua nona participação na prova desta quinta-feira (31) lhe rendeu a posição número 598, no ranking geral da competição. “A corrida é o meu bem-estar. Dificilmente vou viver sem ela”.</p>\n\n<p>Mais do que completar as provas de corrida de rua, a satisfação pessoal do Fabiano Fernandes é acompanhar a evolução de seus alunos. “Os iniciantes chegam sem conseguir correr um quilômetro e, seguindo corretamente a orientação, alcançam a marca de 5 km sem parar em apenas três meses. Os objetivos deles são os meus também. Não apenas melhorar a corrida, mas, melhorar a saúde para que tenham mais qualidade de vida”.</p>\n\nDa procrastinação ao projeto da maratona\n\n<p>A linha de chegada do ciclo de 2026 é também a largada do próximo. A assistente administrativa Leidiane dos Santos Marinho, de 32 anos, começou a correr em 2024 por incentivo de uma amiga.</p>\n\n<!-- scald=484173:cheio_8colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=484173 -->\n<!--copyright=484173-->Brasília/DF 29/12/2026 - Leidiane dos Santos corre para, entre outras coisas, cuidar da saúde mental. Foto: <strong>Valter Campanato/Agência Brasil</strong><!--END copyright=484173-->\n\n<p>Ela encontrou no esporte uma forma de superar a procrastinação e cuidar da saúde mental. “Continuar na corrida é essencial para mim. Uma única palavra a define: superação”. Atualmente, a assistente administrativa treina de três a quatro vezes por semana no horário de almoço, aproveitando a proximidade entre o trabalho e o Parque da Cidade de Brasília, mesmo sob forte calor.</p>\n\n<p>À reportagem da<strong> Agência Brasil,</strong> Leidiane contou que, recentemente, comemorou seu aniversário completando o desafio de correr 32 km, distância que mobilizou amigos a repetirem a meta em relação às próprias idades. Para o ano que começa, a meta é bem mais ambiciosa: uma maratona inteira e seus 42,2 km.</p>\n\n<p>Ainda sem assistência esportiva ou exames cardiológicos prévios, ela sabe que precisa se preparar. “Não faço musculação para fortalecer meu corpo porque academia para mim é muito difícil. Realmente, eu não gosto. Mas é meu desafio para 2027. Afinal, a gente não tem que fazer só o que gosta”, admite.</p>\n\nMulheres muito além da medalha\n\n<p><strong>Em 2025, as mulheres passaram a ser maioria nos eventos esportivos, representando 52,4% do total de inscritos, enquanto os homens somaram 47,5%, segundo a plataforma Ticket Sports.</strong></p>\n\n<!-- scald=484174:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=484174 -->\n<!--copyright=484174-->Brasília/DF 29/12/2026 - Thaís Ribeiro corre sem meta: sempre focando na saúde, não na performance em si. Foto: <strong>Valter Campanato/Agência Brasil</strong><!--END copyright=484174-->\n\n<p>Influenciada pelo noivo, que pratica diversos esportes, a estudante de medicina de Brasília, Thaís Ribeiro, corre há cerca de um ano. Equipada com um bom par de tênis, fone de ouvidos e óculos esportivos, a jovem tenta fazer tudo certinho para evoluir na corrida de forma consistente, sem necessariamente buscar o pódio das provas de corrida de rua. “Para mim, este é um esporte para o resto da vida, que está mais relacionado à minha saúde. Pretendo continuar correndo, por enquanto, sem nenhuma meta. Quem sabe, no futuro, me aventuro em alguma prova para levar uma medalha para casa. Mas, sempre focando na saúde, não na p<em>erformance</em> em si”, afirma.</p>\n\n<p>A universitária conta com o acompanhamento de um amigo educador físico, que monta uma planilha de treinos personalizada, de acordo com seu ritmo (<em>pace</em>) e capacidade cardiorrespiratória e tem percebido sua evolução gradual até os 5 km, em média, por treino.</p>\n\n<blockquote>\n<p>“A corrida é extremamente satisfatória porque tem essa sensação de superação. Você consegue acompanhar muito a sua evolução. A melhora é perceptível a cada treino. O que se torna um incentivo muito grande pela satisfação pessoal muito grande. A corrida tem disso. Consigo explorar os limites de minha capacidade física, sabendo que isso faz muito bem para minha saúde como um todo”.</p>\n</blockquote>",
+   "imagem": "dados/imagens/corridas-de-rua-marcam-virada-do-ano-e-inspiram-metas-para-2027.jpg",
+   "autor": "Daniella Almeida - Repórter da Agência Brasil",
+   "data_iso": "2026-12-31T15:17:00-03:00",
+   "editoria": "Saúde",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/corridas-de-rua-marcam-virada-do-ano-e-inspiram-metas-para-2027",
+   "tags": [
+    "corrida",
+    "corrida de rua",
+    "Bem-estar",
+    "ano novo"
+   ]
+  },
+  {
+   "id": "parte-de-porto-alegre-pode-passar-virada-de-ano-sem-agua-e-luz",
+   "titulo": "Parte de Porto Alegre pode passar virada do ano sem água e luz",
+   "resumo": "Após os temporais que atingiram o Rio Grande do Sul, o prefeito de Porto Alegre, Sebastião Melo, disse nesta quinta-feira (31) que há possibilidade de que parte da população da capital rio grandense passe a virada de ano sem serviços de...",
+   "corpo_html": "<p>Após os temporais que atingiram o Rio Grande do Sul, o prefeito de Porto Alegre, Sebastião Melo, disse nesta quinta-feira (31) que <strong>há possibilidade de que parte da população da capital rio grandense passe a virada de ano sem serviços de energia e abastecimento de água</strong>.</p>\n\n<p>A declaração foi feita depois que Melo se reuniu com a direção da CEEE Equatorial, na sede da companhia de energia elétrica, para alinhar ações e agilizar o atendimento às ocorrências decorrentes do temporal que atingiu a cidade e outros municípios gaúchos na quarta-feira (30).</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/chuvas-no-rio-grande-do-sul-causam-duas-mortes-e-deixam-16-feridos\" target=\"_blank\" rel=\"noopener nofollow\">Chuvas no RS causam duas mortes e deixam 16 feridos.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/sul-do-pais-tera-maiores-volumes-de-chuva-ate-4-de-janeiro\" target=\"_blank\" rel=\"noopener nofollow\">Sul do país terá maiores volumes de chuva até 4 de janeiro.</a></li></ul><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil </strong>no WhatsApp</a></p>\n\n<p>“Eles disseram que vão trabalhar fortemente para retomar”, disse o prefeito.</p>\n\n<blockquote>\n<p>“A minha impressão é que vários lares porto-alegrenses entrarão o ano sem água e sem luz. É uma triste e dura realidade, mas não temos como mensurar ainda porque eles têm a tarde toda para trabalhar”, completou.</p>\n</blockquote>\n\n<p>Em nota, a prefeitura informou que, durante a reunião, Melo reforçou a necessidade de um plantão permanente entre a concessionária e as secretarias municipais para agilizar as demandas e que, segundo a empresa,<strong> cerca de 10% da cidade ainda estava sem energia elétrica na manhã desta quinta-feira.</strong></p>\n\n<p>Segundo a prefeitura, o Departamento Municipal de Limpeza Urbana mobilizou 460 garis, 33 caçambas e sete retroescavadeiras para apoiar as ações de retirada de árvores e limpeza da cidade. Mais de 200 árvores caíram em Porto Alegre por causa das chuvas.</p>\n\nMortos e feridos\n\n<p>As fortes chuvas que atingiram o Rio Grande do Sul nesta quarta-feira (30)<a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/chuvas-no-rio-grande-do-sul-causam-duas-mortes-e-deixam-16-feridos\" target=\"_blank\" rel=\"noopener nofollow\"> deixaram dois mortos e 16 feridos</a>. </p>\n\n<p>A Defesa Civil do Estado do Rio Grande do Sul informou que a queda de uma árvore na RS 331, entre Erechim e Gaurama, atingiu um veículo, causando uma morte e deixando outra pessoa ferida, que foi encaminhada ao hospital.  No município de Cachoeira do Sul, a cobertura de um galpão caiu sobre quatro pessoas, resultando em uma morte e três pessoas feridas, que foram atendidas e levadas para o hospital.</p>\n\n<p>Desde o dia 28 de dezembro, foram registradas 178 ocorrências em 165 municípios distintos. As cidades foram atingidas por vendavais, chuvas intensas, inundações, alagamentos e deslizamentos.</p>\n\nMais chuva \n\n<p><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/sul-do-pais-tera-maiores-volumes-de-chuva-ate-4-de-janeiro\" target=\"_blank\" rel=\"noopener nofollow\">O Instituto Nacional de Meteorologia (Inmet) prevê que até 4 de janeiro, na Região Sul, são esperados os maiores acumulados de precipitação de todo o país,</a> associados à atuação de diferentes sistemas meteorológicos e à manutenção de condições de instabilidade ao longo do período.</p>\n\n<p>Os maiores volumes devem se concentrar no Rio Grande do Sul, com acumulados entre 100 e 200 mm, podendo alcançar 250 mm em pontos isolados do noroeste gaúcho.</p>",
+   "imagem": "dados/imagens/parte-de-porto-alegre-pode-passar-virada-de-ano-sem-agua-e-luz.jpeg",
+   "autor": "Paula Laboissière – Repórter da Agência Brasil",
+   "data_iso": "2026-12-31T14:56:00-03:00",
+   "editoria": "Geral",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/parte-de-porto-alegre-pode-passar-virada-de-ano-sem-agua-e-luz",
+   "tags": [
+    "Chuvas",
+    "Rio Grande do Sul",
+    "Porto Alegre"
+   ]
+  },
+  {
+   "id": "relatorio-da-cia-contradiz-argumentos-de-trump-para-justificar-ataque-contra-cuba",
+   "titulo": "Relatório da CIA contradiz argumentos de Trump para justificar ataque contra Cuba",
+   "resumo": "Avaliação da CIA aponta que drones cubanos não ameaçam os EUA, contrariando justificativa de Washington para o ataque Fonte",
+   "corpo_html": "Avaliação da CIA aponta que drones cubanos não ameaçam os EUA, contrariando justificativa de Washington para o ataque\n<p><a href=\"https://www.brasildefato.com.br/2026/12/31/relatorio-da-cia-contradiz-argumentos-de-trump-para-justificar-ataque-contra-cuba/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Gabriel Vera Lopes",
+   "data_iso": "2026-12-31T17:45:21+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/31/relatorio-da-cia-contradiz-argumentos-de-trump-para-justificar-ataque-contra-cuba/",
+   "tags": [
+    "Internacional",
+    "áfrica do sul",
+    "análise da CIA",
+    "análise de inteligência",
+    "antónio guterres",
+    "argumentos de Trump"
+   ]
+  },
+  {
+   "id": "ons-prepara-novas-medidas-para-controlar-excedente-de-energia",
+   "titulo": "ONS prepara novas medidas para controlar excedente de energia",
+   "resumo": "O crescimento da geração solar e eólica tem exigido novas medidas para evitar desequilíbrios no sistema elétrico brasileiro. Em 2027, o Operador Nacional do Sistema Elétrico (ONS) pretende avançar na implantação do Esquema Regional de...",
+   "corpo_html": "<p>O crescimento da geração solar e eólica tem exigido novas medidas para evitar desequilíbrios no sistema elétrico brasileiro.</p>\n\n<p><strong>Em 2027, o Operador Nacional do Sistema Elétrico (ONS) pretende avançar na implantação do Esquema Regional de Alívio de Geração (ERAG), mecanismo automático que permitirá reduzir a geração em situações excepcionais de excesso de energia. </strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aneel-aprova-tarifa-por-horario-para-unidades-com-alto-consumo\" target=\"_blank\" rel=\"noopener nofollow\">Aneel aprova tarifa por horário para unidades com alto consumo.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-janeiro\" target=\"_blank\" rel=\"noopener nofollow\">Com bandeira tarifária verde, energia não terá custo extra em janeiro.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/entenda-como-o-leilao-de-baterias-pode-beneficiar-energia-renovavel\" target=\"_blank\" rel=\"noopener nofollow\">Entenda como o leilão de baterias pode beneficiar a energia renovável.</a></li></ul>Com isso, o operador diminui o risco de elevação sustentada da frequência do Sistema Interligado Nacional (SIN). </p>\n\n<p>A implantação do Erag será feita em duas etapas e envolverá 15 distribuidoras, selecionadas com base na representatividade da capacidade instalada de minigeração distribuída em suas áreas de concessão. </p>\n\nImplantação \n\n<!-- scald=484238:medio_4colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=484238 -->\nDiretor-geral do Operador Nacional do Sistema Elétrico (ONS), Marcio Rea . Foto <strong>Marcio Rea/Linkedin</strong><!--END copyright=484238-->\n\n<p><strong>Até 15 de janeiro, as distribuidoras deverão encaminhar ao ONS seus planos de implantação e informar os montantes já implementados. A conclusão está prevista para até 31 de março.</strong></p>\n\n<p>“O crescimento expressivo da geração distribuída tem transformado as condições de operação, especialmente em períodos de baixa demanda e elevada geração solar. Nesse cenário, o Erag foi concebido como uma proteção adicional, destinada a atuar automaticamente em situações excepcionais de excesso de geração”, avalia o diretor-geral do Operador Nacional do Sistema Elétrico (ONS), Marcio Rea. </p>\n\n<p>Em 2026, os impactos da micro e minigeração distribuída (MMGD) já ultrapassam 56 GW de capacidade instalada. A previsão é que essa capacidade chegue a 73 GW até 2031, ampliando os desafios para a operação do sistema.</p>\n\n<p>Segundo Rea, a maior participação de fontes renováveis variáveis, como solar e eólica, além da micro e minigeração distribuída, amplia a oferta de energia no SIN. </p>\n\n<blockquote>\n<p>“Esse crescimento representa um avanço relevante para a diversificação e a sustentabilidade da matriz elétrica brasileira, no processo de transição energética. Contudo, como toda transformação estrutural do sistema, esse aumento traz novos cenários operacionais, especialmente relacionados ao equilíbrio instantâneo entre oferta e demanda, controle de tensão e frequência”, diz.</p>\n</blockquote>\n\n<p><strong>Segundo Rea, até 2031, a rede de transmissão deverá chegar próximo a 206 mil quilômetros de extensão, o equivalente a mais de cinco voltas completas ao redor da Terra. </strong></p>\n\n<p>“Essa dimensão mostra a importância de preparar nossas ferramentas e nossos processos para um sistema cada vez mais complexo e dinâmico”, diz.</p>\n\nData Centers\n\n<p><strong>Entre janeiro de 2025 e outubro de 2026, o ONS recebeu 159 pedidos de acesso à rede por projetos de data center, totalizando 18 GW. </strong>Desse montante, 14 GW já obtiveram pareces de acesso com indicação de viabilidade. </p>\n\n<blockquote>\n<p>“Os data centers e outras cargas eletrointensivas passaram a compor, de forma crescente, a realidade do SIN. Sua integração pode ampliar a flexibilidade do sistema, assim como um melhor aproveitamento da geração renovável e a chance de reduzir os excedentes de energia. A integração massiva de data centers é uma tendência e um desafio não só para o Brasil, mas para todos os grandes operadores de sistemas elétricos no mundo”, diz Rea.</p>\n</blockquote>\n\nDesafios climáticos\n\n<p><strong>Em 2027, um dos desafios do ONS será intensificar a preparação para eventos meteorológicos extremos e para o período seco, visando garantir a segurança e a confiabilidade da operação do SIN. </strong></p>\n\n<blockquote>\n<p>“Episódios como o que estamos vivendo agora, com essa onda de calor e temperatura acima do normal, evidenciam a importância de assegurar tanto a disponibilidade de energia ao longo do tempo quanto a capacidade de atender à demanda nos momentos de maior consumo”, diz o diretor-geral do ONS. </p>\n</blockquote>\n\n<p>Segundo ele, o El Niño tem favorecido a ocorrência de precipitação acima da média nas Regiões Sul, Sudeste e Centro-Oeste desde setembro. Por outro lado, a Região Norte apresentou um início tardio do período chuvoso. </p>\n\n<p>O efeito no armazenamento foi diferente em cada região, mas o resultado para o país foi favorável. O Sistema Interligado Nacional (SIN) encerrou novembro com 59% de armazenamento - valor maior que o mesmo período do ano passado. </p>\n\n<p>“Essa diferença entre regiões mostra a importância da rede de transmissão interligada, que permite o intercâmbio de energia. A diversidade de fontes, como eólica, solar e térmica, complementando as hidrelétricas, garantiu o atendimento pleno à demanda ao longo do ano”, completa.</p>",
+   "imagem": "dados/imagens/ons-prepara-novas-medidas-para-controlar-excedente-de-energia.jpg",
+   "autor": "Agência Brasil",
+   "data_iso": "2026-12-31T14:12:00-03:00",
+   "editoria": "Economia",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ons-prepara-novas-medidas-para-controlar-excedente-de-energia",
+   "tags": [
+    "ONS",
+    "Geração de energia",
+    "energia elétrica",
+    "Sistema Interligado Nacional"
+   ]
+  },
+  {
+   "id": "dividas-do-mei-serao-perdoadas-automaticamente-partir-desta-sexta",
+   "titulo": "Dívidas do MEI serão perdoadas automaticamente a partir desta sexta",
+   "resumo": "Microempreendedores Individuais (MEIs) com dívidas de Previdência com a União poderão ter os débitos perdoados automaticamente a partir desta sexta-feira, 1º de janeiro. Prevista em lei complementar sancionada em outubro do ano passado, a...",
+   "corpo_html": "<p><strong>Microempreendedores Individuais (MEIs) com dívidas de Previdência com a União poderão ter os débitos perdoados automaticamente a partir desta sexta-feira, 1º de janeiro. Prevista em<a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-10/sancionada-lei-que-perdoa-divida-e-aumenta-limite-de-mei\" target=\"_blank\" rel=\"noopener nofollow\"> lei complementar sancionada em outubro do ano passado</a>, a medida dispensa qualquer pedido, pagamento de taxas ou contratação de profissionais para garantir o benefício.</strong></p>\n\n<p>Nesta sexta, também entra em vigor a elevação, de R$ 81 mil para R$ 110 mil, do teto de enquadramento no MEI. Em 2028, o limite sobe para R$ 140 mil de faturamento anual. A ampliação do teto também consta da lei complementar do pacote de ajuda à categoria.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-anuncia-equipe-economica-do-ministerio-da-fazenda\" target=\"_blank\" rel=\"noopener nofollow\">Trabuco anuncia equipe econômica do Ministério da Fazenda.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mte-240-mil-pessoas-ainda-nao-sacaram-o-abono-salarial-de-2026\" target=\"_blank\" rel=\"noopener nofollow\">MTE: 240 mil pessoas ainda não sacaram o abono salarial de 2026.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-previa-da-inflacao-sobe-067-em-dezembro\" target=\"_blank\" rel=\"noopener nofollow\">Prévia da inflação acelera em dezembro e faz ano fechar em 5,08%.</a></li></ul><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da<strong> Agência Brasil </strong>no WhatsApp</a></p>\n\n<p>A<strong> remissão contempla débitos vencidos até 13 de outubro de 2026, incluindo valores originais, multas, juros e encargos.</strong> Segundo estimativa da Procuradoria-Geral da Fazenda Nacional (PGFN), cerca de 4 milhões de contribuintes poderão ser beneficiados.</p>\n\n<p>Embora o cancelamento comece em janeiro, a orientação é que os empreendedores aguardem até o dia 10 do mês para consultar a situação atualizada no<a href=\"https://www.regularize.pgfn.gov.br/\" target=\"_blank\" rel=\"noopener nofollow\"> Portal Regularize</a>, da PGFN.</p>\n\nComo funciona o perdão\n\n<p><strong>A medida alcança dívidas previdenciárias de MEIs inscritas, ou não, na Dívida Ativa da União. </strong>Os débitos inscritos são administrados pela PGFN e podem ser consultados no Portal Regularize. Já aqueles que ainda não foram inscritos ficam sob responsabilidade da Receita Federal.</p>\n\n<p>Para identificar se uma dívida está incluída na remissão, o empreendedor deve consultar o extrato detalhado no Regularize e verificar se consta o código de receita 1573, referente à contribuição previdenciária. A presença desse código indica que o débito será extinto automaticamente.</p>\n\nRegras para manter o benefício\n\n<p>Apesar de a baixa ser automática, existem condições que precisam ser observadas pelos microempreendedores.</p>\n\n<p><strong>Entre os principais pontos estão:</strong></p>\n\n<ul>\n\t<li>Dívidas na Justiça: quem estiver discutindo os débitos judicialmente deverá desistir da ação para obter a extinção definitiva. Não haverá cobrança de honorários advocatícios decorrentes dessa desistência;</li>\n\t<li>Valores já pagos: pagamentos realizados anteriormente não serão devolvidos;</li>\n\t<li>DAS-MEI: quem continuar com o registro ativo deverá manter em dia as guias mensais referentes ao período de janeiro a junho de 2027;</li>\n\t<li>Perda do benefício: o não pagamento das contribuições exigidas poderá provocar o cancelamento do perdão e a retomada da cobrança das dívidas.</li>\n</ul>\n\n<p><strong>As guias do DAS referentes aos seis primeiros meses de 2027 terão vencimentos de 20 de fevereiro a 20 de julho.</strong></p>\n\nConsulta começa em janeiro\n\n<p><strong>A PGFN e a Receita Federal iniciam a implementação da remissão nos sistemas em 1º de janeiro de 2027. Entretanto, a atualização dos extratos poderá levar alguns dias.</strong></p>\n\n<p>Por isso, a recomendação é aguardar até 10 de janeiro para verificar se os débitos foram efetivamente baixados.</p>\n\n<p>O procedimento será inteiramente gratuito. Não será necessário contratar advogado, contador ou intermediários para conseguir o benefício.</p>\n\nAtenção aos golpes\n\n<p>A concessão automática do perdão exige atenção dos empreendedores, especialmente diante de possíveis tentativas de fraude envolvendo o nome da PGFN.</p>\n\n<p><strong>Para evitar golpes, as orientações são:</strong></p>\n\n<ul>\n\t<li>Acessar diretamente o endereço oficial: www.regularize.pgfn.gov.br;</li>\n\t<li>Não clicar em links suspeitos enviados por mensagens;</li>\n\t<li>Não fornecer dados pessoais ou bancários em plataformas não oficiais;</li>\n\t<li>Procurar os canais oficiais de atendimento da PGFN em caso de dúvidas.</li>\n</ul>\n\n<p><strong>A Procuradoria alerta que nenhum pagamento será exigido para liberar a remissão.</strong></p>\n\nMedida integra Prospera MEI\n\n<p><strong>O perdão das dívidas faz parte do Prospera MEI, conjunto de iniciativas voltadas aos trabalhadores por conta própria e aos pequenos empreendedores.</strong></p>\n\n<p>A iniciativa foi instituída pela <a href=\"https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp238.htm\" target=\"_blank\" rel=\"noopener nofollow\">Lei Complementar 238</a>, de 21 de outubro de 2026, que alterou a legislação do Simples Nacional, e regulamentada por <a href=\"https://www.in.gov.br/web/dou/-/portaria-conjunta-rfb/pgfn-n-740-de-22-de-outubro-de-2026-740882562\" target=\"_blank\" rel=\"noopener nofollow\">portaria conjunta</a> da PGFN e da Receita Federal.</p>\n\n<p>De acordo com a PGFN, o estoque de dívidas dos microempreendedores individuais chega a R$ 12,57 bilhões. Desse total, aproximadamente 86%, o equivalente a R$ 11 bilhões, são classificados como créditos de difícil ou impossível recuperação.</p>\n\n<p><strong>Com a remissão, o governo pretende reduzir a inadimplência, facilitar a retomada do acesso ao crédito e estimular a permanência dos pequenos negócios na formalidade.</strong></p>\n\nOutras mudanças para o MEI\n\n<p>Além do perdão das dívidas, o pacote de medidas prevê alterações importantes para os microempreendedores individuais a partir de 2027.</p>\n\n<p><strong>Entre as mudanças anunciadas estão:</strong></p>\n\n<ul>\n\t<li>Limite de faturamento: previsão de aumento do teto anual de R$ 81 mil para R$ 110 mil em 2027 e R$ 140 mil em 2028;</li>\n\t<li>Contratação: possibilidade de o MEI contratar até dois empregados, em vez de apenas um;</li>\n\t<li>Pix MEI: previsão de benefício financeiro de até R$ 5 mil para investimentos nos negócios, ainda dependente da definição das regras de implementação;</li>\n\t<li>Nanoempreendedor: criação de uma nova categoria para trabalhadores por conta própria que atendam aos critérios estabelecidos na reforma tributária.</li>\n</ul>\n\n<p>O novo limite de faturamento também exige atenção: para 2027, o teto mensal proporcional corresponde a R$ 9.166,67, considerando o limite anual de R$ 110 mil para quem exercer a atividade durante os 12 meses.</p>\n\nFerramenta reúne mudanças\n\n<p><strong>Para ajudar os empreendedores a acompanhar as <a href=\"http://www.barkus.com.br/mudancas-pequenos-negocios\" target=\"_blank\" rel=\"noopener nofollow\">alterações</a>, a empresa de tecnologia educacional Barkus desenvolveu o Radar das Mudanças para Pequenos Negócios.</strong></p>\n\n<p>A <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/ferramenta-gratuita-reune-mudancas-para-meis-e-pequenos-negocios\" target=\"_blank\" rel=\"noopener nofollow\">plataforma gratuita</a> reúne 11 medidas relacionadas à reforma tributária e ao Prospera MEI, com informações sobre quem será afetado, prazos e estágio de implementação.</p>\n\n<p>O conteúdo pode ser filtrado conforme o enquadramento empresarial: nanoempreendedor, microempreendedor individual, microempresa (ME) e Empresa de Pequeno Porte (EPP).</p>\n\n<p>Das 11 medidas reunidas, oito possuem previsão legal, enquanto outras três foram anunciadas pelo governo e ainda dependem da definição de regras para implementação.</p>\n\n<p>A ferramenta também apresenta informações sobre mudanças na tributação, incluindo o Imposto sobre Bens e Serviços (IBS) e a Contribuição sobre Bens e Serviços (CBS), previstos na reforma tributária, adiada para 1º de março.</p>\n\n<p><strong>A consulta gratuita está disponível no site da Barkus e permite que os pequenos empresários identifiquem as alterações que podem impactar suas atividades.</strong></p>",
+   "imagem": "dados/imagens/dividas-do-mei-serao-perdoadas-automaticamente-partir-desta-sexta.jpg",
+   "autor": "Wellton Máximo – Repórter da Agência Brasil",
+   "data_iso": "2026-12-31T14:06:00-03:00",
+   "editoria": "Economia",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dividas-do-mei-serao-perdoadas-automaticamente-partir-desta-sexta",
+   "tags": [
+    "dívidas",
+    "MEI",
+    "perdão automático"
+   ]
+  },
+  {
+   "id": "governo-anuncia-r-100-milhoes-para-combate-a-queimadas-no-para",
+   "titulo": "Governo anuncia R$ 100 milhões para combate a queimadas no Pará",
+   "resumo": "O governo federal anunciou nesta quinta-feira (31) a liberação de mais R$ 100 milhões e a ampliação do efetivo de brigadistas com o objetivo de reforçar o combate aos incêndios florestais registrados no Pará. O anúncio foi feito pelo...",
+   "corpo_html": "O governo federal anunciou nesta quinta-feira (31) a liberação de mais R$ 100 milhões e a ampliação do efetivo de brigadistas com o objetivo de reforçar o combate aos incêndios florestais registrados no Pará. O anúncio foi feito pelo ministro da Integração e do Desenvolvimento Regional, Waldez Góes, durante entrevista coletiva na sede do Instituto […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/31/governo-anuncia-r-100-milhoes-para-combate-a-queimadas-no-para/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Paula Laboissière",
+   "data_iso": "2026-12-31T16:58:10+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/31/governo-anuncia-r-100-milhoes-para-combate-a-queimadas-no-para/",
+   "tags": [
+    "Socioambiental",
+    "alertas de qualidade do ar",
+    "brigadistas",
+    "combate a queimadas",
+    "comunidades indígenas",
+    "conservação da biodiversidade"
+   ]
+  },
+  {
+   "id": "lula-amplia-aliancas-mira-inovacao-nas-pautas-e-deve-buscar-agilidade-no-governo-apontam-a",
+   "titulo": "Lula amplia alianças, mira inovação nas pautas e deve buscar agilidade no governo, apontam analistas",
+   "resumo": "O presidente Lula da Silva anunciou nesta quarta-feira (30) os últimos ministros do quarto mandato. Foram confirmados os nomes que vão comandar áreas como Meio Ambiente, Justiça e Ciência e Tecnologia. Com a finalização dos anúncios, o...",
+   "corpo_html": "O presidente Lula da Silva anunciou nesta quarta-feira (30) os últimos ministros do quarto mandato. Foram confirmados os nomes que vão comandar áreas como Meio Ambiente, Justiça e Ciência e Tecnologia. Com a finalização dos anúncios, o próximo mandato começa com maioria petista em áreas estratégicas, a ampliação da aliança com o centro e a […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/31/lula-amplia-aliancas-mira-inovacao-nas-pautas-e-deve-buscar-agilidade-no-governo-apontam-analistas/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Afonso Bezerra",
+   "data_iso": "2026-12-31T16:34:06+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/31/lula-amplia-aliancas-mira-inovacao-nas-pautas-e-deve-buscar-agilidade-no-governo-apontam-analistas/",
+   "tags": [
+    "agenda social",
+    "ajuste fiscal",
+    "alianças políticas",
+    "BPC",
+    "brasil",
+    "centrão"
+   ]
+  },
+  {
+   "id": "anvisa-libera-detergentes-e-desinfetantes-ype-fabricados-em-2025",
+   "titulo": "Anvisa libera detergentes e desinfetantes Ypê fabricados em 2025",
+   "resumo": "A Agência Nacional de Vigilância Sanitária (Anvisa) autorizou nesta quinta-feira (31) a comercialização, a distribuição e o uso de lava-louças (detergentes) e desinfetantes da marca Ypê produzidos a partir de janeiro de 2025. Os produtos...",
+   "corpo_html": "<p>A Agência Nacional de Vigilância Sanitária (Anvisa) <a href=\"http://ttps://www.in.gov.br/en/web/dou/-/resolucao-re-n-5.069-de-30-de-dezembro-de-2026-753633381\" target=\"_blank\" rel=\"noopener nofollow\">autorizou nesta quinta-feira (31) a comercialização, a distribuição e o uso de lava-louças (detergentes) e desinfetantes da marca Ypê produzidos a partir de janeiro de 2025.</a> Os produtos<a href=\"http://https://agenciabrasil.ebc.com.br/saude/noticia/2026-05/anvisa-suspende-venda-e-proibe-uso-de-produtos-ype\" target=\"_blank\" rel=\"noopener nofollow\"> haviam sido suspensos em maio</a>. </p>\n\n<p>Em nota, a Anvisa informou que a liberação foi adotada após a apresentação, por parte do fabricante, de laudos satisfatórios para todos os lotes de detergentes e desinfetantes produzidos entre os meses janeiro e outubro de 2025.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-06/anvisa-libera-produtos-da-ype-produzidos-partir-de-janeiro-de-2026\" target=\"_blank\" rel=\"noopener nofollow\">Anvisa libera produtos da Ypê produzidos a partir de janeiro de 2026.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-06/anvisa-mantem-suspensao-mas-libera-parte-de-lotes-de-produtos-Ype\" target=\"_blank\" rel=\"noopener nofollow\">Anvisa mantém suspensão, mas libera parte de lotes de produtos Ypê.</a></li></ul><strong>&gt;&gt; Veja a lista dos produtos liberados:</strong></p>\n\n<p>- Lava-louças (detergentes)</p>\n\n<p>- Lava-louças com enzimas ativas Ypê</p>\n\n<p>- Lava-louças Ypê</p>\n\n<p>- Lava-louças concentrado Ypê Green</p>\n\n<p>- Lava-louças Ypê toque suave</p>\n\n<p>- Desinfetantes</p>\n\n<p>- Bak Ypê</p>\n\n<p>- Pinho Ypê</p>\n\n<p>No comunicado, a agência reforçou que os produtos da marca com final 1 fabricados até dezembro de 2024 seguem suspensos.</p>\n\n<p>Em nota, a Ypê informou que, com a decisão da Anvisa, todos os produtos fabricados em 2025 e 2026 e que haviam sido suspensos já foram, liberados.</p>\n\n<p>\"Quanto aos produtos de 2024, em alinhamento com a Anvisa e considerando o prazo de validade e o giro característico desses produtos no mercado, os itens fabricados antes de 31 de dezembro de 2024 não serão objeto de análises adicionais, encerrando-se, assim, este processo.\"</p>",
+   "imagem": "dados/imagens/anvisa-libera-detergentes-e-desinfetantes-ype-fabricados-em-2025.jpg",
+   "autor": "Paula Laboissière – Repórter da Agência Brasil",
+   "data_iso": "2026-12-31T13:24:00-03:00",
+   "editoria": "Saúde",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-libera-detergentes-e-desinfetantes-ype-fabricados-em-2025",
+   "tags": [
+    "Anvisa",
+    "Ypê",
+    "detergentes",
+    "desinfetantes"
+   ]
+  },
+  {
+   "id": "putin-leva-a-trump-a-proposta-de-diaz-canel-para-evitar-a-escalada-em-torno-de-cuba-n-6",
+   "titulo": "Putin leva a Trump a proposta de Díaz-Canel para evitar a escalada em torno de Cuba | N. 6",
+   "resumo": "Rússia e China convocaram o Conselho de Segurança da ONU depois do bombardeio estadunidense ao porto de Havana. Em Cuba, crédito e investimentos russos já dão resultados, e Moscou foi a única a mandar um petroleiro à ilha sob o bloqueio. A...",
+   "corpo_html": "Rússia e China convocaram o Conselho de Segurança da ONU depois do bombardeio estadunidense ao porto de Havana. Em Cuba, crédito e investimentos russos já dão resultados, e Moscou foi a única a mandar um petroleiro à ilha sob o bloqueio. A economia russa fecha 2026 com crescimento de 1% e juros de 14%, o […]\n<p><a href=\"https://www.brasildefato.com.br/colunista/leituras-moscovitas/2026/12/31/putin-leva-a-trump-a-proposta-de-diaz-canel-para-evitar-a-escalada-em-torno-de-cuba-n-6/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Leituras Moscovitas",
+   "data_iso": "2026-12-31T16:12:36+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/colunista/leituras-moscovitas/2026/12/31/putin-leva-a-trump-a-proposta-de-diaz-canel-para-evitar-a-escalada-em-torno-de-cuba-n-6/",
+   "tags": [
+    "artico",
+    "bombardeio de Havana",
+    "Brasil-Cuba",
+    "Brasil-Lula",
+    "Brasil-Rússia",
+    "china"
+   ]
+  },
+  {
+   "id": "governo-anuncia-r-100-milhoes-para-combate-incendios-florestais-no-para",
+   "titulo": "Governo anuncia R$ 100 milhões para combate a queimadas no Pará",
+   "resumo": "O governo federal anunciou nesta quinta-feira (31) a liberação de mais R$ 100 milhões e a ampliação do efetivo de brigadistas com o objetivo de reforçar o combate aos incêndios florestais registrados no Pará. O anúncio foi feito pelo...",
+   "corpo_html": "<p><strong>O governo federal anunciou nesta quinta-feira (31) a liberação de mais R$ 100 milhões e a ampliação do efetivo de brigadistas com o objetivo de reforçar o combate aos incêndios florestais registrados no Pará.</strong></p>\n\n<p>O anúncio foi feito pelo ministro da Integração e do Desenvolvimento Regional, Waldez Góes, durante entrevista coletiva na sede do Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio), em Santarém (PA).</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/protesto-em-santarem-cobra-medidas-urgentes-contra-queimadas-e-fumaca\" target=\"_blank\" rel=\"noopener nofollow\">Protesto em Santarém cobra medidas urgentes contra queimadas e fumaça.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/ministerio-reforca-combate-em-areas-que-levam-fumaca-santarem\" target=\"_blank\" rel=\"noopener nofollow\">Ministério reforça combate em áreas que levam fumaça a Santarém.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/santarem-tem-2a-morte-causada-por-intoxicacao-causada-por-queimadas\" target=\"_blank\" rel=\"noopener nofollow\">Santarém tem segunda morte por intoxicação causada por queimadas.</a></li></ul>“Vamos aumentar o número de brigadistas, sejam aqueles colocados pelo governo federal através do Ministério do Meio Ambiente, seja o apoio às prefeituras que assim necessitarem, prorrogar a atuação de brigadistas, aumentar o número, aumentar o apoio a comunidades indígenas com equipamentos de proteção individual para as frentes de brigadistas voluntários.”</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil </strong>no WhatsApp</a></p>\n\n<p>Duas medidas provisórias, assinadas pelo presidente Luiz Inácio Lula da Silva, autorizaram a abertura de crédito extraordinário de R$ 103,1 milhões para prevenção e combate a incêndios florestais e fiscalização ambiental. Do total, <a href=\"https://www.in.gov.br/en/web/dou/-/medida-provisoria-n-1.410-de-30-de-dezembro-de-2026-753414859\" target=\"_blank\" rel=\"noopener nofollow\">R$ 87,2 milhões são destinados ao Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama)</a> e R<a href=\"https://www.in.gov.br/en/web/dou/-/medida-provisoria-n-1.411-de-30-de-dezembro-de-2026-753415002\" target=\"_blank\" rel=\"noopener nofollow\">$ 15,9 milhões ao ICMBio</a>.</p>\n\nFumaça\n\n<p>A poluição do ar tem chegado a níveis extremos em Santarém. A situação ficou ainda mais grave a partir da véspera de Natal, quando a qualidade do ar passou a ter classificação péssima na maior parte do tempo.</p>\n\n<p>Na última segunda-feira (28), Santarém registrou média diária de 302,2 µg/m³. O valor chegou a ser de 500 µg/m³ às 6h. Ou seja, a poluição média neste dia foi 20 vezes superior ao recomendado para a saúde humana e dez vezes superior à referência de emergência do nível péssimo.</p>\n\n<p>A fumaça é proveniente de incêndios florestais de regiões próximas. Segundo o Ministério do Meio Ambiente, as equipes técnicas identificaram aumento localizado de focos de calor em áreas rurais, associado, segundo avaliação preliminar, ao uso do fogo para limpeza de pastagens e manejo de áreas produtivas. E diz que os incêndios são provocados como estratégia de desmatamento e invasão de terras públicas.</p>\n\n<p>O último boletim da prefeitura informa que, até 29 de dezembro, Santarém havia registrado 1.375 atendimentos por intoxicação relacionada à fumaça em 2026. Pelo menos três mortes estão relacionadas à intoxicação</p>\n\n<p>.</p>",
+   "imagem": "dados/imagens/governo-anuncia-r-100-milhoes-para-combate-incendios-florestais-no-para.jpeg",
+   "autor": "Paula Laboissière – Repórter da Agência Brasil",
+   "data_iso": "2026-12-31T13:08:00-03:00",
+   "editoria": "Meio Ambiente",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-anuncia-r-100-milhoes-para-combate-incendios-florestais-no-para",
+   "tags": [
+    "queimadas",
+    "incêndios",
+    "Pará",
+    "Santarém",
+    "fumaça"
+   ]
+  },
+  {
+   "id": "sul-do-pais-tera-maiores-volumes-de-chuva-ate-4-de-janeiro",
+   "titulo": "Sul do país terá maiores volumes de chuva até 4 de janeiro",
+   "resumo": "O Instituto Nacional de Meteorologia (Inmet) prevê que até 4 de janeiro, na Região Sul, são esperados os maiores acumulados de precipitação de todo o país, associados à atuação de diferentes sistemas meteorológicos e à manutenção de...",
+   "corpo_html": "<p><strong>O Instituto Nacional de Meteorologia (Inmet) prevê que até 4 de janeiro, na Região Sul, são esperados os maiores acumulados de precipitação de todo o país, associados à atuação de diferentes sistemas meteorológicos e à manutenção de condições de instabilidade ao longo do período.</strong></p>\n\n<p>Os maiores volumes devem se concentrar no Rio Grande do Sul, com acumulados entre 100 e 200 mm, podendo alcançar 250 mm em pontos isolados do noroeste gaúcho.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/chuvas-no-rio-grande-do-sul-causam-duas-mortes-e-deixam-16-feridos\" target=\"_blank\" rel=\"noopener nofollow\">Chuvas no RS causam duas mortes e deixam 16 feridos.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/inmet-alerta-de-grande-perigo-para-onda-de-calor-vai-ate-2-de-janeiro\" target=\"_blank\" rel=\"noopener nofollow\">Inmet: alerta de grande perigo para onda de calor vai até 2 de janeiro.</a></li></ul>No litoral e centro-sul do Paraná e no meio-oeste de Santa Catarina, as chuvas devem ocorrer predominantemente em forma de pancadas, com volumes acumulados entre 60 e 150 mm ao longo da semana. Nas demais áreas da Região Sul, os acumulados previstos devem ser relativamente menores, variando entre 30 e 80 mm.</p>\n\n<p>A Defesa Civil do Rio Grande do Sul alerta para o risco muito alto de inundação do Rio Ibicuí no município de Manoel Viana e para o Rio Jacuí na cidade de Cachoeira do Sul. </p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil </strong>no WhatsApp</a></p>\n\nMortes e feridos\n\n<p>As fortes chuvas que atingiram o Rio Grande do Sul nesta quarta-feira (30) deixaram <a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/chuvas-no-rio-grande-do-sul-causam-duas-mortes-e-deixam-16-feridos\" target=\"_blank\" rel=\"noopener nofollow\">dois mortos e 16 feridos</a>. </p>\n\n<p>A Defesa Civil do Estado do Rio Grande do Sul informou que a queda de uma árvore na RS 331, entre Erechim e Gaurama, atingiu um veículo, causando uma morte e deixando outra pessoa ferida, que foi encaminhada ao hospital.  No município de Cachoeira do Sul, a cobertura de um galpão caiu sobre quatro pessoas, resultando em uma morte e três pessoas feridas, que foram atendidas e levadas para o hospital.</p>\n\n<p>Desde o dia 28 de dezembro, foram registradas 178 ocorrências em 165 municípios distintos. As cidades foram atingidas por vendavais, chuvas intensas, inundações, alagamentos e deslizamentos.</p>",
+   "imagem": "dados/imagens/sul-do-pais-tera-maiores-volumes-de-chuva-ate-4-de-janeiro.jpg",
+   "autor": "Agência Brasil",
+   "data_iso": "2026-12-31T12:51:00-03:00",
+   "editoria": "Geral",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/sul-do-pais-tera-maiores-volumes-de-chuva-ate-4-de-janeiro",
+   "tags": [
+    "Chuvas",
+    "Rio Grande do Sul"
+   ]
+  },
+  {
+   "id": "venezuela-ira-e-cuba-ataques-militares-dos-eua-podem-levar-o-mundo-a-uma-guerra-generaliza",
+   "titulo": "Venezuela, Irã e Cuba: ataques militares dos EUA podem levar o mundo a uma ‘guerra generalizada’, alerta professor chinês",
+   "resumo": "A ofensiva dos Estados Unidos contra Cuba faz parte de uma estratégia mais ampla de Washington para conter o fortalecimento das forças de esquerda na América Latina. Essa é a avaliação de Qu Qiang, professor e vice-diretor da Escola de...",
+   "corpo_html": "A ofensiva dos Estados Unidos contra Cuba faz parte de uma estratégia mais ampla de Washington para conter o fortalecimento das forças de esquerda na América Latina. Essa é a avaliação de Qu Qiang, professor e vice-diretor da Escola de Jornalismo e Comunicação da Universidade Minzu da China, em entrevista ao Brasil de Fato, em […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/31/venezuela-ira-e-cuba-ataques-militares-dos-eua-podem-levar-o-mundo-a-uma-guerra-generalizada-alerta-professor-chines/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Bruno Falci",
+   "data_iso": "2026-12-31T15:48:12+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/31/venezuela-ira-e-cuba-ataques-militares-dos-eua-podem-levar-o-mundo-a-uma-guerra-generalizada-alerta-professor-chines/",
+   "tags": [
+    "Internacional",
+    "américa latina",
+    "ataques militares",
+    "china",
+    "China e América Latina",
+    "conflito com o Irã"
+   ]
+  },
   {
    "id": "trump-impoe-tarifa-de-15-sobre-importacoes-de-cobre-refinado",
    "titulo": "Trump impõe tarifa de 15% sobre importações de cobre refinado",
@@ -41,10 +314,30 @@ window.GM_DADOS = {
    ]
   },
   {
+   "id": "organizacoes-e-especialistas-criticam-saida-de-marina-silva-do-governo-agenda-do-clima-e-i",
+   "titulo": "Organizações e especialistas criticam saída de Marina Silva do governo: ‘agenda do clima é inegociável’",
+   "resumo": "Organizações do clima e especialistas lamentaram a decisão do presidente da República, Luiz Inácio Lula da Silva (PT), de trocar o comando do ministério do Meio Ambiente e Mudança do Clima no próximo mandato e, com isso, não renovar a...",
+   "corpo_html": "Organizações do clima e especialistas lamentaram a decisão do presidente da República, Luiz Inácio Lula da Silva (PT), de trocar o comando do ministério do Meio Ambiente e Mudança do Clima no próximo mandato e, com isso, não renovar a nomeação de Marina Silva. As entidades classificaram a alteração como “um erro”, “sem motivo plausível” […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/31/organizacoes-e-especialistas-criticam-saida-de-marina-silva-do-governo-agenda-do-clima-e-inegociavel/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Afonso Bezerra",
+   "data_iso": "2026-12-31T15:18:08+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/31/organizacoes-e-especialistas-criticam-saida-de-marina-silva-do-governo-agenda-do-clima-e-inegociavel/",
+   "tags": [
+    "agenda ambiental",
+    "agenda do clima",
+    "conservação da biodiversidade",
+    "crítica de especialistas",
+    "Críticas ao governo",
+    "críticas ao novo ministro"
+   ]
+  },
+  {
    "id": "chuvas-no-rio-grande-do-sul-causam-duas-mortes-e-deixam-16-feridos",
-   "titulo": "Chuvas no RS causam duas mortes e deixam 16 feridos e 500 mil sem luz",
+   "titulo": "Chuvas no RS causam duas mortes e deixam 16 feridos",
    "resumo": "As fortes chuvas que atingiram o Rio Grande do Sul nesta quarta-feira (30) deixaram dois mortos e 16 feridos. A Defesa Civil do Estado do Rio Grande do Sul informou que a queda de uma árvore na RS 331, entre Erechim e Gaurama, atingiu um...",
-   "corpo_html": "<p><strong>As fortes chuvas que atingiram o Rio Grande do Sul nesta quarta-feira (30) deixaram dois mortos e 16 feridos. </strong></p>\n\n<p>A Defesa Civil do Estado do Rio Grande do Sul informou que a queda de uma árvore na RS 331, entre Erechim e Gaurama, atingiu um veículo, causando uma morte e deixando outra pessoa ferida, que foi encaminhada ao hospital.  No município de Cachoeira do Sul, a cobertura de um galpão caiu sobre quatro pessoas, resultando em uma morte e três pessoas feridas, que foram atendidas e levadas para o hospital.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/inmet-alerta-de-grande-perigo-para-onda-de-calor-vai-ate-2-de-janeiro\" target=\"_blank\" rel=\"noopener nofollow\">Inmet: alerta de grande perigo para onda de calor vai até 2 de janeiro.</a></li></ul>Desde o dia 28 de dezembro, foram registradas 178 ocorrências em 165 municípios distintos. As cidades foram atingidas por vendavais, chuvas intensas, inundações, alagamentos e deslizamentos.</p>\n\n<p>Segundo o governador Eduardo Leite, a prioridade é garantir assistência à população e agilizar o restabelecimento dos serviços essenciais. O governador informou que, no momento, há 500 mil estabelecimentos sem energia no estado. Mais de 2,9 mil cadas estão destruídas, danificadas, destelhadas ou alagadas, conforme levantamento dos órgãos estaduais. </p>\n\n<p>\"Reforcei a todos os órgãos e instituições a necessidade de manter as equipes integralmente mobilizadas, em articulação com as prefeituras e com atenção especial às comunidades mais afetadas. Também determinei o monitoramento permanente da situação e atualizações periódicas das concessionárias sobre o restabelecimento da energia\", escreveu na rede social X.</p>\n\n<p>No total, 195.695 pessoas foram afetadas no estado, sendo que 199 estão desalojadas e nove desabrigadas. Os dez municípios com maior número de moradores atingidos são:  Guaíba, Novo Hamburgo, Cidreira, Mostardas, Eldorado do Sul, São Sebastião do Caí, Cerro Grande do Sul, Encruzilhada do Sul,  Porto Alegre e Maquiné.</p>",
+   "corpo_html": "<p><strong>As fortes chuvas que atingiram o Rio Grande do Sul nesta quarta-feira (30) deixaram dois mortos e 16 feridos. </strong></p>\n\n<p>A Defesa Civil do Estado do Rio Grande do Sul informou que a queda de uma árvore na RS 331, entre Erechim e Gaurama, atingiu um veículo, causando uma morte e deixando outra pessoa ferida, que foi encaminhada ao hospital.  No município de Cachoeira do Sul, a cobertura de um galpão caiu sobre quatro pessoas, resultando em uma morte e três pessoas feridas, que foram atendidas e levadas para o hospital.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/inmet-alerta-de-grande-perigo-para-onda-de-calor-vai-ate-2-de-janeiro\" target=\"_blank\" rel=\"noopener nofollow\">Inmet: alerta de grande perigo para onda de calor vai até 2 de janeiro.</a></li></ul>Desde o dia 28 de dezembro, foram registradas 178 ocorrências em 165 municípios distintos. As cidades foram atingidas por vendavais, chuvas intensas, inundações, alagamentos e deslizamentos.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil </strong>no WhatsApp</a></p>\n\n<p>Segundo o governador Eduardo Leite, a prioridade é garantir assistência à população e agilizar o restabelecimento dos serviços essenciais. O governador informou que, no momento, há 500 mil estabelecimentos sem energia no estado. Mais de 2,9 mil cadas estão destruídas, danificadas, destelhadas ou alagadas, conforme levantamento dos órgãos estaduais. </p>\n\n<p>\"Reforcei a todos os órgãos e instituições a necessidade de manter as equipes integralmente mobilizadas, em articulação com as prefeituras e com atenção especial às comunidades mais afetadas. Também determinei o monitoramento permanente da situação e atualizações periódicas das concessionárias sobre o restabelecimento da energia\", escreveu na rede social X.</p>\n\n<p>No total, 195.695 pessoas foram afetadas no estado, sendo que 199 estão desalojadas e nove desabrigadas. Os dez municípios com maior número de moradores atingidos são:  Guaíba, Novo Hamburgo, Cidreira, Mostardas, Eldorado do Sul, São Sebastião do Caí, Cerro Grande do Sul, Encruzilhada do Sul,  Porto Alegre e Maquiné.</p>",
    "imagem": "dados/imagens/chuvas-no-rio-grande-do-sul-causam-duas-mortes-e-deixam-16-feridos.jpg",
    "autor": "Agência Brasil",
    "data_iso": "2026-12-31T12:06:00-03:00",
@@ -52,10 +345,30 @@ window.GM_DADOS = {
    "fonte": "Agência Brasil",
    "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/chuvas-no-rio-grande-do-sul-causam-duas-mortes-e-deixam-16-feridos",
    "tags": [
-    "Chuvas",
+    "chuvas",
     "Rio Grande do Sul",
-    "Mortes",
-    "Feridos"
+    "mortes",
+    "feridos"
+   ]
+  },
+  {
+   "id": "donald-trump-avalia-novos-ataques-e-ira-alerta-estamos-mais-prontos-do-que-nunca",
+   "titulo": "Donald Trump avalia novos ataques e Irã alerta: ‘Estamos mais prontos do que nunca’",
+   "resumo": "Teerã afirma estar preparada para guerra, enquanto cotação do petróleo dispara e bloqueio naval afeta economia global Fonte",
+   "corpo_html": "Teerã afirma estar preparada para guerra, enquanto cotação do petróleo dispara e bloqueio naval afeta economia global\n<p><a href=\"https://www.brasildefato.com.br/2026/12/31/donald-trump-avalia-novos-ataques-e-ira-alerta-estamos-mais-prontos-do-que-nunca/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2026-12-31T15:01:04+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2026/12/31/donald-trump-avalia-novos-ataques-e-ira-alerta-estamos-mais-prontos-do-que-nunca/",
+   "tags": [
+    "Internacional",
+    "#Irã",
+    "Abbas Araghchi",
+    "Ali Khamenei",
+    "ataque dos estados unidos",
+    "ataques dos eua"
    ]
   },
   {
@@ -214,46 +527,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "territorios-dos-povos-tabajara-tapuya-kariri-kaninde-e-anace-no-ceara-passarao-por-estudos",
-   "titulo": "Territórios dos povos Tabajara, Tapuya Kariri, Kanindé e Anacé, no Ceará, passarão por estudos para demarcação",
-   "resumo": "Quatro territórios indígenas do Ceará, de povos como Tabajara, Tapuya Kariri, Kanindé e Anacé, passarão por estudos de identificação e delimitação. A etapa é fundamental para que as terras sejam reconhecidas e demarcadas. Os levantamentos...",
-   "corpo_html": "Quatro territórios indígenas do Ceará, de povos como Tabajara, Tapuya Kariri, Kanindé e Anacé, passarão por estudos de identificação e delimitação. A etapa é fundamental para que as terras sejam reconhecidas e demarcadas. Os levantamentos serão feitos por meio de um acordo de cooperação firmado em 22 de dezembro entre a Fundação Nacional dos Povos […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/31/territorios-dos-povos-tabajara-tapuya-kariri-kaninde-e-anace-no-ceara-passarao-por-estudos-para-demarcacao/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-31T13:49:20+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/31/territorios-dos-povos-tabajara-tapuya-kariri-kaninde-e-anace-no-ceara-passarao-por-estudos-para-demarcacao/",
-   "tags": [
-    "Direitos",
-    "Aldeia Cajueiro",
-    "Aldeia Gameleira",
-    "Aldeia Imburana",
-    "antropologia indígena",
-    "cartografia indígena"
-   ]
-  },
-  {
-   "id": "ativistas-protestam-em-frente-a-residencia-de-trump-contra-a-intervencao-militar-dos-eua-e",
-   "titulo": "Ativistas protestam em frente à residência de Trump contra a intervenção militar dos EUA em Cuba",
-   "resumo": "Um grupo de manifestantes se reuniu nesta quarta-feira (30) na área exclusiva de Palm Beach, na Flórida, em frente à residência do presidente Donald Trump, para protestar contra os bombardeios e a ofensiva militar dos EUA contra Cuba. A...",
-   "corpo_html": "Um grupo de manifestantes se reuniu nesta quarta-feira (30) na área exclusiva de Palm Beach, na Flórida, em frente à residência do presidente Donald Trump, para protestar contra os bombardeios e a ofensiva militar dos EUA contra Cuba. A partir desse ponto, marcharam aproximadamente um quilômetro e meio até a ponte que dá acesso à […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/31/ativistas-protestam-em-frente-a-residencia-de-trump-contra-a-intervencao-militar-dos-eua-em-cuba/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "JGN",
-   "data_iso": "2026-12-31T13:31:13+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/31/ativistas-protestam-em-frente-a-residencia-de-trump-contra-a-intervencao-militar-dos-eua-em-cuba/",
-   "tags": [
-    "Internacional",
-    "ativistas contra ataques a Cuba",
-    "crimes contra a humanidade",
-    "Cuba como alternativa ao capitalismo",
-    "Cuba e desenvolvimento soberano",
-    "Cuba e direitos humanos"
-   ]
-  },
-  {
    "id": "quilombolas-compartilham-saberes-sobre-dinheiro-defesa-de-direitos",
    "titulo": "Quilombolas compartilham saberes sobre dinheiro e defesa de direitos",
    "resumo": "É como uma contagem regressiva. Plantar em outubro, adubar, tratar a terra e depois colher em junho. Do fruto da cabaça, as peças de artesanato são vendidas na porta de casa de Denezita Leite, de 69 anos, e Lourenço Sodré, de 75, no...",
@@ -268,26 +541,6 @@ window.GM_DADOS = {
     "kalungas",
     "quilombola",
     "Educação financeira"
-   ]
-  },
-  {
-   "id": "entre-poemas-ladeiras-pianos-e-motoristas-sem-paciencia",
-   "titulo": "Entre poemas, ladeiras, pianos e motoristas sem paciência",
-   "resumo": "Gosto de sair para pedalar pela minha cidade sem compromisso que me apresse. Sem encontro marcado, nem obrigação de chegada. Só pedalar por pedalar. Sábado foi assim. Queria pegar o ar-condicionado da biblioteca do Parque Villa Lobos, para...",
-   "corpo_html": "Gosto de sair para pedalar pela minha cidade sem compromisso que me apresse. Sem encontro marcado, nem obrigação de chegada. Só pedalar por pedalar. Sábado foi assim. Queria pegar o ar-condicionado da biblioteca do Parque Villa Lobos, para enfrentar melhor o calor de 38 graus que fazia aqui em São Paulo no dia 26 de […]\n<p><a href=\"https://www.brasildefato.com.br/colunista/jornal-bicicleta/2026/12/31/entre-poemas-ladeiras-pianos-e-motoristas-sem-paciencia/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Jornal Bicicleta",
-   "data_iso": "2026-12-31T13:14:25+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/colunista/jornal-bicicleta/2026/12/31/entre-poemas-ladeiras-pianos-e-motoristas-sem-paciencia/",
-   "tags": [
-    "biblioteca",
-    "bicicleta",
-    "butantã",
-    "calor",
-    "caminhada urbana",
-    "ciclista"
    ]
   },
   {
@@ -326,66 +579,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "reveillon-2027-no-brasil-veja-a-programacao-gratuita-nas-capitais",
-   "titulo": "Réveillon 2027 no Brasil: veja a programação gratuita nas capitais",
-   "resumo": "A Virada de Ano em várias partes do Brasil vai contar com uma extensa programação gratuita, com shows variados e a tradicional queima de fogos. No Rio de Janeiro, o maior e mais famoso réveillon do país terá mais de 70 atrações musicais em...",
-   "corpo_html": "A Virada de Ano em várias partes do Brasil vai contar com uma extensa programação gratuita, com shows variados e a tradicional queima de fogos. No Rio de Janeiro, o maior e mais famoso réveillon do país terá mais de 70 atrações musicais em 13 palcos da cidade, da Zona Sul à Zona Oeste. Entre […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/31/reveillon-2027-no-brasil-veja-a-programacao-gratuita-nas-capitais/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Carolina Pessôa",
-   "data_iso": "2026-12-31T12:15:22+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/31/reveillon-2027-no-brasil-veja-a-programacao-gratuita-nas-capitais/",
-   "tags": [
-    "Brasil",
-    "abafadores de ruído",
-    "artistas locais",
-    "artistas nacionais",
-    "atrações musicais",
-    "belém"
-   ]
-  },
-  {
-   "id": "virada-do-ano-tera-calor-e-risco-de-chuva-em-17-capitais-veja-a-previsao-do-tempo-para-a-c",
-   "titulo": "Virada do ano terá calor e risco de chuva em 17 capitais; veja a previsão do tempo para a chegada de 2027",
-   "resumo": "A virada de 2026 para 2027 será de calor em grande parte do Brasil, com possibilidade de chuva em 17 capitais, segundo o Instituto Nacional de Meteorologia (Inmet). À meia-noite desta quinta-feira (31), as temperaturas nas capitais devem...",
-   "corpo_html": "A virada de 2026 para 2027 será de calor em grande parte do Brasil, com possibilidade de chuva em 17 capitais, segundo o Instituto Nacional de Meteorologia (Inmet). À meia-noite desta quinta-feira (31), as temperaturas nas capitais devem variar de 22°C, em Porto Alegre (RS), a 31°C, em Cuiabá (MT) e Teresina (PI). O Réveillon […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/31/virada-do-ano-tera-calor-e-risco-de-chuva-em-17-capitais-veja-a-previsao-do-tempo-para-a-chegada-de-2027/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-31T11:53:21+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/31/virada-do-ano-tera-calor-e-risco-de-chuva-em-17-capitais-veja-a-previsao-do-tempo-para-a-chegada-de-2027/",
-   "tags": [
-    "Cidades",
-    "alerta de calor",
-    "avenida paulista",
-    "calor no Brasil",
-    "chuva em capitais",
-    "chuva em Fortaleza"
-   ]
-  },
-  {
-   "id": "nubia-de-oliveira-chega-em-terceiro-e-garante-o-brasil-no-podio-da-sao-silvestre-quenia-ve",
-   "titulo": "Núbia de Oliveira chega em terceiro e garante o Brasil no pódio da São Silvestre; Quênia vence no feminino e no masculino",
-   "resumo": "A brasileira Núbia de Oliveira conquistou o terceiro lugar da Corrida Internacional de São Silvestre pelo terceiro ano consecutivo, nesta quinta-feira (31), em São Paulo (SP). Os quenianos Sheila Chepkirui e Samwel Mailu venceram a 101ª...",
-   "corpo_html": "A brasileira Núbia de Oliveira conquistou o terceiro lugar da Corrida Internacional de São Silvestre pelo terceiro ano consecutivo, nesta quinta-feira (31), em São Paulo (SP). Os quenianos Sheila Chepkirui e Samwel Mailu venceram a 101ª edição da prova. Oliveira completou o percurso em 52min32s. Ela já havia subido ao pódio em 2024 e em […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/31/nubia-de-oliveira-chega-em-terceiro-e-garante-o-brasil-no-podio-da-sao-silvestre-quenia-vence-no-feminino-e-no-masculino/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-31T11:33:53+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/31/nubia-de-oliveira-chega-em-terceiro-e-garante-o-brasil-no-podio-da-sao-silvestre-quenia-vence-no-feminino-e-no-masculino/",
-   "tags": [
-    "Esportes",
-    "101ª edição",
-    "Anastazia Ng’Ombengeni",
-    "atleta brasileira",
-    "atletas de elite",
-    "atletas femininos"
-   ]
-  },
-  {
    "id": "ferias-exigem-atencao-alimentacao-de-criancas-e-adolescentes",
    "titulo": "Férias exigem atenção à alimentação de crianças e adolescentes",
    "resumo": "Manter uma alimentação equilibrada para crianças e adolescentes durante o período de férias escolares pode se tornar um desafio para muitos pais e cuidadores. São mais de 30 dias ouvindo, em looping, a frase “Estou com fome”. Criar uma...",
@@ -400,26 +593,6 @@ window.GM_DADOS = {
     "alimentação",
     "crianças e adolescentes",
     "férias escolares"
-   ]
-  },
-  {
-   "id": "vai-participar-da-posse-do-presidente-lula-veja-horarios-como-chegar-e-itens-proibidos",
-   "titulo": "Vai participar da posse do presidente Lula? Veja horários, como chegar e itens proibidos",
-   "resumo": "Quem vai acompanhar a posse do presidente Luiz Inácio Lula da Silva (PT), na próxima terça-feira (5), em Brasília (DF), deve chegar cedo, dar preferência ao transporte público e ficar atento à lista de itens proibidos. A participação é...",
-   "corpo_html": "Quem vai acompanhar a posse do presidente Luiz Inácio Lula da Silva (PT), na próxima terça-feira (5), em Brasília (DF), deve chegar cedo, dar preferência ao transporte público e ficar atento à lista de itens proibidos. A participação é gratuita e não exige ingresso. O acesso à Praça dos Três Poderes será liberado a partir […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/31/vai-participar-da-posse-do-presidente-lula-veja-horarios-como-chegar-e-itens-proibidos/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Redação",
-   "data_iso": "2026-12-31T11:16:06+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/31/vai-participar-da-posse-do-presidente-lula-veja-horarios-como-chegar-e-itens-proibidos/",
-   "tags": [
-    "Brasília",
-    "acesso à Praça dos Três Poderes",
-    "acesso para pessoas com deficiência",
-    "acesso Praça dos Três Poderes",
-    "acesso prioritário posse Lula",
-    "como assistir Festival do Brasil"
    ]
   },
   {
@@ -885,23 +1058,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "marinho-cenario-externo-e-tarifaco-dos-eua-afetaram-emprego-no-brasil",
-   "titulo": "Marinho: cenário externo e tarifaço dos EUA afetaram emprego no Brasil",
-   "resumo": "O ministro do Trabalho e Emprego, Luiz Marinho, apontou nesta quarta-feira (30) as guerras e as tarifas comerciais impostas pelo presidente dos Estados Unidos, Donald Trump, entre os fatores que influenciam o desempenho do mercado de...",
-   "corpo_html": "<p><strong>O ministro do Trabalho e Emprego, Luiz Marinho, apontou nesta quarta-feira (30) as guerras e as tarifas comerciais impostas pelo presidente dos Estados Unidos, Donald Trump, entre os fatores que influenciam o desempenho do mercado de trabalho brasileiro.</strong></p>\n\n<p>Ao comentar os <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-perde-12-mil-empregos-em-novembro-saldo-do-ano-e-positivo\" target=\"_blank\" rel=\"noopener nofollow\">resultados do Cadastro Geral de Empregados e Desempregados </a>(Caged), Marinho classificou as medidas tarifárias de Trump como “maluquices” – o que, na avaliação do ministro, também reflete na queda do número de vagas formais em novembro.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-perde-12-mil-empregos-em-novembro-saldo-do-ano-e-positivo\" target=\"_blank\" rel=\"noopener nofollow\">Brasil perde 12 mil empregos em novembro; saldo do ano é positivo.</a></li></ul>“Não podemos nunca esquecer das tragédias globais. Você tem as tragédias globais, guerras e o Trumpaço. As tarifas do Trump, as maluquices todas do Trump”, afirmou o ministro, acrescentando que esses acontecimentos repercutem na economia e, consequentemente, no mercado de trabalho brasileiro.</p>\n\nEstratégia brasileira\n\n<p><strong>Segundo Marinho, a busca de novos mercados internacionais pelo governo brasileiro ajudou a reduzir os impactos dessas turbulências.</strong></p>\n\n<p>“Isso evitou uma catástrofe na economia brasileira”, avaliou, ao elogiar a estratégia adotada pelo governo do presidente Luiz Inácio Lula da Silva.</p>\n\n<p>O Caged de novembro mostrou que o Brasil fechou 12.751 empregos formais, primeiro resultado negativo de 2026. Apesar da queda, o país acumula a criação de 1,25 milhão de postos de trabalho entre janeiro e novembro, resultado 34,3% inferior ao registrado no mesmo período de 2025.</p>\n\n<p>Marinho também criticou os juros elevados como instrumento de combate à inflação. “Eu acho nada inteligente a restrição por aumento de juros e fechar a torneira de crédito”, afirmou.</p>\n\n<p>Para o ministro, o país precisa de um “choque de mais produção”, com aumento da oferta de bens, em vez de restringir a demanda pelo encarecimento do crédito.</p>\n\nTransformações tecnológicas\n\n<p>A subsecretária de Estatísticas e Estudos do Trabalho, Paula Montagner, acrescentou que as transformações tecnológicas também influenciam a geração de empregos.</p>\n\n<p>Segundo ela, o crescimento do comércio eletrônico reduz a necessidade de trabalhadores nas lojas físicas. As compras em plataformas internacionais também prejudicam, em sua avaliação, a geração de empregos na indústria brasileira, especialmente nos segmentos têxtil, de vestuário e de calçados.</p>\n\n<p>“Não é algo que vai chegar, ela já tá bem consolidada e a gente enxerga esses efeitos aqui”, afirmou Paula, referindo-se à presença das novas tecnologias no mercado brasileiro.</p>",
-   "imagem": "dados/imagens/marinho-cenario-externo-e-tarifaco-dos-eua-afetaram-emprego-no-brasil.jpg",
-   "autor": "Pedro Peduzzi - Repórter da Agência Brasil",
-   "data_iso": "2026-12-30T14:04:00-03:00",
-   "editoria": "Economia",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/marinho-cenario-externo-e-tarifaco-dos-eua-afetaram-emprego-no-brasil",
-   "tags": [
-    "Caged",
-    "Ministério do Trabalho",
-    "Luiz Marinho"
-   ]
-  },
-  {
    "id": "fecomercio-espera-solucao-para-falta-de-energia-no-rio",
    "titulo": "Fecomércio espera solução para falta de energia no Rio",
    "resumo": "A falta de energia que atinge vários bairros do Rio de Janeiro compromete diretamente o funcionamento dos estabelecimentos, provoca prejuízos financeiros, afeta o atendimento aos consumidores e coloca em risco mercadorias e estoques, diz o...",
@@ -936,41 +1092,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "bc-abre-concurso-e-adota-medida-que-amplia-participacao-feminina",
-   "titulo": "BC abre concurso e adota medida que amplia participação feminina",
-   "resumo": "O Banco Central (BC) anunciou novo concurso público com 150 vagas, além da formação de cadastro de reserva. São 100 vagas para auditor, cargo que exige nível superior em qualquer área de formação, e 50 para técnico, cargo destinado a...",
-   "corpo_html": "<p>O Banco Central (BC) anunciou novo concurso público com 150 vagas, além da formação de cadastro de reserva. <strong>São 100 vagas para auditor, cargo que exige nível superior em qualquer área de formação, e 50 para técnico, cargo destinado a candidatos com ensino médio completo.</strong></p>\n\n<p><strong>As inscrições poderão ser realizadas entre 4 de janeiro e 4 de fevereiro de 2027</strong>, pelo <a href=\"https://conhecimento.fgv.br/concursos/bcb26\" target=\"_blank\" rel=\"noopener nofollow\"><em>site</em> da Fundação Getulio Vargas (FGV)</a>, responsável pela organização do concurso. <strong>As taxas são de R$ 100 para o cargo de auditor e R$ 70 para o de técnico.</strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/concursos/noticia/2026-12/receita-tera-concurso-com-146-vagas-e-salario-de-ate-r-22-mil\" target=\"_blank\" rel=\"noopener nofollow\">Receita Federal terá concurso com 146 vagas e salário de R$ 22 mil .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/governo-estuda-novo-modelo-para-concurso-publico-unificado-em-2027\" target=\"_blank\" rel=\"noopener nofollow\">Governo estuda novo modelo para concurso público unificado em 2027.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-10/terceira-edicao-do-cnu-pode-ter-ate-3-mil-vagas\" target=\"_blank\" rel=\"noopener nofollow\">Terceira edição do CNU pode ter até 3 mil vagas.</a></li></ul>Os <a href=\"https://www.bcb.gov.br/acessoinformacao/concursospublicos\" target=\"_blank\" rel=\"noopener nofollow\">editais</a> preveem reserva de 5% das vagas para pessoas com deficiência e de 30% para pessoas pretas e pardas, indígenas e quilombolas.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da Agência Brasil no WhatsApp</a></p>\n\nParticipação feminina\n\n<p>Pela primeira vez, o concurso contará com um mecanismo de equalização de gênero para ampliar a participação feminina na seleção. Pelas novas regras, <strong>caso a seleção pelos critérios ordinários resulte em participação feminina inferior a 50% entre os candidatos selecionados para a correção das provas discursivas, poderão ser incluídas candidatas adicionais que tenham alcançado o desempenho mínimo exigido na prova objetiva.</strong></p>\n\n<p>Em nota, o BC detalhou que a inclusão seguirá a ordem de classificação, até que as mulheres representem pelo menos metade dos candidatos selecionados em cada modalidade de concorrência. “A medida depende da existência de candidatas habilitadas em número suficiente e não implica a exclusão de candidatos já selecionados, podendo ampliar o total de provas corrigidas.”</p>\n\n<p>Ainda de acordo com o comunicado, o mecanismo não estabelece reserva de vagas para mulheres, “mas busca assegurar maior equilíbrio de gênero em uma etapa decisiva do concurso”.</p>\n\nVagas e etapas da seleção\n\n<p>As 100 vagas para auditor foram distribuídas entre quatro perfis: supervisão do sistema financeiro nacional (37 vagas), política econômica (dez), inteligência de dados (38) e segurança cibernética (15). As lotações estão previstas para Brasília, São Paulo e Rio de Janeiro, conforme o perfil. A remuneração inicial é de R$ 20 mil.</p>\n\n<p>Para técnico, as 50 vagas são destinadas à área de suporte técnico administrativo, com remuneração inicial de R$ 8,3 mil. Os aprovados poderão ser lotados em diferentes unidades do BC, de acordo com as necessidades institucionais.</p>\n\n<p>Ambos os cargos têm jornada de 40 horas semanais.</p>\n\nProvas\n\n<p><strong>As provas objetivas e discursivas estão previstas para serem aplicadas no dia 11 de abril de 2027, em todas as capitais brasileiras</strong>. A seleção para auditor inclui ainda avaliação de títulos, sindicância de vida pregressa e Programa de Capacitação (Procap). Para técnico, haverá também sindicância de vida pregressa.</p>",
-   "imagem": "dados/imagens/bc-abre-concurso-e-adota-medida-que-amplia-participacao-feminina.jpg",
-   "autor": "Paula Laboissière – Repórter da Agência Brasil",
-   "data_iso": "2026-12-30T13:15:00-03:00",
-   "editoria": "Economia",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-abre-concurso-e-adota-medida-que-amplia-participacao-feminina",
-   "tags": [
-    "banco central",
-    "Concursos Públicos",
-    "mulheres"
-   ]
-  },
-  {
-   "id": "lei-garante-bolsa-familia-trabalhador-rural-contratado-por-safra",
-   "titulo": "Lei garante Bolsa Família a trabalhador rural contratado por safra",
-   "resumo": "A remuneração de trabalhadores contratados por safra não será considerada no cálculo da renda familiar mensal para manutenção de benefícios sociais, como o Bolsa Família. A medida está prevista na Lei 15.600, publicada na última...",
-   "corpo_html": "<p><strong>A remuneração de trabalhadores contratados por safra não será considerada no cálculo da renda familiar mensal para manutenção de benefícios sociais, como o Bolsa Família. </strong>A medida está prevista na <a href=\"https://www.in.gov.br/en/web/dou/-/lei-n-15.600-de-28-de-dezembro-de-2026-753070495\" target=\"_blank\" rel=\"noopener nofollow\">Lei 15.600</a>, publicada na última terça-feira (29) no Diário Oficial da União, que assegura ao trabalhador o direito de continuar recebendo benefícios sociais mesmo durante o período do contrato de safra.</p>\n\n<p>A lei também dispensa o empregador de abastecer o programa e-Social com informações relacionadas ao contrato de safra, para fins de manutenção dos benefícios sociais, enquanto não for criado um campo específico no sistema que trate do assunto.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/abono-salarial-prazo-para-saque-termina-nesta-quarta-feira\" target=\"_blank\" rel=\"noopener nofollow\">Abono salarial: prazo para saque termina nesta quarta-feira.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-divulga-datas-de-pagamento-do-bolsa-familia-2027-veja-datas\" target=\"_blank\" rel=\"noopener nofollow\">Governo divulga datas de pagamento do Bolsa Família 2027; confira.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027\" target=\"_blank\" rel=\"noopener nofollow\">Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027.</a></li></ul><strong>São considerados safristas trabalhadores temporários em colheitas.</strong> Já os contratos de safra são aqueles cuja duração varia conforme a atividade agrária, desde o preparo do solo até a colheita. </p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da Agência Brasil no WhatsApp</a></p>\n\nTramitação\n\n<p>O projeto de lei que deu origem ao texto foi aprovado na Câmara dos Deputados em junho de 2024 e, no Senado, em dezembro de 2025. Como foi modificado pelos senadores, ele foi enviado de volta à Câmara dos Deputados, onde teve a versão final aprovada em maio de 2026.</p>\n\n<p>O presidente Luiz Inácio Lula da Silva vetou o projeto na íntegra, argumentando que a medida criaria despesa obrigatória de caráter continuado sem a apresentação da estimativa de impacto orçamentário e financeiro, sem a identificação da origem dos recursos para custeio e sem a demonstração de compatibilidade com as metas fiscais previstas na legislação.</p>\n\n<p>Porém, no último dia 17, em sessão do Congresso Nacional, o veto do Executivo foi derrubado e a lei foi promulgada pelo presidente do Senado, Davi Alcolumbre, na última segunda-feira (28).</p>\n\n<p><em>*Com informações da Agência Senado</em></p>",
-   "imagem": "dados/imagens/lei-garante-bolsa-familia-trabalhador-rural-contratado-por-safra.jpg",
-   "autor": "Agência Brasil*",
-   "data_iso": "2026-12-30T12:54:00-03:00",
-   "editoria": "Economia",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lei-garante-bolsa-familia-trabalhador-rural-contratado-por-safra",
-   "tags": [
-    "agricultura",
-    "trabalhador rural",
-    "bolsa família",
-    "safristas"
-   ]
-  },
-  {
    "id": "saude-publica-orientacoes-para-proteger-idosos-do-calor-extremo",
    "titulo": "Calor extremo: Saúde publica orientações para proteger idosos",
    "resumo": "O Ministério da Saúde publicou orientações para que serviços da área identifiquem e acompanhem pessoas idosas que podem sofrer mais com as ondas de calor e outros eventos climáticos extremos registrados no país. A nota técnica recomenda...",
@@ -986,23 +1107,6 @@ window.GM_DADOS = {
     "idosos",
     "calor",
     "emergência ambiental"
-   ]
-  },
-  {
-   "id": "brasil-perde-12-mil-empregos-em-novembro-saldo-do-ano-e-positivo",
-   "titulo": "Brasil perde 12 mil empregos em novembro; saldo do ano é positivo",
-   "resumo": "O Brasil fechou 12.751 postos de trabalho com carteira assinada em novembro, primeiro resultado negativo de 2026. Apesar da queda, o país acumula a criação de 1,25 milhão de empregos formais entre janeiro e novembro. Os dados do Cadastro...",
-   "corpo_html": "<p><strong>O Brasil fechou 12.751 postos de trabalho com carteira assinada em novembro, primeiro resultado negativo de 2026</strong>. <strong>Apesar da queda, o país acumula a criação de 1,25 milhão de empregos formais entre janeiro e novembro.</strong></p>\n\n<p>Os dados do Cadastro Geral de Empregados e Desempregados (Caged) foram divulgados nesta quarta-feira (30) pelo Ministério do Trabalho e Emprego.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desemprego-cai-para-5-menor-taxa-desde-2012\" target=\"_blank\" rel=\"noopener nofollow\">Desemprego cai para 5%, menor taxa desde 2012.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/abono-salarial-prazo-para-saque-termina-nesta-quarta-feira\" target=\"_blank\" rel=\"noopener nofollow\">Abono salarial: prazo para saque termina nesta quarta-feira.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-central-amplia-protecao-ao-consumidor-em-emprestimos-pelo-pix\" target=\"_blank\" rel=\"noopener nofollow\">Banco Central amplia proteção ao consumidor em empréstimos pelo Pix.</a></li></ul><strong>O saldo de novembro resulta de 1.909.758 contratações e 1.922.509 demissões.</strong> Em outubro, o país havia criado apenas 711 empregos formais, segundo os dados revisados. Em novembro de 2025, o saldo havia sido positivo em 79.641 postos.</p>\n\n<p>No acumulado de janeiro a novembro, a criação de empregos caiu 34,3% em relação ao mesmo período de 2025, quando foram abertas 1.900.569 vagas.</p>\n\n<p><strong>A desaceleração ocorre em um cenário de desemprego historicamente baixo.</strong> Segundo dados divulgados pelo Instituto Brasileiro de Geografia e Estatística (IBGE) nesta terça-feira (29), a <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desemprego-cai-para-5-menor-taxa-desde-2012\" target=\"_blank\" rel=\"noopener nofollow\">taxa de desocupação caiu para 5% no trimestre</a> encerrado em novembro, <strong>menor percentual desde o início da série histórica, em 2012.</strong></p>\n\n<p><strong>A Pesquisa Nacional por Amostra de Domicílios (Pnad) Contínua também registrou recorde de 103,8 milhões de pessoas ocupadas</strong>. Diferentemente do Caged, que acompanha a movimentação de empregos formais, a Pnad considera também trabalhadores sem carteira assinada e por conta própria.</p>\n\nSetores e salários\n\n<p><strong>Em novembro, apenas comércio (+55.969) e serviços (+29.232) criaram empregos. A construção (-41.933), a indústria (-36.691) e a agropecuária (-19.323) registraram mais demissões que contratações. No acumulado do ano, todos os cinco setores tiveram saldo positivo.</strong></p>\n\n<p>O salário médio real de admissão ficou em R$ 2.414,72 em novembro, queda de 0,65% em relação a outubro e de 0,37% na comparação com novembro de 2025.</p>",
-   "imagem": "dados/imagens/brasil-perde-12-mil-empregos-em-novembro-saldo-do-ano-e-positivo.jpg",
-   "autor": "Pedro Peduzzi - Repórter da Agência Brasil",
-   "data_iso": "2026-12-30T12:08:00-03:00",
-   "editoria": "Economia",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-perde-12-mil-empregos-em-novembro-saldo-do-ano-e-positivo",
-   "tags": [
-    "Caged",
-    "Emprego",
-    "Desemprego"
    ]
   },
   {
@@ -1095,71 +1199,6 @@ window.GM_DADOS = {
     "EBC",
     "Trem do Samba"
    ]
-  },
-  {
-   "id": "1855280",
-   "titulo": "Moçambique deve reforçar segurança após ataques a cristãos no país",
-   "resumo": "Em comunicado, o Ministério da Defesa citou gravidade dos recentes atos de violência terrorista nas províncias de Cabo Delgado e Niassa, sublinhando que a proteção da vida humana, e o direito de confessar a religião sem receios.",
-   "corpo_html": "Em comunicado, o Ministério da Defesa citou gravidade dos recentes atos de violência terrorista nas províncias de Cabo Delgado e Niassa, sublinhando que a proteção da vida humana, e o direito de confessar a religião sem receios.",
-   "imagem": "dados/imagens/1855280.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-30T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855280",
-   "tags": []
-  },
-  {
-   "id": "1855278",
-   "titulo": "Haiti rumo a 2027: segurança \"tem melhoras\", mas paz ainda não está garantida",
-   "resumo": "Na sua última visita oficial ao país caribenho, a vice-secretária-geral Amina Mohammed, visitou o país, e contou à ONU News ver esperança nas mulheres e nos jovens; violência, deslocamento e preparação das eleições continuam sendo desafios...",
-   "corpo_html": "Na sua última visita oficial ao país caribenho, a vice-secretária-geral Amina Mohammed, visitou o país, e contou à ONU News ver esperança nas mulheres e nos jovens; violência, deslocamento e preparação das eleições continuam sendo desafios urgentes.\n&nbsp;",
-   "imagem": "dados/imagens/1855278.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-30T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855278",
-   "tags": []
-  },
-  {
-   "id": "1855274",
-   "titulo": "OMS alerta para “ameaça invisível” da fumaça dentro de casa que mata milhões",
-   "resumo": "Mais de 309 mil crianças menores de cinco anos morreram em 2021 por causa do ar poluído dentro de casa. OMS alerta que mulheres e crianças pagam o preço mais alto com horas a recolher lenha e a respirar fumaça.",
-   "corpo_html": "Mais de 309 mil crianças menores de cinco anos morreram em 2021 por causa do ar poluído dentro de casa. OMS alerta que mulheres e crianças pagam o preço mais alto com horas a recolher lenha e a respirar fumaça.",
-   "imagem": "dados/imagens/1855274.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-30T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855274",
-   "tags": []
-  },
-  {
-   "id": "1855272",
-   "titulo": "Unicef: após cheias no Equador, crianças correm risco de doenças",
-   "resumo": "Fenômeno climático provocou inundações limitando acesso à água potável e expondo crianças a atos de violência e separação familiar; até meados de dezembro, mais de 189 mil pessoas precisam de assistência humanitária; um terço são crianças.",
-   "corpo_html": "Fenômeno climático provocou inundações limitando acesso à água potável e expondo crianças a atos de violência e separação familiar; até meados de dezembro, mais de 189 mil pessoas precisam de assistência humanitária; um terço são crianças.",
-   "imagem": "dados/imagens/1855272.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-30T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855272",
-   "tags": []
-  },
-  {
-   "id": "1855270",
-   "titulo": "Países lusófonos são pontes contra agravamento de conflitos no mundo, diz Guterres",
-   "resumo": "Na última entrevista ao Podcast ONU News, líder ONU elogia Brasil por respeitar direito internacional e ter “autoridade moral”; ao deixar organização após 10 anos, António Guterres revela de momento mais dramático, cita impasse no Conselho...",
-   "corpo_html": "Na última entrevista ao Podcast ONU News, líder ONU elogia Brasil por respeitar direito internacional e ter “autoridade moral”; ao deixar organização após 10 anos, António Guterres revela de momento mais dramático, cita impasse no Conselho de Segurança, critica “clima de impunidade” e conta que gostava de caminhar por Nova Iorque sem ser reconhecido na rua.",
-   "imagem": "dados/imagens/1855270.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-30T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855270",
-   "tags": []
   },
   {
    "id": "justica-decreta-prisao-de-homem-suspeito-de-atear-fogo-loja-no-rio",
@@ -1446,23 +1485,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "el-nino-deve-enfraquecer-no-primeiro-semestre-e-dar-lugar-la-nina",
-   "titulo": "El Niño deve enfraquecer no primeiro semestre e dar lugar à La Niña",
-   "resumo": "O fenômeno climático El Niño deve continuar influenciando os padrões de chuva e temperatura no planeta até maio de 2027. Com o enfraquecimento dele, a expectativa é que La Niña ganhe força entre julho e setembro do mesmo ano. A análise é...",
-   "corpo_html": "<p><strong>O fenômeno climático El Niño deve continuar influenciando os padrões de chuva e temperatura no planeta até maio de 2027. Com o enfraquecimento dele, a expectativa é que La Niña ganhe força entre julho e setembro do mesmo ano. </strong>A análise é do Centro de Previsão Climática, ligado à Administração Nacional Oceânica e Atmosférica dos Estados Unidos (NOAA, na sigla em inglês).</p>\n\n<p><strong>El Niño e La Niña são fenômenos opostos que agem sobre o Oceano Pacífico.</strong> Quando as águas ficam mais quentes que o normal, ocorre o El Niño. Quando esfriam além da média, forma-se a La Niña. Entre os dois extremos existe a neutralidade, período em que a temperatura do oceano permanece estável e não interfere na distribuição global das chuvas e temperaturas.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/inmet-aviso-de-grande-perigo-para-calor-permanece-em-10-estados-e-df\" target=\"_blank\" rel=\"noopener nofollow\">Inmet: aviso de grande perigo para calor permanece em 10 estados e DF.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/saiba-como-proteger-saude-dos-idosos-nos-dias-de-calor-intenso\" target=\"_blank\" rel=\"noopener nofollow\">Saiba como proteger a saúde dos idosos nos dias de calor intenso.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/milhares-de-cariocas-sofrem-quinto-dia-de-calor-extremo-sem-energia\" target=\"_blank\" rel=\"noopener nofollow\">Milhares de cariocas sofrem quinto dia de calor extremo sem energia.</a></li></ul><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da <strong>Agência Brasil</strong> no WhatsApp</a></p>\n\n<p>No trimestre de janeiro a março, a probabilidade de El Niño é de 100%. De abril a junho, esse percentual cai para 40% e fica por volta de 10% entre junho e agosto. A probabilidade de La Niña começa a subir entre maio e julho (10%) e chega a julho e setembro com 50%.</p>\n\n<p>Segundo o Instituto Nacional de Meteorologia (Inmet), no Brasil, o El Niño provoca excesso de chuva no Sul e aumenta o risco de seca e calor extremo no Norte e no Nordeste. Já o Centro-Oeste e o Sudeste funcionam como áreas de transição com temperaturas elevadas e ondas de calor.</p>\n\n<p><strong>O La Niña é uma preocupação para produtores rurais do Sul e Sudeste. O fenômeno traz irregularidade para as chuvas da região e pode afetar as safras de primavera e verão.</strong></p>\n\n<p>O órgão lembra que, em 2019, a falta de chuvas no final do ano fez com que o plantio de algumas culturas de grãos fosse adiada. Em outras regiões, a estiagem fez com que produtores tivessem que recorrer ao replantio, o que causou déficit financeiro.</p>",
-   "imagem": "dados/imagens/el-nino-deve-enfraquecer-no-primeiro-semestre-e-dar-lugar-la-nina.jpg",
-   "autor": "Rafael Cardoso - Repórter da Agência Brasil",
-   "data_iso": "2026-12-29T16:51:00-03:00",
-   "editoria": "Meio Ambiente",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/el-nino-deve-enfraquecer-no-primeiro-semestre-e-dar-lugar-la-nina",
-   "tags": [
-    "El Niño",
-    "La Ninã",
-    "meteorologia"
-   ]
-  },
-  {
    "id": "copacabana-tera-esquema-especial-de-seguranca-com-35-mil-policiais",
    "titulo": "Copacabana terá esquema especial de segurança com 3,5 mil policiais",
    "resumo": "Com expectativa de receber 2,5 milhões de pessoas, a festa de Ano Novo na Praia de Copacabana, no Rio de Janeiro, terá esquema reforçado de segurança. A orla contará com 3.545 policiais militares, 182 viaturas, 78 torres de observação e 17...",
@@ -1480,23 +1502,6 @@ window.GM_DADOS = {
     "Copacabana",
     "segurança",
     "Policia"
-   ]
-  },
-  {
-   "id": "saiba-como-proteger-saude-dos-idosos-nos-dias-de-calor-intenso",
-   "titulo": "Saiba como proteger a saúde dos idosos nos dias de calor intenso",
-   "resumo": "As altas temperaturas afetam mais a população idosa, especialmente pela redução da percepção da sede e pela menor capacidade do organismo de regular a temperatura do corpo. Por isso, os cuidados com exposição ao sol, consumo de líquidos e...",
-   "corpo_html": "<p>As altas temperaturas afetam mais a população idosa, especialmente pela redução da percepção da sede e pela menor capacidade do organismo de regular a temperatura do corpo.</p>\n\n<p><strong>Por isso, os cuidados com exposição ao sol, consumo de líquidos e alimentação devem ser redobrados neste período de calor extremo que atinge diversos municípios brasileiros. </strong></p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/pais-tera-953-municipios-em-alerta-para-excesso-de-calor-nesta-semana\" target=\"_blank\" rel=\"noopener nofollow\">País terá 953 municípios em alerta para excesso de calor nesta semana.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/sao-silvestre-antecipa-largada-por-causa-do-calor-veja-novos-horarios\" target=\"_blank\" rel=\"noopener nofollow\">São Silvestre antecipa largada por causa do calor; veja novos horários.</a></li></ul>Segundo o médico geriatra e presidente da Sociedade Brasileira de Geriatria e Gerontologia (SBGG) Leonardo Oliva, a presença de algumas doenças e o uso de medicações podem aumentar o risco associado às altas temperaturas.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da<strong> Agência Brasil</strong> no WhatsApp</a></p>\n\n<p><strong>Veja as principais orientações para a população idosa nos dias de calor: </strong></p>\n\n<p><strong>Insolação: </strong>evitar exposição direta ao sol, especialmente entre 10h e 16h, usar roupas leves, chapéus com proteção UV, protetor solar e permanecer em ambientes mais arejados. A insolação pode ocorrer mesmo sem a exposição direta ao sol.</p>\n\n<p><strong>Desidratação:</strong> a prevenção é o consumo de líquidos, que deve ocorrer mesmo sem sentir sede. Além da água, deve ser oferecido suco, refresco, água de coco, chás gelados. Há que se considerar que em algumas doenças cardíacas ou renais não se pode ter ingestão excessiva de líquidos.</p>\n\n<p><strong>Micose:</strong> a infecção por fungo ocorre principalmente nas regiões do corpo mais úmidas, especialmente entre as dobras, como na barriga, na virilha, embaixo das mamas. Essas regiões precisam ter a pele sempre limpa, seca e hidratada, sem suor. Evitar ficar com roupas molhadas, e ter calçados que possam deixar os pés ventilados.</p>\n\n<p><strong>Intoxicação alimentar: </strong>para evitar a intoxicação, é preciso se atentar à procedência do alimento, e as condições de conservação e refrigeração, evitar alimentos perecíveis expostos ao calor, como a salada de maionese. Também é preciso lembrar da higiene das mãos.</p>\n\n<p><strong>Sinais de alerta:</strong> confusão mental, sonolência excessiva, alterações de comportamento podem estar associadas à desidratação grave assim como fraqueza intensa, tontura, desmaio, queda. É importante estar atento à urina, tanto ao volume quanto à cor. Náusea, vômito e diarreia podem estar associados à insolação. Se há desmaio, alteração do nível de consciência, a pessoa idosa dever ser levada de imediato para atendimento médico de emergência.</p>\n\nSaúde da pele\n\n<p><strong>Pequenas alterações na pele, mesmo quando não provocam dor ou coceira, podem indicar problemas que precisam de avaliação médica. </strong>Na população idosa, essa atenção é ainda mais importante, já que os danos provocados pela radiação ultravioleta se acumulam ao longo da vida e podem favorecer o desenvolvimento do câncer de pele.</p>\n\n<p>Durante o Dezembro Laranja, campanha de conscientização sobre a doença, a Sociedade Brasileira de Geriatria e Gerontologia alerta para a importância da prevenção, especialmente no verão, quando viagens e atividades ao ar livre se tornam mais frequentes e a previsão de temperaturas elevadas, sob influência do El Niño, reforça os cuidados com a saúde.</p>\n\n<p>“As barreiras físicas, como chapéus, óculos escuros e roupas com proteção UV, associadas ao uso de protetor solar diário, com no mínimo FPS 30, devem ser usadas mesmo nos dias nublados”, diz a médica geriatra Ana Lumi Kanaji, membro da Comissão de Oncogeriatria da SBGG.</p>\n\n<p><strong>A especialista recomenda reforçar a proteção nos horários de pico da radiação solar, entre 10h e 16h, e procurar locais com sombra.</strong> Para quem pratica atividades físicas ao ar livre, a orientação é priorizar o início da manhã ou o fim da tarde, quando a temperatura é mais amena e a intensidade do sol, menor.</p>\n\n<p>O protetor solar deve ser reaplicado a cada duas horas ou em intervalos menores quando houver transpiração.</p>\n\n<p>Segundo Ana Lumi Kanaji, a radiação ultravioleta provoca danos cumulativos no DNA das células da pele e também pode atravessar o vidro comum das janelas. Por isso, mesmo quem passa mais tempo em ambientes fechados deve observar o surgimento de novas manchas, feridas ou alterações em lesões já existentes.</p>\n\n<p><strong>Algumas regiões merecem atenção especial por ficarem mais expostas e nem sempre receberem proteção adequada: orelhas, nuca, couro cabeludo, principalmente em pessoas com calvície, dorso das mãos e antebraços.</strong></p>\n\n<p>Entre os sinais que precisam ser investigados estão lesões que não cicatrizam, feridas com crostas persistentes por semanas, pintas ou manchas que mudam de aspecto ou crescem rapidamente, além de alterações com bordas irregulares ou que sangram com facilidade.</p>\n\n<p><strong>Pequenas elevações com aspecto perolado ou rosado e áreas ásperas, com ou sem descamação ou coceira, também merecem avaliação médica.</strong><br>\n<br>\nOs tipos mais frequentes de câncer de pele são o carcinoma basocelular, o carcinoma espinocelular e o melanoma.</p>",
-   "imagem": "dados/imagens/saiba-como-proteger-saude-dos-idosos-nos-dias-de-calor-intenso.jpg",
-   "autor": "Ana Cristina Campos – Repórter da Agência Brasil",
-   "data_iso": "2026-12-29T16:02:00-03:00",
-   "editoria": "Meio Ambiente",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/saiba-como-proteger-saude-dos-idosos-nos-dias-de-calor-intenso",
-   "tags": [
-    "calor",
-    "onda de calor",
-    "emergência ambiental"
    ]
   },
   {
@@ -1573,22 +1578,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "jovens-que-completam-18-anos-em-2027-devem-fazer-o-alistamento-militar",
-   "titulo": "Jovens que completam 18 anos em 2027 devem fazer o alistamento militar",
-   "resumo": "O alistamento militar para os jovens brasileiros que completam 18 anos em 2027 começa em 1º de janeiro. O calendário do Serviço Militar segue até 30 de junho. O processo de inscrição é gratuito e obrigatório para pessoas do sexo masculino...",
-   "corpo_html": "<p><strong>O alistamento militar para os jovens brasileiros que completam 18 anos em 2027 começa em 1º de janeiro. O calendário do Serviço Militar segue até 30 de junho.</strong></p>\n\n<p>O processo de inscrição é gratuito e obrigatório para pessoas do sexo masculino e voluntário para as mulheres.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-destaca-papel-das-forcas-armadas-na-defesa-da-democracia\" target=\"_blank\" rel=\"noopener nofollow\">Lula destaca papel das Forças Armadas na defesa da democracia.</a></li></ul>Quem não realizar o alistamento obrigatório até 30 de junho deverá procurar uma Junta de Serviço Militar para regularizar a situação, mediante pagamento de multa. A incorporação está prevista para 2028.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da Agência Brasil no WhatsApp</a></p>\n\nComo se alistar\n\n<p><strong>Para se alistar pela internet, os jovens devem acessar o <a href=\"https://alistamento.eb.mil.br/alistamento\" target=\"_blank\" rel=\"noopener nofollow\">Sistema de Alistamento Militar</a>, com acesso pela conta da plataforma Gov.br. </strong>O brasileiro deverá preencher seus dados pessoais, de endereço e escolaridade.</p>\n\n<p> Outra modalidade de alistamento é presencial em uma Junta de Serviço Militar (JSM) do município, no local mais próximo de sua residência.</p>\n\n<p>Neste caso, é necessário apresentar certidão de nascimento (ou prova de naturalização), um comprovante de residência e um documento de identificação oficial com foto, como carteira de identidade, carteira de trabalho, passaporte ou carteira profissional.</p>\n\n<p>Já os brasileiros residentes no exterior podem fazer o alistamento online ou devem procurar o consulado ou embaixada do Brasil no país onde moram, com a documentação exigida. </p>\n\n<ul>\n\t<li>As pessoas com deficiência (PCD) devem solicitar a isenção do serviço militar diretamente em uma junta de serviço militar e levar os seguintes documentos:</li>\n\t<li>Requerimento preenchido, <a href=\"https://alistamento.eb.mil.br/assets/pdf/requerimento-deficiencia.pdf\" target=\"_blank\" rel=\"noopener nofollow\">conforme modelo</a> </li>\n\t<li><a href=\"https://alistamento.eb.mil.br/assets/pdf/atestado-deficiencia.pdf\" target=\"_blank\" rel=\"noopener nofollow\">Atestado médico</a>, preferencialmente emitido em um posto de saúde público, com o diagnóstico da incapacidade por extenso e a respectiva a Classificação Internacional de Doenças (CID), bem como assinatura do médico sobre o carimbo que contenha o nome do profissional e número do Conselho Regional de Medicina (CRM);</li>\n</ul>\n\n<p>·     o cidadão que, por incapacidade absoluta, estiver impossibilitado de comparecer à uma junta de serviço militar, poderá ser representado pelo seu tutor ou curador, legalmente instituído, mediante apresentação do documento comprobatório.</p>\n\nAlistamento feminino\n\n<p>Em 2027, poderão participar do Serviço Militar Inicial Feminino (SMIF) as jovens nascidas em 2009 e residentes nos municípios contemplados pelo Plano Geral de Convocação para 2028.</p>\n\n<p>O período de inscrição também será entre 1º de janeiro e 30 de junho. A implantação do serviço ocorre de forma gradual, com 120 municípios disponíveis para o alistamento feminino.</p>\n\n<p>Regulamentado em 2024, o primeiro alistamento feminino ocorreu em 2025, quando quase 34 mil mulheres se alistaram para concorrer a 1.467 vagas nas Forças Armadas, sendo 1.010 no Exército Brasileiro, 300 na Força Aérea e 157 na Marinha do Brasil.</p>\n\n<p>As primeiras incorporações ocorreram em 2026.</p>\n\n<p>Embora a inscrição seja voluntária, após a incorporação o serviço torna-se obrigatório pelo período de um ano. <strong>Para o próximo ano, a estimativa do alistamento militar é de aproximadamente 13 mil mulheres.</strong></p>\n\nEtapas da seleção\n\n<p>Ao se inscrever, o cidadão recebe o Certificado de Alistamento Militar (CAM) e deve acompanhar pelo site a data e o local de apresentação.</p>\n\n<p>Após o alistamento, começa a segunda etapa, que é a Seleção Geral, incluindo avaliações médica, física e entrevista. Nesta etapa, são verificadas as condições dos candidatos e suas aptidões para o serviço militar.</p>\n\n<p>Quem for dispensado (por excesso de contingente, questões de saúde ou por ser arrimo de família) participa da cerimônia de Juramento à Bandeira, paga a taxa militar e recebe o Certificado de Dispensa de Incorporação (CDI).</p>\n\n<p>Mas quem for considerado apto é designado para uma organização militar e serão distribuídos entre Marinha, Exército e Aeronáutica, conforme as necessidades das três Forças.</p>\n\n<p>Na última etapa, eles passam pela seleção complementar, realizada na organização militar de destino. A partir de 1º de janeiro de 2028, poderão consultar se foram convocados para o serviço militar.</p>\n\n<p>A incorporação está prevista para o primeiro ou o segundo semestre de 2028, conforme o calendário de cada Força Armada.</p>\n\nFormação e permanência\n\n<p>O serviço militar inicial tem duração normal de 12 meses. Neste período, os recrutas recebem instruções militares e participam de atividades de formação, desenvolvendo conhecimentos relacionados à disciplina e ao trabalho em equipe.</p>\n\n<p>Ao término dos 12 meses, o militar pode solicitar a prorrogação do tempo de serviço, a critério da administração militar. As prorrogações podem chegar a oito anos, conforme as normas do serviço militar temporário.</p>\n\n<p>A permanência não é automática nem garante ingresso na carreira militar.</p>\n\n<p>No fim do período, os jovens passarão a compor a reserva das Forças Armadas.</p>",
-   "imagem": "dados/imagens/jovens-que-completam-18-anos-em-2027-devem-fazer-o-alistamento-militar.jpg",
-   "autor": "Daniella Almeida - Repórter da Agência Brasil",
-   "data_iso": "2026-12-29T14:06:00-03:00",
-   "editoria": "Geral",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/jovens-que-completam-18-anos-em-2027-devem-fazer-o-alistamento-militar",
-   "tags": [
-    "alistamento militar",
-    "Ministério da Defesa"
-   ]
-  },
-  {
    "id": "tcdf-gilmar-mendes-pede-explicacao-sobre-pagamento-de-penduricalhos",
    "titulo": "TCDF: Gilmar Mendes pede explicação sobre pagamento de penduricalhos",
    "resumo": "O ministro Gilmar Mendes, do Supremo Tribunal Federal (STF), deu prazo de 15 dias para que o Tribunal de Contas do Distrito Federal (TCDF) e o Ministério Público de Contas do DF (MPCDF) expliquem o pagamento de gratificações que podem ir...",
@@ -1645,23 +1634,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "anvisa-determina-recolhimento-de-lote-de-agua-indaia",
-   "titulo": "Anvisa determina recolhimento de lote de água Indaiá",
-   "resumo": "A Agência Nacional de Vigilância Sanitária (Anvisa) determinou o recolhimento do lote 260718 da água mineral natural sem gás da marca Indaiá. A resolução foi publicada nesta terça-feira (29) no Diário Oficial da União. Em nota, a Anvisa...",
-   "corpo_html": "<p><strong>A <a href=\"https://agenciabrasil.ebc.com.br/tags/anvisa\" target=\"_blank\" rel=\"noopener nofollow\">Agência Nacional de Vigilância Sanitária (Anvisa)</a> determinou o recolhimento do lote 260718 da água mineral natural sem gás da marca Indaiá. A <a href=\"https://www.in.gov.br/en/web/dou/-/resolucao-re-n-5.058-de-28-de-dezembro-de-2026-753058703\" target=\"_blank\" rel=\"noopener nofollow\">resolução</a> foi publicada nesta terça-feira (29) no <em>Diário Oficial da União</em>.</strong></p>\n\n<p>Em nota, a Anvisa informou que um laudo do Laboratório Central de Saúde Pública do Distrito Federal apontou resultado insatisfatório em análise microbiológica, com detecção da bactéria Pseudomonas aeruginosa em uma amostra de 250 ml.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-proibe-bioestimulador-de-colageno-falsificado\" target=\"_blank\" rel=\"noopener nofollow\">Anvisa proíbe bioestimulador de colágeno falsificado.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-aprova-registro-de-insulina-de-aplicacao-semanal\" target=\"_blank\" rel=\"noopener nofollow\">Anvisa aprova registro de insulina de aplicação semanal.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-manda-recolher-alvejante-esmaltes-e-finalizador-de-cabelo\" target=\"_blank\" rel=\"noopener nofollow\">Anvisa manda recolher alvejante, esmaltes e finalizador de cabelo.</a></li></ul>As garrafas de 500 ml do lote, de acordo com a agência, não podem ser comercializadas, distribuídas nem utilizadas. O produto é fabricado pela empresa Carmo Mineração, Indústria e Comércio (Água Salute).</p>\n\n<p>A <strong>Agência Brasil </strong>entrou em contato com o fabricante e aguarda posicionamento.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da Agência Brasil no WhatsApp</a></p>\n\nIndaiá\n\n<p>A Indaiá informa que a determinação se refere exclusivamente ao lote 260718 e que as unidades foram comercializadas estritamente no Distrito Federal e em Goiás.</p>\n\n<p>De acordo com a empresa, análises microbiológicas feitas no lote por laboratório externo independente, antes da liberação para venda, apresentaram resultados em conformidade, que serão submetidos à avaliação da Anvisa.</p>\n\n<p>Os consumidores que detenham garrafas de 500 ml pertencentes ao lote 260718 devem entrar em contato com o Serviço de Atendimento ao Consumidor (SAC), pelo telefone 0800 215 5976.</p>\n\n<p><br>\n<em>*Matéria atualizada às 8h26 de 30/12 para acrescentar posicionamento da Indaiá.</em></p>",
-   "imagem": "dados/imagens/anvisa-determina-recolhimento-de-lote-de-agua-indaia.jpg",
-   "autor": "Paula Laboissière – Repórter da Agência Brasil",
-   "data_iso": "2026-12-29T10:52:00-03:00",
-   "editoria": "Geral",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/anvisa-determina-recolhimento-de-lote-de-agua-indaia",
-   "tags": [
-    "Anvisa",
-    "Água",
-    "Vigilância Sanitária"
-   ]
-  },
-  {
    "id": "conselho-de-seguranca-da-onu-se-reune-para-discutir-ataque-cuba",
    "titulo": "Conselho de Segurança da ONU se reúne para discutir ataque a Cuba",
    "resumo": "O Conselho de Segurança da Organização das Nações Unidas se reunirá nesta terça-feira (29), às 12h (horário de Brasília), após o ataque militar dos Estados Unidos a Cuba. A representação cubana na ONU solicitou a reunião de emergência em...",
@@ -1698,58 +1670,6 @@ window.GM_DADOS = {
     "autodeterminação",
     "ONU"
    ]
-  },
-  {
-   "id": "1855266",
-   "titulo": "Chefe da ONU diz que \"força da lei\" deve prevalecer na crise entre EUA e Cuba",
-   "resumo": "Em sessão de emergência do Conselho de Segurança, António Guterres adverte para “perigosa escalada” regional; com relações diplomáticas rompidas por Cuba, prioridade agora é evitar novos confrontos e proteger a população cubana.",
-   "corpo_html": "Em sessão de emergência do Conselho de Segurança, António Guterres adverte para “perigosa escalada” regional; com relações diplomáticas rompidas por Cuba, prioridade agora é evitar novos confrontos e proteger a população cubana.",
-   "imagem": "dados/imagens/1855266.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-29T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855266",
-   "tags": []
-  },
-  {
-   "id": "1855256",
-   "titulo": "Crise de verbas impede atendimento de saúde no leste do Mediterrâneo, diz OMS",
-   "resumo": "Região enfrenta&nbsp;fechamento de serviços de saúde, redução de operações por equipes médicas e tem população sem acesso a cuidados de saúde essenciais; falha de equipamentos críticos coloca vidas em risco; Líbano tem recursos até finais...",
-   "corpo_html": "Região enfrenta&nbsp;fechamento de serviços de saúde, redução de operações por equipes médicas e tem população sem acesso a cuidados de saúde essenciais; falha de equipamentos críticos coloca vidas em risco; Líbano tem recursos até finais de março; Organização Mundial da Saúde apela a doadores para ampliar apoio financeiro em 2027.",
-   "imagem": "dados/imagens/1855256.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-29T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855256",
-   "tags": []
-  },
-  {
-   "id": "1855264",
-   "titulo": "“Decisões de vida ou morte”: chefe da ajuda alerta para crise no Sudão em 2027",
-   "resumo": "Líder da equipe nacional da ONU fala de milhões isolados e escassez pela metade dos fundos necessários; Denise Brown alerta que falta de recursos torna auxílio em decisões de vida ou morte; ela alerta que paz, proteção e ajuda contínua não...",
-   "corpo_html": "Líder da equipe nacional da ONU fala de milhões isolados e escassez pela metade dos fundos necessários; Denise Brown alerta que falta de recursos torna auxílio em decisões de vida ou morte; ela alerta que paz, proteção e ajuda contínua não podem esperar.",
-   "imagem": "dados/imagens/1855264.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-29T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855264",
-   "tags": []
-  },
-  {
-   "id": "1855261",
-   "titulo": "Chefe de Direitos Humanos na ONU alerta para aumento de ataques a pessoas Lgbtiq+",
-   "resumo": "Volker Turk criticou políticos que baseiam campanhas em retórica de ódio contra esses grupos; relatos recebidos pelo Alto Comissariado indicam que em 94 países, quase metade das organizações sobre o tema perderam financiamento; ele disse...",
-   "corpo_html": "Volker Turk criticou políticos que baseiam campanhas em retórica de ódio contra esses grupos; relatos recebidos pelo Alto Comissariado indicam que em 94 países, quase metade das organizações sobre o tema perderam financiamento; ele disse que violência e discriminação precisam acabar.",
-   "imagem": "dados/imagens/1855261.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-29T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855261",
-   "tags": []
   },
   {
    "id": "especulacao-imobiliaria-e-turismo-ameacam-indigenas-pataxo-na-bahia",
@@ -1842,45 +1762,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "1855260",
-   "titulo": "Líder da ONU condena ataque a Cuba e diz que mundo não pode ter mais um conflito",
-   "resumo": "António Guterres afirmou que ação militar dos Estados Unidos viola o direito internacional; ele pediu que as duas nações evitem qualquer escalada e busquem o caminho do diálogo e da diplomacia.",
-   "corpo_html": "António Guterres afirmou que ação militar dos Estados Unidos viola o direito internacional; ele pediu que as duas nações evitem qualquer escalada e busquem o caminho do diálogo e da diplomacia.",
-   "imagem": "dados/imagens/1855260.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-28T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855260",
-   "tags": []
-  },
-  {
-   "id": "1855255",
-   "titulo": "ONU: Guerra no Sudão cruza fronteiras e pode refletir-se no Chifre da África",
-   "resumo": "Secretário-geral expressa grave preocupação com ofensivas e ataques de drones no estado oriental de Gedaref; agências de notícias informaram que governo de Cartum declarou Etiópia “Estado agressor”, enquanto milhares fogem dos combates.",
-   "corpo_html": "Secretário-geral expressa grave preocupação com ofensivas e ataques de drones no estado oriental de Gedaref; agências de notícias informaram que governo de Cartum declarou Etiópia “Estado agressor”, enquanto milhares fogem dos combates.",
-   "imagem": "dados/imagens/1855255.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-28T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855255",
-   "tags": []
-  },
-  {
-   "id": "1855253",
-   "titulo": "Escassez de areia para construção pode travar o desenvolvimento, diz relatório",
-   "resumo": "Recurso natural essencial para produção de concreto está sendo extraído de forma excessiva; demanda deve aumentar em 45% até 2060; extração causa impactos ambientais em rios, praias e no fundo do mar; apesar de “ilusão de abundância”,...",
-   "corpo_html": "Recurso natural essencial para produção de concreto está sendo extraído de forma excessiva; demanda deve aumentar em 45% até 2060; extração causa impactos ambientais em rios, praias e no fundo do mar; apesar de “ilusão de abundância”, areia é finita e ritmo da retirada supera o da reposição.&nbsp;",
-   "imagem": "dados/imagens/1855253.jpg",
-   "autor": "ONU News",
-   "data_iso": "2026-12-28T12:00:00+00:00",
-   "editoria": "Internacional",
-   "fonte": "ONU News",
-   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855253",
-   "tags": []
-  },
-  {
    "id": "de-olho-nas-redes-ataques-a-universidades-crescem-em-2026-liderados-pela-direita",
    "titulo": "De olho nas redes, ataques a universidades crescem em 2026 liderados pela direita",
    "resumo": "No dia 23 de fevereiro de 2026, membros do partido Missão se dirigiram ao Instituto de Filosofia e Ciências Humanas da Universidade Estadual de Campinas (Unicamp) para pintar muros pichados no campus. A ação foi transmitida e divulgada nas...",
@@ -1896,26 +1777,6 @@ window.GM_DADOS = {
     "educação",
     "extrema direita",
     "violência"
-   ]
-  },
-  {
-   "id": "periodo-de-viagens-e-el-nino-exigem-cuidado-extra-no-combate-dengue",
-   "titulo": "Período de viagens e El Niño exigem cuidado extra no combate à dengue",
-   "resumo": "A Organização Mundial da Saúde (OMS) classificou como moderado o risco global à saúde pública associado aos vírus da dengue, do chikungunya e da Zika. Em alerta divulgado este mês, a OMS aponta que, além de fatores ambientais e sociais, o...",
-   "corpo_html": "<p>A Organização Mundial da Saúde (OMS) classificou como moderado o risco global à saúde pública associado aos vírus da dengue, do chikungunya e da Zika.</p>\n\n<p>Em alerta divulgado este mês, a OMS aponta que, além de fatores ambientais e sociais, <strong>o El Niño pode alterar padrões de chuva e elevar temperaturas em áreas já afetadas por essas doenças, favorecendo a reprodução e a sobrevivência dos mosquitos</strong>.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/prevencao-da-dengue-deve-comecar-agora-diz-especialista\" target=\"_blank\" rel=\"noopener nofollow\">Prevenção da dengue deve começar agora, diz especialista.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-10/dengue-3-milhoes-de-adolescentes-estao-com-vacinacao-incompleta\" target=\"_blank\" rel=\"noopener nofollow\">Dengue: 3 milhões de adolescentes estão com vacinação incompleta.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-07/el-nino-pode-aumentar-casos-de-chikungunya-e-dengue-no-brasil\" target=\"_blank\" rel=\"noopener nofollow\">El Niño pode aumentar casos de chikungunya e dengue no Brasil.</a></li></ul>Arbovirose com o maior número de casos, a dengue registrou, entre janeiro e setembro deste ano, cerca de 2,5 milhões de diagnósticos em todo o mundo.</p>\n\n<p><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-10/dengue-3-milhoes-de-adolescentes-estao-com-vacinacao-incompleta\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Crianças e adolescentes de 10 a 14 anos devem ser vacinados contra a dengue</a></p>\n\n<p>No Brasil, mais de 533 mil casos prováveis foram notificados pelo Ministério da Saúde até o início de dezembro.</p>\n\n<p><strong>Para 2027, as projeções estimam 866 mil casos no país, de acordo com dados da Fundação Oswaldo Cruz (Fiocruz). </strong><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-07/el-nino-pode-aumentar-casos-de-chikungunya-e-dengue-no-brasil\" target=\"_blank\" rel=\"noopener nofollow\">O El Niño, entretanto, pode ampliar essa previsão</a>.</p>\n\n<p>Diante do cenário e com a proximidade das festas de fim de ano e das viagens de férias, imóveis que permanecerem fechados ao longo do verão correm risco de virar criadouros do <em>Aedes aegypti</em> caso exista qualquer possibilidade de acúmulo de água – <strong>uma tampinha de garrafa, por exemplo, é espaço suficiente para que a fêmea do mosquito deposite até 3 mil larvas</strong>.</p>\n\n<p><a href=\"https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M\" target=\"_blank\" rel=\"noopener nofollow\">&gt;&gt; Siga o canal da Agência Brasil no WhatsApp</a></p>\n\n<!-- scald=481504:cheio_8colunas -->\n            \n        \n    <!-- END scald=481504 -->\nO Ministro da Saúde, Alexandre Padilha, participa em Taguatinga, região administrativa do DF, do Dia D de combate à dengue, Zika e chikungunya, com ações de prevenção e controle do mosquito Aedes aegypti em todo o país. Foto: <strong>Fabio Rodrigues-Pozzebom/ Agência Brasil</strong><!--END copyright=481504-->\n\nOnde pode haver água parada\n\n<p><strong>As recomendações de autoridades sanitárias para quem vai passar o fim de 2026 ou o início de 2027 viajando incluem:</strong></p>\n\n<ul>\n\t<li>verificar se a caixa d’água está bem fechada;</li>\n\t<li>limpar a bandeja coletora de água do ar-condicionado;</li>\n\t<li>colocar areia nos pratos de plantas;</li>\n\t<li>limpar e guardar vasilhas de alimentação dos pets;</li>\n\t<li>limpar calhas;</li>\n\t<li>tampar ralos e fechar tampas de vasos sanitários;</li>\n\t<li>limpar a bandeja externa da geladeira;</li>\n\t<li>recolher e acondicionar o lixo do quintal, deixando os recipientes de lixo bem tampados;</li>\n\t<li>cobrir a piscina;</li>\n\t<li>manter baldes, galões de água, cisternas, tanques e regadores virados para baixo e, de preferência, em locais cobertos;</li>\n\t<li>manter aquários e lagos artificiais tampados ou telados;</li>\n\t<li>guardar pneus e garrafas virados com a boca para baixo ou tampados e, de preferência, em local coberto.</li>\n</ul>\n\n<p>Quando a ausência ou a viagem forem maiores que sete dias, a orientação é verificar a possibilidade de alguém inspecionar o local, para identificar e eliminar possíveis focos que possam surgir enquanto o morador estiver fora.</p>\n\n<p><strong>Como cada mosquito tem capacidade de voar até um quilômetro por dia, uma única casa que se torna foco tem potencial para transmitir dengue para uma rua inteira</strong>.</p>\n\n<blockquote>\n<p>“A contínua expansão das populações de mosquitos <em>Aedes aegypti</em>, aliada à variabilidade climática, às mudanças ambientais, à resistência a inseticidas, à urbanização não planejada, ao crescimento populacional, às viagens internacionais e ao deslocamento de pessoas, ampliou a sobreposição geográfica dos vírus da dengue”, alertou a OMS.</p>\n</blockquote><!-- scald=481315:cheio_8colunas -->\n            \n        \n    <!-- END scald=481315 -->\n<!--copyright=481315--><em>Aedes aegypti</em>, que é o transmissor da dengue, zika, chikungunya e febre amarela urbana. Foto: <strong>Rafa Neddermeyer/Agência Brasil</strong><!--END copyright=481315-->\n\n<p>“A circulação simultânea desses arbovírus ressalta a importância de uma vigilância integrada, da capacidade de diagnóstico laboratorial, de programas de vigilância e controle de vetores, e da colaboração intersetorial para mitigar o impacto dessas doenças na saúde pública”, concluiu a entidade.</p>",
-   "imagem": "dados/imagens/periodo-de-viagens-e-el-nino-exigem-cuidado-extra-no-combate-dengue.jpg",
-   "autor": "Paula Laboissière – Repórter da Agência Brasil",
-   "data_iso": "2026-12-28T07:30:00-03:00",
-   "editoria": "Saúde",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/periodo-de-viagens-e-el-nino-exigem-cuidado-extra-no-combate-dengue",
-   "tags": [
-    "El Niño",
-    "Dengue",
-    "Férias",
-    "Arboviroses",
-    "Organização Mundial da Saúde",
-    "Chikungunya"
    ]
   },
   {
@@ -2025,22 +1886,6 @@ window.GM_DADOS = {
     "UFOPA",
     "Pará",
     "Maranhão"
-   ]
-  },
-  {
-   "id": "sindrome-respiratoria-aguda-grave-mantem-aumento-no-pais",
-   "titulo": "Síndrome Respiratória Aguda Grave mantém aumento no país",
-   "resumo": "A atualização do Boletim InfoGripe da Fiocruz mostra que os casos de Síndrome Respiratória Aguda Grave (SRAG) continuam com sinal de crescimento em todo o país. Divulgado nesta qunta-feira (24), o levantamento mostra que seis de 27 estados...",
-   "corpo_html": "<p><strong>A atualização do Boletim InfoGripe da Fiocruz mostra que os casos de Síndrome Respiratória Aguda Grave (SRAG) continuam com sinal de crescimento em todo o país.</strong></p>\n\n<p>Divulgado nesta qunta-feira (24), o levantamento mostra que seis de 27 estados apresentam incidência de SRAG em nível alerta, risco ou alto risco, com tendência de crescimento no longo prazo. São eles: Pará, Maranhão, Mato Grosso do Sul, Minas Gerais, Rio de Janeiro e Santa Catarina.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/covid-19-nova-variante-ja-se-espalhou-para-todas-regioes-do-brasil\" target=\"_blank\" rel=\"noopener nofollow\">Covid-19: nova variante já se espalhou para todas as regiões do Brasil.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-manda-recolher-alvejante-esmaltes-e-finalizador-de-cabelo\" target=\"_blank\" rel=\"noopener nofollow\">Anvisa manda recolher alvejante, esmaltes e finalizador de cabelo.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/cerca-de-95-dos-idosos-e-gestantes-estao-com-vacina-da-covid-atrasada\" target=\"_blank\" rel=\"noopener nofollow\">Cerca de 95% dos idosos e gestantes estão com vacina da covid atrasada.</a></li></ul>Conforme divulgou a Agência Fiocruz de Notícias, o aumento de SRAG no Mato Grosso do Sul, Minas Gerais e Rio de Janeiro continua sendo impulsionado pela covid-19. No Rio de Janeiro e no Pará, a influenza A também contribui para o incremento de SRAG. A análise é referente à Semana Epidemiológica (SE) 50 (13 a 19/12).</p>\n\n<p>Segundo o boletim, oito das 27 capitais brasileiras apresentam nível de atividade de SRAG em alerta, risco ou alto risco com sinal de crescimento na tendência de longo prazo até a SE 50.</p>\n\n<p>São elas: Belém (Pará), Belo Horizonte (Minas Gerais), Boa Vista (Roraima), Campo Grande (Mato Grosso do Sul), Florianópolis (Santa Catarina), João Pessoa (Paraíba), Porto Velho (Rondônia) e Rio de Janeiro (Rio de Janeiro).</p>\n\n<p>Com relação aos casos de SRAG por covid-19, permanece o aumento na região centro-sul e em alguns estados do Nordeste (Pernambuco, Sergipe, Paraíba e Ceará), atingindo níveis moderados a muito altos de incidência no Espírito Santo, Minas Gerais, Mato Grosso do Sul, Paraná, Santa Catarina e Rio de Janeiro.</p>\n\n<p>No Distrito Federal (DF) e na Bahia, os casos de SRAG por covid-19 mostram sinais de desaceleração do crescimento ou início de queda.</p>\n\n<p><strong>Segundo a análise, a incidência semanal média de SRAG por covid-19 é maior entre crianças menores de dois anos, enquanto a mortalidade é mais elevada entre os idosos.</strong></p>\n\n<p>Segundo o boletim, o aumento de SRAG por covid-19 coincide com a<a href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/covid-19-nova-variante-ja-se-espalhou-para-todas-regioes-do-brasil\" target=\"_blank\" rel=\"noopener nofollow\"> maior frequência da variante PJ.2.1 do Sars-CoV-2 no país</a>. Levantamento do Instituto Oswaldo Cruz (IOC/Fiocruz) identificou essa variante em 17 unidades federativas. Os dados também indicam que essa se tornou a linhagem mais frequente entre as amostras de Sars-CoV-2 sequenciadas no Brasil.</p>\n\n<p><em>*Com informações da Agência Fiocruz de Notícias</em></p>",
-   "imagem": "dados/imagens/sindrome-respiratoria-aguda-grave-mantem-aumento-no-pais.jpg",
-   "autor": "Agência Brasil",
-   "data_iso": "2026-12-25T14:44:00-03:00",
-   "editoria": "Saúde",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sindrome-respiratoria-aguda-grave-mantem-aumento-no-pais",
-   "tags": [
-    "SRAG",
-    "Fiocruz Boletim Infogripe"
    ]
   },
   {
