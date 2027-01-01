@@ -8,7 +8,7 @@ window.GM_DADOS = {
   "Brasil de Fato"
  ],
  "credito_fonte": "Agência Brasil • ONU News • Agência Pública • Brasil de Fato",
- "atualizado_em": "2026-12-31T21:37:01.595525+00:00",
+ "atualizado_em": "2027-01-01T02:16:28.138327+00:00",
  "editorias": [
   "Política",
   "Economia",
@@ -577,6 +577,97 @@ window.GM_DADOS = {
     "Mega-Sena",
     "mega da virada"
    ]
+  },
+  {
+   "id": "1855293",
+   "titulo": "ONU News divulga lista das 10 matérias e 5 vídeos mais acessados em 2026",
+   "resumo": "Situação no Afeganistão, crise global de água, pandemias e eleições foram os grandes destaques; discursos de líderes de países de língua portuguesa na Assembleia Geral atraíram milhares de visualizações incluindo produções do Podcast ONU...",
+   "corpo_html": "Situação no Afeganistão, crise global de água, pandemias e eleições foram os grandes destaques; discursos de líderes de países de língua portuguesa na Assembleia Geral atraíram milhares de visualizações incluindo produções do Podcast ONU News.",
+   "imagem": "dados/imagens/1855293.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-31T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855293",
+   "tags": []
+  },
+  {
+   "id": "1855290",
+   "titulo": "Chefe da ONU horrorizado com ataque à igreja em Moçambique",
+   "resumo": "António Guterres divulgou nota condenando expansão da violência no norte do país africano de língua portuguesa; pelo menos 34 pessoas foram mortas durante ofensiva à igreja e outras permanecem desaparecidas; grupos armados de extremistas...",
+   "corpo_html": "António Guterres divulgou nota condenando expansão da violência no norte do país africano de língua portuguesa; pelo menos 34 pessoas foram mortas durante ofensiva à igreja e outras permanecem desaparecidas; grupos armados de extremistas islâmicos também alvejaram um mercado em Cabo Delgado no Natal matando oito pessoas.",
+   "imagem": "dados/imagens/1855290.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-31T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855290",
+   "tags": []
+  },
+  {
+   "id": "1855288",
+   "titulo": "ONU aprova novo orçamento de US$ 3,39 bilhões e inclui cortes",
+   "resumo": "Valor global em 2027 destina US$ 414,6 milhões para missões políticas especiais; US$ 70 milhões para equipes nacionais pelo mundo e restrições financeiras.",
+   "corpo_html": "Valor global em 2027 destina US$ 414,6 milhões para missões políticas especiais; US$ 70 milhões para equipes nacionais pelo mundo e restrições financeiras.",
+   "imagem": "dados/imagens/1855288.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-31T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855288",
+   "tags": []
+  },
+  {
+   "id": "1855286",
+   "titulo": "Cabo Verde deve ter colheita de milho 55% abaixo da média, alerta FAO",
+   "resumo": "Chuvas atrasadas e menos área plantada ditarão o desempenho; arquipélago enfrenta um ano crítico para o&nbsp; único cereal cultivado; alerta é da agência da ONU que monitora a alta de preços e a segurança alimentar.",
+   "corpo_html": "Chuvas atrasadas e menos área plantada ditarão o desempenho; arquipélago enfrenta um ano crítico para o&nbsp; único cereal cultivado; alerta é da agência da ONU que monitora a alta de preços e a segurança alimentar.",
+   "imagem": "dados/imagens/1855286.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-31T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855286",
+   "tags": []
+  },
+  {
+   "id": "1855285",
+   "titulo": "Jovem brasileiro compartilha experiências em encontro de Embaixadores da Paz",
+   "resumo": "Representantes da juventude de 20 países se reuniram em Mascate, Omã, compartilhando ideias e ações que promovem o diálogo e a compreensão; Evandro da Silva Almeida Júnior representou o Brasil; ele produz reportagens que abordam o impacto...",
+   "corpo_html": "Representantes da juventude de 20 países se reuniram em Mascate, Omã, compartilhando ideias e ações que promovem o diálogo e a compreensão; Evandro da Silva Almeida Júnior representou o Brasil; ele produz reportagens que abordam o impacto das mudanças climáticas nos conflitos.",
+   "imagem": "dados/imagens/1855285.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-31T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855285",
+   "tags": []
+  },
+  {
+   "id": "1855282",
+   "titulo": "Comércio internacional de produtos florestais atinge US$ 489 bilhões",
+   "resumo": "China liderou exportações líquidas globais no setor, seguida pelo Brasil, onde&nbsp;desde 2021, consumo de madeira em tora para fins industriais cresce; China mantém mesmo nível, mas países produtores, como Canadá, Rússia e Estados Unidos...",
+   "corpo_html": "China liderou exportações líquidas globais no setor, seguida pelo Brasil, onde&nbsp;desde 2021, consumo de madeira em tora para fins industriais cresce; China mantém mesmo nível, mas países produtores, como Canadá, Rússia e Estados Unidos indicam queda.",
+   "imagem": "dados/imagens/1855282.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-31T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855282",
+   "tags": []
+  },
+  {
+   "id": "1855270",
+   "titulo": "Países lusófonos são pontes contra agravamento de conflitos no mundo, diz Guterres",
+   "resumo": "Na última entrevista ao Podcast ONU News, líder ONU elogia Brasil por respeitar direito internacional e ter “autoridade moral”; ao deixar organização após 10 anos, António Guterres revela de momento mais dramático, cita impasse no Conselho...",
+   "corpo_html": "Na última entrevista ao Podcast ONU News, líder ONU elogia Brasil por respeitar direito internacional e ter “autoridade moral”; ao deixar organização após 10 anos, António Guterres revela de momento mais dramático, cita impasse no Conselho de Segurança, critica “clima de impunidade” e conta que gostava de caminhar por Nova Iorque sem ser reconhecido na rua.",
+   "imagem": "dados/imagens/1855270.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-31T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855270",
+   "tags": []
   },
   {
    "id": "ferias-exigem-atencao-alimentacao-de-criancas-e-adolescentes",
@@ -1201,6 +1292,58 @@ window.GM_DADOS = {
    ]
   },
   {
+   "id": "1855280",
+   "titulo": "Moçambique deve reforçar segurança após ataques a cristãos no país",
+   "resumo": "Em comunicado, o Ministério da Defesa citou gravidade dos recentes atos de violência terrorista nas províncias de Cabo Delgado e Niassa, sublinhando que a proteção da vida humana, e o direito de confessar a religião sem receios.",
+   "corpo_html": "Em comunicado, o Ministério da Defesa citou gravidade dos recentes atos de violência terrorista nas províncias de Cabo Delgado e Niassa, sublinhando que a proteção da vida humana, e o direito de confessar a religião sem receios.",
+   "imagem": "dados/imagens/1855280.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-30T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855280",
+   "tags": []
+  },
+  {
+   "id": "1855278",
+   "titulo": "Haiti rumo a 2027: segurança \"tem melhoras\", mas paz ainda não está garantida",
+   "resumo": "Na sua última visita oficial ao país caribenho, a vice-secretária-geral Amina Mohammed, visitou o país, e contou à ONU News ver esperança nas mulheres e nos jovens; violência, deslocamento e preparação das eleições continuam sendo desafios...",
+   "corpo_html": "Na sua última visita oficial ao país caribenho, a vice-secretária-geral Amina Mohammed, visitou o país, e contou à ONU News ver esperança nas mulheres e nos jovens; violência, deslocamento e preparação das eleições continuam sendo desafios urgentes.\n&nbsp;",
+   "imagem": "dados/imagens/1855278.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-30T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855278",
+   "tags": []
+  },
+  {
+   "id": "1855274",
+   "titulo": "OMS alerta para “ameaça invisível” da fumaça dentro de casa que mata milhões",
+   "resumo": "Mais de 309 mil crianças menores de cinco anos morreram em 2021 por causa do ar poluído dentro de casa. OMS alerta que mulheres e crianças pagam o preço mais alto com horas a recolher lenha e a respirar fumaça.",
+   "corpo_html": "Mais de 309 mil crianças menores de cinco anos morreram em 2021 por causa do ar poluído dentro de casa. OMS alerta que mulheres e crianças pagam o preço mais alto com horas a recolher lenha e a respirar fumaça.",
+   "imagem": "dados/imagens/1855274.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-30T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855274",
+   "tags": []
+  },
+  {
+   "id": "1855272",
+   "titulo": "Unicef: após cheias no Equador, crianças correm risco de doenças",
+   "resumo": "Fenômeno climático provocou inundações limitando acesso à água potável e expondo crianças a atos de violência e separação familiar; até meados de dezembro, mais de 189 mil pessoas precisam de assistência humanitária; um terço são crianças.",
+   "corpo_html": "Fenômeno climático provocou inundações limitando acesso à água potável e expondo crianças a atos de violência e separação familiar; até meados de dezembro, mais de 189 mil pessoas precisam de assistência humanitária; um terço são crianças.",
+   "imagem": "dados/imagens/1855272.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-30T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855272",
+   "tags": []
+  },
+  {
    "id": "justica-decreta-prisao-de-homem-suspeito-de-atear-fogo-loja-no-rio",
    "titulo": "Justiça decreta prisão de homem suspeito de atear fogo a loja no Rio",
    "resumo": "O suspeito de atear fogo a uma loja de decoração no Rio Darlan Rodrigues, de 43 anos, ficará preso preventivamente. Dois bombeiros morreram no combate ao incêndio e um terceiro ficou ferido. A decisão foi tomada após audiência de custódia,...",
@@ -1670,6 +1813,19 @@ window.GM_DADOS = {
     "autodeterminação",
     "ONU"
    ]
+  },
+  {
+   "id": "1855266",
+   "titulo": "Chefe da ONU diz que \"força da lei\" deve prevalecer na crise entre EUA e Cuba",
+   "resumo": "Em sessão de emergência do Conselho de Segurança, António Guterres adverte para “perigosa escalada” regional; com relações diplomáticas rompidas por Cuba, prioridade agora é evitar novos confrontos e proteger a população cubana.",
+   "corpo_html": "Em sessão de emergência do Conselho de Segurança, António Guterres adverte para “perigosa escalada” regional; com relações diplomáticas rompidas por Cuba, prioridade agora é evitar novos confrontos e proteger a população cubana.",
+   "imagem": "dados/imagens/1855266.jpg",
+   "autor": "ONU News",
+   "data_iso": "2026-12-29T12:00:00+00:00",
+   "editoria": "Internacional",
+   "fonte": "ONU News",
+   "fonte_url": "https://news.un.org/feed/view/pt/story/2026/12/1855266",
+   "tags": []
   },
   {
    "id": "especulacao-imobiliaria-e-turismo-ameacam-indigenas-pataxo-na-bahia",
