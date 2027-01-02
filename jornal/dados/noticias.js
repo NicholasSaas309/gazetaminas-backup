@@ -8,7 +8,7 @@ window.GM_DADOS = {
   "Brasil de Fato"
  ],
  "credito_fonte": "Agência Brasil • ONU News • Agência Pública • Brasil de Fato",
- "atualizado_em": "2027-01-02T07:17:13.931622+00:00",
+ "atualizado_em": "2027-01-02T14:53:32.527217+00:00",
  "editorias": [
   "Política",
   "Economia",
@@ -23,6 +23,173 @@ window.GM_DADOS = {
   "Geral"
  ],
  "noticias": [
+  {
+   "id": "primeiro-eclipse-de-2027-acontece-em-6-de-fevereiro-veja-o-calendario",
+   "titulo": "Primeiro eclipse de 2027 acontece em 6 de fevereiro; veja o calendário",
+   "resumo": "O ano de 2027 terá cinco eclipses, sendo três da Lua e dois solares: um deles, total. A previsão é da Nasa, a agência espacial americana. Eclipse é um fenômeno astronômico que acontece quando um corpo celeste atravessa a sombra de outro....",
+   "corpo_html": "<p>O ano de 2027 terá cinco eclipses, sendo três da Lua e dois solares: um deles, total. <a href=\"https://eclipse.gsfc.nasa.gov/OH/OH2027.html\" target=\"_blank\" rel=\"noopener nofollow\">A previsão é da Nasa, a agência espacial americana</a>. </p>\n\n<p>Eclipse é um fenômeno astronômico que acontece quando um corpo celeste atravessa a sombra de outro.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/2026-em-imagens-veja-fotos-que-marcaram-o-ano\" target=\"_blank\" rel=\"noopener nofollow\">2026 em imagens: veja fotos que marcaram o ano .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/acidente-com-lanchas-deixa-pelo-menos-dois-mortos-em-buzios-rj\" target=\"_blank\" rel=\"noopener nofollow\">Acidente com lanchas deixa pelo menos dois mortos em Búzios (RJ).</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/trabalhadores-de-empresas-de-onibus-encerram-greve-no-rio-de-janeiro\" target=\"_blank\" rel=\"noopener nofollow\">Trabalhadores de empresas de ônibus encerram greve no Rio de Janeiro.</a></li></ul><strong>No caso da Terra e da Lua, há eclipse solar quando a Lua fica entre o Sol e a Terra, projetando sua sombra sobre o planeta e bloqueando total ou parcialmente a luz solar em determinadas regiões.</strong></p>\n\n<p>O eclipse lunar acontece quando a Lua atravessa a sombra da Terra e fica temporariamente escurecida.</p>\n\n<p><u>Esses fenômenos podem ser:</u></p>\n\n<ul>\n\t<li><strong>Total</strong>: a Lua encobre completamente o disco solar</li>\n\t<li><strong>Parcial</strong>: a Lua encobre apenas uma parte do Sol</li>\n\t<li><strong>Anular</strong>: a Lua fica aparentemente menor que o Sol e deixa um anel luminoso visível ao redor</li>\n\t<li><strong>Híbrido</strong>: o eclipse começa como anular, torna-se total em determinado trecho de sua trajetória e pode voltar a ser anular</li>\n</ul>\n\nPrecaução\n\n<p><strong>Especialistas orientam a nunca olhar diretamente para o sol. De acordo com o Observatório Nacional, o vidro/filtro de soldador número 14 é o único equipamento de baixo custo adequado e seguro para a observação solar indireta, “descartando terminantemente o uso de óculos escuros, chapas de raio X ou outros improvisos perigosos”.</strong></p>\n\nSuperlua e estrela cadente\n\n<p>A <strong>Agência Brasil</strong> preparou uma relação com os principais eventos astronômicos de 2027. As informações são baseadas no <a href=\"https://www.gov.br/observatorio/pt-br\" target=\"_blank\" rel=\"noopener nofollow\">Observatório Nacional</a>, <a href=\"https://www.nasa.gov\" target=\"_blank\" rel=\"noopener nofollow\">Nasa</a>, <a href=\"https://www.imo.net/\" target=\"_blank\" rel=\"noopener nofollow\">Organização Internacional de Meteoros</a> (IMO, na siga em inglês) e <a href=\"https://www.cnmoc.usff.navy.mil/usno/\" target=\"_blank\" rel=\"noopener nofollow\">Observatório Naval dos Estados Unidos</a> (US Naval Observatory).</p>\n\n<p>Além de eclipse, estão previstos superlua e chuvas de meteoro.</p>\n\n<p>Uma chuva de meteoros acontece quando a Terra atravessa uma trilha de pequenos fragmentos de poeira e rocha, chamados meteoroides, deixados geralmente pela passagem de um cometa e, em alguns casos, por um asteroide.</p>\n\n<p>Ao entrarem na atmosfera terrestre em alta velocidade, esses fragmentos aquecem, vaporizam-se e produzem rastros luminosos no céu. Popularmente, são chamados de estrelas cadentes, embora não sejam estrelas.</p>\n\n<p>Em relação às chuvas de meteoro anuais, foram listadas as mais relevantes pela intensidade, possibilidade de meteoros brilhantes ou condições de observação a partir do Brasil.</p>\n\n<p><strong>Confira o calendário astronômico 2027 (os horários estão no fuso de Brasília)</strong></p>\n\n<p><u><strong>Janeiro</strong></u></p>\n\n<p><strong>2 de janeiro, às 23h33:</strong></p>\n\n<p>Periélio da Terra, momento em que o planeta atinge o ponto de sua órbita mais próximo do Sol. Fenômeno orbital, sem observação direta.</p>\n\n<p><strong>4 de janeiro, à 0h25:</strong></p>\n\n<p>Pico das Quadrântidas, chuva de meteoros com taxa horária zenital (estimativa do número máximo de meteoros) estimada em 80 meteoros, podendo variar aproximadamente entre 60 e 200. Apesar da intensidade, a observação no Brasil deve ser limitada.</p>\n\n<p><strong>22 de janeiro, às 9h17:</strong></p>\n\n<p>Superlua. A Lua cheia ocorrerá a cerca de 357,6 mil quilômetros da Terra, menos de 15 horas depois da passagem pelo perigeu, ponto de sua órbita mais próximo do planeta. Será a Lua cheia mais próxima de 2027 e poderá parecer ligeiramente maior e mais brilhante que o habitual. A observação será mais favorável nas noites de 21 para 22 e de 22 para 23 de janeiro.</p>\n\n<p><strong><u>Fevereiro</u></strong></p>\n\n<p><strong>6 de fevereiro:</strong></p>\n\n<p>Eclipse solar anular, com máximo global por volta das 13h. O anel será visível apenas no extremo sul do Rio Grande do Sul. Nas demais regiões brasileiras onde o fenômeno for visível, o eclipse será parcial. A faixa de anularidade também atravessará áreas do sul da América do Sul e chegará à África Ocidental no fim do dia.</p>\n\n<p><strong>20 de fevereiro:</strong></p>\n\n<p>Lua cheia próxima do perigeu e eclipse lunar penumbral. A Lua cheia ocorrerá às 20h23, a cerca de 363,3 mil quilômetros da Terra. Ela é considerada superlua pelo critério de estar a pelo menos 90% de proximidade do perigeu, embora não atenda ao limite de 360 mil quilômetros adotado pelo Observatório Nacional.</p>\n\n<p>O eclipse penumbral começará às 18h12, atingirá o máximo às 20h13 e terminará às 22h13. Será visível no Brasil, mas o escurecimento da Lua será discreto.</p>\n\n<p><u><strong>Março</strong></u></p>\n\n<p><strong>20 de março, às 17h25:</strong></p>\n\n<p>Equinócio de março, que marca o início do outono no hemisfério sul e da primavera no hemisfério norte.</p>\n\n<p><strong><u>Abril</u></strong></p>\n\n<p>22 de abril, às 22h40:</p>\n\n<p>Pico das Líridas, chuva de meteoros de intensidade moderada, com taxa horária zenital estimada em 18 meteoros. A Lua, gibosa (indica que a parte iluminada é maior que a metade do disco) minguante e muito brilhante, prejudicará a observação. O fenômeno é mais favorável no hemisfério Norte.</p>\n\n<p><strong><u>Maio</u></strong></p>\n\n<p><strong>6 de maio:</strong></p>\n\n<p>Pico das Eta Aquáridas, chuva de meteoros associada ao cometa Halley, com taxa horária zenital nominal de 50 meteoros, embora a atividade possa variar e os retornos recentes tenham ficado em torno de 40.</p>\n\n<p>É especialmente favorável no hemisfério Sul e nas regiões tropicais, incluindo o Brasil. A proximidade da Lua nova proporciona boas condições de observação, sobretudo na madrugada de 5 para 6 de maio.</p>\n\n<p><strong><u>Junho</u></strong></p>\n\n<p><strong>21 de junho, às 11h11:</strong></p>\n\n<p>Solstício de junho, que marca o início do inverno no hemisfério Sul e do verão no hemisfério Norte.</p>\n\n<p><strong><u>Julho</u></strong></p>\n\n<p><strong>5 de julho, às 2h06:</strong></p>\n\n<p>Afélio da Terra, momento em que o planeta atinge o ponto de sua órbita mais distante do Sol. Fenômeno orbital, sem observação direta.</p>\n\n<p><strong>18 de julho:</strong></p>\n\n<p>Eclipse lunar penumbral extremamente discreto. Começará às 12h57, atingirá o máximo às 13h03 e terminará às 13h09. Não será visível no Brasil.</p>\n\n<p><strong>31 de julho:</strong></p>\n\n<p>Pico das Delta Aquáridas do Sul, chuva de meteoros de intensidade moderada, com taxa horária zenital estimada em 25 meteoros. É uma das chuvas anuais mais favoráveis à observação no hemisfério Sul, com pouca interferência da Lua.</p>\n\n<p><strong><u>Agosto</u></strong></p>\n\n<p><strong>2 de agosto:</strong></p>\n\n<p>Eclipse solar total, com máximo global às 7h07. A faixa de totalidade atravessará principalmente o sul da Espanha, o norte da África e partes do Oriente Médio. O fenômeno não será visível no Brasil.</p>\n\n<p><strong>13 de agosto:</strong></p>\n\n<p>Pico das Perseidas, uma das chuvas de meteoros mais conhecidas do ano, com taxa horária zenital estimada em 110 ou mais meteoros. O máximo está previsto para entre 5h e 7h, de modo que a principal noite de observação será a de 12 para 13 de agosto.</p>\n\n<p>A observação é muito mais favorável no hemisfério norte. No Brasil, o radiante baixo reduz a quantidade de meteoros visíveis, e a Lua, com cerca de 85% de iluminação, prejudicará as condições.</p>\n\n<p><strong>17 de agosto:</strong></p>\n\n<p>Eclipse lunar penumbral. Começará às 2h24, atingirá o máximo às 4h14 e terminará, globalmente, às 6h03. Será visível no Brasil, mas o escurecimento será discreto. Em parte do leste do país, a Lua se porá antes do fim do eclipse.</p>\n\n<p><strong><u>Setembro</u></strong></p>\n\n<p><strong>23 de setembro, às 3h02:</strong></p>\n\n<p>Equinócio de setembro, que marca o início da primavera no hemisfério sul e do outono no hemisfério norte.</p>\n\n<p><u><strong>Outubro</strong></u></p>\n\n<p><strong>22 de outubro:</strong></p>\n\n<p>Pico das Oriônidas, chuva de meteoros associada ao cometa Halley, com taxa horária zenital estimada em 20 meteoros. A Lua, gibosa minguante e com cerca de 55% a 60% de iluminação, interferirá na observação.</p>\n\n<p><u><strong>Novembro</strong></u></p>\n\n<p><strong>18 de novembro:</strong></p>\n\n<p>Pico das Leonídeas, chuva de meteoros com taxa horária zenital regular estimada em 15 meteoros. O máximo está previsto para por volta das 3h, fazendo da noite de 17 para 18 de novembro a principal para observação.</p>\n\n<p>A Lua, com cerca de 80% de iluminação, prejudicará bastante a observação.</p>\n\n<p><strong><u>Dezembro</u></strong></p>\n\n<p><strong>14 de dezembro:</strong></p>\n\n<p>Pico das Geminídeas, uma das chuvas de meteoros mais intensas do ano, com taxa horária zenital estimada em 150 meteoros. O máximo está previsto para aproximadamente 17h, de modo que a noite de observação será a de 14 para 15 de dezembro. A Lua, quase cheia, prejudicará a observação.</p>\n\n<p><strong>21 de dezembro, às 23h42:</strong></p>\n\n<p>Solstício de dezembro, que marca o início do verão no hemisfério sul e do inverno no hemisfério norte.</p>",
+   "imagem": "dados/imagens/primeiro-eclipse-de-2027-acontece-em-6-de-fevereiro-veja-o-calendario.jpg",
+   "autor": "Bruno de Freitas Moura - Repórter da Agência Brasil",
+   "data_iso": "2027-01-02T11:42:00-03:00",
+   "editoria": "Geral",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/primeiro-eclipse-de-2027-acontece-em-6-de-fevereiro-veja-o-calendario",
+   "tags": [
+    "Eclipse",
+    "Superlua",
+    "Nasa",
+    "Terra",
+    "Sol",
+    "chuvas de meteoro"
+   ]
+  },
+  {
+   "id": "rs-tera-novos-temporais-partir-deste-sabado-alerta-defesa-civil",
+   "titulo": "RS terá novos temporais a partir deste sábado, alerta Defesa Civil",
+   "resumo": "O Rio Grande do Sul poderá registrar novos temporais a partir da tarde deste sábado (2), com possibilidade de queda de granizo, ventos fortes e chuva intensa em diferentes regiões. Segundo a Defesa Civil estadual, as condições devem se...",
+   "corpo_html": "<p><strong>O Rio Grande do Sul poderá registrar novos temporais a partir da tarde deste sábado (2), com possibilidade de queda de granizo, ventos fortes e chuva intensa em diferentes regiões. </strong></p>\n\n<p>Segundo a Defesa Civil estadual, as condições devem se agravar no domingo (3), com previsão de tempestades que poderão atingir praticamente todo o estado na segunda-feira (4).</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/porto-alegre-decreta-situacao-de-emergencia-apos-temporal\" target=\"_blank\" rel=\"noopener nofollow\">Porto Alegre decreta situação de emergência após temporal.</a></li></ul>Neste sábado, os temporais devem ocorrer de forma isolada nas regiões Norte, Nordeste e Serra, com rajadas de vento que podem superar 70 quilômetros por hora (km/h). Os acumulados de chuva previstos variam de 10 a 50 milímetros (mm). Nas demais regiões, a previsão é de tempo predominantemente estável.</p>\n\n<p>No domingo, as tempestades poderão atingir o Oeste, Missões, Noroeste, Centro, Norte, Nordeste, Vales e Serra. Há possibilidade de granizo e ventos superiores a 80 km/h. Os volumes de chuva poderão chegar a 90 mm em pontos da região Oeste.</p>\n\n<p><strong>Para segunda-feira, a Defesa Civil prevê tempestades em praticamente todo o território gaúcho, com ventos superiores a 80 km/h e acumulados pontuais de até 100 mm.</strong></p>\n\n<p>O Instituto Nacional de Meteorologia (Inmet) também prevê o retorno das chuvas, que poderão ser acompanhadas de tempestades e descargas elétricas. Segundo o instituto, na avaliação divulgada na sexta-feira (1º), não havia previsão de formação de outro ciclone associado a essa nova instabilidade.</p>\n\nRios em situação de inundação\n\n<p><strong>Além da previsão de novos temporais, o estado enfrenta as consequências das chuvas anteriores.</strong></p>\n\n<p><strong>O boletim hidrometeorológico da Defesa Civil divulgado na noite de sexta-feira (1º) apontava situação de inundação nos rios Jacuí, Santa Maria, Ibicuí, Quaraí e Ibirapuitã.</strong></p>\n\n<p>Segundo a previsão divulgada na sexta-feira, o nível dos rios deveria continuar baixando em Alegrete e recuar até o patamar de alerta em Rosário do Sul e Quaraí. Já o Jacuí, em Cachoeira do Sul, e o Ibicuí, em Manoel Viana, deveriam permanecer acima do nível de inundação, com tendência de estabilidade.</p>\n\n<p>O Centro Nacional de Monitoramento e Alertas de Desastres Naturais (Cemaden) classificou como moderada a possibilidade de ocorrência ou permanência de inundações nas regiões de Uruguaiana e Santa Maria neste sábado. O instituto destacou os municípios de Alegrete, Quaraí, Rosário do Sul e Cachoeira do Sul.</p>\n\n<!-- scald=484461:cheio_8colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=484461 -->\nRS terá novos temporais a partir deste sábado, alerta Defesa Civil. <strong>Mapa CEMADEN</strong><!--END copyright=484461-->\n\nPessoas atingidas\n\n<p>Os temporais registrados nos últimos dias de dezembro provocaram duas mortes e deixaram 17 pessoas feridas no Rio Grande do Sul.</p>\n\n<p>De acordo com dados preliminares da Defesa Civil, divulgados na sexta-feira (1º), os temporais afetaram 881.231 pessoas, das quais 446 ficaram desalojadas. O levantamento apontava ocorrências em 174 municípios.</p>\n\n<p>Os números se referem principalmente aos temporais registrados nos dias 30 e 31 de dezembro e não devem ser confundidos com o balanço das inundações anteriores.</p>\n\nAtendimento aos municípios\n\n<p>O governo estadual mobilizou órgãos públicos, forças de segurança e concessionárias de serviços essenciais para atender os municípios atingidos.</p>\n\n<p>O governador Eduardo Leite pediu que as equipes permanecessem mobilizadas e mantivessem contato com as prefeituras. Também cobrou das concessionárias medidas para acelerar o restabelecimento da energia elétrica.</p>\n\n<p>A Defesa Civil também disponibilizou materiais de assistência humanitária, incluindo lonas, conforme as necessidades apresentadas pelos municípios.</p>\n\nOrientações\n\n<p>A Defesa Civil recomenda que a população acompanhe os alertas oficiais, evite deslocamentos durante temporais e não atravesse áreas inundadas, seja a pé ou de carro.</p>\n\n<p>Em regiões sujeitas a inundações, os moradores devem seguir as orientações das autoridades locais e deixar as áreas de risco quando houver determinação de retirada.</p>",
+   "imagem": "dados/imagens/rs-tera-novos-temporais-partir-deste-sabado-alerta-defesa-civil.jpg",
+   "autor": "Pedro Peduzzi - Repórter da Agência Brasil",
+   "data_iso": "2027-01-02T11:38:00-03:00",
+   "editoria": "Meio Ambiente",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2027-01/rs-tera-novos-temporais-partir-deste-sabado-alerta-defesa-civil",
+   "tags": [
+    "crise ambiental",
+    "Rio Grande do Sul"
+   ]
+  },
+  {
+   "id": "cena-musical-termina-temporada-de-shows-com-moyseis-marques",
+   "titulo": "Cena Musical termina temporada de shows com Moyseis Marques",
+   "resumo": "A TV Brasil encerra a temporada de shows inéditos do programa Cena Musical com a apresentação do sambista Moyseis Marques neste sábado (2), às 23h. O cantor e compositor sobe ao palco do Espaço Cultural BNDES com o espetáculo \"Na Matriz\",...",
+   "corpo_html": "<p><strong>A TV Brasil encerra a temporada de shows inéditos do programa Cena Musical com a apresentação do sambista Moyseis Marques neste sábado (2), às 23h.</strong> O cantor e compositor sobe ao palco do Espaço Cultural BNDES com o espetáculo \"Na Matriz\", trabalho que marca seu sétimo álbum de carreira.</p>\n\n<p>O repertório reúne parcerias com importantes nomes da poesia brasileira, como Moacyr Luz, Nei Lopes, Luiz Antônio Simas e Cristóvão Bastos. O projeto percorre diferentes ritmos da música nacional, passando pelo samba, baião, xote, forró, ijexá e capoeira.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ebc-tera-programacao-especial-para-cobertura-da-posse-e-de-shows\" target=\"_blank\" rel=\"noopener nofollow\">EBC terá programação especial para cobertura da posse e de shows.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-celebra-2027-com-shows-exclusivos-do-trem-do-samba\" target=\"_blank\" rel=\"noopener nofollow\">TV Brasil celebra 2027 com shows exclusivos do Trem do Samba.</a></li></ul>\"Esse álbum é um banho de Brasil porque eu flertei durante a minha trajetória com muitos nichos e me aprofundei muito no forró pé-de-serra, no samba autêntico de raiz e na capoeira. Tudo isso passou a moldar a minha música. Acho que o disco é um trabalho mais assumido de cantor brasileiro\", comenta Moyseis Marques.</p>\n\n<p>Na performance, o artista demonstra sua versatilidade ao conduzir voz, violão, cavaquinho, berimbau e percussão, acompanhado por sua banda. Com 25 anos de trajetória e apresentações no Brasil e no exterior, Moyseis também presta homenagem a grandes referências da MPB, interpretando canções de Chico Buarque, Luiz Carlos da Vila, Paulo César Pinheiro e Vinicius de Moraes.</p>\n\n<p>\"Cresci no subúrbio do Rio ouvindo os pagodeiros e os sambistas. Basicamente a miscelânia que tocava no rádio. Um pouco mais tarde tive contato com o que se convencionou chamar de MPB que a gente venera até hoje\", destaca Moyseis Marques.</p>\n\n<p>O cantor e compositor enumera algumas de suas referências. \"Chico, Gil, Caetano e Milton. Também os sambistas mais antigos como Nelson Cavaquinho, Cartola, Noel, Jorge Aragão, Zeca e Beth Carvalho, Fundo de Quintal. Os nordestinos todos Gonzaga, Jackson do Pandeiro, Dominguinhos. Tudo isso mora em mim de certa forma\", conclui o cantor e compositor.</p>\n\n<p>A apresentação de Moyseis Marques para a <strong>TV Brasil</strong> gravada em dezembro no Espaço Cultural BNDES reúne no palco Rafael Mallmith (violão de 7 cordas e guitarra), André Vercelino (percussão), Paulino Dias (percussão), Gabriel Guinther (bateria), Luis Louchard (contrabaixo) e João Bittencourt (piano e acordeom).</p>\n\n<p>O conteúdo inédito fica disponível no app TV Brasil Play e no Youtube do canal. Na atual temporada, o Cena Musical traz depoimentos dos convidados e bastidores das gravações. A produção apresentada por Bia Aparecida tem direção artística de Waldecir de Oliveira.</p>\n\nSobre a produção\n\n<p>Lançado em 2007, o Cena Musical é um programa da <strong>TV Brasil</strong> que leva ao público performances inéditas da música nacional. Desde 2017, os shows são gravados no Espaço Cultural BNDES, no Rio de Janeiro. Os espetáculos podem ser acompanhados no app TV Brasil Play e no Youtube da emissora pública.</p>\n\n<p>A produção exibe apresentações que revelam e celebram a diversidade e a riqueza da sonoridade brasileira. O comando da atual temporada é de Bia Aparecida, cantora, jornalista e apresentadora do canal público. Na nova leva de episódios, a atração exibe performances exclusivas de personalidades de vários gêneros. Waldecir de Oliveira faz a direção artística do programa.</p>\n\n<p>\"Estou muito feliz em celebrar a estreia de uma nova temporada do Cena Musical na <strong>TV Brasil</strong>. É muito especial apresentar um programa que acredita na força e na diversidade da música nacional e abre espaço, de forma democrática, para diferentes sons, sotaques, histórias e gerações\", conta Bia Aparecida.</p>\n\n<p>A apresentadora considera a música uma das maiores riquezas culturais do país. \"Ela é sofisticada, inventiva e profundamente conectada com quem somos. Os convidados mostram a grandeza e a diversidade desse cenário. O programa Cena Musical é esse lugar de encontro, descoberta e celebração da nossa cultura e estou bem animada para dividir essa nova temporada com o público\", completa.</p>\n\n<p>Diretor artístico da atração, Waldecir de Oliveira explica a proposta da atual temporada. \"O Cena Musical reafirma a sua importância como um espaço plural e necessário para a música brasileira. O programa amplia a visibilidade de artistas de diferentes regiões, estilos e trajetórias para valorizar a riqueza cultural do país e fortalecer a circulação da produção nacional para novos públicos\", afirma.</p>\n\nAo vivo e on demand\n\n<p>Acompanhe a programação da <strong>TV Brasil</strong> pelo canal aberto, TV por assinatura e parabólica. Sintonize: https://tvbrasil.ebc.com.br/comosintonizar.</p>\n\n<p>Seus programas favoritos estão no TV Brasil Play, pelo site http://tvbrasilplay.com.br ou por aplicativo no smartphone. O app pode ser baixado gratuitamente e está disponível para Android e iOS. Assista também pela WebTV: https://tvbrasil.ebc.com.br/webtv.</p>\n\n<p><strong>Serviço</strong><br>\n<strong>Cena Musical - sábado, dia 2/1, às 23h, na TV Brasil</strong></p>\n\n<p>TV Brasil na internet e nas redes sociais<br>\nSite – https://tvbrasil.ebc.com.br<br>\nFacebook – https://www.facebook.com/tvbrasil<br>\nInstagram – https://www.instagram.com/tvbrasil<br>\nYouTube – https://www.youtube.com/tvbrasil<br>\nX – https://x.com/TVBrasil<br>\nTikTok – https://www.tiktok.com/@tvbrasil<br>\nTV Brasil Play - http://tvbrasilplay.com.br</p>",
+   "imagem": "dados/imagens/cena-musical-termina-temporada-de-shows-com-moyseis-marques.jpg",
+   "autor": "EBC",
+   "data_iso": "2027-01-02T11:01:00-03:00",
+   "editoria": "Cultura",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/cena-musical-termina-temporada-de-shows-com-moyseis-marques",
+   "tags": [
+    "TV Brasil",
+    "Cena Musical",
+    "Moyseis Marques"
+   ]
+  },
+  {
+   "id": "licenca-paternidade-passa-a-ser-de-10-dias-no-brasil",
+   "titulo": "Licença-paternidade passa a ser de 10 dias no Brasil",
+   "resumo": "A partir de agora, os bebês terão a presença do pai por 10 dias ao nascer. Começou a valer nesta sexta-feira (01) a licença paternidade ampliada, lei sancionada o ano passado e que prevê aumento um gradual. A partir de agora, os pais terão...",
+   "corpo_html": "A partir de agora, os bebês terão a presença do pai por 10 dias ao nascer. Começou a valer nesta sexta-feira (01) a licença paternidade ampliada, lei sancionada o ano passado e que prevê aumento um gradual. A partir de agora, os pais terão o direito a 10 dias a partir do nascimento ou da […]\n<p><a href=\"https://www.brasildefato.com.br/2027/01/02/licenca-paternidade-passa-a-ser-de-10-dias-no-brasil/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2027-01-02T13:55:56+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2027/01/02/licenca-paternidade-passa-a-ser-de-10-dias-no-brasil/",
+   "tags": [
+    "Direitos",
+    "10 dias de licença",
+    "15 dias de licença",
+    "20 dias de licença",
+    "30 dias antes do nascimento",
+    "acréscimo de licença"
+   ]
+  },
+  {
+   "id": "liderancas-do-ira-prometem-vingar-sangue-e-dizem-que-ataques-aos-eua-vao-continuar",
+   "titulo": "Lideranças do Irã prometem ‘vingar sangue’ e dizem que ataques aos EUA vão continuar",
+   "resumo": "As principais lideranças políticas e militares do Irã afirmaram neste sábado (2) que o país manterá a ofensiva contra alvos militares dos Estados Unidos e de Israel no Oriente Médio para vingar as mortes provocadas pela nova onda de...",
+   "corpo_html": "As principais lideranças políticas e militares do Irã afirmaram neste sábado (2) que o país manterá a ofensiva contra alvos militares dos Estados Unidos e de Israel no Oriente Médio para vingar as mortes provocadas pela nova onda de bombardeios. Os pronunciamentos também buscaram assegurar a continuidade da administração pública em meio à terceira rodada […]\n<p><a href=\"https://www.brasildefato.com.br/2027/01/02/liderancas-do-ira-prometem-vingar-sangue-e-dizem-que-ataques-aos-eua-vao-continuar/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2027-01-02T12:58:17+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2027/01/02/liderancas-do-ira-prometem-vingar-sangue-e-dizem-que-ataques-aos-eua-vao-continuar/",
+   "tags": [
+    "Internacional",
+    "alvos estratégicos",
+    "ataques a bases militares",
+    "ataques a Mashhad",
+    "ataques a Teerã",
+    "ataques ao Irã"
+   ]
+  },
+  {
+   "id": "nova-regra-muda-destinacao-da-poupanca-para-imoveis",
+   "titulo": "Nova regra muda destinação da poupança para imóveis",
+   "resumo": "A partir deste ano, entra em vigor um novo modelo de destinação dos recursos captados em depósitos de poupança para o financiamento imobiliário. A mudança foi estabelecida por uma resolução do Conselho Monetário Nacional (CMN) de outubro...",
+   "corpo_html": "<p><strong>A partir deste ano, entra em vigor um novo modelo de destinação dos recursos captados em depósitos de poupança para o financiamento imobiliário</strong>. A mudança foi estabelecida por uma <a href=\"https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&amp;amp;numero=5255\" target=\"_blank\" rel=\"noopener nofollow\">resolução do Conselho Monetário Nacional (CMN)</a> de outubro de 2025 e altera a forma como os bancos contabilizam operações para cumprir as exigências do Sistema Brasileiro de Poupança e Empréstimo (SBPE).</p>\n\n<p>A mudança faz parte de um pacote para destravar o <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2025-10/lula-anuncia-novo-modelo-de-credito-imobiliario\" target=\"_blank\" rel=\"noopener nofollow\">crédito imobiliário</a> no país, anunciado há dois anos. O <strong>novo modelo reestrutura o uso da poupança para ampliar a oferta de crédito, especialmente para a classe média</strong>. </p>\n\n<p>A norma modifica os critérios usados pelas instituições financeiras para demonstrar a aplicação dos recursos no crédito imobiliário. O modelo também permite considerar outras fontes de captação e diferentes operações, conforme as condições previstas na regulamentação.</p>\n\n<p>Segundo estimativa do Banco Central, o novo sistema poderá injetar R$ 111 bilhões no crédito imobiliário no primeiro ano. O montante representa R$ 52,4 bilhões a mais do que seria ofertado pelas regras anteriores.</p>\n\nO que muda\n\n<p>O novo modelo mantém os depósitos de poupança como referência para calcular a exigibilidade de aplicação dos bancos, mas altera a metodologia de contabilização das operações.</p>\n\n<p><strong>Entre os principais pontos estão:</strong></p>\n\n<ul>\n\t<li>Nova contabilização: operações imobiliárias passam a ser consideradas segundo os critérios do novo modelo.</li>\n\t<li>Produção residencial: financiamentos destinados à produção de imóveis residenciais poderão ser computados por dois anos.</li>\n\t<li>Outras fontes: a regulamentação considera também instrumentos como depósitos interfinanceiros imobiliários, letras de crédito imobiliário (LCI), letras hipotecárias (LH) e letras imobiliárias garantidas (LIG), observadas as condições e deduções previstas.</li>\n</ul>\n\nTransição em 2026\n\n<p>Parte das mudanças começou a valer em 1º de janeiro de 2026, como etapa de transição. Os ajustes restringiram o uso de determinadas operações para comprovar o cumprimento da exigibilidade (comprovação do limite mínimo de destinação de recursos), priorizando operações de crédito de natureza efetivamente imobiliária.</p>\n\n<p>Entre os itens afetados estão créditos contra o Fundo de Compensação de Variações Salariais (FCVS), créditos lançados contra prejuízo e imóveis recebidos em liquidação de financiamentos. A norma estabeleceu regras específicas para o tratamento do estoque dessas operações.</p>\n\nImpacto no crédito\n\n<p><strong>O Banco Central afirma que a reformulação busca ampliar a oferta de financiamento habitacional e facilitar o acesso ao crédito, inclusive para famílias de menor renda.</strong></p>\n\n<p>Dos R$ 52,4 bilhões adicionais estimados em relação ao modelo anterior, R$ 36,9 bilhões estariam disponíveis de forma imediata, segundo a instituição.</p>\n\n<p>A mudança procura diversificar as fontes de recursos para o financiamento imobiliário e atualizar os critérios usados pelos bancos para cumprir as exigências do SBPE.</p>\n\nCalendário\n\n<ul>\n\t<li>Janeiro de 2026: início das regras de transição e dos ajustes no modelo anterior.</li>\n\t<li>Janeiro de 2027: entrada em vigor do novo modelo de direcionamento e contabilização.</li>\n</ul>\n\n<p>A resolução não se limita a alterar o volume de recursos destinado ao setor. A principal mudança está na metodologia usada pelas instituições financeiras para comprovar o cumprimento das exigências de aplicação da poupança no crédito imobiliário.</p>",
+   "imagem": "dados/imagens/nova-regra-muda-destinacao-da-poupanca-para-imoveis.jpg",
+   "autor": "Wellton Máximo – Repórter da Agência Brasil",
+   "data_iso": "2027-01-02T09:15:00-03:00",
+   "editoria": "Economia",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/nova-regra-muda-destinacao-da-poupanca-para-imoveis",
+   "tags": [
+    "Imóveis",
+    "poupança",
+    "crédito imobiliário",
+    "bancos"
+   ]
+  },
+  {
+   "id": "novo-ataque-dos-estados-unidos-e-israel-contra-o-ira-deixa-ao-menos-97-mortos-e-amplia-con",
+   "titulo": "Novo ataque dos Estados Unidos e Israel contra o Irã deixa ao menos 97 mortos e amplia conflito no Oriente Médio",
+   "resumo": "Uma nova onda de bombardeios dos Estados Unidos e de Israel atingiu o Irã na madrugada deste sábado (2), noite de sexta-feira (1º) no Brasil, e teve resposta imediata de Teerã. Em retaliação, a Guarda Revolucionária Islâmica afirma ter...",
+   "corpo_html": "Uma nova onda de bombardeios dos Estados Unidos e de Israel atingiu o Irã na madrugada deste sábado (2), noite de sexta-feira (1º) no Brasil, e teve resposta imediata de Teerã. Em retaliação, a Guarda Revolucionária Islâmica afirma ter atacado instalações militares dos EUA na região. Em Omã, os alvos declarados foram estruturas de radar […]\n<p><a href=\"https://www.brasildefato.com.br/2027/01/02/novo-ataque-dos-estados-unidos-e-israel-contra-o-ira-deixa-ao-menos-97-mortos-e-amplia-conflito-no-oriente-medio/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Redação",
+   "data_iso": "2027-01-02T12:02:10+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2027/01/02/novo-ataque-dos-estados-unidos-e-israel-contra-o-ira-deixa-ao-menos-97-mortos-e-amplia-conflito-no-oriente-medio/",
+   "tags": [
+    "Internacional",
+    "Ali Bagheri Kani",
+    "arábia saudita",
+    "ataque de israel",
+    "ataque dos estados unidos",
+    "ataques a instalações militares"
+   ]
+  },
+  {
+   "id": "familias-reaproveitam-material-escolar-para-reduzir-despesas",
+   "titulo": "Famílias reaproveitam material escolar para reduzir despesas",
+   "resumo": "Lívia Santos se assustou quando começou a pesquisar o valor do material escolar da filha, Helena, de 11 anos. A menina vai para o 6º ano do ensino fundamental e o primeiro orçamento que a Lívia fez chegou a R$ 4 mil só de livros....",
+   "corpo_html": "<p>Lívia Santos se assustou quando começou a pesquisar o valor do material escolar da filha, Helena, de 11 anos. A menina vai para o 6º ano do ensino fundamental e o primeiro orçamento que a Lívia fez chegou a R$ 4 mil só de livros. </p>\n\n<blockquote>\n<p>“Pesquisando melhor consegui um orçamento de R$ 2,6 mil, que também é caro”, diz. </p>\n</blockquote>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/uso-do-termo-tia-cresce-apesar-de-lei-que-reconhece-professores\" target=\"_blank\" rel=\"noopener nofollow\">Uso do termo “tia” cresce apesar de lei que reconhece professores.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/doutor-cria-quer-ser-professor-e-ajudar-mais-pessoas-das-quebradas\" target=\"_blank\" rel=\"noopener nofollow\">Doutor Cria quer ser professor e ajudar mais pessoas “das quebradas” .</a></li></ul>Foi então que uma vizinha indicou a ela um grupo de whatsapp de venda de livros usados. “Só com os livros, consegui economizar R$ 1,5 mil”, conta. </p>\n\n<p>Além do material escolar, outra estratégia da Lívia para economizar é comprar os uniformes maiores para que durem ao menos dois anos. </p>\n\n<p>No caso da servidora pública Lívia Almeida, os gastos com materiais escolares são mínimos. O filho dela, Vítor, estuda em uma escola pública no Distrito Federal e o governo fornece os livros e uniformes. Mesmo assim, ela diz que tenta aproveitar tudo que for possível, tanto por causa da economia como pela sustentabilidade. </p>\n\n<p>“Meu filho é cuidadoso. A mochila, por exemplo, já vai para o terceiro ano com ele. A caixa de lápis de cor também”, diz.  </p>\n\n<p>Uma pesquisa do Instituto Locomotiva mostra que elas não são exceções. <strong>De acordo com o estudo, oito em cada 10 famílias reaproveitam materiais escolares como mochila, estojo e caderno do ano anterior. Entre as famílias das classes A e B, 73% reutilizam os materiais. Já entre as das classes D e E, esse percentual chega a 85%.  </strong></p>\n\n<p>O objetivo, segundo os entrevistados, é economizar. <strong>Para 93% das famílias, as despesas com material escolar pesam nas contas da casa. E mais da metade dos entrevistados (52%) dizem que o impacto financeiro da compra é grande.</strong> </p>\n\n<p>Além disso, em oito a cada 10 famílias essa despesa impacta em outras áreas do orçamento e pode mudar decisões de compras. </p>\n\n<p><strong>A planejadora financeira Gabriela Vale diz que a melhor forma de não ter problemas com esses gastos no início do ano é já separar parte do décimo terceiro salário para a compra dos itens. </strong>E pagar à vista.</p>\n\n<p>“O principal passo de qualquer planejamento financeiro é você conseguir antever os gastos futuros e evitar os parcelamentos. Porque se a gente faz uma parcelinha do material escolar mensalmente isso vai pesar até o final do ano”, orienta. </p>\n\nPesquisa de preços\n\n<p>Ainda de acordo com a pesquisa do Instituto Locomotiva, quase a totalidade dos pais e mães (95%) pesquisam preços antes de comprar os materiais escolares. E quase sete em cada 10 buscam tanto lojas físicas como lojas na internet para comparar os preços. Outros 9% pesquisam apenas em lojas físicas e 18% somente em e-commerces. </p>\n\n<p>As compras pela internet ganharam espaço em 2026. Este ano, 24% dos pais pretendem comprar a maior parte dos itens na internet. Em 2025 esse percentual era de 16%. Já 24% devem comprar apenas online. E 34% pretendem dividir as compras igualmente entre o comércio físico e virtual. </p>\n\n<p>Outra estratégia das famílias é trocar itens que consideram caros por marcas mais baratas. A medida é usada por 67% dos pais. Nas classes D e E, esse percentual chega a 73%.  </p>\n\n<p>A boa notícia é que a maior parte dos pais (64%) pretende pagar as compras à vista, enquanto 36% devem parcelar a despesa. Em 2025, o percentual dos que presencialmente parcelar era de 43%. </p>\n\nTodo Papel Importa\n\n<p>Os materiais que não são reaproveitados pelas famílias podem ser úteis para crianças em situação de vulnerabilidade ou virar reciclagem. </p>\n\n<p>O projeto Todo Papel Importa, no Distrito Federal, recolhe materiais escolares e separa tudo que está em bom estado para doar para crianças de uma comunidade carente. </p>\n\n<p>Os estudantes recebem itens como mochilas, estojos, lápis e caneta. Os cadernos usados são refeitos pelos voluntários, que utilizam as capas, contracapas e folhas em branco. Os livros vão para um biblioteca comunitária, criada pelo projeto, ou para professores de escolas públicas. </p>\n\n<blockquote>\n<p>“Alguns livros estão praticamente novos, porque as editoras revisam o conteúdo todo ano e os pais não podem reaproveitar ou vender. Já os que estão desatualizados, os professores usam para recortar figuras, por exemplo”, conta a voluntária do projeto Rejane Costa.</p>\n</blockquote>\n\n<p>Os cadernos usados e apostilas antigas são encaminhados para cooperativas de catadores. Rejane, que trabalha como técnica de enfermagem em um hospital materno-infantil, também diz que aproveitou parte dos livros de literatura para criar cantinhos de leitura para as crianças que precisam ficar internadas. </p>\n\n<p>“Os pais, as mães, podem ler as histórias para as crianças e elas saem um pouco das telas”, comemora. </p>",
+   "imagem": "dados/imagens/familias-reaproveitam-material-escolar-para-reduzir-despesas.jpg",
+   "autor": "Iara Balduino - Repórter da Agência Brasil",
+   "data_iso": "2027-01-02T08:32:00-03:00",
+   "editoria": "Economia",
+   "fonte": "Agência Brasil",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/familias-reaproveitam-material-escolar-para-reduzir-despesas",
+   "tags": [
+    "Instituto Locomotiva",
+    "Material Escolar"
+   ]
+  },
+  {
+   "id": "da-queda-dos-juros-ao-orcamento-participativo-do-pl-da-misoginia-ao-direito-a-moradia-quai",
+   "titulo": "Da queda dos juros ao orçamento participativo, do PL da Misoginia ao direito à moradia: quais as mobilizações dos movimentos populares para 2027",
+   "resumo": "Participação popular no orçamento, queda dos juros, reforma agrária e a efetivação das políticas nacionais de cuidados, dos atingindo por barragens, das mulheres e dos indígenas, entre outros temas. Os movimentos populares se preparam para...",
+   "corpo_html": "Participação popular no orçamento, queda dos juros, reforma agrária e a efetivação das políticas nacionais de cuidados, dos atingindo por barragens, das mulheres e dos indígenas, entre outros temas. Os movimentos populares se preparam para uma longa e importante agenda de mobilização para os próximos quatro anos a fim de garantir avanços reais e a […]\n<p><a href=\"https://www.brasildefato.com.br/2027/01/02/da-queda-dos-juros-ao-orcamento-participativo-do-pl-da-misoginia-ao-direito-a-moradia-quais-as-mobilizacoes-dos-movimentos-populares-para-2027/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
+   "imagem": "",
+   "autor": "Luís Indriunas",
+   "data_iso": "2027-01-02T09:00:00+00:00",
+   "editoria": "Política",
+   "fonte": "Brasil de Fato",
+   "fonte_url": "https://www.brasildefato.com.br/2027/01/02/da-queda-dos-juros-ao-orcamento-participativo-do-pl-da-misoginia-ao-direito-a-moradia-quais-as-mobilizacoes-dos-movimentos-populares-para-2027/",
+   "tags": [
+    "Lutas",
+    "agricultura familiar",
+    "aluguéis de curtíssima temporada",
+    "arcabouço fiscal",
+    "big techs",
+    "combate à misoginia"
+   ]
+  },
   {
    "id": "com-10-minutos-de-fogos-1-milhao-acompanham-virada-em-fortaleza",
    "titulo": "Com 10 minutos de fogos, 1 milhão acompanham virada em Fortaleza",
@@ -587,41 +754,6 @@ window.GM_DADOS = {
    "tags": []
   },
   {
-   "id": "brasileiros-60-fazem-planos-para-2027-e-muitos-outros-anos",
-   "titulo": "Brasileiros 60+ fazem planos para 2027 e muitos outros anos",
-   "resumo": "Início de ano e quase todo mundo já tem pronta uma listinha com metas para os próximos 365 dias. E se engana quem pensa que o hábito de sonhar fica só com os jovens. Com a expectativa de vida crescendo, os idosos estão, cada vez mais,...",
-   "corpo_html": "<p>Início de ano e quase todo mundo já tem pronta uma listinha com metas para os próximos 365 dias. E se engana quem pensa que o hábito de sonhar fica só com os jovens. <strong>Com a expectativa de vida crescendo, os idosos estão, cada vez mais, traçando planos para o ano que chega. E para muitos outros pela frente. </strong></p>\n\n<!-- scald=484248:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=484248 -->\n<!--copyright=484248-->Brasília (DF) – 30/12/2026 - Wanda Rocha pretende visitar a família em Belém. <strong>Foto: Valter Campanato/Agência Brasil</strong><!--END copyright=484248-->\n\n<p>Quando questionada sobre os desejos para 2027, Wanda Pantoja, de 84 anos, responde rápido: \"ganhar na Mega da Virada\". Como a concorrência é grande, ela também tem uma meta mais modesta: ir à cidade de Belém.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/saiba-como-proteger-saude-dos-idosos-nos-dias-de-calor-intenso\" target=\"_blank\" rel=\"noopener nofollow\">Saiba como proteger a saúde dos idosos nos dias de calor intenso.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/nivel-de-ocupacao-de-idosos-cresce-e-o-mais-alto-da-serie-historica\" target=\"_blank\" rel=\"noopener nofollow\">Nível de ocupação de idosos cresce e é o mais alto da série histórica.</a></li></ul>Há oito anos Wanda Pantoja não visita a família na capital paraense.</p>\n\n<p><strong>“Antes, íamos todo ano. Por causa da doença do meu marido paramos de ir. Mas se a Mega sair pra mim, vou direto para lá”, planeja. </strong></p>\n\n<p>O aposentado Marco Meza, de 59 anos, é peruano e o objetivo dele em 2027 é estudar inteligência artificial aqui no Brasil. Ele está em Brasília visitando uma amiga e diz que o primeiro plano é participar da posse do presidente Lula.</p>\n\n<p>“Sou latino-americano e esse é um momento histórico”, reflete. Depois, vai tentar se matricular em um curso e estender o visto para permanecer no Brasil.</p>\n\n<!-- scald=484249:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=484249 -->\n<!--copyright=484249-->Brasília (DF) – 30/12/2026 - Marco Meza quer estudar sobre inteligência artificial. Foto: <strong>Valter Campanato/Agência Brasil</strong><!--END copyright=484249-->\n\n<p><strong>“Sou aposentado, tenho tempo, quero estudar o que me interessa”, diz. </strong></p>\n\n<p>De acordo com o Instituto Brasileiro de Geografia e Estatística (IBGE), entre 2015 e 2025, <a href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/em-dez-anos-brasil-se-tornou-mais-feminino-urbano-e-envelhecido\" target=\"_blank\" rel=\"noopener nofollow\">o percentual de pessoas com mais de 60 anos no Brasil passou de 12,3% para 16,6%</a>. Uma alta de 35%. Os brasileiros estão vivendo mais. Ainda segundo o IBGE, <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/expectativa-de-vida-no-brasil-sobe-para-769-anos-diz-ibge\" target=\"_blank\" rel=\"noopener nofollow\">a expectativa de vida da população ao nascer em 2025 era de 76,9 anos</a>. Um aumento de três meses em relação à mesma análise em 2024. E de 31 anos em relação à 1940, quando a expectativa de vida ao nascer era de 45,5 anos. </p>\n\n2027 e contando… \n\n<p>Regina Chevitarese diz que, aos 72 anos, já entendeu que é importante fazer planos não só para o próximo ano. Mas para a vida. E a expectativa de Regina é de muitos anos ainda pela frente, já que a mãe viveu 111 anos e 7 meses.</p>\n\n<p><strong>“Eu quero viver cada dia e ser feliz e fazer o bem. É isso que eu penso”, reflete.</strong></p>\n\n<p>Apesar de ainda ter feito planos para 2027, o novo ano dela e do marido, Renato, começa com uma grande mudança, literalmente. Após dez anos morando em Natal, no Rio Grande do Norte, eles estão de mudança para a capital, Brasília. A filha, militar, foi transferida e os dois decidiram acompanhá-la. </p>\n\n<!-- scald=484247:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=484247 -->\n<!--copyright=484247-->Brasília (DF) – 30/12/2026 - Regina Chevitarese e seu companheiro Renato Geraidine irão se mudar para capital federal. <strong>Foto: Valter Campanato/Agência Brasil</strong><!--END copyright=484247-->\n\n<p>Agora, eles estão conhecendo a cidade. “Natal foi uma cidade ótima para a gente. Mas até que é bom mudar. Quando estamos adaptados a um lugar, o raciocínio para. Agora eu preciso colocar a cabeça para funcionar e aprender outras coisas”, explica. </p>\n\n<p>Gerson Bento também tem planos para muitos anos futuros. Aos 80, ele está na metade do curso de Ciência Política na Universidade de Brasília (UnB).</p>\n\n<p>“<strong>Eu fico vendo as possibilidades dentro da Ciência Política para ver onde me encaixo”, diz. </strong></p>\n\n<p>Mas o maior desejo dele é outro: dar aulas de ufologia. Ele conta que estuda o assunto há mais de 30 anos e que quando trabalhava na Fundação Educacional do Distrito Federal, especialistas tentaram criar o curso. Só que a ideia nunca se concretizou.</p>\n\n<p>“Se não der certo, posso fazer algum concurso público. Não sei se vão me aceitar, por causa da idade. Mas acho que vou tentar”, diz, rindo.</p>",
-   "imagem": "dados/imagens/brasileiros-60-fazem-planos-para-2027-e-muitos-outros-anos.jpg",
-   "autor": "Iara Balduino - Repórter da Agência Brasil",
-   "data_iso": "2027-01-01T07:30:00-03:00",
-   "editoria": "Geral",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/brasileiros-60-fazem-planos-para-2027-e-muitos-outros-anos",
-   "tags": [
-    "idosos"
-   ]
-  },
-  {
-   "id": "patria-ou-morte-a-longa-resistencia-de-cuba-diante-das-tentativas-de-destruir-a-revolucao",
-   "titulo": "Pátria ou Morte!: a longa resistência de Cuba diante das tentativas de destruir a Revolução",
-   "resumo": "As tentativas desesperadas e persistentes de destruir a Revolução Cubana são, acima de tudo, uma tentativa de apagar uma história profundamente latino-americana. Por isso, as oligarquias, as direitas locais, os escribas a serviço dos...",
-   "corpo_html": "As tentativas desesperadas e persistentes de destruir a Revolução Cubana são, acima de tudo, uma tentativa de apagar uma história profundamente latino-americana. Por isso, as oligarquias, as direitas locais, os escribas a serviço dos principais meios de comunicação e Washington, reunidos em uma mesma matilha, jamais cessaram seus esforços para acabar com a Revolução. A […]\n<p><a href=\"https://www.brasildefato.com.br/2027/01/01/patria-ou-morte-a-longa-resistencia-de-cuba-diante-das-tentativas-de-destruir-a-revolucao/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Gabriel Vera Lopes",
-   "data_iso": "2027-01-01T09:00:00+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2027/01/01/patria-ou-morte-a-longa-resistencia-de-cuba-diante-das-tentativas-de-destruir-a-revolucao/",
-   "tags": [
-    "Internacional",
-    "alfabetização em cuba",
-    "cia",
-    "cuba",
-    "Cuba e África",
-    "cuba e america latina"
-   ]
-  },
-  {
    "id": "anac-prorroga-prazo-para-obras-no-aeroporto-de-fernando-de-noronha",
    "titulo": "Anac prorroga prazo para obras no Aeroporto de Fernando de Noronha",
    "resumo": "A Agência Nacional de Aviação Civil (Anac) informou que aprovou a revisão do cronograma das obras de recuperação do pavimento do Aeroporto de Fernando de Noronha (PE). Com isso, ficou estabelecido o dia 30 de abril de 2027 como novo prazo...",
@@ -690,26 +822,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "relatorio-da-cia-contradiz-argumentos-de-trump-para-justificar-ataque-contra-cuba",
-   "titulo": "Relatório da CIA contradiz argumentos de Trump para justificar ataque contra Cuba",
-   "resumo": "Avaliação da CIA aponta que drones cubanos não ameaçam os EUA, contrariando justificativa de Washington para o ataque Fonte",
-   "corpo_html": "Avaliação da CIA aponta que drones cubanos não ameaçam os EUA, contrariando justificativa de Washington para o ataque\n<p><a href=\"https://www.brasildefato.com.br/2026/12/31/relatorio-da-cia-contradiz-argumentos-de-trump-para-justificar-ataque-contra-cuba/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Gabriel Vera Lopes",
-   "data_iso": "2026-12-31T17:45:21+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/31/relatorio-da-cia-contradiz-argumentos-de-trump-para-justificar-ataque-contra-cuba/",
-   "tags": [
-    "Internacional",
-    "áfrica do sul",
-    "análise da CIA",
-    "análise de inteligência",
-    "antónio guterres",
-    "argumentos de Trump"
-   ]
-  },
-  {
    "id": "ons-prepara-novas-medidas-para-controlar-excedente-de-energia",
    "titulo": "ONS prepara novas medidas para controlar excedente de energia",
    "resumo": "O crescimento da geração solar e eólica tem exigido novas medidas para evitar desequilíbrios no sistema elétrico brasileiro. Em 2027, o Operador Nacional do Sistema Elétrico (ONS) pretende avançar na implantação do Esquema Regional de...",
@@ -742,46 +854,6 @@ window.GM_DADOS = {
     "dívidas",
     "MEI",
     "perdão automático"
-   ]
-  },
-  {
-   "id": "governo-anuncia-r-100-milhoes-para-combate-a-queimadas-no-para",
-   "titulo": "Governo anuncia R$ 100 milhões para combate a queimadas no Pará",
-   "resumo": "O governo federal anunciou nesta quinta-feira (31) a liberação de mais R$ 100 milhões e a ampliação do efetivo de brigadistas com o objetivo de reforçar o combate aos incêndios florestais registrados no Pará. O anúncio foi feito pelo...",
-   "corpo_html": "O governo federal anunciou nesta quinta-feira (31) a liberação de mais R$ 100 milhões e a ampliação do efetivo de brigadistas com o objetivo de reforçar o combate aos incêndios florestais registrados no Pará. O anúncio foi feito pelo ministro da Integração e do Desenvolvimento Regional, Waldez Góes, durante entrevista coletiva na sede do Instituto […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/31/governo-anuncia-r-100-milhoes-para-combate-a-queimadas-no-para/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Paula Laboissière",
-   "data_iso": "2026-12-31T16:58:10+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/31/governo-anuncia-r-100-milhoes-para-combate-a-queimadas-no-para/",
-   "tags": [
-    "Socioambiental",
-    "alertas de qualidade do ar",
-    "brigadistas",
-    "combate a queimadas",
-    "comunidades indígenas",
-    "conservação da biodiversidade"
-   ]
-  },
-  {
-   "id": "lula-amplia-aliancas-mira-inovacao-nas-pautas-e-deve-buscar-agilidade-no-governo-apontam-a",
-   "titulo": "Lula amplia alianças, mira inovação nas pautas e deve buscar agilidade no governo, apontam analistas",
-   "resumo": "O presidente Lula da Silva anunciou nesta quarta-feira (30) os últimos ministros do quarto mandato. Foram confirmados os nomes que vão comandar áreas como Meio Ambiente, Justiça e Ciência e Tecnologia. Com a finalização dos anúncios, o...",
-   "corpo_html": "O presidente Lula da Silva anunciou nesta quarta-feira (30) os últimos ministros do quarto mandato. Foram confirmados os nomes que vão comandar áreas como Meio Ambiente, Justiça e Ciência e Tecnologia. Com a finalização dos anúncios, o próximo mandato começa com maioria petista em áreas estratégicas, a ampliação da aliança com o centro e a […]\n<p><a href=\"https://www.brasildefato.com.br/2026/12/31/lula-amplia-aliancas-mira-inovacao-nas-pautas-e-deve-buscar-agilidade-no-governo-apontam-analistas/\" target=\"_blank\" rel=\"noopener nofollow\">Fonte</a></p>",
-   "imagem": "",
-   "autor": "Afonso Bezerra",
-   "data_iso": "2026-12-31T16:34:06+00:00",
-   "editoria": "Política",
-   "fonte": "Brasil de Fato",
-   "fonte_url": "https://www.brasildefato.com.br/2026/12/31/lula-amplia-aliancas-mira-inovacao-nas-pautas-e-deve-buscar-agilidade-no-governo-apontam-analistas/",
-   "tags": [
-    "agenda social",
-    "ajuste fiscal",
-    "alianças políticas",
-    "BPC",
-    "brasil",
-    "centrão"
    ]
   },
   {
@@ -839,24 +911,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "desoneracao-da-gasolina-e-prorrogada-ate-31-de-janeiro-com-novo-valor",
-   "titulo": "Desoneração da gasolina é prorrogada até 31 de janeiro, com novo valor",
-   "resumo": "O governo prorrogou até 31 de janeiro a desoneração dos tributos federais sobre a gasolina. De acordo com decreto publicado no Diário Oficial da União, o desconto teve redução de R$ 0,10 por litro. O abatimento, que antes era de R$ 0,89...",
-   "corpo_html": "<p><strong>O governo prorrogou até 31 de janeiro a desoneração dos tributos federais sobre a gasolina. De acordo com <a href=\"https://www.in.gov.br/en/web/dou/-/decreto-n-13.226-de-30-de-dezembro-de-2026-753673452\" target=\"_blank\" rel=\"noopener nofollow\">decreto</a> publicado no <em>Diário Oficial da União</em>, o desconto teve redução de R$ 0,10 por litro.</strong></p>\n\n<p>O abatimento, que antes era de R$ 0,89 por litro de gasolina A (combustível comercializado pelas refinarias e utilizado na composição da gasolina vendida nos postos), passa a ser agora de R$ 0,79 por litro.</p>\n\n<blockquote>\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desoneracao-de-gasolina-e-etanol-e-prorrogada-ate-fim-do-ano\" target=\"_blank\" rel=\"noopener nofollow\">Desoneração de gasolina e etanol é prorrogada até fim do ano.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/governo-prorroga-ate-9-de-dezembro-desoneracao-da-gasolina-e-do-etanol\" target=\"_blank\" rel=\"noopener nofollow\">Governo prorroga até 9 de dezembro desoneração da gasolina e do etanol.</a></li></ul>“É esperado que o impacto fiscal desta mudança seja de R$1,78 bi, ante os R$ 2 bilhões anteriores”, informou a pasta em nota.</p>\n</blockquote>\n\n<p>No comunicado, o ministério reforçou que as alíquotas de PIS/Cofins e da Cide-Combustíveis sobre a gasolina estão zeradas até 31 de dezembro em razão do Decreto nº 13.200, de 9 de dezembro de 2026.</p>\n\n<p>“O etanol hidratado também terá a desoneração prorrogada, sem mudança: o PIS/Cofins continua zerado. Gasolina e etanol são tratados juntos para manter a vantagem competitiva do etanol”, completou a pasta.</p>\n\n<p>Já a subvenção ao óleo diesel, de R$ 2,12 por litro, foi renovada por mais 30 dias a partir de 27 de dezembro pela Portaria nº 3.832, publicada no Diário Oficial da União em 24 de dezembro.</p>\n\nEntenda\n\n<p><strong>Em decisões anteriores, o governo federal detalhou que “a prorrogação se justifica pela <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desoneracao-de-gasolina-e-etanol-e-prorrogada-ate-fim-do-ano\" target=\"_blank\" rel=\"noopener nofollow\">persistência de riscos de oferta</a> e pela exposição do mercado brasileiro às oscilações externas”.</strong></p>\n\n<blockquote>\n<p>“Embora o choque internacional de energia tenha perdido intensidade, o encerramento imediato da desoneração poderia pressionar os preços ao consumidor.”</p>\n</blockquote>",
-   "imagem": "dados/imagens/desoneracao-da-gasolina-e-prorrogada-ate-31-de-janeiro-com-novo-valor.jpg",
-   "autor": "Paula Laboissière – Repórter da Agência Brasil",
-   "data_iso": "2026-12-31T11:52:00-03:00",
-   "editoria": "Economia",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desoneracao-da-gasolina-e-prorrogada-ate-31-de-janeiro-com-novo-valor",
-   "tags": [
-    "gasolina",
-    "Combustíveis",
-    "Diário Oficial da União",
-    "desoneração"
-   ]
-  },
-  {
    "id": "covid-19-criancas-e-idosos-concentram-74-das-hospitalizacoes",
    "titulo": "Covid-19: crianças e idosos concentram 74% das hospitalizações",
    "resumo": "Dados do Ministério da Saúde indicam que, ao longo das últimas oito semanas epidemiológicas, entre as crianças hospitalizadas por covid-19 no país, mais de 90% dos menores de 2 anos constavam como não vacinados contra a doença. Em nota, a...",
@@ -873,24 +927,6 @@ window.GM_DADOS = {
     "Crianças",
     "idosos",
     "vacina"
-   ]
-  },
-  {
-   "id": "cmn-reduz-juros-para-parte-de-familias-do-minha-casa-minha-vida",
-   "titulo": "CMN reduz juros para parte de famílias do Minha Casa, Minha Vida",
-   "resumo": "O Conselho Monetário Nacional (CMN) reduziu os juros dos financiamentos do Programa Minha Casa, Minha Vida com recursos do Fundo Social para famílias da Faixa 3 com renda bruta mensal de R$ 5.000,01 a R$ 7.600. De acordo com a alteração,...",
-   "corpo_html": "<p><strong>O <a href=\"https://www.bcb.gov.br/acessoinformacao/cmn\" target=\"_blank\" rel=\"noopener nofollow\">Conselho Monetário Nacional (CMN)</a> reduziu os juros dos financiamentos do <a href=\"https://agenciabrasil.ebc.com.br/tags/minha-casa-minha-vida\" target=\"_blank\" rel=\"noopener nofollow\">Programa Minha Casa, Minha Vida</a> com recursos do Fundo Social para famílias da Faixa 3 com renda bruta mensal de R$ 5.000,01 a R$ 7.600.</strong></p>\n\n<p>De acordo com a alteração, definida em reunião extraordinária nessa quarta-feira (30), a taxa nominal passa de 8,16% para 7,50% ao ano para não cotistas do Fundo de Garantia do Tempo de Serviço (FGTS) e de 7,66% para 7% ao ano para cotistas. Para renda de R$ 7.600,01 a R$ 9.600, as taxas não mudam.</p>\n\n<blockquote>\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/conselho-do-fgts-eleva-limite-e-reduz-juros-do-minha-casa-minha-vida\" target=\"_blank\" rel=\"noopener nofollow\">Conselho do FGTS eleva limite e reduz juros do Minha Casa, Minha Vida.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/minha-casa-minha-vida-soma-29-milhoes-de-moradias-contratadas\" target=\"_blank\" rel=\"noopener nofollow\">Minha Casa, Minha Vida soma 2,9 milhões de moradias contratadas .</a></li></ul>\"A medida estende ao Fundo Social as <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/conselho-do-fgts-eleva-limite-e-reduz-juros-do-minha-casa-minha-vida\" target=\"_blank\" rel=\"noopener nofollow\">condições aprovadas em 17 de dezembro</a> pelo Conselho Curador do FGTS, de modo que famílias de mesmo perfil tenham as mesmas condições nas duas fontes de recursos. A redução diminui o custo do crédito e amplia a capacidade de financiamento\", informa o Conselho.</p>\n</blockquote>\n\nCMN\n\n<p><strong>O CMN é um órgão colegiado presidido pelo ministro da Fazenda, Dario Durigan, e composto pelo presidente do Banco Central do Brasil, Gabriel Galípolo, e pelo ministro do Planejamento e Orçamento, Bruno Moretti.</strong></p>",
-   "imagem": "dados/imagens/cmn-reduz-juros-para-parte-de-familias-do-minha-casa-minha-vida.jpg",
-   "autor": "Agência Brasil",
-   "data_iso": "2026-12-31T11:22:00-03:00",
-   "editoria": "Economia",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cmn-reduz-juros-para-parte-de-familias-do-minha-casa-minha-vida",
-   "tags": [
-    "Minha Casa Minha Vida",
-    "CMN",
-    "banco central",
-    "Juros"
    ]
   },
   {
@@ -1658,25 +1694,6 @@ window.GM_DADOS = {
    ]
   },
   {
-   "id": "rio-vive-mais-um-dia-sem-luz-light-admite-falta-de-preparo-para-calor",
-   "titulo": "Cidade do Rio vive mais um dia sem luz; Light admite falha",
-   "resumo": "A cidade do Rio de Janeiro permanece com ao menos 26 mil unidades sem energia elétrica, ao final da tarde desta terça-feira (29), com impacto nos bairros mais turísticos, na zona sul. Moradores, turistas, comerciantes, rede de hotéis e...",
-   "corpo_html": "<p><strong>A cidade do Rio de Janeiro permanece com ao menos 26 mil unidades sem energia elétrica, ao final da tarde desta terça-feira (29), com impacto nos bairros mais turísticos, na zona sul. Moradores, turistas, comerciantes, rede de hotéis e restaurantes cobram responsabilização da concessionária Light e o restabelecimento do fornecimento, que coloca em risco a vida e prejudica negócios na alta temporada.</strong></p>\n\n<p>A capital retornou ao nível 4 de calor no início da semana, após quase seis dias em alerta máximo. O estágio 4 corresponde a índices térmicos ainda altos, com perspectiva de continuidade ou agravamento pelos próximos três dias. Nesta terça, fez 34ºCelsius, com sensação térmica de 37ºC, segundo o Instituto Nacional de Meteorologia (Inmet). A temperatura deve subir para 38ºC na quarta e 40ºC na quinta, segundo o órgão.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/saiba-como-proteger-saude-dos-idosos-nos-dias-de-calor-intenso\" target=\"_blank\" rel=\"noopener nofollow\">Saiba como proteger a saúde dos idosos nos dias de calor intenso.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/pais-tera-953-municipios-em-alerta-para-excesso-de-calor-nesta-semana\" target=\"_blank\" rel=\"noopener nofollow\">País terá 953 municípios em alerta para excesso de calor nesta semana.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/el-nino-deve-enfraquecer-no-primeiro-semestre-e-dar-lugar-la-nina\" target=\"_blank\" rel=\"noopener nofollow\">El Niño deve enfraquecer no primeiro semestre e dar lugar à La Niña.</a></li></ul>A falta de luz ultrapassou 48h no Leme, Ipanema, pontos de Copacabana e na Rocinha. A Light, a concessionária responsável pelo abastecimento da capital, atribuiu o problema à sobrecarga do sistema durante a onda de calor.</p>\n\n<p>A reportagem da <strong>Agência Brasil</strong> identificou restaurantes, bares, farmácias e supermercados fechados entre o Leme e Copacabana e outros estabelecimentos funcionando com geradores. Semáforos também estavam desligados na área.</p>\n\n<!-- scald=484108:cheio_8colunas -->\n            \n        \n    <!-- END scald=484108 -->\n<!--copyright=484108-->Rio de Janeiro (RJ), 29/12/2026 - Semáforos apagados nos bairros de Copacabana e Leme por falta de energia<strong>. Foto: Tânia Rêgo/Agência Brasil</strong><!--END copyright=484108-->\n\n<p>O problema também atinge áreas periféricas. Em reunião com o prefeito do Rio, Eduardo Cavaliere, representantes das comunidades Rola, Faz Quem Quer, Mangueira e Caju, na zona norte, relataram que ficaram dias sem luz e água, em dezembro. A prefeitura acompanha e busca mediar a situação cobrando diretamente as concessionárias.</p>\n\nAluguel de geradores\n\n<p>O aluguel de geradores tem sido a solução encontrada por condomínios. O síndico Elson Passos recorreu ao aparelho, em Copacabana, mas disse que a solução é temporária, pois o condomínio não tem como pagar o aparelho por muito tempo.</p>\n\n<p>\"Os geradores estão a preço de ouro, pagamos R$ 8,9 mil até as 22h desta noite, depois, não sabemos o que será\", disse à <strong>TV Brasil</strong>.</p>\n\n<!-- scald=484131:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=484131 -->\n<!--copyright=484131-->Rio de Janeiro (RJ), 29/12/2026 - Geradores elétricos são instalados em Copacabana e Leme para suprir falta de energia em comércio e prédios residenciais. <strong>Foto: Tânia Rêgo/Agência Brasil</strong><!--END copyright=484131-->\n\n<p>Dono de uma cafeteria e de uma sorveteria no bairro, Leonardo Miranda também reclama dos prejuízos. \"Estamos às escuras, sem previsão nenhuma de voltar a luz. A Light nos disse, segunda-feira, que a previsão era de cinco dias, ou seja, dia 3 de janeiro. Um absurdo\".</p>\n\n<p>Diego Ornelas, outro síndico do bairro, cobra providências, pois, sem energia, não consegue colocar em funcionamento elevadores e bombas d'água, deixando idosos e acamados, pessoas mais vulneráveis ao calor, sem poder sair de casa.</p>\n\n<p>\"A situação aqui é uma vergonha, estou com meu pai, cego, diabético, de 72 anos, há mais de 24 horas, no décimo andar, sem luz. Não tenho como descer com ele e a água está acabando\", denunciou.</p>\n\n<p>O Sindicato de Hotéis e Meios de Hospedagem do Município do Rio de Janeiro (HoteisRIO) também relata prejuízos e cobra fiscalização da Agência Nacional de Energia Elétrica (Aneel).</p>\n\n<p>O presidente da entidade, Alfredo Lopes, rebate que a justificativa da sobrecarga não é suficiente, pois, a situação já era prevista, por conta do El Niño.</p>\n\n<p>\"O calor intenso é uma realidade e a rede precisa estar preparada para suportar as condições locais e o aumento do consumo, inclusive pelo uso de ar-condicionado\", criticou.</p>\n\n<p>Lopes alerta para o problema às vésperas do Réveillon e diante da ausência de geradores para a locação. \"É um quadro caótico para uma cidade acostumada a receber grandes eventos e um volume significativo de turistas\", completou.</p>\n\nMulta\n\n<p>Devido às falhas no fornecimento de energia elétrica em vários bairros desde antes do Natal, a Defensoria Pública do Estado do Rio de Janeiro pediu à Justiça Estadual para elevar de R$ 500 mil para R$ 5 milhões a multa diária fixada contra a Light por conta do problema no município. A Justiça acolheu o pedido no último dia 25, mas o serviço ainda não foi integralmente retomado.</p>\n\nLight\n\n<p>Na reunião com o prefeito, Rodrigo Brandão, diretor de Operações da Light, reconheceu que a companhia não preparou o sistema de forma adequada para a onda de calor extremo. Segundo ele, a empresa já registra mais de mil transformadores queimados.</p>\n\n<p>A partir de janeiro, a intenção é disponibilizar mais 200 geradores, que se somarão aos 150 instalados, para aliviar as áreas mais afetadas.</p>\n\n<!-- scald=484114:grande_6colunas {\"additionalClasses\":\"\"} -->\n            \n        \n    <!-- END scald=484114 -->\n<!--copyright=484114-->Rio de Janeiro (RJ), 29/12/2026 - Equipes da concessionária de energia Light trabalham para restabelecer a energia em Copacabana e Leme. <strong>Foto:Tânia Rêgo/Agência Brasil</strong><!--END copyright=484114-->\n\n<p>A Light também informou, na tarde desta terça-feira, que o problema foi resolvido em Ipanema, mas moradores relatam que a luz voltou a cair.</p>\n\n<p>\"A luz voltou às 14h, mas já caiu de novo\", contou o aposentado Julio Mourão, de 82 anos.</p>\n\n<p>\"Ainda temos água, mas a nossa geladeira já descongelou. Tivemos que jogar várias coisas fora, o elevador não funciona, a situação é bastante incômoda, a noite passada foi muito difícil, sem poder ligar os aparelhos de ar-condicionado\".</p>\n\n<p>No Leme, segundo a Light, ligações clandestinas são apontadas como causas do problema. Segundo a concessionária, o \"gato\" sobrecarrega o fornecimento e \"traz mais complexidade para ações de reparo\".</p>\n\n<p>As pessoas que tiveram prejuízos com o fornecimento devem solicitar o ressarcimento por meio dos canais de teleatendimento da Light, informou a companhia, em nota à imprensa.</p>",
-   "imagem": "dados/imagens/rio-vive-mais-um-dia-sem-luz-light-admite-falta-de-preparo-para-calor.jpg",
-   "autor": "Isabela Vieira - Repórter da Agência Brasil",
-   "data_iso": "2026-12-29T19:18:00-03:00",
-   "editoria": "Meio Ambiente",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-vive-mais-um-dia-sem-luz-light-admite-falta-de-preparo-para-calor",
-   "tags": [
-    "Energia",
-    "luz",
-    "Onda de Calor",
-    "Rio de Janeiro",
-    "Light"
-   ]
-  },
-  {
    "id": "brasilia-tera-dois-pontos-facultativos-por-causa-da-posse-presidencial",
    "titulo": "Brasília terá dois pontos facultativos por causa da posse presidencial",
    "resumo": "Brasília terá ponto facultativo nos dias 4 e 5 de janeiro para os servidores públicos que atuam em órgãos e entidades da administração pública federal na Esplanada dos Ministérios, devido à preparação e à realização das solenidades de...",
@@ -2203,25 +2220,6 @@ window.GM_DADOS = {
     "candomblé",
     "Catolicismo",
     "Igreja Católica Ortodoxa"
-   ]
-  },
-  {
-   "id": "recordar-tv-especial-de-natal-celebra-clara-nunes-na-tv-brasil",
-   "titulo": "Recordar TV especial de Natal celebra Clara Nunes na TV Brasil",
-   "resumo": "Na noite de Natal, o Recordar TV ganha a voz e a presença luminosa de Clara Nunes, em uma edição do clássico programa É preciso cantar, da extinta TVE do Rio de Janeiro. Gravado em 1979 e preservado no acervo da TV Brasil, o especial vai...",
-   "corpo_html": "<p>Na noite de Natal, o <em>Recordar TV </em>ganha a voz e a presença luminosa de Clara Nunes, em uma edição do clássico programa <em>É preciso cantar,</em> da extinta <strong>TVE do Rio de Janeiro</strong>. Gravado em 1979 e preservado no acervo da <strong>TV Brasil</strong>, o especial vai ao ar nesta quinta-feira (24), às 22h30, na emissora pública.  </p>\n\n<p>Vestida de branco, entre os estúdios da <strong>TVE</strong> e os jardins do Parque da Cidade, Clara Nunes entoa o repertório do disco <em>Esperança</em>, além de outros sucessos. O programa tem interpretações memoráveis de canções como <em>Guerreira</em>, <em>Meu canto é o que eu tenho pra dar</em>, <em>Canto das três raças</em>, <em>A deusa dos orixás</em>, <em>Conto de areia</em> e <em>Você passa eu acho graça</em>.</p>\n\n<p><h3>Notícias relacionadas:</h3><ul><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-transmite-tributo-nara-leao-neste-domingo-no-recordar-tv\" target=\"_blank\" rel=\"noopener nofollow\">TV Brasil transmite tributo a Nara Leão neste domingo, no Recordar TV.</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/recordar-tv-resgata-apresentacao-historica-de-belchior\" target=\"_blank\" rel=\"noopener nofollow\">Recordar TV resgata apresentação histórica de Belchior .</a></li><li><a href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-11/recordar-tv-festeja-os-79-anos-da-sambista-alcione-neste-domingo\" target=\"_blank\" rel=\"noopener nofollow\">Recordar TV festeja os 79 anos da sambista Alcione neste domingo.</a></li></ul>A produção traz ainda uma história emocionante sobre a origem do título do álbum <em>Esperança</em>. Entre o repertório de samba, referências à religiosidade afro-brasileira, falas dirigidas às crianças e saudações natalinas, a edição preserva a estrutura e a linguagem televisiva dos anos 1970, para mostrar como o programa construía seu encontro com o público.</p>\n\nSobre o <em>Recordar TV</em>\n\n<p>O programa <em>Recordar TV</em> leva ao telespectador conteúdos que representam momentos importantes da memória da televisão brasileira a partir de material preservado pelo canal público com os registros feitos na época da <strong>TVE do Rio de Janeiro</strong>.</p>\n\n<p>Shows e grandes entrevistas musicais são revisitados em nova roupagem pela produção. O objetivo é tornar esses vídeos mantidos no acervo atraentes ao grande público e alvo da curiosidade daqueles que se interessam pelo panorama das mídias como um dos expoentes da cultura nacional.</p>\n\n<p>Apresentada pela jornalista Marília Arrigoni, a atração propõe uma aproximação renovada com o arquivo ao valorizar gravações históricas de produções musicais. A sequência de edições privilegia a expressiva memória musical diversa, rara e exclusiva gravada pela emissora desde os anos 1970.</p>\n\n<p>A temporada resgata apresentações de personalidades preservadas no acervo da <strong>Empresa Brasil de Comunicação</strong> (<strong>EBC</strong>) que faz a gestão da <strong>TV Brasil</strong>. O projeto reconhece nas próximas edições a obra de nomes como Luiz Gonzaga, Gal Costa, Baden Powell, Elis Regina, João Bosco, Elis Regina, Arlindo Cruz, Nara Leão, Elza Soares e Belchior, artistas que ajudaram a construir a história da música brasileira.</p>\n\n<p>Os episódios partem de um olhar atento sobre o material para revelar o que há de singular em cada registro. O programa convida o espectador a uma viagem pela televisão de outras épocas com seus cenários, repertórios, conversas e maneiras de apresentar a música. A proposta é preservar a atmosfera e a espontaneidade dos encontros originais.</p>\n\n<p>Com essa preciosidade no centro da narrativa, o <em>Recordar TV</em> traz um olhar diferenciado para imagens, sons e momentos que atravessaram o tempo. A faixa oferece uma nova experiência com esse patrimônio audiovisual para criar conexões entre aquelas sequências históricas e o público atual.</p>\n\n<p>Oportunidade para que a memória da televisão brasileira ganhe vida e encontre o presente, o programa tem direção de Linei Lopes e roteiro de Paulo Fernandes. Nova produção semanal da emissora, o Recordar TV tem horário alternativo nas quintas, às 22h30, e pode ser acompanhado também no <em>app</em> <strong>TV Brasil Play</strong>.</p>\n\n<p>Para as próximas semanas estão previstas edições temáticas do <em>Recordar TV</em> com grandes ícones da música, além de homenagens a artistas consagrados como Cartola, Elis Regina e João Bosco, entre outros que fizeram história na cena da cultura brasileira.</p>\n\nAo vivo e on demand\n\n<p>Acompanhe a programação da<strong> TV Brasil </strong>pelo canal aberto, TV por assinatura e parabólica. Sintonize: <a href=\"https://tvbrasil.ebc.com.br/comosintonizar\" target=\"_blank\" rel=\"noopener nofollow\">https://tvbrasil.ebc.com.br/comosintonizar</a>.</p>",
-   "imagem": "dados/imagens/recordar-tv-especial-de-natal-celebra-clara-nunes-na-tv-brasil.jpg",
-   "autor": "EBC",
-   "data_iso": "2026-12-24T08:40:00-03:00",
-   "editoria": "Cultura",
-   "fonte": "Agência Brasil",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/recordar-tv-especial-de-natal-celebra-clara-nunes-na-tv-brasil",
-   "tags": [
-    "EBC",
-    "TV Brasil",
-    "TVE do Rio de Janeiro",
-    "Recordar TV",
-    "Clara Nunes"
    ]
   },
   {
